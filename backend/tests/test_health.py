@@ -9,9 +9,10 @@ class HealthTests(unittest.TestCase):
     def test_live(self):
         self.assertEqual(live(), {"status": "ok"})
 
-    @patch("app.main.schema_revision", return_value="0001_domain_schemas")
+    @patch("app.main.expected_schema_revision", return_value="test_revision")
+    @patch("app.main.schema_revision", return_value="test_revision")
     @patch("app.main.check_database", return_value=True)
-    def test_healthy(self, _mock, _revision):
+    def test_healthy(self, _mock, _revision, _expected):
         response = health()
         self.assertEqual(response.status_code, 200)
         self.assertEqual(json.loads(response.body)["database"], "ok")

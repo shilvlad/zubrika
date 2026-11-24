@@ -2,6 +2,8 @@ import logging
 import os
 
 from functools import lru_cache
+from alembic.config import Config
+from alembic.script import ScriptDirectory
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from app.db import make_engine
@@ -15,6 +17,14 @@ app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 @lru_cache(maxsize=1)
 def get_engine():
     return make_engine()
+
+
+@lru_cache(maxsize=1)
+def expected_schema_revision() -> str:
+    head = ScriptDirectory.from_config(Config("alembic.ini")).get_current_head()
+    if not head:
+        raise RuntimeError("No Alembic revision found")
+    return head
 
 
 def check_database() -> bool:
@@ -44,7 +54,7 @@ def live() -> dict[str, str]:
 def health() -> JSONResponse:
     database_ok = check_database()
     revision = schema_revision() if database_ok else None
-    ok = database_ok and revision == "0001_domain_schemas"
+    ok = database_ok and revision == expected_schema_revision()
     return JSONResponse(
         status_code=200 if ok else 503,
         content={

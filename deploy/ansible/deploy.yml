@@ -32,6 +32,7 @@
           BACKEND_IMAGE={{ lookup('ansible.builtin.env', 'BACKEND_IMAGE') }}
           FRONTEND_IMAGE={{ lookup('ansible.builtin.env', 'FRONTEND_IMAGE') }}
           APP_VERSION={{ lookup('ansible.builtin.env', 'RELEASE_SHA') }}
+          SCHEMA_REVISION={{ lookup('ansible.builtin.env', 'SCHEMA_REVISION') }}
     - name: Install daily database backup schedule
       become: true
       ansible.builtin.copy:

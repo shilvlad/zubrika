@@ -8,20 +8,34 @@ candidate=releases/candidate.env
 test -f "$candidate"
 compose=(docker compose --env-file config/.env --env-file "$candidate")
 "${compose[@]}" config -q
-"${compose[@]}" pull
-if [[ -f releases/current.env ]]; then
-  scripts/backup.sh --locked
+# Only pull application digests missing on this VPS. PostgreSQL upgrade is a separate maintenance operation.
+"${compose[@]}" pull --policy missing backend frontend
+"${compose[@]}" up -d --no-recreate --pull missing --wait --wait-timeout 120 db
+expected_schema=$(sed -n 's/^SCHEMA_REVISION=//p' "$candidate")
+[[ "$expected_schema" =~ ^[A-Za-z0-9_]+$ ]]
+db_query() {
+  "${compose[@]}" exec -T db psql -X -v ON_ERROR_STOP=1 -At -U zubrika -d zubrika -c "$1"
+}
+has_revision=$(db_query "SELECT to_regclass('public.alembic_version') IS NOT NULL")
+case "$has_revision" in
+  t) actual_schema=$(db_query "SELECT version_num FROM public.alembic_version") ;;
+  f) actual_schema="" ;;
+  *) echo "Unexpected migration table state"; exit 1 ;;
+esac
+if [[ "$actual_schema" != "$expected_schema" ]]; then
+  if [[ -f releases/current.env ]]; then scripts/backup.sh --locked; fi
+  "${compose[@]}" run --rm --no-deps -T backend alembic upgrade head
+  echo "Database migration completed."
+else
+  echo "Schema already at $expected_schema; pre-migration backup and migration skipped."
 fi
-# Existing release backup has completed. Keep existing backend running during additive migrations.
-"${compose[@]}" up -d --wait --wait-timeout 120 db
-"${compose[@]}" run --rm --no-deps backend alembic upgrade head
-echo "Database migration completed."
-"${compose[@]}" up -d --wait --wait-timeout 180 --remove-orphans
+test "$(db_query 'SELECT version_num FROM public.alembic_version')" = "$expected_schema"
+"${compose[@]}" up -d --pull never --wait --wait-timeout 180 --remove-orphans backend frontend
 expected=$(sed -n 's/^APP_VERSION=//p' "$candidate")
 curl --fail --silent --show-error --max-time 10 http://127.0.0.1/health |
-  python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]=="0001_domain_schemas" and x["version"]==sys.argv[1], x' "$expected"
+  python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[2] and x["version"]==sys.argv[1], x' "$expected" "$expected_schema"
 curl --fail --silent --show-error --max-time 10 http://127.0.0.1/ | grep -F 'id="app"' >/dev/null
 if [[ -f releases/current.env ]]; then cp releases/current.env releases/previous.env; fi
 mv "$candidate" releases/current.env
-"${compose[0]}" compose --env-file config/.env --env-file releases/current.env ps
+docker compose --env-file config/.env --env-file releases/current.env ps
 echo "Confirmed DEV release: $expected"
