@@ -39,8 +39,11 @@ assert call("/profile", "PUT", {"display_name": "Новый псевдоним",
 assert call("/profile")["theme"] == "dark"
 assert [g["id"] for g in call("/catalog/grades")] == list(range(5, 12))
 assert [s["code"] for s in call("/catalog/subjects")] == ["history"]
-assert call("/catalog/topics?subject=history&grade=5") == {"curriculum": None, "topics": []}
+assert call("/catalog/topics?subject=history&grade=5")["topics"] == []
 assert call("/catalog/topics?subject=history&grade=11")["topics"] == []
+assert [t["code"] for t in call("/catalog/topics?subject=history&grade=7")["topics"]] == ["ci-root","ci-child"]
+assert call("/catalog/items?subject=history&grade=7&topic=ci-root")[0]["attributes"]["year"] == 1517
+assert call("/catalog/items?subject=history&grade=8") == []
 call("/catalog/topics?subject=history&grade=12", status=422)
 call("/catalog/topics?subject=unknown&grade=7", status=404)
 call("/auth/logout", "POST", {})

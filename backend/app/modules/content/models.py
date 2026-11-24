@@ -69,4 +69,4 @@ class TopicCurriculum(Base):
     __table_args__ = (Index("ix_topic_curriculum_grade", "curriculum_id", "grade_id"), {"schema": "content"})
     topic_id: Mapped[UUID] = mapped_column(ForeignKey("content.topics.id", ondelete="CASCADE"), primary_key=True)
     curriculum_id: Mapped[UUID] = mapped_column(ForeignKey("content.curricula.id"), primary_key=True)
-    grade_id: Mapped[int] = mapped_column(ForeignKey("content.grades.id"), primary_key=True)
+    grade_id: Mapped[int] = mapped_column(SmallInteger, ForeignKey("content.grades.id"), primary_key=True)

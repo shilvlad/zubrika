@@ -40,3 +40,41 @@ def catalog_topics(db: Session, subject_code: str, grade: int):
             "topics": [{"id": str(t.id), "parent_id": str(t.parent_id) if t.parent_id else None,
                         "code": t.code, "name": t.name, "description": t.description,
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
+
+
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int, offset: int):
+    from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources
+    catalog = catalog_topics(db, subject_code, grade)
+    if catalog is None:
+        return None
+    if not catalog["curriculum"]:
+        return []
+    visible = catalog["topics"]
+    if topic_code:
+        root = next((t for t in visible if t["code"] == topic_code), None)
+        if root is None:
+            return []
+        ids = {root["id"]}
+        while True:
+            more = {t["id"] for t in visible if t["parent_id"] in ids} - ids
+            if not more:
+                break
+            ids.update(more)
+    else:
+        ids = {t["id"] for t in visible}
+    if not ids:
+        return []
+    from uuid import UUID
+    query = (select(items.c.external_id, items.c.title, items.c.description, items.c.attributes,
+                    items.c.difficulty, types.c.code.label("type"))
+        .join(types, items.c.type_id == types.c.id)
+        .join(Subject, items.c.subject_id == Subject.id)
+        .where(Subject.code == subject_code, items.c.status == "published",
+               select(item_sources.c.source_id).where(item_sources.c.knowledge_item_id == items.c.id).exists(),
+               select(item_topics.c.topic_id).where(item_topics.c.knowledge_item_id == items.c.id,
+                   item_topics.c.topic_id.in_([UUID(i) for i in ids])).exists(),
+               select(item_grades.c.grade_id).join(Curriculum, item_grades.c.curriculum_id == Curriculum.id)
+                   .where(item_grades.c.knowledge_item_id == items.c.id, item_grades.c.grade_id == grade,
+                          Curriculum.status == "active").exists())
+        .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
+    return [dict(r) for r in db.execute(query).mappings()]

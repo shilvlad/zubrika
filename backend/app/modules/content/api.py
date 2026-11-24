@@ -29,3 +29,15 @@ def topics(request: Request, response: Response, subject: Annotated[str, Query(m
         raise HTTPException(404, "Subject not found")
     response.headers["Cache-Control"] = "no-store"
     return result
+
+
+@router.get("/items")
+def items(request: Request, response: Response, subject: Annotated[str, Query(min_length=1, max_length=64)],
+          grade: Annotated[int, Query(ge=5, le=11)], topic: Annotated[str | None, Query(max_length=96)] = None,
+          limit: Annotated[int, Query(ge=1, le=100)] = 50, offset: Annotated[int, Query(ge=0)] = 0, db=Depends(database)):
+    require_account(request, db)
+    result = service.catalog_items(db, subject, grade, topic, limit, offset)
+    if result is None:
+        raise HTTPException(404, "Subject not found")
+    response.headers["Cache-Control"] = "no-store"
+    return result
