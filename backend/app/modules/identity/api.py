@@ -53,8 +53,13 @@ def database():
 def local_enabled(request: Request):
     # Explicitly opt in to a local test environment only. Origin is checked for every mutation.
     origin = os.getenv("AUTH_LOCAL_ORIGIN", "")
-    if os.getenv("APP_ENV") != "local" or origin not in {"http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:18080"}:
-        raise HTTPException(403, "Authentication is disabled on public DEV")
+    environment = os.getenv("APP_ENV")
+    if environment == "dev" and os.getenv("AUTH_DEV_TEST") == "true":
+        origin = os.getenv("AUTH_DEV_ORIGIN", "")
+        if not origin.startswith("https://") or request.headers.get("x-forwarded-proto") != "https":
+            raise HTTPException(403, "HTTPS required")
+    elif environment != "local" or origin not in {"http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:18080"}:
+        raise HTTPException(403, "Authentication is disabled")
     if request.headers.get("host") != origin.split("://", 1)[1]:
         raise HTTPException(403, "Invalid host")
     if request.method != "GET" and request.headers.get("origin") != origin:
@@ -78,8 +83,11 @@ def require_account(request: Request, db):
 
 
 @router.post("/auth/register", status_code=201, dependencies=[Depends(local_enabled)])
-def register(data: Registration, db=Depends(database)):
-    # Test-only delivery: return token directly to the local test client; never enabled on DEV.
+def register(data: Registration, response: Response, db=Depends(database)):
+    # Test-only delivery. Remote mode additionally requires HTTPS and edge authentication.
+    if os.getenv("APP_ENV") == "dev" and not str(data.email).lower().endswith("@example.com"):
+        raise HTTPException(422, "DEV accepts only synthetic example.com addresses")
+    response.headers["Cache-Control"] = "no-store"
     try:
         token = service.register(db, str(data.email).lower(), data.password, data.display_name, data.current_grade)
         db.commit()
@@ -103,7 +111,7 @@ def login(data: Login, response: Response, db=Depends(database)):
     if not token:
         raise HTTPException(401, "Invalid credentials or unverified email")
     db.commit()
-    response.set_cookie(COOKIE, token, httponly=True, secure=False, samesite="strict", max_age=7 * 86400, path="/")
+    response.set_cookie(COOKIE, token, httponly=True, secure=os.getenv("APP_ENV") == "dev", samesite="strict", max_age=7 * 86400, path="/")
     response.headers["Cache-Control"] = "no-store"
     return {"authenticated": True}
 
@@ -112,7 +120,7 @@ def login(data: Login, response: Response, db=Depends(database)):
 def logout(request: Request, response: Response, db=Depends(database)):
     service.logout(db, request.cookies.get(COOKIE))
     db.commit()
-    response.delete_cookie(COOKIE, path="/", httponly=True, samesite="strict")
+    response.delete_cookie(COOKIE, path="/", httponly=True, secure=os.getenv("APP_ENV") == "dev", samesite="strict")
     return {"authenticated": False}
 
 

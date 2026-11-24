@@ -32,9 +32,11 @@ fi
 test "$(db_query 'SELECT version_num FROM public.alembic_version')" = "$expected_schema"
 "${compose[@]}" up -d --no-deps --pull never --wait --wait-timeout 180 backend frontend
 expected=$(sed -n 's/^APP_VERSION=//p' "$candidate")
-curl --fail --silent --show-error --max-time 10 http://127.0.0.1/health |
+http_port=$(sed -n 's/^HTTP_PORT=//p' "$candidate")
+http_port=${http_port:-80}
+curl --fail --silent --show-error --max-time 10 "http://127.0.0.1:$http_port/health" |
   python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[2] and x["version"]==sys.argv[1], x' "$expected" "$expected_schema"
-curl --fail --silent --show-error --max-time 10 http://127.0.0.1/ | grep -F 'id="app"' >/dev/null
+curl --fail --silent --show-error --max-time 10 "http://127.0.0.1:$http_port/" | grep -F 'id="app"' >/dev/null
 if [[ -f releases/current.env ]]; then cp releases/current.env releases/previous.env; fi
 mv "$candidate" releases/current.env
 docker compose --env-file config/.env --env-file releases/current.env ps

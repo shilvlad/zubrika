@@ -52,6 +52,8 @@ jobs:
       contents: read
       packages: read
     env:
+      DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
+      DEV_AUTH_TEST: "${{ vars.DEV_AUTH_TEST || 'false' }}"
       DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
       DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
       BACKEND_IMAGE: "${{ needs.publish.outputs.backend }}"
@@ -105,18 +107,33 @@ jobs:
           fi
       - name: Verify key-based connection
         run: ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping
+      - name: Verify DNS before changing public listener
+        if: vars.DEV_DOMAIN != ''
+        run: |
+          python3 - <<'PY'
+          import os, socket, re
+          domain = os.environ["DEV_DOMAIN"]
+          assert re.fullmatch(r"[a-z0-9][a-z0-9.-]+[a-z0-9]", domain) and ".." not in domain
+          addresses = {x[4][0] for x in socket.getaddrinfo(domain, None)}
+          assert addresses == {os.environ["DEV_HOST"]}, addresses
+          PY
       - name: Deploy DEV
         env:
           GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/deploy.yml
+      - name: Configure HTTPS
+        if: vars.DEV_DOMAIN != ''
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/tls.yml
       - name: Verify public HTTP endpoint
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "http://$DEV_HOST/health" |
+          base="http://$DEV_HOST"
+          if [[ -n "$DEV_DOMAIN" ]]; then base="https://$DEV_DOMAIN"; fi
+          curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "$base/health" |
             python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[2] and x["version"]==sys.argv[1], x' "$RELEASE_SHA" "$SCHEMA_REVISION"
-          curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/api/v1/health" | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
-          curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/" | grep -F 'id="app"'
-          printf '## DEV deployment\n\n- URL: http://%s/\n- API: http://%s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Schema: %s\n- Health: OK (database included)\n' "$DEV_HOST" "$DEV_HOST" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" "$SCHEMA_REVISION" >> "$GITHUB_STEP_SUMMARY"
+          curl --fail --silent --show-error --max-time 15 "$base/api/v1/health" | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
+          curl --fail --silent --show-error --max-time 15 "$base/" | grep -F 'id="app"'
+          printf '## DEV deployment\n\n- URL: %s/\n- API: %s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Schema: %s\n- Health: OK (database included)\n' "$base" "$base" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" "$SCHEMA_REVISION" >> "$GITHUB_STEP_SUMMARY"
       - name: Cleanup SSH material
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

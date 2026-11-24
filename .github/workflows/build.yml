@@ -94,6 +94,7 @@ jobs:
           export ANSIBLE_CONFIG="$PWD/deploy/ansible/ansible.cfg"
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/bootstrap.yml
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/deploy.yml
+          "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/tls.yml
           for script in deploy/scripts/*.sh; do bash -n "$script"; done
           python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py
       - name: Scan exact release images

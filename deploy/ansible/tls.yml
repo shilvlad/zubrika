@@ -1,0 +1,87 @@
+---
+- name: Configure DEV HTTPS edge
+  hosts: dev
+  become: true
+  gather_facts: false
+  vars:
+    dev_domain: "{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
+  tasks:
+    - name: Validate configured domain
+      ansible.builtin.assert:
+        that:
+          - dev_domain is match('^[a-z0-9][a-z0-9.-]+[a-z0-9]$')
+          - "'..' not in dev_domain"
+    - name: Install TLS packages without starting nginx on occupied port
+      ansible.builtin.apt:
+        name: [nginx, certbot]
+        state: present
+        update_cache: true
+        cache_valid_time: 86400
+        policy_rc_d: 101
+    - name: Remove default nginx site
+      ansible.builtin.file:
+        path: /etc/nginx/sites-enabled/default
+        state: absent
+    - name: Create ACME webroot
+      ansible.builtin.file:
+        path: /var/www/zubrika-acme
+        state: directory
+        mode: "0755"
+    - name: Check certificate
+      ansible.builtin.stat:
+        path: "/etc/letsencrypt/live/{{ dev_domain }}/fullchain.pem"
+      register: certificate
+    - name: Install edge configuration
+      ansible.builtin.template:
+        src: templates/dev-edge.conf.j2
+        dest: /etc/nginx/conf.d/zubrika.conf
+        mode: "0644"
+      vars:
+        tls_ready: "{{ certificate.stat.exists }}"
+    - name: Validate nginx
+      ansible.builtin.command: nginx -t
+      changed_when: false
+    - name: Allow HTTPS
+      ansible.builtin.command: ufw allow 443/tcp
+      register: firewall
+      changed_when: "'Skipping' not in firewall.stdout"
+    - name: Start edge after frontend has moved to loopback
+      ansible.builtin.systemd:
+        name: nginx
+        enabled: true
+        state: restarted
+    - name: Obtain certificate if absent
+      ansible.builtin.command:
+        argv: [certbot, certonly, --webroot, -w, /var/www/zubrika-acme, --non-interactive, --agree-tos, --register-unsafely-without-email, --keep-until-expiring, --cert-name, "{{ dev_domain }}", -d, "{{ dev_domain }}"]
+      when: not certificate.stat.exists
+    - name: Install final HTTPS configuration
+      ansible.builtin.template:
+        src: templates/dev-edge.conf.j2
+        dest: /etc/nginx/conf.d/zubrika.conf
+        mode: "0644"
+      vars:
+        tls_ready: true
+    - name: Validate final configuration
+      ansible.builtin.command: nginx -t
+      changed_when: false
+    - name: Reload nginx
+      ansible.builtin.systemd:
+        name: nginx
+        state: reloaded
+    - name: Install renewal deploy hook directory
+      ansible.builtin.file:
+        path: /etc/letsencrypt/renewal-hooks/deploy
+        state: directory
+        mode: "0755"
+    - name: Install renewal reload hook
+      ansible.builtin.copy:
+        dest: /etc/letsencrypt/renewal-hooks/deploy/zubrika-nginx
+        mode: "0755"
+        content: |
+          #!/bin/sh
+          nginx -t && systemctl reload nginx
+    - name: Enable automatic renewal
+      ansible.builtin.systemd:
+        name: certbot.timer
+        enabled: true
+        state: started
