@@ -1,10 +1,10 @@
 # Архитектура и стек
 
-Monolith First, Microservices Ready. Python 3.14 (проверить совместимость; 3.13 при необходимости), FastAPI, Uvicorn, Pydantic, SQLAlchemy 2, Alembic, PostgreSQL, Authlib (проверить VK ID), uv, pytest, Ruff, mypy. Vue 3, TypeScript, Vite, Vue Router, Pinia, PrimeVue, Tailwind CSS, Vitest, ESLint, Prettier, Playwright. REST JSON /api/v1/, OpenAPI и генерация TS-клиента. Docker Compose, Nginx и GitHub Actions — базовый подход, конкретный деплой ожидает требований.
+Monolith First, Microservices Ready. Python 3.14 (проверить совместимость; 3.13 при необходимости), FastAPI, Uvicorn, Pydantic, SQLAlchemy 2, Alembic, PostgreSQL, Authlib (проверить VK ID), uv, pytest, Ruff, mypy. Vue 3, TypeScript, Vite, Vue Router, Pinia, PrimeVue, Tailwind CSS, Vitest, ESLint, Prettier, Playwright. REST JSON /api/v1/, OpenAPI и генерация TS-клиента. Docker Compose, Nginx, GitHub Actions + Ansible, приватный GHCR, выделенный Ubuntu 24.04 LTS VPS. DEV первым с автоматическим деплоем main; PROD после приёмки только вручную. См. [CI/CD и развёртывание](../operations/deployment.md).
 
 ```mermaid
 flowchart TD
- B[Браузер] --> N[HTTPS / reverse proxy]
+ B[Браузер] --> N[Nginx / TLS для публичного доступа]
  N --> F[Vue SPA]
  N --> A[FastAPI]
  A --> I[Identity / Users]

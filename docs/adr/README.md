@@ -10,3 +10,5 @@
 - [OAuth](0006-oauth-authentication.md)
 - [CSV и импорт](0007-csv-content-management.md)
 - [Версионирование контента](0008-content-versioning.md)
+
+- [CI/CD и Zero-Touch Deployment](0009-zero-touch-deployment.md)
