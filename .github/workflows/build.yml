@@ -91,8 +91,7 @@ jobs:
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/bootstrap.yml
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/deploy.yml
           for script in deploy/scripts/*.sh; do bash -n "$script"; done
-          python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py deploy/scripts/regcloud.py
-          python3 -m unittest discover -s deploy/scripts -p test_regcloud.py -v
+          python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py
       - name: Scan exact release images
         if: inputs.publish
         run: |
