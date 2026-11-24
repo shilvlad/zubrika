@@ -8,6 +8,7 @@ interface Topic {id:string;parent_id:string|null;code:string;name:string;descrip
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
 interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean}
+interface HostMetrics {status:"ok"|"stale"|"unavailable";sampled_at?:number;cpu_percent?:number|null;cores?:number;memory_total?:number;memory_available?:number;swap_total?:number;swap_free?:number;disk_total?:number;disk_available?:number;load?:number[];uptime_seconds?:number}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -75,6 +76,35 @@ createApp({
         await loadHistory();
       }catch(e){if(g===generation){importError.value=e instanceof Error?e.message:"Ошибка импорта.";preview.value=null;}}
       finally{if(g===generation)importing.value=false;}
+    }
+    const hostMetrics=ref<HostMetrics|null>(null);
+    let monitorRequest=0;
+    async function loadMonitoring(){
+      const request=++monitorRequest;
+      if(!profile.value?.is_admin){hostMetrics.value=null;return;}
+      try{const data=await api<HostMetrics>("/admin/monitoring");if(request===monitorRequest&&profile.value?.is_admin)hostMetrics.value=data;}
+      catch{if(request===monitorRequest)hostMetrics.value={status:"unavailable"};}
+    }
+    watch(()=>profile.value?.is_admin,()=>{hostMetrics.value=null;void loadMonitoring();});
+    const gib=(v:number)=>(v/1073741824).toLocaleString("ru-RU",{maximumFractionDigits:2})+" ГиБ";
+    function metric(label:string,percent:number|null,detail:string){
+      return h("article",{class:"host-metric"},[h("p",[h("strong",label),h("span",detail)]),
+        percent===null?h("p",{class:"hint"},"Ожидание второго замера"):h("progress",{max:100,value:Math.max(0,Math.min(100,percent)),class:percent>=90?"critical":percent>=80?"warning":"normal","aria-label":label})]);
+    }
+    function hostPanel(){
+      const m=hostMetrics.value;
+      if(!m||m.status!=="ok")return h("p",{class:"hint"},m?.status==="stale"?"Данные мониторинга устарели.":"Метрики хоста пока недоступны.");
+      const mem=m.memory_total!-m.memory_available!, disk=m.disk_total!-m.disk_available!,swap=m.swap_total!-m.swap_free!;
+      return h("article",{class:"host-panel"},[
+        h("h3","Ресурсы VPS"),
+        metric("CPU",m.cpu_percent??null,(m.cpu_percent??"—")+"% · "+m.cores+" vCPU"),
+        metric("RAM",100*mem/m.memory_total!,gib(mem)+" / "+gib(m.memory_total!)),
+        metric("Диск /",100*disk/m.disk_total!,gib(disk)+" / "+gib(m.disk_total!)),
+        m.swap_total?metric("Swap",100*swap/m.swap_total,gib(swap)+" / "+gib(m.swap_total)):h("p",{class:"hint"},"Swap не настроен"),
+        h("p","Load average: "+m.load!.map(x=>x.toFixed(2)).join(" / ")),
+        h("p","Uptime: "+Math.floor(m.uptime_seconds!/86400)+" д. "+Math.floor(m.uptime_seconds!%86400/3600)+" ч."),
+        h("p",{class:"hint"},"Замер: "+new Date(m.sampled_at!*1000).toLocaleString("ru-RU")+" · CPU за интервал сбора; диск — занято и зарезервировано.")
+      ]);
     }
     const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<"all"|"due">("due"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
     let studyGeneration=0, reviewRequest="";
@@ -205,7 +235,7 @@ createApp({
         profile.value?h("div",["Размер БД",h("strong",dbSize.value===null?"—":(dbSize.value/1048576).toLocaleString("ru-RU",{maximumFractionDigits:2})+" МиБ")]):null,
         h("div",["Схема БД",h("code",health.value?.schema_revision??"—")]),
         h("div",["Версия",h("code",health.value?.version?.slice(0,12)??"—")])
-      ]),button("Обновить статус",()=>{void refresh();if(profile.value)void loadDbSize();})])
+      ]),profile.value?.is_admin?hostPanel():null,button("Обновить статус",()=>{void refresh();if(profile.value)void loadDbSize();if(profile.value?.is_admin)void loadMonitoring();})])
     ]);
   },
 }).mount("#app");

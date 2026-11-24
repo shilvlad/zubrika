@@ -33,7 +33,7 @@ def call(path, expected, credentials=None, url=base, headers=None):
 
 _, headers = call("/", 308, url="http://" + domain)
 assert headers.get("Location") == base + "/"
-for path in ("/", "/api/v1/auth/config", "/api/v1/profile"):
+for path in ("/", "/api/v1/auth/config", "/api/v1/profile", "/api/v1/admin/monitoring"):
     _, headers = call(path, 401)
     assert headers.get("WWW-Authenticate", "").startswith("Basic")
 call("/", 401, "Basic " + base64.b64encode(b"dev:incorrect").decode())
@@ -43,6 +43,7 @@ body, _ = call("/api/v1/auth/config", 200, auth)
 assert json.loads(body) == {"enabled": True, "test_email": True}
 _, headers = call("/api/v1/profile", 401, auth)
 assert not headers.get("WWW-Authenticate"), "Application session rejection must not challenge Basic Auth"
+call("/api/v1/admin/monitoring", 401, auth)
 for path in ("/health", "/api/v1/health"):
     body, _ = call(path, 200)
     assert json.loads(body)["status"] == "ok"

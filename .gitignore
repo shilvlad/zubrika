@@ -11,3 +11,5 @@ dist/
 *.key
 *.dump
 deploy/ansible/inventory.local.json
+
+/monitoring/

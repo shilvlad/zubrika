@@ -13,6 +13,12 @@
       ansible.builtin.assert:
         that: app_config.stat.exists
         fail_msg: "Run the workflow with mode bootstrap first."
+    - name: Configure optional host monitoring
+      block:
+        - ansible.builtin.import_tasks: monitoring.yml
+      rescue:
+        - ansible.builtin.debug:
+            msg: 'Host monitoring installation failed; application deployment continues. Inspect monitoring tasks.'
     - name: Install Compose definition
       ansible.builtin.copy:
         src: ../../compose.yaml

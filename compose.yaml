@@ -37,6 +37,8 @@ services:
       interval: 10s
       timeout: 7s
       retries: 6
+    volumes:
+      - ./monitoring:/run/zubrika-monitoring:ro
     security_opt: ["no-new-privileges:true"]
     logging:
       options: {max-size: "10m", max-file: "3"}

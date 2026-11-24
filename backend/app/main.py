@@ -19,6 +19,8 @@ from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)
 from app.modules.management.import_web import router as admin_router
 app.include_router(admin_router)
+from app.modules.management.monitoring import router as monitoring_router
+app.include_router(monitoring_router)
 from app.modules.learning.api import router as learning_router
 app.include_router(learning_router)
 
