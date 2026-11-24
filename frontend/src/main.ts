@@ -12,7 +12,7 @@ async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
     signal: AbortSignal.timeout(15000),
   });
   if (!response.ok) {
-    const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:"Аккаунт уже существует.",422:"Проверьте введённые данные."};
+    const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:"Аккаунт уже существует.",422:"Проверьте введённые данные. В DEV используйте email @example.com.",429:"Слишком много попыток. Повторите позже."};
     throw new Error(message[response.status] ?? "Не удалось выполнить запрос.");
   }
   return response.json() as Promise<T>;
@@ -64,7 +64,7 @@ createApp({
     const button = (label:string, action:()=>void) => h("button",{type:"button",disabled:busy.value,onClick:action},label);
     return () => h("main",[
       h("header",[h("p",{class:"eyebrow"},"ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА · DEV"),h("h1","Zubrika"),h("p","Учись в своём темпе.")]),
-      !ready.value ? h("p","Загрузка…") : !enabled.value ? h("div",{class:"notice"},[h("h2","Готовим личный кабинет"),h("p","Регистрация пока доступна только в изолированном локальном тестовом окружении.")]) :
+      !ready.value ? h("p","Загрузка…") : !enabled.value ? h("div",{class:"notice"},[h("h2","Готовим личный кабинет"),h("p","Регистрация пока не активирована для этого окружения.")]) :
       profile.value ? h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value}));message.value="Настройки сохранены.";});}},[
         h("h2","Личный кабинет"),h("p",profile.value.email),field("Псевдоним",name,{required:true,maxlength:60}),gradeField(),
         h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
@@ -79,7 +79,7 @@ createApp({
         ],
         h("button",{type:"submit",disabled:busy.value},mode.value==="register"?"Зарегистрироваться":mode.value==="verify"?"Подтвердить":"Войти"),
         button(mode.value==="login"?"Создать аккаунт":"Вернуться ко входу",()=>switchMode(mode.value==="login"?"register":"login")),
-        h("p",{class:"hint"},"Локальный тестовый режим. Используйте только вымышленные данные.")
+        h("p",{class:"hint"},"Закрытый тестовый режим. Используйте вымышленные email вида student@example.com и отдельный тестовый пароль.")
       ]),
       error.value?h("p",{role:"alert",class:"error"},error.value):null,
       message.value?h("p",{role:"status",class:"ok"},message.value):null,

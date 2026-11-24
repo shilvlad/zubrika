@@ -36,7 +36,7 @@
           HTTP_BIND={{ '127.0.0.1' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '0.0.0.0' }}
           HTTP_PORT={{ '18081' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '80' }}
           AUTH_DEV_ORIGIN={{ ('https://' + lookup('ansible.builtin.env', 'DEV_DOMAIN')) if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '' }}
-          AUTH_DEV_TEST=false
+          AUTH_DEV_TEST={{ 'true' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else 'false' }}
     - name: Install daily database backup schedule
       become: true
       ansible.builtin.copy:

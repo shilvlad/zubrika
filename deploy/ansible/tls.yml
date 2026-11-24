@@ -11,6 +11,13 @@
         that:
           - dev_domain is match('^[a-z0-9][a-z0-9.-]+[a-z0-9]$')
           - "'..' not in dev_domain"
+    - name: Require prepared access-control file
+      ansible.builtin.stat:
+        path: /etc/zubrika-dev.htpasswd
+      register: edge_auth_file
+    - name: Reject unprotected HTTPS configuration
+      ansible.builtin.assert:
+        that: edge_auth_file.stat.exists
     - name: Install TLS packages without starting nginx on occupied port
       ansible.builtin.apt:
         name: [nginx, certbot]

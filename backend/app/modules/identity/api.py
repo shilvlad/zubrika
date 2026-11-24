@@ -1,4 +1,4 @@
-"""Local-only first auth slice. Public activation requires a separate security gate."""
+"""Test authentication; remote DEV requires the private HTTPS edge."""
 import os
 from functools import lru_cache
 from typing import Annotated, Literal
@@ -51,12 +51,12 @@ def database():
 
 
 def local_enabled(request: Request):
-    # Explicitly opt in to a local test environment only. Origin is checked for every mutation.
+    # Local or explicitly enabled private HTTPS DEV. Verify origin on every mutation.
     origin = os.getenv("AUTH_LOCAL_ORIGIN", "")
     environment = os.getenv("APP_ENV")
     if environment == "dev" and os.getenv("AUTH_DEV_TEST") == "true":
         origin = os.getenv("AUTH_DEV_ORIGIN", "")
-        if not origin.startswith("https://") or request.headers.get("x-forwarded-proto") != "https":
+        if not origin.startswith("https://") or request.headers.get("x-forwarded-proto") != "https" or request.headers.get("x-zubrika-dev-gate") != "verified":
             raise HTTPException(403, "HTTPS required")
     elif environment != "local" or origin not in {"http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:18080"}:
         raise HTTPException(403, "Authentication is disabled")

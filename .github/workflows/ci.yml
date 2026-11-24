@@ -53,7 +53,6 @@ jobs:
       packages: read
     env:
       DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
-      DEV_AUTH_TEST: "${{ vars.DEV_AUTH_TEST || 'false' }}"
       DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
       DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
       BACKEND_IMAGE: "${{ needs.publish.outputs.backend }}"
@@ -90,6 +89,16 @@ jobs:
           DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
           DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
         run: python3 deploy/scripts/prepare_ssh.py
+      - name: Require private access password for HTTPS DEV
+        if: vars.DEV_DOMAIN != ''
+        env:
+          DEV_EDGE_PASSWORD: "${{ secrets.DEV_EDGE_PASSWORD }}"
+        run: |
+          python3 - <<'PY'
+          import os, re
+          if not re.fullmatch(r"[A-Za-z0-9_-]{24,128}", os.environ.get("DEV_EDGE_PASSWORD", "")):
+              raise SystemExit("Configure DEV_EDGE_PASSWORD: 24–128 random URL-safe characters.")
+          PY
       - name: Bootstrap server if requested
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'bootstrap'
         env:
@@ -117,6 +126,11 @@ jobs:
           addresses = {x[4][0] for x in socket.getaddrinfo(domain, None)}
           assert addresses == {os.environ["DEV_HOST"]}, addresses
           PY
+      - name: Prepare private access before deployment
+        if: vars.DEV_DOMAIN != ''
+        env:
+          DEV_EDGE_PASSWORD: "${{ secrets.DEV_EDGE_PASSWORD }}"
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/edge-auth.yml
       - name: Deploy DEV
         env:
           GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
@@ -124,7 +138,7 @@ jobs:
       - name: Configure HTTPS
         if: vars.DEV_DOMAIN != ''
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/tls.yml
-      - name: Verify public HTTP endpoint
+      - name: Verify public health endpoint
         run: |
           set -euo pipefail
           base="http://$DEV_HOST"
@@ -132,8 +146,13 @@ jobs:
           curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "$base/health" |
             python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[2] and x["version"]==sys.argv[1], x' "$RELEASE_SHA" "$SCHEMA_REVISION"
           curl --fail --silent --show-error --max-time 15 "$base/api/v1/health" | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
-          curl --fail --silent --show-error --max-time 15 "$base/" | grep -F 'id="app"'
+          if [[ -z "$DEV_DOMAIN" ]]; then curl --fail --silent --show-error --max-time 15 "$base/" | grep -F 'id="app"'; fi
           printf '## DEV deployment\n\n- URL: %s/\n- API: %s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Schema: %s\n- Health: OK (database included)\n' "$base" "$base" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" "$SCHEMA_REVISION" >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify private HTTPS access
+        if: vars.DEV_DOMAIN != ''
+        env:
+          DEV_EDGE_PASSWORD: "${{ secrets.DEV_EDGE_PASSWORD }}"
+        run: python3 deploy/scripts/check_dev_edge.py
       - name: Cleanup SSH material
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

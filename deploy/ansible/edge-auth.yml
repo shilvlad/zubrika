@@ -1,0 +1,55 @@
+---
+- name: Prepare private DEV access before deploying auth-enabled backend
+  hosts: dev
+  become: true
+  gather_facts: false
+  vars:
+    dev_domain: "{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
+    edge_password: "{{ lookup('ansible.builtin.env', 'DEV_EDGE_PASSWORD') }}"
+  tasks:
+    - name: Require a strong DEV edge password
+      ansible.builtin.assert:
+        that:
+          - edge_password is match('^[A-Za-z0-9_-]{24,128}$')
+        fail_msg: "Set DEV_EDGE_PASSWORD to 24–128 random URL-safe characters."
+      no_log: true
+    - name: Create salted password hash
+      ansible.builtin.command:
+        argv: [openssl, passwd, -6, -stdin]
+        stdin: "{{ edge_password }}"
+      register: edge_hash
+      no_log: true
+      changed_when: false
+    - name: Install root-owned password file
+      ansible.builtin.copy:
+        dest: /etc/zubrika-dev.htpasswd
+        owner: root
+        group: www-data
+        mode: "0640"
+        content: "dev:{{ edge_hash.stdout }}\n"
+      no_log: true
+    - name: Inspect existing Zubrika edge
+      ansible.builtin.stat:
+        path: /etc/nginx/conf.d/zubrika.conf
+      register: edge_config
+    - name: Protect existing edge before new backend is exposed
+      when: edge_config.stat.exists
+      block:
+        - name: Check existing certificate
+          ansible.builtin.stat:
+            path: "/etc/letsencrypt/live/{{ dev_domain }}/fullchain.pem"
+          register: edge_certificate
+        - name: Install access-controlled edge
+          ansible.builtin.template:
+            src: templates/dev-edge.conf.j2
+            dest: /etc/nginx/conf.d/zubrika.conf
+            mode: "0644"
+          vars:
+            tls_ready: "{{ edge_certificate.stat.exists }}"
+        - name: Validate protected edge
+          ansible.builtin.command: nginx -t
+          changed_when: false
+        - name: Activate protected edge
+          ansible.builtin.systemd:
+            name: nginx
+            state: reloaded
