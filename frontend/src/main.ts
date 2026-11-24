@@ -7,6 +7,7 @@ interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
+interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -70,10 +71,39 @@ createApp({
         const job=await r.json() as ImportJob;
         if(g!==generation)return;
         result.value=job;preview.value=mode==="dry-run"&&job.status==="success"?job:null;
-        if(mode==="upsert"&&job.status==="success")void loadCatalog();
+        if(mode==="upsert"&&job.status==="success"){void loadCatalog();void loadDbSize();}
         await loadHistory();
       }catch(e){if(g===generation){importError.value=e instanceof Error?e.message:"Ошибка импорта.";preview.value=null;}}
       finally{if(g===generation)importing.value=false;}
+    }
+    const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<"all"|"due">("due"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
+    let studyGeneration=0, reviewRequest="";
+    function clearStudy(){studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";}
+    watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
+    watch([studyTopic,studyMode],clearStudy);
+    watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(profile.value)void loadDbSize();});
+    async function loadDbSize(){try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
+    async function startStudy(){
+      clearStudy();const g=studyGeneration;studyBusy.value=true;
+      try{
+        const rows=await api<StudyCard[]>("/learning/cards?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&mode="+studyMode.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
+        if(g!==studyGeneration)return;
+        studyCards.value=rows;studyStarted.value=true;
+      }catch(e){if(g===studyGeneration)studyError.value=e instanceof Error?e.message:"Ошибка загрузки";}
+      finally{if(g===studyGeneration)studyBusy.value=false;}
+    }
+    async function rateCard(rating:number){
+      const card=studyCards.value[studyIndex.value],g=studyGeneration;
+      if(!card||!flipped.value||studyBusy.value)return;
+      studyBusy.value=true;studyError.value="";
+      if(!reviewRequest)reviewRequest=crypto.randomUUID();
+      try{
+        const r=await api<{next_review_at:string}>("/learning/review","POST",{request_id:reviewRequest,knowledge_item_id:card.knowledge_item_id,card_id:card.card_id,direction:card.direction,semantic_revision:card.semantic_revision,version:card.version,rating,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null});
+        if(g!==studyGeneration)return;
+        studyNotice.value="Следующее повторение: "+new Date(r.next_review_at).toLocaleString("ru-RU");
+        studyIndex.value++;flipped.value=false;reviewRequest="";
+      }catch(e){if(g===studyGeneration)studyError.value="Не удалось сохранить ответ. Повторите ту же оценку или начните заново.";}
+      finally{if(g===studyGeneration)studyBusy.value=false;}
     }
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
@@ -141,6 +171,21 @@ createApp({
         catalogLoading.value?h("p","Загрузка тем…"):catalogError.value?h("p",{role:"alert"},catalogError.value):catalog.value?.topics.length?h("ul",{class:"topic-list"},topicRows(catalog.value.topics)):h("p",{class:"hint"},"Учебные темы ещё не опубликованы. Каталог будет наполнен после проверки программы и импорта."),
         catalog.value?.curriculum?h("p",{class:"hint"},catalog.value.curriculum.name+" · "+catalog.value.curriculum.version):null
       ]):null,
+      profile.value?h("section",{class:"study"},[
+        h("h2","Заучивание"),
+        h("label",["Тема",h("select",{value:studyTopic.value,disabled:studyBusy.value,onChange:(e:Event)=>studyTopic.value=(e.target as HTMLSelectElement).value},[h("option",{value:""},"Все темы"),...(catalog.value?.topics??[]).map(t=>h("option",{value:t.code},t.name))])]),
+        h("label",["Режим",h("select",{value:studyMode.value,disabled:studyBusy.value,onChange:(e:Event)=>studyMode.value=(e.target as HTMLSelectElement).value as "all"|"due"},[h("option",{value:"due"},"Повторить и изучить новое"),h("option",{value:"all"},"Все материалы")])]),
+        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>void startStudy()},studyStarted.value?"Начать заново":"Начать заучивание"),
+        studyError.value?h("p",{role:"alert",class:"error"},studyError.value):null,
+        studyStarted.value&&studyIndex.value<studyCards.value.length?h("article",{class:"study-card"},[
+          h("p",{class:"hint"},(studyIndex.value+1)+" из "+studyCards.value.length),
+          h("p",{class:"hint"},flipped.value?"Ответ":"Вопрос"),
+          h("h3",flipped.value?studyCards.value[studyIndex.value].back:studyCards.value[studyIndex.value].front),
+          flipped.value?h("p",studyCards.value[studyIndex.value].explanation):null,
+          !flipped.value?h("button",{type:"button",onClick:()=>flipped.value=true},"Показать ответ"):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value,onClick:()=>void rateCard(i+1)},label)))
+        ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
+        studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
+      ]):null,
       profile.value?.is_admin?h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
@@ -157,9 +202,10 @@ createApp({
       h("details",[h("summary","Технический статус"),h("section",[
         h("div",["Backend",h("strong",health.value?.status??"—")]),
         h("div",["PostgreSQL",h("strong",health.value?.database??"—")]),
+        profile.value?h("div",["Размер БД",h("strong",dbSize.value===null?"—":(dbSize.value/1048576).toLocaleString("ru-RU",{maximumFractionDigits:2})+" МиБ")]):null,
         h("div",["Схема БД",h("code",health.value?.schema_revision??"—")]),
         h("div",["Версия",h("code",health.value?.version?.slice(0,12)??"—")])
-      ]),button("Обновить статус",()=>{void refresh();})])
+      ]),button("Обновить статус",()=>{void refresh();if(profile.value)void loadDbSize();})])
     ]);
   },
 }).mount("#app");

@@ -42,7 +42,7 @@ def catalog_topics(db: Session, subject_code: str, grade: int):
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
 
 
-def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int, offset: int):
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False):
     from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources
     catalog = catalog_topics(db, subject_code, grade)
     if catalog is None:
@@ -77,4 +77,6 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                    .where(item_grades.c.knowledge_item_id == items.c.id, item_grades.c.grade_id == grade,
                           Curriculum.status == "active").exists())
         .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
+    if internal:
+        query=query.add_columns(items.c.id,items.c.semantic_revision)
     return [dict(r) for r in db.execute(query).mappings()]

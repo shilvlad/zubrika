@@ -19,6 +19,18 @@ from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)
 from app.modules.management.import_web import router as admin_router
 app.include_router(admin_router)
+from app.modules.learning.api import router as learning_router
+app.include_router(learning_router)
+
+from fastapi import Depends, Request, Response
+from app.modules.identity.api import database, local_enabled, require_account
+
+@app.get('/api/v1/technical/database', dependencies=[Depends(local_enabled)])
+def database_size(request: Request, response: Response, db=Depends(database)):
+    require_account(request, db)
+    response.headers['Cache-Control']='no-store'
+    return {'database_size_bytes': db.execute(text('SELECT pg_database_size(current_database())')).scalar_one()}
+
 
 
 @lru_cache(maxsize=1)

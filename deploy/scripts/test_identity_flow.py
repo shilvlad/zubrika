@@ -46,7 +46,23 @@ assert call("/catalog/items?subject=history&grade=7&topic=ci-root")[0]["attribut
 assert call("/catalog/items?subject=history&grade=8") == []
 call("/catalog/topics?subject=history&grade=12", status=422)
 call("/catalog/topics?subject=unknown&grade=7", status=404)
+assert call("/technical/database")["database_size_bytes"]>0
+from uuid import uuid4
+cards=call("/learning/cards?subject=history&grade=7&mode=due")
+assert len(cards)==1 and cards[0]["back"]=="1517 год",cards
+card=cards[0]
+review={k:card[k] for k in ("knowledge_item_id","card_id","direction","semantic_revision","version")}
+review.update(request_id=str(uuid4()),rating=3,subject="history",grade=7)
+r=call("/learning/review","POST",review)
+assert r["version"]==1
+assert call("/learning/review","POST",review)==r
+review["request_id"]=str(uuid4())
+call("/learning/review","POST",review,409)
+assert call("/learning/cards?subject=history&grade=7&mode=due")==[]
+assert call("/learning/cards?subject=history&grade=7&mode=all")[0]["version"]==1
 call("/auth/logout", "POST", {})
+call("/learning/cards?subject=history&grade=7",status=401)
+call("/technical/database",status=401)
 call("/catalog/subjects", status=401)
 call("/profile", status=401)
 print("Identity flow verified: register, verify once, login, update profile, logout, origin rejection")
