@@ -43,8 +43,10 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/ansible"
           "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
           export ANSIBLE_CONFIG="$PWD/deploy/ansible/ansible.cfg"
-          "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/bootstrap.yml deploy/ansible/deploy.yml
-          bash -n deploy/scripts/deploy.sh deploy/scripts/backup.sh
+          "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/bootstrap.yml
+          "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/deploy.yml
+          bash -n deploy/scripts/deploy.sh
+          bash -n deploy/scripts/backup.sh
           python3 -m py_compile deploy/scripts/prepare_ssh.py
       - name: Cleanup integration containers
         if: always()
@@ -92,7 +94,7 @@ jobs:
           set -euo pipefail
           for part in backend frontend; do
             docker save "ghcr.io/shilvlad/zubrika-$part:$GITHUB_SHA" -o "$RUNNER_TEMP/$part.tar"
-            docker run --rm -v "$RUNNER_TEMP/$part.tar:/image.tar:ro" aquasec/trivy:0.76.1 image --input /image.tar --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 0
+            docker run --rm -v "$RUNNER_TEMP/$part.tar:/image.tar:ro" aquasec/trivy:0.76.1 image --input /image.tar --scanners vuln --severity HIGH,CRITICAL --exit-code 0
             rm -f "$RUNNER_TEMP/$part.tar"
           done
         # Initial DEV scan reports findings; scanner failure blocks delivery.
@@ -131,7 +133,7 @@ jobs:
       BACKEND_IMAGE: "${{ needs.publish.outputs.backend }}"
       FRONTEND_IMAGE: "${{ needs.publish.outputs.frontend }}"
       RELEASE_SHA: "${{ github.sha }}"
-      GHCR_USER: "${{ github.actor }}"
+      GHCR_USER: "${{ vars.DEV_GHCR_USER || github.actor }}"
       GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
       MODE: "${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'deploy' }}"
     steps:

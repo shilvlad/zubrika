@@ -13,7 +13,7 @@ Secrets:
 - DEV_SERVER_ROOT_PASSWORD: первоначальный пароль root.
 - DEV_SERVER_SSH_PRIVATE_KEY: отдельный непарольный SSH-ключ деплоя. На Mac: ssh-keygen -t ed25519 -f ~/.ssh/zubrika-dev -C zubrika-dev -N ''. Вставить **всё** содержимое приватного файла, не .pub, только в Secrets.
 - DEV_SERVER_SSH_HOST_KEY: доверенный публичный ключ SSH сервера, например содержимое /etc/ssh/ssh_host_ed25519_key.pub, полученное через консоль VPS-провайдера. Формат ssh-ed25519 BASE64 [comment], не fingerprint. Не использовать непроверенный ssh-keyscan.
-- DEV_GHCR_READ_TOKEN: опционально, если GITHUB_TOKEN не имеет доступа к приватным packages; минимальные права read:packages, с соответствующим владельцем. При использовании отдельного токена он должен принадлежать тому же GitHub-пользователю, который запускает workflow (или адаптировать имя пользователя).
+- DEV_GHCR_READ_TOKEN: опционально, если GITHUB_TOKEN не имеет доступа к приватным packages; минимальные права read:packages, с соответствующим владельцем. При отдельном токене укажите его владельца в Variable DEV_GHCR_USER.
 
 Никаких паролей в чат/репозиторий. GHCR packages должны оставаться private; проверить настройки после первого push.
 

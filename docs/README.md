@@ -12,3 +12,5 @@
 - [Разработка и тестирование](development/workflow.md)
 - [CI/CD и развёртывание](operations/deployment.md)
 - [Архитектурные решения](adr/README.md)
+
+- [Первый запуск DEV](operations/first-dev-deploy.md)

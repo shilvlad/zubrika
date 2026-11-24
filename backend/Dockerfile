@@ -13,4 +13,5 @@ FROM base AS test
 COPY tests/ tests/
 RUN python -m unittest discover -s tests -v
 FROM base AS runtime
+LABEL org.opencontainers.image.source="https://github.com/shilvlad/zubrika"
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--no-server-header"]

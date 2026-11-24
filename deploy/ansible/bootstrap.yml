@@ -16,12 +16,15 @@
           - ansible_facts.architecture == 'x86_64'
         fail_msg: "Use a dedicated Ubuntu 24.04 LTS amd64 VPS."
   tasks:
-    - name: Update apt and install system packages
+    - name: Apply system package updates
       ansible.builtin.apt:
         update_cache: true
         cache_valid_time: 3600
         upgrade: safe
-        name: [ca-certificates, curl, openssl, ufw, cron, sudo]
+        lock_timeout: 180
+    - name: Install system packages
+      ansible.builtin.apt:
+        name: [ca-certificates, curl, openssl, ufw, cron, sudo, python3-apt]
         state: present
         lock_timeout: 180
     - name: Create apt keyring directory
@@ -110,10 +113,15 @@
       loop: ["{{ ssh_port }}", "80"]
       register: ufw_rule
       changed_when: "'Skipping' not in ufw_rule.stdout"
+    - name: Check firewall state
+      ansible.builtin.command: ufw status
+      register: ufw_status
+      changed_when: false
+      environment:
+        LC_ALL: C
     - name: Enable firewall without blocking SSH
       ansible.builtin.command: ufw --force enable
-      register: ufw_enable
-      changed_when: "'Firewall is active' in ufw_enable.stdout"
+      when: "'Status: inactive' in ufw_status.stdout"
     - name: Check whether OS reboot is needed
       ansible.builtin.stat:
         path: /var/run/reboot-required
