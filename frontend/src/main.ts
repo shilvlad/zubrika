@@ -3,6 +3,9 @@ import "./style.css";
 
 interface Profile { email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
 interface Health { status: string; database: string; version: string; schema_revision: string }
+interface Subject {code:string;name:string;description:string|null}
+interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
+interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -24,6 +27,32 @@ createApp({
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
     const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
+    const subjects = ref<Subject[]>([]), selectedSubject = ref("history"), catalogGrade = ref(7);
+    const catalog = ref<Catalog|null>(null), catalogError = ref(""), catalogLoading = ref(false);
+    let catalogRequest = 0;
+    async function loadCatalog() {
+      const request = ++catalogRequest;
+      catalogLoading.value = true; catalogError.value = ""; catalog.value = null;
+      try {
+        const list = await api<Subject[]>("/catalog/subjects");
+        if (request !== catalogRequest) return;
+        subjects.value = list;
+        if (!list.some(s=>s.code===selectedSubject.value)) selectedSubject.value = list[0]?.code ?? "";
+        const result = selectedSubject.value ? await api<Catalog>("/catalog/topics?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value) : null;
+        if (request === catalogRequest) catalog.value = result;
+      } catch { if (request === catalogRequest) catalogError.value = "Не удалось загрузить каталог."; }
+      finally { if (request === catalogRequest) catalogLoading.value = false; }
+    }
+    watch(()=>profile.value?.email, (value)=>{ if(value){catalogGrade.value=profile.value?.current_grade??7;void loadCatalog();}else{++catalogRequest;subjects.value=[];catalog.value=null;} });
+    watch([selectedSubject,catalogGrade],()=>{if(profile.value)void loadCatalog();});
+    function topicRows(items: Topic[]) {
+      const children = new Map<string|null,Topic[]>();
+      for(const item of items){const siblings=children.get(item.parent_id)??[];siblings.push(item);children.set(item.parent_id,siblings);}
+      const stack=(children.get(null)??[]).slice().reverse().map(t=>({t,depth:0}));
+      const rows: {t:Topic;depth:number}[]=[];
+      while(stack.length){const row=stack.pop()!;rows.push(row);for(const child of (children.get(row.t.id)??[]).slice().reverse())stack.push({t:child,depth:row.depth+1});}
+      return rows.map(({t,depth})=>h("li",{key:t.id,style:{paddingInlineStart:(Math.min(depth,8)*14)+"px"}},[h("strong",t.name),t.description?h("p",{class:"hint"},t.description):null]));
+    }
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
       profile.value = value;
@@ -83,6 +112,13 @@ createApp({
       ]),
       error.value?h("p",{role:"alert",class:"error"},error.value):null,
       message.value?h("p",{role:"status",class:"ok"},message.value):null,
+      profile.value ? h("section",{class:"catalog"},[
+        h("h2","Учебные материалы"),
+        h("label",["Предмет",h("select",{value:selectedSubject.value,onChange:(e:Event)=>selectedSubject.value=(e.target as HTMLSelectElement).value},subjects.value.map(s=>h("option",{value:s.code},s.name)))]),
+        h("label",["Класс для обучения",h("select",{value:catalogGrade.value,onChange:(e:Event)=>catalogGrade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]),
+        catalogLoading.value?h("p","Загрузка тем…"):catalogError.value?h("p",{role:"alert"},catalogError.value):catalog.value?.topics.length?h("ul",{class:"topic-list"},topicRows(catalog.value.topics)):h("p",{class:"hint"},"Учебные темы ещё не опубликованы. Каталог будет наполнен после проверки программы и импорта."),
+        catalog.value?.curriculum?h("p",{class:"hint"},catalog.value.curriculum.name+" · "+catalog.value.curriculum.version):null
+      ]):null,
       h("details",[h("summary","Технический статус"),h("section",[
         h("div",["Backend",h("strong",health.value?.status??"—")]),
         h("div",["PostgreSQL",h("strong",health.value?.database??"—")]),

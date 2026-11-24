@@ -37,6 +37,13 @@ call("/auth/login", "POST", credentials)
 assert call("/profile")["current_grade"] == 7
 assert call("/profile", "PUT", {"display_name": "Новый псевдоним", "current_grade": 8, "theme": "dark"})["current_grade"] == 8
 assert call("/profile")["theme"] == "dark"
+assert [g["id"] for g in call("/catalog/grades")] == list(range(5, 12))
+assert [s["code"] for s in call("/catalog/subjects")] == ["history"]
+assert call("/catalog/topics?subject=history&grade=5") == {"curriculum": None, "topics": []}
+assert call("/catalog/topics?subject=history&grade=11")["topics"] == []
+call("/catalog/topics?subject=history&grade=12", status=422)
+call("/catalog/topics?subject=unknown&grade=7", status=404)
 call("/auth/logout", "POST", {})
+call("/catalog/subjects", status=401)
 call("/profile", status=401)
 print("Identity flow verified: register, verify once, login, update profile, logout, origin rejection")
