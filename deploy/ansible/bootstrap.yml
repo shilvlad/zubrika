@@ -2,12 +2,25 @@
 - name: Bootstrap dedicated Zubrika DEV server
   hosts: dev
   become: true
-  gather_facts: true
+  gather_facts: false
   vars:
     app_dir: /opt/zubrika
     deploy_user: zubrika-deploy
     ssh_port: "{{ ansible_port | default(22) }}"
   pre_tasks:
+    - name: Ensure Python on minimal Ubuntu image
+      ansible.builtin.raw: |
+        set -eu
+        . /etc/os-release
+        test "$ID" = ubuntu && test "$VERSION_ID" = 24.04
+        if ! test -x /usr/bin/python3; then
+          apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y python3
+          echo ZUBRIKA_PYTHON_INSTALLED
+        fi
+      register: python_bootstrap
+      changed_when: "'ZUBRIKA_PYTHON_INSTALLED' in python_bootstrap.stdout"
+    - name: Gather facts
+      ansible.builtin.setup:
     - name: Require Ubuntu 24.04 x86_64
       ansible.builtin.assert:
         that:

@@ -134,7 +134,6 @@ jobs:
       FRONTEND_IMAGE: "${{ needs.publish.outputs.frontend }}"
       RELEASE_SHA: "${{ github.sha }}"
       GHCR_USER: "${{ vars.DEV_GHCR_USER || github.actor }}"
-      GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
       MODE: "${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'deploy' }}"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -143,7 +142,7 @@ jobs:
       - name: Install Ansible controller
         run: |
           sudo apt-get update
-          sudo apt-get install -y sshpass
+          sudo apt-get install -y sshpass openssh-client
           python3 -m venv "$RUNNER_TEMP/ansible"
           "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
           echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
@@ -171,12 +170,15 @@ jobs:
       - name: Verify key-based connection
         run: ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping
       - name: Deploy DEV
+        env:
+          GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/deploy.yml
       - name: Verify public HTTP endpoint
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "http://$DEV_HOST/health" |
             python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==sys.argv[1], x' "$RELEASE_SHA"
+          curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/api/v1/health" | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
           curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/" | grep -F 'id="app"'
           printf '## DEV deployment\n\n- URL: http://%s/\n- API: http://%s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Health: OK (database included)\n' "$DEV_HOST" "$DEV_HOST" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" >> "$GITHUB_STEP_SUMMARY"
       - name: Cleanup SSH material
