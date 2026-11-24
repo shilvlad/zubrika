@@ -1,0 +1,70 @@
+---
+- name: Deploy tested Zubrika images to DEV
+  hosts: dev
+  gather_facts: false
+  vars:
+    app_dir: /opt/zubrika
+  tasks:
+    - name: Check persistent config
+      ansible.builtin.stat:
+        path: "{{ app_dir }}/config/.env"
+      register: app_config
+    - name: Require bootstrap
+      ansible.builtin.assert:
+        that: app_config.stat.exists
+        fail_msg: "Run the workflow with mode bootstrap first."
+    - name: Install Compose definition
+      ansible.builtin.copy:
+        src: ../../compose.yaml
+        dest: "{{ app_dir }}/compose.yaml"
+        mode: "0600"
+    - name: Install deployment scripts
+      ansible.builtin.copy:
+        src: "../scripts/{{ item }}"
+        dest: "{{ app_dir }}/scripts/{{ item }}"
+        mode: "0700"
+      loop: [deploy.sh, backup.sh]
+    - name: Create candidate release manifest
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/releases/candidate.env"
+        mode: "0600"
+        content: |
+          BACKEND_IMAGE={{ lookup('ansible.builtin.env', 'BACKEND_IMAGE') }}
+          FRONTEND_IMAGE={{ lookup('ansible.builtin.env', 'FRONTEND_IMAGE') }}
+          APP_VERSION={{ lookup('ansible.builtin.env', 'RELEASE_SHA') }}
+    - name: Install daily database backup schedule
+      become: true
+      ansible.builtin.copy:
+        dest: /etc/cron.d/zubrika-backup
+        owner: root
+        group: root
+        mode: "0644"
+        content: "17 3 * * * zubrika-deploy /opt/zubrika/scripts/backup.sh\n"
+    - name: Create temporary Docker credential directory
+      ansible.builtin.tempfile:
+        state: directory
+        prefix: zubrika-ghcr-
+      register: docker_auth
+    - name: Pull and deploy with temporary GHCR authorization
+      block:
+        - name: Authenticate to GHCR
+          ansible.builtin.command:
+            argv: [docker, login, ghcr.io, --username, "{{ lookup('ansible.builtin.env', 'GHCR_USER') }}", --password-stdin]
+            stdin: "{{ lookup('ansible.builtin.env', 'GHCR_TOKEN') }}"
+          environment:
+            DOCKER_CONFIG: "{{ docker_auth.path }}"
+          no_log: true
+        - name: Deploy candidate release
+          ansible.builtin.command:
+            argv: ["{{ app_dir }}/scripts/deploy.sh"]
+          environment:
+            DOCKER_CONFIG: "{{ docker_auth.path }}"
+          register: deploy_result
+        - name: Report deployment status
+          ansible.builtin.debug:
+            var: deploy_result.stdout_lines
+      always:
+        - name: Remove temporary registry credentials
+          ansible.builtin.file:
+            path: "{{ docker_auth.path }}"
+            state: absent

@@ -1,0 +1,124 @@
+---
+- name: Bootstrap dedicated Zubrika DEV server
+  hosts: dev
+  become: true
+  gather_facts: true
+  vars:
+    app_dir: /opt/zubrika
+    deploy_user: zubrika-deploy
+    ssh_port: "{{ ansible_port | default(22) }}"
+  pre_tasks:
+    - name: Require Ubuntu 24.04 x86_64
+      ansible.builtin.assert:
+        that:
+          - ansible_facts.distribution == 'Ubuntu'
+          - ansible_facts.distribution_version == '24.04'
+          - ansible_facts.architecture == 'x86_64'
+        fail_msg: "Use a dedicated Ubuntu 24.04 LTS amd64 VPS."
+  tasks:
+    - name: Update apt and install system packages
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+        upgrade: safe
+        name: [ca-certificates, curl, openssl, ufw, cron, sudo]
+        state: present
+        lock_timeout: 180
+    - name: Create apt keyring directory
+      ansible.builtin.file:
+        path: /etc/apt/keyrings
+        state: directory
+        mode: "0755"
+    - name: Install Docker repository key
+      ansible.builtin.get_url:
+        url: https://download.docker.com/linux/ubuntu/gpg
+        dest: /etc/apt/keyrings/docker.asc
+        mode: "0644"
+    - name: Configure Docker repository
+      ansible.builtin.apt_repository:
+        repo: "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu noble stable"
+        filename: zubrika-docker
+        state: present
+        update_cache: true
+    - name: Install Docker Engine and Compose
+      ansible.builtin.apt:
+        name: [docker-ce, docker-ce-cli, containerd.io, docker-buildx-plugin, docker-compose-plugin]
+        state: present
+        lock_timeout: 180
+    - name: Enable Docker and cron
+      ansible.builtin.systemd_service:
+        name: "{{ item }}"
+        enabled: true
+        state: started
+      loop: [docker, cron]
+    - name: Create deployment user
+      ansible.builtin.user:
+        name: "{{ deploy_user }}"
+        groups: docker
+        append: true
+        shell: /bin/bash
+        create_home: true
+        password_lock: true
+    - name: Create SSH directory
+      ansible.builtin.file:
+        path: "/home/{{ deploy_user }}/.ssh"
+        state: directory
+        owner: "{{ deploy_user }}"
+        group: "{{ deploy_user }}"
+        mode: "0700"
+    - name: Install deployment key
+      ansible.builtin.lineinfile:
+        path: "/home/{{ deploy_user }}/.ssh/authorized_keys"
+        line: "{{ lookup('ansible.builtin.env', 'DEPLOY_PUBLIC_KEY') }}"
+        create: true
+        owner: "{{ deploy_user }}"
+        group: "{{ deploy_user }}"
+        mode: "0600"
+      no_log: true
+    - name: Permit repeat bootstrap by key (Docker access is already root-equivalent)
+      ansible.builtin.copy:
+        dest: /etc/sudoers.d/zubrika-deploy
+        content: "zubrika-deploy ALL=(root) NOPASSWD: ALL\n"
+        owner: root
+        group: root
+        mode: "0440"
+        validate: /usr/sbin/visudo -cf %s
+    - name: Create persistent directories
+      ansible.builtin.file:
+        path: "{{ app_dir }}/{{ item }}"
+        state: directory
+        owner: "{{ deploy_user }}"
+        group: "{{ deploy_user }}"
+        mode: "0700"
+      loop: ["", config, releases, backups, backups/postgresql, scripts]
+    - name: Generate database password only if config does not exist
+      ansible.builtin.shell: |
+        set -eu
+        umask 077
+        printf 'POSTGRES_PASSWORD=%s\nAPP_ENV=dev\nHTTP_PORT=80\nHTTP_BIND=0.0.0.0\n' "$(openssl rand -hex 32)" > "{{ app_dir }}/config/.env"
+      args:
+        creates: "{{ app_dir }}/config/.env"
+      no_log: true
+    - name: Protect existing config
+      ansible.builtin.file:
+        path: "{{ app_dir }}/config/.env"
+        owner: "{{ deploy_user }}"
+        group: "{{ deploy_user }}"
+        mode: "0600"
+    - name: Allow SSH and HTTP in firewall
+      ansible.builtin.command: "ufw allow {{ item }}/tcp"
+      loop: ["{{ ssh_port }}", "80"]
+      register: ufw_rule
+      changed_when: "'Skipping' not in ufw_rule.stdout"
+    - name: Enable firewall without blocking SSH
+      ansible.builtin.command: ufw --force enable
+      register: ufw_enable
+      changed_when: "'Firewall is active' in ufw_enable.stdout"
+    - name: Check whether OS reboot is needed
+      ansible.builtin.stat:
+        path: /var/run/reboot-required
+      register: reboot_flag
+    - name: Report deferred reboot
+      ansible.builtin.debug:
+        msg: "OS requests a reboot; schedule it after deployment verification."
+      when: reboot_flag.stat.exists

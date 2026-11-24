@@ -1,0 +1,11 @@
+{
+  "name": "zubrika-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {"vue": "3.5.46"},
+  "devDependencies": {"typescript": "5.9.3", "vite": "8.3.6"}
+}

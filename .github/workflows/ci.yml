@@ -1,0 +1,182 @@
+name: CI / DEV bootstrap and deploy
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "bootstrap = clean VPS; deploy = existing VPS; build = only build/publish"
+        required: true
+        type: choice
+        options: [bootstrap, deploy, build]
+        default: bootstrap
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-${{ github.event_name == 'pull_request' && github.ref || 'dev-release' }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Backend unit tests
+        run: docker build --target test -t zubrika-backend:test backend
+      - name: Build and integration smoke test
+        env:
+          POSTGRES_PASSWORD: ci-only-password
+          HTTP_BIND: 127.0.0.1
+          HTTP_PORT: "18080"
+          APP_VERSION: "${{ github.sha }}"
+        run: |
+          set -euo pipefail
+          docker compose -f compose.yaml -f compose.local.yaml up -d --build --wait --wait-timeout 180
+          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok", x'
+          curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
+      - name: Validate deployment syntax
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/ansible"
+          "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
+          export ANSIBLE_CONFIG="$PWD/deploy/ansible/ansible.cfg"
+          "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/bootstrap.yml deploy/ansible/deploy.yml
+          bash -n deploy/scripts/deploy.sh deploy/scripts/backup.sh
+          python3 -m py_compile deploy/scripts/prepare_ssh.py
+      - name: Cleanup integration containers
+        if: always()
+        env:
+          POSTGRES_PASSWORD: ci-only-password
+          HTTP_BIND: 127.0.0.1
+          HTTP_PORT: "18080"
+        run: docker compose -f compose.yaml -f compose.local.yaml down -v --remove-orphans
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      backend: "${{ steps.push.outputs.backend }}"
+      frontend: "${{ steps.push.outputs.frontend }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build release images
+        run: |
+          set -euo pipefail
+          docker build --target runtime -t "ghcr.io/shilvlad/zubrika-backend:$GITHUB_SHA" backend
+          docker build -t "ghcr.io/shilvlad/zubrika-frontend:$GITHUB_SHA" frontend
+      - name: Test exact release images
+        env:
+          POSTGRES_PASSWORD: ci-only-password
+          HTTP_BIND: 127.0.0.1
+          HTTP_PORT: "18080"
+          APP_VERSION: "${{ github.sha }}"
+          BACKEND_IMAGE: "ghcr.io/shilvlad/zubrika-backend:${{ github.sha }}"
+          FRONTEND_IMAGE: "ghcr.io/shilvlad/zubrika-frontend:${{ github.sha }}"
+        run: |
+          set -euo pipefail
+          trap 'docker compose down -v --remove-orphans' EXIT
+          docker compose up -d --wait --wait-timeout 180
+          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==sys.argv[1], x' "$GITHUB_SHA"
+          curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
+      - name: Scan release images
+        run: |
+          set -euo pipefail
+          for part in backend frontend; do
+            docker save "ghcr.io/shilvlad/zubrika-$part:$GITHUB_SHA" -o "$RUNNER_TEMP/$part.tar"
+            docker run --rm -v "$RUNNER_TEMP/$part.tar:/image.tar:ro" aquasec/trivy:0.76.1 image --input /image.tar --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 0
+            rm -f "$RUNNER_TEMP/$part.tar"
+          done
+        # Initial DEV scan reports findings; scanner failure blocks delivery.
+        # Strict vulnerability threshold is a separate release gate before PROD.
+      - name: Push immutable release and get digests
+        id: push
+        env:
+          GHCR_TOKEN: "${{ github.token }}"
+        run: |
+          set -euo pipefail
+          export DOCKER_CONFIG
+          DOCKER_CONFIG=$(mktemp -d)
+          trap 'rm -rf "$DOCKER_CONFIG"' EXIT
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          for part in backend frontend; do
+            image="ghcr.io/shilvlad/zubrika-$part:$GITHUB_SHA"
+            docker push "$image"
+            digest=$(docker image inspect --format '{{index .RepoDigests 0}}' "$image")
+            [[ "$digest" =~ ^ghcr\.io/shilvlad/zubrika-$part@sha256:[a-f0-9]{64}$ ]]
+            echo "$part=$digest" >> "$GITHUB_OUTPUT"
+          done
+  deploy:
+    needs: publish
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.mode != 'build') ||
+       (github.event_name == 'push' && vars.DEV_AUTO_DEPLOY == 'true' && vars.DEV_SERVER_HOST != ''))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: read
+    env:
+      DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
+      BACKEND_IMAGE: "${{ needs.publish.outputs.backend }}"
+      FRONTEND_IMAGE: "${{ needs.publish.outputs.frontend }}"
+      RELEASE_SHA: "${{ github.sha }}"
+      GHCR_USER: "${{ github.actor }}"
+      GHCR_TOKEN: "${{ secrets.DEV_GHCR_READ_TOKEN || github.token }}"
+      MODE: "${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'deploy' }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Ansible controller
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y sshpass
+          python3 -m venv "$RUNNER_TEMP/ansible"
+          "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
+          echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
+          echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
+      - name: Prepare verified SSH configuration
+        env:
+          DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
+        run: python3 deploy/scripts/prepare_ssh.py
+      - name: Bootstrap server if requested
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'bootstrap'
+        env:
+          DEV_ROOT_PASSWORD: "${{ secrets.DEV_SERVER_ROOT_PASSWORD }}"
+        run: |
+          set -euo pipefail
+          if ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping; then
+            ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/bootstrap.yml
+          else
+            if [[ -z "$DEV_ROOT_PASSWORD" ]]; then
+              echo "::error::Initial bootstrap requires DEV_SERVER_ROOT_PASSWORD"
+              exit 1
+            fi
+            ansible-playbook -i "$SSH_WORKDIR/root.json" deploy/ansible/bootstrap.yml
+          fi
+      - name: Verify key-based connection
+        run: ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping
+      - name: Deploy DEV
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/deploy.yml
+      - name: Verify public HTTP endpoint
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "http://$DEV_HOST/health" |
+            python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==sys.argv[1], x' "$RELEASE_SHA"
+          curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/" | grep -F 'id="app"'
+          printf '## DEV deployment\n\n- URL: http://%s/\n- API: http://%s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Health: OK (database included)\n' "$DEV_HOST" "$DEV_HOST" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" >> "$GITHUB_STEP_SUMMARY"
+      - name: Cleanup SSH material
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
