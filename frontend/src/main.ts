@@ -1,46 +1,94 @@
-import { createApp, h, onMounted, ref } from "vue";
+import { createApp, h, onMounted, ref, watch } from "vue";
 import "./style.css";
 
-interface Health {
-  status: string;
-  database: string;
-  environment: string;
-  version: string;
-  schema_revision: string | null;
+interface Profile { email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
+interface Health { status: string; database: string; version: string; schema_revision: string }
+type Mode = "login" | "register" | "verify";
+async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
+  const response = await fetch("/api/v1" + path, {
+    method, credentials: "same-origin", cache: "no-store",
+    headers: body ? {"Content-Type": "application/json"} : {},
+    body: body ? JSON.stringify(body) : undefined,
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!response.ok) {
+    const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:"Аккаунт уже существует.",422:"Проверьте введённые данные."};
+    throw new Error(message[response.status] ?? "Не удалось выполнить запрос.");
+  }
+  return response.json() as Promise<T>;
 }
+
 createApp({
   setup() {
-    const status = ref<Health | null>(null);
-    const error = ref("");
-    const loading = ref(false);
+    const enabled = ref(false), ready = ref(false), busy = ref(false);
+    const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
+    const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
+    const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
+    watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
+    function setProfile(value: Profile) {
+      profile.value = value;
+      name.value = value.display_name; grade.value = value.current_grade; theme.value = value.theme;
+    }
     async function refresh() {
-      loading.value = true;
-      error.value = "";
       try {
-        const response = await fetch("/api/v1/health", { cache: "no-store", signal: AbortSignal.timeout(8000) });
-        status.value = await response.json() as Health;
-        if (!response.ok) error.value = "Backend сообщил об ошибке.";
-      } catch {
-        status.value = null;
-        error.value = "API недоступен.";
-      } finally {
-        loading.value = false;
-      }
+        health.value = await api<Health>("/health");
+        enabled.value = (await api<{enabled:boolean}>("/auth/config")).enabled;
+        if (enabled.value) {
+          try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }
+        }
+      } catch { error.value = "Не удалось подключиться к сервису."; }
+      finally { ready.value = true; }
     }
     onMounted(refresh);
-    return () => h("main", [
-      h("p", { class: "eyebrow" }, "ТЕХНИЧЕСКОЕ ОКРУЖЕНИЕ · DEV"),
-      h("h1", "Zubrika"),
-      h("p", "Базовая инфраструктура и миграции образовательной платформы."),
-      h("section", { "aria-live": "polite" }, [
-        h("div", ["Frontend", h("strong", { class: "ok" }, "OK")]),
-        h("div", ["Backend", h("strong", { class: status.value?.status === "ok" ? "ok" : "pending" }, status.value?.status ?? "—")]),
-        h("div", ["PostgreSQL", h("strong", { class: status.value?.database === "ok" ? "ok" : "pending" }, status.value?.database ?? "—")]),
-        h("div", ["Схема БД", h("code", status.value?.schema_revision ?? "—")]),
-        h("div", ["Версия", h("code", { title: status.value?.version }, status.value?.version?.slice(0, 12) ?? "—")]),
+    async function act(action: () => Promise<void>) {
+      busy.value = true; error.value = ""; message.value = "";
+      try { await action(); } catch (e) { error.value = e instanceof Error ? e.message : "Ошибка запроса."; }
+      finally { busy.value = false; }
+    }
+    function switchMode(value: Mode) { mode.value = value; error.value = ""; message.value = ""; }
+    const submit = () => act(async () => {
+      if (mode.value === "register") {
+        const result = await api<{test_verification_token:string}>("/auth/register", "POST", {email:email.value,password:password.value,display_name:name.value,current_grade:grade.value});
+        token.value = result.test_verification_token; password.value = ""; mode.value = "verify";
+        message.value = "Тестовый код получен. Подтвердите email.";
+      } else if (mode.value === "verify") {
+        await api("/auth/verify", "POST", {token:token.value});
+        token.value = ""; mode.value = "login"; message.value = "Email подтверждён. Войдите в аккаунт.";
+      } else {
+        await api("/auth/login", "POST", {email:email.value,password:password.value});
+        password.value = ""; setProfile(await api<Profile>("/profile"));
+      }
+    });
+    const field = (label: string, value: typeof email, attrs: Record<string,unknown> = {}) => h("label", [label,h("input",{...attrs,value:value.value,onInput:(e:Event)=>value.value=(e.target as HTMLInputElement).value})]);
+    const gradeField = () => h("label",["Ваш класс",h("select",{value:grade.value,onChange:(e:Event)=>grade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]);
+    const button = (label:string, action:()=>void) => h("button",{type:"button",disabled:busy.value,onClick:action},label);
+    return () => h("main",[
+      h("header",[h("p",{class:"eyebrow"},"ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА · DEV"),h("h1","Zubrika"),h("p","Учись в своём темпе.")]),
+      !ready.value ? h("p","Загрузка…") : !enabled.value ? h("div",{class:"notice"},[h("h2","Готовим личный кабинет"),h("p","Регистрация пока доступна только в изолированном локальном тестовом окружении.")]) :
+      profile.value ? h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value}));message.value="Настройки сохранены.";});}},[
+        h("h2","Личный кабинет"),h("p",profile.value.email),field("Псевдоним",name,{required:true,maxlength:60}),gradeField(),
+        h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
+        h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
+        h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})
+      ]) : h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
+        h("h2",mode.value==="register"?"Создать аккаунт":mode.value==="verify"?"Подтвердить email":"Войти"),
+        mode.value==="verify" ? field("Тестовый код",token,{required:true,autocomplete:"off"}) : [
+          field("Email",email,{type:"email",required:true,autocomplete:"email"}),
+          field("Пароль",password,{type:"password",required:true,minlength:12,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
+          mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
+        ],
+        h("button",{type:"submit",disabled:busy.value},mode.value==="register"?"Зарегистрироваться":mode.value==="verify"?"Подтвердить":"Войти"),
+        button(mode.value==="login"?"Создать аккаунт":"Вернуться ко входу",()=>switchMode(mode.value==="login"?"register":"login")),
+        h("p",{class:"hint"},"Локальный тестовый режим. Используйте только вымышленные данные.")
       ]),
-      h("p", { role: "status" }, loading.value ? "Проверка…" : error.value || "Техническая заглушка. Регистрация пока отключена."),
-      h("button", { disabled: loading.value, onClick: refresh }, "Обновить статус"),
+      error.value?h("p",{role:"alert",class:"error"},error.value):null,
+      message.value?h("p",{role:"status",class:"ok"},message.value):null,
+      h("details",[h("summary","Технический статус"),h("section",[
+        h("div",["Backend",h("strong",health.value?.status??"—")]),
+        h("div",["PostgreSQL",h("strong",health.value?.database??"—")]),
+        h("div",["Схема БД",h("code",health.value?.schema_revision??"—")]),
+        h("div",["Версия",h("code",health.value?.version?.slice(0,12)??"—")])
+      ]),button("Обновить статус",()=>{void refresh();})])
     ]);
   },
 }).mount("#app");
