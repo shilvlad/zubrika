@@ -25,6 +25,7 @@ services:
       DB_NAME: zubrika
       DB_USER: zubrika
       APP_ENV: "${APP_ENV:-dev}"
+      AUTH_LOCAL_ORIGIN: "${AUTH_LOCAL_ORIGIN:-}"
       APP_VERSION: "${APP_VERSION:-local}"
     depends_on:
       db:

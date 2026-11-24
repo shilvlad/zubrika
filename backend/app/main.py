@@ -11,7 +11,10 @@ from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
 logger = logging.getLogger(__name__)
+from app.modules.identity.api import router as identity_router
+
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
+app.include_router(identity_router)
 
 
 @lru_cache(maxsize=1)

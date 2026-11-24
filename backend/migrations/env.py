@@ -2,6 +2,9 @@ from alembic import context
 from sqlalchemy import create_engine, pool
 from app.db import Base, database_url
 
+from app.modules.identity import models as identity_models
+from app.modules.users import models as user_models
+
 target_metadata = Base.metadata
 
 

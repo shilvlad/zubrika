@@ -1,0 +1,134 @@
+"""Local-only first auth slice. Public activation requires a separate security gate."""
+import os
+from functools import lru_cache
+from typing import Annotated, Literal
+
+from fastapi import APIRouter, Depends, HTTPException, Request, Response
+from pydantic import BaseModel, EmailStr, Field, StringConstraints
+from sqlalchemy.exc import IntegrityError
+from app.db import make_engine, make_session_factory
+from app.modules.identity import service
+from app.modules.users.service import get_profile
+
+router = APIRouter(prefix="/api/v1")
+COOKIE = "zubrika_session"
+Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
+Grade = Annotated[int, Field(ge=5, le=11, strict=True)]
+Password = Annotated[str, StringConstraints(min_length=12, max_length=128)]
+Token = Annotated[str, StringConstraints(min_length=43, max_length=43)]
+
+
+class Registration(BaseModel):
+    email: EmailStr
+    password: Password
+    display_name: Name
+    current_grade: Grade
+
+
+class Login(BaseModel):
+    email: EmailStr
+    password: Password
+
+
+class Verification(BaseModel):
+    token: Token
+
+
+class ProfileUpdate(BaseModel):
+    display_name: Name
+    current_grade: Grade
+    theme: Literal["light", "dark", "system"]
+
+
+@lru_cache(maxsize=1)
+def session_factory():
+    return make_session_factory(make_engine())
+
+
+def database():
+    with session_factory()() as db:
+        yield db
+
+
+def local_enabled(request: Request):
+    # Explicitly opt in to a local test environment only. Origin is checked for every mutation.
+    origin = os.getenv("AUTH_LOCAL_ORIGIN", "")
+    if os.getenv("APP_ENV") != "local" or origin not in {"http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:18080"}:
+        raise HTTPException(403, "Authentication is disabled on public DEV")
+    if request.headers.get("host") != origin.split("://", 1)[1]:
+        raise HTTPException(403, "Invalid host")
+    if request.method != "GET" and request.headers.get("origin") != origin:
+        raise HTTPException(403, "Invalid origin")
+
+
+@router.get("/auth/config")
+def config(request: Request):
+    try:
+        local_enabled(request)
+    except HTTPException:
+        return {"enabled": False}
+    return {"enabled": True, "test_email": True}
+
+
+def require_account(request: Request, db):
+    account = service.current_account(db, request.cookies.get(COOKIE))
+    if not account:
+        raise HTTPException(401, "Authentication required")
+    return account
+
+
+@router.post("/auth/register", status_code=201, dependencies=[Depends(local_enabled)])
+def register(data: Registration, db=Depends(database)):
+    # Test-only delivery: return token directly to the local test client; never enabled on DEV.
+    try:
+        token = service.register(db, str(data.email).lower(), data.password, data.display_name, data.current_grade)
+        db.commit()
+    except IntegrityError:
+        db.rollback()
+        raise HTTPException(409, "Account already exists") from None
+    return {"test_verification_token": token}
+
+
+@router.post("/auth/verify", dependencies=[Depends(local_enabled)])
+def verify(data: Verification, db=Depends(database)):
+    if not service.verify_email(db, data.token):
+        raise HTTPException(400, "Invalid or expired token")
+    db.commit()
+    return {"verified": True}
+
+
+@router.post("/auth/login", dependencies=[Depends(local_enabled)])
+def login(data: Login, response: Response, db=Depends(database)):
+    token = service.login(db, str(data.email).lower(), data.password)
+    if not token:
+        raise HTTPException(401, "Invalid credentials or unverified email")
+    db.commit()
+    response.set_cookie(COOKIE, token, httponly=True, secure=False, samesite="strict", max_age=7 * 86400, path="/")
+    response.headers["Cache-Control"] = "no-store"
+    return {"authenticated": True}
+
+
+@router.post("/auth/logout", dependencies=[Depends(local_enabled)])
+def logout(request: Request, response: Response, db=Depends(database)):
+    service.logout(db, request.cookies.get(COOKIE))
+    db.commit()
+    response.delete_cookie(COOKIE, path="/", httponly=True, samesite="strict")
+    return {"authenticated": False}
+
+
+@router.get("/profile", dependencies=[Depends(local_enabled)])
+def profile(request: Request, response: Response, db=Depends(database)):
+    response.headers["Cache-Control"] = "no-store"
+    return service.profile_data(db, require_account(request, db))
+
+
+@router.put("/profile", dependencies=[Depends(local_enabled)])
+def update_profile(data: ProfileUpdate, request: Request, response: Response, db=Depends(database)):
+    account = require_account(request, db)
+    profile, settings = get_profile(db, account.id)
+    profile.display_name = data.display_name
+    profile.current_grade = data.current_grade
+    settings.theme = data.theme
+    db.commit()
+    response.headers["Cache-Control"] = "no-store"
+    return service.profile_data(db, account)

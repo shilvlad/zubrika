@@ -1,0 +1,73 @@
+from datetime import UTC, datetime, timedelta
+from uuid import uuid4
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session as DbSession
+from app.modules.identity.models import Account, PasswordCredential, Session, OneTimeToken
+from app.modules.identity.security import hash_password, verify_password, new_token, token_hash
+from app.modules.users.service import create_profile, get_profile
+
+
+def register(db: DbSession, email: str, password: str, name: str, grade: int) -> str:
+    account = Account(id=uuid4(), email=email, status="pending")
+    db.add(account)
+    db.flush()
+    db.add(PasswordCredential(account_id=account.id, password_hash=hash_password(password)))
+    create_profile(db, account.id, name, grade)
+    token = new_token()
+    db.add(OneTimeToken(token_hash=token_hash(token), account_id=account.id, purpose="verify_email",
+                        expires_at=datetime.now(UTC) + timedelta(hours=24)))
+    return token
+
+
+def verify_email(db: DbSession, token: str) -> bool:
+    entry = db.scalar(select(OneTimeToken).where(OneTimeToken.token_hash == token_hash(token)).with_for_update())
+    now = datetime.now(UTC)
+    if not entry or entry.purpose != "verify_email" or entry.used_at or entry.expires_at <= now:
+        return False
+    account = db.get(Account, entry.account_id, with_for_update=True)
+    if not account or account.status != "pending":
+        return False
+    entry.used_at = now
+    account.email_verified_at = now
+    account.status = "active"
+    return True
+
+
+def login(db: DbSession, email: str, password: str) -> str | None:
+    account = db.scalar(select(Account).where(Account.email == email))
+    credential = db.get(PasswordCredential, account.id) if account else None
+    if not credential or not verify_password(credential.password_hash, password):
+        return None
+    if account.status != "active" or not account.email_verified_at:
+        return None
+    token = new_token()
+    now = datetime.now(UTC)
+    db.add(Session(token_hash=token_hash(token), account_id=account.id, expires_at=now + timedelta(days=7)))
+    account.last_login_at = now
+    return token
+
+
+def current_account(db: DbSession, token: str | None):
+    if not token:
+        return None
+    session = db.get(Session, token_hash(token))
+    if not session or session.revoked_at or session.expires_at <= datetime.now(UTC):
+        return None
+    account = db.get(Account, session.account_id)
+    if not account or account.status != "active" or not account.email_verified_at:
+        return None
+    return account
+
+
+def logout(db: DbSession, token: str | None):
+    if token:
+        session = db.get(Session, token_hash(token))
+        if session:
+            session.revoked_at = datetime.now(UTC)
+
+
+def profile_data(db: DbSession, account: Account) -> dict:
+    profile, settings = get_profile(db, account.id)
+    return {"email": account.email, "display_name": profile.display_name, "current_grade": profile.current_grade,
+            "theme": settings.theme}
