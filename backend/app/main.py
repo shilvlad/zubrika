@@ -17,6 +17,8 @@ app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
 from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)
+from app.modules.management.import_web import router as admin_router
+app.include_router(admin_router)
 
 
 @lru_cache(maxsize=1)

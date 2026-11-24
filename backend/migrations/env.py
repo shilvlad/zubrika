@@ -9,6 +9,8 @@ from app.modules.content import models as content_models
 
 from app.modules.content import knowledge
 
+from app.modules.identity import roles
+from app.modules.management import import_web
 target_metadata = Base.metadata
 
 

@@ -1,11 +1,12 @@
 import { createApp, h, onMounted, ref, watch } from "vue";
 import "./style.css";
 
-interface Profile { email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
+interface Profile { is_admin:boolean; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
+interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -52,6 +53,27 @@ createApp({
       const rows: {t:Topic;depth:number}[]=[];
       while(stack.length){const row=stack.pop()!;rows.push(row);for(const child of (children.get(row.t.id)??[]).slice().reverse())stack.push({t:child,depth:row.depth+1});}
       return rows.map(({t,depth})=>h("li",{key:t.id,style:{paddingInlineStart:(Math.min(depth,8)*14)+"px"}},[h("strong",t.name),t.description?h("p",{class:"hint"},t.description):null]));
+    }
+    const importFile=ref<File|null>(null), publish=ref(false), preview=ref<ImportJob|null>(null), result=ref<ImportJob|null>(null);
+    const history=ref<ImportJob[]>([]), importing=ref(false), importError=ref("");
+    let generation=0;
+    function resetImport(){generation++;preview.value=null;result.value=null;importError.value="";importing.value=false;}
+    async function loadHistory(){const g=generation;try{const rows=await api<ImportJob[]>("/admin/imports");if(g===generation&&profile.value?.is_admin)history.value=rows;}catch{if(g===generation)importError.value="Не удалось загрузить журнал.";}}
+    watch(()=>profile.value?.is_admin,value=>{resetImport();importFile.value=null;history.value=[];publish.value=false;if(value)void loadHistory();});
+    async function runImport(mode:"dry-run"|"upsert"){
+      const file=importFile.value, prior=preview.value,g=generation;
+      if(!file||importing.value||(mode==="upsert"&&!prior))return;
+      importing.value=true;importError.value="";
+      try{
+        const r=await fetch("/api/v1/admin/imports/"+mode+"?allow_publish="+publish.value+(mode==="upsert"?"&preview_id="+encodeURIComponent(prior!.id):""),{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/zip"},body:file,signal:AbortSignal.timeout(180000)});
+        if(!r.ok)throw new Error(r.status===409?"Повторите предварительную проверку.":r.status===413?"Архив слишком большой.":"Ошибка запроса. Проверьте журнал перед повтором.");
+        const job=await r.json() as ImportJob;
+        if(g!==generation)return;
+        result.value=job;preview.value=mode==="dry-run"&&job.status==="success"?job:null;
+        if(mode==="upsert"&&job.status==="success")void loadCatalog();
+        await loadHistory();
+      }catch(e){if(g===generation){importError.value=e instanceof Error?e.message:"Ошибка импорта.";preview.value=null;}}
+      finally{if(g===generation)importing.value=false;}
     }
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
@@ -118,6 +140,19 @@ createApp({
         h("label",["Класс для обучения",h("select",{value:catalogGrade.value,onChange:(e:Event)=>catalogGrade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]),
         catalogLoading.value?h("p","Загрузка тем…"):catalogError.value?h("p",{role:"alert"},catalogError.value):catalog.value?.topics.length?h("ul",{class:"topic-list"},topicRows(catalog.value.topics)):h("p",{class:"hint"},"Учебные темы ещё не опубликованы. Каталог будет наполнен после проверки программы и импорта."),
         catalog.value?.curriculum?h("p",{class:"hint"},catalog.value.curriculum.name+" · "+catalog.value.curriculum.version):null
+      ]):null,
+      profile.value?.is_admin?h("section",{class:"admin-import"},[
+        h("h2","Управление учебным контентом"),
+        h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
+        h("label",["ZIP-архив",h("input",{type:"file",accept:".zip,application/zip",disabled:importing.value,onChange:(e:Event)=>{resetImport();const file=(e.target as HTMLInputElement).files?.[0]??null;importFile.value=file&&file.size<=2*1024*1024?file:null;if(file&&!importFile.value)importError.value="Архив превышает 2 МиБ.";}})]),
+        h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:publish.value,disabled:importing.value,onChange:(e:Event)=>{resetImport();publish.value=(e.target as HTMLInputElement).checked;}}),"Разрешить публикацию и изменение опубликованных материалов"]),
+        h("button",{type:"button",disabled:!importFile.value||importing.value,onClick:()=>void runImport("dry-run")},"Проверить данные"),
+        h("button",{type:"button",disabled:!preview.value||importing.value,onClick:()=>{if(window.confirm("Применить проверенный архив к базе?"))void runImport("upsert");}},"Выполнить импорт"),
+        importing.value?h("p",{role:"status"},"Обработка архива…"):null,
+        importError.value?h("p",{role:"alert",class:"error"},importError.value):null,
+        result.value?h("article",{class:"import-report"},[h("h3",result.value.status==="success"?"Успешно":"Импорт отклонён"),h("p",result.value.import_mode==="dry-run"?"Предварительная проверка":"Запись в базу"),result.value.error?h("p",{class:"error"},result.value.error):null,h("p","Добавлено: "+(result.value.counts.inserted??0)+" · Обновлено: "+(result.value.counts.updated??0)+" · Без изменений: "+(result.value.counts.unchanged??0)),h("p",{class:"hint"},"Счётчики включают справочники и связи.")]):null,
+        h("h3","Последние импорты"),h("button",{type:"button",disabled:importing.value,onClick:()=>void loadHistory()},"Обновить журнал"),
+        h("ul",{class:"import-history"},history.value.map(j=>h("li",{key:j.id},[h("strong",j.import_mode==="dry-run"?"Проверка":"Импорт"),h("p",new Date(j.created_at).toLocaleString("ru-RU")+" · "+(j.status==="success"?"Успешно":"Ошибка")),h("p",{class:"hint"},"SHA-256: "+j.file_checksum.slice(0,12)+"…"),j.error?h("p",{class:"error"},j.error):null])))
       ]):null,
       h("details",[h("summary","Технический статус"),h("section",[
         h("div",["Backend",h("strong",health.value?.status??"—")]),

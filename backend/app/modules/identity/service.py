@@ -4,6 +4,7 @@ from uuid import uuid4
 from sqlalchemy import select
 from sqlalchemy.orm import Session as DbSession
 from app.modules.identity.models import Account, PasswordCredential, Session, OneTimeToken
+from app.modules.identity.roles import is_admin
 from app.modules.identity.security import hash_password, verify_password, new_token, token_hash
 from app.modules.users.service import create_profile, get_profile
 
@@ -70,4 +71,4 @@ def logout(db: DbSession, token: str | None):
 def profile_data(db: DbSession, account: Account) -> dict:
     profile, settings = get_profile(db, account.id)
     return {"email": account.email, "display_name": profile.display_name, "current_grade": profile.current_grade,
-            "theme": settings.theme}
+            "theme": settings.theme, "is_admin": is_admin(db, account.id)}

@@ -88,6 +88,13 @@ jobs:
         run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
       - name: Test user registration and profile on isolated DB
         run: python3 deploy/scripts/test_identity_flow.py
+      - name: Test web import RBAC and transaction flow
+        run: |
+          python3 deploy/scripts/test_web_import.py student
+          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
+          python3 deploy/scripts/test_web_import.py admin
+          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
+          python3 deploy/scripts/test_web_import.py student
       - name: Validate deployment syntax
         run: |
           set -euo pipefail
