@@ -34,8 +34,13 @@ jobs:
           APP_VERSION: "${{ github.sha }}"
         run: |
           set -euo pipefail
-          docker compose -f compose.yaml -f compose.local.yaml up -d --build --wait --wait-timeout 180
-          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok", x'
+          docker compose -f compose.yaml -f compose.local.yaml build
+          docker compose -f compose.yaml -f compose.local.yaml up -d --wait db
+          docker compose -f compose.yaml -f compose.local.yaml run --rm --no-deps backend alembic upgrade head
+          docker compose -f compose.yaml -f compose.local.yaml run --rm --no-deps backend alembic upgrade head
+          docker compose -f compose.yaml -f compose.local.yaml run --rm --no-deps -T backend python - < deploy/scripts/check_schema.py
+          docker compose -f compose.yaml -f compose.local.yaml up -d --wait --wait-timeout 180
+          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]=="0001_domain_schemas", x'
           curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
       - name: Validate deployment syntax
         run: |
@@ -86,8 +91,11 @@ jobs:
         run: |
           set -euo pipefail
           trap 'docker compose down -v --remove-orphans' EXIT
+          docker compose up -d --wait db
+          docker compose run --rm --no-deps backend alembic upgrade head
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/check_schema.py
           docker compose up -d --wait --wait-timeout 180
-          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==sys.argv[1], x' "$GITHUB_SHA"
+          curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]=="0001_domain_schemas" and x["version"]==sys.argv[1], x' "$GITHUB_SHA"
           curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
       - name: Scan release images
         run: |
@@ -177,7 +185,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 15 "http://$DEV_HOST/health" |
-            python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==sys.argv[1], x' "$RELEASE_SHA"
+            python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]=="0001_domain_schemas" and x["version"]==sys.argv[1], x' "$RELEASE_SHA"
           curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/api/v1/health" | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
           curl --fail --silent --show-error --max-time 15 "http://$DEV_HOST/" | grep -F 'id="app"'
           printf '## DEV deployment\n\n- URL: http://%s/\n- API: http://%s/health\n- Release: %s\n- Backend: %s\n- Frontend: %s\n- Health: OK (database included)\n' "$DEV_HOST" "$DEV_HOST" "$RELEASE_SHA" "$BACKEND_IMAGE" "$FRONTEND_IMAGE" >> "$GITHUB_STEP_SUMMARY"

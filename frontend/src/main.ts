@@ -6,6 +6,7 @@ interface Health {
   database: string;
   environment: string;
   version: string;
+  schema_revision: string | null;
 }
 createApp({
   setup() {
@@ -30,12 +31,13 @@ createApp({
     return () => h("main", [
       h("p", { class: "eyebrow" }, "ТЕХНИЧЕСКОЕ ОКРУЖЕНИЕ · DEV"),
       h("h1", "Zubrika"),
-      h("p", "Первое развёртывание образовательной платформы."),
+      h("p", "Базовая инфраструктура и миграции образовательной платформы."),
       h("section", { "aria-live": "polite" }, [
         h("div", ["Frontend", h("strong", { class: "ok" }, "OK")]),
         h("div", ["Backend", h("strong", { class: status.value?.status === "ok" ? "ok" : "pending" }, status.value?.status ?? "—")]),
         h("div", ["PostgreSQL", h("strong", { class: status.value?.database === "ok" ? "ok" : "pending" }, status.value?.database ?? "—")]),
-        h("div", ["Версия", h("code", status.value?.version ?? "—")]),
+        h("div", ["Схема БД", h("code", status.value?.schema_revision ?? "—")]),
+        h("div", ["Версия", h("code", { title: status.value?.version }, status.value?.version?.slice(0, 12) ?? "—")]),
       ]),
       h("p", { role: "status" }, loading.value ? "Проверка…" : error.value || "Техническая заглушка. Регистрация пока отключена."),
       h("button", { disabled: loading.value, onClick: refresh }, "Обновить статус"),

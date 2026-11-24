@@ -6,6 +6,6 @@
 
 [Документация на русском](docs/README.md) · [Backlog Trello](https://trello.com/b/rLY3xCxn).
 
-Статус: инфраструктурная заглушка DEV (FastAPI, Vue, PostgreSQL, Nginx). Требования к деплою согласованы; PROD после приёмки, лицензия пока не выбрана.
+Статус: инфраструктурная заглушка DEV (FastAPI, Vue, PostgreSQL, Nginx), SQLAlchemy и первая миграция Alembic. Требования к деплою согласованы; PROD после приёмки, лицензия пока не выбрана.
 
 [Первый запуск DEV с нуля](docs/operations/first-dev-deploy.md).

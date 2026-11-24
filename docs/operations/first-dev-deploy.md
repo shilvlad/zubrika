@@ -1,6 +1,6 @@
 # Первый запуск DEV
 
-Статус: инфраструктурная заглушка; проверка на VPS ещё не выполнена. Только DEV, Ubuntu 24.04 LTS amd64, выделенный сервер. Рекомендуемый минимум для этой заглушки: 2 vCPU, 2 ГБ RAM, 20 ГБ SSD; 4 ГБ предпочтительно для дальнейшей разработки. Вход root по SSH с паролем должен быть разрешён провайдером. Порты 22 (или выбранный SSH), 80/tcp доступны; исходящий HTTPS для apt, GHCR, Docker Hub. Не использовать сервер с другими приложениями.
+Статус: первый bootstrap и повторный bootstrap успешно проверены на DEV (25.11.2026); пользователь подтвердил работу после reboot и включение DEV_AUTO_DEPLOY=true. Автоматическая поставка первой миграции ожидает проверки. Только DEV, Ubuntu 24.04 LTS amd64, выделенный сервер. Рекомендуемый минимум для этой заглушки: 2 vCPU, 2 ГБ RAM, 20 ГБ SSD; 4 ГБ предпочтительно для дальнейшей разработки. Вход root по SSH с паролем должен быть разрешён провайдером. Порты 22 (или выбранный SSH), 80/tcp доступны; исходящий HTTPS для apt, GHCR, Docker Hub. Не использовать сервер с другими приложениями.
 
 ## GitHub Settings → Secrets and variables → Actions
 
@@ -26,11 +26,20 @@ Secrets:
 
 ## Локально
 cp .env.example .env
-docker compose -f compose.yaml -f compose.local.yaml up -d --build --wait
+docker compose -f compose.yaml -f compose.local.yaml build
+docker compose -f compose.yaml -f compose.local.yaml up -d --wait db
+docker compose -f compose.yaml -f compose.local.yaml run --rm --no-deps backend alembic upgrade head
+docker compose -f compose.yaml -f compose.local.yaml up -d --wait
 curl http://127.0.0.1:8080/health
 docker compose -f compose.yaml -f compose.local.yaml down (без -v для сохранения данных).
 
 ## Сервер
 /opt/zubrika/compose.yaml, config/.env (0600), releases/current.env, previous.env, scripts/, backups/postgresql/. Логи: docker compose --env-file config/.env --env-file releases/current.env logs --tail=100. Не публиковать содержимое config/.env. PostgreSQL и backend не публикуют порты. HTTP на IP — только технический DEV, никаких реальных аккаунтов и паролей. Пользователь деплоя через Docker и sudo root-equivalent; SSH-ключ защищать как root credential.
 
-Backup ежедневно в 03:17 по времени сервера, а также перед обновлением; pg_dump -Fc, проверка списка архива, ротация 14 дней. Фактический restore-test, отдельный rollback workflow, Alembic migrations, строгий vulnerability gate, полные lockfiles, TLS, SMTP и PROD ещё не реализованы. Временный registry login удаляется после поставки. Если smoke-test не прошёл, pipeline не подтверждает релиз; автоматического отката БД/контейнеров пока нет. Ручное восстановление только после проверки совместимости; не удалять volume. Версии базовых образов пока фиксируются тегами, release images — digest. Python 3.13 выбран для первой проверки совместимости; переход на 3.14 отдельным шагом. 
+Backup ежедневно в 03:17 по времени сервера, а также перед обновлением; pg_dump -Fc, проверка списка архива, ротация 14 дней. Фактический restore-test, отдельный rollback workflow, строгий vulnerability gate, полные lockfiles, TLS, SMTP и PROD ещё не реализованы. Временный registry login удаляется после поставки. Если smoke-test не прошёл, pipeline не подтверждает релиз; автоматического отката БД/контейнеров пока нет. Ручное восстановление только после проверки совместимости; не удалять volume. Версии базовых образов пока фиксируются тегами, release images — digest. Python 3.13 выбран для первой проверки совместимости; переход на 3.14 отдельным шагом. 
+
+## Подтверждённые проверки
+- [Первый bootstrap](https://github.com/shilvlad/zubrika/actions/runs/45496920735): check, publish, deploy успешны.
+- [Повторный bootstrap](https://github.com/shilvlad/zubrika/actions/runs/45498847787): ok=21 changed=0 failed=0, вход по ключу, backup PostgreSQL и HTTP успешны. Контейнеры backend/frontend пересозданы, БД продолжала работать.
+- После reboot пользователь подтвердил доступность приложения; DEV_AUTO_DEPLOY включён. Удаление root-пароля из Secrets рекомендовано, но не подтверждено.
+- Первая миграция `0001_domain_schemas` создаёт семь доменных схем. Перед миграцией существующего сервера выполняется backup, затем `alembic upgrade head` отдельным одноразовым контейнером; ошибка останавливает поставку до обновления приложения. CI проверяет миграцию и повторное применение на чистой БД. Health-check требует ожидаемую ревизию. Бизнес-таблицы и автоматический rollback ещё не реализованы.
