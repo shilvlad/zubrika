@@ -69,7 +69,7 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                     items.c.difficulty, types.c.code.label("type"))
         .join(types, items.c.type_id == types.c.id)
         .join(Subject, items.c.subject_id == Subject.id)
-        .where(Subject.code == subject_code, items.c.status == "published",
+        .where(Subject.code == subject_code, items.c.status == "published",items.c.quarantined.is_(False),
                select(item_sources.c.source_id).where(item_sources.c.knowledge_item_id == items.c.id).exists(),
                select(item_topics.c.topic_id).where(item_topics.c.knowledge_item_id == items.c.id,
                    item_topics.c.topic_id.in_([UUID(i) for i in ids])).exists(),

@@ -6,6 +6,7 @@ from pydantic import BaseModel,Field
 from sqlalchemy import select,insert,update,text,delete
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from app.modules.users.service import get_profile
+from app.modules.users.exclusions import filter_excluded,excluded_ids
 from app.modules.learning.queue import day_window,classify,daily_selection,DEFAULT_LIMIT
 from app.modules.identity.api import database,local_enabled,require_account
 from app.modules.content.service import catalog_items
@@ -51,7 +52,10 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all"):
     errors={r["knowledge_item_id"]:r for r in latest_attempts if not r["correct"]}
     result=[]
     priorities={"changed":0,"error":1,"due":2,"new":3,"later_today":4,"future":5}
+    hidden=excluded_ids(db,uid)
     for item in available(db,subject,grade,topic):
+        if settings.honor_exclusions and item["id"] in hidden:
+            continue
         if kind!="all" and item["type"]!=kind:
             continue
         state=states.get(item["id"])
@@ -63,7 +67,7 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all"):
         card=card_for(item,direction)
         card.update(version=state["version"] if state else 0,
                     due=category in {"new","changed","due","error"},category=category,
-                    favorite=item["id"] in starred,
+                    favorite=item["id"] in starred,excluded=item["id"] in hidden,
                     next_review_at=state["next_review_at"].isoformat() if state else None,
                     priority=priorities[category])
         result.append(card)
@@ -142,7 +146,7 @@ def submit(data:ReviewInput,request:Request,response:Response,db=Depends(databas
         return prior["result"]
     # Serialize against CSV writes to prevent rating a stale semantic revision.
     db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
-    item=next((r for r in available(db,data.subject,data.grade,data.topic) if r["id"]==data.knowledge_item_id),None)
+    item=next((r for r in filter_excluded(db,uid,available(db,data.subject,data.grade,data.topic)) if r["id"]==data.knowledge_item_id),None)
     if not item:
         raise HTTPException(404,"Material unavailable")
     card=card_for(item,data.direction)

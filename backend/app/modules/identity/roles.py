@@ -13,6 +13,7 @@ PERMISSIONS={
     "reports.view":"Просмотр жалоб",
     "reports.resolve":"Обработка жалоб",
     "system.monitor":"Технический мониторинг",
+    "community.moderate":"Модерация наборов сообщества",
     "audit.view":"Просмотр журнала действий",
 }
 MODERATOR=["content.import","content.publish","reports.view","reports.resolve"]

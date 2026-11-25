@@ -13,6 +13,7 @@ from app.modules.identity import roles
 from app.modules.management import import_web
 from app.modules.learning import models as learning_models
 from app.modules.assessment import models as assessment_models
+from app.modules.users import decks as personal_decks
 target_metadata = Base.metadata
 
 

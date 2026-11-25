@@ -29,6 +29,12 @@ from app.modules.assessment.reports import router as reports_router
 app.include_router(reports_router)
 from app.modules.identity.rbac_api import router as rbac_router
 app.include_router(rbac_router)
+from app.modules.users.exclusions import router as exclusions_router
+app.include_router(exclusions_router)
+from app.modules.users.decks import router as decks_router
+app.include_router(decks_router)
+from app.modules.content.editor import router as editor_router
+app.include_router(editor_router)
 
 from fastapi import Depends, Request, Response
 from app.modules.identity.api import database, local_enabled, require_account

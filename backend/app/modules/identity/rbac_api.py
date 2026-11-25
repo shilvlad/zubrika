@@ -6,7 +6,9 @@ from pydantic import BaseModel,Field
 from sqlalchemy import select,delete,text,update
 from sqlalchemy.dialects.postgresql import insert
 from app.modules.identity.api import local_enabled,require_account,database
-from app.modules.identity.models import Account
+from app.modules.identity.models import Account,Session
+from datetime import datetime,UTC
+from typing import Literal
 from app.modules.identity.roles import definitions,roles,audit,PERMISSIONS,is_admin,account_roles,log_action,has_permission
 
 router=APIRouter(prefix="/api/v1/admin",dependencies=[Depends(local_enabled)])
@@ -89,3 +91,45 @@ def journal(request:Request,response:Response,offset:Annotated[int,Query(ge=0,le
     if not has_permission(db,actor.id,"audit.view"):raise HTTPException(403,"Permission required")
     response.headers["Cache-Control"]="no-store"
     return [serialize(r) for r in db.execute(select(audit).order_by(audit.c.created_at.desc(),audit.c.id).offset(offset).limit(50)).mappings()]
+
+class AccountAction(BaseModel):
+    action:Literal["block","unblock","revoke_sessions"]
+
+@router.get("/accounts")
+def accounts(request:Request,response:Response,search:Annotated[str,Query(max_length=120)]="",offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
+    root(request,db)
+    q=select(Account).where(Account.status!="deleted")
+    if search.strip():q=q.where(Account.email.icontains(search.strip(),autoescape=True))
+    response.headers["Cache-Control"]="no-store"
+    return [{"id":str(x.id),"email":x.email,"status":x.status,"roles":account_roles(db,x.id)} for x in db.scalars(q.order_by(Account.email,Account.id).offset(offset).limit(50))]
+
+@router.put("/accounts/{uid}")
+def manage_account(uid:UUID,data:AccountAction,request:Request,response:Response,db=Depends(database)):
+    actor=root(request,db,True)
+    target=db.get(Account,uid,with_for_update=True)
+    if not target or target.status=="deleted":raise HTTPException(404,"Account not found")
+    if uid==actor.id or is_admin(db,uid):raise HTTPException(403,"Protected administrator")
+    before=target.status
+    if data.action=="block":
+        if before!="active":raise HTTPException(409,"Only active accounts can be blocked")
+        target.status="blocked"
+    elif data.action=="unblock":
+        if before!="blocked" or not target.email_verified_at:raise HTTPException(409,"Only verified blocked accounts can be restored")
+        target.status="active"
+    if data.action in ("block","revoke_sessions"):
+        db.execute(update(Session).where(Session.account_id==uid,Session.revoked_at.is_(None)).values(revoked_at=datetime.now(UTC)))
+    log_action(db,actor.id,"account."+data.action,uid,{"before":before,"after":target.status})
+    db.commit();response.headers["Cache-Control"]="no-store"
+    return {"status":target.status}
+
+@router.delete("/rbac/roles/{code}")
+def remove_role(code:str,request:Request,response:Response,db=Depends(database)):
+    actor=root(request,db,True)
+    row=db.execute(select(definitions).where(definitions.c.code==code)).mappings().one_or_none()
+    if not row:raise HTTPException(404,"Role not found")
+    if row["system"] or code in ("admin","moderator"):raise HTTPException(403,"Protected role")
+    if db.scalar(select(roles.c.role).where(roles.c.role==code).limit(1)) is not None:raise HTTPException(409,"Role is assigned")
+    db.execute(delete(definitions).where(definitions.c.code==code))
+    log_action(db,actor.id,"rbac.role.delete",code,{"before":dict(row)})
+    db.commit();response.headers["Cache-Control"]="no-store"
+    return {"deleted":True}

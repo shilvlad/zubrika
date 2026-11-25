@@ -12,6 +12,7 @@ from app.modules.learning.models import progress,history
 from app.modules.assessment.models import sessions,attempts
 from app.modules.assessment.generator import generate,grade,public_question,matches_type
 from app.modules.learning.api import queue_data
+from app.modules.users.exclusions import filter_excluded
 
 router=APIRouter(prefix="/api/v1/assessment",dependencies=[Depends(local_enabled)])
 Mode=Literal["training","exam"]
@@ -42,12 +43,12 @@ def owner_row(db,uid,sid):
         raise HTTPException(404,"Session not found")
     return row
 
-def pool(db,subject,level,topic):
+def pool(db,subject,level,topic,uid=None):
     targets=catalog_items(db,subject,level,topic,None,0,internal=True)
     if targets is None:
         raise HTTPException(404,"Subject not found")
     whole=targets if not topic else catalog_items(db,subject,level,None,None,0,internal=True)
-    return targets,whole
+    return filter_excluded(db,uid,targets),filter_excluded(db,uid,whole)
 
 def unresolved(db,uid,rows):
     latest=db.execute(select(attempts.c.knowledge_item_id,attempts.c.semantic_revision,attempts.c.correct)
@@ -110,7 +111,7 @@ def start(data:Start,request:Request,response:Response,db=Depends(database)):
         # Never silently discard an active session.
         return view(row)
     db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
-    targets,whole=pool(db,data.subject,data.grade,data.topic)
+    targets,whole=pool(db,data.subject,data.grade,data.topic,uid)
     if data.errors_only and data.mode!="training":
         raise HTTPException(422,"Error practice is training only")
     if data.errors_only:
@@ -184,14 +185,14 @@ def advance(sid:UUID,data:Advance,request:Request,response:Response,db=Depends(d
     if row["questions"][-1]["id"] not in row["answers"]:
         return view(row)
     db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
-    targets,whole=pool(db,row["subject"],row["grade"],row["topic"])
+    targets,whole=pool(db,row["subject"],row["grade"],row["topic"],uid)
     # Keep only the current question in the training session; history is normalized.
     recent=list(db.scalars(select(attempts.c.knowledge_item_id).where(attempts.c.session_id==sid)
         .order_by(attempts.c.answered_at.desc(),attempts.c.id).limit(20)))
     kind=row["questions"][-1].get("filter_kind","event")
     errors_only=row["questions"][-1].get("errors_only",False)
     if errors_only:
-        targets=unresolved(db,uid,targets)
+        targets=[r for r in unresolved(db,uid,targets) if matches_type(r,kind)]
         if not targets:
             db.execute(update(sessions).where(sessions.c.id==sid).values(status="completed",finished_at=datetime.now(UTC),version=row["version"]+1))
             new=owner_row(db,uid,sid)
@@ -264,7 +265,7 @@ def knowledge_map(request:Request,response:Response,subject:Annotated[str,Query(
                   grade:Annotated[int,Query(ge=5,le=11)],kind:Kind="all",db=Depends(database)):
     uid=require_account(request,db).id
     no_cache(response)
-    rows,_=pool(db,subject,grade,None)
+    rows,_=pool(db,subject,grade,None,uid)
     rows=[r for r in rows if matches_type(r,kind)]
     ids={r["id"]:r["semantic_revision"] for r in rows}
     queue,*_=queue_data(db,uid,subject,grade,None,datetime.now(UTC),kind)

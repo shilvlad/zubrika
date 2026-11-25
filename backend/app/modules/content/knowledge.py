@@ -1,6 +1,6 @@
 """Knowledge storage. Import service is the only write interface in MVP."""
 from uuid import uuid4
-from sqlalchemy import (Table, Column, Uuid, String, Text, SmallInteger, Integer,
+from sqlalchemy import (Table, Column, Uuid, String, Text, SmallInteger, Integer, Boolean, false,
     DateTime, ForeignKey, ForeignKeyConstraint, UniqueConstraint, CheckConstraint, Index, func)
 from sqlalchemy.dialects.postgresql import JSONB
 from app.db import Base
@@ -28,6 +28,7 @@ items = table("knowledge_items", id_col(), Column("external_id", String(128), nu
     Column("title", String(240), nullable=False), Column("description", Text, nullable=False),
     Column("attributes", JSONB, nullable=False), Column("difficulty", SmallInteger, nullable=False),
     Column("language_code", String(12), nullable=False), Column("status", String(16), nullable=False),
+    Column("quarantined",Boolean,nullable=False,server_default=false()),
     Column("revision", Integer, nullable=False), Column("semantic_revision", Integer, nullable=False),
     stamp("created_at"), stamp("updated_at"), stamp("published_at", True),
     UniqueConstraint("subject_id","id",name="uq_item_subject_id"),

@@ -70,4 +70,22 @@ assert call(c,path+"/next","POST",body)==nextq
 assert call(c,path+"/abandon","POST",{})["status"]=="abandoned"
 assert call(c,"/assessment/statistics?subject=history&grade=7")["modes"]["training"]["total"]==1
 assert call(other,"/assessment/statistics?subject=history&grade=7")["modes"]["exam"]["total"]==0
+# Personal exclusions do not change completed exams or another account.
+cards=call(c,"/learning/cards?subject=history&grade=7&mode=all")
+iid=cards[0]["knowledge_item_id"]
+mark="/users/exclusions/"+iid
+assert call(c,mark,"PUT",{"excluded":True})["excluded"]
+assert call(c,mark,"PUT",{"excluded":True})["excluded"]
+assert call(c,"/users/exclusions")["total"]==1
+assert call(other,"/users/exclusions")["total"]==0
+prefs={"display_name":"Student","current_grade":7,"theme":"system","honor_exclusions":True}
+assert call(c,"/profile","PUT",prefs)["honor_exclusions"]
+assert iid not in {x["knowledge_item_id"] for x in call(c,"/learning/cards?subject=history&grade=7&mode=all")}
+assert iid in {x["knowledge_item_id"] for x in call(other,"/learning/cards?subject=history&grade=7&mode=all")}
+assert call(c,"/assessment/sessions/"+sid)["status"]=="completed"
+assert call(c,"/profile","PUT",{**prefs,"honor_exclusions":False})["honor_exclusions"] is False
+assert iid in {x["knowledge_item_id"] for x in call(c,"/learning/cards?subject=history&grade=7&mode=all")}
+assert call(c,"/users/exclusions")["total"]==1
+assert call(c,mark,"PUT",{"excluded":False})["excluded"] is False
+assert call(c,"/users/exclusions")["total"]==0
 print("Assessment verified: four options, 10-question exam, no early answer disclosure, resume, idempotency, training, owner isolation, statistics")
