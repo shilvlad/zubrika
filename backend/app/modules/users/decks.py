@@ -76,7 +76,7 @@ def no_cache(response):response.headers["Cache-Control"]="no-store"
 @router.get("/personal/decks")
 def my_decks(request:Request,response:Response,db=Depends(database)):
     uid=require_account(request,db).id;no_cache(response)
-    return [dict(r) for r in db.execute(select(decks.c.id,decks.c.name,decks.c.subject,decks.c.grade,published.c.status.label("publication_status")).outerjoin(published,published.c.deck_id==decks.c.id).where(decks.c.owner_id==uid).order_by(decks.c.created_at.desc())).mappings()]
+    return [dict(r) for r in db.execute(select(decks.c.id,decks.c.name,decks.c.subject,decks.c.grade,published.c.status.label("publication_status"),select(func.count()).select_from(cards).where(cards.c.deck_id==decks.c.id).correlate(decks).scalar_subquery().label("card_count")).outerjoin(published,published.c.deck_id==decks.c.id).where(decks.c.owner_id==uid).order_by(decks.c.created_at.desc())).mappings()]
 @router.post("/personal/decks")
 def create_deck(data:DeckInput,request:Request,response:Response,db=Depends(database)):
     uid=require_account(request,db).id;lock(db);deck_limit(db,uid)

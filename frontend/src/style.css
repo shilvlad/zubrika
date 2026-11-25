@@ -73,3 +73,38 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1{font-size:clamp(1.8rem,4vw,2.5rem);letter-s
 .personal-flip{min-height:220px;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.4rem}.admin-import textarea{width:100%;min-height:80px;resize:vertical}.admin-import article button{margin:4px}
 
 .plan-topics{max-height:260px;overflow:auto}.revision-json{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto}
+
+/* Personal decks: library, detail and focused learning. */
+.deck-library,.deck-detail{display:grid;gap:14px;max-width:940px;margin-inline:auto;min-width:0}
+.deck-toolbar,.deck-actions,.deck-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.deck-actions{justify-content:flex-start}
+.deck-small{padding:8px 12px;min-height:44px;font-size:.88rem}
+.deck-surface{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0;box-shadow:var(--shadow)}
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.deck-tile{display:grid;gap:12px;align-content:start}
+.deck-tile-head,.deck-card-row{display:flex;align-items:flex-start;gap:12px}
+.deck-title{flex:1;min-width:0;overflow-wrap:anywhere}
+.deck-title h3,.deck-title p,.deck-detail-title h2,.deck-detail-title p{margin:0}
+.deck-title p{white-space:pre-wrap}
+.deck-mode-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent)}
+.deck-status{font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:3px 9px}
+.deck-tabs{display:flex;gap:5px;padding:4px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}
+.deck-tabs button{flex:1;background:transparent;color:var(--muted);min-height:42px;padding:8px 5px;font-size:.87rem}
+.deck-tabs button.active{background:var(--soft);color:var(--accent)}
+.deck-overview,.deck-card-list,.deck-settings,.deck-editor,.deck-modes{display:grid;gap:12px;min-width:0}
+.deck-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.deck-metric{display:grid;gap:2px;padding:12px}.deck-metric strong{font-size:1.65rem;line-height:1.2}.deck-metric .hint{font-size:.78rem}
+.deck-mode-tile{display:flex;align-items:center;text-align:left;gap:12px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.deck-mode-copy{display:grid;flex:1;min-width:0;gap:3px}.deck-mode-copy small{font-weight:400;color:var(--muted)}
+.deck-mode-tile:disabled{opacity:.55}
+.deck-menu{flex:none;position:relative}.deck-menu summary{cursor:pointer;list-style:none;min-width:44px;min-height:44px;display:grid;place-items:center;font-size:1.5rem;border-radius:10px;background:var(--soft)}
+.deck-menu summary::-webkit-details-marker{display:none}
+.deck-menu-items{display:grid;gap:4px;position:absolute;right:0;top:48px;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:var(--shadow);min-width:150px}
+.deck-editor h2,.deck-settings h3,.deck-empty h3{margin:0 0 8px}
+.deck-history summary,.deck-editor summary{cursor:pointer;font-weight:650}
+.deck-history button{display:block;width:100%;margin-top:8px;text-align:left}
+.deck-danger{color:var(--danger)}
+.deck-focus{max-width:720px;margin-inline:auto;min-width:0}
+.deck-focus .personal-flip{display:grid;align-content:center;gap:16px;text-align:center;background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow);padding:24px;margin:12px 0;min-height:clamp(190px,35vh,320px)}
+.deck-flip-label,.deck-focus .personal-flip small{color:var(--muted);font-size:.78rem;font-weight:500}
+@media(max-width:760px){.deck-surface{padding:12px}.deck-grid{grid-template-columns:1fr}.deck-library,.deck-detail{gap:10px}.deck-metric{padding:10px 8px}.deck-metric strong{font-size:1.4rem}.deck-toolbar .deck-actions{gap:5px}.deck-toolbar button{padding:9px 11px}.deck-tabs button{font-size:.8rem}.deck-mode-tile{padding:10px}}
