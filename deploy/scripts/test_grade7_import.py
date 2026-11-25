@@ -1,0 +1,44 @@
+"""Run only against a freshly migrated disposable PostgreSQL instance."""
+from pathlib import Path
+import sys
+from sqlalchemy import select, func
+from sqlalchemy.orm import Session
+from app.db import make_engine
+from app.modules.content.import_csv import load_bundle, apply
+from app.modules.content.knowledge import items, revisions
+from app.modules.assessment.generator import generate
+from random import Random
+
+manifest, data = load_bundle(Path(sys.argv[1]))
+engine = make_engine()
+with Session(engine) as db:
+    assert db.scalar(select(func.count()).select_from(items)) == 0, "Requires empty content database"
+    apply(db, manifest, data, True)
+    db.rollback()
+    assert db.scalar(select(func.count()).select_from(items)) == 0
+    apply(db, manifest, data, True)
+    db.commit()
+    first = {r["external_id"]: (r["id"], r["revision"]) for r in db.execute(select(items)).mappings()}
+    expected = sum(len(data[n]) for n in ("events.csv", "terms.csv", "items.csv"))
+    assert len(first) == expected
+    revision_count = db.scalar(select(func.count()).select_from(revisions))
+    apply(db, manifest, data, True)
+    db.commit()
+    assert first == {r["external_id"]: (r["id"], r["revision"]) for r in db.execute(select(items)).mappings()}
+    assert revision_count == db.scalar(select(func.count()).select_from(revisions))
+    pool = []
+    for name, typ in (("events.csv", "event"), ("terms.csv", "term"), ("items.csv", None)):
+        for r in data[name]:
+            attrs = {"year": int(r["year"])} if typ == "event" and r["year"] else {}
+            pool.append(dict(id=first[r["external_id"]][0], external_id=r["external_id"], type=typ or r["type"],
+                title=r["title"], description=r.get("definition", r.get("description")), attributes=attrs, semantic_revision=1))
+    for topic in sorted({r["topic_code"] for r in data["item_topics.csv"]}):
+        ids = {r["external_id"] for r in data["item_topics.csv"] if r["topic_code"] == topic}
+        target = [r for r in pool if r["external_id"] in ids]
+        qs = generate(target, pool, limit=10, rng=Random(42), kind="all")
+        assert len({q["knowledge_item_id"] for q in qs}) == len(qs)
+        assert all(len(set(q["options"])) == 4 and 0 <= q["correct_index"] < 4 for q in qs)
+        print(topic, len(qs), "of 10 questions")
+        # Shortages must be visible in logs; not all types support 10 questions.
+    print(f"Imported {expected} items; stable IDs and revisions on repeat import")
+engine.dispose()

@@ -84,6 +84,17 @@ jobs:
           curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[1] and x["version"]==sys.argv[2], x' "$SCHEMA_REVISION" "$GITHUB_SHA"
           curl --fail --silent --show-error http://127.0.0.1:18080/api/v1/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
           curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
+      - name: Validate grade 7 editorial catalogue
+        run: python3 deploy/scripts/assemble_grade7.py
+      - name: Test grade 7 import in separate disposable stack
+        run: |
+          set -euo pipefail
+          python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/grade7-acceptance"
+          export COMPOSE_PROJECT_NAME=zubrika-grade7-check
+          trap 'docker compose down -v --remove-orphans' EXIT
+          docker compose up -d --wait --wait-timeout 120 db
+          docker compose run --rm --no-deps -T backend alembic upgrade head
+          docker compose run --rm --no-deps -T -v "$RUNNER_TEMP/grade7-acceptance:/grade7:ro" -v "$PWD/deploy/scripts/test_grade7_import.py:/tmp/test_grade7_import.py:ro" backend python /tmp/test_grade7_import.py /grade7
       - name: Test transactional CSV import on isolated DB
         run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
       - name: Test user registration and profile on isolated DB
