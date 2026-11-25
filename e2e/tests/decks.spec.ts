@@ -1,4 +1,6 @@
 import {test,expect,button,visit,fit} from './fixtures';
+import {remote} from './fixtures';
+test.skip(remote,'Only isolated local or CI database');
 test('Личный набор: создание, карточка, заучивание, настройки, удаление',async({student:page})=>{
  await visit(page,'decks','Мои наборы');
  await button(page,'+ Создать').click();

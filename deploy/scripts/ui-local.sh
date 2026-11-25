@@ -19,7 +19,14 @@ case "${1:-up}" in
    compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
    compose run --rm --no-deps -T backend python - < deploy/scripts/test_assessment_fixture.py
    compose up -d --wait
+   bash "$0" admin
+   ;;
+ admin)
+   # Existing isolated stack only; never grant roles on a remote server.
+   test "$(compose ps -q backend)" != ""
+   python3 deploy/scripts/ui-admin.py
+   compose exec -T backend python -m app.modules.identity.roles grant e2e-admin@example.com
    ;;
  down) compose down -v --remove-orphans ;;
- *) echo 'Usage: bash deploy/scripts/ui-local.sh up|down' >&2; exit 2 ;;
+ *) echo 'Usage: bash deploy/scripts/ui-local.sh up|down|admin' >&2; exit 2 ;;
 esac

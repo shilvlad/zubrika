@@ -1,4 +1,6 @@
 import {test,expect,button,visit,fit} from './fixtures';
+import {remote} from './fixtures';
+test.skip(remote,'Only isolated local or CI database');
 test('Профиль: смена темы, сохранение после reload, выход',async({student:page})=>{
  await visit(page,'profile','Профиль');
  await page.getByLabel('Псевдоним').fill('E2E профиль');

@@ -106,6 +106,10 @@ jobs:
           python3 deploy/scripts/test_personal_flow.py
           python3 deploy/scripts/test_final_p1_flow.py
           docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
+      - name: Seed dedicated E2E administrator on isolated CI stack
+        run: |
+          python3 deploy/scripts/ui-admin.py
+          docker compose exec -T backend python -m app.modules.identity.roles grant e2e-admin@example.com
       - name: Install Playwright UI test dependencies
         working-directory: e2e
         run: |

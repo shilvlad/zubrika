@@ -17,3 +17,7 @@ test-ui-report:
 	cd e2e && npx playwright show-report
 test-ui-debug:
 	cd e2e && npx playwright test --ui
+
+.PHONY: ui-admin
+ui-admin:
+	bash deploy/scripts/ui-local.sh admin

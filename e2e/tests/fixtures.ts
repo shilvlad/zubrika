@@ -29,3 +29,33 @@ export async function visit(page:Page,hash:string,title:string){
 export async function fit(page:Page){
  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
 }
+
+export const origin=new URL(process.env.E2E_BASE_URL||'http://127.0.0.1:18080').origin;
+export const password='test-password-123';
+export async function request(page:Page,path:string,method='GET',data?:unknown,status=200){
+ const r=await page.request.fetch('/api/v1'+path,{method,headers:{Origin:origin},data});
+ expect(r.status(),method+' '+path).toBe(status);
+ return r.json();
+}
+export async function createUser(page:Page){
+ const email='e2e-'+randomUUID()+'@example.com';
+ const r=await request(page,'/auth/register','POST',{email,password,display_name:'E2E Ученик',current_grade:7},201);
+ await request(page,'/auth/verify','POST',{token:r.test_verification_token});
+ await request(page,'/auth/login','POST',{email,password});
+ return email;
+}
+export async function login(page:Page,email:string){
+ await page.goto('/#home');
+ await page.getByLabel('Email',{exact:true}).fill(email);
+ await page.getByLabel('Пароль',{exact:true}).fill(password);
+ await button(page,'Войти').click();
+ await expect(page.locator('#page-title')).toHaveText('Главная');
+}
+export async function adminPage(page:Page){
+ await login(page,'e2e-admin@example.com');
+ expect((await request(page,'/profile')).is_admin).toBe(true);
+ return page;
+}
+export function section(page:Page,heading:string){
+ return page.getByRole('heading',{name:heading,exact:true}).locator('..');
+}
