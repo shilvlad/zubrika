@@ -16,7 +16,9 @@ export const test=base.extend<{student:Page}>({
    await page.goto('/#home');
    await page.getByLabel('Email',{exact:true}).fill(email);
    await page.getByLabel('Пароль',{exact:true}).fill(password);
+   const response=page.waitForResponse(r=>r.url().endsWith('/api/v1/auth/login')&&r.request().method()==='POST');
    await page.getByRole('button',{name:'Войти',exact:true}).click();
+   expect((await response).status(),'UI login HTTP status').toBe(200);
    await expect(page.locator('#page-title')).toHaveText('Главная');
    await use(page);
  }

@@ -29,10 +29,12 @@ test('RBAC: администратор назначает роль, ученик
  await button(page,'Сохранить роль').click();
  const assignment=section(page,'Назначение ролей');
  await assignment.getByLabel('Email пользователя').fill(email);await assignment.getByRole('button',{name:'Найти',exact:true}).click();
- await assignment.getByLabel(role,{exact:true}).check();await button(page,'Сохранить назначение').click();
+ await assignment.getByLabel(role,{exact:true}).check();page.once('dialog',d=>d.accept());await button(page,'Сохранить назначение').click();
+ await expect(page.getByText('Роли назначены.',{exact:true})).toBeVisible();
  await expect.poll(async()=> (await request(other,'/profile')).permissions).toContain('reports.view');
  await request(other,'/admin/rbac','GET',undefined,403);
- await assignment.getByLabel(role,{exact:true}).uncheck();await button(page,'Сохранить назначение').click();
+ await assignment.getByLabel(role,{exact:true}).uncheck();page.once('dialog',d=>d.accept());await button(page,'Сохранить назначение').click();
+ await expect(page.getByText('Роли назначены.',{exact:true})).toBeVisible();
  await expect.poll(async()=> (await request(other,'/profile')).permissions).not.toContain('reports.view');
  await request(page,'/admin/rbac/roles/'+role,'DELETE');
  }finally{await context.close();}
@@ -53,8 +55,11 @@ test('Сообщество: отправка на модерацию, одобр
  const pending=await request(admin,'/admin/community');const record=pending.find((x:any)=>x.snapshot.name===name);expect(record).toBeTruthy();
  await request(other,'/community/decks/'+record.id,'GET',undefined,404);
  const row=section(admin,'Модерация наборов сообщества').locator('article').filter({has:admin.getByRole('heading',{name,exact:true})});
+ const approved=admin.waitForResponse(r=>r.url().endsWith('/admin/community/'+record.id)&&r.request().method()==='PUT');
  admin.once('dialog',d=>d.accept('E2E approved'));await row.getByRole('button',{name:'Одобрить',exact:true}).click();
- await expect(row.getByText(/^approved · версия /)).toBeVisible();
+ const decision=await approved;expect(decision.status()).toBe(200);expect((await decision.json()).status).toBe('approved');
+ await expect(row).toHaveCount(0);
+ await request(other,'/community/decks/'+record.id);
  await button(other,'Найти').click();
  const shared=other.locator('article').filter({hasText:name});
  await expect(shared).toBeVisible();

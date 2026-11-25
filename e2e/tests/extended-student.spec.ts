@@ -62,7 +62,7 @@ test('Персональная подборка: добавление, запу�
  await expect.poll(async()=> (await request(page,'/users/collections'))[0]?.item_ids.length).toBe(1);
  await button(page,'← К настройкам').click();
  await selector.selectOption({label:'E2E подборка'});
- await button(page,'Начать новый раунд').click();
+ await button(page,'Начать заучивание').click();
  await expect(page.getByLabel('Прогресс раунда')).toHaveAttribute('max','1');
  await button(page,'Убрать из подборки').click();
  await expect.poll(async()=> (await request(page,'/users/collections'))[0]?.item_ids.length).toBe(0);
