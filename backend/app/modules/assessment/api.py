@@ -10,15 +10,19 @@ from app.modules.content.service import catalog_items,catalog_topics
 from app.modules.content.knowledge import item_topics
 from app.modules.learning.models import progress,history
 from app.modules.assessment.models import sessions,attempts
-from app.modules.assessment.generator import generate,grade,public_question
+from app.modules.assessment.generator import generate,grade,public_question,matches_type
+from app.modules.learning.api import queue_data
 
 router=APIRouter(prefix="/api/v1/assessment",dependencies=[Depends(local_enabled)])
 Mode=Literal["training","exam"]
+Kind=Literal["all","event","term","person","phenomenon","period","document","organization","cause_consequence","geography"]
 class Start(BaseModel):
     mode:Mode
     subject:Annotated[str,Field(min_length=1,max_length=64)]
     grade:Annotated[int,Field(ge=5,le=11,strict=True)]
     topic:Annotated[str|None,Field(max_length=96)]=None
+    kind:Kind="event"
+    errors_only:bool=False
 
 class Answer(BaseModel):
     question_id:UUID
@@ -45,6 +49,13 @@ def pool(db,subject,level,topic):
     whole=targets if not topic else catalog_items(db,subject,level,None,None,0,internal=True)
     return targets,whole
 
+def unresolved(db,uid,rows):
+    latest=db.execute(select(attempts.c.knowledge_item_id,attempts.c.semantic_revision,attempts.c.correct)
+        .where(attempts.c.user_id==uid).distinct(attempts.c.knowledge_item_id)
+        .order_by(attempts.c.knowledge_item_id,attempts.c.answered_at.desc(),attempts.c.id.desc())).mappings()
+    wrong={r["knowledge_item_id"]:r["semantic_revision"] for r in latest if not r["correct"]}
+    return [r for r in rows if wrong.get(r["id"])==r["semantic_revision"]]
+
 def feedback(question,answer):
     return {**public_question(question),"selected_index":answer,"correct_index":question["correct_index"],
             "correct":answer==question["correct_index"],"explanation":question["explanation"],
@@ -55,7 +66,7 @@ def view(row):
     answers=row["answers"]
     completed=row["status"]=="completed"
     result={"id":str(row["id"]),"mode":row["mode"],"status":row["status"],"subject":row["subject"],
-        "grade":row["grade"],"topic":row["topic"],"version":row["version"],"answered":len(answers),
+        "grade":row["grade"],"topic":row["topic"],"kind":qs[0].get("filter_kind","event"),"errors_only":qs[0].get("errors_only",False),"version":row["version"],"answered":len(answers),
         "total":10 if row["mode"]=="exam" else None,"question":None,"feedback":None,
         "score":row["score"] if completed and row["mode"]=="exam" else None,"result":None}
     if row["status"]=="active":
@@ -100,7 +111,13 @@ def start(data:Start,request:Request,response:Response,db=Depends(database)):
         return view(row)
     db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
     targets,whole=pool(db,data.subject,data.grade,data.topic)
-    questions=generate(targets,whole,limit=10 if data.mode=="exam" else 1)
+    if data.errors_only and data.mode!="training":
+        raise HTTPException(422,"Error practice is training only")
+    if data.errors_only:
+        targets=unresolved(db,uid,targets)
+    questions=generate(targets,whole,limit=10 if data.mode=="exam" else 1,kind=data.kind)
+    for q in questions:
+        q.update(filter_kind=data.kind,errors_only=data.errors_only)
     if not questions or data.mode=="exam" and len(questions)!=10:
         raise HTTPException(409,detail={"code":"insufficient_questions","available":len(questions),"required":10 if data.mode=="exam" else 1})
     sid=uuid4()
@@ -171,13 +188,24 @@ def advance(sid:UUID,data:Advance,request:Request,response:Response,db=Depends(d
     # Keep only the current question in the training session; history is normalized.
     recent=list(db.scalars(select(attempts.c.knowledge_item_id).where(attempts.c.session_id==sid)
         .order_by(attempts.c.answered_at.desc(),attempts.c.id).limit(20)))
+    kind=row["questions"][-1].get("filter_kind","event")
+    errors_only=row["questions"][-1].get("errors_only",False)
+    if errors_only:
+        targets=unresolved(db,uid,targets)
+        if not targets:
+            db.execute(update(sessions).where(sessions.c.id==sid).values(status="completed",finished_at=datetime.now(UTC),version=row["version"]+1))
+            new=owner_row(db,uid,sid)
+            db.commit()
+            return view(new)
     candidates=[]
     for count in (len(recent),1,0):
-        candidates=generate(targets,whole,recent[:count],limit=1)
+        candidates=generate(targets,whole,recent[:count],limit=1,kind=kind)
         if candidates:
             break
     if not candidates:
         raise HTTPException(409,detail={"code":"insufficient_questions","available":0,"required":1})
+    for q in candidates:
+        q.update(filter_kind=kind,errors_only=errors_only)
     db.execute(update(sessions).where(sessions.c.id==sid).values(questions=candidates,answers={},version=row["version"]+1))
     new=owner_row(db,uid,sid)
     db.commit()
@@ -230,3 +258,43 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
     return {"materials":len(ids),"learned":learned,"modes":counts,"weak_topics":weak,
         "exams":[{"id":str(r["id"]),"score":r["score"],"finished_at":r["finished_at"].isoformat()} for r in recent],
         "mistakes":[{**feedback(r["question"],r["selected_index"]),"answered_at":r["answered_at"].isoformat()} for r in mistakes]}
+
+@router.get("/knowledge-map")
+def knowledge_map(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
+                  grade:Annotated[int,Query(ge=5,le=11)],kind:Kind="all",db=Depends(database)):
+    uid=require_account(request,db).id
+    no_cache(response)
+    rows,_=pool(db,subject,grade,None)
+    rows=[r for r in rows if matches_type(r,kind)]
+    ids={r["id"]:r["semantic_revision"] for r in rows}
+    queue,*_=queue_data(db,uid,subject,grade,None,datetime.now(UTC),kind)
+    due={UUID(c["knowledge_item_id"]) for c in queue if c["category"] in {"changed","error","due"}}
+    learned={r["knowledge_item_id"] for r in db.execute(select(progress).where(progress.c.user_id==uid,
+        progress.c.knowledge_item_id.in_(list(ids)))).mappings() if ids.get(r["knowledge_item_id"])==r["semantic_revision"]}
+    last=db.execute(select(attempts.c.knowledge_item_id,attempts.c.semantic_revision,attempts.c.correct)
+        .where(attempts.c.user_id==uid,attempts.c.knowledge_item_id.in_(list(ids))).distinct(attempts.c.knowledge_item_id)
+        .order_by(attempts.c.knowledge_item_id,attempts.c.answered_at.desc(),attempts.c.id.desc())).mappings()
+    answers={r["knowledge_item_id"]:r["correct"] for r in last if ids.get(r["knowledge_item_id"])==r["semantic_revision"]}
+    catalog=catalog_topics(db,subject,grade)
+    topics=catalog["topics"] if catalog else []
+    members={t["id"]:set() for t in topics}
+    for r in db.execute(select(item_topics.c.topic_id,item_topics.c.knowledge_item_id)
+        .where(item_topics.c.knowledge_item_id.in_(list(ids)))).mappings():
+        key=str(r["topic_id"])
+        if key in members:
+            members[key].add(r["knowledge_item_id"])
+    # Roll up each direct membership to visible ancestors; sets avoid double counting.
+    parents={t["id"]:t["parent_id"] for t in topics}
+    for key,values in list(members.items()):
+        parent=parents[key]
+        while parent in members:
+            members[parent].update(values)
+            parent=parents[parent]
+    result=[]
+    for t in topics:
+        m=members[t["id"]]
+        tested=m.intersection(answers)
+        result.append(dict(code=t["code"],name=t["name"],parent_id=t["parent_id"],id=t["id"],materials=len(m),
+            reviewed=len(m&learned),tested=len(tested),correct=sum(answers[i] for i in tested),
+            errors=sum(not answers[i] for i in tested),due=len(m&due)))
+    return {"topics":result,"errors":sum(not v for v in answers.values())}

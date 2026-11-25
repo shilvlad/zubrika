@@ -28,3 +28,15 @@ class GeneratorTests(unittest.TestCase):
                    description="x",semantic_revision=1,attributes={"year":i+1500}) for i in range(12)]
         self.assertEqual(generate(rows[:2],rows),[])
         self.assertEqual(year_label(-44),"44 год до н. э.")
+
+    def test_types(self):
+        terms=[dict(id=uuid4(),type="term",title=f"Term {i}",description=f"Definition {i}",semantic_revision=1,attributes={}) for i in range(12)]
+        rows=generate(terms,terms,kind="term",limit=10,rng=Random(3))
+        self.assertEqual(len(rows),10)
+        for q in rows:
+            self.assertEqual(len(set(q["options"])),4)
+            self.assertEqual(q["direction"],"description_to_title")
+        self.assertEqual(generate(terms,terms,kind="event"),[])
+        self.assertEqual(generate(terms[:3],terms[:3],kind="all"),[])
+        terms[1]["description"]=terms[0]["description"]
+        self.assertEqual(generate(terms[:2],terms,kind="term"),[])

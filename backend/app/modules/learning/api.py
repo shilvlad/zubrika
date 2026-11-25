@@ -35,7 +35,9 @@ def available(db,subject,grade,topic):
         raise HTTPException(404,"Subject not found")
     return rows
 
-def queue_data(db,uid,subject,grade,topic,now):
+Kind=Literal["all","event","term","person","phenomenon","period","document","organization","cause_consequence","geography"]
+
+def queue_data(db,uid,subject,grade,topic,now,kind="all"):
     _,settings=get_profile(db,uid)
     start,end,day=day_window(now,settings.timezone)
     limit=settings.daily_review_limit or DEFAULT_LIMIT
@@ -50,6 +52,8 @@ def queue_data(db,uid,subject,grade,topic,now):
     result=[]
     priorities={"changed":0,"error":1,"due":2,"new":3,"later_today":4,"future":5}
     for item in available(db,subject,grade,topic):
+        if kind!="all" and item["type"]!=kind:
+            continue
         state=states.get(item["id"])
         category=classify(state,item["semantic_revision"],now,end)
         error=errors.get(item["id"])
@@ -69,9 +73,9 @@ def queue_data(db,uid,subject,grade,topic,now):
 @router.get("/cards")
 def cards(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
-          mode:Literal["all","due","today","favorites"]="all",db=Depends(database)):
+          mode:Literal["all","due","today","favorites"]="all",kind:Kind="all",db=Depends(database)):
     account=require_account(request,db)
-    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC))
+    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
     if mode=="due":
         result=[c for c in result if c["due"]]
     elif mode=="today":
@@ -83,9 +87,9 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
 
 @router.get("/today")
 def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
-          grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,db=Depends(database)):
+          grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,kind:Kind="all",db=Depends(database)):
     account=require_account(request,db)
-    rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC))
+    rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
     counts={k:sum(c["category"]==k for c in rows) for k in ("changed","error","due","new","later_today","future")}
     response.headers["Cache-Control"]="no-store"
     return {**counts,"favorites":sum(c["favorite"] for c in rows),"reviewed_today":len(reviewed),

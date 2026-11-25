@@ -10,11 +10,15 @@ interface ImportJob {id:string;file_checksum:string;import_mode:string;status:st
 interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
 interface HostMetrics {status:"ok"|"stale"|"unavailable";sampled_at?:number;cpu_percent?:number|null;cores?:number;memory_total?:number;memory_available?:number;swap_total?:number;swap_free?:number;disk_total?:number;disk_available?:number;load?:number[];uptime_seconds?:number}
 type StudyMode="today"|"all"|"due"|"favorites";
+const kinds=[["all","Все типы"],["event","Исторические даты и события"],["term","Термины"],["person","Личности"],["phenomenon","Явления"],["period","Периоды"],["document","Документы"],["organization","Организации"],["cause_consequence","Причины и последствия"],["geography","География"]] as const;
+type KnowledgeKind=typeof kinds[number][0];
+interface KnowledgeTopic {id:string;parent_id:string|null;code:string;name:string;materials:number;reviewed:number;tested:number;correct:number;errors:number;due:number}
+interface KnowledgeMap {topics:KnowledgeTopic[];errors:number}
 interface DailyQueue {error:number;changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
 type TestMode="training"|"exam";
 interface Question {id:string;prompt:string;options:string[];direction:string}
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
-interface TestSession {id:string;mode:TestMode;status:"active"|"completed"|"abandoned";subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
+interface TestSession {id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
 type Mode = "login" | "register" | "verify";
 type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin";
@@ -134,10 +138,11 @@ createApp({
         h("p",{class:"hint"},"Замер: "+new Date(m.sampled_at!*1000).toLocaleString("ru-RU")+" · CPU за интервал сбора; диск — занято и зарезервировано.")
       ]);
     }
+    const kind=ref<KnowledgeKind>("all"), errorsOnly=ref(false), knowledgeMap=ref<KnowledgeMap|null>(null), mapError=ref("");
     const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<StudyMode>("today"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
     const dailyQueue=ref<DailyQueue|null>(null), queueError=ref("");
     let queueRequest=0, studyGeneration=0, reviewRequest="", pendingRating=0;
-    function studyFilter(){return "subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
+    function studyFilter(){return "subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
     async function loadQueue(){
       const id=++queueRequest;
       dailyQueue.value=null;queueError.value="";
@@ -160,14 +165,14 @@ createApp({
     }
     function clearStudy(){studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";pendingRating=0;}
     watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
-    watch([studyTopic,studyMode],clearStudy);
-    watch([selectedSubject,catalogGrade,studyTopic,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
+    watch([studyTopic,studyMode,kind],clearStudy);
+    watch([selectedSubject,catalogGrade,studyTopic,kind,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
     watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(profile.value)void loadDbSize();});
     async function loadDbSize(){try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
     async function startStudy(){
       clearStudy();const g=studyGeneration;studyBusy.value=true;
       try{
-        const rows=await api<StudyCard[]>("/learning/cards?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&mode="+studyMode.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
+        const rows=await api<StudyCard[]>("/learning/cards?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&mode="+studyMode.value+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
         if(g!==studyGeneration)return;
         studyCards.value=rows;studyStarted.value=true;
       }catch(e){if(g===studyGeneration)studyError.value=e instanceof Error?e.message:"Ошибка загрузки";}
@@ -183,12 +188,14 @@ createApp({
         const r=await api<{next_review_at:string}>("/learning/review","POST",{request_id:reviewRequest,knowledge_item_id:card.knowledge_item_id,card_id:card.card_id,direction:card.direction,semantic_revision:card.semantic_revision,version:card.version,rating,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null});
         if(g!==studyGeneration)return;
         studyNotice.value="Следующее повторение: "+new Date(r.next_review_at).toLocaleString("ru-RU");
-        studyIndex.value++;flipped.value=false;reviewRequest="";pendingRating=0;void loadQueue();
+        studyIndex.value++;flipped.value=false;reviewRequest="";pendingRating=0;void loadQueue();void loadMap();
       }catch(e){if(g===studyGeneration)studyError.value="Не удалось сохранить ответ. Повторите ту же оценку или начните заново.";}
       finally{if(g===studyGeneration)studyBusy.value=false;}
     }
     const testMode=ref<TestMode>("training"),testSession=ref<TestSession|null>(null),testBusy=ref(false),testError=ref(""),stats=ref<Statistics|null>(null),statsError=ref("");
-    let testGeneration=0,statsGeneration=0;
+    let testGeneration=0,statsGeneration=0,mapGeneration=0;
+    async function loadMap(){const g=++mapGeneration;knowledgeMap.value=null;mapError.value="";if(!profile.value||!selectedSubject.value)return;try{const result=await api<KnowledgeMap>("/assessment/knowledge-map?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&kind="+kind.value);if(g===mapGeneration&&profile.value)knowledgeMap.value=result;}catch{if(g===mapGeneration)mapError.value="Не удалось загрузить карту знаний.";}}
+    watch([selectedSubject,catalogGrade,kind,()=>profile.value?.email],()=>void loadMap());
     function resetTest(){testGeneration++;testSession.value=null;testBusy.value=false;testError.value="";}
     async function loadStats(){
       const g=++statsGeneration;stats.value=null;statsError.value="";
@@ -199,12 +206,12 @@ createApp({
     async function testAction(action:()=>Promise<TestSession|null>){
       if(testBusy.value)return;
       const g=testGeneration;testBusy.value=true;testError.value="";
-      try{const r=await action();if(g!==testGeneration)return;testSession.value=r;void loadStats();void loadQueue();}
+      try{const r=await action();if(g!==testGeneration)return;testSession.value=r;void loadStats();void loadQueue();void loadMap();}
       catch(e){if(g===testGeneration)testError.value=e instanceof Error?e.message:"Ошибка тестирования.";}
       finally{if(g===testGeneration)testBusy.value=false;}
     }
     function resumeTest(){void testAction(()=>api<TestSession|null>("/assessment/active?mode="+testMode.value));}
-    function startTest(){void testAction(()=>api<TestSession>("/assessment/start","POST",{mode:testMode.value,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null}));}
+    function startTest(){void testAction(()=>api<TestSession>("/assessment/start","POST",{mode:testMode.value,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null,kind:kind.value,errors_only:testMode.value==="training"&&errorsOnly.value}));}
     function answerTest(index:number){const s=testSession.value;if(s?.question&&!s.feedback)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/answer","POST",{question_id:s.question!.id,selected_index:index,version:s.version}));}
     function nextTest(){const s=testSession.value;if(s)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/next","POST",{version:s.version}));}
     function abandonTest(){const s=testSession.value;if(s&&window.confirm("Завершить текущий раунд? Незаконченная контрольная не оценивается."))void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/abandon","POST",{}));}
@@ -213,22 +220,24 @@ createApp({
       const s=testSession.value;
       return h("section",{class:"assessment"},[
         h("h2",page.value==="exam"?"Проверь себя":"Потренируйся"),
-        h("p",{class:"hint"},"Активный раунд сохраняет исходный предмет, класс и тему."),
+        h("p",{class:"hint"},"Активный раунд сохраняет исходные фильтры. Чтобы изменить их, завершите раунд."),
+        page.value==="training"?h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:errorsOnly.value,disabled:testBusy.value||s?.status==="active",onChange:(e:Event)=>errorsOnly.value=(e.target as HTMLInputElement).checked}),"Только работа над ошибками"]):null,
         h("button",{type:"button",class:"primary",disabled:testBusy.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
         h("button",{type:"button",class:"secondary",disabled:testBusy.value,onClick:resumeTest},"Возобновить раунд"),
         testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
         s?.status==="active"?h("article",{class:"test-question"},[
-          h("p",{class:"hint"},s.subject+" · "+s.grade+" класс"+(s.topic?" · "+s.topic:"")),
+          h("p",{class:"hint"},s.subject+" · "+s.grade+" класс"+(s.topic?" · "+s.topic:"")+" · "+(kinds.find(k=>k[0]===(s.kind??"event"))?.[1]??"")+(s.errors_only?" · Работа над ошибками":"")),
           h("p",{class:"hint"},s.mode==="exam"?"Вопрос "+(s.answered+1)+" из 10":"Тренировка без оценки"),s.mode==="exam"?h("progress",{max:10,value:s.answered,"aria-label":"Выполнено вопросов"}):null,
           s.feedback?feedbackView(s.feedback):s.question?[h("h3",s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
           s.feedback?h("button",{type:"button",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос"):null,
           h("button",{type:"button",disabled:testBusy.value,onClick:abandonTest},s.mode==="exam"?"Отменить контрольную":"Завершить тренировку")
-        ]):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(feedbackView)]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
+        ]):s?.status==="completed"&&s.mode==="training"?h("p",{class:"ok",role:"status"},"Работа над ошибками завершена: все доступные ошибки исправлены."):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(feedbackView)]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
       ]);
     }
     const historicalResult=ref<TestSession|null>(null), historyError=ref("");
     async function showResult(id:string){historicalResult.value=null;historyError.value="";try{historicalResult.value=await api<TestSession>("/assessment/sessions/"+id);}catch{historyError.value="Не удалось открыть результат.";}}
     watch(()=>profile.value?.email,()=>{historicalResult.value=null;historyError.value="";});
+    function knowledgePanel(){const m=knowledgeMap.value;return h("section",{class:"assessment"},[h("h2","Карта знаний"),h("p",{class:"hint"},"Охват — карточки с актуальным прогрессом. Успешность — последние ответы по проверенным материалам, не оценка освоения."),mapError.value?h("p",{class:"error"},mapError.value):null,m?h("p","Ошибок для тренировки: "+m.errors):h("p","Загрузка…"),m?h("button",{type:"button",class:"secondary",onClick:()=>{errorsOnly.value=true;studyTopic.value="";go("training");}},"Работа над ошибками"):null,...(m?.topics??[]).filter(t=>t.materials>0).map(t=>h("article",{class:"test-feedback",key:t.id},[h("strong",t.name),h("p","Охват: "+t.reviewed+" / "+t.materials),h("progress",{max:t.materials,value:t.reviewed,"aria-label":"Охват "+t.name}),h("p","Верно по последним ответам: "+t.correct+" / "+t.tested+" · К повторению: "+t.due),h("button",{type:"button",class:"secondary",onClick:()=>{studyTopic.value=t.code;go("study");}},"Учить тему"),h("button",{type:"button",class:"secondary",onClick:()=>{studyTopic.value=t.code;errorsOnly.value=false;go("training");}},"Тренировать")]))]);}
     function statsPanel(){
       const s=stats.value;
       return h("section",{class:"assessment"},[h("h2","Моя статистика"),h("button",{type:"button",onClick:()=>void loadStats()},"Обновить статистику"),
@@ -243,7 +252,7 @@ createApp({
         ]:null]);
     }
     watch(testMode,()=>{resetTest();if(profile.value)resumeTest();});
-    watch(page,p=>{if(p==="training"||p==="exam"){if(testMode.value!==p)testMode.value=p;else if(!testSession.value)resumeTest();}if(p==="progress")void loadStats();if(p==="admin"&&profile.value?.is_admin){void loadMonitoring();void loadHistory();}});
+    watch(page,p=>{if(p==="training"||p==="exam"){if(testMode.value!==p)testMode.value=p;else if(!testSession.value)resumeTest();}if(p==="progress"){void loadStats();void loadMap();}if(p==="admin"&&profile.value?.is_admin){void loadMonitoring();void loadHistory();}});
     watch(()=>profile.value?.email,(v,old)=>{if(!v){page.value="home";location.hash="home";}else if(!old){if(page.value==="admin"&&!profile.value?.is_admin)go("home");if(page.value==="exam")testMode.value="exam";}});
     watch(()=>profile.value?.email,()=>{resetTest();if(profile.value)resumeTest();});
     watch([selectedSubject,catalogGrade,()=>profile.value?.email],()=>void loadStats());
@@ -309,6 +318,7 @@ createApp({
       h("div",{class:"filter-grid"},[
         h("label",["Предмет",h("select",{value:selectedSubject.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>selectedSubject.value=(e.target as HTMLSelectElement).value},subjects.value.map(s=>h("option",{value:s.code},s.name)))]),
         h("label",["Класс",h("select",{value:catalogGrade.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>catalogGrade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},(i+5)+" класс")))]),
+        h("label",["Тип материала",h("select",{value:kind.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>kind.value=(e.target as HTMLSelectElement).value as KnowledgeKind},kinds.map(k=>h("option",{value:k[0]},k[1])))]),
         h("label",{class:"topic-filter"},["Тема",h("select",{value:studyTopic.value,disabled:studyBusy.value||testBusy.value||catalogLoading.value,onChange:(e:Event)=>studyTopic.value=(e.target as HTMLSelectElement).value},[h("option",{value:""},"Все темы"),...(catalog.value?.topics??[]).map(t=>h("option",{value:t.code},t.name))])])
       ]),
       catalogLoading.value?h("p",{class:"hint"},"Загрузка тем…"):catalogError.value?h("p",{class:"error"},catalogError.value):!catalog.value?.topics.length?h("p",{class:"hint"},"Для этого класса пока нет опубликованных тем."):null
@@ -387,7 +397,7 @@ createApp({
       const p=page.value==="admin"&&!profile.value.is_admin?"home":page.value;
       const nav:Page[]=profile.value.is_admin?["home","study","training","exam","progress","profile","admin"]:["home","study","training","exam","progress","profile"];
       return h("div",{class:"app-shell"},[
-        h("a",{class:"skip-link",href:"#page-title"},"К основному содержанию"),
+        h("a",{class:"skip-link",href:"#page-title",onClick:(e:Event)=>{e.preventDefault();document.getElementById("page-title")?.focus();}},"К основному содержанию"),
         h("aside",{class:"sidebar"},[
           h("button",{class:"brand",type:"button",onClick:()=>go("home")},[h("span",{class:"brand-mark"},"Z"),h("span",[h("strong","Zubrika"),h("small","Учись в своём темпе")])]),
           h("nav",{"aria-label":"Основная навигация"},nav.map(navItem)),
@@ -398,7 +408,7 @@ createApp({
           h("div",{class:"page-header"},[h("p",{class:"eyebrow"},"ZUBRIKA / "+(p==="home"?"ОБЗОР":"УЧЕБНОЕ ПРОСТРАНСТВО")),h("h1",{id:"page-title",tabindex:-1},pageLabels[p])]),
           ...alertPanel(),
           ["home","study","training","exam","progress"].includes(p)?filterPanel():null,
-          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?statsPanel():p==="profile"?h("section",{class:"settings-card"},[profilePanel(),profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Управление и технический статус"):null]):adminPanel()
+          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Управление и технический статус"):null]):adminPanel()
         ]),
         h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},(["home","study","training","exam","progress"] as Page[]).map(navItem))
       ]);
