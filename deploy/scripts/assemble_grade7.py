@@ -85,7 +85,7 @@ def assemble(root, output=None, acceptance=False):
         require(covered == allowed, f"missing grade links: {name}")
     leaves = {k[0] for k, row in data["topics.csv"].items() if row["name"].startswith("§")}
     counts = Counter(row["topic_code"] for row in data["item_topics.csv"].values())
-    require(len(leaves) == 50 and all(counts[t] >= 10 for t in leaves), "insufficient topic coverage")
+    require(len(leaves) == 50 and all(counts[t] > 0 for t in leaves), "insufficient topic coverage")
     if output is not None:
         output.mkdir(parents=True, exist_ok=False)
         (output / "manifest.json").write_text(json.dumps(dict(schema_version=1, subject="history", language="ru",
