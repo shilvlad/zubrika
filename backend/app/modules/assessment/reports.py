@@ -7,7 +7,7 @@ from pydantic import BaseModel,Field
 from sqlalchemy import select,update,text
 from sqlalchemy.dialects.postgresql import insert
 from app.modules.identity.api import database,local_enabled,require_account
-from app.modules.identity.roles import is_admin
+from app.modules.identity.roles import has_permission,log_action
 from app.modules.assessment.models import attempts,reports
 from app.modules.content.knowledge import items
 
@@ -23,9 +23,9 @@ class ResolveInput(BaseModel):
     status:Literal["resolved","rejected"]
     resolution:Annotated[str,Field(min_length=1,max_length=1000)]
 
-def admin(request,db):
+def admin(request,db,permission="reports.view"):
     account=require_account(request,db)
-    if not is_admin(db,account.id):
+    if not has_permission(db,account.id,permission):
         raise HTTPException(403,"Administrator access required")
     return account
 
@@ -70,18 +70,19 @@ def list_reports(request:Request,response:Response,status:Status="open",
 
 @router.put("/admin/question-reports/{qid}")
 def resolve(qid:UUID,data:ResolveInput,request:Request,response:Response,db=Depends(database)):
-    actor=admin(request,db)
+    actor=admin(request,db,"reports.resolve")
     note=data.resolution.strip()
     if not note:
         raise HTTPException(422,"Resolution required")
     # Serialize role revocation with admin writes.
     db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-    if not is_admin(db,actor.id):
+    if not has_permission(db,actor.id,"reports.resolve"):
         raise HTTPException(403,"Administrator access required")
     changed=db.execute(update(reports).where(reports.c.attempt_id==qid,reports.c.status=="open")
         .values(status=data.status,resolution=note,resolved_by=actor.id,resolved_at=datetime.now(UTC)))
     if changed.rowcount!=1:
         raise HTTPException(409,"Report missing or already closed")
+    log_action(db,actor.id,"reports.resolve",qid,{"status":data.status,"resolution":note})
     db.commit()
     response.headers["Cache-Control"]="no-store"
     return {"status":data.status}

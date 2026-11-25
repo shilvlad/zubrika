@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from starlette.concurrency import run_in_threadpool
 from app.db import Base
 from app.modules.identity.api import local_enabled,require_account,database,session_factory
-from app.modules.identity.roles import is_admin
+from app.modules.identity.roles import is_admin,has_permission,log_action
 from app.modules.identity.models import Account
 from app.modules.content.import_csv import HEADERS,ImportFailure,load_bundle,apply
 
@@ -32,6 +32,12 @@ def admin(request,db):
     account=require_account(request,db)
     if not is_admin(db,account.id):
         raise HTTPException(403,"Administrator access required")
+    return account
+
+def content_operator(request,db,publish=False):
+    account=require_account(request,db)
+    if not has_permission(db,account.id,"content.import") or publish and not has_permission(db,account.id,"content.publish"):
+        raise HTTPException(403,"Content permission required")
     return account
 
 def read_zip(payload):
@@ -77,7 +83,7 @@ def process(account_id,payload,publish,mode,preview_id):
         db.execute(text("SET LOCAL lock_timeout = '10s'"))
         db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
         account=db.get(Account,account_id)
-        if not account or account.status!="active" or not account.email_verified_at or not is_admin(db,account_id):
+        if not account or account.status!="active" or not account.email_verified_at or not has_permission(db,account_id,"content.import") or publish and not has_permission(db,account_id,"content.publish"):
             raise HTTPException(403,"Administrator access required")
         prior=None
         if mode=="upsert":
@@ -106,12 +112,13 @@ def process(account_id,payload,publish,mode,preview_id):
         except SQLAlchemyError:
             values["error"]="Database rejected import; content changes rolled back"
         db.execute(insert(jobs).values(**values))
+        log_action(db,account_id,"content.import."+mode,jid,{"status":values["status"],"checksum":checksum,"publish":publish,"counts":values["counts"]})
         db.commit()
         return serialize(db.execute(select(jobs).where(jobs.c.id==jid)).mappings().one())
 
 @router.get("/imports")
 def history(request:Request,response:Response,db=Depends(database)):
-    admin(request,db)
+    content_operator(request,db)
     response.headers["Cache-Control"]="no-store"
     return [serialize(row) for row in db.execute(select(jobs).order_by(jobs.c.created_at.desc(),jobs.c.id).limit(50)).mappings()]
 
@@ -123,7 +130,7 @@ async def upload(mode:str,request:Request,response:Response,allow_publish:bool=F
         raise HTTPException(415,"Expected application/zip")
     def identify():
         with session_factory()() as db:
-            return admin(request,db).id
+            return content_operator(request,db,allow_publish).id
     account_id=await run_in_threadpool(identify)
     body=bytearray()
     async for chunk in request.stream():

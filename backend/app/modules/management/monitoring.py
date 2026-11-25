@@ -5,7 +5,9 @@ import time
 from pathlib import Path
 from fastapi import APIRouter,Depends,Request,Response
 from app.modules.identity.api import local_enabled,database
-from app.modules.management.import_web import admin
+from fastapi import HTTPException
+from app.modules.identity.api import require_account
+from app.modules.identity.roles import has_permission
 
 router=APIRouter(prefix="/api/v1/admin",dependencies=[Depends(local_enabled)])
 PATH=Path("/run/zubrika-monitoring/host.json")
@@ -46,6 +48,7 @@ def read_snapshot(path=PATH,now=None):
 
 @router.get("/monitoring")
 def monitoring(request:Request,response:Response,db=Depends(database)):
-    admin(request,db)
+    actor=require_account(request,db)
+    if not has_permission(db,actor.id,"system.monitor"):raise HTTPException(403,"Monitoring permission required")
     response.headers["Cache-Control"]="no-store"
     return read_snapshot()
