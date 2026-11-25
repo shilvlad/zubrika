@@ -51,3 +51,17 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1{font-size:clamp(1.8rem,4vw,2.5rem);letter-s
   .study-active .flip-face{min-height:clamp(190px,32vh,270px);padding:16px;gap:12px}
   .study-active .flip-text{font-size:clamp(1.2rem,5vw,1.75rem)}
 }
+
+/* Focused assessment: no setup controls above the active question. */
+.assessment-active{padding:0;border:0;background:transparent;box-shadow:none;max-width:760px;margin-inline:auto}
+.assessment-active .test-question{margin:0;padding:clamp(12px,2.6vw,24px);background:var(--panel);box-shadow:var(--shadow)}
+.assessment-round-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.assessment-round-meta strong{font-size:.84rem;font-variant-numeric:tabular-nums}
+.assessment-active .test-question progress{margin:8px 0 12px}
+.assessment-active .test-question h3{margin:12px 0 14px}
+.assessment-active .test-option{margin:8px 0;min-height:48px}
+.assessment-active .next-question{width:100%;margin:8px 0}
+.assessment-active .round-finish{width:100%;margin-top:10px}
+.assessment-active .round-context{margin-top:12px;padding-top:10px}
+.assessment-setup>button{margin:6px 8px 6px 0}
+@media(max-width:760px){.assessment-setup>button{width:100%;margin:5px 0}.assessment-active .test-question{padding:12px}.assessment-active .test-option{padding:10px;min-height:48px}.assessment-active .test-question h3{font-size:1.2rem}}
