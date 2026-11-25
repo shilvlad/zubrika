@@ -43,7 +43,7 @@ def catalog_topics(db: Session, subject_code: str, grade: int):
 
 
 def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False):
-    from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources
+    from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources, manual
     catalog = catalog_topics(db, subject_code, grade)
     if catalog is None:
         return None
@@ -78,5 +78,5 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                           Curriculum.status == "active").exists())
         .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
     if internal:
-        query=query.add_columns(items.c.id,items.c.semantic_revision)
+        query=query.outerjoin(manual,(manual.c.knowledge_item_id==items.c.id)&(manual.c.semantic_revision==items.c.semantic_revision)).add_columns(items.c.id,items.c.semantic_revision,manual.c.card.label('manual_card'),manual.c.question.label('manual_question'))
     return [dict(r) for r in db.execute(query).mappings()]

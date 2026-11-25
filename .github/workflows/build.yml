@@ -104,6 +104,7 @@ jobs:
           docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
           python3 deploy/scripts/test_rbac_flow.py
           python3 deploy/scripts/test_personal_flow.py
+          python3 deploy/scripts/test_final_p1_flow.py
           docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
       - name: Validate deployment syntax
         run: |

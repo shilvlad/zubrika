@@ -11,12 +11,14 @@ def day_window(now,timezone):
     end=datetime.combine(local.date()+timedelta(days=1),time.min,zone).astimezone(UTC)
     return start,end,local.date().isoformat()
 
-def classify(state,semantic_revision,now,end):
+def classify(state,semantic_revision,now,end,start=None):
     if state is None:
         return "new"
     if state["semantic_revision"]!=semantic_revision:
         return "changed"
     due=state["next_review_at"]
+    if start is not None and due<start:
+        return "overdue"
     if due<=now:
         return "due"
     if due<end:
@@ -29,7 +31,7 @@ def daily_selection(cards,reviewed,limit):
     remaining=max(0,limit-len(reviewed))
     result=[]
     for card in cards:
-        if card["category"] in {"changed","error","due"}:
+        if card["category"] in {"changed","error","overdue","due"}:
             result.append(card)
         elif card["category"]=="new" and remaining:
             result.append(card)

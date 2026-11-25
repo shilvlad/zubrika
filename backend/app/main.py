@@ -35,6 +35,8 @@ from app.modules.users.decks import router as decks_router
 app.include_router(decks_router)
 from app.modules.content.editor import router as editor_router
 app.include_router(editor_router)
+from app.modules.users.study_tools import router as study_tools_router
+app.include_router(study_tools_router)
 
 from fastapi import Depends, Request, Response
 from app.modules.identity.api import database, local_enabled, require_account

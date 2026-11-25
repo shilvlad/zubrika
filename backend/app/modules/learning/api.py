@@ -17,7 +17,11 @@ from app.modules.learning.scheduler import review,configuration,VERSION
 router=APIRouter(prefix="/api/v1/learning",dependencies=[Depends(local_enabled)])
 def card_for(item,direction):
     year=item["attributes"].get("year")
-    if direction=="reverse":
+    if item.get("manual_card"):
+        manual=item["manual_card"]
+        front,back=manual["front"],manual["back"]
+        if direction=="reverse":front,back=back,front
+    elif direction=="reverse":
         if item["type"]!="term":
             return None
         front,back=item["description"],item["title"]
@@ -28,7 +32,7 @@ def card_for(item,direction):
         front,back=item["title"],item["description"]
     return {"card_id":str(uuid5(NAMESPACE_URL,f"zubrika:{item['id']}:{direction}")),
         "knowledge_item_id":str(item["id"]),"direction":direction,"front":front,"back":back,
-        "explanation":item["description"],"semantic_revision":item["semantic_revision"]}
+        "explanation":(item.get("manual_card") or {}).get("explanation",item["description"]),"semantic_revision":item["semantic_revision"]}
 
 def available(db,subject,grade,topic):
     rows=catalog_items(db,subject,grade,topic,None,0,internal=True)
@@ -51,7 +55,7 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all"):
         .order_by(attempts.c.knowledge_item_id,attempts.c.answered_at.desc(),attempts.c.id.desc())).mappings()
     errors={r["knowledge_item_id"]:r for r in latest_attempts if not r["correct"]}
     result=[]
-    priorities={"changed":0,"error":1,"due":2,"new":3,"later_today":4,"future":5}
+    priorities={"overdue":0,"changed":1,"error":2,"due":3,"new":4,"later_today":5,"future":6}
     hidden=excluded_ids(db,uid)
     for item in available(db,subject,grade,topic):
         if settings.honor_exclusions and item["id"] in hidden:
@@ -59,14 +63,14 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all"):
         if kind!="all" and item["type"]!=kind:
             continue
         state=states.get(item["id"])
-        category=classify(state,item["semantic_revision"],now,end)
+        category=classify(state,item["semantic_revision"],now,end,start)
         error=errors.get(item["id"])
-        if category!="changed" and error and error["semantic_revision"]==item["semantic_revision"] and (state is None or state["updated_at"]<error["answered_at"]):
+        if category not in {"changed","overdue"} and error and error["semantic_revision"]==item["semantic_revision"] and (state is None or state["updated_at"]<error["answered_at"]):
             category="error"
-        direction="reverse" if item["type"]=="term" and state and state["version"]%2 else "forward"
+        direction="reverse" if (item["type"]=="term" or item.get("manual_card")) and state and state["version"]%2 else "forward"
         card=card_for(item,direction)
         card.update(version=state["version"] if state else 0,
-                    due=category in {"new","changed","due","error"},category=category,
+                    due=category in {"new","changed","overdue","due","error"},category=category,
                     favorite=item["id"] in starred,excluded=item["id"] in hidden,
                     next_review_at=state["next_review_at"].isoformat() if state else None,
                     priority=priorities[category])
@@ -77,24 +81,40 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all"):
 @router.get("/cards")
 def cards(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
-          mode:Literal["all","due","today","favorites"]="all",kind:Kind="all",db=Depends(database)):
+          mode:Literal["all","due","today","favorites","difficult"]="all",kind:Kind="all",order:Literal["priority","sequential","random"]="priority",offset:Annotated[int,Query(ge=0,le=100000)]=0,skip:Annotated[str,Query(max_length=18500)]="",collection:UUID|None=None,db=Depends(database)):
     account=require_account(request,db)
     result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
-    if mode=="due":
+    if collection:
+        from app.modules.users.study_tools import collection_ids
+        selected=collection_ids(db,account.id,collection)
+        result=[c for c in result if c["knowledge_item_id"] in selected]
+    if mode=="difficult":
+        result=[c for c in result if c["category"] in {"error","changed","overdue"}]
+    elif mode=="due":
         result=[c for c in result if c["due"]]
     elif mode=="today":
         result=daily_selection(result,reviewed,limit)
     elif mode=="favorites":
         result=[c for c in result if c["favorite"]]
     response.headers["Cache-Control"]="no-store"
-    return result[:100]
+    if skip:
+        try:skipped={str(UUID(v)) for v in skip.split(",")}
+        except ValueError:raise HTTPException(422,"Invalid skipped material IDs")
+        if len(skipped)>500:raise HTTPException(422,"Too many skipped materials")
+        result=[c for c in result if c["knowledge_item_id"] not in skipped]
+    if mode not in {"today","due"}:
+        if order=="sequential":result.sort(key=lambda c:(c["front"].casefold(),c["card_id"]))
+        elif order=="random":
+            from random import Random
+            Random(str(account.id)+datetime.now(UTC).date().isoformat()).shuffle(result)
+    return result[offset:offset+100]
 
 @router.get("/today")
 def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,kind:Kind="all",db=Depends(database)):
     account=require_account(request,db)
     rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
-    counts={k:sum(c["category"]==k for c in rows) for k in ("changed","error","due","new","later_today","future")}
+    counts={k:sum(c["category"]==k for c in rows) for k in ("changed","error","overdue","due","new","later_today","future")}
     response.headers["Cache-Control"]="no-store"
     return {**counts,"favorites":sum(c["favorite"] for c in rows),"reviewed_today":len(reviewed),
             "daily_limit":limit,"available_now":len(daily_selection(rows,reviewed,limit)),

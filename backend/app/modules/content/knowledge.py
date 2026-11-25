@@ -66,3 +66,5 @@ revisions = table("knowledge_item_revisions",id_col(),fk("knowledge_item_id","kn
 TYPE_NAMES = {"event":"Событие","term":"Термин","person":"Личность","phenomenon":"Явление",
     "period":"Период","document":"Документ","organization":"Организация",
     "cause_consequence":"Причина и следствие","geography":"Географический объект"}
+
+manual=table("manual_materials",Column("knowledge_item_id",Uuid,ForeignKey("content.knowledge_items.id",ondelete="CASCADE"),primary_key=True),Column("card",JSONB),Column("question",JSONB),Column("semantic_revision",Integer,nullable=False),stamp("updated_at"))

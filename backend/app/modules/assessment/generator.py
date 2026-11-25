@@ -10,6 +10,7 @@ def normalized(value):
     return " ".join(value.casefold().split())
 
 def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
+    if limit<=0:return []
     events=[r for r in pool if r["type"]=="event" and type(r["attributes"].get("year")) is int and r["attributes"]["year"]!=0]
     years=sorted({r["attributes"]["year"] for r in events})
     # Ambiguous duplicate titles with different years cannot be used as prompts/options.
@@ -59,7 +60,8 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
             break
     return result
 
-def grade(correct):
+def grade(correct,version="school-10-v1"):
+    if version!="school-10-v1":raise ValueError("Unknown grading policy")
     return 5 if correct>=9 else 4 if correct>=7 else 3 if correct>=5 else 2
 
 def public_question(question):
@@ -70,8 +72,9 @@ KNOWLEDGE_TYPES=("all","event","term","person","phenomenon","period","document",
 def matches_type(row,kind):
     return kind=="all" or row["type"]==kind
 
-def generate(targets,pool,exclude=(),limit=10,rng=RNG,kind="event"):
+def generate_auto(targets,pool,exclude=(),limit=10,rng=RNG,kind="event"):
     """Dates retain their established generator; other types use same-type published descriptions."""
+    if limit<=0:return []
     if kind=="event":
         return generate_dates(targets,pool,exclude,limit,rng)
     result=generate_dates(targets,pool,exclude,len(targets),rng) if kind=="all" else []
@@ -105,3 +108,29 @@ def generate(targets,pool,exclude=(),limit=10,rng=RNG,kind="event"):
         used.add((typ,title))
     rng.shuffle(result)
     return result[:limit]
+
+def generate(targets,pool,exclude=(),limit=10,rng=RNG,kind="event"):
+    # A manual question replaces automatic generation for its knowledge item.
+    if limit<=0:return []
+    blocked=set(exclude)
+    result=[]
+    used=set()
+    for row in targets:
+        q=row.get("manual_question")
+        if not q or row["id"] in blocked or not matches_type(row,kind):continue
+        key=normalized(q["prompt"])
+        if key in used:continue
+        options=list(q["options"]);correct=options[q["correct_index"]];rng.shuffle(options)
+        result.append(dict(id=str(uuid4()),knowledge_item_id=str(row["id"]),semantic_revision=row["semantic_revision"],direction="manual",prompt=q["prompt"],options=options,correct_index=options.index(correct),explanation=q["explanation"],title=row["title"]))
+        used.add(key)
+    auto_targets=[r for r in targets if not r.get("manual_question")]
+    result.extend(generate_auto(auto_targets,pool,exclude,len(auto_targets),rng,kind))
+    rng.shuffle(result)
+    final=[];seen=set();prompts=set()
+    for q in result:
+        key=normalized(q["prompt"])
+        if q["knowledge_item_id"] in seen or key in prompts:continue
+        seen.add(q["knowledge_item_id"]);prompts.add(key);final.append(q)
+        if len(final)>=limit:break
+    return final
+GRADE_VERSION="school-10-v1"
