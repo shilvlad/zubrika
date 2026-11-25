@@ -21,3 +21,11 @@ test-ui-debug:
 .PHONY: ui-admin
 ui-admin:
 	bash deploy/scripts/ui-local.sh admin
+
+.PHONY: test-ui-visual ui-visual-baseline ui-visual-report
+test-ui-visual:
+	cd e2e && npx playwright test -c playwright.visual.config.ts
+ui-visual-baseline:
+	cd e2e && npx playwright test -c playwright.visual.config.ts --update-snapshots=all
+ui-visual-report:
+	cd e2e && npx playwright show-report visual-report
