@@ -108,3 +108,7 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1{font-size:clamp(1.8rem,4vw,2.5rem);letter-s
 .deck-focus .personal-flip{display:grid;align-content:center;gap:16px;text-align:center;background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow);padding:24px;margin:12px 0;min-height:clamp(190px,35vh,320px)}
 .deck-flip-label,.deck-focus .personal-flip small{color:var(--muted);font-size:.78rem;font-weight:500}
 @media(max-width:760px){.deck-surface{padding:12px}.deck-grid{grid-template-columns:1fr}.deck-library,.deck-detail{gap:10px}.deck-metric{padding:10px 8px}.deck-metric strong{font-size:1.4rem}.deck-toolbar .deck-actions{gap:5px}.deck-toolbar button{padding:9px 11px}.deck-tabs button{font-size:.8rem}.deck-mode-tile{padding:10px}}
+
+/* Shared navigation between learning modes and deck libraries. */
+.section-switch{margin:0 auto 14px;width:100%;max-width:940px}.section-switch button{font-size:.95rem}.mobile-nav .nav-item span{white-space:nowrap}
+@media(max-width:360px){.mobile-nav .nav-item{padding-inline:2px}.mobile-nav .nav-item span{font-size:.65rem}}

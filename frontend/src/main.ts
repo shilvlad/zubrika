@@ -631,6 +631,8 @@ createApp({
         h("div",["Схема БД",h("code",health.value?.schema_revision??"—")]),
         h("div",["Версия",h("code",health.value?.version?.slice(0,12)??"—")])
       ]),hostPanel(),button("Обновить статус",()=>{void refresh();void loadDbSize();void loadMonitoring();})]):null]);}
+    function mobileItem(p:Page,label:string,group:Page[],icon=p){const selected=group.includes(page.value);return h("button",{type:"button",class:["nav-item",selected?"selected":""],"aria-current":selected?"page":undefined,onClick:()=>{if(!selected)go(p);}},[glyph(icon),h("span",label)]);}
+    function sectionSwitch(items:{page:Page;label:string}[]){return h("nav",{class:"deck-tabs section-switch","aria-label":"Подразделы"},items.map(item=>h("button",{type:"button",class:page.value===item.page?"active":"","aria-current":page.value===item.page?"page":undefined,disabled:deckBusy.value||testBusy.value,onClick:()=>go(item.page)},item.label)));}
     function navItem(p:Page){return h("button",{type:"button",class:["nav-item",page.value===p?"selected":""],"aria-current":page.value===p?"page":undefined,onClick:()=>go(p)},[glyph(p),h("span",pageLabels[p])]);}
     function modeTile(p:Page,kicker:string,desc:string,color:string){return h("button",{type:"button",class:["mode-tile",color],onClick:()=>go(p)},[
       h("span",{class:"tile-icon"},[glyph(p)]),h("span",{class:"tile-kicker"},kicker),h("strong",pageLabels[p]),h("span",{class:"tile-desc"},desc),h("span",{class:"tile-action"},["Начать",glyph("arrow")])
@@ -675,10 +677,12 @@ createApp({
           h("header",{class:"topbar"},[h("button",{type:"button",class:"mobile-brand",onClick:()=>go("home")},[h("span",{class:"brand-mark"},"Z"),h("strong","Zubrika")]),h("span",{class:"desktop-crumb"},"Учебное пространство"),h("button",{type:"button",class:"profile-link",onClick:()=>go("profile"),"aria-label":"Открыть профиль"},[h("span",{class:"avatar"},(profile.value.display_name.trim().charAt(0)||"У").toUpperCase()),h("span",profile.value.display_name)])]),
           h("div",{class:["page-header",focused?"compact-study-title":""]},[focused?null:h("p",{class:"eyebrow"},"ZUBRIKA / "+(p==="home"?"ОБЗОР":"УЧЕБНОЕ ПРОСТРАНСТВО")),h("h1",{id:"page-title",tabindex:-1},pageLabels[p])]),
           ...alertPanel(),
+          !focused&&(p==="training"||p==="exam")?sectionSwitch([{page:"training",label:"Тренировка"},{page:"exam",label:"Контрольная"}]):null,
+          !focused&&(p==="decks"||p==="community")?sectionSwitch([{page:"decks",label:"Мои наборы"},{page:"community",label:"Сообщество"}]):null,
           ["home","study","training","exam","progress"].includes(p)&&!focused?filterPanel():null,
           p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),h("button",{type:"button",class:"secondary",onClick:()=>go("decks")},"Мои наборы"),h("button",{type:"button",class:"secondary",onClick:()=>go("community")},"Библиотека сообщества"),exclusionsPanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():p==="decks"?decksPanel():p==="community"?communityPanel():adminPanel()
         ]),
-        h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},(["home","study","training","exam","progress"] as Page[]).map(navItem))
+        h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},[mobileItem("home","Главная",["home"]),mobileItem("study","Учить",["study"]),mobileItem("training","Тесты",["training","exam"],"exam"),mobileItem("decks","Наборы",["decks","community"]),mobileItem("progress","Прогресс",["progress"])])
       ]);
     };
   },
