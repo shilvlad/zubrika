@@ -151,15 +151,17 @@ createApp({
     }
     const kind=ref<KnowledgeKind>("all"), errorsOnly=ref(false), knowledgeMap=ref<KnowledgeMap|null>(null), mapError=ref("");
     const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<StudyMode>("today"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
-    const dailyQueue=ref<DailyQueue|null>(null), queueError=ref("");
+    const dailyQueue=ref<DailyQueue|null>(null), queueError=ref(""), queueLoading=ref(false);
     let queueRequest=0, studyGeneration=0, reviewRequest="", pendingRating=0;
     function studyFilter(){return "subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
     async function loadQueue(){
       const id=++queueRequest;
-      dailyQueue.value=null;queueError.value="";
-      if(!profile.value||!selectedSubject.value)return;
+      queueError.value="";
+      if(!profile.value||!selectedSubject.value){dailyQueue.value=null;queueLoading.value=false;return;}
+      queueLoading.value=true;
       try{const q=await api<DailyQueue>("/learning/today?"+studyFilter());if(id===queueRequest&&profile.value)dailyQueue.value=q;}
-      catch{if(id===queueRequest)queueError.value="Не удалось загрузить дневную очередь.";}
+      catch{if(id===queueRequest){dailyQueue.value=null;queueError.value="Не удалось загрузить дневную очередь.";}}
+      finally{if(id===queueRequest)queueLoading.value=false;}
     }
     async function toggleFavorite(){
       const card=studyCards.value[studyIndex.value],g=studyGeneration;
@@ -177,9 +179,9 @@ createApp({
     const studyOrder=ref("priority"),studyCollection=ref(""),studyOffset=ref(0),studyPageFull=ref(false),studySeen=ref<string[]>([]),studyPaused=ref(false),ratedCards=ref<string[]>([]);
     function clearStudy(){studySeen.value=[];studyOffset.value=0;studyPageFull.value=false;studyPaused.value=false;ratedCards.value=[];studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";pendingRating=0;}
     watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
-    watch([studyTopic,studyMode,kind,studyOrder,studyCollection],clearStudy);
+    watch([studyTopic,studyMode,kind,studyOrder,studyCollection],clearStudy,{flush:"sync"});
     watch([selectedSubject,catalogGrade,studyTopic,kind,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
-    watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(can("system.monitor"))void loadDbSize();});
+    watch(()=>profile.value?.email,()=>{clearStudy();dailyQueue.value=null;dbSize.value=null;if(can("system.monitor"))void loadDbSize();});
     async function loadDbSize(){if(!can("system.monitor")){dbSize.value=null;return;}try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
     async function startStudy(offset=0,continuing=false){
       const seen=continuing?[...studySeen.value,...studyCards.value.map(c=>c.knowledge_item_id)]:[];
@@ -405,13 +407,13 @@ createApp({
         h("label",["Порядок",h("select",{value:studyOrder.value,onChange:(ev:Event)=>studyOrder.value=(ev.target as HTMLSelectElement).value},[h("option",{value:"priority"},"По приоритету"),h("option",{value:"sequential"},"По алфавиту"),h("option",{value:"random"},"Случайный")])]),
         h("label",["Подборка",h("select",{value:studyCollection.value,onChange:(ev:Event)=>studyCollection.value=(ev.target as HTMLSelectElement).value},[h("option",{value:""},"Все материалы"),...collections.value.map(x=>h("option",{value:x.id},x.name))])]),
         collectionControls(),
-        dailyQueue.value?h("article",{class:"daily-queue"},[
+        dailyQueue.value?h("article",{key:"daily-queue",class:"daily-queue"},[
           h("h3","Сегодня · "+dailyQueue.value.date),
           h("p","Просрочено: "+dailyQueue.value.overdue+" · Повторить сейчас: "+(dailyQueue.value.overdue+dailyQueue.value.due+dailyQueue.value.changed+dailyQueue.value.error)+" · Новых всего: "+dailyQueue.value.new+" · Позже сегодня: "+dailyQueue.value.later_today),
           h("p","Изучено сегодня: "+dailyQueue.value.reviewed_today+" / "+dailyQueue.value.daily_limit+" · Доступно сейчас по плану: "+dailyQueue.value.available_now),
           h("p","Избранное: "+dailyQueue.value.favorites)
         ]):queueError.value?h("p",{class:"error"},queueError.value):null,
-        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>{void loadQueue();void startStudy();}},studyStarted.value?"Начать новый раунд":"Начать заучивание"),studyPaused.value&&studyIndex.value<studyCards.value.length?h("button",{type:"button",onClick:()=>studyPaused.value=false},"Продолжить"):null,studyStarted.value&&studyIndex.value>=studyCards.value.length&&studyPageFull.value?h("button",{type:"button",onClick:()=>void startStudy(studyMode.value==="today"||studyMode.value==="due"?0:studyOffset.value+100,studyMode.value==="today"||studyMode.value==="due")},"Следующая порция"):null]):null,
+        h("button",{key:"study-start",type:"button",disabled:studyBusy.value||catalogLoading.value||queueLoading.value,onClick:()=>{void startStudy();}},studyStarted.value?"Начать новый раунд":"Начать заучивание"),studyPaused.value&&studyIndex.value<studyCards.value.length?h("button",{type:"button",onClick:()=>studyPaused.value=false},"Продолжить"):null,studyStarted.value&&studyIndex.value>=studyCards.value.length&&studyPageFull.value?h("button",{type:"button",onClick:()=>void startStudy(studyMode.value==="today"||studyMode.value==="due"?0:studyOffset.value+100,studyMode.value==="today"||studyMode.value==="due")},"Следующая порция"):null]):null,
         studyError.value?h("p",{role:"alert",class:"error"},studyError.value):null,
         activeStudy()?h("article",{class:"study-card"},[
           h("div",{class:"study-round-toolbar"},[h("button",{type:"button",class:"secondary round-exit",disabled:studyBusy.value||!!reviewRequest,onClick:()=>studyPaused.value=true},"← К настройкам"),h("span",{class:"hint"},(studyIndex.value+1)+" / "+studyCards.value.length),h("button",{type:"button",class:"favorite-button",disabled:studyBusy.value||!!reviewRequest,"aria-label":studyCards.value[studyIndex.value].favorite?"Убрать из избранного":"Добавить в избранное","aria-pressed":studyCards.value[studyIndex.value].favorite,onClick:()=>void toggleFavorite()},studyCards.value[studyIndex.value].favorite?"★":"☆")]),h("progress",{max:studyCards.value.length,value:studyIndex.value,"aria-label":"Прогресс раунда"}),h("div",{class:"report-pagination"},[h("button",{type:"button",class:"secondary",disabled:studyBusy.value||!!reviewRequest||studyIndex.value===0,onClick:()=>moveStudy(-1)},"Назад"),h("button",{type:"button",class:"secondary",disabled:studyBusy.value||!!reviewRequest,onClick:()=>moveStudy(1)},"Пропустить / далее")]),
