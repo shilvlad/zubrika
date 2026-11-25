@@ -338,10 +338,14 @@ createApp({
         studyStarted.value&&studyIndex.value<studyCards.value.length?h("article",{class:"study-card"},[
           h("p",{class:"hint"},(studyIndex.value+1)+" из "+studyCards.value.length),h("progress",{max:studyCards.value.length,value:studyIndex.value,"aria-label":"Прогресс раунда"}),
           h("button",{type:"button",class:"favorite-button",disabled:studyBusy.value||!!reviewRequest,"aria-pressed":studyCards.value[studyIndex.value].favorite,onClick:()=>void toggleFavorite()},studyCards.value[studyIndex.value].favorite?"★ В избранном":"☆ В избранное"),
-          h("p",{class:"hint"},flipped.value?"Ответ":"Вопрос"),
-          h("h3",flipped.value?studyCards.value[studyIndex.value].back:studyCards.value[studyIndex.value].front),
-          flipped.value?h("p",studyCards.value[studyIndex.value].explanation):null,
-          !flipped.value?h("button",{type:"button",onClick:()=>flipped.value=true},"Показать ответ"):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value||!!reviewRequest&&pendingRating!==i+1,onClick:()=>void rateCard(i+1)},label)))
+          h("button",{key:studyCards.value[studyIndex.value].card_id,type:"button",class:["flip-card",flipped.value?"is-flipped":""],disabled:studyBusy.value||!!reviewRequest,"aria-label":flipped.value?"Ответ: "+studyCards.value[studyIndex.value].back+". Перевернуть к вопросу":"Вопрос: "+studyCards.value[studyIndex.value].front+". Показать ответ","aria-pressed":flipped.value,onClick:()=>flipped.value=!flipped.value},[
+            h("span",{class:"flip-inner"},[
+              h("span",{class:"flip-face flip-front","aria-hidden":"true"},[h("span",{class:"flip-label"},"ВОПРОС"),h("span",{class:"flip-text"},studyCards.value[studyIndex.value].front),h("span",{class:"flip-hint"},[h("span",{class:"flip-symbol"},"↻"),"Нажми, чтобы перевернуть"])]),
+              h("span",{class:"flip-face flip-back","aria-hidden":"true"},[h("span",{class:"flip-label"},"ОТВЕТ"),h("span",{class:"flip-text"},studyCards.value[studyIndex.value].back),h("span",{class:"flip-hint"},[h("span",{class:"flip-symbol"},"↻"),"Нажми, чтобы вернуться"])] )
+            ])
+          ]),
+          flipped.value&&studyCards.value[studyIndex.value].explanation!==studyCards.value[studyIndex.value].back?h("p",{class:"flip-explanation",role:"status"},studyCards.value[studyIndex.value].explanation):null,
+          !flipped.value?h("p",{class:"hint flip-instruction"},"Вспомни ответ и переверни карточку."):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value||!!reviewRequest&&pendingRating!==i+1,onClick:()=>void rateCard(i+1)},label)))
         ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
         studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
       ]);}

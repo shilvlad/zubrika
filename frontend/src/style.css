@@ -11,3 +11,18 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1{font-size:clamp(1.8rem,4vw,2.5rem);letter-s
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-filter{grid-column:auto}.assessment .check-label{margin:12px 0}.test-feedback>button{margin:6px 8px 0 0}@media(max-width:760px){.topic-filter{grid-column:1/-1}}
+
+/* A real two-sided study card. Both faces participate in layout to fit long text. */
+.study-card .flip-card{display:block;width:100%;padding:0;margin:16px 0;border:0;background:transparent;color:var(--ink);perspective:1200px;border-radius:20px;font-weight:400;line-height:1.45;touch-action:manipulation;text-align:center;min-width:0}
+.flip-inner{display:grid;position:relative;width:100%;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transition:transform .55s cubic-bezier(.22,.72,.28,1);transform:rotateY(0deg)}
+.flip-card.is-flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:clamp(220px,35vw,320px);min-width:0;padding:clamp(18px,4vw,36px);border:1px solid var(--line);border-radius:20px;box-shadow:0 6px 0 var(--line),0 12px 24px #26203c18;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow-wrap:anywhere}
+.flip-front{background:var(--panel);transform:rotateY(0deg)}
+.flip-back{background:var(--soft);border-color:var(--accent);transform:rotateY(180deg)}
+.flip-label{font-size:.73rem;font-weight:750;letter-spacing:.14em;color:var(--accent)}
+.flip-text{display:block;font-size:clamp(1.25rem,3.5vw,2.2rem);font-weight:700;line-height:1.35;max-width:100%}
+.flip-hint{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.8rem;font-weight:500}
+.flip-symbol{font-size:1.35rem;line-height:1}
+.flip-explanation{margin:16px 0;line-height:1.6;overflow-wrap:anywhere}
+.flip-instruction{min-height:46px;margin:12px 0}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none!important}}
