@@ -1,5 +1,6 @@
 """Test authentication; remote DEV requires the private HTTPS edge."""
 import os
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from functools import lru_cache
 from typing import Annotated, Literal
 
@@ -38,6 +39,8 @@ class ProfileUpdate(BaseModel):
     display_name: Name
     current_grade: Grade
     theme: Literal["light", "dark", "system"]
+    timezone: Annotated[str, Field(min_length=1,max_length=64)] | None = None
+    daily_review_limit: Annotated[int, Field(ge=5,le=100,strict=True)] | None = None
 
 
 @lru_cache(maxsize=1)
@@ -137,6 +140,14 @@ def update_profile(data: ProfileUpdate, request: Request, response: Response, db
     profile.display_name = data.display_name
     profile.current_grade = data.current_grade
     settings.theme = data.theme
+    if data.timezone is not None:
+        try:
+            ZoneInfo(data.timezone)
+        except (ZoneInfoNotFoundError,ValueError):
+            raise HTTPException(422,"Invalid timezone") from None
+        settings.timezone = data.timezone
+    if data.daily_review_limit is not None:
+        settings.daily_review_limit = data.daily_review_limit
     db.commit()
     response.headers["Cache-Control"] = "no-store"
     return service.profile_data(db, account)

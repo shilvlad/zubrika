@@ -3,10 +3,13 @@ from typing import Annotated,Literal
 from uuid import UUID,uuid5,NAMESPACE_URL
 from fastapi import APIRouter,Depends,HTTPException,Query,Request,Response
 from pydantic import BaseModel,Field
-from sqlalchemy import select,insert,update,text
+from sqlalchemy import select,insert,update,text,delete
+from sqlalchemy.dialects.postgresql import insert as pg_insert
+from app.modules.users.service import get_profile
+from app.modules.learning.queue import day_window,classify,daily_selection,DEFAULT_LIMIT
 from app.modules.identity.api import database,local_enabled,require_account
 from app.modules.content.service import catalog_items
-from app.modules.learning.models import progress,history
+from app.modules.learning.models import progress,history,favorites
 from app.modules.learning.scheduler import review,configuration,VERSION
 
 router=APIRouter(prefix="/api/v1/learning",dependencies=[Depends(local_enabled)])
@@ -31,30 +34,75 @@ def available(db,subject,grade,topic):
         raise HTTPException(404,"Subject not found")
     return rows
 
+def queue_data(db,uid,subject,grade,topic,now):
+    _,settings=get_profile(db,uid)
+    start,end,day=day_window(now,settings.timezone)
+    limit=settings.daily_review_limit or DEFAULT_LIMIT
+    reviewed=set(db.scalars(select(history.c.knowledge_item_id).where(
+        history.c.user_id==uid,history.c.reviewed_at>=start,history.c.reviewed_at<end).distinct()))
+    states={r["knowledge_item_id"]:r for r in db.execute(select(progress).where(progress.c.user_id==uid)).mappings()}
+    starred=set(db.scalars(select(favorites.c.knowledge_item_id).where(favorites.c.user_id==uid)))
+    result=[]
+    priorities={"changed":0,"due":1,"new":2,"later_today":3,"future":4}
+    for item in available(db,subject,grade,topic):
+        state=states.get(item["id"])
+        category=classify(state,item["semantic_revision"],now,end)
+        direction="reverse" if item["type"]=="term" and state and state["version"]%2 else "forward"
+        card=card_for(item,direction)
+        card.update(version=state["version"] if state else 0,
+                    due=category in {"new","changed","due"},category=category,
+                    favorite=item["id"] in starred,
+                    next_review_at=state["next_review_at"].isoformat() if state else None,
+                    priority=priorities[category])
+        result.append(card)
+    result.sort(key=lambda c:(c["priority"],c["next_review_at"] or "",c["front"],c["card_id"]))
+    return result,reviewed,limit,day,settings.timezone
+
 @router.get("/cards")
 def cards(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
-          mode:Literal["all","due"]="all",db=Depends(database)):
+          mode:Literal["all","due","today","favorites"]="all",db=Depends(database)):
     account=require_account(request,db)
-    now=datetime.now(UTC)
-    states={r["knowledge_item_id"]:r for r in db.execute(select(progress).where(progress.c.user_id==account.id)).mappings()}
-    result=[]
-    for item in available(db,subject,grade,topic):
-        state=states.get(item["id"])
-        changed=state is not None and state["semantic_revision"]!=item["semantic_revision"]
-        due=state is None or changed or state["next_review_at"]<=now
-        if mode=="due" and not due:
-            continue
-        # One direction per item per queue; term reverse available in next learning round.
-        direction="reverse" if item["type"]=="term" and state and state["version"]%2 else "forward"
-        card=card_for(item,direction)
-        card.update(version=state["version"] if state else 0,due=due,
-                    next_review_at=state["next_review_at"].isoformat() if state else None,
-                    priority=0 if changed else 1 if state and due else 2 if not state else 3)
-        result.append(card)
-    result.sort(key=lambda c:(c["priority"],c["next_review_at"] or "",c["front"],c["card_id"]))
+    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC))
+    if mode=="due":
+        result=[c for c in result if c["due"]]
+    elif mode=="today":
+        result=daily_selection(result,reviewed,limit)
+    elif mode=="favorites":
+        result=[c for c in result if c["favorite"]]
     response.headers["Cache-Control"]="no-store"
     return result[:100]
+
+@router.get("/today")
+def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
+          grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,db=Depends(database)):
+    account=require_account(request,db)
+    rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC))
+    counts={k:sum(c["category"]==k for c in rows) for k in ("changed","due","new","later_today","future")}
+    response.headers["Cache-Control"]="no-store"
+    return {**counts,"favorites":sum(c["favorite"] for c in rows),"reviewed_today":len(reviewed),
+            "daily_limit":limit,"available_now":len(daily_selection(rows,reviewed,limit)),
+            "date":day,"timezone":timezone}
+
+class FavoriteInput(BaseModel):
+    favorite:bool
+    subject:Annotated[str,Field(min_length=1,max_length=64)]
+    grade:Annotated[int,Field(ge=5,le=11,strict=True)]
+
+@router.put("/favorites/{item_id}")
+def favorite(item_id:UUID,data:FavoriteInput,request:Request,response:Response,db=Depends(database)):
+    account=require_account(request,db)
+    keys={"user_id":account.id,"knowledge_item_id":item_id}
+    if data.favorite:
+        db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
+        if not any(r["id"]==item_id for r in available(db,data.subject,data.grade,None)):
+            raise HTTPException(404,"Material unavailable")
+        db.execute(pg_insert(favorites).values(**keys).on_conflict_do_nothing())
+    else:
+        db.execute(delete(favorites).filter_by(**keys))
+    db.commit()
+    response.headers["Cache-Control"]="no-store"
+    return {"knowledge_item_id":str(item_id),"favorite":data.favorite}
 
 class ReviewInput(BaseModel):
     request_id:UUID

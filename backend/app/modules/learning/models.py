@@ -1,4 +1,4 @@
-from sqlalchemy import Table,Column,Uuid,Integer,SmallInteger,String,DateTime,CheckConstraint,Index
+from sqlalchemy import Table,Column,Uuid,Integer,SmallInteger,String,DateTime,CheckConstraint,Index,ForeignKey,func
 from sqlalchemy.dialects.postgresql import JSONB
 from app.db import Base
 
@@ -16,3 +16,9 @@ history=Table("review_history",Base.metadata,Column("user_id",Uuid,primary_key=T
     Column("state_after",JSONB,nullable=False),Column("card_snapshot",JSONB,nullable=False),Column("result",JSONB,nullable=False),
     CheckConstraint("rating BETWEEN 1 AND 4",name="ck_review_rating"),schema="learning")
 Index("ix_review_item",history.c.user_id,history.c.knowledge_item_id,history.c.reviewed_at)
+
+favorites=Table("favorites",Base.metadata,
+    Column("user_id",Uuid,ForeignKey("identity.accounts.id",ondelete="CASCADE"),primary_key=True),
+    Column("knowledge_item_id",Uuid,ForeignKey("content.knowledge_items.id",ondelete="CASCADE"),primary_key=True),
+    Column("created_at",DateTime(timezone=True),nullable=False,server_default=func.now()),schema="learning")
+Index("ix_review_user_time",history.c.user_id,history.c.reviewed_at)

@@ -51,6 +51,16 @@ from uuid import uuid4
 cards=call("/learning/cards?subject=history&grade=7&mode=due")
 assert len(cards)==1 and cards[0]["back"]=="1517 год",cards
 card=cards[0]
+assert not card["favorite"]
+assert call("/learning/today?subject=history&grade=7")["new"]==1
+assert call("/learning/cards?subject=history&grade=7&mode=today")[0]["card_id"]==card["card_id"]
+fav="/learning/favorites/"+card["knowledge_item_id"]
+body={"favorite":True,"subject":"history","grade":7}
+assert call(fav,"PUT",body)["favorite"]
+assert call(fav,"PUT",body)["favorite"]
+assert len(call("/learning/cards?subject=history&grade=7&mode=favorites"))==1
+assert call("/learning/today?subject=history&grade=7")["favorites"]==1
+call(fav,"PUT",body,403,"http://wrong.example")
 review={k:card[k] for k in ("knowledge_item_id","card_id","direction","semantic_revision","version")}
 review.update(request_id=str(uuid4()),rating=3,subject="history",grade=7)
 r=call("/learning/review","POST",review)
@@ -60,7 +70,15 @@ review["request_id"]=str(uuid4())
 call("/learning/review","POST",review,409)
 assert call("/learning/cards?subject=history&grade=7&mode=due")==[]
 assert call("/learning/cards?subject=history&grade=7&mode=all")[0]["version"]==1
+assert call("/learning/today?subject=history&grade=7")["reviewed_today"]==1
+assert call("/learning/cards?subject=history&grade=7&mode=favorites")[0]["version"]==1
+assert not call(fav,"PUT",{**body,"favorite":False})["favorite"]
+assert call("/learning/cards?subject=history&grade=7&mode=favorites")==[]
+assert call("/profile","PUT",{"display_name":"Ученик","current_grade":7,"theme":"dark","timezone":"Europe/Helsinki","daily_review_limit":10})["daily_review_limit"]==10
+assert call("/learning/today?subject=history&grade=7")["timezone"]=="Europe/Helsinki"
 call("/auth/logout", "POST", {})
+call(fav,"PUT",body,401)
+call("/learning/today?subject=history&grade=7",status=401)
 call("/learning/cards?subject=history&grade=7",status=401)
 call("/technical/database",status=401)
 call("/catalog/subjects", status=401)

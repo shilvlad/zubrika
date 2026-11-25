@@ -1,14 +1,16 @@
 import { createApp, h, onMounted, ref, watch } from "vue";
 import "./style.css";
 
-interface Profile { is_admin:boolean; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
+interface Profile { is_admin:boolean; timezone:string; daily_review_limit:number; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
-interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean}
+interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
 interface HostMetrics {status:"ok"|"stale"|"unavailable";sampled_at?:number;cpu_percent?:number|null;cores?:number;memory_total?:number;memory_available?:number;swap_total?:number;swap_free?:number;disk_total?:number;disk_available?:number;load?:number[];uptime_seconds?:number}
+type StudyMode="today"|"all"|"due"|"favorites";
+interface DailyQueue {changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -29,6 +31,7 @@ createApp({
     const enabled = ref(false), ready = ref(false), busy = ref(false);
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
+    const timezone=ref("Europe/Moscow"), dailyLimit=ref(20);
     const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
     const subjects = ref<Subject[]>([]), selectedSubject = ref("history"), catalogGrade = ref(7);
     const catalog = ref<Catalog|null>(null), catalogError = ref(""), catalogLoading = ref(false);
@@ -72,7 +75,7 @@ createApp({
         const job=await r.json() as ImportJob;
         if(g!==generation)return;
         result.value=job;preview.value=mode==="dry-run"&&job.status==="success"?job:null;
-        if(mode==="upsert"&&job.status==="success"){void loadCatalog();void loadDbSize();}
+        if(mode==="upsert"&&job.status==="success"){void loadCatalog();void loadDbSize();void loadQueue();}
         await loadHistory();
       }catch(e){if(g===generation){importError.value=e instanceof Error?e.message:"Ошибка импорта.";preview.value=null;}}
       finally{if(g===generation)importing.value=false;}
@@ -106,11 +109,34 @@ createApp({
         h("p",{class:"hint"},"Замер: "+new Date(m.sampled_at!*1000).toLocaleString("ru-RU")+" · CPU за интервал сбора; диск — занято и зарезервировано.")
       ]);
     }
-    const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<"all"|"due">("due"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
-    let studyGeneration=0, reviewRequest="";
-    function clearStudy(){studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";}
+    const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<StudyMode>("today"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
+    const dailyQueue=ref<DailyQueue|null>(null), queueError=ref("");
+    let queueRequest=0, studyGeneration=0, reviewRequest="", pendingRating=0;
+    function studyFilter(){return "subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
+    async function loadQueue(){
+      const id=++queueRequest;
+      dailyQueue.value=null;queueError.value="";
+      if(!profile.value||!selectedSubject.value)return;
+      try{const q=await api<DailyQueue>("/learning/today?"+studyFilter());if(id===queueRequest&&profile.value)dailyQueue.value=q;}
+      catch{if(id===queueRequest)queueError.value="Не удалось загрузить дневную очередь.";}
+    }
+    async function toggleFavorite(){
+      const card=studyCards.value[studyIndex.value],g=studyGeneration;
+      if(!card||studyBusy.value)return;
+      studyBusy.value=true;studyError.value="";
+      try{
+        const r=await api<{favorite:boolean}>("/learning/favorites/"+encodeURIComponent(card.knowledge_item_id),"PUT",{favorite:!card.favorite,subject:selectedSubject.value,grade:catalogGrade.value});
+        if(g!==studyGeneration)return;
+        card.favorite=r.favorite;
+        if(studyMode.value==="favorites"&&!r.favorite){studyCards.value.splice(studyIndex.value,1);flipped.value=false;reviewRequest="";pendingRating=0;}
+        void loadQueue();
+      }catch{if(g===studyGeneration)studyError.value="Не удалось изменить избранное.";}
+      finally{if(g===studyGeneration)studyBusy.value=false;}
+    }
+    function clearStudy(){studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";pendingRating=0;}
     watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
     watch([studyTopic,studyMode],clearStudy);
+    watch([selectedSubject,catalogGrade,studyTopic,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
     watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(profile.value)void loadDbSize();});
     async function loadDbSize(){try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
     async function startStudy(){
@@ -126,19 +152,20 @@ createApp({
       const card=studyCards.value[studyIndex.value],g=studyGeneration;
       if(!card||!flipped.value||studyBusy.value)return;
       studyBusy.value=true;studyError.value="";
-      if(!reviewRequest)reviewRequest=crypto.randomUUID();
+      if(!reviewRequest){reviewRequest=crypto.randomUUID();pendingRating=rating;}
+      if(pendingRating!==rating){studyBusy.value=false;studyError.value="Повторите прежнюю оценку.";return;}
       try{
         const r=await api<{next_review_at:string}>("/learning/review","POST",{request_id:reviewRequest,knowledge_item_id:card.knowledge_item_id,card_id:card.card_id,direction:card.direction,semantic_revision:card.semantic_revision,version:card.version,rating,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null});
         if(g!==studyGeneration)return;
         studyNotice.value="Следующее повторение: "+new Date(r.next_review_at).toLocaleString("ru-RU");
-        studyIndex.value++;flipped.value=false;reviewRequest="";
+        studyIndex.value++;flipped.value=false;reviewRequest="";pendingRating=0;void loadQueue();
       }catch(e){if(g===studyGeneration)studyError.value="Не удалось сохранить ответ. Повторите ту же оценку или начните заново.";}
       finally{if(g===studyGeneration)studyBusy.value=false;}
     }
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
       profile.value = value;
-      name.value = value.display_name; grade.value = value.current_grade; theme.value = value.theme;
+      name.value = value.display_name; grade.value = value.current_grade; theme.value = value.theme;timezone.value=value.timezone;dailyLimit.value=value.daily_review_limit;
     }
     async function refresh() {
       try {
@@ -176,9 +203,12 @@ createApp({
     return () => h("main",[
       h("header",[h("p",{class:"eyebrow"},"ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА · DEV"),h("h1","Zubrika"),h("p","Учись в своём темпе.")]),
       !ready.value ? h("p","Загрузка…") : !enabled.value ? h("div",{class:"notice"},[h("h2","Готовим личный кабинет"),h("p","Регистрация пока не активирована для этого окружения.")]) :
-      profile.value ? h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value}));message.value="Настройки сохранены.";});}},[
+      profile.value ? h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value}));message.value="Настройки сохранены.";});}},[
         h("h2","Личный кабинет"),h("p",profile.value.email),field("Псевдоним",name,{required:true,maxlength:60}),gradeField(),
         h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
+        field("Часовой пояс (IANA)",timezone,{required:true,maxlength:64,placeholder:"Europe/Moscow"}),
+        h("label",["Дневная цель (материалов)",h("input",{type:"number",min:5,max:100,required:true,value:dailyLimit.value,onInput:(e:Event)=>dailyLimit.value=Number((e.target as HTMLInputElement).value)})]),
+        h("p",{class:"hint"},"Цель ограничивает новые материалы; необходимые повторения доступны всегда."),
         h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
         h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})
       ]) : h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
@@ -204,15 +234,22 @@ createApp({
       profile.value?h("section",{class:"study"},[
         h("h2","Заучивание"),
         h("label",["Тема",h("select",{value:studyTopic.value,disabled:studyBusy.value,onChange:(e:Event)=>studyTopic.value=(e.target as HTMLSelectElement).value},[h("option",{value:""},"Все темы"),...(catalog.value?.topics??[]).map(t=>h("option",{value:t.code},t.name))])]),
-        h("label",["Режим",h("select",{value:studyMode.value,disabled:studyBusy.value,onChange:(e:Event)=>studyMode.value=(e.target as HTMLSelectElement).value as "all"|"due"},[h("option",{value:"due"},"Повторить и изучить новое"),h("option",{value:"all"},"Все материалы")])]),
-        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>void startStudy()},studyStarted.value?"Начать заново":"Начать заучивание"),
+        h("label",["Режим",h("select",{value:studyMode.value,disabled:studyBusy.value,onChange:(e:Event)=>studyMode.value=(e.target as HTMLSelectElement).value as StudyMode},[h("option",{value:"today"},"Повторить сегодня"),h("option",{value:"due"},"Все доступные сейчас"),h("option",{value:"all"},"Все материалы"),h("option",{value:"favorites"},"Избранное")])]),
+        dailyQueue.value?h("article",{class:"daily-queue"},[
+          h("h3","Сегодня · "+dailyQueue.value.date),
+          h("p","Повторить: "+(dailyQueue.value.due+dailyQueue.value.changed)+" · Новых всего: "+dailyQueue.value.new+" · Позже сегодня: "+dailyQueue.value.later_today),
+          h("p","Изучено сегодня: "+dailyQueue.value.reviewed_today+" / "+dailyQueue.value.daily_limit+" · Доступно сейчас по плану: "+dailyQueue.value.available_now),
+          h("p","Избранное: "+dailyQueue.value.favorites)
+        ]):queueError.value?h("p",{class:"error"},queueError.value):null,
+        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>{void loadQueue();void startStudy();}},studyStarted.value?"Начать заново":"Начать заучивание"),
         studyError.value?h("p",{role:"alert",class:"error"},studyError.value):null,
         studyStarted.value&&studyIndex.value<studyCards.value.length?h("article",{class:"study-card"},[
           h("p",{class:"hint"},(studyIndex.value+1)+" из "+studyCards.value.length),
+          h("button",{type:"button",class:"favorite-button",disabled:studyBusy.value||!!reviewRequest,"aria-pressed":studyCards.value[studyIndex.value].favorite,onClick:()=>void toggleFavorite()},studyCards.value[studyIndex.value].favorite?"★ В избранном":"☆ В избранное"),
           h("p",{class:"hint"},flipped.value?"Ответ":"Вопрос"),
           h("h3",flipped.value?studyCards.value[studyIndex.value].back:studyCards.value[studyIndex.value].front),
           flipped.value?h("p",studyCards.value[studyIndex.value].explanation):null,
-          !flipped.value?h("button",{type:"button",onClick:()=>flipped.value=true},"Показать ответ"):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value,onClick:()=>void rateCard(i+1)},label)))
+          !flipped.value?h("button",{type:"button",onClick:()=>flipped.value=true},"Показать ответ"):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value||!!reviewRequest&&pendingRating!==i+1,onClick:()=>void rateCard(i+1)},label)))
         ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
         studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
       ]):null,
