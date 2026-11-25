@@ -10,7 +10,12 @@ interface ImportJob {id:string;file_checksum:string;import_mode:string;status:st
 interface StudyCard {card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
 interface HostMetrics {status:"ok"|"stale"|"unavailable";sampled_at?:number;cpu_percent?:number|null;cores?:number;memory_total?:number;memory_available?:number;swap_total?:number;swap_free?:number;disk_total?:number;disk_available?:number;load?:number[];uptime_seconds?:number}
 type StudyMode="today"|"all"|"due"|"favorites";
-interface DailyQueue {changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
+interface DailyQueue {error:number;changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
+type TestMode="training"|"exam";
+interface Question {id:string;prompt:string;options:string[];direction:string}
+interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
+interface TestSession {id:string;mode:TestMode;status:"active"|"completed"|"abandoned";subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
+interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
 type Mode = "login" | "register" | "verify";
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   const response = await fetch("/api/v1" + path, {
@@ -21,6 +26,11 @@ async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
   });
   if (!response.ok) {
     const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:"Аккаунт уже существует.",422:"Проверьте введённые данные. В DEV используйте email @example.com.",429:"Слишком много попыток. Повторите позже."};
+    if(path.startsWith("/assessment/")&&response.status===409){
+      const detail=await response.json().catch(()=>null);
+      if(detail?.detail?.code==="insufficient_questions")throw new Error("Недостаточно вопросов: доступно "+detail.detail.available+", нужно "+detail.detail.required+". Выберите более широкую тему.");
+      throw new Error("Состояние раунда изменилось. Возобновите его.");
+    }
     throw new Error(message[response.status] ?? "Не удалось выполнить запрос.");
   }
   return response.json() as Promise<T>;
@@ -162,6 +172,60 @@ createApp({
       }catch(e){if(g===studyGeneration)studyError.value="Не удалось сохранить ответ. Повторите ту же оценку или начните заново.";}
       finally{if(g===studyGeneration)studyBusy.value=false;}
     }
+    const testMode=ref<TestMode>("training"),testSession=ref<TestSession|null>(null),testBusy=ref(false),testError=ref(""),stats=ref<Statistics|null>(null),statsError=ref("");
+    let testGeneration=0,statsGeneration=0;
+    function resetTest(){testGeneration++;testSession.value=null;testBusy.value=false;testError.value="";}
+    async function loadStats(){
+      const g=++statsGeneration;stats.value=null;statsError.value="";
+      if(!profile.value||!selectedSubject.value)return;
+      try{const r=await api<Statistics>("/assessment/statistics?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value);if(g===statsGeneration&&profile.value)stats.value=r;}
+      catch{if(g===statsGeneration)statsError.value="Не удалось загрузить статистику.";}
+    }
+    async function testAction(action:()=>Promise<TestSession|null>){
+      if(testBusy.value)return;
+      const g=testGeneration;testBusy.value=true;testError.value="";
+      try{const r=await action();if(g!==testGeneration)return;testSession.value=r;void loadStats();void loadQueue();}
+      catch(e){if(g===testGeneration)testError.value=e instanceof Error?e.message:"Ошибка тестирования.";}
+      finally{if(g===testGeneration)testBusy.value=false;}
+    }
+    function resumeTest(){void testAction(()=>api<TestSession|null>("/assessment/active?mode="+testMode.value));}
+    function startTest(){void testAction(()=>api<TestSession>("/assessment/start","POST",{mode:testMode.value,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null}));}
+    function answerTest(index:number){const s=testSession.value;if(s?.question&&!s.feedback)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/answer","POST",{question_id:s.question!.id,selected_index:index,version:s.version}));}
+    function nextTest(){const s=testSession.value;if(s)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/next","POST",{version:s.version}));}
+    function abandonTest(){const s=testSession.value;if(s&&window.confirm("Завершить текущий раунд? Незаконченная контрольная не оценивается."))void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/abandon","POST",{}));}
+    function feedbackView(q:Feedback){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation)]);}
+    function testPanel(){
+      const s=testSession.value;
+      return h("section",{class:"assessment"},[
+        h("h2","Тестирование"),
+        h("label",["Режим",h("select",{value:testMode.value,disabled:testBusy.value,onChange:(e:Event)=>testMode.value=(e.target as HTMLSelectElement).value as TestMode},[h("option",{value:"training"},"Тренировка"),h("option",{value:"exam"},"Контрольная работа")])]),
+        h("p",{class:"hint"},"Предмет, класс и тема берутся из выбранных выше настроек. Активный раунд сохраняет исходный фильтр."),
+        h("button",{type:"button",disabled:testBusy.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
+        h("button",{type:"button",disabled:testBusy.value,onClick:resumeTest},"Найти / возобновить активный раунд"),
+        testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
+        s?.status==="active"?h("article",{class:"test-question"},[
+          h("p",{class:"hint"},s.subject+" · "+s.grade+" класс"+(s.topic?" · "+s.topic:"")),
+          h("p",{class:"hint"},s.mode==="exam"?"Вопрос "+(s.answered+1)+" из 10":"Тренировка без оценки"),
+          s.feedback?feedbackView(s.feedback):s.question?[h("h3",s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},option))]:null,
+          s.feedback?h("button",{type:"button",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос"):null,
+          h("button",{type:"button",disabled:testBusy.value,onClick:abandonTest},s.mode==="exam"?"Отменить контрольную":"Завершить тренировку")
+        ]):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(feedbackView)]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
+      ]);
+    }
+    function statsPanel(){
+      const s=stats.value;
+      return h("section",{class:"assessment"},[h("h2","Моя статистика"),h("button",{type:"button",onClick:()=>void loadStats()},"Обновить статистику"),
+        statsError.value?h("p",{class:"error"},statsError.value):null,
+        s?[h("p","Материалов с прогрессом: "+s.learned+" из "+s.materials),
+          ...(["training","exam"] as TestMode[]).map(m=>h("p",(m==="training"?"Тренировка":"Контрольные")+": "+s.modes[m].correct+" / "+s.modes[m].total+" верно")),
+          h("h3","Темы с ошибками"),s.weak_topics.length?h("ul",s.weak_topics.map(t=>h("li",t.topic+": "+t.errors+" ошибок из "+t.total+" ответов"))):h("p",{class:"hint"},"Ошибок пока нет."),
+          h("h3","Последние контрольные"),...s.exams.map(e=>h("p",[new Date(e.finished_at).toLocaleString("ru-RU")+" · оценка "+e.score+" ",h("button",{type:"button",disabled:testBusy.value,onClick:()=>{resetTest();void testAction(()=>api<TestSession>("/assessment/sessions/"+e.id));}},"Результат")])),
+          h("details",[h("summary","Последние ошибки"),...s.mistakes.map(feedbackView)])
+        ]:null]);
+    }
+    watch(testMode,()=>{resetTest();resumeTest();});
+    watch(()=>profile.value?.email,()=>{resetTest();if(profile.value)resumeTest();});
+    watch([selectedSubject,catalogGrade,()=>profile.value?.email],()=>void loadStats());
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
       profile.value = value;
@@ -237,7 +301,7 @@ createApp({
         h("label",["Режим",h("select",{value:studyMode.value,disabled:studyBusy.value,onChange:(e:Event)=>studyMode.value=(e.target as HTMLSelectElement).value as StudyMode},[h("option",{value:"today"},"Повторить сегодня"),h("option",{value:"due"},"Все доступные сейчас"),h("option",{value:"all"},"Все материалы"),h("option",{value:"favorites"},"Избранное")])]),
         dailyQueue.value?h("article",{class:"daily-queue"},[
           h("h3","Сегодня · "+dailyQueue.value.date),
-          h("p","Повторить: "+(dailyQueue.value.due+dailyQueue.value.changed)+" · Новых всего: "+dailyQueue.value.new+" · Позже сегодня: "+dailyQueue.value.later_today),
+          h("p","Повторить: "+(dailyQueue.value.due+dailyQueue.value.changed+dailyQueue.value.error)+" · Новых всего: "+dailyQueue.value.new+" · Позже сегодня: "+dailyQueue.value.later_today),
           h("p","Изучено сегодня: "+dailyQueue.value.reviewed_today+" / "+dailyQueue.value.daily_limit+" · Доступно сейчас по плану: "+dailyQueue.value.available_now),
           h("p","Избранное: "+dailyQueue.value.favorites)
         ]):queueError.value?h("p",{class:"error"},queueError.value):null,
@@ -253,6 +317,8 @@ createApp({
         ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
         studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
       ]):null,
+      profile.value?testPanel():null,
+      profile.value?statsPanel():null,
       profile.value?.is_admin?h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),

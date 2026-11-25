@@ -1,0 +1,60 @@
+"""HTTP integration test; no external accounts or production data."""
+import json,urllib.request,urllib.error,http.cookiejar
+base="http://127.0.0.1:18080"
+def client():
+    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+def call(c,path,method="GET",body=None,status=200):
+    req=urllib.request.Request(base+"/api/v1"+path,data=json.dumps(body).encode() if body is not None else None,
+        method=method,headers={"Content-Type":"application/json","Origin":base})
+    try: r=c.open(req,timeout=15)
+    except urllib.error.HTTPError as e: r=e
+    with r:
+        assert r.status==status,(path,r.status,status)
+        return json.load(r)
+c=client(); other=client()
+call(c,"/assessment/active?mode=exam",status=401)
+call(c,"/auth/login","POST",{"email":"student@example.com","password":"test-password-123"})
+reg={"email":"assessment-other@example.com","password":"test-password-123","display_name":"Other","current_grade":7}
+token=call(other,"/auth/register","POST",reg,201)["test_verification_token"]
+call(other,"/auth/verify","POST",{"token":token})
+call(other,"/auth/login","POST",{"email":reg["email"],"password":reg["password"]})
+params={"subject":"history","grade":7,"topic":"ci-root"}
+call(c,"/assessment/start","POST",{**params,"grade":5,"mode":"exam"},409)
+exam=call(c,"/assessment/start","POST",{**params,"mode":"exam"})
+sid=exam["id"]; path="/assessment/sessions/"+sid
+assert exam["total"]==10 and exam["score"] is None
+assert call(c,"/assessment/start","POST",{**params,"mode":"exam"})["id"]==sid
+call(other,path,status=404)
+seen=set()
+for i in range(10):
+    q=exam["question"]
+    assert q["id"] not in seen and len(set(q["options"]))==4
+    seen.add(q["id"])
+    assert "correct_index" not in q and "explanation" not in q
+    body={"question_id":q["id"],"selected_index":0,"version":exam["version"]}
+    exam=call(c,path+"/answer","POST",body)
+    assert call(c,path+"/answer","POST",body)==exam
+    if i<9:
+        assert exam["result"] is None and exam["feedback"] is None and exam["score"] is None
+        assert call(c,"/assessment/active?mode=exam")==exam
+        stats=call(c,"/assessment/statistics?subject=history&grade=7")
+        assert stats["modes"]["exam"]["total"]==0
+assert exam["status"]=="completed" and len(exam["result"])==10
+assert exam["correct"]==sum(q["correct"] for q in exam["result"])
+assert call(c,"/assessment/active?mode=exam") is None
+stats=call(c,"/assessment/statistics?subject=history&grade=7")
+assert stats["modes"]["exam"]["total"]==10 and len(stats["exams"])==1
+training=call(c,"/assessment/start","POST",{**params,"mode":"training"})
+path="/assessment/sessions/"+training["id"]
+q=training["question"];body={"question_id":q["id"],"selected_index":0,"version":training["version"]}
+training=call(c,path+"/answer","POST",body)
+assert training["feedback"] is not None and training["score"] is None
+assert call(c,path+"/answer","POST",body)==training
+body={"version":training["version"]}
+nextq=call(c,path+"/next","POST",body)
+assert nextq["question"]["id"]!=q["id"] and nextq["feedback"] is None
+assert call(c,path+"/next","POST",body)==nextq
+assert call(c,path+"/abandon","POST",{})["status"]=="abandoned"
+assert call(c,"/assessment/statistics?subject=history&grade=7")["modes"]["training"]["total"]==1
+assert call(other,"/assessment/statistics?subject=history&grade=7")["modes"]["exam"]["total"]==0
+print("Assessment verified: four options, 10-question exam, no early answer disclosure, resume, idempotency, training, owner isolation, statistics")

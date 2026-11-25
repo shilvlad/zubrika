@@ -29,7 +29,7 @@ def daily_selection(cards,reviewed,limit):
     remaining=max(0,limit-len(reviewed))
     result=[]
     for card in cards:
-        if card["category"] in {"changed","due"}:
+        if card["category"] in {"changed","error","due"}:
             result.append(card)
         elif card["category"]=="new" and remaining:
             result.append(card)

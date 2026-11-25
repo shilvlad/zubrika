@@ -95,6 +95,10 @@ jobs:
           python3 deploy/scripts/test_web_import.py admin
           docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
           python3 deploy/scripts/test_web_import.py student
+      - name: Test assessment generator, training, exam and statistics
+        run: |
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_assessment_fixture.py
+          python3 deploy/scripts/test_assessment_flow.py
       - name: Validate deployment syntax
         run: |
           set -euo pipefail

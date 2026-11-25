@@ -10,6 +10,7 @@ from app.modules.learning.queue import day_window,classify,daily_selection,DEFAU
 from app.modules.identity.api import database,local_enabled,require_account
 from app.modules.content.service import catalog_items
 from app.modules.learning.models import progress,history,favorites
+from app.modules.assessment.models import attempts
 from app.modules.learning.scheduler import review,configuration,VERSION
 
 router=APIRouter(prefix="/api/v1/learning",dependencies=[Depends(local_enabled)])
@@ -42,15 +43,22 @@ def queue_data(db,uid,subject,grade,topic,now):
         history.c.user_id==uid,history.c.reviewed_at>=start,history.c.reviewed_at<end).distinct()))
     states={r["knowledge_item_id"]:r for r in db.execute(select(progress).where(progress.c.user_id==uid)).mappings()}
     starred=set(db.scalars(select(favorites.c.knowledge_item_id).where(favorites.c.user_id==uid)))
+    latest_attempts=db.execute(select(attempts.c.knowledge_item_id,attempts.c.correct,attempts.c.answered_at,attempts.c.semantic_revision)
+        .where(attempts.c.user_id==uid).distinct(attempts.c.knowledge_item_id)
+        .order_by(attempts.c.knowledge_item_id,attempts.c.answered_at.desc(),attempts.c.id.desc())).mappings()
+    errors={r["knowledge_item_id"]:r for r in latest_attempts if not r["correct"]}
     result=[]
-    priorities={"changed":0,"due":1,"new":2,"later_today":3,"future":4}
+    priorities={"changed":0,"error":1,"due":2,"new":3,"later_today":4,"future":5}
     for item in available(db,subject,grade,topic):
         state=states.get(item["id"])
         category=classify(state,item["semantic_revision"],now,end)
+        error=errors.get(item["id"])
+        if category!="changed" and error and error["semantic_revision"]==item["semantic_revision"] and (state is None or state["updated_at"]<error["answered_at"]):
+            category="error"
         direction="reverse" if item["type"]=="term" and state and state["version"]%2 else "forward"
         card=card_for(item,direction)
         card.update(version=state["version"] if state else 0,
-                    due=category in {"new","changed","due"},category=category,
+                    due=category in {"new","changed","due","error"},category=category,
                     favorite=item["id"] in starred,
                     next_review_at=state["next_review_at"].isoformat() if state else None,
                     priority=priorities[category])
@@ -78,7 +86,7 @@ def today(request:Request,response:Response,subject:Annotated[str,Query(min_leng
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,db=Depends(database)):
     account=require_account(request,db)
     rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC))
-    counts={k:sum(c["category"]==k for c in rows) for k in ("changed","due","new","later_today","future")}
+    counts={k:sum(c["category"]==k for c in rows) for k in ("changed","error","due","new","later_today","future")}
     response.headers["Cache-Control"]="no-store"
     return {**counts,"favorites":sum(c["favorite"] for c in rows),"reviewed_today":len(reviewed),
             "daily_limit":limit,"available_now":len(daily_selection(rows,reviewed,limit)),
