@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 from urllib.request import build_opener, ProxyHandler
 
-DEST=Path("/opt/zubrika/monitoring/host.json")
+DEST=Path("/var/lib/zubrika-monitoring/host.json")
 LINE=re.compile(r'^([a-zA-Z_:][a-zA-Z0-9_:]*)(?:\{(.*)\})?\s+(\S+)$')
 LABEL=re.compile(r'([a-zA-Z_][a-zA-Z0-9_]*)="((?:[^"\\]|\\.)*)"')
 def parse(raw):

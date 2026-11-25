@@ -17,8 +17,19 @@
       block:
         - ansible.builtin.import_tasks: monitoring.yml
       rescue:
+        - name: Read collector journal for diagnosis
+          become: true
+          ansible.builtin.command:
+            argv: [journalctl, -u, zubrika-host-metrics.service, -n, "30", --no-pager]
+          register: monitoring_journal
+          changed_when: false
+          failed_when: false
+        - ansible.builtin.debug:
+            var: monitoring_journal.stdout_lines
         - ansible.builtin.debug:
             msg: 'Host monitoring installation failed; application deployment continues. Inspect monitoring tasks.'
+        - ansible.builtin.set_fact:
+            monitoring_failed: true
     - name: Install Compose definition
       ansible.builtin.copy:
         src: ../../compose.yaml
@@ -37,6 +48,7 @@
         content: |
           BACKEND_IMAGE={{ lookup('ansible.builtin.env', 'BACKEND_IMAGE') }}
           FRONTEND_IMAGE={{ lookup('ansible.builtin.env', 'FRONTEND_IMAGE') }}
+          HOST_METRICS_DIR=/var/lib/zubrika-monitoring
           APP_VERSION={{ lookup('ansible.builtin.env', 'RELEASE_SHA') }}
           SCHEMA_REVISION={{ lookup('ansible.builtin.env', 'SCHEMA_REVISION') }}
           HTTP_BIND={{ '127.0.0.1' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '0.0.0.0' }}
@@ -79,3 +91,30 @@
           ansible.builtin.file:
             path: "{{ docker_auth.path }}"
             state: absent
+    - name: Verify monitoring snapshot from running backend
+      ansible.builtin.command:
+        argv:
+          - docker
+          - compose
+          - --env-file
+          - config/.env
+          - --env-file
+          - releases/current.env
+          - exec
+          - -T
+          - backend
+          - python
+          - -c
+          - "from app.modules.management.monitoring import read_snapshot; d=read_snapshot(); assert d['status']=='ok' and d['cpu_percent'] is not None, d['status']; print('Host metrics OK')"
+      args:
+        chdir: "{{ app_dir }}"
+      register: monitoring_backend
+      retries: 8
+      delay: 5
+      until: monitoring_backend.rc == 0
+      changed_when: false
+      when: not (monitoring_failed | default(false) | bool)
+    - name: Report monitoring failure separately from application deployment
+      ansible.builtin.assert:
+        that: not (monitoring_failed | default(false) | bool)
+        fail_msg: "Application deployed but host monitoring failed; inspect collector journal above."
