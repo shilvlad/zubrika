@@ -106,6 +106,23 @@ jobs:
           python3 deploy/scripts/test_personal_flow.py
           python3 deploy/scripts/test_final_p1_flow.py
           docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
+      - name: Install Playwright UI test dependencies
+        working-directory: e2e
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium webkit
+      - name: E2E browser regression on isolated release stack
+        working-directory: e2e
+        run: npx playwright test --project=desktop-chromium --project=iphone
+      - name: Upload UI failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: ui-diagnostics
+          path: |
+            e2e/playwright-report/
+            e2e/test-results/
+          retention-days: 7
       - name: Validate deployment syntax
         run: |
           set -euo pipefail

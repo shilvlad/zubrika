@@ -1,0 +1,9 @@
+# Автоматизированные UI-тесты (№58)
+
+Playwright из отдельного каталога e2e, не входит в production image. Node.js 22, npm, Docker Compose v2. На Mac: `make ui-install`, `make ui-up`, `make test-ui`, `make test-ui-report`, `make ui-down`. Перед повторным ui-up выполнить ui-down: фикстуры предназначены для пустой изолированной БД. Порт 18080 должен быть свободен. Compose project zubrika-ui-UID, отдельный volume, loopback only; ui-down удаляет только этот тестовый volume. Не использовать на сервере DEV.
+
+`make test-ui-mobile` / `make test-ui-desktop` / `make test-ui-debug`. В CI обязательны Chromium и iPhone WebKit на Linux. Локально также Firefox, Safari/WebKit, Android Chromium, iPad. Эмуляция не равна физическому устройству.
+
+Для DEV только чтение и навигация после входа отдельной тестовой УЗ: экспортировать E2E_BASE_URL=https://zubrika-dev.iteko.su, E2E_BASIC_USER, E2E_BASIC_PASSWORD, E2E_EMAIL, E2E_PASSWORD в текущем shell (не в git), затем make test-ui-smoke. Конфиг принудительно ограничивает DEV тестами @smoke. Не использовать личную/административную УЗ. Отчёты/trace/video могут содержать cookies, данные и пароль — хранить локально, не отправлять без проверки. CI использует только синтетические данные и публикует диагностику ошибки на 7 дней.
+
+Новые тесты проверяют навигацию, отсутствие горизонтального overflow, изоляцию админки, профиль, заучивание, тренировку, контрольную с reload, личные наборы. У каждого теста отдельная свежая УЗ в локальной БД. Остальные сценарии (сообщество, планы, редактор, RBAC, визуальные эталоны) расширяются после первого подтверждённого запуска. Скриншоты эталонов пока не фиксируем — отличаются между macOS и Linux. Проверка UI не заменяет существующие backend/API тесты. Версия Playwright зафиксирована в package.json; lockfile следует сгенерировать и зафиксировать после первого npm install.
