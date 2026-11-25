@@ -1,7 +1,11 @@
 import { createApp, h, onMounted, onUnmounted, nextTick, ref, watch } from "vue";
 import "./style.css";
 
-interface Profile { require_card_rating:boolean; is_admin:boolean; timezone:string; daily_review_limit:number; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
+interface RoleDef {code:string;name:string;permissions:string[];system:boolean}
+interface RoleConfig {permissions:Record<string,string>;roles:RoleDef[]}
+interface RoleAccount {email:string;status:string;roles:string[]}
+interface AuditEntry {id:string;actor_id:string|null;action:string;target:string;details:object;created_at:string}
+interface Profile { roles:string[];permissions:string[];require_card_rating:boolean; is_admin:boolean; timezone:string; daily_review_limit:number; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
@@ -23,9 +27,9 @@ interface Feedback extends Question {selected_index:number;correct_index:number;
 interface TestSession {id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
 type Mode = "login" | "register" | "verify";
-type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin";
-const pages:Page[]=["home","study","training","exam","progress","profile","admin"];
-const pageLabels:Record<Page,string>={home:"Главная",study:"Заучивание",training:"Тренировка",exam:"Контрольная",progress:"Прогресс",profile:"Профиль",admin:"Управление"};
+type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin"|"rbac";
+const pages:Page[]=["home","study","training","exam","progress","profile","admin","rbac"];
+const pageLabels:Record<Page,string>={home:"Главная",study:"Заучивание",training:"Тренировка",exam:"Контрольная",progress:"Прогресс",profile:"Профиль",admin:"Управление",rbac:"Роли и права доступа"};
 const iconPaths:Record<string,string[]>={home:["M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"],study:["M5 5h13a2 2 0 0 1 2 2v12H7a3 3 0 0 1-3-3V5z","M4 16a3 3 0 0 1 3-3h13","M8 8h8"],training:["M13 2L4 14h7l-1 8 10-12h-7z"],exam:["M6 4h12v17H6z","M9 4V2h6v2","M9 10h6","M9 14h6","M9 18h4"],progress:["M4 20h16","M6 16v-5","M12 16V4","M18 16V8"],profile:["M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z","M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"],admin:["M12 3l8 4v5c0 5-4 8-8 10-4-2-8-5-8-10V7z","M9 12l2 2 4-4"],arrow:["M5 12h14","M13 6l6 6-6 6"],star:["M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"]};
 function glyph(name:string){return h("svg",{viewBox:"0 0 24 24",width:24,height:24,fill:"none",stroke:"currentColor","stroke-width":1.8,"stroke-linecap":"round","stroke-linejoin":"round","aria-hidden":"true"},(iconPaths[name]??iconPaths.arrow).map(d=>h("path",{d})));}
 async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
@@ -51,11 +55,14 @@ createApp({
   setup() {
     const page=ref<Page>("home");
     function readPage():Page{const p=location.hash.slice(1) as Page;return pages.includes(p)?p:"home";}
+    function can(permission:string){return !!(profile.value?.is_admin||profile.value?.permissions?.includes(permission));}
+    function canManage(){return ["content.import","reports.view","system.monitor","audit.view"].some(can);}
+    function allowedPage(p:Page){return p==="rbac"?!!profile.value?.is_admin:p==="admin"?canManage():true;}
     function go(p:Page){
-      if(p==="admin"&&!profile.value?.is_admin)p="home";
+      if(!allowedPage(p))p="home";
       if(page.value!==p){page.value=p;location.hash=p;}
     }
-    function hashChanged(){const p=readPage();page.value=p==="admin"&&!profile.value?.is_admin?"home":p;}
+    function hashChanged(){const p=readPage();page.value=allowedPage(p)?p:"home";}
     onMounted(()=>{page.value=readPage();window.addEventListener("hashchange",hashChanged);});
     onUnmounted(()=>window.removeEventListener("hashchange",hashChanged));
     watch(page,async()=>{await nextTick();window.scrollTo(0,0);document.getElementById("page-title")?.focus({preventScroll:true});});
@@ -94,11 +101,11 @@ createApp({
     const history=ref<ImportJob[]>([]), importing=ref(false), importError=ref("");
     let generation=0;
     function resetImport(){generation++;preview.value=null;result.value=null;importError.value="";importing.value=false;}
-    async function loadHistory(){const g=generation;try{const rows=await api<ImportJob[]>("/admin/imports");if(g===generation&&profile.value?.is_admin)history.value=rows;}catch{if(g===generation)importError.value="Не удалось загрузить журнал.";}}
-    watch(()=>profile.value?.is_admin,value=>{resetImport();importFile.value=null;history.value=[];publish.value=false;if(value)void loadHistory();});
+    async function loadHistory(){const g=generation;try{const rows=await api<ImportJob[]>("/admin/imports");if(g===generation&&can("content.import"))history.value=rows;}catch{if(g===generation)importError.value="Не удалось загрузить журнал.";}}
+    watch(()=>can("content.import"),value=>{resetImport();importFile.value=null;history.value=[];publish.value=false;if(value)void loadHistory();});
     async function runImport(mode:"dry-run"|"upsert"){
       const file=importFile.value, prior=preview.value,g=generation;
-      if(!file||importing.value||(mode==="upsert"&&!prior))return;
+      if(!can("content.import")||publish.value&&!can("content.publish")||!file||importing.value||(mode==="upsert"&&!prior))return;
       importing.value=true;importError.value="";
       try{
         const r=await fetch("/api/v1/admin/imports/"+mode+"?allow_publish="+publish.value+(mode==="upsert"?"&preview_id="+encodeURIComponent(prior!.id):""),{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/zip"},body:file,signal:AbortSignal.timeout(180000)});
@@ -115,11 +122,11 @@ createApp({
     let monitorRequest=0;
     async function loadMonitoring(){
       const request=++monitorRequest;
-      if(!profile.value?.is_admin){hostMetrics.value=null;return;}
-      try{const data=await api<HostMetrics>("/admin/monitoring");if(request===monitorRequest&&profile.value?.is_admin)hostMetrics.value=data;}
+      if(!can("system.monitor")){hostMetrics.value=null;return;}
+      try{const data=await api<HostMetrics>("/admin/monitoring");if(request===monitorRequest&&can("system.monitor"))hostMetrics.value=data;}
       catch{if(request===monitorRequest)hostMetrics.value={status:"unavailable"};}
     }
-    watch(()=>profile.value?.is_admin,()=>{hostMetrics.value=null;void loadMonitoring();});
+    watch(()=>can("system.monitor"),()=>{hostMetrics.value=null;dbSize.value=null;void loadMonitoring();if(can("system.monitor"))void loadDbSize();});
     const gib=(v:number)=>(v/1073741824).toLocaleString("ru-RU",{maximumFractionDigits:2})+" ГиБ";
     function metric(label:string,percent:number|null,detail:string){
       return h("article",{class:"host-metric"},[h("p",[h("strong",label),h("span",detail)]),
@@ -169,8 +176,8 @@ createApp({
     watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
     watch([studyTopic,studyMode,kind],clearStudy);
     watch([selectedSubject,catalogGrade,studyTopic,kind,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
-    watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(profile.value)void loadDbSize();});
-    async function loadDbSize(){try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
+    watch(()=>profile.value?.email,()=>{clearStudy();dbSize.value=null;if(can("system.monitor"))void loadDbSize();});
+    async function loadDbSize(){if(!can("system.monitor")){dbSize.value=null;return;}try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
     async function startStudy(){
       clearStudy();const g=studyGeneration;studyBusy.value=true;
       try{
@@ -290,8 +297,8 @@ createApp({
         ]:null]);
     }
     watch(testMode,()=>{resetTest();if(profile.value)resumeTest();});
-    watch(page,p=>{if(p==="training"||p==="exam"){if(testMode.value!==p)testMode.value=p;else if(!testSession.value)resumeTest();}if(p==="progress"){void loadStats();void loadMap();}if(p==="admin"&&profile.value?.is_admin){void loadMonitoring();void loadHistory();}});
-    watch(()=>profile.value?.email,(v,old)=>{if(!v){page.value="home";location.hash="home";}else if(!old){if(page.value==="admin"&&!profile.value?.is_admin)go("home");if(page.value==="exam")testMode.value="exam";}});
+    watch(page,p=>{if(p==="training"||p==="exam"){if(testMode.value!==p)testMode.value=p;else if(!testSession.value)resumeTest();}if(p==="progress"){void loadStats();void loadMap();}if(p==="admin"){if(can("system.monitor")){void loadMonitoring();void loadDbSize();}if(can("content.import"))void loadHistory();if(can("audit.view"))void loadAudit();}});
+    watch(()=>profile.value?.email,(v,old)=>{if(!v){page.value="home";location.hash="home";}else if(!old){if(!allowedPage(page.value))go("home");if(page.value==="exam")testMode.value="exam";}});
     watch(()=>profile.value?.email,()=>{resetTest();if(profile.value)resumeTest();});
     watch([selectedSubject,catalogGrade,()=>profile.value?.email],()=>void loadStats());
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
@@ -395,17 +402,17 @@ createApp({
     let adminReportGen=0;
     async function loadReports(){
       const gen=++adminReportGen;reportRows.value=[];reportsError.value="";
-      if(!profile.value?.is_admin){reportsBusy.value=false;return;}
+      if(!can("reports.view")){reportsBusy.value=false;return;}
       reportsBusy.value=true;
-      try{const r=await api<ReportRow[]>("/admin/question-reports?status="+reportStatus.value+"&limit=50&offset="+reportOffset.value);if(gen===adminReportGen&&profile.value?.is_admin)reportRows.value=r;}
+      try{const r=await api<ReportRow[]>("/admin/question-reports?status="+reportStatus.value+"&limit=50&offset="+reportOffset.value);if(gen===adminReportGen&&can("reports.view"))reportRows.value=r;}
       catch{if(gen===adminReportGen)reportsError.value="Не удалось загрузить сообщения.";}
       finally{if(gen===adminReportGen)reportsBusy.value=false;}
     }
-    watch(()=>profile.value?.email,()=>{adminReportGen++;reportRows.value=[];resolutions.value={};reportsError.value="";reportsBusy.value=false;reportOffset.value=0;reportStatus.value="open";if(profile.value?.is_admin&&page.value==="admin")void loadReports();});
-    watch(()=>profile.value?.is_admin,v=>{if(!v){adminReportGen++;reportRows.value=[];resolutions.value={};reportsBusy.value=false;}});
-    watch(page,p=>{if(p==="admin"&&profile.value?.is_admin)void loadReports();});
+    watch(()=>profile.value?.email,()=>{adminReportGen++;reportRows.value=[];resolutions.value={};reportsError.value="";reportsBusy.value=false;reportOffset.value=0;reportStatus.value="open";if(can("reports.view")&&page.value==="admin")void loadReports();});
+    watch(()=>can("reports.view"),v=>{if(!v){adminReportGen++;reportRows.value=[];resolutions.value={};reportsBusy.value=false;}else if(page.value==="admin")void loadReports();});
+    watch(page,p=>{if(p==="admin"&&can("reports.view"))void loadReports();});
     async function resolveReport(r:ReportRow,status:"resolved"|"rejected"){
-      const note=(resolutions.value[r.attempt_id]??"").trim();if(!note||reportsBusy.value)return;
+      const note=(resolutions.value[r.attempt_id]??"").trim();if(!can("reports.resolve")||!note||reportsBusy.value)return;
       const gen=adminReportGen;reportsBusy.value=true;reportsError.value="";
       try{await api("/admin/question-reports/"+r.attempt_id,"PUT",{status,resolution:note});if(gen===adminReportGen){delete resolutions.value[r.attempt_id];await loadReports();}}
       catch{if(gen===adminReportGen)reportsError.value="Не удалось закрыть сообщение. Обновите список.";}
@@ -423,19 +430,45 @@ createApp({
         h("strong",r.question.prompt),h("ol",r.question.options.map((o,i)=>h("li",o+(i===r.question.correct_index?" (ответ системы)":"")+(i===r.selected_index?" (ответ ученика)":"")))),
         h("p",r.question.explanation),r.comment?h("p","Комментарий: "+r.comment):null,
         h("p",{class:"hint"},"ID материала: "+r.external_id+" · версия вопроса "+r.semantic_revision+" · текущая версия "+r.current_revision),
-        r.status==="open"?h("div",{class:"report-form"},[
+        r.status==="open"&&can("reports.resolve")?h("div",{class:"report-form"},[
           h("label",["Решение администратора",h("textarea",{rows:2,maxlength:1000,value:resolutions.value[r.attempt_id]??"",onInput:(e:Event)=>resolutions.value[r.attempt_id]=(e.target as HTMLTextAreaElement).value})]),
           h("button",{type:"button",disabled:reportsBusy.value||!(resolutions.value[r.attempt_id]??"").trim(),onClick:()=>void resolveReport(r,"resolved")},"Отметить исправленным"),
           h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||!(resolutions.value[r.attempt_id]??"").trim(),onClick:()=>void resolveReport(r,"rejected")},"Отклонить")
-        ]):h("p","Решение: "+(r.resolution??""))
+        ]):r.status!=="open"?h("p","Решение: "+(r.resolution??"")):null
       ])),
       h("div",{class:"report-pagination"},[h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||reportOffset.value===0,onClick:()=>{reportOffset.value=Math.max(0,reportOffset.value-50);void loadReports();}},"Назад"),h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||reportRows.value.length<50,onClick:()=>{reportOffset.value+=50;void loadReports();}},"Далее")])
     ]);}
-    function adminPanel(){return h("div",{class:"admin-grid"},[reportsPanel(),h("section",{class:"admin-import"},[
+    const rbac=ref<RoleConfig|null>(null),roleCode=ref(""),roleName=ref(""),rolePerms=ref<string[]>([]),editingRole=ref(false),accountEmail=ref(""),roleAccount=ref<RoleAccount|null>(null),assigned=ref<string[]>([]),rbacBusy=ref(false),rbacError=ref(""),rbacNotice=ref("");
+    const auditRows=ref<AuditEntry[]>([]),auditOffset=ref(0),auditBusy=ref(false),auditError=ref("");
+    let accessGeneration=0;
+    watch(()=>profile.value?.email,()=>{accessGeneration++;rbac.value=null;roleAccount.value=null;assigned.value=[];accountEmail.value="";roleCode.value="";roleName.value="";rolePerms.value=[];editingRole.value=false;rbacBusy.value=false;rbacError.value="";rbacNotice.value="";auditRows.value=[];auditOffset.value=0;auditBusy.value=false;auditError.value="";});
+    watch(()=>can("content.publish"),v=>{if(!v){publish.value=false;resetImport();}});
+    async function accessAction(fn:()=>Promise<void>){
+      if(rbacBusy.value||!profile.value?.is_admin)return;const gen=accessGeneration;rbacBusy.value=true;rbacError.value="";rbacNotice.value="";
+      try{await fn();}catch(e){if(gen===accessGeneration)rbacError.value=e instanceof Error?e.message:"Ошибка RBAC.";}
+      finally{if(gen===accessGeneration)rbacBusy.value=false;}
+    }
+    function loadRbac(){void accessAction(async()=>{const gen=accessGeneration;const r=await api<RoleConfig>("/admin/rbac");if(gen===accessGeneration)rbac.value=r;});}
+    watch(page,p=>{if(p==="rbac"&&profile.value?.is_admin)loadRbac();});
+    watch(()=>profile.value?.is_admin,v=>{if(v&&page.value==="rbac")loadRbac();if(!v){rbac.value=null;roleAccount.value=null;}});
+    function editRole(r?:RoleDef){roleCode.value=r?.code??"";roleName.value=r?.name??"";rolePerms.value=[...(r?.permissions??[])];editingRole.value=!!r;}
+    function togglePerm(p:string,checked:boolean){const set=new Set(rolePerms.value);if(checked)set.add(p);else set.delete(p);if(checked&&p==="content.publish")set.add("content.import");if(checked&&p==="reports.resolve")set.add("reports.view");if(!checked&&p==="content.import")set.delete("content.publish");if(!checked&&p==="reports.view")set.delete("reports.resolve");rolePerms.value=[...set];}
+    function saveRole(){void accessAction(async()=>{const gen=accessGeneration;await api("/admin/rbac/roles/"+encodeURIComponent(roleCode.value),"PUT",{code:roleCode.value,name:roleName.value,permissions:rolePerms.value});const r=await api<RoleConfig>("/admin/rbac");if(gen===accessGeneration){rbac.value=r;editRole();rbacNotice.value="Роль сохранена.";}});}
+    function findAccount(){roleAccount.value=null;void accessAction(async()=>{const gen=accessGeneration;const r=await api<RoleAccount>("/admin/rbac/account?email="+encodeURIComponent(accountEmail.value.trim()));if(gen===accessGeneration){roleAccount.value=r;assigned.value=[...r.roles];}});}
+    function saveAssignment(){const a=roleAccount.value;if(!a||!window.confirm("Сохранить набор ролей пользователя?"))return;void accessAction(async()=>{const gen=accessGeneration;const r=await api<RoleAccount>("/admin/rbac/account","PUT",{email:a.email,roles:assigned.value});if(gen===accessGeneration){roleAccount.value=r;assigned.value=[...r.roles];rbacNotice.value="Роли назначены.";}});}
+    async function loadAudit(){if(!can("audit.view")||auditBusy.value)return;const gen=accessGeneration;auditBusy.value=true;auditError.value="";try{const r=await api<AuditEntry[]>("/admin/rbac/audit?offset="+auditOffset.value);if(gen===accessGeneration&&can("audit.view"))auditRows.value=r;}catch{if(gen===accessGeneration)auditError.value="Не удалось получить журнал.";}finally{if(gen===accessGeneration)auditBusy.value=false;}}
+    function auditPanel(){return h("section",{class:"admin-import"},[h("h2","Журнал действий"),h("button",{type:"button",disabled:auditBusy.value,onClick:()=>void loadAudit()},"Обновить"),auditError.value?h("p",{class:"error"},auditError.value):null,...auditRows.value.map(r=>h("article",{class:"test-feedback",key:r.id},[h("strong",r.action),h("p",{class:"hint"},new Date(r.created_at).toLocaleString("ru-RU")+" · "+(r.actor_id??"CLI")),h("p","Объект: "+r.target),h("details",[h("summary","Подробности"),h("pre",{class:"audit-json"},JSON.stringify(r.details,null,2))])])),h("div",{class:"report-pagination"},[h("button",{type:"button",disabled:auditBusy.value||auditOffset.value===0,onClick:()=>{auditOffset.value=Math.max(0,auditOffset.value-50);void loadAudit();}},"Назад"),h("button",{type:"button",disabled:auditBusy.value||auditRows.value.length<50,onClick:()=>{auditOffset.value+=50;void loadAudit();}},"Далее")])]);}
+    function rbacPanel(){const config=rbac.value;return h("div",{class:"admin-grid"},[
+      h("section",{class:"admin-import"},[h("h2","Роли и полномочия"),h("p",{class:"hint"},"Пользовательские роли объединяют разрешения. Системный администратор защищён от изменения через веб."),h("button",{type:"button",disabled:rbacBusy.value,onClick:loadRbac},"Обновить"),rbacError.value?h("p",{class:"error",role:"alert"},rbacError.value):null,rbacNotice.value?h("p",{class:"ok",role:"status"},rbacNotice.value):null,
+        ...(config?.roles??[]).map(r=>h("article",{class:"test-feedback",key:r.code},[h("strong",r.name+" ("+r.code+")"),h("p",{class:"hint"},r.permissions.map(p=>config?.permissions[p]??p).join(" · ")||"Без дополнительных полномочий"),r.code!=="admin"?h("button",{type:"button",class:"secondary",disabled:rbacBusy.value,onClick:()=>editRole(r)},"Настроить"):h("p",{class:"hint"},"Системная роль, неизменяема")])),
+        config?h("form",{class:"report-form",onSubmit:(ev:Event)=>{ev.preventDefault();saveRole();}},[h("h3",editingRole.value?"Изменить роль":"Новая роль"),h("label",["Код",h("input",{required:true,pattern:"[a-z][a-z0-9_]{1,31}",maxlength:32,disabled:editingRole.value||rbacBusy.value,value:roleCode.value,onInput:(ev:Event)=>roleCode.value=(ev.target as HTMLInputElement).value})]),h("label",["Название",h("input",{required:true,maxlength:100,value:roleName.value,onInput:(ev:Event)=>roleName.value=(ev.target as HTMLInputElement).value})]),...Object.entries(config.permissions).map(([p,n])=>h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:rolePerms.value.includes(p),disabled:rbacBusy.value,onChange:(ev:Event)=>togglePerm(p,(ev.target as HTMLInputElement).checked)}),n])),h("button",{type:"submit",disabled:rbacBusy.value},"Сохранить роль"),h("button",{type:"button",class:"secondary",disabled:rbacBusy.value,onClick:()=>editRole()},"Новая роль")]):null]),
+      h("section",{class:"admin-import"},[h("h2","Назначение ролей"),h("label",["Email пользователя",h("input",{type:"email",value:accountEmail.value,onInput:(ev:Event)=>{accountEmail.value=(ev.target as HTMLInputElement).value;roleAccount.value=null;}})]),h("button",{type:"button",disabled:rbacBusy.value||!accountEmail.value.trim(),onClick:findAccount},"Найти"),roleAccount.value?h("div",{class:"report-form"},[h("p",roleAccount.value.email+" · "+roleAccount.value.status),...(config?.roles??[]).map(r=>h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:assigned.value.includes(r.code),disabled:r.code==="admin"||rbacBusy.value,onChange:(ev:Event)=>{const checked=(ev.target as HTMLInputElement).checked;assigned.value=checked?[...new Set([...assigned.value,r.code])]:assigned.value.filter(p=>p!==r.code);}}),r.name])),h("button",{type:"button",disabled:rbacBusy.value||roleAccount.value.status!=="active",onClick:saveAssignment},"Сохранить назначение")]):null])
+    ]);}
+    function adminPanel(){return h("div",{class:"admin-grid"},[profile.value?.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа (RBAC)"):null,can("reports.view")?reportsPanel():null,can("content.import")?h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
         h("label",["ZIP-архив",h("input",{type:"file",accept:".zip,application/zip",disabled:importing.value,onChange:(e:Event)=>{resetImport();const file=(e.target as HTMLInputElement).files?.[0]??null;importFile.value=file&&file.size<=2*1024*1024?file:null;if(file&&!importFile.value)importError.value="Архив превышает 2 МиБ.";}})]),
-        h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:publish.value,disabled:importing.value,onChange:(e:Event)=>{resetImport();publish.value=(e.target as HTMLInputElement).checked;}}),"Разрешить публикацию и изменение опубликованных материалов"]),
+        can("content.publish")?h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:publish.value,disabled:importing.value,onChange:(e:Event)=>{resetImport();publish.value=(e.target as HTMLInputElement).checked;}}),"Разрешить публикацию и изменение опубликованных материалов"]):h("p",{class:"hint"},"Доступен только импорт черновиков."),
         h("button",{type:"button",disabled:!importFile.value||importing.value,onClick:()=>void runImport("dry-run")},"Проверить данные"),
         h("button",{type:"button",disabled:!preview.value||importing.value,onClick:()=>{if(window.confirm("Применить проверенный архив к базе?"))void runImport("upsert");}},"Выполнить импорт"),
         importing.value?h("p",{role:"status"},"Обработка архива…"):null,
@@ -443,13 +476,13 @@ createApp({
         result.value?h("article",{class:"import-report"},[h("h3",result.value.status==="success"?"Успешно":"Импорт отклонён"),h("p",result.value.import_mode==="dry-run"?"Предварительная проверка":"Запись в базу"),result.value.error?h("p",{class:"error"},result.value.error):null,h("p","Добавлено: "+(result.value.counts.inserted??0)+" · Обновлено: "+(result.value.counts.updated??0)+" · Без изменений: "+(result.value.counts.unchanged??0)),h("p",{class:"hint"},"Счётчики включают справочники и связи.")]):null,
         h("h3","Последние импорты"),h("button",{type:"button",disabled:importing.value,onClick:()=>void loadHistory()},"Обновить журнал"),
         h("ul",{class:"import-history"},history.value.map(j=>h("li",{key:j.id},[h("strong",j.import_mode==="dry-run"?"Проверка":"Импорт"),h("p",new Date(j.created_at).toLocaleString("ru-RU")+" · "+(j.status==="success"?"Успешно":"Ошибка")),h("p",{class:"hint"},"SHA-256: "+j.file_checksum.slice(0,12)+"…"),j.error?h("p",{class:"error"},j.error):null])))
-      ]),h("details",[h("summary","Технический статус"),h("section",[
+      ]):null,can("audit.view")?auditPanel():null,can("system.monitor")?h("details",[h("summary","Технический статус"),h("section",[
         h("div",["Backend",h("strong",health.value?.status??"—")]),
         h("div",["PostgreSQL",h("strong",health.value?.database??"—")]),
         profile.value?h("div",["Размер БД",h("strong",dbSize.value===null?"—":(dbSize.value/1048576).toLocaleString("ru-RU",{maximumFractionDigits:2})+" МиБ")]):null,
         h("div",["Схема БД",h("code",health.value?.schema_revision??"—")]),
         h("div",["Версия",h("code",health.value?.version?.slice(0,12)??"—")])
-      ]),profile.value?.is_admin?hostPanel():null,button("Обновить статус",()=>{void refresh();if(profile.value)void loadDbSize();if(profile.value?.is_admin)void loadMonitoring();})])]);}
+      ]),hostPanel(),button("Обновить статус",()=>{void refresh();void loadDbSize();void loadMonitoring();})]):null]);}
     function navItem(p:Page){return h("button",{type:"button",class:["nav-item",page.value===p?"selected":""],"aria-current":page.value===p?"page":undefined,onClick:()=>go(p)},[glyph(p),h("span",pageLabels[p])]);}
     function modeTile(p:Page,kicker:string,desc:string,color:string){return h("button",{type:"button",class:["mode-tile",color],onClick:()=>go(p)},[
       h("span",{class:"tile-icon"},[glyph(p)]),h("span",{class:"tile-kicker"},kicker),h("strong",pageLabels[p]),h("span",{class:"tile-desc"},desc),h("span",{class:"tile-action"},["Начать",glyph("arrow")])
@@ -480,9 +513,9 @@ createApp({
           h("section",{class:"auth-card"},[h("p",{class:"eyebrow"},"УЧИСЬ В СВОЁМ ТЕМПЕ"),h("h1","Знания остаются с тобой."),!ready.value?h("p",{role:"status"},"Загрузка…"):!enabled.value?h("p","Регистрация пока не активирована для этого окружения."):authPanel(),...alertPanel()])
         ]);
       }
-      const p=page.value==="admin"&&!profile.value.is_admin?"home":page.value;
+      const p=allowedPage(page.value)?page.value:"home";
       const focused=(p==="study"&&activeStudy())||((p==="training"||p==="exam")&&activeTest());
-      const nav:Page[]=profile.value.is_admin?["home","study","training","exam","progress","profile","admin"]:["home","study","training","exam","progress","profile"];
+      const nav:Page[]=["home","study","training","exam","progress","profile"];if(canManage())nav.push("admin");if(profile.value.is_admin)nav.push("rbac");
       return h("div",{class:"app-shell"},[
         h("a",{class:"skip-link",href:"#page-title",onClick:(e:Event)=>{e.preventDefault();document.getElementById("page-title")?.focus();}},"К основному содержанию"),
         h("aside",{class:"sidebar"},[
@@ -495,7 +528,7 @@ createApp({
           h("div",{class:["page-header",focused?"compact-study-title":""]},[focused?null:h("p",{class:"eyebrow"},"ZUBRIKA / "+(p==="home"?"ОБЗОР":"УЧЕБНОЕ ПРОСТРАНСТВО")),h("h1",{id:"page-title",tabindex:-1},pageLabels[p])]),
           ...alertPanel(),
           ["home","study","training","exam","progress"].includes(p)&&!focused?filterPanel():null,
-          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Управление и технический статус"):null]):adminPanel()
+          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():adminPanel()
         ]),
         h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},(["home","study","training","exam","progress"] as Page[]).map(navItem))
       ]);

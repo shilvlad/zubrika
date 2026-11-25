@@ -99,7 +99,7 @@ def process(account_id,payload,publish,mode,preview_id):
             with db.begin_nested() as nested:
                 manifest,data=read_zip(payload)
                 db.execute(text("SET LOCAL statement_timeout = '20s'"))
-                counts=apply(db,manifest,data,publish)
+                counts=apply(db,manifest,data,publish,restrict_drafts=not has_permission(db,account_id,"content.publish"))
                 if mode=="dry-run":
                     nested.rollback()
                 elif counts!=prior["counts"]:

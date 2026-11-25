@@ -52,7 +52,7 @@ assert call("/catalog/items?subject=history&grade=7&topic=ci-root")[0]["attribut
 assert call("/catalog/items?subject=history&grade=8") == []
 call("/catalog/topics?subject=history&grade=12", status=422)
 call("/catalog/topics?subject=unknown&grade=7", status=404)
-assert call("/technical/database")["database_size_bytes"]>0
+call("/technical/database",status=403)
 from uuid import uuid4
 cards=call("/learning/cards?subject=history&grade=7&mode=due")
 assert len(cards)==1 and cards[0]["back"]=="1517 год",cards

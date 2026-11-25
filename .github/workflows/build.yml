@@ -99,6 +99,11 @@ jobs:
         run: |
           docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_assessment_fixture.py
           python3 deploy/scripts/test_assessment_flow.py
+      - name: Test configurable RBAC and moderator isolation
+        run: |
+          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
+          python3 deploy/scripts/test_rbac_flow.py
+          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
       - name: Validate deployment syntax
         run: |
           set -euo pipefail

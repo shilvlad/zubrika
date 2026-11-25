@@ -137,7 +137,7 @@ def upsert(db, table, keys, values, counts):
         counts["unchanged"]+=1
     return {**old,**values}
 
-def apply(db, manifest, data, allow_publish=False):
+def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
     # One importer transaction at a time, including validation and dry-run.
     db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
     counts=Counter()
@@ -160,6 +160,16 @@ def apply(db, manifest, data, allow_publish=False):
         n=integer(row,"grade",5,11)
         lookup(db,Grade.__table__,row,id=n,is_active=True)
         return n
+    if restrict_drafts and not allow_publish:
+        # A draft-only operator cannot change shared catalog structure or source records.
+        # Existing curriculum/topic/source rows can still be referenced by draft items.
+        for file in ("curriculum.csv","topics.csv","topic_grades.csv"):
+            if data[file]:
+                fail(data[file][0],"status","explicit --allow-publish required for curriculum or topic changes")
+        for row in data["sources.csv"]:
+            source=db.execute(select(sources.c.id).where(sources.c.external_id==code(row,"external_id"))).scalar_one_or_none()
+            if source is not None:
+                fail(row,"external_id","explicit --allow-publish required to update existing source")
     for row in sorted(data["curriculum.csv"],key=lambda r:r["status"]=="active"):
         st=status(row,{"draft","active","archived"})
         if st=="active" and not row["source_url"]:
@@ -256,6 +266,8 @@ def apply(db, manifest, data, allow_publish=False):
             links[name]=[{k:str(v) if k.endswith("_id") and k!="grade_id" else v for k,v in r.items()}
                 for r in db.execute(select(table).where(table.c.knowledge_item_id==iid)).mappings()]
             links[name].sort(key=lambda r:json.dumps(r,sort_keys=True))
+        if old is not None and old["status"]=="published" and target["changed"] and not allow_publish:
+            fail(target["row"],"status","explicit --allow-publish required to modify or archive published item")
         if current["status"]=="published":
             if not all(links.values()):
                 fail(target["row"],"status","published item requires grade, topic and source links")
