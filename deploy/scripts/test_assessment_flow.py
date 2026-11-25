@@ -31,6 +31,9 @@ for i in range(10):
     assert q["id"] not in seen and len(set(q["options"]))==4
     seen.add(q["id"])
     assert "correct_index" not in q and "explanation" not in q
+    if i==0:
+        call(c,"/assessment/questions/"+q["id"]+"/report","POST",{"reason":"wrong_answer"},404)
+        first_exam_question=q["id"]
     body={"question_id":q["id"],"selected_index":0,"version":exam["version"]}
     exam=call(c,path+"/answer","POST",body)
     assert call(c,path+"/answer","POST",body)==exam
@@ -40,6 +43,14 @@ for i in range(10):
         stats=call(c,"/assessment/statistics?subject=history&grade=7")
         assert stats["modes"]["exam"]["total"]==0
 assert exam["status"]=="completed" and len(exam["result"])==10
+rp="/assessment/questions/"+first_exam_question+"/report"
+assert call(c,rp)["reported"] is False
+assert call(c,rp,"POST",{"reason":"wrong_answer","comment":"Check date"})["reported"] is True
+assert call(c,rp,"POST",{"reason":"ambiguous"})["status"]=="open"
+assert call(c,rp)["reported"] is True
+call(other,rp,status=404)
+call(other,rp,"POST",{"reason":"wrong_answer"},404)
+call(c,"/admin/question-reports",status=403)
 assert exam["correct"]==sum(q["correct"] for q in exam["result"])
 assert call(c,"/assessment/active?mode=exam") is None
 stats=call(c,"/assessment/statistics?subject=history&grade=7")
@@ -49,6 +60,8 @@ path="/assessment/sessions/"+training["id"]
 q=training["question"];body={"question_id":q["id"],"selected_index":0,"version":training["version"]}
 training=call(c,path+"/answer","POST",body)
 assert training["feedback"] is not None and training["score"] is None
+rp="/assessment/questions/"+q["id"]+"/report"
+assert call(c,rp,"POST",{"reason":"ambiguous","comment":"Check alternatives"})["reported"] is True
 assert call(c,path+"/answer","POST",body)==training
 body={"version":training["version"]}
 nextq=call(c,path+"/next","POST",body)

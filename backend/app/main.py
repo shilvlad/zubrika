@@ -25,6 +25,8 @@ from app.modules.learning.api import router as learning_router
 app.include_router(learning_router)
 from app.modules.assessment.api import router as assessment_router
 app.include_router(assessment_router)
+from app.modules.assessment.reports import router as reports_router
+app.include_router(reports_router)
 
 from fastapi import Depends, Request, Response
 from app.modules.identity.api import database, local_enabled, require_account

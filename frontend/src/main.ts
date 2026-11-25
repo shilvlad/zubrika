@@ -17,6 +17,8 @@ interface KnowledgeMap {topics:KnowledgeTopic[];errors:number}
 interface DailyQueue {error:number;changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
 type TestMode="training"|"exam";
 interface Question {id:string;prompt:string;options:string[];direction:string}
+interface ReportRow {attempt_id:string;reason:string;comment:string;status:string;created_at:string;resolution:string|null;subject:string;grade:number;topic:string|null;mode:string;external_id:string;semantic_revision:number;current_revision:number;question:Question&{correct_index:number;explanation:string};selected_index:number}
+interface ReportDraft {open:boolean;reason:string;comment:string;busy:boolean;sent:boolean;error:string}
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
 interface TestSession {id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
@@ -220,7 +222,38 @@ createApp({
     function answerTest(index:number){const s=testSession.value;if(s?.question&&!s.feedback)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/answer","POST",{question_id:s.question!.id,selected_index:index,version:s.version}));}
     function nextTest(){const s=testSession.value;if(s)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/next","POST",{version:s.version}));}
     function abandonTest(){const s=testSession.value;if(s&&window.confirm("Завершить текущий раунд? Незаконченная контрольная не оценивается."))void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/abandon","POST",{}));}
-    function feedbackView(q:Feedback){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation)]);}
+    const reportDrafts=ref<Record<string,ReportDraft>>({});
+    let reportGeneration=0;
+    watch(()=>profile.value?.email,()=>{reportGeneration++;reportDrafts.value={};});
+    function draftFor(id:string){return reportDrafts.value[id];}
+    async function openReport(q:Feedback){
+      if(!draftFor(q.id))reportDrafts.value[q.id]={open:true,reason:"wrong_answer",comment:"",busy:false,sent:false,error:""};
+      const d=draftFor(q.id);d.open=true;
+      const gen=reportGeneration;
+      d.busy=true;
+      try{const r=await api<{reported:boolean}>("/assessment/questions/"+q.id+"/report");if(gen===reportGeneration)d.sent=r.reported;}
+      catch{if(gen===reportGeneration)d.error="Не удалось проверить статус. Можно повторить отправку.";}
+      finally{if(gen===reportGeneration)d.busy=false;}
+    }
+    async function sendReport(q:Feedback){
+      const d=draftFor(q.id),gen=reportGeneration;if(!d||d.busy||d.sent)return;d.busy=true;d.error="";
+      try{await api("/assessment/questions/"+q.id+"/report","POST",{reason:d.reason,comment:d.comment});if(gen===reportGeneration)d.sent=true;}
+      catch{if(gen===reportGeneration)d.error="Не удалось отправить сообщение. Повторите попытку.";}
+      finally{if(gen===reportGeneration)d.busy=false;}
+    }
+    function reportView(q:Feedback){
+      const d=draftFor(q.id);
+      return h("div",{class:"question-report"},[
+        d?.sent?h("p",{role:"status",class:"ok"},"Сообщение отправлено. Спасибо!"):!d?.open?h("button",{type:"button",class:"report-link",onClick:()=>void openReport(q)},"⚑ Сообщить об ошибке"):h("div",{class:"report-form"},[
+          h("label",["Что не так?",h("select",{value:d.reason,disabled:d.busy,onChange:(e:Event)=>d.reason=(e.target as HTMLSelectElement).value},[h("option",{value:"wrong_answer"},"Неверный правильный ответ"),h("option",{value:"ambiguous"},"Неоднозначный вопрос"),h("option",{value:"other"},"Другая ошибка")])]),
+          h("label",["Комментарий (необязательно)",h("textarea",{value:d.comment,maxlength:1000,rows:3,disabled:d.busy,placeholder:"Что следует исправить?",onInput:(e:Event)=>d.comment=(e.target as HTMLTextAreaElement).value})]),
+          d.error?h("p",{role:"alert",class:"error"},d.error):null,
+          h("button",{type:"button",disabled:d.busy,onClick:()=>void sendReport(q)},d.busy?"Отправка…":"Отправить"),
+          h("button",{type:"button",class:"secondary",disabled:d.busy,onClick:()=>d.open=false},"Отмена")
+        ])
+      ]);
+    }
+    function feedbackView(q:Feedback){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation),reportView(q)]);}
     function testPanel(){
       const s=testSession.value;
       return h("section",{class:["assessment",activeTest()?"assessment-active":""]},[
@@ -233,7 +266,7 @@ createApp({
         testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
         activeTest()&&s?h("article",{class:"test-question"},[
           h("div",{class:"assessment-round-meta"},[h("span",{class:"hint"},s.grade+" класс · "+(kinds.find(k=>k[0]===(s.kind??"event"))?.[1]??"")),h("strong",s.mode==="exam"?(s.answered+1)+" / 10":s.errors_only?"Ошибки":"Тренировка")]),s.mode==="exam"?h("progress",{max:10,value:s.answered,"aria-label":"Выполнено вопросов"}):null,
-          s.feedback?h("div",{id:"round-question",tabindex:-1},[h("strong",{class:s.feedback.correct?"ok":"error"},s.feedback.correct?"Верно":"Неверно"),h("p",s.feedback.prompt),h("p","Ваш ответ: "+s.feedback.options[s.feedback.selected_index]),h("p","Правильный ответ: "+s.feedback.options[s.feedback.correct_index]),h("button",{type:"button",class:"next-question",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос →"),h("p",{class:"hint"},s.feedback.explanation)]):s.question?[h("h3",{id:"round-question",tabindex:-1},s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
+          s.feedback?h("div",{id:"round-question",tabindex:-1},[h("strong",{class:s.feedback.correct?"ok":"error"},s.feedback.correct?"Верно":"Неверно"),h("p",s.feedback.prompt),h("p","Ваш ответ: "+s.feedback.options[s.feedback.selected_index]),h("p","Правильный ответ: "+s.feedback.options[s.feedback.correct_index]),reportView(s.feedback),h("button",{type:"button",class:"next-question",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос →"),h("p",{class:"hint"},s.feedback.explanation)]):s.question?[h("h3",{id:"round-question",tabindex:-1},s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
           h("details",{class:"round-context"},[h("summary","Параметры раунда"),h("p",{class:"hint"},(subjects.value.find(x=>x.code===s.subject)?.name??s.subject)+" · "+(s.topic?(catalog.value?.topics.find(t=>t.code===s.topic)?.name??s.topic):"Все темы"))]),
           h("button",{type:"button",class:"secondary round-finish",disabled:testBusy.value,onClick:abandonTest},s.mode==="exam"?"Отменить контрольную":"Завершить тренировку")
         ]):s?.status==="completed"&&s.mode==="training"?h("p",{class:"ok",role:"status"},"Работа над ошибками завершена: все доступные ошибки исправлены."):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(feedbackView)]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
@@ -357,7 +390,48 @@ createApp({
         ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
         studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
       ]);}
-    function adminPanel(){return h("div",{class:"admin-grid"},[h("section",{class:"admin-import"},[
+    const reportRows=ref<ReportRow[]>([]),reportStatus=ref("open"),reportOffset=ref(0),reportsBusy=ref(false),reportsError=ref("");
+    const resolutions=ref<Record<string,string>>({});
+    let adminReportGen=0;
+    async function loadReports(){
+      const gen=++adminReportGen;reportRows.value=[];reportsError.value="";
+      if(!profile.value?.is_admin){reportsBusy.value=false;return;}
+      reportsBusy.value=true;
+      try{const r=await api<ReportRow[]>("/admin/question-reports?status="+reportStatus.value+"&limit=50&offset="+reportOffset.value);if(gen===adminReportGen&&profile.value?.is_admin)reportRows.value=r;}
+      catch{if(gen===adminReportGen)reportsError.value="Не удалось загрузить сообщения.";}
+      finally{if(gen===adminReportGen)reportsBusy.value=false;}
+    }
+    watch(()=>profile.value?.email,()=>{adminReportGen++;reportRows.value=[];resolutions.value={};reportsError.value="";reportsBusy.value=false;reportOffset.value=0;reportStatus.value="open";if(profile.value?.is_admin&&page.value==="admin")void loadReports();});
+    watch(()=>profile.value?.is_admin,v=>{if(!v){adminReportGen++;reportRows.value=[];resolutions.value={};reportsBusy.value=false;}});
+    watch(page,p=>{if(p==="admin"&&profile.value?.is_admin)void loadReports();});
+    async function resolveReport(r:ReportRow,status:"resolved"|"rejected"){
+      const note=(resolutions.value[r.attempt_id]??"").trim();if(!note||reportsBusy.value)return;
+      const gen=adminReportGen;reportsBusy.value=true;reportsError.value="";
+      try{await api("/admin/question-reports/"+r.attempt_id,"PUT",{status,resolution:note});if(gen===adminReportGen){delete resolutions.value[r.attempt_id];await loadReports();}}
+      catch{if(gen===adminReportGen)reportsError.value="Не удалось закрыть сообщение. Обновите список.";}
+      finally{if(gen===adminReportGen)reportsBusy.value=false;}
+    }
+    function reportsPanel(){return h("section",{class:"admin-import"},[
+      h("h2","Сообщения об ошибках в вопросах"),h("p",{class:"hint"},"Исправляйте исходный материал через проверенный импорт. Закрытие сообщения само по себе не меняет материал и оценки."),
+      h("label",["Статус",h("select",{value:reportStatus.value,disabled:reportsBusy.value,onChange:(e:Event)=>{reportStatus.value=(e.target as HTMLSelectElement).value;reportOffset.value=0;void loadReports();}},[h("option",{value:"open"},"Новые"),h("option",{value:"resolved"},"Исправленные"),h("option",{value:"rejected"},"Отклонённые")])]),
+      h("button",{type:"button",disabled:reportsBusy.value,onClick:()=>void loadReports()},"Обновить"),
+      reportsError.value?h("p",{class:"error",role:"alert"},reportsError.value):null,
+      !reportsBusy.value&&!reportRows.value.length?h("p",{class:"hint"},"Сообщений нет."):null,
+      ...reportRows.value.map(r=>h("article",{class:"test-feedback",key:r.attempt_id},[
+        h("p",{class:"hint"},new Date(r.created_at).toLocaleString("ru-RU")+" · "+r.grade+" класс · "+r.subject+" · "+r.mode),
+        h("h3",r.reason==="wrong_answer"?"Неверный ответ":r.reason==="ambiguous"?"Неоднозначный вопрос":"Другая ошибка"),
+        h("strong",r.question.prompt),h("ol",r.question.options.map((o,i)=>h("li",o+(i===r.question.correct_index?" (ответ системы)":"")+(i===r.selected_index?" (ответ ученика)":"")))),
+        h("p",r.question.explanation),r.comment?h("p","Комментарий: "+r.comment):null,
+        h("p",{class:"hint"},"ID материала: "+r.external_id+" · версия вопроса "+r.semantic_revision+" · текущая версия "+r.current_revision),
+        r.status==="open"?h("div",{class:"report-form"},[
+          h("label",["Решение администратора",h("textarea",{rows:2,maxlength:1000,value:resolutions.value[r.attempt_id]??"",onInput:(e:Event)=>resolutions.value[r.attempt_id]=(e.target as HTMLTextAreaElement).value})]),
+          h("button",{type:"button",disabled:reportsBusy.value||!(resolutions.value[r.attempt_id]??"").trim(),onClick:()=>void resolveReport(r,"resolved")},"Отметить исправленным"),
+          h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||!(resolutions.value[r.attempt_id]??"").trim(),onClick:()=>void resolveReport(r,"rejected")},"Отклонить")
+        ]):h("p","Решение: "+(r.resolution??""))
+      ])),
+      h("div",{class:"report-pagination"},[h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||reportOffset.value===0,onClick:()=>{reportOffset.value=Math.max(0,reportOffset.value-50);void loadReports();}},"Назад"),h("button",{type:"button",class:"secondary",disabled:reportsBusy.value||reportRows.value.length<50,onClick:()=>{reportOffset.value+=50;void loadReports();}},"Далее")])
+    ]);}
+    function adminPanel(){return h("div",{class:"admin-grid"},[reportsPanel(),h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
         h("label",["ZIP-архив",h("input",{type:"file",accept:".zip,application/zip",disabled:importing.value,onChange:(e:Event)=>{resetImport();const file=(e.target as HTMLInputElement).files?.[0]??null;importFile.value=file&&file.size<=2*1024*1024?file:null;if(file&&!importFile.value)importError.value="Архив превышает 2 МиБ.";}})]),

@@ -29,3 +29,18 @@ attempts=Table("attempts",Base.metadata,Column("id",Uuid,primary_key=True),
     schema="assessment")
 Index("ix_attempt_user_item_time",attempts.c.user_id,attempts.c.knowledge_item_id,attempts.c.answered_at)
 Index("ix_attempt_user_time",attempts.c.user_id,attempts.c.answered_at)
+
+reports=Table("question_reports",Base.metadata,
+    Column("attempt_id",Uuid,ForeignKey("assessment.attempts.id",ondelete="CASCADE"),primary_key=True),
+    Column("reason",String(32),nullable=False),
+    Column("comment",Text,nullable=False),
+    Column("status",String(16),nullable=False,server_default="open"),
+    Column("created_at",DateTime(timezone=True),nullable=False,server_default=func.now()),
+    Column("resolved_at",DateTime(timezone=True)),
+    Column("resolved_by",Uuid,ForeignKey("identity.accounts.id",ondelete="SET NULL")),
+    Column("resolution",Text),
+    CheckConstraint("reason IN ('wrong_answer','ambiguous','other')",name="ck_question_report_reason"),
+    CheckConstraint("status IN ('open','resolved','rejected')",name="ck_question_report_status"),
+    CheckConstraint("length(comment)<=1000",name="ck_question_report_comment"),
+    schema="assessment")
+Index("ix_question_reports_status_time",reports.c.status,reports.c.created_at)
