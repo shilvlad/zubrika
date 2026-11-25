@@ -41,10 +41,11 @@ async function api<T>(path: string, method = "GET", body?: object): Promise<T> {
     signal: AbortSignal.timeout(15000),
   });
   if (!response.ok) {
-    const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:"Аккаунт уже существует.",422:"Проверьте введённые данные. В DEV используйте email @example.com.",429:"Слишком много попыток. Повторите позже."};
-    if(path.startsWith("/assessment/")&&response.status===409){
+    const message: Record<number, string> = {400:"Некорректный или просроченный код.",401:"Проверьте email, пароль и подтверждение почты.",403:"Действие недоступно.",409:path==="/auth/register"?"Аккаунт уже существует.":"Конфликт состояния. Обновите данные и повторите действие.",422:"Проверьте введённые данные. В DEV используйте email @example.com.",429:"Слишком много попыток. Повторите позже."};
+    if((path.startsWith("/assessment/")||/^\/users\/plans\/[^/]+\/exam$/.test(path))&&response.status===409){
       const detail=await response.json().catch(()=>null);
       if(detail?.detail?.code==="insufficient_questions")throw new Error("Недостаточно вопросов: доступно "+detail.detail.available+", нужно "+detail.detail.required+". Выберите более широкую тему.");
+      if(detail?.detail==="Finish or abandon the active round first")throw new Error("Сначала завершите или отмените активную контрольную.");
       throw new Error("Состояние раунда изменилось. Возобновите его.");
     }
     throw new Error(message[response.status] ?? "Не удалось выполнить запрос.");

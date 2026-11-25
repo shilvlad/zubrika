@@ -37,7 +37,15 @@ test('Исключение и восстановление материала',a
  await expect(page.getByText('Настройки сохранены.')).toBeVisible();
  await visit(page,'study','Заучивание');
  await page.locator('.study-setup').getByRole('combobox',{name:/^Режим/}).selectOption('all');
- await button(page,'Начать заучивание').click();
+ await expect(page.locator('.daily-queue')).toBeVisible();
+ await expect(page.locator('.topic-filter select')).toBeEnabled();
+ const [loaded]=await Promise.all([
+  page.waitForResponse(r=>r.url().includes('/learning/cards?')&&r.request().method()==='GET',{timeout:12000}),
+  button(page,'Начать заучивание').click()
+ ]);
+ expect(loaded.status(),'Study cards HTTP status').toBe(200);
+ expect((await loaded.json()).length).toBeGreaterThan(0);
+ await expect(page.locator('.study-card')).toBeVisible();
  const excluded=page.waitForResponse(r=>r.url().includes('/users/exclusions/')&&r.request().method()==='PUT');
  await button(page,'Исключить из обучения').click();
  const response=await excluded;expect(response.ok()).toBeTruthy();
@@ -86,7 +94,8 @@ test('План подготовки: создание, расчёт, редак�
  await panel.getByLabel('Название',{exact:true}).fill('E2E изменённый план');
  await button(page,'Сохранить план').click();
  const updated=panel.locator('article').filter({hasText:'E2E изменённый план'});
- await updated.getByRole('button',{name:'Пробная контрольная',exact:true}).click();
+ const [started]=await Promise.all([page.waitForResponse(r=>/\/users\/plans\/[^/]+\/exam$/.test(new URL(r.url()).pathname)&&r.request().method()==='POST',{timeout:12000}),updated.getByRole('button',{name:'Пробная контрольная',exact:true}).click()]);
+ expect(started.status(),await started.text()).toBe(200);
  await expect(page.locator('#page-title')).toHaveText('Контрольная');
  await expect(page.locator('.test-option')).toHaveCount(4);
  page.once('dialog',d=>d.accept());await button(page,'Отменить контрольную').click();

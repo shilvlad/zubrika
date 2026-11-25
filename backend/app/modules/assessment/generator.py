@@ -23,6 +23,7 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
     rng.shuffle(candidates)
     result=[]
     used_titles=set()
+    used_prompts=set()
     for row in candidates:
         title=row["title"]
         key=normalized(title)
@@ -35,9 +36,9 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
             if other["attributes"]["year"]!=year:
                 alternatives.setdefault(normalized(other["title"]),other["title"])
         directions=[]
-        if len(other_years)>=3:
+        if len(other_years)>=3 and normalized("В каком году произошло событие: "+title+"?") not in used_prompts:
             directions.append("event_to_year")
-        if len(alternatives)>=3:
+        if len(alternatives)>=3 and normalized("Какое из перечисленных событий произошло в "+year_label(year)+"?") not in used_prompts:
             directions.append("year_to_event")
         if not directions:
             continue
@@ -56,6 +57,7 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
             direction=direction,prompt=prompt,options=options,correct_index=options.index(correct),
             explanation=row["description"],title=title))
         used_titles.add(key)
+        used_prompts.add(normalized(prompt))
         if len(result)>=limit:
             break
     return result
