@@ -37,6 +37,12 @@ call("/auth/login", "POST", credentials)
 assert call("/profile")["current_grade"] == 7
 assert call("/profile", "PUT", {"display_name": "Новый псевдоним", "current_grade": 8, "theme": "dark"})["current_grade"] == 8
 assert call("/profile")["theme"] == "dark"
+assert call("/profile")["require_card_rating"] is True
+prefs={"display_name":"Новый псевдоним","current_grade":8,"theme":"dark"}
+assert call("/profile","PUT",{**prefs,"require_card_rating":False})["require_card_rating"] is False
+assert call("/profile")["require_card_rating"] is False
+assert call("/profile","PUT",prefs)["require_card_rating"] is False
+assert call("/profile","PUT",{**prefs,"require_card_rating":True})["require_card_rating"] is True
 assert [g["id"] for g in call("/catalog/grades")] == list(range(5, 12))
 assert [s["code"] for s in call("/catalog/subjects")] == ["history"]
 assert call("/catalog/topics?subject=history&grade=5")["topics"] == []

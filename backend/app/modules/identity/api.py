@@ -41,6 +41,7 @@ class ProfileUpdate(BaseModel):
     theme: Literal["light", "dark", "system"]
     timezone: Annotated[str, Field(min_length=1,max_length=64)] | None = None
     daily_review_limit: Annotated[int, Field(ge=5,le=100,strict=True)] | None = None
+    require_card_rating: Annotated[bool, Field(strict=True)] | None = None
 
 
 @lru_cache(maxsize=1)
@@ -148,6 +149,8 @@ def update_profile(data: ProfileUpdate, request: Request, response: Response, db
         settings.timezone = data.timezone
     if data.daily_review_limit is not None:
         settings.daily_review_limit = data.daily_review_limit
+    if data.require_card_rating is not None:
+        settings.require_card_rating = data.require_card_rating
     db.commit()
     response.headers["Cache-Control"] = "no-store"
     return service.profile_data(db, account)

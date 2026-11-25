@@ -71,4 +71,4 @@ def logout(db: DbSession, token: str | None):
 def profile_data(db: DbSession, account: Account) -> dict:
     profile, settings = get_profile(db, account.id)
     return {"email": account.email, "display_name": profile.display_name, "current_grade": profile.current_grade,
-            "theme": settings.theme, "timezone": settings.timezone, "daily_review_limit": settings.daily_review_limit or 20, "is_admin": is_admin(db, account.id)}
+            "theme": settings.theme, "timezone": settings.timezone, "daily_review_limit": settings.daily_review_limit or 20, "require_card_rating": settings.require_card_rating, "is_admin": is_admin(db, account.id)}

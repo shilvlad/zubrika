@@ -1,7 +1,7 @@
 import { createApp, h, onMounted, onUnmounted, nextTick, ref, watch } from "vue";
 import "./style.css";
 
-interface Profile { is_admin:boolean; timezone:string; daily_review_limit:number; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
+interface Profile { require_card_rating:boolean; is_admin:boolean; timezone:string; daily_review_limit:number; email: string; display_name: string; current_grade: number; theme: "light" | "dark" | "system" }
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
@@ -60,7 +60,7 @@ createApp({
     const enabled = ref(false), ready = ref(false), busy = ref(false);
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
-    const timezone=ref("Europe/Moscow"), dailyLimit=ref(20);
+    const timezone=ref("Europe/Moscow"), dailyLimit=ref(20), requireRating=ref(true);
     const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
     const subjects = ref<Subject[]>([]), selectedSubject = ref("history"), catalogGrade = ref(7);
     const catalog = ref<Catalog|null>(null), catalogError = ref(""), catalogLoading = ref(false);
@@ -175,12 +175,16 @@ createApp({
         const rows=await api<StudyCard[]>("/learning/cards?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&mode="+studyMode.value+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
         if(g!==studyGeneration)return;
         studyCards.value=rows;studyStarted.value=true;
+        if(rows.length){await nextTick();if(g===studyGeneration&&page.value==="study")window.scrollTo({top:0,behavior:"instant"});}
       }catch(e){if(g===studyGeneration)studyError.value=e instanceof Error?e.message:"Ошибка загрузки";}
       finally{if(g===studyGeneration)studyBusy.value=false;}
     }
+    function browseNext(){if(studyBusy.value||!flipped.value||profile.value?.require_card_rating!==false||reviewRequest)return;studyIndex.value++;flipped.value=false;studyNotice.value="";}
+    function activeStudy(){return studyStarted.value&&studyIndex.value<studyCards.value.length;}
+    watch(()=>profile.value?.require_card_rating,(v,old)=>{if(v!==old&&old!==undefined)clearStudy();});
     async function rateCard(rating:number){
       const card=studyCards.value[studyIndex.value],g=studyGeneration;
-      if(!card||!flipped.value||studyBusy.value)return;
+      if(!card||!flipped.value||studyBusy.value||profile.value?.require_card_rating===false)return;
       studyBusy.value=true;studyError.value="";
       if(!reviewRequest){reviewRequest=crypto.randomUUID();pendingRating=rating;}
       if(pendingRating!==rating){studyBusy.value=false;studyError.value="Повторите прежнюю оценку.";return;}
@@ -259,7 +263,7 @@ createApp({
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
       profile.value = value;
-      name.value = value.display_name; grade.value = value.current_grade; theme.value = value.theme;timezone.value=value.timezone;dailyLimit.value=value.daily_review_limit;
+      name.value = value.display_name; grade.value = value.current_grade; theme.value = value.theme;timezone.value=value.timezone;dailyLimit.value=value.daily_review_limit;requireRating.value=value.require_card_rating!==false;
     }
     async function refresh() {
       try {
@@ -295,12 +299,14 @@ createApp({
     const gradeField = () => h("label",["Ваш класс",h("select",{value:grade.value,onChange:(e:Event)=>grade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]);
     const button = (label:string, action:()=>void) => h("button",{type:"button",disabled:busy.value,onClick:action},label);
     function alertPanel(){return [error.value?h("p",{role:"alert",class:"error notice"},error.value):null,message.value?h("p",{role:"status",class:"ok notice"},message.value):null];}
-    function profilePanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value}));message.value="Настройки сохранены.";});}},[
+    function profilePanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value,require_card_rating:requireRating.value}));message.value="Настройки сохранены.";});}},[
         h("h2","Личный кабинет"),h("p",profile.value?.email),field("Псевдоним",name,{required:true,maxlength:60}),gradeField(),
         h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
         field("Часовой пояс (IANA)",timezone,{required:true,maxlength:64,placeholder:"Europe/Moscow"}),
         h("label",["Дневная цель (материалов)",h("input",{type:"number",min:5,max:100,required:true,value:dailyLimit.value,onInput:(e:Event)=>dailyLimit.value=Number((e.target as HTMLInputElement).value)})]),
         h("p",{class:"hint"},"Цель ограничивает новые материалы; необходимые повторения доступны всегда."),
+        h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:requireRating.value,onChange:(e:Event)=>requireRating.value=(e.target as HTMLInputElement).checked}),"Оценивать запоминание карточек (FSRS)"]),
+        h("p",{class:"hint"},"Выключите для свободного просмотра без самооценок. Просмотр не изменяет интервалы повторения и дневную цель."),
         h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
         h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
@@ -323,8 +329,9 @@ createApp({
       ]),
       catalogLoading.value?h("p",{class:"hint"},"Загрузка тем…"):catalogError.value?h("p",{class:"error"},catalogError.value):!catalog.value?.topics.length?h("p",{class:"hint"},"Для этого класса пока нет опубликованных тем."):null
     ]);}
-    function studyPanel(){return h("section",{class:"study"},[
-        h("h2","Карточки памяти"),
+    function studyPanel(){return h("section",{class:["study",activeStudy()?"study-active":""]},[
+        !activeStudy()?h("h2","Карточки памяти"):null,
+        !activeStudy()?h("div",{class:"study-setup"},[
 
         h("label",["Режим",h("select",{value:studyMode.value,disabled:studyBusy.value,onChange:(e:Event)=>studyMode.value=(e.target as HTMLSelectElement).value as StudyMode},[h("option",{value:"today"},"Повторить сегодня"),h("option",{value:"due"},"Все доступные сейчас"),h("option",{value:"all"},"Все материалы"),h("option",{value:"favorites"},"Избранное")])]),
         dailyQueue.value?h("article",{class:"daily-queue"},[
@@ -333,19 +340,19 @@ createApp({
           h("p","Изучено сегодня: "+dailyQueue.value.reviewed_today+" / "+dailyQueue.value.daily_limit+" · Доступно сейчас по плану: "+dailyQueue.value.available_now),
           h("p","Избранное: "+dailyQueue.value.favorites)
         ]):queueError.value?h("p",{class:"error"},queueError.value):null,
-        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>{void loadQueue();void startStudy();}},studyStarted.value?"Начать новый раунд":"Начать заучивание"),
+        h("button",{type:"button",disabled:studyBusy.value,onClick:()=>{void loadQueue();void startStudy();}},studyStarted.value?"Начать новый раунд":"Начать заучивание")]):null,
         studyError.value?h("p",{role:"alert",class:"error"},studyError.value):null,
-        studyStarted.value&&studyIndex.value<studyCards.value.length?h("article",{class:"study-card"},[
-          h("p",{class:"hint"},(studyIndex.value+1)+" из "+studyCards.value.length),h("progress",{max:studyCards.value.length,value:studyIndex.value,"aria-label":"Прогресс раунда"}),
-          h("button",{type:"button",class:"favorite-button",disabled:studyBusy.value||!!reviewRequest,"aria-pressed":studyCards.value[studyIndex.value].favorite,onClick:()=>void toggleFavorite()},studyCards.value[studyIndex.value].favorite?"★ В избранном":"☆ В избранное"),
+        activeStudy()?h("article",{class:"study-card"},[
+          h("div",{class:"study-round-toolbar"},[h("button",{type:"button",class:"secondary round-exit",disabled:studyBusy.value||!!reviewRequest,onClick:clearStudy},"← К настройкам"),h("span",{class:"hint"},(studyIndex.value+1)+" / "+studyCards.value.length),h("button",{type:"button",class:"favorite-button",disabled:studyBusy.value||!!reviewRequest,"aria-label":studyCards.value[studyIndex.value].favorite?"Убрать из избранного":"Добавить в избранное","aria-pressed":studyCards.value[studyIndex.value].favorite,onClick:()=>void toggleFavorite()},studyCards.value[studyIndex.value].favorite?"★":"☆")]),h("progress",{max:studyCards.value.length,value:studyIndex.value,"aria-label":"Прогресс раунда"}),
           h("button",{key:studyCards.value[studyIndex.value].card_id,type:"button",class:["flip-card",flipped.value?"is-flipped":""],disabled:studyBusy.value||!!reviewRequest,"aria-label":flipped.value?"Ответ: "+studyCards.value[studyIndex.value].back+". Перевернуть к вопросу":"Вопрос: "+studyCards.value[studyIndex.value].front+". Показать ответ","aria-pressed":flipped.value,onClick:()=>flipped.value=!flipped.value},[
             h("span",{class:"flip-inner"},[
               h("span",{class:"flip-face flip-front","aria-hidden":"true"},[h("span",{class:"flip-label"},"ВОПРОС"),h("span",{class:"flip-text"},studyCards.value[studyIndex.value].front),h("span",{class:"flip-hint"},[h("span",{class:"flip-symbol"},"↻"),"Нажми, чтобы перевернуть"])]),
               h("span",{class:"flip-face flip-back","aria-hidden":"true"},[h("span",{class:"flip-label"},"ОТВЕТ"),h("span",{class:"flip-text"},studyCards.value[studyIndex.value].back),h("span",{class:"flip-hint"},[h("span",{class:"flip-symbol"},"↻"),"Нажми, чтобы вернуться"])] )
             ])
           ]),
+          !flipped.value?h("p",{class:"hint flip-instruction"},"Вспомни ответ и переверни карточку."):profile.value?.require_card_rating===false?h("button",{type:"button",class:"browse-next",disabled:studyBusy.value,onClick:browseNext},studyIndex.value+1===studyCards.value.length?"Завершить просмотр":"Следующая карточка →"):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value||!!reviewRequest&&pendingRating!==i+1,onClick:()=>void rateCard(i+1)},label))),
           flipped.value&&studyCards.value[studyIndex.value].explanation!==studyCards.value[studyIndex.value].back?h("p",{class:"flip-explanation",role:"status"},studyCards.value[studyIndex.value].explanation):null,
-          !flipped.value?h("p",{class:"hint flip-instruction"},"Вспомни ответ и переверни карточку."):h("div",{class:"study-ratings"},["Не помню","Трудно","Хорошо","Легко"].map((label,i)=>h("button",{type:"button",disabled:studyBusy.value||!!reviewRequest&&pendingRating!==i+1,onClick:()=>void rateCard(i+1)},label)))
+          profile.value?.require_card_rating===false?h("p",{class:"hint browse-mode"},"Свободный просмотр · без изменения FSRS"):null
         ]):studyStarted.value?h("p",studyCards.value.length?"Раунд завершён.":"Нет доступных карточек."):null,
         studyNotice.value?h("p",{role:"status",class:"hint"},studyNotice.value):null
       ]);}
@@ -407,11 +414,11 @@ createApp({
           h("nav",{"aria-label":"Основная навигация"},nav.map(navItem)),
           h("div",{class:"sidebar-foot"},[h("span",{class:"avatar"},(profile.value.display_name.trim().charAt(0)||"У").toUpperCase()),h("span",[h("strong",profile.value.display_name),h("small",profile.value.current_grade+" класс · DEV")])])
         ]),
-        h("main",{class:"workspace"},[
+        h("main",{class:["workspace",p==="study"&&activeStudy()?"study-workspace":""]},[
           h("header",{class:"topbar"},[h("button",{type:"button",class:"mobile-brand",onClick:()=>go("home")},[h("span",{class:"brand-mark"},"Z"),h("strong","Zubrika")]),h("span",{class:"desktop-crumb"},"Учебное пространство"),h("button",{type:"button",class:"profile-link",onClick:()=>go("profile"),"aria-label":"Открыть профиль"},[h("span",{class:"avatar"},(profile.value.display_name.trim().charAt(0)||"У").toUpperCase()),h("span",profile.value.display_name)])]),
-          h("div",{class:"page-header"},[h("p",{class:"eyebrow"},"ZUBRIKA / "+(p==="home"?"ОБЗОР":"УЧЕБНОЕ ПРОСТРАНСТВО")),h("h1",{id:"page-title",tabindex:-1},pageLabels[p])]),
+          h("div",{class:["page-header",p==="study"&&activeStudy()?"compact-study-title":""]},[p==="study"&&activeStudy()?null:h("p",{class:"eyebrow"},"ZUBRIKA / "+(p==="home"?"ОБЗОР":"УЧЕБНОЕ ПРОСТРАНСТВО")),h("h1",{id:"page-title",tabindex:-1},pageLabels[p])]),
           ...alertPanel(),
-          ["home","study","training","exam","progress"].includes(p)?filterPanel():null,
+          ["home","study","training","exam","progress"].includes(p)&&!(p==="study"&&activeStudy())?filterPanel():null,
           p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Управление и технический статус"):null]):adminPanel()
         ]),
         h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},(["home","study","training","exam","progress"] as Page[]).map(navItem))
