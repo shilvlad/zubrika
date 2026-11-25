@@ -27,3 +27,12 @@ test('Личный набор: создание, карточка, заучив�
  await expect(button(page,'+ Создать')).toBeVisible();
  await expect(page.getByText('E2E набор',{exact:true})).toHaveCount(0);
 });
+
+test('Личные наборы: прямой переход после полной перезагрузки',async({student:page})=>{
+ const {request}=await import('./fixtures');
+ const deck=await request(page,'/personal/decks','POST',{name:'E2E deep link',subject:'История',grade:7});
+ try{
+  await page.goto('/#decks');await page.reload();
+  await expect(page.getByRole('heading',{name:'E2E deep link',exact:true})).toBeVisible();
+ }finally{await request(page,'/personal/decks/'+deck.id,'DELETE');}
+});
