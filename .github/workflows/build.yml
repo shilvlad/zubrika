@@ -172,6 +172,25 @@ jobs:
           BACKEND_REUSED: "${{ steps.images.outputs.backend_reused }}"
           FRONTEND_REUSED: "${{ steps.images.outputs.frontend_reused }}"
         run: bash deploy/scripts/ci-publish.sh
+      - name: Record immutable release manifest
+        if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          BACKEND: "${{ steps.push.outputs.backend }}"
+          FRONTEND: "${{ steps.push.outputs.frontend }}"
+          SCHEMA: "${{ steps.images.outputs.schema }}"
+        run: |
+          python3 - <<'PY'
+          import json, os
+          with open("release-manifest.json","w") as f:
+              json.dump(dict(sha=os.environ["GITHUB_SHA"],backend=os.environ["BACKEND"],frontend=os.environ["FRONTEND"],schema=os.environ["SCHEMA"]),f)
+          PY
+      - name: Upload immutable release manifest
+        if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: release-manifest
+          path: release-manifest.json
+          retention-days: 90
       - name: Cleanup integration containers
         if: always()
         run: docker compose down -v --remove-orphans

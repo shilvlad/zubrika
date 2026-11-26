@@ -1,0 +1,105 @@
+name: PROD manual release promotion
+on:
+  workflow_dispatch:
+    inputs:
+      release_run:
+        description: Successful main CI/CD run ID with release manifest
+        required: true
+        type: string
+      release_sha:
+        description: Exact 40-character main commit SHA
+        required: true
+        type: string
+      mode:
+        description: Bootstrap dedicated Ubuntu server or deploy existing PROD
+        required: true
+        type: choice
+        options: [bootstrap, deploy]
+        default: deploy
+      confirmation:
+        description: Type DEPLOY-PROD
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+  packages: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  promote:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'DEPLOY-PROD'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      RELEASE_RUN: "${{ inputs.release_run }}"
+      RELEASE_SHA: "${{ inputs.release_sha }}"
+      MODE: "${{ inputs.mode }}"
+      PROD_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+      DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
+      ZUBRIKA_TARGET: prod
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify successful main release and download manifest
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_RUN" =~ ^[0-9]+$ && "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN" | python3 -c 'import json,sys,os; r=json.load(sys.stdin); assert r["head_branch"]=="main" and r["head_sha"]==os.environ["RELEASE_SHA"] and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml", "Not a verified main release"'
+          gh run download "$RELEASE_RUN" -n release-manifest -D "$RUNNER_TEMP/release-manifest"
+      - name: Validate production release and settings
+        env:
+          SMTP_HOST: "${{ vars.SMTP_HOST }}"
+          SMTP_PORT: "${{ vars.SMTP_PORT }}"
+          SMTP_MODE: "${{ vars.SMTP_MODE }}"
+          SMTP_USER: "${{ secrets.SMTP_USER }}"
+          SMTP_PASSWORD: "${{ secrets.SMTP_PASSWORD }}"
+          SMTP_FROM: "${{ vars.SMTP_FROM }}"
+        run: python3 deploy/scripts/prepare_prod.py
+      - name: Prepare verified production SSH
+        env:
+          DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+          DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+          DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+        run: python3 deploy/scripts/prepare_ssh.py
+      - name: Install Ansible
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ansible"
+          "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
+          echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
+          echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
+      - name: Bootstrap dedicated PROD
+        if: inputs.mode == 'bootstrap'
+        env:
+          DEV_ROOT_PASSWORD: "${{ secrets.PROD_SERVER_ROOT_PASSWORD }}"
+        run: |
+          set -euo pipefail
+          if ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping; then
+            ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/bootstrap.yml
+          else
+            test -n "$DEV_ROOT_PASSWORD"
+            command -v sshpass || (sudo apt-get update && sudo apt-get install -y sshpass)
+            ansible-playbook -i "$SSH_WORKDIR/root.json" deploy/ansible/bootstrap.yml
+          fi
+      - name: Promote release to PROD
+        env:
+          GHCR_USER: "${{ github.actor }}"
+          GHCR_TOKEN: "${{ secrets.PROD_GHCR_READ_TOKEN || github.token }}"
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-deploy.yml
+      - name: Configure PROD HTTPS
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-tls.yml
+      - name: Verify public HTTPS and production auth
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 3 "https://$PROD_DOMAIN/health" | python3 -c 'import json,sys,os; x=json.load(sys.stdin); assert x["status"]=="ok" and x["environment"]=="prod" and x["version"]==os.environ["RELEASE_SHA"]'
+          curl --fail --silent --show-error "https://$PROD_DOMAIN/api/v1/auth/config" | python3 -c 'import json,sys; assert json.load(sys.stdin)=={"enabled":True,"test_email":False}'
+      - name: Cleanup SSH material
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
