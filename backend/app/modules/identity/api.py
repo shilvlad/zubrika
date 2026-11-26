@@ -9,6 +9,8 @@ from pydantic import BaseModel, EmailStr, Field, StringConstraints
 from sqlalchemy.exc import IntegrityError
 from app.db import make_engine, make_session_factory
 from app.modules.identity import service
+from app.modules.identity.mail import send_token, MailUnavailable
+from urllib.parse import urlsplit
 from app.modules.users.service import get_profile
 
 router = APIRouter(prefix="/api/v1")
@@ -63,6 +65,14 @@ def local_enabled(request: Request):
         origin = os.getenv("AUTH_DEV_ORIGIN", "")
         if not origin.startswith("https://") or request.headers.get("x-forwarded-proto") != "https" or request.headers.get("x-zubrika-dev-gate") != "verified":
             raise HTTPException(403, "HTTPS required")
+    elif environment == "prod":
+        origin = os.getenv("AUTH_PROD_ORIGIN", "")
+        parsed = urlsplit(origin)
+        if (parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password
+                or parsed.path or parsed.query or parsed.fragment or request.headers.get("x-forwarded-proto") != "https"
+                or request.headers.get("x-zubrika-prod-gate") != "verified"
+                or os.getenv("AUTH_DEV_TEST") == "true"):
+            raise HTTPException(403, "HTTPS required")
     elif environment != "local" or origin not in {"http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:18080"}:
         raise HTTPException(403, "Authentication is disabled")
     if request.headers.get("host") != origin.split("://", 1)[1]:
@@ -77,7 +87,7 @@ def config(request: Request):
         local_enabled(request)
     except HTTPException:
         return {"enabled": False}
-    return {"enabled": True, "test_email": True}
+    return {"enabled": True, "test_email": os.getenv("APP_ENV") != "prod"}
 
 
 def require_account(request: Request, db):
@@ -95,11 +105,18 @@ def register(data: Registration, response: Response, db=Depends(database)):
     response.headers["Cache-Control"] = "no-store"
     try:
         token = service.register(db, str(data.email).lower(), data.password, data.display_name, data.current_grade)
+        if os.getenv("APP_ENV") == "prod":
+            send_token(str(data.email).lower(), token, "verify_email")
         db.commit()
+    except MailUnavailable:
+        db.rollback()
+        raise HTTPException(503, "Email temporarily unavailable") from None
     except IntegrityError:
         db.rollback()
+        if os.getenv("APP_ENV") == "prod":
+            return {"accepted": True}
         raise HTTPException(409, "Account already exists") from None
-    return {"test_verification_token": token}
+    return {"accepted": True} if os.getenv("APP_ENV") == "prod" else {"test_verification_token": token}
 
 
 @router.post("/auth/verify", dependencies=[Depends(local_enabled)])
@@ -116,7 +133,7 @@ def login(data: Login, response: Response, db=Depends(database)):
     if not token:
         raise HTTPException(401, "Invalid credentials or unverified email")
     db.commit()
-    response.set_cookie(COOKIE, token, httponly=True, secure=os.getenv("APP_ENV") == "dev", samesite="strict", max_age=7 * 86400, path="/")
+    response.set_cookie(COOKIE, token, httponly=True, secure=os.getenv("APP_ENV") in {"dev", "prod"}, samesite="strict", max_age=7 * 86400, path="/")
     response.headers["Cache-Control"] = "no-store"
     return {"authenticated": True}
 
@@ -125,7 +142,7 @@ def login(data: Login, response: Response, db=Depends(database)):
 def logout(request: Request, response: Response, db=Depends(database)):
     service.logout(db, request.cookies.get(COOKIE))
     db.commit()
-    response.delete_cookie(COOKIE, path="/", httponly=True, secure=os.getenv("APP_ENV") == "dev", samesite="strict")
+    response.delete_cookie(COOKIE, path="/", httponly=True, secure=os.getenv("APP_ENV") in {"dev", "prod"}, samesite="strict")
     return {"authenticated": False}
 
 
@@ -157,3 +174,40 @@ def update_profile(data: ProfileUpdate, request: Request, response: Response, db
     db.commit()
     response.headers["Cache-Control"] = "no-store"
     return service.profile_data(db, account)
+
+class EmailRequest(BaseModel):
+    email: EmailStr
+
+class ResetPassword(BaseModel):
+    token: Token
+    password: Password
+
+@router.post("/auth/resend", status_code=202, dependencies=[Depends(local_enabled)])
+@router.post("/auth/forgot", status_code=202, dependencies=[Depends(local_enabled)])
+def request_email(data: EmailRequest, request: Request, response: Response, db=Depends(database)):
+    if os.getenv("APP_ENV") != "prod":
+        raise HTTPException(403, "Production mail only")
+    response.headers["Cache-Control"] = "no-store"
+    purpose = "reset_password" if request.url.path.endswith("/forgot") else "verify_email"
+    email = str(data.email).lower()
+    token = service.issue_email_token(db, email, purpose)
+    if token:
+        try:
+            send_token(email, token, purpose)
+        except MailUnavailable:
+            db.rollback()
+            # Identical response even on delivery failure; operator monitors SMTP logs.
+            return {"accepted": True}
+        db.commit()
+    return {"accepted": True}
+
+@router.post("/auth/reset", dependencies=[Depends(local_enabled)])
+def reset_password(data: ResetPassword, response: Response, db=Depends(database)):
+    if os.getenv("APP_ENV") != "prod":
+        raise HTTPException(403, "Production mail only")
+    if not service.reset_password(db, data.token, data.password):
+        raise HTTPException(400, "Invalid or expired token")
+    db.commit()
+    response.headers["Cache-Control"] = "no-store"
+    response.delete_cookie(COOKIE, path="/", httponly=True, secure=True, samesite="strict")
+    return {"reset": True}
