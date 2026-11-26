@@ -68,6 +68,8 @@ args.output.write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2))
 if errors or not summary or "/assessment/start" not in summary or "/assessment/answer" not in summary:
     raise SystemExit("Load scenario errors or incomplete coverage")
+violations=[]
 for path,metrics in summary.items():
     limit=2000 if path in {"/assessment/start","/auth/login"} else 500
-    if metrics["p95_ms"]>limit:raise SystemExit(f"p95 target exceeded: {path}")
+    if metrics["p95_ms"]>limit:violations.append(f"{path}: {metrics['p95_ms']} ms > {limit} ms")
+if violations:raise SystemExit("p95 targets exceeded: "+"; ".join(violations))

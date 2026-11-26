@@ -245,8 +245,10 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
                grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,db=Depends(database)):
     uid=require_account(request,db).id
     no_cache(response)
-    targets,_=pool(db,subject,grade,topic)
-    ids=[x["id"] for x in targets]
+    catalog=catalog_topics(db,subject,grade)
+    if catalog is None:
+        raise HTTPException(404,"Subject not found")
+    ids=catalog_items(db,subject,grade,topic,None,0,ids_only=True,catalog=catalog)
     base=(attempts.c.user_id==uid,attempts.c.subject==subject,attempts.c.grade==grade)
     if topic:base=(*base,attempts.c.knowledge_item_id.in_(ids))
     aggregate=db.execute(select(attempts.c.mode,func.count().label("total"),
@@ -256,7 +258,6 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
         counts.setdefault(mode,{"total":0,"correct":0})
     learned=db.scalar(select(func.count()).select_from(progress).where(progress.c.user_id==uid,progress.c.knowledge_item_id.in_(ids))) if ids else 0
     # Current published topics only; historical attempts count at their current topic links.
-    catalog=catalog_topics(db,subject,grade)
     names={UUID(t["id"]):t["name"] for t in catalog["topics"]} if catalog else {}
     weak=[]
     if ids and names:

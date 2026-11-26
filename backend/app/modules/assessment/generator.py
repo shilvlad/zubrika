@@ -21,6 +21,7 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
     target_ids={r["id"] for r in targets}-set(exclude)
     candidates=[r for r in usable if r["id"] in target_ids]
     rng.shuffle(candidates)
+    peer_titles=[(r["attributes"]["year"],normalized(r["title"]),r["title"]) for r in usable]
     result=[]
     used_titles=set()
     used_prompts=set()
@@ -32,9 +33,9 @@ def generate_dates(targets,pool,exclude=(),limit=10,rng=RNG):
         year=row["attributes"]["year"]
         other_years=sorted((y for y in years if y!=year),key=lambda y:abs(y-year))
         alternatives={}
-        for other in usable:
-            if other["attributes"]["year"]!=year:
-                alternatives.setdefault(normalized(other["title"]),other["title"])
+        for other_year,other_key,other_title in peer_titles:
+            if other_year!=year:
+                alternatives.setdefault(other_key,other_title)
         directions=[]
         if len(other_years)>=3 and normalized("В каком году произошло событие: "+title+"?") not in used_prompts:
             directions.append("event_to_year")
@@ -126,7 +127,9 @@ def generate(targets,pool,exclude=(),limit=10,rng=RNG,kind="event"):
         result.append(dict(id=str(uuid4()),knowledge_item_id=str(row["id"]),semantic_revision=row["semantic_revision"],direction="manual",prompt=q["prompt"],options=options,correct_index=options.index(correct),explanation=q["explanation"],title=row["title"]))
         used.add(key)
     auto_targets=[r for r in targets if not r.get("manual_question")]
-    result.extend(generate_auto(auto_targets,pool,exclude,len(auto_targets),rng,kind))
+    # Date generation already shuffles candidates; avoid constructing hundreds of unused questions.
+    auto_limit=min(len(auto_targets),limit+len(result)) if kind=="event" else len(auto_targets)
+    result.extend(generate_auto(auto_targets,pool,exclude,auto_limit,rng,kind))
     rng.shuffle(result)
     final=[];seen=set();prompts=set()
     for q in result:
