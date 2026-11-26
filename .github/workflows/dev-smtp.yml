@@ -1,5 +1,8 @@
 name: DEV SMTP diagnostics
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/dev-smtp.yml','deploy/scripts/smtp_diagnostics.py']
   workflow_dispatch:
     inputs:
       recipient:
@@ -23,7 +26,7 @@ jobs:
       DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
       DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
       DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
-      TEST_RECIPIENT: "${{ inputs.recipient }}"
+      TEST_RECIPIENT: "${{ github.event_name == 'workflow_dispatch' && inputs.recipient || '' }}"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:

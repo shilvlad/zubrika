@@ -11,3 +11,12 @@
 7. Rollback: предыдущие digests хранятся в releases/previous.env. При смене схемы нельзя откатывать код без проверки совместимости и восстановления БД. Проверка восстановления и процедура rollback остаются обязательными перед запуском.
 
 Для ручного отката без изменения схемы: `cd /opt/zubrika && scripts/rollback.sh` под пользователем zubrika-deploy. Скрипт проверяет одинаковую ревизию схемы, создаёт бэкап и применяет предыдущий manifest. При ошибке оставляет candidate для диагностики. Перед эксплуатацией проверить на отдельном тестовом сервере. Для миграций со сменой схемы требуется отдельное восстановление.
+
+## Release acceptance before PROD
+
+- Confirm green main build/deploy and immutable manifest.
+- DEV SMTP diagnostic: SPF/PTR/A, private relay, outbound 25; one explicit test recipient and actual inbox confirmation. No DKIM by owner decision. No automatic mail.
+- Run isolated load tests at 5, 20, 50 and optionally 100 users; record p95, errors and resource samples. Runner results are not VPS capacity certification.
+- Review all HIGH/CRITICAL findings, including unfixed and PostgreSQL/host; fix or explicitly accept residual risk. Confirm auth, access control, privacy and account deletion.
+- Restore backup into isolated DB and verify schema, accounts and content; test rollback on test host. Approved history package required.
+- Separate PROD VPS with A/SPF/PTR and TCP25; prepare environment production with SSH keys and protected reviewers. Never use DEV IP or deploy without owner approval.
