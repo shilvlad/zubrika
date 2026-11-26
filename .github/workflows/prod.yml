@@ -59,6 +59,21 @@ jobs:
           persist-credentials: false
       - name: Validate production release and settings
         run: python3 deploy/scripts/prepare_prod.py
+      - name: Block critical fixable image vulnerabilities before touching PROD
+        env:
+          GHCR_TOKEN: "${{ github.token }}"
+        run: |
+          set -euo pipefail
+          export DOCKER_CONFIG="$RUNNER_TEMP/prod-scan-registry"
+          mkdir -m 700 "$DOCKER_CONFIG"
+          trap 'rm -rf "$DOCKER_CONFIG"' EXIT
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          for image in "$BACKEND_IMAGE" "$FRONTEND_IMAGE"; do
+            docker pull "$image"
+            docker save "$image" -o "$RUNNER_TEMP/prod-scan.tar"
+            docker run --rm -v "$RUNNER_TEMP/prod-scan.tar:/image.tar:ro" aquasec/trivy:0.76.1 image --input /image.tar --scanners vuln --severity CRITICAL --ignore-unfixed --exit-code 1
+            rm -f "$RUNNER_TEMP/prod-scan.tar"
+          done
       - name: Prepare verified production SSH
         env:
           DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"

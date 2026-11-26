@@ -15,6 +15,11 @@ from app.modules.identity.api import router as identity_router
 
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
+from app.modules.identity.security import PasswordBusy
+
+@app.exception_handler(PasswordBusy)
+async def password_busy(request, exc):
+    return JSONResponse(status_code=503, content={"detail":"Authentication temporarily busy"}, headers={"Cache-Control":"no-store", "Retry-After":"2"})
 from fastapi.exceptions import RequestValidationError
 from fastapi.exception_handlers import request_validation_exception_handler
 

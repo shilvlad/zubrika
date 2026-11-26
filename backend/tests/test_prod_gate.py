@@ -41,3 +41,15 @@ class ProdGateTests(unittest.TestCase):
         for invalid in ({"SMTP_HOST":"smtp.example.com"},{"SMTP_PORT":"25"},{"SMTP_USER":"unexpected"},{"APP_ENV":"local"}):
             with patch.dict(os.environ,invalid), self.assertRaises(MailUnavailable):
                 send_token("student@example.com","token","verify_email")
+
+    def test_password_concurrency_limit(self):
+        from app.modules.identity.security import password_slot, PasswordBusy
+        from contextlib import ExitStack
+        with ExitStack() as stack:
+            for _ in range(4):
+                stack.enter_context(password_slot())
+            with self.assertRaises(PasswordBusy):
+                with password_slot():
+                    pass
+        with password_slot():
+            pass

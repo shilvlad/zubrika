@@ -110,6 +110,8 @@ def register(data: Registration, response: Response, db=Depends(database)):
         db.commit()
     except MailUnavailable:
         db.rollback()
+        if os.getenv("APP_ENV") == "prod":
+            return {"accepted": True}
         raise HTTPException(503, "Email temporarily unavailable") from None
     except IntegrityError:
         db.rollback()
