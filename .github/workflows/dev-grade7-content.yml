@@ -1,0 +1,35 @@
+name: DEV grade 7 content acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/dev-grade7-content.yml'
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-dev-release
+  cancel-in-progress: false
+jobs:
+  publish-dev-content:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
+      DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate catalogue
+        run: python3 deploy/scripts/assemble_grade7.py
+      - name: Prepare verified SSH
+        run: python3 deploy/scripts/prepare_ssh.py
+      - name: Back up DEV and publish acceptance content
+        run: python3 deploy/scripts/dev_grade7_content.py
+      - name: Cleanup SSH material
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
