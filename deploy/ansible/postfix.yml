@@ -79,15 +79,23 @@
     - name: Build sender allowlist
       ansible.builtin.command: postmap /etc/postfix/zubrika-senders
       changed_when: sender_map.changed
-    - name: Replace public SMTP listener with dedicated submission port
-      ansible.builtin.lineinfile:
-        path: /etc/postfix/master.cf
-        regexp: '^(smtp|2525)\\s+inet\\s'
-        line: '2525 inet n - y - - smtpd'
+    - name: Disable all existing inet services and install the private listener
+      ansible.builtin.shell: |
+        set -eu
+        before="$(postconf -M)"
+        desired='2525 inet n - y - - smtpd'
+        for service in $(printf '%s\n' "$before" | awk '$2=="inet" && $1!="2525" {print $1 "/inet"}'); do
+          postconf -MX "$service"
+        done
+        postconf -M "2525/inet=$desired"
+        after="$(postconf -M)"
+        if [ "$before" != "$after" ]; then echo changed; fi
+        printf '%s\n' "$after" | awk '$2=="inet" {print $1}'
       register: postfix_master
+      changed_when: "'changed' in postfix_master.stdout_lines"
     - name: Reject any unexpected TCP listeners in Postfix master configuration
       ansible.builtin.command:
-        argv: [python3, -c, "import subprocess; s=subprocess.check_output(['postconf','-M'],text=True); assert [l.split()[0] for l in s.splitlines() if l.split()[1]=='inet']==['2525'], 'Unexpected Postfix listener'"]
+        argv: [python3, -c, "import subprocess; s=subprocess.check_output(['postconf','-M'],text=True); listeners=[l.split()[0] for l in s.splitlines() if len(l.split())>1 and l.split()[1]=='inet']; assert listeners==['2525'], f'Unexpected Postfix listeners: {listeners}'"]
       changed_when: false
     - name: Ensure Docker starts before Postfix
       ansible.builtin.file:
@@ -113,10 +121,14 @@
         name: postfix
         enabled: true
         daemon_reload: true
-        state: "{{ 'restarted' if (postfix_config.changed or postfix_master.changed or sender_map.changed or postfix_order.changed) else 'started' }}"
+        state: restarted
     - name: Verify private listener and absence of TCP25/465/587 listeners
       ansible.builtin.command:
         argv: [python3, -c, "import subprocess; a=[l.split()[3] for l in subprocess.check_output(['ss','-H','-ltn'],text=True).splitlines()]; assert [x for x in a if x.endswith((':25',':465',':587',':2525'))]==['172.30.251.1:2525'], 'Unexpected SMTP bind'"]
+      register: smtp_bind
+      retries: 5
+      delay: 2
+      until: smtp_bind.rc == 0
       changed_when: false
     - name: Rotate mail logs
       ansible.builtin.copy:
