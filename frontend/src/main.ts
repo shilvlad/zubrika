@@ -321,7 +321,7 @@ createApp({
         enabled.value = config.enabled; testEmail.value = config.test_email !== false;
         if (enabled.value && !testEmail.value) {
           const match = window.location.hash.match(/^#(verify|reset)=([A-Za-z0-9_-]{43})$/);
-          if (match) { token.value=match[2]; mode.value=match[1]==="verify"?"verify":"reset"; history.replaceState(null,"",window.location.pathname+window.location.search); }
+          if (match) { token.value=match[2]; mode.value=match[1]==="verify"?"verify":"reset"; window.history.replaceState(null,"",window.location.pathname+window.location.search); }
         }
         if (enabled.value) {
           if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
