@@ -1,0 +1,55 @@
+name: DEV SMTP diagnostics
+on:
+  workflow_dispatch:
+    inputs:
+      recipient:
+        description: Optional explicitly authorized test recipient (blank = no mail)
+        type: string
+        required: false
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-dev-release
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
+      DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
+      DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
+      TEST_RECIPIENT: "${{ inputs.recipient }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: DNS and SSH validation
+        run: |
+          python3 deploy/scripts/prepare_ssh.py
+          python3 - <<'PY'
+          import os,ipaddress,re,subprocess
+          ip=str(ipaddress.IPv4Address(os.environ["DEV_HOST"]))
+          domain=os.environ["DEV_DOMAIN"]
+          assert re.fullmatch(r"[a-z0-9][a-z0-9.-]+[a-z0-9]",domain) and ".." not in domain
+          for args in (["TXT",domain],["-x",ip],["A",domain]):
+              print(subprocess.check_output(["dig","+short",*args],text=True))
+          PY
+      - name: Verify DEV mail transport and optionally queue a test
+        run: |
+          python3 - <<'PY'
+          import json,os,shlex,subprocess
+          from pathlib import Path
+          host=json.loads((Path(os.environ["SSH_WORKDIR"])/"deploy.json").read_text())["all"]["children"]["dev"]["hosts"]["vps"]
+          cmd="cd /opt/zubrika && grep -Fx APP_ENV=dev config/.env >/dev/null && flock -w 120 releases/deploy.lock docker compose --env-file config/.env --env-file releases/current.env exec -T backend python - --recipient "+shlex.quote(os.environ["TEST_RECIPIENT"])
+          ssh=["ssh",*shlex.split(host["ansible_ssh_common_args"]),"-i",host["ansible_ssh_private_key_file"],"-p",str(host["ansible_port"]),host["ansible_user"]+"@"+host["ansible_host"]]
+          subprocess.run([*ssh,cmd],input=Path("deploy/scripts/smtp_diagnostics.py").read_bytes(),check=True)
+          subprocess.run([*ssh,"sudo postconf -h inet_interfaces && sudo postconf -h mynetworks && sudo postqueue -j | wc -l"],check=True)
+          PY
+      - name: Cleanup SSH material
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
