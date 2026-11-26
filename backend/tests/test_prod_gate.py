@@ -21,7 +21,7 @@ class ProdGateTests(unittest.TestCase):
     @patch("app.modules.identity.mail.smtplib.SMTP")
     def test_mail_tls(self, smtp):
         send_token("student@example.com","test-token","reset_password")
-        client=smtp.return_value.__enter__.return_value
+        client=smtp.return_value
         client.starttls.assert_called_once()
         client.login.assert_called_once_with("user","secret")
         self.assertIn("https://prod.example.com/#reset=test-token",client.send_message.call_args.args[0].get_content())
