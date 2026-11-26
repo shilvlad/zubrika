@@ -30,6 +30,9 @@
           - ansible_facts.architecture == 'x86_64'
         fail_msg: "Use a dedicated Ubuntu 24.04 LTS amd64 VPS."
   tasks:
+    - name: Require a known target environment
+      ansible.builtin.assert:
+        that: target_environment in ["dev", "prod"]
     - name: Guard dedicated environment
       ansible.builtin.stat:
         path: /opt/zubrika/config/.env

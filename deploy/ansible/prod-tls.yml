@@ -6,6 +6,9 @@
   vars:
     prod_domain: "{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}"
   tasks:
+    - name: Require PROD configuration
+      ansible.builtin.command: grep -Fx APP_ENV=prod /opt/zubrika/config/.env
+      changed_when: false
     - name: Validate configured domain
       ansible.builtin.assert:
         that:
