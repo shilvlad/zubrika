@@ -7,6 +7,11 @@ from app.modules.identity.models import Account, PasswordCredential, Session, On
 from app.modules.identity.roles import is_admin,account_roles,permissions
 from app.modules.identity.security import hash_password, verify_password, new_token, token_hash
 from app.modules.users.service import create_profile, get_profile
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def dummy_hash():
+    return hash_password(new_token())
 
 
 def register(db: DbSession, email: str, password: str, name: str, grade: int) -> str:
@@ -39,7 +44,8 @@ def verify_email(db: DbSession, token: str) -> bool:
 def login(db: DbSession, email: str, password: str) -> str | None:
     account = db.scalar(select(Account).where(Account.email == email).with_for_update())
     credential = db.get(PasswordCredential, account.id) if account else None
-    if not credential or not verify_password(credential.password_hash, password):
+    valid = verify_password(credential.password_hash if credential else dummy_hash(), password)
+    if not credential or not valid:
         return None
     if account.status != "active" or not account.email_verified_at:
         return None

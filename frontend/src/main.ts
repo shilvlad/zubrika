@@ -324,7 +324,7 @@ createApp({
           if (match) { token.value=match[2]; mode.value=match[1]==="verify"?"verify":"reset"; history.replaceState(null,"",window.location.pathname+window.location.search); }
         }
         if (enabled.value) {
-          try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }
+          if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
         }
       } catch { error.value = "Не удалось подключиться к сервису."; }
       finally { ready.value = true; }

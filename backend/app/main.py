@@ -15,6 +15,15 @@ from app.modules.identity.api import router as identity_router
 
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
+
+@app.exception_handler(RequestValidationError)
+async def redact_auth_validation(request, exc):
+    if request.url.path.startswith("/api/v1/auth/"):
+        return JSONResponse(status_code=422, content={"detail":"Invalid authentication input"}, headers={"Cache-Control":"no-store"})
+    return await request_validation_exception_handler(request, exc)
+
 from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)
 from app.modules.management.import_web import router as admin_router
