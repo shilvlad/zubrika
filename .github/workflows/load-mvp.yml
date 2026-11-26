@@ -1,0 +1,64 @@
+name: Isolated MVP load test
+on:
+  workflow_dispatch:
+    inputs:
+      users:
+        type: choice
+        options: ['5','20','50','100']
+        default: '5'
+      seconds:
+        type: choice
+        options: ['30','120','300','600']
+        default: '120'
+  pull_request:
+    paths: ['deploy/scripts/load_mvp.py','.github/workflows/load-mvp.yml']
+permissions:
+  contents: read
+jobs:
+  load:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      COMPOSE_PROJECT_NAME: zubrika-load
+      POSTGRES_PASSWORD: isolated-load-password
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: '18080'
+      BACKEND_IMAGE: zubrika-backend:load
+      FRONTEND_IMAGE: zubrika-frontend:load
+      LOAD_USERS: "${{ inputs.users || '5' }}"
+      LOAD_SECONDS: "${{ inputs.seconds || '30' }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build isolated application
+        run: |
+          docker build --target runtime -t "$BACKEND_IMAGE" backend
+          docker build -t "$FRONTEND_IMAGE" frontend
+      - name: Seed grade 7 acceptance data and start stack
+        run: |
+          set -euo pipefail
+          python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/grade7"
+          docker compose up -d --wait --wait-timeout 120 db
+          docker compose run --rm --no-deps -T backend alembic upgrade head
+          docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$RUNNER_TEMP/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
+          docker compose up -d --wait --wait-timeout 180
+      - name: Execute workload and capture resource snapshot
+        run: |
+          set -euo pipefail
+          mkdir -p load-results
+          docker stats --no-stream > load-results/resources-before.txt
+          trap 'docker stats --no-stream > load-results/resources-after.txt; docker compose ps > load-results/compose-ps.txt' EXIT
+          python3 deploy/scripts/load_mvp.py --users "$LOAD_USERS" --seconds "$LOAD_SECONDS" --output load-results/report.json
+      - name: Upload measurements
+        if: always()
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: load-results
+          path: load-results/
+          retention-days: 30
+      - name: Destroy isolated test data
+        if: always()
+        run: docker compose down -v --remove-orphans
