@@ -18,7 +18,7 @@
       when: mail_network.rc != 0
     - name: Verify bridge settings and existing members
       ansible.builtin.command:
-        argv: [python3, -c, "import json,subprocess; n=json.loads(subprocess.check_output(['docker','network','inspect','zubrika-mail']))[0]; assert n['Driver']=='bridge' and n['IPAM']['Config']==[{'Subnet':'172.30.251.0/29','Gateway':'172.30.251.1'}] and n['Options'].get('com.docker.network.bridge.name')=='zubrika-mail0'; assert all(c['Name']=='zubrika-backend-1' and c['IPv4Address']=='172.30.251.2/29' for c in n.get('Containers',{}).values())"]
+        argv: [python3, -c, "import json,subprocess; n=json.loads(subprocess.check_output(['docker','network','inspect','zubrika-mail']))[0]; assert n['Driver']=='bridge' and len(n['IPAM']['Config'])==1 and n['IPAM']['Config'][0].get('Subnet')=='172.30.251.0/29' and n['IPAM']['Config'][0].get('Gateway')=='172.30.251.1' and n['Options'].get('com.docker.network.bridge.name')=='zubrika-mail0'; assert all(c['Name']=='zubrika-backend-1' and c['IPv4Address']=='172.30.251.2/29' for c in n.get('Containers',{}).values())"]
       changed_when: false
     - name: Allow only backend IP on mail bridge
       ansible.builtin.command: ufw allow in on zubrika-mail0 from 172.30.251.2 to 172.30.251.1 port 2525 proto tcp
@@ -53,6 +53,9 @@
           smtpd_client_restrictions = permit_mynetworks, reject
           smtpd_sender_restrictions = check_sender_access hash:/etc/postfix/zubrika-senders, reject
           smtpd_recipient_limit = 1
+          smtpd_client_message_rate_limit = 60
+          smtpd_client_event_limit_exceptions =
+          smtpd_delay_reject = yes
           smtpd_sasl_auth_enable = no
           smtpd_tls_security_level = none
           smtp_tls_security_level = may
@@ -75,7 +78,7 @@
       register: sender_map
     - name: Build sender allowlist
       ansible.builtin.command: postmap /etc/postfix/zubrika-senders
-      when: sender_map.changed
+      changed_when: sender_map.changed
     - name: Replace public SMTP listener with dedicated submission port
       ansible.builtin.lineinfile:
         path: /etc/postfix/master.cf
@@ -88,17 +91,19 @@
       changed_when: false
     - name: Ensure Docker starts before Postfix
       ansible.builtin.file:
-        path: /etc/systemd/system/postfix.service.d
+        path: "/etc/systemd/system/{{ item }}.d"
         state: directory
         mode: '0755'
+      loop: [postfix.service, 'postfix@-.service']
     - name: Install service ordering
       ansible.builtin.copy:
-        dest: /etc/systemd/system/postfix.service.d/docker.conf
+        dest: "/etc/systemd/system/{{ item }}.d/docker.conf"
         mode: '0644'
         content: |
           [Unit]
           Requires=docker.service
           After=docker.service
+      loop: [postfix.service, 'postfix@-.service']
       register: postfix_order
     - name: Validate configuration
       ansible.builtin.command: postfix check

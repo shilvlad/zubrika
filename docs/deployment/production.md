@@ -3,7 +3,7 @@
 Не запускать до исторической приёмки, проверки почты и проверки восстановления. NAS отложен.
 
 1. Создать отдельный Ubuntu 24.04 amd64 VPS, DNS A и SPF, PTR, исходящий TCP/25, GitHub environment production с required reviewers и разрешением только main.
-2. Variables: PROD_SERVER_HOST, PROD_SERVER_PORT, PROD_DOMAIN, . DEV_SERVER_HOST/DEV_DOMAIN должны быть доступны для проверки изоляции.
+2. Variables: PROD_SERVER_HOST, PROD_SERVER_PORT, PROD_DOMAIN. DEV_SERVER_HOST/DEV_DOMAIN должны быть доступны для проверки изоляции.
 3. Secrets: PROD_SERVER_SSH_PRIVATE_KEY, PROD_SERVER_SSH_HOST_KEY, PROD_SERVER_ROOT_PASSWORD (bootstrap only), при необходимости PROD_GHCR_READ_TOKEN. Не передавать секреты в чат. SMTP credentials не нужны: Postfix на хосте.
 4. Выбрать успешный main CI/CD run с release-manifest (артефакт 90 дней), точный SHA, mode bootstrap или deploy, confirmation DEPLOY-PROD. Образы не пересобираются.
 5. Workflow проверяет разделение DEV/PROD, DNS, digest, TLS и auth/config. Локальные ежедневные бэкапы сохраняются 14 дней согласно существующему backup.sh.

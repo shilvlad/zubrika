@@ -86,7 +86,7 @@
             state: absent
     - name: Verify backend can reach private SMTP without sending mail
       ansible.builtin.command:
-        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; c.quit(); print('Private SMTP reachable')"]
+        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import os,smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; assert c.mail(os.environ['SMTP_FROM'])[0]==250; assert c.rcpt('smoke@example.invalid')[0]==250; c.rset(); c.mail('forbidden@example.invalid'); assert c.rcpt('smoke@example.invalid')[0]>=500; c.rset(); c.quit(); print('Private SMTP reachable; allowed sender accepted and foreign sender rejected; no DATA sent')"]
       args:
         chdir: "{{ app_dir }}"
       changed_when: false

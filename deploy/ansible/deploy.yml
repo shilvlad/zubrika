@@ -42,6 +42,7 @@
         mode: "0600"
     - name: Configure host Postfix
       ansible.builtin.import_tasks: postfix.yml
+      when: lookup('ansible.builtin.env', 'DEV_DOMAIN') | length > 0
       vars:
         mail_hostname: "{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
         mail_sender: "noreply@{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
@@ -64,6 +65,7 @@
           HTTP_BIND={{ '127.0.0.1' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '0.0.0.0' }}
           HTTP_PORT={{ '18081' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '80' }}
           AUTH_DEV_ORIGIN={{ ('https://' + lookup('ansible.builtin.env', 'DEV_DOMAIN')) if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '' }}
+          {% if lookup('ansible.builtin.env', 'DEV_DOMAIN') %}
           COMPOSE_FILE=compose.yaml:compose.mail.yaml
           SMTP_MODE=local
           SMTP_HOST=172.30.251.1
@@ -71,6 +73,7 @@
           SMTP_FROM=noreply@{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}
           SMTP_USER=
           SMTP_PASSWORD=
+          {% endif %}
           AUTH_DEV_TEST={{ 'true' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else 'false' }}
     - name: Install daily database backup schedule
       become: true
@@ -110,10 +113,11 @@
             state: absent
     - name: Verify backend can reach private SMTP without sending mail
       ansible.builtin.command:
-        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; c.quit(); print('Private SMTP reachable')"]
+        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import os,smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; assert c.mail(os.environ['SMTP_FROM'])[0]==250; assert c.rcpt('smoke@example.invalid')[0]==250; c.rset(); c.mail('forbidden@example.invalid'); assert c.rcpt('smoke@example.invalid')[0]>=500; c.rset(); c.quit(); print('Private SMTP reachable; allowed sender accepted and foreign sender rejected; no DATA sent')"]
       args:
         chdir: "{{ app_dir }}"
       changed_when: false
+      when: lookup('ansible.builtin.env', 'DEV_DOMAIN') | length > 0
     - name: Verify monitoring snapshot from running backend
       ansible.builtin.command:
         argv:
