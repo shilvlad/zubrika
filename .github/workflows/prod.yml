@@ -58,13 +58,6 @@ jobs:
           ref: "${{ inputs.release_sha }}"
           persist-credentials: false
       - name: Validate production release and settings
-        env:
-          SMTP_HOST: "${{ vars.SMTP_HOST }}"
-          SMTP_PORT: "${{ vars.SMTP_PORT }}"
-          SMTP_MODE: "${{ vars.SMTP_MODE }}"
-          SMTP_USER: "${{ secrets.SMTP_USER }}"
-          SMTP_PASSWORD: "${{ secrets.SMTP_PASSWORD }}"
-          SMTP_FROM: "${{ vars.SMTP_FROM }}"
         run: python3 deploy/scripts/prepare_prod.py
       - name: Prepare verified production SSH
         env:

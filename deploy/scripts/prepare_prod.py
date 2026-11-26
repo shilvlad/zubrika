@@ -19,15 +19,5 @@ need(m["sha"] == env["RELEASE_SHA"] and re.fullmatch(r"[a-f0-9]{40}",m["sha"]), 
 for part in ("backend","frontend"):
     need(re.fullmatch(r"ghcr\.io/shilvlad/zubrika-"+part+r"@sha256:[a-f0-9]{64}",m[part]),"Invalid image digest")
 need(re.fullmatch(r"[A-Za-z0-9_]+",m["schema"]), "Invalid schema revision")
-smtp = {}
-for key in ("HOST","PORT","MODE","USER","PASSWORD","FROM"):
-    val = env.get("SMTP_"+key,"")
-    need(val and all(32 <= ord(x) < 127 for x in val) and not any(x in val for x in ("'", "\\")), "Invalid SMTP_"+key)
-    smtp["SMTP_"+key] = val
-need(smtp["SMTP_MODE"] in {"ssl","starttls"} and smtp["SMTP_PORT"].isdigit() and 1 <= int(smtp["SMTP_PORT"]) <= 65535,"SMTP TLS configuration required")
 with open(env["GITHUB_ENV"],"a") as out:
     out.write("BACKEND_IMAGE="+m["backend"]+"\nFRONTEND_IMAGE="+m["frontend"]+"\nSCHEMA_REVISION="+m["schema"]+"\n")
-    out.write("PROD_SMTP_CONFIG<<ZUBRIKA_SMTP_END\n")
-    for k,v in smtp.items():
-        out.write(k+"='"+v+"'\n")
-    out.write("ZUBRIKA_SMTP_END\n")

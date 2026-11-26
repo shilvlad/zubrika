@@ -35,6 +35,16 @@
         src: ../../compose.yaml
         dest: "{{ app_dir }}/compose.yaml"
         mode: "0600"
+    - name: Install private SMTP Compose overlay
+      ansible.builtin.copy:
+        src: ../compose.mail.yaml
+        dest: "{{ app_dir }}/compose.mail.yaml"
+        mode: "0600"
+    - name: Configure host Postfix
+      ansible.builtin.import_tasks: postfix.yml
+      vars:
+        mail_hostname: "{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
+        mail_sender: "noreply@{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}"
     - name: Install deployment scripts
       ansible.builtin.copy:
         src: "../scripts/{{ item }}"
@@ -54,6 +64,13 @@
           HTTP_BIND={{ '127.0.0.1' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '0.0.0.0' }}
           HTTP_PORT={{ '18081' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '80' }}
           AUTH_DEV_ORIGIN={{ ('https://' + lookup('ansible.builtin.env', 'DEV_DOMAIN')) if lookup('ansible.builtin.env', 'DEV_DOMAIN') else '' }}
+          COMPOSE_FILE=compose.yaml:compose.mail.yaml
+          SMTP_MODE=local
+          SMTP_HOST=172.30.251.1
+          SMTP_PORT=2525
+          SMTP_FROM=noreply@{{ lookup('ansible.builtin.env', 'DEV_DOMAIN') }}
+          SMTP_USER=
+          SMTP_PASSWORD=
           AUTH_DEV_TEST={{ 'true' if lookup('ansible.builtin.env', 'DEV_DOMAIN') else 'false' }}
     - name: Install daily database backup schedule
       become: true
@@ -91,6 +108,12 @@
           ansible.builtin.file:
             path: "{{ docker_auth.path }}"
             state: absent
+    - name: Verify backend can reach private SMTP without sending mail
+      ansible.builtin.command:
+        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; c.quit(); print('Private SMTP reachable')"]
+      args:
+        chdir: "{{ app_dir }}"
+      changed_when: false
     - name: Verify monitoring snapshot from running backend
       ansible.builtin.command:
         argv:
