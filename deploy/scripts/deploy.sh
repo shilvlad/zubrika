@@ -2,8 +2,10 @@
 set -euo pipefail
 umask 077
 cd /opt/zubrika
-exec 9>releases/deploy.lock
-flock -w 300 9
+if [[ "${1:-}" != "--locked" ]]; then
+  exec 9>releases/deploy.lock
+  flock -w 300 9
+fi
 candidate=releases/candidate.env
 test -f "$candidate"
 compose=(docker compose --env-file config/.env --env-file "$candidate")
@@ -40,4 +42,4 @@ curl --fail --silent --show-error --max-time 10 "http://127.0.0.1:$http_port/" |
 if [[ -f releases/current.env ]]; then cp releases/current.env releases/previous.env; fi
 mv "$candidate" releases/current.env
 docker compose --env-file config/.env --env-file releases/current.env ps
-echo "Confirmed DEV release: $expected"
+echo "Confirmed release: $expected"

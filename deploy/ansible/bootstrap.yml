@@ -6,6 +6,7 @@
   vars:
     app_dir: /opt/zubrika
     deploy_user: zubrika-deploy
+    target_environment: "{{ lookup('ansible.builtin.env', 'ZUBRIKA_TARGET') | default('dev', true) }}"
     ssh_port: "{{ ansible_port | default(22) }}"
   pre_tasks:
     - name: Ensure Python on minimal Ubuntu image
@@ -29,6 +30,17 @@
           - ansible_facts.architecture == 'x86_64'
         fail_msg: "Use a dedicated Ubuntu 24.04 LTS amd64 VPS."
   tasks:
+    - name: Require a known target environment
+      ansible.builtin.assert:
+        that: target_environment in ["dev", "prod"]
+    - name: Guard dedicated environment
+      ansible.builtin.stat:
+        path: /opt/zubrika/config/.env
+      register: existing_config
+    - name: Reject environment mismatch
+      ansible.builtin.command: "grep -Fx APP_ENV={{ target_environment }} /opt/zubrika/config/.env"
+      changed_when: false
+      when: existing_config.stat.exists
     - name: Apply system package updates
       ansible.builtin.apt:
         update_cache: true
@@ -111,7 +123,7 @@
       ansible.builtin.shell: |
         set -eu
         umask 077
-        printf 'POSTGRES_PASSWORD=%s\nAPP_ENV=dev\nHTTP_PORT=80\nHTTP_BIND=0.0.0.0\n' "$(openssl rand -hex 32)" > "{{ app_dir }}/config/.env"
+        printf 'POSTGRES_PASSWORD=%s\nAPP_ENV=%s\nHTTP_PORT=%s\nHTTP_BIND=%s\n' "$(openssl rand -hex 32)" '{{ target_environment }}' '{{ 18081 if target_environment == "prod" else 80 }}' '{{ "127.0.0.1" if target_environment == "prod" else "0.0.0.0" }}' > "{{ app_dir }}/config/.env"
       args:
         creates: "{{ app_dir }}/config/.env"
       no_log: true

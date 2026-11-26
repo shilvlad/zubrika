@@ -1,0 +1,13 @@
+# PROD: ручное продвижение релиза
+
+Не запускать до исторической приёмки, настройки SMTP и проверки восстановления. NAS отложен.
+
+1. Создать отдельный Ubuntu 24.04 amd64 VPS, DNS A, GitHub environment production с required reviewers и разрешением только main.
+2. Variables: PROD_SERVER_HOST, PROD_SERVER_PORT, PROD_DOMAIN, SMTP_HOST, SMTP_PORT, SMTP_MODE (starttls/ssl), SMTP_FROM. DEV_SERVER_HOST/DEV_DOMAIN должны быть доступны для проверки изоляции.
+3. Secrets: PROD_SERVER_SSH_PRIVATE_KEY, PROD_SERVER_SSH_HOST_KEY, PROD_SERVER_ROOT_PASSWORD (bootstrap only), SMTP_USER, SMTP_PASSWORD, при необходимости PROD_GHCR_READ_TOKEN. Не передавать секреты в чат. SMTP значения пока ограничены печатным ASCII без одинарной кавычки и обратной косой черты.
+4. Выбрать успешный main CI/CD run с release-manifest (артефакт 90 дней), точный SHA, mode bootstrap или deploy, confirmation DEPLOY-PROD. Образы не пересобираются.
+5. Workflow проверяет разделение DEV/PROD, DNS, digest, TLS и auth/config. Локальные ежедневные бэкапы сохраняются 14 дней согласно существующему backup.sh.
+6. Учебный пакет не публикуется автоматически: редакторский контент требует отдельного утверждения и импорта. До этого PROD не считается готовым к эксплуатации.
+7. Rollback: предыдущие digests хранятся в releases/previous.env. При смене схемы нельзя откатывать код без проверки совместимости и восстановления БД. Проверка восстановления и процедура rollback остаются обязательными перед запуском.
+
+Для ручного отката без изменения схемы: `cd /opt/zubrika && scripts/rollback.sh` под пользователем zubrika-deploy. Скрипт проверяет одинаковую ревизию схемы, создаёт бэкап и применяет предыдущий manifest. При ошибке оставляет candidate для диагностики. Перед эксплуатацией проверить на отдельном тестовом сервере. Для миграций со сменой схемы требуется отдельное восстановление.

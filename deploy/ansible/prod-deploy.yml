@@ -1,0 +1,84 @@
+---
+- name: Promote immutable release to dedicated PROD
+  hosts: dev
+  gather_facts: false
+  vars:
+    app_dir: /opt/zubrika
+  tasks:
+    - name: Require existing PROD configuration
+      ansible.builtin.command: grep -Fx APP_ENV=prod /opt/zubrika/config/.env
+      changed_when: false
+    - name: Refuse DEV access gate
+      ansible.builtin.stat:
+        path: /etc/zubrika-dev.htpasswd
+      register: dev_gate
+    - ansible.builtin.assert:
+        that: not dev_gate.stat.exists
+    - name: Install Compose definition
+      ansible.builtin.copy:
+        src: ../../compose.yaml
+        dest: "{{ app_dir }}/compose.yaml"
+        mode: "0600"
+    - name: Install deployment scripts
+      ansible.builtin.copy:
+        src: "../scripts/{{ item }}"
+        dest: "{{ app_dir }}/scripts/{{ item }}"
+        mode: "0700"
+      loop: [deploy.sh, backup.sh, rollback.sh]
+    - name: Install SMTP config preserving existing database password
+      ansible.builtin.blockinfile:
+        path: "{{ app_dir }}/config/.env"
+        marker: "# {mark} ZUBRIKA PROD SMTP"
+        block: "{{ lookup('ansible.builtin.env', 'PROD_SMTP_CONFIG') }}"
+        mode: "0600"
+      no_log: true
+    - name: Install candidate release
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/releases/candidate.env"
+        mode: "0600"
+        content: |
+          BACKEND_IMAGE={{ lookup('ansible.builtin.env', 'BACKEND_IMAGE') }}
+          FRONTEND_IMAGE={{ lookup('ansible.builtin.env', 'FRONTEND_IMAGE') }}
+          APP_VERSION={{ lookup('ansible.builtin.env', 'RELEASE_SHA') }}
+          SCHEMA_REVISION={{ lookup('ansible.builtin.env', 'SCHEMA_REVISION') }}
+          HOST_METRICS_DIR=/var/lib/zubrika-monitoring
+          APP_ENV=prod
+          HTTP_BIND=127.0.0.1
+          HTTP_PORT=18081
+          AUTH_DEV_TEST=false
+          AUTH_PROD_ORIGIN=https://{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
+    - name: Configure loopback monitoring
+      ansible.builtin.import_tasks: monitoring.yml
+    - name: Verify previous release backup before deployment
+      ansible.builtin.command: /opt/zubrika/scripts/backup.sh
+      changed_when: true
+    - name: Temporary registry credentials
+      ansible.builtin.tempfile:
+        state: directory
+        prefix: zubrika-prod-ghcr-
+      register: registry
+    - name: Deploy tested digests
+      block:
+        - name: Authenticate registry
+          ansible.builtin.command:
+            argv: [docker, login, ghcr.io, --username, "{{ lookup('ansible.builtin.env', 'GHCR_USER') }}", --password-stdin]
+            stdin: "{{ lookup('ansible.builtin.env', 'GHCR_TOKEN') }}"
+          environment:
+            DOCKER_CONFIG: "{{ registry.path }}"
+          no_log: true
+        - name: Run release deployment
+          ansible.builtin.command: /opt/zubrika/scripts/deploy.sh
+          environment:
+            DOCKER_CONFIG: "{{ registry.path }}"
+      always:
+        - ansible.builtin.file:
+            path: "{{ registry.path }}"
+            state: absent
+    - name: Install daily local backup
+      become: true
+      ansible.builtin.copy:
+        dest: /etc/cron.d/zubrika-backup
+        owner: root
+        group: root
+        mode: "0644"
+        content: "17 3 * * * zubrika-deploy /opt/zubrika/scripts/backup.sh\n"
