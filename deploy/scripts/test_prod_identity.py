@@ -22,6 +22,14 @@ with Session(engine) as db, patch.object(api,"send_token") as mail:
     assert mail.call_args.args[2]=="verify_email"
     assert api.register(data,Response(),db)=={"accepted":True}
     assert mail.call_count==1
+    from app.modules.identity.mail import MailUnavailable
+    with patch.object(api,"send_token",side_effect=MailUnavailable("offline")):
+        failed=api.Registration(email="prod-mail-failure@example.com",password=password,display_name="Test",current_grade=7)
+        assert api.register(failed,Response(),db)=={"accepted":True}
+        assert api.register(data,Response(),db)=={"accepted":True}
+    from sqlalchemy import select
+    from app.modules.identity.models import Account
+    assert db.scalar(select(Account).where(Account.email=="prod-mail-failure@example.com")) is None
     assert service.login(db,email,password) is None
     assert api.verify(api.Verification(token=token),db)=={"verified":True}
     assert not service.verify_email(db,token)

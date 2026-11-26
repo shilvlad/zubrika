@@ -1,5 +1,22 @@
 import hashlib
 import secrets
+from threading import BoundedSemaphore
+from contextlib import contextmanager
+
+# A single Uvicorn worker: at most 4 concurrent 64 MiB hashes.
+_slots = BoundedSemaphore(4)
+
+class PasswordBusy(RuntimeError):
+    pass
+
+@contextmanager
+def password_slot():
+    if not _slots.acquire(blocking=False):
+        raise PasswordBusy('Password processing busy')
+    try:
+        yield
+    finally:
+        _slots.release()
 
 from argon2 import PasswordHasher
 from argon2.exceptions import VerificationError, InvalidHashError
@@ -9,12 +26,14 @@ hasher = PasswordHasher(time_cost=3, memory_cost=65536, parallelism=2)
 
 
 def hash_password(password: str) -> str:
-    return hasher.hash(password)
+    with password_slot():
+        return hasher.hash(password)
 
 
 def verify_password(encoded: str, password: str) -> bool:
     try:
-        return hasher.verify(encoded, password)
+        with password_slot():
+            return hasher.verify(encoded, password)
     except (VerificationError, InvalidHashError):
         return False
 
