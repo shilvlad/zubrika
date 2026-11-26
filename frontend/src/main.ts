@@ -27,7 +27,7 @@ interface ReportDraft {open:boolean;reason:string;comment:string;busy:boolean;se
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
 interface TestSession {topics?:string[];grade_version?:string;id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
-type Mode = "login" | "register" | "verify";
+type Mode = "login" | "register" | "verify" | "forgot" | "reset" | "resend";
 type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin"|"rbac"|"decks"|"community";
 const pages:Page[]=["home","study","training","exam","progress","profile","admin","rbac","decks","community"];
 const pageLabels:Record<Page,string>={home:"Главная",study:"Заучивание",training:"Тренировка",exam:"Контрольная",progress:"Прогресс",profile:"Профиль",admin:"Управление",rbac:"Роли и права доступа",decks:"Мои наборы",community:"Библиотека сообщества"};
@@ -68,6 +68,7 @@ createApp({
     onMounted(()=>{page.value=readPage();window.addEventListener("hashchange",hashChanged);});
     onUnmounted(()=>window.removeEventListener("hashchange",hashChanged));
     watch(page,async()=>{await nextTick();window.scrollTo(0,0);document.getElementById("page-title")?.focus({preventScroll:true});});
+    const testEmail = ref(true);
     const enabled = ref(false), ready = ref(false), busy = ref(false);
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
@@ -316,9 +317,14 @@ createApp({
     async function refresh() {
       try {
         health.value = await api<Health>("/health");
-        enabled.value = (await api<{enabled:boolean}>("/auth/config")).enabled;
+        const config = await api<{enabled:boolean,test_email?:boolean}>("/auth/config");
+        enabled.value = config.enabled; testEmail.value = config.test_email !== false;
+        if (enabled.value && !testEmail.value) {
+          const match = window.location.hash.match(/^#(verify|reset)=([A-Za-z0-9_-]{43})$/);
+          if (match) { token.value=match[2]; mode.value=match[1]==="verify"?"verify":"reset"; window.history.replaceState(null,"",window.location.pathname+window.location.search); }
+        }
         if (enabled.value) {
-          try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }
+          if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
         }
       } catch { error.value = "Не удалось подключиться к сервису."; }
       finally { ready.value = true; }
@@ -332,12 +338,17 @@ createApp({
     function switchMode(value: Mode) { mode.value = value; error.value = ""; message.value = ""; }
     const submit = () => act(async () => {
       if (mode.value === "register") {
-        const result = await api<{test_verification_token:string}>("/auth/register", "POST", {email:email.value,password:password.value,display_name:name.value,current_grade:grade.value});
-        token.value = result.test_verification_token; password.value = ""; mode.value = "verify";
-        message.value = "Тестовый код получен. Подтвердите email.";
+        const result = await api<{test_verification_token?:string}>("/auth/register", "POST", {email:email.value,password:password.value,display_name:name.value,current_grade:grade.value});
+        token.value = result.test_verification_token ?? ""; password.value = ""; mode.value = testEmail.value ? "verify" : "login";
+        message.value = testEmail.value ? "Тестовый код получен. Подтвердите email." : "Если регистрация возможна, письмо для подтверждения отправлено.";
       } else if (mode.value === "verify") {
         await api("/auth/verify", "POST", {token:token.value});
         token.value = ""; mode.value = "login"; message.value = "Email подтверждён. Войдите в аккаунт.";
+      } else if (mode.value === "forgot" || mode.value === "resend") {
+        await api("/auth/"+mode.value,"POST",{email:email.value}); mode.value="login";
+        message.value="Если аккаунт существует и запрос допустим, письмо будет отправлено.";
+      } else if (mode.value === "reset") {
+        await api("/auth/reset","POST",{token:token.value,password:password.value}); token.value=""; password.value=""; profile.value=null; mode.value="login"; message.value="Пароль изменён. Войдите снова.";
       } else {
         await api("/auth/login", "POST", {email:email.value,password:password.value});
         password.value = ""; setProfile(await api<Profile>("/profile"));
@@ -360,15 +371,16 @@ createApp({
         h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
         h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
-        h("h2",mode.value==="register"?"Создать аккаунт":mode.value==="verify"?"Подтвердить email":"Войти"),
-        mode.value==="verify" ? field("Тестовый код",token,{required:true,autocomplete:"off"}) : [
+        h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо"})[mode.value]),
+        mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:"new-password"}): [
           field("Email",email,{type:"email",required:true,autocomplete:"email"}),
-          field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
+          (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
           mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
         ],
-        h("button",{type:"submit",disabled:busy.value},mode.value==="register"?"Зарегистрироваться":mode.value==="verify"?"Подтвердить":"Войти"),
+        h("button",{type:"submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо"})[mode.value]),
         button(mode.value==="login"?"Создать аккаунт":"Вернуться ко входу",()=>switchMode(mode.value==="login"?"register":"login")),
-        h("p",{class:"hint"},"Закрытый тестовый режим. Используйте вымышленные email вида student@example.com и отдельный тестовый пароль.")
+        !testEmail.value&&mode.value==="login"?[button("Забыли пароль?",()=>switchMode("forgot")),button("Повторить письмо подтверждения",()=>switchMode("resend"))]:null,
+        testEmail.value?h("p",{class:"hint"},"Закрытый тестовый режим. Используйте вымышленные email вида student@example.com и отдельный тестовый пароль."):null
       ]);}
     function filterPanel(){return h("section",{class:"filter-card"},[
       h("div",{class:"filter-grid"},[

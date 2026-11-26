@@ -25,8 +25,8 @@ class IdentityTests(unittest.TestCase):
                 Registration(email="student@example.com", password="test-password-123", display_name="Ученик", current_grade=grade)
 
     def test_password_minimum(self):
-        from app.modules.identity.api import Login
-        for model, extra in ((Registration, {"display_name":"Student","current_grade":7}), (Login, {})):
-            model(email="student@example.com", password="12345678", **extra)
+        from app.modules.identity.api import Login, ResetPassword
+        for model, extra in ((Registration, {"email":"student@example.com","display_name":"Student","current_grade":7}), (Login, {"email":"student@example.com"}), (ResetPassword, {"token":"a"*43})):
+            model(password="12345678", **extra)
             with self.assertRaises(ValidationError):
-                model(email="student@example.com", password="1234567", **extra)
+                model(password="1234567", **extra)
