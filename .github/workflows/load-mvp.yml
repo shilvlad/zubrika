@@ -1,5 +1,8 @@
 name: Isolated MVP load test
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/load-mvp.yml','deploy/scripts/load_mvp.py']
   workflow_dispatch:
     inputs:
       users:
@@ -27,8 +30,8 @@ jobs:
       HTTP_PORT: '18080'
       BACKEND_IMAGE: zubrika-backend:load
       FRONTEND_IMAGE: zubrika-frontend:load
-      LOAD_USERS: "${{ inputs.users || '5' }}"
-      LOAD_SECONDS: "${{ inputs.seconds || '30' }}"
+      LOAD_USERS: "${{ inputs.users || (github.event_name == 'push' && '20' || '5') }}"
+      LOAD_SECONDS: "${{ inputs.seconds || (github.event_name == 'push' && '300' || '30') }}"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
