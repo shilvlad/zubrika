@@ -17,6 +17,8 @@ cd /opt/zubrika
 tmp=$(mktemp -d /tmp/zubrika-grade7.XXXXXX)
 trap 'rm -rf "$tmp"' EXIT
 tar -xf - -C "$tmp"
+chmod 0755 "$tmp/bundle"
+find "$tmp/bundle" -type f -exec chmod 0644 {} +
 exec 9>releases/deploy.lock
 flock -w 300 9
 test -f releases/current.env
