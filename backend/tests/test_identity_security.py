@@ -23,3 +23,10 @@ class IdentityTests(unittest.TestCase):
         for grade in (4, 12, "7"):
             with self.assertRaises(ValidationError):
                 Registration(email="student@example.com", password="test-password-123", display_name="Ученик", current_grade=grade)
+
+    def test_password_minimum(self):
+        from app.modules.identity.api import Login
+        for model, extra in ((Registration, {"display_name":"Student","current_grade":7}), (Login, {})):
+            model(email="student@example.com", password="12345678", **extra)
+            with self.assertRaises(ValidationError):
+                model(email="student@example.com", password="1234567", **extra)
