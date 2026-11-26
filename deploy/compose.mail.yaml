@@ -1,0 +1,11 @@
+# Deployment-only overlay; the external bridge is created and verified by Ansible.
+services:
+  backend:
+    networks:
+      default: {}
+      mail:
+        ipv4_address: 172.30.251.2
+networks:
+  mail:
+    external: true
+    name: zubrika-mail

@@ -29,3 +29,15 @@ class ProdGateTests(unittest.TestCase):
     def test_plain_rejected(self):
         with self.assertRaises(MailUnavailable):
             send_token("student@example.com","token","verify_email")
+
+    @patch.dict(os.environ, {"SMTP_HOST":"172.30.251.1","SMTP_PORT":"2525","SMTP_MODE":"local","SMTP_USER":"","SMTP_PASSWORD":"","SMTP_FROM":"noreply@example.com"})
+    @patch("app.modules.identity.mail.smtplib.SMTP")
+    def test_local_postfix(self, smtp):
+        send_token("student@example.com","test-token","verify_email")
+        smtp.assert_called_once_with("172.30.251.1",2525,timeout=10)
+        smtp.return_value.login.assert_not_called()
+        smtp.return_value.starttls.assert_not_called()
+        smtp.return_value.send_message.assert_called_once()
+        for invalid in ({"SMTP_HOST":"smtp.example.com"},{"SMTP_PORT":"25"},{"SMTP_USER":"unexpected"},{"APP_ENV":"local"}):
+            with patch.dict(os.environ,invalid), self.assertRaises(MailUnavailable):
+                send_token("student@example.com","token","verify_email")

@@ -1,4 +1,4 @@
-"""TLS-only transactional mail. Never log tokens or credentials."""
+"""Transactional mail via authenticated TLS or isolated local Postfix. Never log tokens or credentials."""
 import logging
 import os
 import smtplib
@@ -21,7 +21,8 @@ def settings():
     try:
         port = int(os.getenv("SMTP_PORT", "587"))
         parsed = urlsplit(origin)
-        if not (host and user and password and sender and mode in {"starttls", "ssl"} and 1 <= port <= 65535
+        transport_ok = (mode in {"starttls", "ssl"} and host and user and password and 1 <= port <= 65535) or (mode == "local" and host == "172.30.251.1" and port == 2525 and not user and not password and os.getenv("APP_ENV") in {"dev", "prod"})
+        if not (transport_ok and sender
                 and parsed.scheme == "https" and parsed.hostname and not any((parsed.path, parsed.query, parsed.fragment, parsed.username, parsed.password))):
             raise ValueError("invalid settings")
     except ValueError:
@@ -47,7 +48,8 @@ def send_token(recipient, token, purpose):
                 client.ehlo()
                 client.starttls(context=context)
                 client.ehlo()
-            client.login(user, password)
+            if mode != "local":
+                client.login(user, password)
             client.send_message(message)
     except (OSError, smtplib.SMTPException):
         logger.warning("SMTP delivery failed")

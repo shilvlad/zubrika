@@ -1,0 +1,140 @@
+---
+- name: Configure isolated send-only Postfix
+  become: true
+  block:
+    - name: Validate mail hostname and sender
+      ansible.builtin.assert:
+        that:
+          - mail_hostname is match('^[a-z0-9][a-z0-9.-]+[a-z0-9]$')
+          - "'..' not in mail_hostname"
+          - mail_sender == 'noreply@' + mail_hostname
+    - name: Inspect dedicated Docker network
+      ansible.builtin.command: docker network inspect zubrika-mail
+      register: mail_network
+      changed_when: false
+      failed_when: false
+    - name: Create backend-only bridge (fail on subnet collision)
+      ansible.builtin.command: docker network create --driver bridge --subnet 172.30.251.0/29 --gateway 172.30.251.1 --opt com.docker.network.bridge.name=zubrika-mail0 zubrika-mail
+      when: mail_network.rc != 0
+    - name: Verify bridge settings and existing members
+      ansible.builtin.command:
+        argv: [python3, -c, "import json,subprocess; n=json.loads(subprocess.check_output(['docker','network','inspect','zubrika-mail']))[0]; assert n['Driver']=='bridge' and len(n['IPAM']['Config'])==1 and n['IPAM']['Config'][0].get('Subnet')=='172.30.251.0/29' and n['IPAM']['Config'][0].get('Gateway')=='172.30.251.1' and n['Options'].get('com.docker.network.bridge.name')=='zubrika-mail0'; assert all(c['Name']=='zubrika-backend-1' and c['IPv4Address']=='172.30.251.2/29' for c in n.get('Containers',{}).values())"]
+      changed_when: false
+    - name: Allow only backend IP on mail bridge
+      ansible.builtin.command: ufw allow in on zubrika-mail0 from 172.30.251.2 to 172.30.251.1 port 2525 proto tcp
+      register: mail_firewall
+      changed_when: "'Skipping' not in mail_firewall.stdout"
+    - name: Install Postfix without starting default listeners
+      ansible.builtin.apt:
+        name: postfix
+        state: present
+        install_recommends: false
+        update_cache: true
+        cache_valid_time: 86400
+        policy_rc_d: 101
+      environment:
+        DEBIAN_FRONTEND: noninteractive
+    - name: Configure restrictive Postfix settings
+      ansible.builtin.copy:
+        dest: /etc/postfix/main.cf
+        owner: root
+        group: root
+        mode: '0644'
+        content: |
+          compatibility_level = 3.6
+          myhostname = {{ mail_hostname }}
+          myorigin = $myhostname
+          mydestination =
+          relayhost =
+          inet_interfaces = 172.30.251.1
+          inet_protocols = ipv4
+          mynetworks = 172.30.251.2/32
+          smtpd_relay_restrictions = permit_mynetworks, reject
+          smtpd_client_restrictions = permit_mynetworks, reject
+          smtpd_sender_restrictions = check_sender_access hash:/etc/postfix/zubrika-senders, reject
+          smtpd_recipient_limit = 1
+          smtpd_client_message_rate_limit = 60
+          smtpd_client_event_limit_exceptions =
+          smtpd_delay_reject = yes
+          smtpd_sasl_auth_enable = no
+          smtpd_tls_security_level = none
+          smtp_tls_security_level = may
+          smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt
+          smtp_tls_loglevel = 0
+          message_size_limit = 65536
+          maximal_queue_lifetime = 1d
+          bounce_queue_lifetime = 0
+          minimal_backoff_time = 300s
+          maximal_backoff_time = 3600s
+          maillog_file = /var/log/zubrika-postfix.log
+      register: postfix_config
+    - name: Install exact sender allowlist
+      ansible.builtin.copy:
+        dest: /etc/postfix/zubrika-senders
+        owner: root
+        group: root
+        mode: '0644'
+        content: "{{ mail_sender }} OK\n"
+      register: sender_map
+    - name: Build sender allowlist
+      ansible.builtin.command: postmap /etc/postfix/zubrika-senders
+      changed_when: sender_map.changed
+    - name: Replace public SMTP listener with dedicated submission port
+      ansible.builtin.lineinfile:
+        path: /etc/postfix/master.cf
+        regexp: '^(smtp|2525)\\s+inet\\s'
+        line: '2525 inet n - y - - smtpd'
+      register: postfix_master
+    - name: Reject any unexpected TCP listeners in Postfix master configuration
+      ansible.builtin.command:
+        argv: [python3, -c, "import subprocess; s=subprocess.check_output(['postconf','-M'],text=True); assert [l.split()[0] for l in s.splitlines() if l.split()[1]=='inet']==['2525'], 'Unexpected Postfix listener'"]
+      changed_when: false
+    - name: Ensure Docker starts before Postfix
+      ansible.builtin.file:
+        path: "/etc/systemd/system/{{ item }}.d"
+        state: directory
+        mode: '0755'
+      loop: [postfix.service, 'postfix@-.service']
+    - name: Install service ordering
+      ansible.builtin.copy:
+        dest: "/etc/systemd/system/{{ item }}.d/docker.conf"
+        mode: '0644'
+        content: |
+          [Unit]
+          Requires=docker.service
+          After=docker.service
+      loop: [postfix.service, 'postfix@-.service']
+      register: postfix_order
+    - name: Validate configuration
+      ansible.builtin.command: postfix check
+      changed_when: false
+    - name: Start Postfix
+      ansible.builtin.systemd_service:
+        name: postfix
+        enabled: true
+        daemon_reload: true
+        state: "{{ 'restarted' if (postfix_config.changed or postfix_master.changed or sender_map.changed or postfix_order.changed) else 'started' }}"
+    - name: Verify private listener and absence of TCP25/465/587 listeners
+      ansible.builtin.command:
+        argv: [python3, -c, "import subprocess; a=[l.split()[3] for l in subprocess.check_output(['ss','-H','-ltn'],text=True).splitlines()]; assert [x for x in a if x.endswith((':25',':465',':587',':2525'))]==['172.30.251.1:2525'], 'Unexpected SMTP bind'"]
+      changed_when: false
+    - name: Rotate mail logs
+      ansible.builtin.copy:
+        dest: /etc/logrotate.d/zubrika-postfix
+        mode: '0644'
+        content: |
+          /var/log/zubrika-postfix.log {
+              daily
+              rotate 7
+              maxsize 10M
+              missingok
+              notifempty
+              compress
+              postrotate
+                  /usr/sbin/postfix reload >/dev/null 2>&1 || true
+              endscript
+          }
+    - name: Report queue depth without exposing message contents
+      ansible.builtin.command:
+        argv: [python3, -c, "import subprocess; print('Postfix queued messages:',len(subprocess.check_output(['postqueue','-j']).splitlines()))"]
+      changed_when: false
