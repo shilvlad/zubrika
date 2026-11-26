@@ -2,7 +2,7 @@ name: Isolated MVP load test
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/load-mvp.yml','deploy/scripts/load_mvp.py']
+    paths: ['.github/workflows/load-mvp.yml','deploy/scripts/load_mvp.py','backend/app/modules/content/service.py','backend/app/modules/learning/api.py','backend/app/modules/assessment/api.py','backend/app/modules/assessment/generator.py']
   workflow_dispatch:
     inputs:
       users:
@@ -14,7 +14,7 @@ on:
         options: ['30','120','300','600']
         default: '120'
   pull_request:
-    paths: ['deploy/scripts/load_mvp.py','.github/workflows/load-mvp.yml']
+    paths: ['deploy/scripts/load_mvp.py','.github/workflows/load-mvp.yml','backend/app/modules/content/service.py','backend/app/modules/learning/api.py','backend/app/modules/assessment/api.py','backend/app/modules/assessment/generator.py']
 permissions:
   contents: read
 jobs:

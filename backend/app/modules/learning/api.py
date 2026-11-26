@@ -1,6 +1,7 @@
 from datetime import UTC,datetime
 from typing import Annotated,Literal
 from uuid import UUID,uuid5,NAMESPACE_URL
+from functools import lru_cache
 from fastapi import APIRouter,Depends,HTTPException,Query,Request,Response
 from pydantic import BaseModel,Field
 from sqlalchemy import select,insert,update,text,delete
@@ -15,6 +16,10 @@ from app.modules.assessment.models import attempts
 from app.modules.learning.scheduler import review,configuration,VERSION
 
 router=APIRouter(prefix="/api/v1/learning",dependencies=[Depends(local_enabled)])
+@lru_cache(maxsize=32768)
+def stable_card_id(item_id,direction):
+    return str(uuid5(NAMESPACE_URL,f"zubrika:{item_id}:{direction}"))
+
 def card_for(item,direction):
     year=item["attributes"].get("year")
     if item.get("manual_card"):
@@ -30,7 +35,7 @@ def card_for(item,direction):
         back=f"{abs(year)} год"+(" до н. э." if year<0 else "")
     else:
         front,back=item["title"],item["description"]
-    return {"card_id":str(uuid5(NAMESPACE_URL,f"zubrika:{item['id']}:{direction}")),
+    return {"card_id":stable_card_id(item["id"],direction),
         "knowledge_item_id":str(item["id"]),"direction":direction,"front":front,"back":back,
         "explanation":(item.get("manual_card") or {}).get("explanation",item["description"]),"semantic_revision":item["semantic_revision"]}
 
