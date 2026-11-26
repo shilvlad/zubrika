@@ -363,7 +363,7 @@ createApp({
         h("h2",mode.value==="register"?"Создать аккаунт":mode.value==="verify"?"Подтвердить email":"Войти"),
         mode.value==="verify" ? field("Тестовый код",token,{required:true,autocomplete:"off"}) : [
           field("Email",email,{type:"email",required:true,autocomplete:"email"}),
-          field("Пароль",password,{type:"password",required:true,minlength:12,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
+          field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
           mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
         ],
         h("button",{type:"submit",disabled:busy.value},mode.value==="register"?"Зарегистрироваться":mode.value==="verify"?"Подтвердить":"Войти"),
