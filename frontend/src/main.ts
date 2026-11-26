@@ -372,9 +372,9 @@ createApp({
         h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
         h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо"})[mode.value]),
-        mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:12,maxlength:128,autocomplete:"new-password"}): [
+        mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:"new-password"}): [
           field("Email",email,{type:"email",required:true,autocomplete:"email"}),
-          (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:12,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
+          (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
           mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
         ],
         h("button",{type:"submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо"})[mode.value]),

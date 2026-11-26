@@ -17,7 +17,7 @@ router = APIRouter(prefix="/api/v1")
 COOKIE = "zubrika_session"
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
 Grade = Annotated[int, Field(ge=5, le=11, strict=True)]
-Password = Annotated[str, StringConstraints(min_length=12, max_length=128)]
+Password = Annotated[str, StringConstraints(min_length=8, max_length=128)]
 Token = Annotated[str, StringConstraints(min_length=43, max_length=43)]
 
 
