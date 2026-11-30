@@ -42,7 +42,7 @@ def catalog_topics(db: Session, subject_code: str, grade: int):
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
 
 
-def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None):
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False):
     from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources, manual
     if catalog is None:
         catalog = catalog_topics(db, subject_code, grade)
@@ -81,5 +81,7 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
     if ids_only:
         return list(db.scalars(query.with_only_columns(items.c.id).order_by(None)))
     if internal:
-        query=query.outerjoin(manual,(manual.c.knowledge_item_id==items.c.id)&(manual.c.semantic_revision==items.c.semantic_revision)).add_columns(items.c.id,items.c.semantic_revision,manual.c.card.label('manual_card'),manual.c.question.label('manual_question'))
+        query=query.outerjoin(manual,(manual.c.knowledge_item_id==items.c.id)&(manual.c.semantic_revision==items.c.semantic_revision)).add_columns(items.c.id,items.c.semantic_revision,manual.c.card.label('manual_card'))
+        if not learning_only:
+            query=query.add_columns(manual.c.question.label('manual_question'))
     return [dict(r) for r in db.execute(query).mappings()]

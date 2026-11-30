@@ -3,6 +3,7 @@ from typing import Annotated,Literal
 from uuid import UUID,uuid5,NAMESPACE_URL
 from functools import lru_cache
 from fastapi import APIRouter,Depends,HTTPException,Query,Request,Response
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel,Field
 from sqlalchemy import select,insert,update,text,delete
 from sqlalchemy.dialects.postgresql import insert as pg_insert
@@ -40,20 +41,20 @@ def card_for(item,direction):
         "explanation":(item.get("manual_card") or {}).get("explanation",item["description"]),"semantic_revision":item["semantic_revision"]}
 
 def available(db,subject,grade,topic):
-    rows=catalog_items(db,subject,grade,topic,None,0,internal=True)
+    rows=catalog_items(db,subject,grade,topic,None,0,internal=True,learning_only=True)
     if rows is None:
         raise HTTPException(404,"Subject not found")
     return rows
 
 Kind=Literal["all","event","term","person","phenomenon","period","document","organization","cause_consequence","geography"]
 
-def queue_data(db,uid,subject,grade,topic,now,kind="all"):
+def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
     _,settings=get_profile(db,uid)
     start,end,day=day_window(now,settings.timezone)
     limit=settings.daily_review_limit or DEFAULT_LIMIT
     reviewed=set(db.scalars(select(history.c.knowledge_item_id).where(
-        history.c.user_id==uid,history.c.reviewed_at>=start,history.c.reviewed_at<end).distinct()))
-    states={r["knowledge_item_id"]:r for r in db.execute(select(progress).where(progress.c.user_id==uid)).mappings()}
+        history.c.user_id==uid,history.c.reviewed_at>=start,history.c.reviewed_at<end).distinct())) if include_reviewed else set()
+    states={r["knowledge_item_id"]:r for r in db.execute(select(progress.c.knowledge_item_id,progress.c.semantic_revision,progress.c.version,progress.c.next_review_at,progress.c.updated_at).where(progress.c.user_id==uid)).mappings()}
     starred=set(db.scalars(select(favorites.c.knowledge_item_id).where(favorites.c.user_id==uid)))
     latest_attempts=db.execute(select(attempts.c.knowledge_item_id,attempts.c.correct,attempts.c.answered_at,attempts.c.semantic_revision)
         .where(attempts.c.user_id==uid).distinct(attempts.c.knowledge_item_id)
@@ -88,7 +89,7 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
           mode:Literal["all","due","today","favorites","difficult"]="all",kind:Kind="all",order:Literal["priority","sequential","random"]="priority",offset:Annotated[int,Query(ge=0,le=100000)]=0,skip:Annotated[str,Query(max_length=18500)]="",collection:UUID|None=None,db=Depends(database)):
     account=require_account(request,db)
-    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
+    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,include_reviewed=mode=="today")
     if collection:
         from app.modules.users.study_tools import collection_ids
         selected=collection_ids(db,account.id,collection)
@@ -112,7 +113,8 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
         elif order=="random":
             from random import Random
             Random(str(account.id)+datetime.now(UTC).date().isoformat()).shuffle(result)
-    return result[offset:offset+100]
+    # All card fields are already JSON primitives; avoid FastAPI recursive jsonable_encoder.
+    return JSONResponse(result[offset:offset+100],headers={"Cache-Control":"no-store"})
 
 @router.get("/today")
 def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
