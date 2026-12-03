@@ -1,0 +1,61 @@
+name: PROD infrastructure bootstrap
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type BOOTSTRAP-PROD
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'BOOTSTRAP-PROD'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      ZUBRIKA_TARGET: prod
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate dedicated PROD target and prepare pinned SSH
+        run: |
+          python3 - <<'PY'
+          import ipaddress,os
+          prod=ipaddress.IPv4Address(os.environ["DEV_HOST"])
+          dev=ipaddress.IPv4Address(os.environ["ACTUAL_DEV_HOST"])
+          assert prod != dev, "Never bootstrap DEV as PROD"
+          PY
+          python3 deploy/scripts/prepare_ssh.py
+      - name: Install Ansible
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ansible"
+          "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
+          echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
+          echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
+      - name: Bootstrap dedicated server via SSH key
+        run: |
+          set -euo pipefail
+          if ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping; then
+            ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/bootstrap.yml
+          else
+            ansible-playbook -i "$SSH_WORKDIR/root_key.json" deploy/ansible/bootstrap.yml
+          fi
+      - name: Verify deployment identity and private configuration
+        run: |
+          ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping
+          ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.command -a 'grep -Fx APP_ENV=prod /opt/zubrika/config/.env'
+          ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.command -a 'docker compose version'
+      - name: Cleanup SSH credentials
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
