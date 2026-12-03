@@ -21,6 +21,28 @@
         update_cache: true
         cache_valid_time: 86400
         policy_rc_d: 101
+    - name: Require pilot credentials
+      ansible.builtin.assert:
+        that:
+          - lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') | length >= 20
+          - lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') is match('^[A-Za-z0-9_-]+$')
+        fail_msg: Configure a random URL-safe PROD_PILOT_PASSWORD of at least 20 characters.
+      no_log: true
+    - name: Generate pilot password hash without exposing password
+      ansible.builtin.command:
+        argv: [openssl, passwd, -6, -stdin]
+        stdin: "{{ lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') }}"
+      register: pilot_hash
+      changed_when: false
+      no_log: true
+    - name: Install private pilot password file
+      ansible.builtin.copy:
+        dest: /etc/nginx/zubrika-prod.htpasswd
+        content: "pilot:{{ pilot_hash.stdout }}\n"
+        owner: root
+        group: www-data
+        mode: "0640"
+      no_log: true
     - name: Remove default nginx site
       ansible.builtin.file:
         path: /etc/nginx/sites-enabled/default
