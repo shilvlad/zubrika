@@ -12,7 +12,16 @@ docker compose up -d --wait --wait-timeout 120 db
 docker compose run --rm --no-deps -T backend alembic upgrade head
 docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$work/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
 docker compose up -d --wait --wait-timeout 180
-python3 deploy/scripts/test_identity_flow.py
+docker compose exec -T backend python - <<'PY'
+from app.db import make_engine
+from sqlalchemy.orm import Session
+from app.modules.identity.service import register,verify_email
+with Session(make_engine()) as db:
+    token=register(db,"student@example.com","test-password-123","Restore smoke",7)
+    db.commit()
+    assert verify_email(db,token)
+    db.commit()
+PY
 start=$(date +%s)
 docker compose exec -T db pg_dump -U zubrika -d zubrika -Fc > "$work/backup.dump"
 test -s "$work/backup.dump"
