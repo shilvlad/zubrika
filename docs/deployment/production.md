@@ -20,3 +20,8 @@
 - Review all HIGH/CRITICAL findings, including unfixed and PostgreSQL/host; fix or explicitly accept residual risk. Confirm auth, access control, privacy and account deletion.
 - Restore backup into isolated DB and verify schema, accounts and content; test rollback on test host. Approved history package required.
 - Separate PROD VPS with A/SPF/PTR and TCP25; prepare environment production with SSH keys and protected reviewers. Never use DEV IP or deploy without owner approval.
+
+
+## Operational preflight
+
+PROD deployment requires at least 10 GiB free on root/application/Docker storage; initial sizing assumption, revise after testing. Certificate must be valid at least seven days; certbot timer and reload hook remain configured. Before opening PROD, execute certbot renew --dry-run and verify expiry monitoring. Image cleanup is intentionally not automated: preserve all running images plus both current/previous release digests, inspect docker system df and prune only confirmed unused images in a separate maintenance window. Never prune volumes. Review backup space/retention. Verify SSH key access and emergency console before disabling password authentication. No real PROD provisioned by this change.

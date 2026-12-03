@@ -6,3 +6,7 @@ alembic==1.17.2
 argon2-cffi==25.1.0
 email-validator==2.3.0
 fsrs==6.3.3
+
+# Explicit security floors from Trivy run 47091477513; verify resolution in CI.
+msgpack==1.2.3
+urllib3==2.8.0

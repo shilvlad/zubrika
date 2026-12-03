@@ -1,0 +1,39 @@
+name: Repository security checks
+on:
+  pull_request:
+    paths: ['backend/**','frontend/**','deploy/**','.github/workflows/security-check.yml']
+  push:
+    branches: [main]
+    paths: ['backend/**','frontend/**','deploy/**','.github/workflows/security-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Static Python analysis
+        run: |
+          python3 -m venv "$RUNNER_TEMP/sast"
+          "$RUNNER_TEMP/sast/bin/pip" install 'bandit==1.8.6'
+          "$RUNNER_TEMP/sast/bin/bandit" -r backend/app -lll -iii
+      - name: Scan tracked source for secrets (no matched values in logs)
+        if: always()
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          git archive HEAD | tar -x -C "$tmp"
+          docker run --rm -v "$tmp:/src:ro" aquasec/trivy:0.76.1 fs --scanners secret --format json /src > "$tmp-report.json"
+          python3 - "$tmp-report.json" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          found=[(target.get("Target"),s.get("RuleID"),s.get("StartLine")) for target in r.get("Results",[]) for s in target.get("Secrets",[])]
+          for path,rule,line in found: print(f"{path}:{line} {rule}")
+          if found: raise SystemExit("Potential secrets: review and rotate if genuine")
+          print("No secrets detected")
+          PY

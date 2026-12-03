@@ -4,7 +4,7 @@ cache="$RUNNER_TEMP/zubrika-build-cache"
 mkdir -p "$cache"
 # Git tree hashes cover all tracked component files, including Dockerfile and dependency versions.
 # Bump the namespace to force refresh of base images or cache policy.
-namespace=v1
+namespace=v2
 builder_ready=false
 for part in backend frontend; do
   tree=$(git rev-parse "HEAD:$part")
@@ -21,7 +21,7 @@ for part in backend frontend; do
       docker buildx create --name zubrika-ci --driver docker-container --use
       builder_ready=true
     fi
-    opts=(--builder zubrika-ci --load --tag "$local_image" --cache-to "type=local,dest=$cache/$part-new,mode=max")
+    opts=(--builder zubrika-ci --pull --load --tag "$local_image" --cache-to "type=local,dest=$cache/$part-new,mode=max")
     if [[ -f "$cache/$part/index.json" ]]; then opts+=(--cache-from "type=local,src=$cache/$part"); fi
     if [[ "$part" == backend ]]; then opts+=(--target runtime); fi
     docker buildx build "${opts[@]}" "$part"
