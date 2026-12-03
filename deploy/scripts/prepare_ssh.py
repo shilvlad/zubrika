@@ -33,7 +33,8 @@ def main() -> None:
               "ansible_ssh_common_args": common + " -o IdentitiesOnly=yes -o BatchMode=yes"}
     initial = {**base, "ansible_user": "root", "ansible_password": "{{ lookup('ansible.builtin.env', 'DEV_ROOT_PASSWORD') }}",
                "ansible_ssh_common_args": common + " -o PreferredAuthentications=password,keyboard-interactive -o PubkeyAuthentication=no"}
-    for name, data in (("deploy", deploy), ("root", initial)):
+    root_key = {**deploy, "ansible_user": "root"}
+    for name, data in (("deploy", deploy), ("root", initial), ("root-key", root_key)):
         path = root / f"{name}.json"
         path.write_text(json.dumps({"all": {"children": {"dev": {"hosts": {"vps": data}}}}}))
         path.chmod(0o600)
