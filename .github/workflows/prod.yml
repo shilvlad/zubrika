@@ -95,6 +95,8 @@ jobs:
           set -euo pipefail
           if ansible dev -i "$SSH_WORKDIR/deploy.json" -m ansible.builtin.ping; then
             ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/bootstrap.yml
+          elif ansible dev -i "$SSH_WORKDIR/root-key.json" -m ansible.builtin.ping; then
+            ansible-playbook -i "$SSH_WORKDIR/root-key.json" deploy/ansible/bootstrap.yml
           else
             test -n "$DEV_ROOT_PASSWORD"
             command -v sshpass || (sudo apt-get update && sudo apt-get install -y sshpass)
