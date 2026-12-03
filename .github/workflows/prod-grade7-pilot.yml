@@ -1,0 +1,43 @@
+name: PROD grade 7 pilot content
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type PUBLISH-GRADE7-PILOT
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PUBLISH-GRADE7-PILOT'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify target and closed access
+        run: |
+          set -euo pipefail
+          python3 -c 'import os,ipaddress; assert ipaddress.IPv4Address(os.environ["DEV_HOST"]) != ipaddress.IPv4Address(os.environ["ACTUAL_DEV_HOST"])'
+          for path in / /health /api/v1/auth/config; do
+            test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN$path")" = 401
+          done
+          python3 deploy/scripts/prepare_ssh.py
+      - name: Backup and publish grade 7 pilot content
+        run: python3 deploy/scripts/prod_grade7_pilot.py
+      - name: Cleanup SSH
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
