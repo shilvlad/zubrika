@@ -13,13 +13,13 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: zubrika-dev-release
+  group: zubrika-dev-smtp
   cancel-in-progress: false
 jobs:
   diagnose:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
       DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
@@ -48,7 +48,7 @@ jobs:
           import json,os,shlex,subprocess
           from pathlib import Path
           host=json.loads((Path(os.environ["SSH_WORKDIR"])/"deploy.json").read_text())["all"]["children"]["dev"]["hosts"]["vps"]
-          cmd="cd /opt/zubrika && grep -Fx APP_ENV=dev config/.env >/dev/null && flock -w 120 releases/deploy.lock docker compose --env-file config/.env --env-file releases/current.env exec -T backend python - --recipient "+shlex.quote(os.environ["TEST_RECIPIENT"])
+          cmd="cd /opt/zubrika && grep -Fx APP_ENV=dev config/.env >/dev/null && flock -w 300 releases/deploy.lock docker compose --env-file config/.env --env-file releases/current.env exec -T backend python - --recipient "+shlex.quote(os.environ["TEST_RECIPIENT"])
           ssh=["ssh",*shlex.split(host["ansible_ssh_common_args"]),"-i",host["ansible_ssh_private_key_file"],"-p",str(host["ansible_port"]),host["ansible_user"]+"@"+host["ansible_host"]]
           subprocess.run([*ssh,cmd],input=Path("deploy/scripts/smtp_diagnostics.py").read_bytes(),check=True)
           subprocess.run([*ssh,"sudo postconf -h inet_interfaces && sudo postconf -h mynetworks && sudo postqueue -j | wc -l"],check=True)
