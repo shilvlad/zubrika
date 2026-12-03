@@ -36,6 +36,7 @@ services:
       SMTP_FROM: "${SMTP_FROM:-}"
       AUTH_DEV_TEST: "${AUTH_DEV_TEST:-false}"
       APP_VERSION: "${APP_VERSION:-local}"
+      PERF_PROFILE: "${PERF_PROFILE:-false}"
     depends_on:
       db:
         condition: service_healthy

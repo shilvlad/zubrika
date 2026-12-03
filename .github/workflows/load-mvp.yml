@@ -25,6 +25,7 @@ jobs:
       COMPOSE_PROJECT_NAME: zubrika-load
       POSTGRES_PASSWORD: isolated-load-password
       APP_ENV: local
+      PERF_PROFILE: 'true'
       AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
       HTTP_BIND: 127.0.0.1
       HTTP_PORT: '18080'
@@ -52,8 +53,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p load-results
+          { nproc; free -m; lscpu; } > load-results/runner.txt
           docker stats --no-stream > load-results/resources-before.txt
-          trap 'docker stats --no-stream > load-results/resources-after.txt; docker compose ps > load-results/compose-ps.txt' EXIT
+          (while true; do date -u +%FT%TZ; docker stats --no-stream; sleep 5; done) > load-results/resources-series.txt &
+          sampler=$!
+          trap 'kill "$sampler" 2>/dev/null || true; docker stats --no-stream > load-results/resources-after.txt; docker compose ps > load-results/compose-ps.txt' EXIT
           python3 deploy/scripts/load_mvp.py --users "$LOAD_USERS" --seconds "$LOAD_SECONDS" --output load-results/report.json
       - name: Upload measurements
         if: always()

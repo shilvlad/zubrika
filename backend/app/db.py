@@ -19,7 +19,10 @@ def database_url() -> URL:
 
 
 def make_engine():
-    return create_engine(database_url(), pool_pre_ping=True, pool_timeout=5, connect_args={"connect_timeout": 3, "options": "-c lock_timeout=5000 -c statement_timeout=30000 -c idle_in_transaction_session_timeout=60000"})
+    engine = create_engine(database_url(), pool_pre_ping=True, pool_timeout=5, connect_args={"connect_timeout": 3, "options": "-c lock_timeout=5000 -c statement_timeout=30000 -c idle_in_transaction_session_timeout=60000"})
+    from app.perf import attach
+    attach(engine)
+    return engine
 
 
 def make_session_factory(engine):

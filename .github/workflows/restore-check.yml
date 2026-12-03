@@ -1,0 +1,38 @@
+name: Isolated PostgreSQL restore verification
+on:
+  pull_request:
+    paths: ['.github/workflows/restore-check.yml','deploy/scripts/restore_check.sh']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/restore-check.yml','deploy/scripts/restore_check.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      COMPOSE_PROJECT_NAME: zubrika-restore
+      POSTGRES_PASSWORD: isolated-restore-password
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: '18080'
+      BACKEND_IMAGE: zubrika-backend:restore
+      FRONTEND_IMAGE: zubrika-frontend:restore
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and verify backup recovery on disposable stack
+        run: bash deploy/scripts/restore_check.sh
+      - name: Upload restore report
+        if: always()
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: restore-report
+          path: restore-report.txt
+      - name: Remove disposable database and dump
+        if: always()
+        run: docker compose down -v --remove-orphans

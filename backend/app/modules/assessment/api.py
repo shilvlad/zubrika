@@ -1,5 +1,6 @@
 """Authenticated training and exam state machines; correct answers stay server-side."""
 from datetime import UTC,datetime
+from app.perf import stage
 from typing import Annotated,Literal
 from uuid import UUID,uuid4
 from fastapi import APIRouter,Depends,HTTPException,Query,Request,Response
@@ -248,7 +249,8 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
     catalog=catalog_topics(db,subject,grade)
     if catalog is None:
         raise HTTPException(404,"Subject not found")
-    ids=catalog_items(db,subject,grade,topic,None,0,ids_only=True,catalog=catalog)
+    with stage("catalog_ids"):
+        ids=catalog_items(db,subject,grade,topic,None,0,ids_only=True,catalog=catalog)
     base=(attempts.c.user_id==uid,attempts.c.subject==subject,attempts.c.grade==grade)
     if topic:base=(*base,attempts.c.knowledge_item_id.in_(ids))
     aggregate=db.execute(select(attempts.c.mode,func.count().label("total"),
