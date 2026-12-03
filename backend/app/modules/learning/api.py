@@ -1,4 +1,5 @@
 from datetime import UTC,datetime
+from app.perf import stage
 from typing import Annotated,Literal
 from uuid import UUID,uuid5,NAMESPACE_URL
 from functools import lru_cache
@@ -49,7 +50,8 @@ def available(db,subject,grade,topic):
 Kind=Literal["all","event","term","person","phenomenon","period","document","organization","cause_consequence","geography"]
 
 def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
-    _,settings=get_profile(db,uid)
+    with stage("profile"):
+        _,settings=get_profile(db,uid)
     start,end,day=day_window(now,settings.timezone)
     limit=settings.daily_review_limit or DEFAULT_LIMIT
     reviewed=set(db.scalars(select(history.c.knowledge_item_id).where(
@@ -63,7 +65,9 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
     result=[]
     priorities={"overdue":0,"changed":1,"error":2,"due":3,"new":4,"later_today":5,"future":6}
     hidden=excluded_ids(db,uid)
-    for item in available(db,subject,grade,topic):
+    with stage("catalog"):
+        rows=available(db,subject,grade,topic)
+    for item in rows:
         if settings.honor_exclusions and item["id"] in hidden:
             continue
         if kind!="all" and item["type"]!=kind:
@@ -89,7 +93,8 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
           mode:Literal["all","due","today","favorites","difficult"]="all",kind:Kind="all",order:Literal["priority","sequential","random"]="priority",offset:Annotated[int,Query(ge=0,le=100000)]=0,skip:Annotated[str,Query(max_length=18500)]="",collection:UUID|None=None,db=Depends(database)):
     account=require_account(request,db)
-    result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,include_reviewed=mode=="today")
+    with stage("queue"):
+        result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,include_reviewed=mode=="today")
     if collection:
         from app.modules.users.study_tools import collection_ids
         selected=collection_ids(db,account.id,collection)
@@ -114,7 +119,8 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
             from random import Random
             Random(str(account.id)+datetime.now(UTC).date().isoformat()).shuffle(result)
     # All card fields are already JSON primitives; avoid FastAPI recursive jsonable_encoder.
-    return JSONResponse(result[offset:offset+100],headers={"Cache-Control":"no-store"})
+    with stage("encode"):
+        return JSONResponse(result[offset:offset+100],headers={"Cache-Control":"no-store"})
 
 @router.get("/today")
 def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],

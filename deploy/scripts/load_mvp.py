@@ -12,6 +12,7 @@ BASE="http://127.0.0.1:18080"
 assert json.load(urllib.request.urlopen(BASE+"/health",timeout=5))["environment"]=="local"
 lock=threading.Lock()
 samples=defaultdict(list)
+profiles=defaultdict(list)
 errors=defaultdict(int)
 runid=secrets.token_hex(6)
 password=secrets.token_urlsafe(18)
@@ -22,6 +23,11 @@ def call(client,path,method="GET",data=None,expected=200,measure=True):
         with client.open(req,timeout=15) as r:
             if r.status!=expected: raise RuntimeError("unexpected status")
             result=json.load(r)
+            if measure:
+                for field in r.headers.get("X-Zubrika-Perf","").split(","):
+                    if "=" in field:
+                        key,value=field.split("=",1)
+                        with lock:profiles[(path.split("?")[0],key)].append(float(value))
         if measure:
             with lock:samples[path.split("?")[0] if "/sessions/" not in path else "/assessment/answer"].append((time.monotonic()-start)*1000)
         return result
@@ -63,7 +69,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=args.users) as pool:
 def p95(v):
     return round(sorted(v)[math.ceil(len(v)*.95)-1],1)
 summary={k:{"count":len(v),"p95_ms":p95(v),"max_ms":round(max(v),1)} for k,v in samples.items() if v}
-report={"users":args.users,"duration_s":args.seconds,"endpoints":summary,"errors":dict(errors)}
+report={"users":args.users,"duration_s":args.seconds,"endpoints":summary,"errors":dict(errors),"profile":{p+":"+k:{"p95":p95(v),"count":len(v)} for (p,k),v in profiles.items()}}
 args.output.write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2))
 if errors or not summary or "/assessment/start" not in summary or "/assessment/answer" not in summary:

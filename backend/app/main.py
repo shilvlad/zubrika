@@ -15,6 +15,23 @@ from app.modules.identity.api import router as identity_router
 
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
+from app import perf
+from time import perf_counter
+
+@app.middleware("http")
+async def local_profile(request,call_next):
+    if not perf.enabled() or request.url.path not in {"/api/v1/learning/cards","/api/v1/assessment/statistics","/api/v1/assessment/start"}:
+        return await call_next(request)
+    metrics={}
+    token=perf.current.set(metrics)
+    start=perf_counter()
+    try:
+        response=await call_next(request)
+        metrics["app"]=(perf_counter()-start)*1000
+        response.headers["X-Zubrika-Perf"]=",".join(f"{k}={v:.3f}" for k,v in sorted(metrics.items()))
+        return response
+    finally:
+        perf.current.reset(token)
 from app.modules.identity.security import PasswordBusy
 
 @app.exception_handler(PasswordBusy)
