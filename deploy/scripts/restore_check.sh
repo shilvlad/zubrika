@@ -8,6 +8,8 @@ trap 'rm -rf "$work"' EXIT
 docker build --target runtime -t "$BACKEND_IMAGE" backend
 docker build -t "$FRONTEND_IMAGE" frontend
 python3 deploy/scripts/assemble_grade7.py --acceptance --output "$work/grade7"
+# Only synthetic public curriculum is mounted; dump directory stays private.
+chmod -R a+rX "$work/grade7"
 docker compose up -d --wait --wait-timeout 120 db
 docker compose run --rm --no-deps -T backend alembic upgrade head
 docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$work/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
