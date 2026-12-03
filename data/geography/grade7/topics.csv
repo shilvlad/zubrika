@@ -1,0 +1,10 @@
+code,parent_code,name,description,sort_order,status
+"g7-geography-earth","","Общие закономерности природы Земли","Редакторский черновик","1","draft"
+"g7-geography-population","","Население и страны мира","Редакторский черновик","2","draft"
+"g7-geography-africa","","Африка","Редакторский черновик","3","draft"
+"g7-geography-australia","","Австралия и Океания","Редакторский черновик","4","draft"
+"g7-geography-south-america","","Южная Америка","Редакторский черновик","5","draft"
+"g7-geography-antarctica","","Антарктида","Редакторский черновик","6","draft"
+"g7-geography-north-america","","Северная Америка","Редакторский черновик","7","draft"
+"g7-geography-eurasia","","Евразия","Редакторский черновик","8","draft"
+"g7-geography-oceans","","Мировой океан","Редакторский черновик","9","draft"

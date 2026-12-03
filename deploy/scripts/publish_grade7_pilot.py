@@ -1,0 +1,49 @@
+"""Atomic additive grade 7 pilot publication; only use in explicitly authorized environments."""
+import os, sys, json
+from pathlib import Path
+from sqlalchemy import select, text
+from sqlalchemy.orm import Session
+from app.db import make_engine
+from app.modules.content.import_csv import load_bundle, apply
+from app.modules.content.models import Curriculum, Subject
+from app.modules.content.service import catalog_items, catalog_topics
+
+EXPECTED = {"history": (581,"История"), "russian": (21,"Русский язык"), "mathematics": (29,"Математика"), "physics": (27,"Физика"), "geography": (29,"География")}
+if os.environ.get("APP_ENV") not in {"prod","local"}:
+    raise SystemExit("Require PROD or isolated local test")
+root = Path(sys.argv[1])
+engine = make_engine()
+with Session(engine) as db:
+    db.execute(text("SET LOCAL lock_timeout='30s'"))
+    db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
+    active = db.scalar(select(Curriculum).where(Curriculum.status=="active"))
+    if active and (active.code,active.version)!=("ru-ooo","2026-08-19"):
+        raise RuntimeError("Unexpected active curriculum; refusing global switch")
+    report={}
+    for i,(code,(expected,name)) in enumerate(EXPECTED.items(),1):
+        manifest,data=load_bundle(root/code)
+        assert manifest["subject"]==code
+        ids={r["external_id"] for k in ("events.csv","terms.csv","items.csv") for r in data[k]}
+        assert len(ids)==expected
+        assert len(data["curriculum.csv"])==1
+        c=data["curriculum.csv"][0]
+        assert (c["code"],c["version"])==("ru-ooo","2026-08-19")
+        c["status"]="active"
+        for k in ("topics.csv","events.csv","terms.csv","items.csv"):
+            for r in data[k]:
+                r["status"]="published"
+        subject=db.scalar(select(Subject).where(Subject.code==code))
+        if subject is None:
+            db.add(Subject(code=code,name=name,description="Учебные материалы 7 класса",status="published",sort_order=i*10))
+        else:
+            subject.status="published"
+        db.flush()
+        counts=apply(db,manifest,data,True)
+        visible={r["external_id"] for r in catalog_items(db,code,7,None,None,0)}
+        assert ids<=visible, (code,len(ids-visible))
+        visible_topics={r["code"] for r in catalog_topics(db,code,7)["topics"]}
+        assert {r["code"] for r in data["topics.csv"]}<=visible_topics
+        report[code]={"published":len(ids),"visible":len(visible),"counts":dict(counts)}
+    db.commit()
+    print(json.dumps(report,ensure_ascii=False))
+engine.dispose()
