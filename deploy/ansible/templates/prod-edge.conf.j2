@@ -22,6 +22,9 @@ server {
     ssl_certificate /etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/{{ prod_domain }}/privkey.pem;
     ssl_protocols TLSv1.2 TLSv1.3;
+    # Closed pilot: all HTTPS paths inherit this gate, including health and auth.
+    auth_basic "Zubrika private pilot";
+    auth_basic_user_file /etc/nginx/zubrika-prod.htpasswd;
     server_tokens off;
     add_header X-Content-Type-Options nosniff always;
     add_header Referrer-Policy no-referrer always;

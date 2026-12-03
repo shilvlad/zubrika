@@ -47,10 +47,17 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Require closed pilot credentials before deployment
+        env:
+          PROD_PILOT_PASSWORD: "${{ secrets.PROD_PILOT_PASSWORD }}"
+        run: |
+          set -euo pipefail
+          [[ "$PROD_PILOT_PASSWORD" =~ ^[A-Za-z0-9_-]{20,}$ ]] || { echo "Configure PROD_PILOT_PASSWORD"; exit 1; }
       - name: Verify successful main release and download manifest
         run: |
           set -euo pipefail
           [[ "$RELEASE_RUN" =~ ^[0-9]+$ && "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$RELEASE_SHA" == "$GITHUB_SHA" ]] || { echo "Promote the current main release only (pilot gate required)"; exit 1; }
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN" | python3 -c 'import json,sys,os; r=json.load(sys.stdin); assert r["head_branch"]=="main" and r["head_sha"]==os.environ["RELEASE_SHA"] and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml", "Not a verified main release"'
           gh run download "$RELEASE_RUN" -n release-manifest -D "$RUNNER_TEMP/release-manifest"
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -108,12 +115,25 @@ jobs:
           GHCR_TOKEN: "${{ secrets.PROD_GHCR_READ_TOKEN || github.token }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-deploy.yml
       - name: Configure PROD HTTPS
+        env:
+          PROD_PILOT_PASSWORD: "${{ secrets.PROD_PILOT_PASSWORD }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-tls.yml
-      - name: Verify public HTTPS and production auth
+      - name: Verify closed HTTPS and production auth
+        env:
+          PROD_PILOT_PASSWORD: "${{ secrets.PROD_PILOT_PASSWORD }}"
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --retry 3 "https://$PROD_DOMAIN/health" | python3 -c 'import json,sys,os; x=json.load(sys.stdin); assert x["status"]=="ok" and x["environment"]=="prod" and x["version"]==os.environ["RELEASE_SHA"]'
-          curl --fail --silent --show-error "https://$PROD_DOMAIN/api/v1/auth/config" | python3 -c 'import json,sys; assert json.load(sys.stdin)=={"enabled":True,"test_email":False}'
+          for path in / /health /api/v1/health /api/v1/auth/config /api/v1/catalog/subjects; do
+            code=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN$path")
+            [[ "$code" == 401 ]] || { echo "Unauthenticated $path returned $code, expected 401"; exit 1; }
+          done
+          # Supply credentials over stdin rather than process arguments.
+          authenticated() { printf 'user = "pilot:%s"\n' "$PROD_PILOT_PASSWORD" | curl --config - --fail --silent --show-error "$@"; }
+          authenticated "https://$PROD_DOMAIN/health" | python3 -c 'import json,sys,os; x=json.load(sys.stdin); assert x["status"]=="ok" and x["environment"]=="prod" and x["version"]==os.environ["RELEASE_SHA"]'
+          authenticated "https://$PROD_DOMAIN/api/v1/auth/config" | python3 -c 'import json,sys; assert json.load(sys.stdin)=={"enabled":True,"test_email":False}'
+          authenticated "https://$PROD_DOMAIN/" | grep -F 'id="app"' >/dev/null
+          code=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "http://$PROD_DOMAIN/.well-known/acme-challenge/nonexistent")
+          [[ "$code" == 404 ]]
       - name: Cleanup SSH material
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

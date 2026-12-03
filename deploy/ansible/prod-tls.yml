@@ -21,6 +21,99 @@
         update_cache: true
         cache_valid_time: 86400
         policy_rc_d: 101
+    - name: Require pilot credentials
+      ansible.builtin.assert:
+        that:
+          - lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') | length >= 20
+          - lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') is match('^[A-Za-z0-9_-]+
+      ansible.builtin.file:
+        path: /etc/nginx/sites-enabled/default
+        state: absent
+    - name: Create ACME webroot
+      ansible.builtin.file:
+        path: /var/www/zubrika-acme
+        state: directory
+        mode: "0755"
+    - name: Check certificate
+      ansible.builtin.stat:
+        path: "/etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem"
+      register: certificate
+    - name: Install edge configuration
+      ansible.builtin.template:
+        src: templates/prod-edge.conf.j2
+        dest: /etc/nginx/conf.d/zubrika.conf
+        mode: "0644"
+      vars:
+        tls_ready: "{{ certificate.stat.exists }}"
+    - name: Validate nginx
+      ansible.builtin.command: nginx -t
+      changed_when: false
+    - name: Allow HTTPS
+      ansible.builtin.command: ufw allow 443/tcp
+      register: firewall
+      changed_when: "'Skipping' not in firewall.stdout"
+    - name: Start edge after frontend has moved to loopback
+      ansible.builtin.systemd:
+        name: nginx
+        enabled: true
+        state: restarted
+    - name: Obtain certificate if absent
+      ansible.builtin.command:
+        argv: [certbot, certonly, --webroot, -w, /var/www/zubrika-acme, --non-interactive, --agree-tos, --register-unsafely-without-email, --keep-until-expiring, --cert-name, "{{ prod_domain }}", -d, "{{ prod_domain }}"]
+      when: not certificate.stat.exists
+    - name: Install final HTTPS configuration
+      ansible.builtin.template:
+        src: templates/prod-edge.conf.j2
+        dest: /etc/nginx/conf.d/zubrika.conf
+        mode: "0644"
+      vars:
+        tls_ready: true
+    - name: Validate final configuration
+      ansible.builtin.command: nginx -t
+      changed_when: false
+    - name: Reload nginx
+      ansible.builtin.systemd:
+        name: nginx
+        state: reloaded
+    - name: Install renewal deploy hook directory
+      ansible.builtin.file:
+        path: /etc/letsencrypt/renewal-hooks/deploy
+        state: directory
+        mode: "0755"
+    - name: Install renewal reload hook
+      ansible.builtin.copy:
+        dest: /etc/letsencrypt/renewal-hooks/deploy/zubrika-nginx
+        mode: "0755"
+        content: |
+          #!/bin/sh
+          nginx -t && systemctl reload nginx
+    - name: Verify certificate validity at least seven days
+      ansible.builtin.command:
+        argv: [openssl, x509, -checkend, '604800', -noout, -in, "/etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem"]
+      changed_when: false
+    - name: Enable automatic renewal
+      ansible.builtin.systemd:
+        name: certbot.timer
+        enabled: true
+        state: started
+)
+        fail_msg: Configure PROD_PILOT_PASSWORD as a random URL-safe secret of at least 20 characters.
+      no_log: true
+    - name: Generate pilot password hash without exposing password
+      ansible.builtin.command:
+        argv: [openssl, passwd, -6, -stdin]
+        stdin: "{{ lookup('ansible.builtin.env', 'PROD_PILOT_PASSWORD') }}"
+      register: pilot_hash
+      changed_when: false
+      no_log: true
+    - name: Install private pilot password file
+      ansible.builtin.copy:
+        dest: /etc/nginx/zubrika-prod.htpasswd
+        content: "pilot:{{ pilot_hash.stdout }}\n"
+        owner: root
+        group: www-data
+        mode: "0640"
+      no_log: true
     - name: Remove default nginx site
       ansible.builtin.file:
         path: /etc/nginx/sites-enabled/default

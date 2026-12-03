@@ -26,7 +26,8 @@ case "$has_revision" in
 esac
 if [[ "$actual_schema" != "$expected_schema" ]]; then
   if [[ -f releases/current.env ]]; then scripts/backup.sh --locked; fi
-  "${compose[@]}" run --rm --no-deps -T backend alembic upgrade head
+  # The migration needs DB only; do not claim the running backend static SMTP IP.
+  docker compose -f compose.yaml --env-file config/.env --env-file "$candidate" run --rm --no-deps -T backend alembic upgrade head
   echo "Database migration completed."
 else
   echo "Schema already at $expected_schema; pre-migration backup and migration skipped."
