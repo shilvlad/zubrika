@@ -83,6 +83,10 @@
         content: |
           #!/bin/sh
           nginx -t && systemctl reload nginx
+    - name: Verify certificate validity at least seven days
+      ansible.builtin.command:
+        argv: [openssl, x509, -checkend, '604800', -noout, -in, "/etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem"]
+      changed_when: false
     - name: Enable automatic renewal
       ansible.builtin.systemd:
         name: certbot.timer

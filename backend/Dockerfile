@@ -5,7 +5,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends libpq5 \
     && groupadd --system --gid 10001 app && useradd --system --uid 10001 --gid app app
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir --upgrade 'setuptools>=78.1.1' && pip install --no-cache-dir -r requirements.txt && pip check
 COPY app/ app/
 COPY alembic.ini .
 COPY migrations/ migrations/
