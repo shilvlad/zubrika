@@ -45,8 +45,6 @@ jobs:
           echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
           echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
       - name: Configure canonical edge
-        env:
-          PROD_PILOT_PASSWORD: "${{ secrets.PROD_PILOT_PASSWORD }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-tls.yml
       - name: Verify canonical www redirect and certificate
         run: |
@@ -55,9 +53,10 @@ jobs:
             result=$(curl --silent --show-error --output /dev/null --write-out '%{http_code} %{redirect_url}' "$scheme://www.$PROD_DOMAIN/test?x=1")
             test "$result" = "301 https://$PROD_DOMAIN/test?x=1"
           done
-      - name: Verify pilot remains closed
-        run: |
-          test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN/health")" = 401
+      - name: Verify public HTTPS and protected application endpoints
+        env:
+          VK_CLIENT_ID: "${{ vars.VK_CLIENT_ID }}"
+        run: python3 deploy/scripts/check_public_prod.py
       - name: Cleanup
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

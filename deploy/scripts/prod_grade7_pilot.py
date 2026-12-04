@@ -24,8 +24,7 @@ flock -w 300 9
 test -f releases/current.env
 compose=(docker compose --env-file config/.env --env-file releases/current.env)
 "${compose[@]}" exec -T backend python -c 'import os; assert os.environ["APP_ENV"]=="prod"'
-sudo -n test -s /etc/nginx/zubrika-prod.htpasswd
-sudo -n grep -F 'auth_basic "Zubrika private pilot";' /etc/nginx/conf.d/zubrika.conf >/dev/null
+sudo -n grep -F 'auth_basic off;' /etc/nginx/conf.d/zubrika.conf >/dev/null
 ./scripts/backup.sh --locked
 # Override Compose overlay for one-off DB-only importer to avoid static mail IP collision.
 chmod -R a+rX "$tmp/bundle"
