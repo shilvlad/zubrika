@@ -134,6 +134,13 @@ jobs:
           authenticated "https://$PROD_DOMAIN/" | grep -F 'id="app"' >/dev/null
           code=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "http://$PROD_DOMAIN/.well-known/acme-challenge/nonexistent")
           [[ "$code" == 404 ]]
+      - name: Verify canonical www redirect and certificate
+        run: |
+          set -euo pipefail
+          for scheme in http https; do
+            result=$(curl --silent --show-error --output /dev/null --write-out '%{http_code} %{redirect_url}' "$scheme://www.$PROD_DOMAIN/test?x=1")
+            test "$result" = "301 https://$PROD_DOMAIN/test?x=1"
+          done
       - name: Cleanup SSH material
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

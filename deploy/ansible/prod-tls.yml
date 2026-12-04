@@ -56,6 +56,13 @@
       ansible.builtin.stat:
         path: "/etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem"
       register: certificate
+    - name: Check existing certificate coverage for www
+      ansible.builtin.command:
+        argv: [openssl, x509, -in, "/etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem", -noout, -checkhost, "www.{{ prod_domain }}"]
+      register: www_cert
+      changed_when: false
+      failed_when: false
+      when: certificate.stat.exists
     - name: Install edge configuration
       ansible.builtin.template:
         src: templates/prod-edge.conf.j2
@@ -63,6 +70,7 @@
         mode: "0644"
       vars:
         tls_ready: "{{ certificate.stat.exists }}"
+        www_tls_ready: "{{ certificate.stat.exists and (www_cert.rc | default(1)) == 0 and \"does match certificate\" in (www_cert.stdout | default('')) }}"
     - name: Validate nginx
       ansible.builtin.command: nginx -t
       changed_when: false
@@ -75,10 +83,10 @@
         name: nginx
         enabled: true
         state: restarted
-    - name: Obtain certificate if absent
+    - name: Obtain or expand certificate for both hostnames
       ansible.builtin.command:
-        argv: [certbot, certonly, --webroot, -w, /var/www/zubrika-acme, --non-interactive, --agree-tos, --register-unsafely-without-email, --keep-until-expiring, --cert-name, "{{ prod_domain }}", -d, "{{ prod_domain }}"]
-      when: not certificate.stat.exists
+        argv: [certbot, certonly, --webroot, -w, /var/www/zubrika-acme, --non-interactive, --agree-tos, --register-unsafely-without-email, --keep-until-expiring, --cert-name, "{{ prod_domain }}", --expand, -d, "{{ prod_domain }}", -d, "www.{{ prod_domain }}"]
+      when: not certificate.stat.exists or (www_cert.rc | default(1)) != 0 or "does match certificate" not in (www_cert.stdout | default(''))
     - name: Install final HTTPS configuration
       ansible.builtin.template:
         src: templates/prod-edge.conf.j2
@@ -86,6 +94,7 @@
         mode: "0644"
       vars:
         tls_ready: true
+        www_tls_ready: true
     - name: Validate final configuration
       ansible.builtin.command: nginx -t
       changed_when: false
