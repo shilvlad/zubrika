@@ -65,7 +65,7 @@ for(const theme of ['light','dark'] as const){
   const errors=await mock(page,theme,'guest');
   await page.goto('/');await expect(button(page,'Войти')).toBeVisible();
   await snap(page,theme+'-login',errors);
-  await button(page,'Создать аккаунт').click();await expect(button(page,'Зарегистрироваться')).toBeVisible();
+  await page.getByRole('link',{name:'Создать аккаунт',exact:true}).click();await expect(button(page,'Зарегистрироваться')).toBeVisible();
   await snap(page,theme+'-register',errors);
  });
  test(theme+' dashboard and profile',async({page})=>{

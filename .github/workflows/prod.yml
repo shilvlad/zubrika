@@ -1,5 +1,9 @@
 name: PROD manual release promotion
 on:
+  workflow_run:
+    workflows: ["CI / DEV bootstrap and deploy"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       release_run:
@@ -29,15 +33,21 @@ concurrency:
   cancel-in-progress: false
 jobs:
   promote:
-    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'DEPLOY-PROD'
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirmation == 'DEPLOY-PROD') ||
+      (github.event_name == 'workflow_run' && vars.PROD_AUTO_DEPLOY == 'true' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     environment: production
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 45
     env:
       GH_TOKEN: "${{ github.token }}"
-      RELEASE_RUN: "${{ inputs.release_run }}"
-      RELEASE_SHA: "${{ inputs.release_sha }}"
-      MODE: "${{ inputs.mode }}"
+      RELEASE_RUN: "${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.release_run }}"
+      RELEASE_SHA: "${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || inputs.release_sha }}"
+      MODE: "${{ github.event_name == 'workflow_run' && 'deploy' || inputs.mode }}"
       PROD_HOST: "${{ vars.PROD_SERVER_HOST }}"
       PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
       DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
@@ -58,11 +68,18 @@ jobs:
           set -euo pipefail
           [[ "$RELEASE_RUN" =~ ^[0-9]+$ && "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
           [[ "$RELEASE_SHA" == "$GITHUB_SHA" ]] || { echo "Promote the current main release only (pilot gate required)"; exit 1; }
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          [[ "$RELEASE_SHA" == "$current" ]] || { echo "Release superseded by newer main"; exit 1; }
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN" | python3 -c 'import json,sys,os; r=json.load(sys.stdin); assert r["head_branch"]=="main" and r["head_sha"]==os.environ["RELEASE_SHA"] and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml", "Not a verified main release"'
           gh run download "$RELEASE_RUN" -n release-manifest -D "$RUNNER_TEMP/release-manifest"
+      - name: Require successful DEV deployment and security for automatic promotion
+        if: github.event_name == 'workflow_run'
+        run: |
+          set -euo pipefail
+          python3 deploy/scripts/check_auto_prod.py
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: "${{ inputs.release_sha }}"
+          ref: "${{ env.RELEASE_SHA }}"
           persist-credentials: false
       - name: Validate production release and settings
         run: python3 deploy/scripts/prepare_prod.py
@@ -95,7 +112,7 @@ jobs:
           echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
           echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
       - name: Bootstrap dedicated PROD
-        if: inputs.mode == 'bootstrap'
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'bootstrap'
         env:
           DEV_ROOT_PASSWORD: "${{ secrets.PROD_SERVER_ROOT_PASSWORD }}"
         run: |
@@ -109,6 +126,11 @@ jobs:
             command -v sshpass || (sudo apt-get update && sudo apt-get install -y sshpass)
             ansible-playbook -i "$SSH_WORKDIR/root.json" deploy/ansible/bootstrap.yml
           fi
+      - name: Recheck main immediately before release
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          [[ "$RELEASE_SHA" == "$current" ]] || { echo "Release superseded by newer main"; exit 1; }
       - name: Promote release to PROD
         env:
           VK_CLIENT_ID: "${{ vars.VK_CLIENT_ID }}"

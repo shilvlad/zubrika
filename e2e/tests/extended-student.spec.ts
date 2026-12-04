@@ -4,7 +4,7 @@ test.skip(remote,'Only isolated local or CI database');
 import {randomUUID} from 'node:crypto';
 test('Регистрация через UI и подтверждение email',async({page})=>{
  const email='e2e-'+randomUUID()+'@example.com';
- await page.goto('/#home');await button(page,'Создать аккаунт').click();
+ await page.goto('/#home');await page.getByRole('link',{name:'Создать аккаунт',exact:true}).click();
  await page.getByLabel('Email',{exact:true}).fill(email);
  await page.getByLabel('Пароль',{exact:true}).fill(password);
  await page.getByLabel('Псевдоним').fill('E2E регистрация');
