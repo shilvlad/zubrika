@@ -27,7 +27,7 @@ interface ReportDraft {open:boolean;reason:string;comment:string;busy:boolean;se
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
 interface TestSession {topics?:string[];grade_version?:string;id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
-type Mode = "login" | "register" | "verify" | "forgot" | "reset" | "resend";
+type Mode = "login" | "register" | "verify" | "forgot" | "reset" | "resend" | "vk-enroll";
 type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin"|"rbac"|"decks"|"community";
 const pages:Page[]=["home","study","training","exam","progress","profile","admin","rbac","decks","community"];
 const pageLabels:Record<Page,string>={home:"Главная",study:"Заучивание",training:"Тренировка",exam:"Контрольная",progress:"Прогресс",profile:"Профиль",admin:"Управление",rbac:"Роли и права доступа",decks:"Мои наборы",community:"Библиотека сообщества"};
@@ -328,8 +328,9 @@ createApp({
         if (enabled.value) {
           try {const vk=await api<{enabled:boolean,linked:boolean}>("/auth/oauth/vk/config");vkEnabled.value=vk.enabled;vkLinked.value=vk.linked;}catch{vkEnabled.value=false;}
           const result=window.location.hash.match(/^#vk=([a-z]+)$/);
-          if(result){const messages:Record<string,string>={success:"Вход через VK ID выполнен.",linked:"VK ID привязан.",verify:"Подтвердите email по письму Zubrika, затем войдите через VK ID.",conflict:"Этот email или VK ID уже используется. Войдите обычным способом и привяжите VK в профиле.",email:"VK не предоставил email. Зарегистрируйтесь по email и привяжите VK в профиле.",invalid:"Срок авторизации истёк. Повторите вход.",cancelled:"Вход отменён.",provider:"VK ID временно недоступен."};window.history.replaceState(null,"",window.location.pathname);message.value=messages[result[1]]??"Повторите вход.";}
+          if(result){const messages:Record<string,string>={success:"Вход через VK ID выполнен.",linked:"VK ID привязан.",verify:"Подтвердите email по письму Zubrika, затем войдите через VK ID.",conflict:"Этот email или VK ID уже используется. Войдите обычным способом и привяжите VK в профиле.",email:"VK не предоставил email. Укажите его для завершения регистрации.",invalid:"Срок авторизации истёк. Повторите вход.",cancelled:"Вход отменён.",provider:"VK ID временно недоступен."};window.history.replaceState(null,"",window.location.pathname);message.value=messages[result[1]]??"Повторите вход.";}
           if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
+          if(vkEnabled.value&&!profile.value&&mode.value==="login"){try{const enrollment=await api<{pending:boolean}>("/auth/oauth/vk/enrollment");if(enrollment.pending){mode.value="vk-enroll";}}catch{/* Restart VK login if enrollment expired. */}}
         }
       } catch { error.value = "Не удалось подключиться к сервису."; }
       finally { ready.value = true; }
@@ -342,7 +343,10 @@ createApp({
     }
     function switchMode(value: Mode) { mode.value = value; error.value = ""; message.value = ""; }
     const submit = () => act(async () => {
-      if (mode.value === "register") {
+      if (mode.value === "vk-enroll") {
+        try{await api("/auth/oauth/vk/enrollment","POST",{email:email.value,display_name:name.value,current_grade:grade.value});}catch(e){throw new Error((e instanceof Error&&e.message.includes("Конфликт"))?"Этот email или VK ID уже используется. Войдите в существующий аккаунт и привяжите VK в профиле.":e instanceof Error?e.message:"Не удалось завершить регистрацию.");}
+        mode.value="login";message.value="Подтвердите email по письму Zubrika, затем войдите через VK ID.";
+      } else if (mode.value === "register") {
         const result = await api<{test_verification_token?:string}>("/auth/register", "POST", {email:email.value,password:password.value,display_name:name.value,current_grade:grade.value});
         token.value = result.test_verification_token ?? ""; password.value = ""; mode.value = testEmail.value ? "verify" : "login";
         message.value = testEmail.value ? "Тестовый код получен. Подтвердите email." : "Если регистрация возможна, письмо для подтверждения отправлено.";
@@ -375,17 +379,23 @@ createApp({
         h("p",{class:"hint"},"Выключите для свободного просмотра без самооценок. Просмотр не изменяет интервалы повторения и дневную цель."),
         h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
         h("button",{disabled:busy.value,type:"submit"},"Сохранить"),vkEnabled.value?(vkLinked.value?h("p","VK ID привязан"):button("Привязать VK ID",()=>void startVk(true))):null,button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
+    function authLink(label:string,target:Mode){return h("a",{href:"#"+target,class:"auth-link",onClick:(e:MouseEvent)=>{e.preventDefault();if(!busy.value)switchMode(target);},"aria-disabled":busy.value},label);}
+    function vkButton(){return h("button",{type:"button",class:"vk-id-button",disabled:busy.value,onClick:()=>void startVk()},[
+      h("svg",{viewBox:"0 0 24 24",width:24,height:24,"aria-hidden":"true",fill:"currentColor"},[h("path",{d:"M12.9 19.7C5.1 19.7 1 14.4.8 5.5h3.9c.2 6.5 3.1 9.3 5.4 9.9V5.5h3.7v5.6c2.3-.3 4.7-2.8 5.5-5.6H23c-.6 3.4-3.2 5.9-5.1 7 1.9.9 4.9 3 6 7.2h-4c-.9-2.7-3-4.7-6.1-5v5h-.9Z"})]),"Войти через VK ID"
+    ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
-        h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо"})[mode.value]),
+        h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо","vk-enroll":"Завершить регистрацию через VK ID"})[mode.value]),
+        mode.value==="vk-enroll"?[h("p",{class:"hint"},"Укажите email, псевдоним и класс. Мы отправим ссылку для подтверждения."),field("Email",email,{type:"email",required:true,autocomplete:"email"}),field("Псевдоним",name,{required:true,maxlength:60}),gradeField()]:
         mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:"new-password"}): [
           field("Email",email,{type:"email",required:true,autocomplete:"email"}),
           (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
           mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
         ],
-        h("button",{type:"submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо"})[mode.value]),
-        vkEnabled.value&&(mode.value==="login"||mode.value==="register")?button("Войти через VK ID",()=>void startVk()):null,
-        button(mode.value==="login"?"Создать аккаунт":"Вернуться ко входу",()=>switchMode(mode.value==="login"?"register":"login")),
-        !testEmail.value&&mode.value==="login"?[button("Забыли пароль?",()=>switchMode("forgot")),button("Повторить письмо подтверждения",()=>switchMode("resend"))]:null,
+        !testEmail.value&&mode.value==="login"?h("div",{class:"auth-forgot"},[authLink("Забыли пароль?","forgot")]):null,
+        h("button",{type:"submit",class:"auth-submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо","vk-enroll":"Подтвердить email"})[mode.value]),
+        vkEnabled.value&&(mode.value==="login"||mode.value==="register")?h("div",{class:"auth-social"},[h("div",{class:"auth-separator"},[h("span","или")]),vkButton()]):null,
+        h("div",{class:"auth-footer"},[mode.value==="login"?[h("span","Нет аккаунта? "),authLink("Создать аккаунт","register")]:authLink("Вернуться ко входу","login"),
+          !testEmail.value&&mode.value==="login"?h("div",[authLink("Повторить письмо подтверждения","resend")]):null]),
         testEmail.value?h("p",{class:"hint"},"Закрытый тестовый режим. Используйте вымышленные email вида student@example.com и отдельный тестовый пароль."):null
       ]);}
     function filterPanel(){return h("section",{class:"filter-card"},[

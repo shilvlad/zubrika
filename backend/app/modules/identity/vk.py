@@ -14,17 +14,20 @@ from uuid import uuid4
 from email_validator import validate_email, EmailNotValidError
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from fastapi.responses import RedirectResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, EmailStr, Field, StringConstraints
+from typing import Annotated
+from app.modules.identity.service import current_account
 from sqlalchemy import delete, select
 from sqlalchemy.exc import IntegrityError
 from app.modules.identity.api import COOKIE, database, local_enabled, require_account
-from app.modules.identity.models import Account, ExternalIdentity, OAuthAttempt, Session, OneTimeToken
+from app.modules.identity.models import Account, ExternalIdentity, OAuthAttempt, OAuthEnrollment, Session, OneTimeToken
 from app.modules.identity.security import new_token, token_hash
 from app.modules.identity.mail import send_token, MailUnavailable
 from app.modules.users.service import create_profile
 
 router = APIRouter(prefix="/api/v1/auth/oauth/vk", dependencies=[Depends(local_enabled)])
 FLOW = "__Host-zubrika_vk_flow"
+ENROLL = "__Host-zubrika_oauth_enroll"
 CALLBACK = "/api/v1/auth/oauth/vk/callback"
 VK = "https://id.vk.com"
 
@@ -97,8 +100,13 @@ def start(data: Start, request: Request, response: Response, db=Depends(database
     state, verifier, browser = new_token(), new_token(), new_token()
     now = datetime.now(UTC)
     db.execute(delete(OAuthAttempt).where(OAuthAttempt.expires_at <= now))
+    db.execute(delete(OAuthEnrollment).where(OAuthEnrollment.expires_at <= now))
+    previous = request.cookies.get(ENROLL, "")
+    if re.fullmatch(r"[A-Za-z0-9_-]{43}", previous):
+        db.execute(delete(OAuthEnrollment).where(OAuthEnrollment.token_hash == token_hash(previous)))
     db.add(OAuthAttempt(state_hash=token_hash(state), browser_hash=token_hash(browser), verifier=verifier, session_hash=token_hash(session_token) if data.link else None, expires_at=now+timedelta(minutes=5)))
     db.commit()
+    response.delete_cookie(ENROLL, path="/", secure=True, httponly=True, samesite="strict")
     response.set_cookie(FLOW, browser, secure=True, httponly=True, samesite="lax", max_age=300, path="/")
     response.headers["Cache-Control"] = "no-store"
     params = dict(response_type="code", client_id=client_id(), redirect_uri=redirect_uri(), state=state, code_challenge=pkce(verifier), code_challenge_method="s256", scope="email")
@@ -163,17 +171,15 @@ def callback(request: Request, db=Depends(database)):
                     raise ValueError()
                 email = validate_email(email, check_deliverability=False).normalized.lower()
             except (EmailNotValidError, ValueError):
-                return finish("email")
+                enrollment = new_token()
+                db.add(OAuthEnrollment(token_hash=token_hash(enrollment), provider="vk", subject=subject, expires_at=now+timedelta(minutes=15)))
+                db.commit()
+                response = finish("email")
+                response.set_cookie(ENROLL, enrollment, secure=True, httponly=True, samesite="strict", max_age=900, path="/")
+                return response
             if db.scalar(select(Account).where(Account.email==email)):
                 return finish("conflict")
-            account = Account(id=uuid4(), email=email, status="pending")
-            db.add(account)
-            db.flush()
-            create_profile(db, account.id, "Ученик", 7)
-            db.add(ExternalIdentity(provider="vk", subject=subject, account_id=account.id))
-            verification = new_token()
-            db.add(OneTimeToken(token_hash=token_hash(verification), account_id=account.id, purpose="verify_email", expires_at=now+timedelta(hours=24)))
-            send_token(email, verification, "verify_email")
+            create_pending_account(db, "vk", subject, email, "Ученик", 7, now)
             db.commit()
             return finish("verify")
         token = new_token()
@@ -186,3 +192,66 @@ def callback(request: Request, db=Depends(database)):
     except (IntegrityError, MailUnavailable):
         db.rollback()
         return finish("conflict")
+
+
+def create_pending_account(db, provider, subject, email, name, grade, now):
+    account = Account(id=uuid4(), email=email, status="pending")
+    db.add(account)
+    db.flush()
+    create_profile(db, account.id, name, grade)
+    db.add(ExternalIdentity(provider=provider, subject=subject, account_id=account.id))
+    verification = new_token()
+    db.add(OneTimeToken(token_hash=token_hash(verification), account_id=account.id, purpose="verify_email", expires_at=now+timedelta(hours=24)))
+    db.flush()
+    send_token(email, verification, "verify_email")
+
+
+class Enrollment(BaseModel):
+    email: EmailStr
+    display_name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
+    current_grade: Annotated[int, Field(ge=5, le=11, strict=True)]
+
+
+def pending_enrollment(request, db, lock=False):
+    raw = request.cookies.get(ENROLL, "")
+    if not re.fullmatch(r"[A-Za-z0-9_-]{43}", raw):
+        return None
+    row = db.get(OAuthEnrollment, token_hash(raw), with_for_update=lock)
+    if row and row.provider == "vk" and row.expires_at > datetime.now(UTC):
+        return row
+    return None
+
+
+@router.get("/enrollment")
+def enrollment_status(request: Request, response: Response, db=Depends(database)):
+    response.headers["Cache-Control"] = "no-store"
+    return {"pending": bool(client_id() and not current_account(db, request.cookies.get(COOKIE)) and pending_enrollment(request, db))}
+
+
+@router.post("/enrollment", status_code=202)
+def enroll(data: Enrollment, request: Request, response: Response, db=Depends(database)):
+    response.headers["Cache-Control"] = "no-store"
+    if not client_id():
+        raise HTTPException(404, "VK ID disabled")
+    if current_account(db, request.cookies.get(COOKIE)):
+        raise HTTPException(409, "Already authenticated")
+    row = pending_enrollment(request, db, lock=True)
+    if not row:
+        raise HTTPException(400, "Enrollment expired")
+    email = str(data.email).lower()
+    try:
+        # Never attach to an existing account solely because the email matches.
+        if db.get(ExternalIdentity, (row.provider, row.subject)) or db.scalar(select(Account).where(Account.email == email)):
+            db.rollback()
+            raise HTTPException(409, "Account already exists")
+        create_pending_account(db, row.provider, row.subject, email, data.display_name, data.current_grade, datetime.now(UTC))
+        db.delete(row)
+        db.commit()
+    except IntegrityError:
+        db.rollback()
+        raise HTTPException(409, "Account already exists") from None
+    except MailUnavailable:
+        db.rollback()
+        raise HTTPException(503, "Email temporarily unavailable") from None
+    response.delete_cookie(ENROLL, path="/", secure=True, httponly=True, samesite="strict")
+    return {"accepted": True}
