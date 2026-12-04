@@ -28,13 +28,14 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Verify target and closed access
+      - name: Verify target and public access
         run: |
           set -euo pipefail
           python3 -c 'import os,ipaddress; assert ipaddress.IPv4Address(os.environ["DEV_HOST"]) != ipaddress.IPv4Address(os.environ["ACTUAL_DEV_HOST"])'
           for path in / /health /api/v1/auth/config; do
-            test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN$path")" = 401
+            test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN$path")" = 200
           done
+          test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN/api/v1/profile")" = 401
           python3 deploy/scripts/prepare_ssh.py
       - name: Backup and publish grade 7 pilot content
         run: python3 deploy/scripts/prod_grade7_pilot.py
