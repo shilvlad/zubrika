@@ -112,3 +112,17 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1{font-size:clamp(1.8rem,4vw,2.5rem);letter-s
 /* Shared navigation between learning modes and deck libraries. */
 .section-switch{margin:0 auto 14px;width:100%;max-width:940px}.section-switch button{font-size:.95rem}.mobile-nav .nav-item span{white-space:nowrap}
 @media(max-width:360px){.mobile-nav .nav-item{padding-inline:2px}.mobile-nav .nav-item span{font-size:.65rem}}
+
+/* Authentication: actions are buttons, navigation is text. */
+.auth-card form>.auth-submit:last-of-type{background:var(--accent);color:var(--accent-text);border-color:transparent}
+.auth-link{color:var(--accent);font-size:.9rem;font-weight:600;text-decoration:none}
+.auth-link:hover{text-decoration:underline}
+.auth-link[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.auth-forgot{text-align:right;margin-top:-8px}
+.auth-footer{text-align:center;font-size:.9rem;color:var(--muted);display:grid;gap:8px}
+.auth-social{display:grid;gap:14px}
+.auth-separator{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.85rem}
+.auth-separator:before,.auth-separator:after{content:"";height:1px;background:var(--line);flex:1}
+.vk-id-button{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;min-height:48px;background:#0077ff;color:#fff;border:0;border-radius:10px;font-weight:600}
+.vk-id-button:hover:not(:disabled){background:#006be6}
+.vk-id-button svg{flex:none}

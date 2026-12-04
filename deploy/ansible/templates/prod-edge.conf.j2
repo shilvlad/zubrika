@@ -75,7 +75,7 @@ server {
         proxy_set_header X-Zubrika-Dev-Gate "";
         proxy_set_header X-Zubrika-Prod-Gate verified;
     }
-    location ~ ^/api/v1/auth/(register|login|verify|resend|forgot|reset|oauth/vk/start)$ {
+    location ~ ^/api/v1/auth/(register|login|verify|resend|forgot|reset|oauth/vk/start|oauth/vk/enrollment)$ {
         limit_req zone=zubrika_prod_auth burst=5 nodelay;
         limit_req zone=zubrika_prod_edge burst=30 nodelay;
         limit_req_status 429;

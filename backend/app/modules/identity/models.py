@@ -64,3 +64,12 @@ class OAuthAttempt(Base):
     verifier: Mapped[str] = mapped_column(String(128))
     session_hash: Mapped[str | None] = mapped_column(String(64))
     expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
+
+
+class OAuthEnrollment(Base):
+    __tablename__ = "oauth_enrollments"
+    __table_args__ = {"schema": "identity"}
+    token_hash: Mapped[str] = mapped_column(String(64), primary_key=True)
+    provider: Mapped[str] = mapped_column(String(24))
+    subject: Mapped[str] = mapped_column(String(128))
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
