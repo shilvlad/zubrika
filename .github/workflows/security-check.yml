@@ -1,10 +1,16 @@
 name: Repository security checks
 on:
   pull_request:
-    paths: ['backend/**','frontend/**','deploy/**','.github/workflows/security-check.yml']
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+      - 'LICENSE*'
   push:
     branches: [main]
-    paths: ['backend/**','frontend/**','deploy/**','.github/workflows/security-check.yml']
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+      - 'LICENSE*'
   workflow_dispatch:
 permissions:
   contents: read

@@ -33,3 +33,6 @@ Set production environment secret PROD_PILOT_PASSWORD to a random URL-safe strin
 
 ## Canonical www alias
 Create DNS CNAME www pointing to the apex domain. Both names must resolve only to PROD IPv4. Run PROD canonical HTTPS edge only with UPDATE-PROD-EDGE. Certificate includes both hostnames; www HTTP and HTTPS redirect 301 preserving path/query. Existing pilot gate remains active. No application deployment.
+
+## Automatic PROD promotion (closed pilot)
+Set repository Actions variable PROD_AUTO_DEPLOY=true (unset or false disables automatic promotion). DEV_AUTO_DEPLOY=true and working DEV are mandatory. The existing PROD workflow runs after successful main push CI, validates exact commit, actual DEV deployment/health, matching successful repository security, release manifest and immutable digests, then retains existing backup, migration, Trivy and HTTPS/VK smoke checks. Manual workflow_dispatch remains available; automatic bootstrap is prohibited. Production environment approval rules remain effective. Automatic rollback is not enabled. If security is pending, the gate waits up to 10 minutes and fails closed. Superseded commits are rejected before touching PROD. To trigger after enabling the variable, merge a new change or rerun the successful main push CI; verify actual workflow run. Disabling the variable does not cancel an already-running deployment.
