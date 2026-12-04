@@ -71,6 +71,8 @@ createApp({
     const testEmail = ref(true);
     const enabled = ref(false), ready = ref(false), busy = ref(false);
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
+    const vkEnabled=ref(false), vkLinked=ref(false);
+    async function startVk(link=false){await act(async()=>{const r=await api<{url:string}>("/auth/oauth/vk/start","POST",{link});window.location.assign(r.url);});}
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
     const timezone=ref("Europe/Moscow"), dailyLimit=ref(20), requireRating=ref(true),honorExclusions=ref(false);
     const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
@@ -324,6 +326,9 @@ createApp({
           if (match) { token.value=match[2]; mode.value=match[1]==="verify"?"verify":"reset"; window.history.replaceState(null,"",window.location.pathname+window.location.search); }
         }
         if (enabled.value) {
+          try {const vk=await api<{enabled:boolean,linked:boolean}>("/auth/oauth/vk/config");vkEnabled.value=vk.enabled;vkLinked.value=vk.linked;}catch{vkEnabled.value=false;}
+          const result=window.location.hash.match(/^#vk=([a-z]+)$/);
+          if(result){const messages:Record<string,string>={success:"Вход через VK ID выполнен.",linked:"VK ID привязан.",verify:"Подтвердите email по письму Zubrika, затем войдите через VK ID.",conflict:"Этот email или VK ID уже используется. Войдите обычным способом и привяжите VK в профиле.",email:"VK не предоставил email. Зарегистрируйтесь по email и привяжите VK в профиле.",invalid:"Срок авторизации истёк. Повторите вход.",cancelled:"Вход отменён.",provider:"VK ID временно недоступен."};window.history.replaceState(null,"",window.location.pathname);message.value=messages[result[1]]??"Повторите вход.";}
           if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
         }
       } catch { error.value = "Не удалось подключиться к сервису."; }
@@ -369,7 +374,7 @@ createApp({
         h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:requireRating.value,onChange:(e:Event)=>requireRating.value=(e.target as HTMLInputElement).checked}),"Оценивать запоминание карточек (FSRS)"]),
         h("p",{class:"hint"},"Выключите для свободного просмотра без самооценок. Просмотр не изменяет интервалы повторения и дневную цель."),
         h("p",{class:"hint"},"Выбранный класс помогает подобрать материалы, но не ограничивает доступ."),
-        h("button",{disabled:busy.value,type:"submit"},"Сохранить"),button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
+        h("button",{disabled:busy.value,type:"submit"},"Сохранить"),vkEnabled.value?(vkLinked.value?h("p","VK ID привязан"):button("Привязать VK ID",()=>void startVk(true))):null,button("Выйти",()=>{void act(async()=>{await api("/auth/logout","POST",{});profile.value=null;mode.value="login";theme.value="system";});})      ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
         h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо"})[mode.value]),
         mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:"new-password"}): [
@@ -378,6 +383,7 @@ createApp({
           mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
         ],
         h("button",{type:"submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо"})[mode.value]),
+        vkEnabled.value&&(mode.value==="login"||mode.value==="register")?button("Войти через VK ID",()=>void startVk()):null,
         button(mode.value==="login"?"Создать аккаунт":"Вернуться ко входу",()=>switchMode(mode.value==="login"?"register":"login")),
         !testEmail.value&&mode.value==="login"?[button("Забыли пароль?",()=>switchMode("forgot")),button("Повторить письмо подтверждения",()=>switchMode("resend"))]:null,
         testEmail.value?h("p",{class:"hint"},"Закрытый тестовый режим. Используйте вымышленные email вида student@example.com и отдельный тестовый пароль."):null

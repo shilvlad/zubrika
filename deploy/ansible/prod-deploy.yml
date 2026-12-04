@@ -39,6 +39,73 @@
         dest: "{{ app_dir }}/scripts/{{ item }}"
         mode: "0700"
       loop: [deploy.sh, backup.sh, rollback.sh]
+    - name: Validate optional VK application ID
+      ansible.builtin.assert:
+        that: "lookup('ansible.builtin.env', 'VK_CLIENT_ID') is match('^[0-9]*
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/releases/candidate.env"
+        mode: "0600"
+        content: |
+          BACKEND_IMAGE={{ lookup('ansible.builtin.env', 'BACKEND_IMAGE') }}
+          FRONTEND_IMAGE={{ lookup('ansible.builtin.env', 'FRONTEND_IMAGE') }}
+          APP_VERSION={{ lookup('ansible.builtin.env', 'RELEASE_SHA') }}
+          SCHEMA_REVISION={{ lookup('ansible.builtin.env', 'SCHEMA_REVISION') }}
+          HOST_METRICS_DIR=/var/lib/zubrika-monitoring
+          APP_ENV=prod
+          HTTP_BIND=127.0.0.1
+          HTTP_PORT=18081
+          COMPOSE_FILE=compose.yaml:compose.mail.yaml
+          SMTP_MODE=local
+          SMTP_HOST=172.30.251.1
+          SMTP_PORT=2525
+          SMTP_FROM=noreply@{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
+          SMTP_USER=
+          SMTP_PASSWORD=
+          VK_CLIENT_ID={{ lookup('ansible.builtin.env', 'VK_CLIENT_ID') }}
+          AUTH_DEV_TEST=false
+          AUTH_PROD_ORIGIN=https://{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
+    - name: Configure loopback monitoring
+      ansible.builtin.import_tasks: monitoring.yml
+    - name: Verify previous release backup before deployment
+      ansible.builtin.command: /opt/zubrika/scripts/backup.sh
+      changed_when: true
+    - name: Temporary registry credentials
+      ansible.builtin.tempfile:
+        state: directory
+        prefix: zubrika-prod-ghcr-
+      register: registry
+    - name: Deploy tested digests
+      block:
+        - name: Authenticate registry
+          ansible.builtin.command:
+            argv: [docker, login, ghcr.io, --username, "{{ lookup('ansible.builtin.env', 'GHCR_USER') }}", --password-stdin]
+            stdin: "{{ lookup('ansible.builtin.env', 'GHCR_TOKEN') }}"
+          environment:
+            DOCKER_CONFIG: "{{ registry.path }}"
+          no_log: true
+        - name: Run release deployment
+          ansible.builtin.command: /opt/zubrika/scripts/deploy.sh
+          environment:
+            DOCKER_CONFIG: "{{ registry.path }}"
+      always:
+        - ansible.builtin.file:
+            path: "{{ registry.path }}"
+            state: absent
+    - name: Verify backend can reach private SMTP without sending mail
+      ansible.builtin.command:
+        argv: [docker, compose, --env-file, config/.env, --env-file, releases/current.env, exec, -T, backend, python, -c, "import os,smtplib; c=smtplib.SMTP('172.30.251.1',2525,timeout=5); assert c.ehlo()[0]==250; assert c.mail(os.environ['SMTP_FROM'])[0]==250; assert c.rcpt('smoke@example.invalid')[0]==250; c.rset(); c.mail('forbidden@example.invalid'); assert c.rcpt('smoke@example.invalid')[0]>=500; c.rset(); c.quit(); print('Private SMTP reachable; allowed sender accepted and foreign sender rejected; no DATA sent')"]
+      args:
+        chdir: "{{ app_dir }}"
+      changed_when: false
+    - name: Install daily local backup
+      become: true
+      ansible.builtin.copy:
+        dest: /etc/cron.d/zubrika-backup
+        owner: root
+        group: root
+        mode: "0644"
+        content: "17 3 * * * zubrika-deploy /opt/zubrika/scripts/backup.sh\n"
+)"
     - name: Install candidate release
       ansible.builtin.copy:
         dest: "{{ app_dir }}/releases/candidate.env"
