@@ -1,0 +1,63 @@
+name: PROD canonical HTTPS edge only
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type UPDATE-PROD-EDGE
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  edge:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'UPDATE-PROD-EDGE'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify DNS and target
+        run: |
+          python3 - <<'PY'
+          import os,socket,ipaddress
+          ip=str(ipaddress.IPv4Address(os.environ["DEV_HOST"]))
+          assert ip != os.environ["ACTUAL_DEV_HOST"]
+          for domain in (os.environ["PROD_DOMAIN"],"www."+os.environ["PROD_DOMAIN"]):
+              assert {x[4][0] for x in socket.getaddrinfo(domain,None)}=={ip}, domain
+          PY
+          python3 deploy/scripts/prepare_ssh.py
+      - name: Install Ansible
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ansible"
+          "$RUNNER_TEMP/ansible/bin/pip" install -r deploy/ansible/requirements.txt
+          echo "$RUNNER_TEMP/ansible/bin" >> "$GITHUB_PATH"
+          echo "ANSIBLE_CONFIG=$PWD/deploy/ansible/ansible.cfg" >> "$GITHUB_ENV"
+      - name: Configure canonical edge
+        env:
+          PROD_PILOT_PASSWORD: "${{ secrets.PROD_PILOT_PASSWORD }}"
+        run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-tls.yml
+      - name: Verify canonical www redirect and certificate
+        run: |
+          set -euo pipefail
+          for scheme in http https; do
+            result=$(curl --silent --show-error --output /dev/null --write-out '%{http_code} %{redirect_url}' "$scheme://www.$PROD_DOMAIN/test?x=1")
+            test "$result" = "301 https://$PROD_DOMAIN/test?x=1"
+          done
+      - name: Verify pilot remains closed
+        run: |
+          test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN/health")" = 401
+      - name: Cleanup
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"

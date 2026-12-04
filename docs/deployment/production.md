@@ -30,3 +30,6 @@ PROD deployment requires at least 10 GiB free on root/application/Docker storage
 ## Closed PROD pilot (mandatory until separate public release approval)
 
 Set production environment secret PROD_PILOT_PASSWORD to a random URL-safe string >=20 characters (e.g. openssl rand -hex 24). Username pilot. All HTTPS routes including health and API inherit Basic Auth; HTTP serves ACME only and otherwise redirects or returns 503. Nginx strips Authorization before proxying; normal user login remains cookie-based. Workflow verifies anonymous 401 and authenticated health/auth configuration. Only current successful main SHA may be promoted. No public registration until a separately reviewed change removes this gate. Set PROD_DOMAIN=zubrika.online in production variables; PTR pending. First deployment contains migration seed only, not the unapproved history catalogue. Publish reviewed content separately. Never send credentials over HTTP.
+
+## Canonical www alias
+Create DNS CNAME www pointing to the apex domain. Both names must resolve only to PROD IPv4. Run PROD canonical HTTPS edge only with UPDATE-PROD-EDGE. Certificate includes both hostnames; www HTTP and HTTPS redirect 301 preserving path/query. Existing pilot gate remains active. No application deployment.

@@ -1,6 +1,7 @@
 server {
     listen 80 default_server;
     server_name {{ prod_domain }};
+    if ($host != "{{ prod_domain }}") { return 421; }
     location ^~ /.well-known/acme-challenge/ {
         root /var/www/zubrika-acme;
         try_files $uri =404;
@@ -13,7 +14,29 @@ server {
 {% endif %}
     }
 }
+server {
+    listen 80;
+    server_name www.{{ prod_domain }};
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/zubrika-acme;
+        try_files $uri =404;
+    }
+    location / {
+        return 301 https://{{ prod_domain }}$request_uri;
+    }
+}
 {% if tls_ready | bool %}
+{% if www_tls_ready | default(false) | bool %}
+server {
+    listen 443 ssl;
+    server_name www.{{ prod_domain }};
+    ssl_certificate /etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/{{ prod_domain }}/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    add_header Strict-Transport-Security "max-age=31536000" always;
+    return 301 https://{{ prod_domain }}$request_uri;
+}
+{% endif %}
 limit_req_zone $binary_remote_addr zone=zubrika_prod_auth:10m rate=5r/m;
 limit_req_zone $binary_remote_addr zone=zubrika_prod_edge:10m rate=10r/s;
 server {
