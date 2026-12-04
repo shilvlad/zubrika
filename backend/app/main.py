@@ -15,6 +15,8 @@ from app.modules.identity.api import router as identity_router
 
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
+from app.modules.identity.vk import router as vk_router
+app.include_router(vk_router)
 from app import perf
 from time import perf_counter
 

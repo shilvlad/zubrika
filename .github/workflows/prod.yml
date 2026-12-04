@@ -111,6 +111,7 @@ jobs:
           fi
       - name: Promote release to PROD
         env:
+          VK_CLIENT_ID: "${{ vars.VK_CLIENT_ID }}"
           GHCR_USER: "${{ github.actor }}"
           GHCR_TOKEN: "${{ secrets.PROD_GHCR_READ_TOKEN || github.token }}"
         run: ansible-playbook -i "$SSH_WORKDIR/deploy.json" deploy/ansible/prod-deploy.yml

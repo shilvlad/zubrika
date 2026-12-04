@@ -34,6 +34,7 @@ services:
       SMTP_USER: "${SMTP_USER:-}"
       SMTP_PASSWORD: "${SMTP_PASSWORD:-}"
       SMTP_FROM: "${SMTP_FROM:-}"
+      VK_CLIENT_ID: "${VK_CLIENT_ID:-}"
       AUTH_DEV_TEST: "${AUTH_DEV_TEST:-false}"
       APP_VERSION: "${APP_VERSION:-local}"
       PERF_PROFILE: "${PERF_PROFILE:-false}"
