@@ -1,0 +1,44 @@
+name: PROD publish grades 5 6 8 9
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type PUBLISH-GRADES-5-9
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PUBLISH-GRADES-5-9'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+      DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify target and public access
+        run: |
+          set -euo pipefail
+          python3 -c 'import os,ipaddress; assert ipaddress.IPv4Address(os.environ["DEV_HOST"]) != ipaddress.IPv4Address(os.environ["ACTUAL_DEV_HOST"])'
+          for path in / /health /api/v1/auth/config; do
+            test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN$path")" = 200
+          done
+          test "$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "https://$PROD_DOMAIN/api/v1/profile")" = 401
+          python3 deploy/scripts/prepare_ssh.py
+      - name: Backup and publish starter content grades 5 6 8 9
+        run: python3 deploy/scripts/prod_grades5_9.py
+      - name: Cleanup SSH
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
