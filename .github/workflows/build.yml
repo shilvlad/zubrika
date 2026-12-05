@@ -151,6 +151,8 @@ jobs:
           retention-days: 7
       - name: Test automatic PROD promotion gate
         run: python3 deploy/scripts/test_auto_prod.py
+      - name: Test production administration inputs
+        run: python3 deploy/scripts/test_prod_admin.py
       - name: Validate deployment syntax
         run: |
           set -euo pipefail
