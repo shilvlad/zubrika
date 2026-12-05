@@ -1,0 +1,52 @@
+name: PROD administration
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Grant or revoke administrator role
+        type: choice
+        options: [grant, revoke]
+        required: true
+      email:
+        description: Existing account email (verified and active for grant)
+        required: true
+        type: string
+      confirmation:
+        description: Type UPDATE-PROD-ADMIN
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zubrika-prod-release
+  cancel-in-progress: false
+jobs:
+  role:
+    if: github.ref == 'refs/heads/main'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      ROLE_ACTION: "${{ inputs.action }}"
+      ROLE_EMAIL: "${{ inputs.email }}"
+      ROLE_CONFIRMATION: "${{ inputs.confirmation }}"
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate operation and PROD target
+        run: python3 deploy/scripts/prod_admin.py --validate
+      - name: Prepare verified SSH
+        env:
+          DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+        run: python3 deploy/scripts/prepare_ssh.py
+      - name: Update administrator role and verify result
+        run: python3 deploy/scripts/prod_admin.py
+      - name: Cleanup SSH material
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
