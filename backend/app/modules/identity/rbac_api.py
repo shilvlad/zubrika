@@ -3,11 +3,15 @@ from typing import Annotated
 from uuid import UUID
 from fastapi import APIRouter,Depends,HTTPException,Request,Response,Query
 from pydantic import BaseModel,Field
-from sqlalchemy import select,delete,text,update
+from sqlalchemy import select,delete,text,update,func,or_
 from sqlalchemy.dialects.postgresql import insert
 from app.modules.identity.api import local_enabled,require_account,database
 from app.modules.identity.models import Account,Session
-from datetime import datetime,UTC
+from datetime import datetime,UTC,timedelta
+from app.modules.users.models import Profile
+from app.modules.identity.models import ExternalIdentity, PasswordCredential
+from app.modules.learning.models import history as review_history
+from app.modules.assessment.models import attempts, sessions as assessment_sessions
 from typing import Literal
 from app.modules.identity.roles import definitions,roles,audit,PERMISSIONS,is_admin,account_roles,log_action,has_permission
 
@@ -102,6 +106,69 @@ def accounts(request:Request,response:Response,search:Annotated[str,Query(max_le
     if search.strip():q=q.where(Account.email.icontains(search.strip(),autoescape=True))
     response.headers["Cache-Control"]="no-store"
     return [{"id":str(x.id),"email":x.email,"status":x.status,"roles":account_roles(db,x.id)} for x in db.scalars(q.order_by(Account.email,Account.id).offset(offset).limit(50))]
+
+@router.get("/accounts/statistics")
+def account_statistics(request:Request,response:Response,db=Depends(database)):
+    root(request,db)
+    response.headers["Cache-Control"]="no-store"
+    now=datetime.now(UTC)
+    q=select(
+        func.count().label("total"),
+        func.count().filter(Account.status=="active").label("active"),
+        func.count().filter(Account.status=="pending").label("pending"),
+        func.count().filter(Account.status=="blocked").label("blocked"),
+        func.count().filter(Account.email_verified_at.is_not(None)).label("verified"),
+        func.count().filter(Account.created_at>=now-timedelta(days=1)).label("new_24h"),
+        func.count().filter(Account.created_at>=now-timedelta(days=7)).label("new_7d"),
+        func.count().filter(Account.created_at>=now-timedelta(days=30)).label("new_30d"),
+        func.count().filter(Account.last_login_at>=now-timedelta(days=7)).label("login_7d"),
+        func.count().filter(Account.last_login_at>=now-timedelta(days=30)).label("login_30d"),
+    ).where(Account.status!="deleted")
+    result=dict(db.execute(q).mappings().one())
+    result["vk_linked"]=db.scalar(select(func.count()).select_from(ExternalIdentity).join(Account,Account.id==ExternalIdentity.account_id).where(ExternalIdentity.provider=="vk",Account.status!="deleted"))
+    result["with_live_session"]=db.scalar(select(func.count(func.distinct(Session.account_id))).join(Account,Account.id==Session.account_id).where(Account.status=="active",Session.revoked_at.is_(None),Session.expires_at>now))
+    learners=select(review_history.c.user_id.label("uid")).where(review_history.c.reviewed_at>=now-timedelta(days=7)).union(select(attempts.c.user_id.label("uid")).where(attempts.c.answered_at>=now-timedelta(days=7))).subquery()
+    result["learning_7d"]=db.scalar(select(func.count()).select_from(learners).join(Account,Account.id==learners.c.uid).where(Account.status!="deleted"))
+    result["grades"]=[{"grade":grade,"count":count} for grade,count in db.execute(select(Profile.current_grade,func.count()).join(Account,Account.id==Profile.account_id).where(Account.status!="deleted").group_by(Profile.current_grade).order_by(Profile.current_grade))]
+    result["sampled_at"]=now
+    return result
+
+
+@router.get("/accounts/directory")
+def account_directory(request:Request,response:Response,search:Annotated[str,Query(max_length=120)]="",status:Literal["all","active","pending","blocked"]="all",grade:Annotated[int|None,Query(ge=5,le=11)]=None,offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
+    root(request,db)
+    response.headers["Cache-Control"]="no-store"
+    filters=[Account.status!="deleted"]
+    if search.strip():
+        filters.append(or_(Account.email.icontains(search.strip(),autoescape=True),Profile.display_name.icontains(search.strip(),autoescape=True)))
+    if status!="all":
+        filters.append(Account.status==status)
+    if grade is not None:
+        filters.append(Profile.current_grade==grade)
+    base=select(Account,Profile).outerjoin(Profile,Profile.account_id==Account.id).where(*filters)
+    total=db.scalar(select(func.count()).select_from(base.subquery()))
+    records=list(db.execute(base.order_by(Account.created_at.desc(),Account.id).offset(offset).limit(50)))
+    ids=[a.id for a,_ in records]
+    assigned={uid:[] for uid in ids}
+    for uid,role in db.execute(select(roles.c.account_id,roles.c.role).where(roles.c.account_id.in_(ids))):
+        assigned[uid].append(role)
+    providers={uid:[] for uid in ids}
+    for uid,provider in db.execute(select(ExternalIdentity.account_id,ExternalIdentity.provider).where(ExternalIdentity.account_id.in_(ids))):
+        providers[uid].append(provider)
+    passwords=set(db.scalars(select(PasswordCredential.account_id).where(PasswordCredential.account_id.in_(ids))))
+    reviewed=dict(db.execute(select(review_history.c.user_id,func.count()).where(review_history.c.user_id.in_(ids)).group_by(review_history.c.user_id)).all())
+    answered=dict(db.execute(select(attempts.c.user_id,func.count()).where(attempts.c.user_id.in_(ids)).group_by(attempts.c.user_id)).all())
+    exams=dict(db.execute(select(assessment_sessions.c.user_id,func.count()).where(assessment_sessions.c.user_id.in_(ids),assessment_sessions.c.mode=="exam",assessment_sessions.c.status=="completed").group_by(assessment_sessions.c.user_id)).all())
+    now=datetime.now(UTC)
+    live=dict(db.execute(select(Session.account_id,func.count()).where(Session.account_id.in_(ids),Session.revoked_at.is_(None),Session.expires_at>now).group_by(Session.account_id)).all())
+    return {"total":total,"offset":offset,"limit":50,"rows":[
+        {"id":str(a.id),"email":a.email,"status":a.status,"roles":sorted(assigned[a.id]),
+         "display_name":profile.display_name if profile else None,"grade":profile.current_grade if profile else None,
+         "created_at":a.created_at,"last_login_at":a.last_login_at,"verified":a.email_verified_at is not None,
+         "providers":sorted(providers[a.id]+(["password"] if a.id in passwords else [])),
+         "reviews":reviewed.get(a.id,0),"answers":answered.get(a.id,0),"completed_exams":exams.get(a.id,0),
+         "live_sessions":live.get(a.id,0)} for a,profile in records]}
+
 
 @router.put("/accounts/{uid}")
 def manage_account(uid:UUID,data:AccountAction,request:Request,response:Response,db=Depends(database)):
