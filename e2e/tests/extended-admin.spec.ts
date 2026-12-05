@@ -20,6 +20,17 @@ test('RBAC: администратор назначает роль, ученик
  const context=await browser.newContext({baseURL:process.env.E2E_BASE_URL||'http://127.0.0.1:18080'});try{
  const other=await context.newPage();const email=await createUser(other);
  await request(other,'/admin/rbac','GET',undefined,403);
+ await request(other,'/admin/accounts/statistics','GET',undefined,403);
+ await request(other,'/admin/accounts/directory','GET',undefined,403);
+ const statistics=await request(page,'/admin/accounts/statistics');expect(statistics.total).toBeGreaterThanOrEqual(2);
+ expect(statistics.total).toBe(statistics.active+statistics.pending+statistics.blocked);
+ const directory=await request(page,'/admin/accounts/directory?search='+encodeURIComponent(email)+'&status=active');
+ expect(directory.total).toBe(1);expect(directory.rows[0].email).toBe(email);expect(directory.rows[0].verified).toBe(true);
+ await expect(page).toHaveTitle('Zubrika');
+ await expect(page.locator('.sidebar-foot')).not.toContainText('DEV');
+ await page.getByLabel('Email или псевдоним').fill(email);
+ await button(page,'Найти пользователей').click();
+ await expect(page.locator('.account-row').filter({hasText:email})).toBeVisible();
  await button(page,'Роли и права доступа (RBAC)').click();
  await expect(page.locator('#page-title')).toHaveText('Роли и права доступа');
  const role='e2e_'+randomUUID().replace(/-/g,'').slice(0,16);
