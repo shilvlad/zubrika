@@ -70,8 +70,9 @@ def erase(db, account, *, record=True):
     db.flush()
 
 def replay_erasures(db):
-    ids = erasure_ledger.read_ids()
     db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
+    erasure_ledger.reconcile()
+    ids = erasure_ledger.read_ids()
     count = 0
     for uid in sorted(ids):
         account = db.get(Account, uid, with_for_update=True)

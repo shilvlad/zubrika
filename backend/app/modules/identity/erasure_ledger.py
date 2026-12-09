@@ -10,6 +10,7 @@ import os
 from datetime import UTC, datetime
 from pathlib import Path
 from uuid import UUID
+from app.modules.identity import erasure_remote
 
 class LedgerUnavailable(RuntimeError):
     pass
@@ -20,6 +21,13 @@ def path():
         raise LedgerUnavailable("Erasure ledger is not configured")
     return Path(value) if value else None
 
+def read_rows(stream):
+    rows = {}
+    for line in stream:
+        uid, row = erasure_remote.decode(line)
+        rows[uid] = row
+    return rows
+
 def read_ids():
     ledger = path()
     if ledger is None:
@@ -27,16 +35,7 @@ def read_ids():
     try:
         with ledger.open("r", encoding="utf-8") as stream:
             fcntl.flock(stream, fcntl.LOCK_SH)
-            ids = set()
-            for line in stream:
-                row = json.loads(line)
-                if set(row) != {"account_id","recorded_at"}:
-                    raise ValueError("Invalid record")
-                timestamp = datetime.fromisoformat(row["recorded_at"])
-                if timestamp.utcoffset() is None:
-                    raise ValueError("Invalid timestamp")
-                ids.add(UUID(row["account_id"]))
-            return ids
+            return set(read_rows(stream))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         raise LedgerUnavailable("Erasure ledger unavailable or invalid") from None
 
@@ -44,18 +43,42 @@ def record(uid):
     ledger = path()
     if ledger is None:
         return
-    # Validate existing ledger before accepting another deletion intent.
-    read_ids()
     try:
         # r+ deliberately refuses to create a missing ledger.
         with ledger.open("r+", encoding="utf-8") as stream:
             fcntl.flock(stream, fcntl.LOCK_EX)
-            stream.seek(0, os.SEEK_END)
-            stream.write(json.dumps({"account_id":str(UUID(str(uid))),"recorded_at":datetime.now(UTC).isoformat()}, separators=(",",":"))+"\n")
+            rows = read_rows(stream)
+            uid = UUID(str(uid))
+            row = rows.get(uid) or {"account_id":str(uid),"recorded_at":datetime.now(UTC).isoformat()}
+            erasure_remote.record(row)
+            if uid not in rows:
+                stream.seek(0, os.SEEK_END)
+                stream.write(json.dumps(row, separators=(",",":"))+"\n")
             stream.flush()
             os.fsync(stream.fileno())
-    except (OSError, ValueError):
+    except (OSError, ValueError, TypeError, KeyError, erasure_remote.RemoteUnavailable):
         raise LedgerUnavailable("Erasure ledger write failed") from None
 
 def denied(uid):
     return uid in read_ids()
+
+
+def reconcile():
+    if not erasure_remote.enabled():
+        return
+    ledger = path()
+    if ledger is None:
+        raise LedgerUnavailable("Local erasure ledger is not configured")
+    try:
+        with ledger.open("r+", encoding="utf-8") as stream:
+            fcntl.flock(stream, fcntl.LOCK_EX)
+            local = read_rows(stream)
+            merged = erasure_remote.reconcile(local)
+            stream.seek(0, os.SEEK_END)
+            for uid, row in merged.items():
+                if uid not in local:
+                    stream.write(json.dumps(row, separators=(",", ":"))+"\n")
+            stream.flush()
+            os.fsync(stream.fileno())
+    except (OSError, ValueError, TypeError, KeyError, erasure_remote.RemoteUnavailable):
+        raise LedgerUnavailable("Independent erasure ledger reconciliation failed") from None

@@ -3,5 +3,13 @@ services:
   backend:
     environment:
       ERASURE_LEDGER: /run/zubrika-privacy/erased.jsonl
+      ERASURE_REMOTE_REQUIRED: 'true'
+      ERASURE_REMOTE_HOST: '${ERASURE_REMOTE_HOST:-100.92.157.61}'
+      ERASURE_REMOTE_USER: '${ERASURE_REMOTE_USER:-zubrika_backup}'
+      ERASURE_REMOTE_DIR: '${ERASURE_REMOTE_DIR:-/Zubrika/erasure-ledger}'
+      ERASURE_REMOTE_PASSWORD_FILE: /run/zubrika-privacy-credentials/password
+      ERASURE_REMOTE_KNOWN_HOSTS: /run/zubrika-privacy-credentials/known_hosts
     volumes:
       - /opt/zubrika/privacy:/run/zubrika-privacy:rw
+
+      - /opt/zubrika/config/privacy-remote:/run/zubrika-privacy-credentials:ro
