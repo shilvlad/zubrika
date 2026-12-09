@@ -1,0 +1,7 @@
+# PROD only: independent deletion ledger survives database-volume recovery.
+services:
+  backend:
+    environment:
+      ERASURE_LEDGER: /run/zubrika-privacy/erased.jsonl
+    volumes:
+      - /opt/zubrika/privacy:/run/zubrika-privacy:rw
