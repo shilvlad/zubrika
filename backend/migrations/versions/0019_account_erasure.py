@@ -1,7 +1,7 @@
 """Add erasure tokens and enforce ownership of legacy learning/profile rows."""
 from alembic import op
 revision = "0019_account_erasure"
-down_revision = "0018_oauth_enrollment"
+down_revision = "0019_login_budget"
 branch_labels = None
 depends_on = None
 
