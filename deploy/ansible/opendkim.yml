@@ -39,6 +39,7 @@
       KeyFile /etc/opendkim/zubrika/zubrika2026.private
       Socket inet:8891@127.0.0.1
       UserID opendkim
+      PidFile /run/opendkim/opendkim.pid
       UMask 007
       InternalHosts /etc/opendkim/zubrika-internal
       OversignHeaders From
@@ -57,11 +58,29 @@
 - name: Validate OpenDKIM configuration
   ansible.builtin.command: opendkim -n -x /etc/opendkim.conf
   changed_when: false
+- name: Ensure systemd drop-in directory exists
+  ansible.builtin.file:
+    path: /etc/systemd/system/opendkim.service.d
+    state: directory
+    owner: root
+    group: root
+    mode: '0755'
+- name: Prepare writable PID directory on every service start
+  ansible.builtin.copy:
+    dest: /etc/systemd/system/opendkim.service.d/zubrika-runtime.conf
+    owner: root
+    group: root
+    mode: '0644'
+    content: |
+      [Service]
+      ExecStartPre=/usr/bin/install -d -o opendkim -g opendkim -m 0755 /run/opendkim
+  register: dkim_unit
 - name: Enable signing daemon
   ansible.builtin.systemd_service:
     name: opendkim
     enabled: true
-    state: "{{ 'restarted' if dkim_config.changed or dkim_hosts.changed else 'started' }}"
+    daemon_reload: true
+    state: "{{ 'restarted' if dkim_config.changed or dkim_hosts.changed or dkim_unit.changed else 'started' }}"
 - name: Require signer loopback listener
   ansible.builtin.wait_for:
     host: 127.0.0.1
