@@ -49,5 +49,23 @@ with Session(engine) as db, patch.object(api,"send_token") as mail:
     assert service.login(db,email,"second-password-123")
     assert not service.reset_password(db,reset,"third-password-123")
     db.rollback()
+    # Persist each failed attempt, as the HTTP login handler does.
+    for _ in range(service.LOGIN_FAILURE_LIMIT):
+        try:
+            api.login(api.Login(email=email,password="incorrect-password"),Response(),db)
+        except HTTPException as exc:
+            assert exc.status_code == 401
+        else:
+            raise AssertionError("Invalid credentials accepted")
+    account=db.scalar(select(Account).where(Account.email==email))
+    assert account.failed_logins == service.LOGIN_FAILURE_LIMIT
+    start=account.login_window_at
+    assert service.login(db,email,"second-password-123") is None
+    assert account.login_window_at == start
+    account.login_window_at=datetime.now(UTC)-service.LOGIN_WINDOW-timedelta(seconds=1)
+    db.commit()
+    assert service.login(db,email,"second-password-123")
+    assert account.failed_logins == 0 and account.login_window_at is None
+    db.commit()
 print("Production identity: no exposed token, verify, TLS cookie, reset, cooldown, revoked session")
 engine.dispose()

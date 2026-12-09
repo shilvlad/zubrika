@@ -41,16 +41,30 @@ def verify_email(db: DbSession, token: str) -> bool:
     return True
 
 
+LOGIN_FAILURE_LIMIT = 10
+LOGIN_WINDOW = timedelta(minutes=10)
+
+
 def login(db: DbSession, email: str, password: str) -> str | None:
     account = db.scalar(select(Account).where(Account.email == email).with_for_update())
-    credential = db.get(PasswordCredential, account.id) if account else None
-    valid = verify_password(credential.password_hash if credential else dummy_hash(), password)
-    if not credential or not valid:
-        return None
-    if account.status != "active" or not account.email_verified_at:
-        return None
-    token = new_token()
     now = datetime.now(UTC)
+    credential = db.get(PasswordCredential, account.id) if account else None
+    eligible = bool(account and credential and account.status == "active" and account.email_verified_at)
+    if eligible:
+        if account.login_window_at is None or now - account.login_window_at >= LOGIN_WINDOW:
+            account.login_window_at = now
+            account.failed_logins = 0
+        if account.failed_logins >= LOGIN_FAILURE_LIMIT:
+            # Fixed window: repeated attempts cannot prolong the lockout.
+            return None
+    valid = verify_password(credential.password_hash if credential else dummy_hash(), password)
+    if not eligible or not valid:
+        if eligible:
+            account.failed_logins += 1
+        return None
+    account.failed_logins = 0
+    account.login_window_at = None
+    token = new_token()
     db.add(Session(token_hash=token_hash(token), account_id=account.id, expires_at=now + timedelta(days=7)))
     account.last_login_at = now
     return token
@@ -113,6 +127,8 @@ def reset_password(db: DbSession, token: str, password: str) -> bool:
         return False
     credential.password_hash = hash_password(password)
     credential.password_changed_at = now
+    account.failed_logins = 0
+    account.login_window_at = None
     db.execute(update(OneTimeToken).where(OneTimeToken.account_id == account.id,
         OneTimeToken.purpose == "reset_password", OneTimeToken.used_at.is_(None)).values(used_at=now))
     db.execute(update(Session).where(Session.account_id == account.id, Session.revoked_at.is_(None)).values(revoked_at=now))

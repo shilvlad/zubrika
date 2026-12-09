@@ -46,7 +46,17 @@ from fastapi.exception_handlers import request_validation_exception_handler
 async def redact_auth_validation(request, exc):
     if request.url.path.startswith("/api/v1/auth/"):
         return JSONResponse(status_code=422, content={"detail":"Invalid authentication input"}, headers={"Cache-Control":"no-store"})
+    if request.url.path.startswith("/api/"):
+        # Pydantic error input and context can contain private text or credentials.
+        return JSONResponse(status_code=422, content={"detail":"Invalid request input"}, headers={"Cache-Control":"no-store"})
     return await request_validation_exception_handler(request, exc)
+
+@app.middleware("http")
+async def private_api_cache(request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith("/api/"):
+        response.headers["Cache-Control"] = "no-store"
+    return response
 
 from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)

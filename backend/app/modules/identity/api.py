@@ -132,9 +132,10 @@ def verify(data: Verification, db=Depends(database)):
 @router.post("/auth/login", dependencies=[Depends(local_enabled)])
 def login(data: Login, response: Response, db=Depends(database)):
     token = service.login(db, str(data.email).lower(), data.password)
-    if not token:
-        raise HTTPException(401, "Invalid credentials or unverified email")
+    # Persist failed-attempt accounting before returning a generic denial.
     db.commit()
+    if not token:
+        raise HTTPException(401, "Invalid credentials or unverified email", headers={"Cache-Control": "no-store"})
     response.set_cookie(COOKIE, token, httponly=True, secure=os.getenv("APP_ENV") in {"dev", "prod"}, samesite="strict", max_age=7 * 86400, path="/")
     response.headers["Cache-Control"] = "no-store"
     return {"authenticated": True}

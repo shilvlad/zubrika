@@ -89,4 +89,15 @@ call("/learning/cards?subject=history&grade=7",status=401)
 call("/technical/database",status=401)
 call("/catalog/subjects", status=401)
 call("/profile", status=401)
+# Private validation response must not echo caller input.
+secret_marker="ci-private-validation-marker"
+req=urllib.request.Request(base+"/api/v1/profile",data=json.dumps({"theme":secret_marker}).encode(),method="PUT",headers={"Origin":base,"Content-Type":"application/json"})
+try:
+    client.open(req,timeout=15)
+except urllib.error.HTTPError as exc:
+    assert exc.code==422
+    assert secret_marker.encode() not in exc.read()
+    assert exc.headers.get("Cache-Control")=="no-store"
+else:
+    raise AssertionError("Expected validation rejection")
 print("Identity flow verified: register, verify once, login, update profile, logout, origin rejection")
