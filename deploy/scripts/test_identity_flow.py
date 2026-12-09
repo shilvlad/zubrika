@@ -25,8 +25,7 @@ def call(path, method="GET", data=None, status=200, origin=base):
 assert call("/auth/config")["enabled"]
 assert call("/auth/register", "POST", {"email": "student@example.com", "password": "test-password-123",
     "display_name": "Ученик", "current_grade": 7}, 403, "http://wrong.example")
-registration = {"email": "student@example.com", "password": "test-password-123",
-                "display_name": "Ученик", "current_grade": 7}
+registration = {"email": "student@example.com", "password": "test-password-123"}
 token = call("/auth/register", "POST", registration, 201)["test_verification_token"]
 call("/auth/register", "POST", registration, 409)
 credentials = {"email": registration["email"], "password": registration["password"]}
@@ -35,6 +34,8 @@ call("/auth/verify", "POST", {"token": token})
 call("/auth/verify", "POST", {"token": token}, 400)
 call("/auth/login", "POST", credentials)
 assert call("/profile")["current_grade"] == 7
+assert call("/profile")["display_name"] == "Ученик"
+assert call("/profile","PUT",{"display_name":"","current_grade":7,"theme":"system"})["display_name"] == "Ученик"
 assert call("/profile", "PUT", {"display_name": "Новый псевдоним", "current_grade": 8, "theme": "dark"})["current_grade"] == 8
 assert call("/profile")["theme"] == "dark"
 assert call("/profile")["require_card_rating"] is True
