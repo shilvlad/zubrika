@@ -1,4 +1,5 @@
 server {
+    access_log off;
     listen 80 default_server;
     server_name {{ prod_domain }};
     if ($host != "{{ prod_domain }}") { return 421; }
@@ -15,6 +16,7 @@ server {
     }
 }
 server {
+    access_log off;
     listen 80;
     server_name www.{{ prod_domain }};
     location ^~ /.well-known/acme-challenge/ {
@@ -30,6 +32,7 @@ server {
 server {
     listen 443 ssl;
     server_name www.{{ prod_domain }};
+    access_log off;
     ssl_certificate /etc/letsencrypt/live/{{ prod_domain }}/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/{{ prod_domain }}/privkey.pem;
     ssl_protocols TLSv1.2 TLSv1.3;
@@ -49,7 +52,8 @@ server {
     ssl_protocols TLSv1.2 TLSv1.3;
     # Public edge; application sessions and RBAC protect private endpoints.
     auth_basic off;
-    access_log /var/log/nginx/access.log zubrika_private;
+    access_log /var/log/nginx/zubrika-access.log zubrika_private;
+    error_log /var/log/nginx/zubrika-error.log crit;
     server_tokens off;
     proxy_hide_header X-Content-Type-Options;
     proxy_hide_header Referrer-Policy;
@@ -80,7 +84,7 @@ server {
         proxy_set_header X-Zubrika-Dev-Gate "";
         proxy_set_header X-Zubrika-Prod-Gate verified;
     }
-    location ~ ^/api/v1/auth/(register|login|verify|resend|forgot|reset|oauth/vk/start|oauth/vk/enrollment)$ {
+    location ~ ^/api/v1/(auth/(register|login|verify|resend|forgot|reset|oauth/vk/start|oauth/vk/enrollment)|profile/delete/(request|confirm))$ {
         limit_req zone=zubrika_prod_auth burst=5 nodelay;
         limit_req zone=zubrika_prod_edge burst=30 nodelay;
         limit_req_status 429;
