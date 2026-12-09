@@ -1,4 +1,4 @@
-import {test,expect,button,visit,fit} from './fixtures';
+import {test,expect,button,visit,fit,adminPage,request,remote} from './fixtures';
 test('@smoke Навигация и доступность основных разделов',async({student:page})=>{
  const mobile=page.getByRole('navigation',{name:'Мобильная навигация'});
  if(await mobile.isVisible()){
@@ -25,4 +25,28 @@ test('@smoke Навигация и доступность основных ра�
 test('@smoke Ученик не видит админку',async({student:page})=>{
  await page.goto('/#admin');
  await expect(page.locator('#page-title')).toHaveText('Главная');
+});
+
+test('Мобильная админка: доступ к управлению и RBAC через интерфейс',async({page})=>{
+ test.skip(remote,'Only isolated local or CI database');
+ await page.setViewportSize({width:390,height:844});
+ await adminPage(page);
+ const access=page.getByRole('button',{name:'Открыть управление',exact:true});
+ await expect(access).toBeVisible();
+ await access.click();
+ await expect(page.locator('#page-title')).toHaveText('Управление');
+ await expect(page.getByRole('heading',{name:'Пользователи',exact:true})).toBeVisible();
+ await fit(page);
+ await page.locator('.mobile-admin-switch').getByRole('button',{name:'Роли и права',exact:true}).click();
+ await expect(page.locator('#page-title')).toHaveText('Роли и права доступа');
+ await fit(page);
+ await access.click();
+ await expect(page.locator('#page-title')).toHaveText('Управление');
+});
+test('Мобильная админка: ученик не видит кнопку управления и не получает доступ к API',async({student:page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await expect(page.getByRole('button',{name:'Открыть управление',exact:true})).toHaveCount(0);
+ await page.goto('/#rbac');
+ await expect(page.locator('#page-title')).toHaveText('Главная');
+ await request(page,'/admin/accounts/statistics','GET',undefined,403);
 });
