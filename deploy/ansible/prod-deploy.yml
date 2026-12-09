@@ -28,6 +28,11 @@
         src: ../compose.mail.yaml
         dest: "{{ app_dir }}/compose.mail.yaml"
         mode: "0600"
+    - name: Install PROD-only runtime policy
+      ansible.builtin.copy:
+        src: ../compose.prod.yaml
+        dest: "{{ app_dir }}/compose.prod.yaml"
+        mode: "0600"
     - name: Configure host Postfix
       ansible.builtin.import_tasks: postfix.yml
       vars:
@@ -56,7 +61,7 @@
           APP_ENV=prod
           HTTP_BIND=127.0.0.1
           HTTP_PORT=18081
-          COMPOSE_FILE=compose.yaml:compose.mail.yaml
+          COMPOSE_FILE=compose.yaml:compose.mail.yaml:compose.prod.yaml
           SMTP_MODE=local
           SMTP_HOST=172.30.251.1
           SMTP_PORT=2525
@@ -99,11 +104,5 @@
       args:
         chdir: "{{ app_dir }}"
       changed_when: false
-    - name: Install daily local backup
-      become: true
-      ansible.builtin.copy:
-        dest: /etc/cron.d/zubrika-backup
-        owner: root
-        group: root
-        mode: "0644"
-        content: "17 3 * * * zubrika-deploy /opt/zubrika/scripts/backup.sh\n"
+    - name: Persist PROD host protection and alerts
+      ansible.builtin.import_tasks: prod-hardening.yml
