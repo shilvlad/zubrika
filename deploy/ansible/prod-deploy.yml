@@ -18,6 +18,11 @@
       ansible.builtin.command:
         argv: [python3, -c, "import shutil; paths=['/','/opt/zubrika','/var/lib/docker']; result={p:shutil.disk_usage(p).free for p in paths}; print(result); assert min(result.values())>=10*1024**3, 'Require at least 10 GiB free before PROD deployment'"]
       changed_when: false
+    - name: Require independent ledger credentials before deployment
+      become: true
+      ansible.builtin.command:
+        argv: [python3, -c, "import os,stat; from pathlib import Path; p=Path('/opt/zubrika/config/privacy-remote'); assert p.is_dir(); assert all((p/n).is_file() and (p/n).stat().st_uid==10001 and stat.S_IMODE((p/n).stat().st_mode)==0o600 and (p/n).stat().st_size>0 for n in ('password','known_hosts'))"]
+      changed_when: false
     - name: Install Compose definition
       ansible.builtin.copy:
         src: ../../compose.yaml
