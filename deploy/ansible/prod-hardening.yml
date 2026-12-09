@@ -1,0 +1,150 @@
+---
+- name: Persist production host protection
+  become: true
+  block:
+    - name: Require established deploy account
+      ansible.builtin.assert:
+        that: ansible_user == 'zubrika-deploy'
+    - name: Install SSH policy
+      ansible.builtin.copy:
+        dest: /etc/ssh/sshd_config.d/00-zubrika-hardening.conf
+        owner: root
+        group: root
+        mode: "0600"
+        backup: true
+        content: |
+          PermitRootLogin prohibit-password
+          PasswordAuthentication no
+          PubkeyAuthentication yes
+          KbdInteractiveAuthentication no
+          PermitEmptyPasswords no
+          MaxAuthTries 3
+          X11Forwarding no
+          AllowTcpForwarding no
+      register: ssh_policy
+    - name: Validate full SSH configuration
+      ansible.builtin.command: /usr/sbin/sshd -t
+      changed_when: false
+    - name: Reload SSH if changed
+      ansible.builtin.systemd_service:
+        name: ssh
+        state: reloaded
+      when: ssh_policy.changed
+    - name: Ensure Fail2ban is present
+      ansible.builtin.apt:
+        name: fail2ban
+        state: present
+        cache_valid_time: 3600
+        update_cache: true
+    - name: Enable SSH jail
+      ansible.builtin.copy:
+        dest: /etc/fail2ban/jail.d/99-zubrika-sshd.local
+        mode: "0644"
+        content: |
+          [sshd]
+          enabled = true
+          backend = systemd
+      register: jail_policy
+    - name: Enable Fail2ban
+      ansible.builtin.systemd_service:
+        name: fail2ban
+        enabled: true
+        state: "{{ 'restarted' if jail_policy.changed else 'started' }}"
+    - name: Create private alert configuration and state directories
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0700"
+      loop: [/etc/zubrika, /var/lib/zubrika-alerts]
+    - name: Check existing manually verified alert configuration
+      ansible.builtin.stat:
+        path: /etc/zubrika/alerts.env
+      register: alert_config
+    - name: Validate optional recipient and require it on new hosts
+      ansible.builtin.assert:
+        that:
+          - alert_config.stat.exists or (lookup('ansible.builtin.env', 'ZUBRIKA_ALERT_EMAIL') | length > 0)
+          - (lookup('ansible.builtin.env', 'ZUBRIKA_ALERT_EMAIL') | length == 0) or (lookup('ansible.builtin.env', 'ZUBRIKA_ALERT_EMAIL') is match('^[A-Za-z0-9._+%-]+@[A-Za-z0-9.-]+$'))
+    - name: Configure explicit recipient
+      ansible.builtin.copy:
+        dest: /etc/zubrika/alerts.env
+        owner: root
+        group: root
+        mode: "0600"
+        content: |
+          ALERT_EMAIL={{ lookup('ansible.builtin.env', 'ZUBRIKA_ALERT_EMAIL') }}
+          ALERT_FROM=noreply@{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
+          HEALTH_URL=https://{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}/health
+      when: lookup('ansible.builtin.env', 'ZUBRIKA_ALERT_EMAIL') | length > 0
+      no_log: true
+    - name: Read configured recipient for cron
+      ansible.builtin.shell: |
+        set -eu
+        sed -n 's/^ALERT_EMAIL=//p' /etc/zubrika/alerts.env
+      register: alert_recipient
+      changed_when: false
+      no_log: true
+    - name: Validate cron recipient
+      ansible.builtin.assert:
+        that: alert_recipient.stdout is match('^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+$')
+      no_log: true
+    - name: Install quiet backup schedule (mail only on failure)
+      ansible.builtin.copy:
+        dest: /etc/cron.d/zubrika-backup
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          MAILTO={{ alert_recipient.stdout }}
+          MAILFROM=noreply@{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
+          17 3 * * * zubrika-deploy output=$(/opt/zubrika/scripts/backup.sh 2>&1); rc=$?; if [ "$rc" -eq 0 ]; then logger -t zubrika-backup -- "$output"; else logger -p user.err -t zubrika-backup -- "$output"; echo "Zubrika PROD backup failed (exit $rc)"; echo "$output"; exit "$rc"; fi
+      no_log: true
+    - name: Install alert checker
+      ansible.builtin.copy:
+        src: ../scripts/zubrika_alerts.py
+        dest: /usr/local/bin/zubrika-alerts
+        owner: root
+        group: root
+        mode: "0755"
+        backup: true
+    - name: Install alert service
+      ansible.builtin.copy:
+        dest: /etc/systemd/system/zubrika-alerts.service
+        mode: "0644"
+        content: |
+          [Unit]
+          Description=Zubrika PROD alert checker
+          After=network-online.target postfix.service
+          [Service]
+          Type=oneshot
+          EnvironmentFile=/etc/zubrika/alerts.env
+          ExecStart=/usr/bin/python3 /usr/local/bin/zubrika-alerts
+          TimeoutStartSec=240
+          UMask=0077
+          ProtectHome=true
+          PrivateTmp=true
+    - name: Install alert timer
+      ansible.builtin.copy:
+        dest: /etc/systemd/system/zubrika-alerts.timer
+        mode: "0644"
+        content: |
+          [Unit]
+          Description=Check Zubrika PROD alerts
+          [Timer]
+          OnBootSec=60s
+          OnUnitInactiveSec=60s
+          AccuracySec=1s
+          [Install]
+          WantedBy=timers.target
+    - name: Enable alert timer
+      ansible.builtin.systemd_service:
+        name: zubrika-alerts.timer
+        daemon_reload: true
+        enabled: true
+        state: started
+    - name: Run first alert check
+      ansible.builtin.systemd_service:
+        name: zubrika-alerts.service
+        state: started
