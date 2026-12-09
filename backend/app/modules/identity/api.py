@@ -24,8 +24,8 @@ Token = Annotated[str, StringConstraints(min_length=43, max_length=43)]
 class Registration(BaseModel):
     email: EmailStr
     password: Password
-    display_name: Name
-    current_grade: Grade
+    display_name: Name = 'Ученик'
+    current_grade: Grade = 7
 
 
 class Login(BaseModel):
@@ -38,7 +38,7 @@ class Verification(BaseModel):
 
 
 class ProfileUpdate(BaseModel):
-    display_name: Name
+    display_name: Annotated[str, StringConstraints(strip_whitespace=True, max_length=60)]
     current_grade: Grade
     theme: Literal["light", "dark", "system"]
     timezone: Annotated[str, Field(min_length=1,max_length=64)] | None = None
@@ -104,7 +104,7 @@ def register(data: Registration, response: Response, db=Depends(database)):
         raise HTTPException(422, "DEV accepts only synthetic example.com addresses")
     response.headers["Cache-Control"] = "no-store"
     try:
-        token = service.register(db, str(data.email).lower(), data.password, data.display_name, data.current_grade)
+        token = service.register(db, str(data.email).lower(), data.password, 'Ученик', 7)
         if os.getenv("APP_ENV") == "prod":
             send_token(str(data.email).lower(), token, "verify_email")
         db.commit()
@@ -159,7 +159,7 @@ def profile(request: Request, response: Response, db=Depends(database)):
 def update_profile(data: ProfileUpdate, request: Request, response: Response, db=Depends(database)):
     account = require_account(request, db)
     profile, settings = get_profile(db, account.id)
-    profile.display_name = data.display_name
+    profile.display_name = data.display_name or 'Ученик'
     profile.current_grade = data.current_grade
     settings.theme = data.theme
     if data.timezone is not None:

@@ -137,10 +137,11 @@
         content: |
           /var/log/zubrika-postfix.log {
               daily
-              rotate 7
+              rotate 6
+              maxage 7
               maxsize 10M
               missingok
-              notifempty
+              ifempty
               compress
               postrotate
                   /usr/sbin/postfix reload >/dev/null 2>&1 || true

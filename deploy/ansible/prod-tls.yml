@@ -41,6 +41,13 @@
       changed_when: false
       failed_when: false
       when: certificate.stat.exists
+    - name: Create dedicated edge log directory
+      ansible.builtin.file:
+        path: /var/log/zubrika-nginx
+        state: directory
+        owner: root
+        group: adm
+        mode: '0750'
     - name: Install edge configuration
       ansible.builtin.template:
         src: templates/prod-edge.conf.j2
@@ -73,6 +80,26 @@
       vars:
         tls_ready: true
         www_tls_ready: true
+    - name: Restrict dedicated edge log retention
+      ansible.builtin.copy:
+        dest: /etc/logrotate.d/zubrika-edge
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          /var/log/zubrika-nginx/access.log /var/log/zubrika-nginx/error.log {
+              daily
+              rotate 6
+              maxage 7
+              missingok
+              ifempty
+              compress
+              create 0640 www-data adm
+              sharedscripts
+              postrotate
+                  /usr/sbin/nginx -s reopen >/dev/null 2>&1
+              endscript
+          }
     - name: Validate final configuration
       ansible.builtin.command: nginx -t
       changed_when: false

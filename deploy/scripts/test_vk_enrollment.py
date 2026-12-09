@@ -12,6 +12,12 @@ from app.modules.identity.models import Account, OAuthAttempt, ExternalIdentity,
 from app.modules.identity.security import new_token, token_hash
 
 os.environ.update(APP_ENV="prod", VK_CLIENT_ID="12345", AUTH_PROD_ORIGIN="https://prod.example.com")
+import tempfile
+from pathlib import Path
+ledger_dir=tempfile.TemporaryDirectory()
+ledger=Path(ledger_dir.name)/'erased.jsonl'
+ledger.touch()
+os.environ['ERASURE_LEDGER']=str(ledger)
 engine = make_engine()
 
 def req(cookie="", query=""):
@@ -30,7 +36,7 @@ with Session(engine) as db, patch.object(vk,"exchange",return_value=("987654321"
     enrollment = cookie(result,vk.ENROLL)
     assert vk.callback(callback,db).headers["location"] == "/#vk=invalid"
     request = req(f"{vk.ENROLL}={enrollment}")
-    data = vk.Enrollment(email="vk-enrollment@example.com",display_name="Tester",current_grade=8)
+    data = vk.Enrollment(email="vk-enrollment@example.com")
     assert vk.enrollment_status(request,Response(),db)=={"pending":True}
     try:
         vk.enroll(data,req(),Response(),db)

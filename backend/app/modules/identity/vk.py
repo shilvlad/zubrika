@@ -17,6 +17,7 @@ from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, EmailStr, Field, StringConstraints
 from typing import Annotated
 from app.modules.identity.service import current_account
+from app.modules.identity import erasure_ledger
 from sqlalchemy import delete, select
 from sqlalchemy.exc import IntegrityError
 from app.modules.identity.api import COOKIE, database, local_enabled, require_account
@@ -147,7 +148,7 @@ def callback(request: Request, db=Depends(database)):
             if not session or session.revoked_at or session.expires_at <= now:
                 return finish("invalid")
             account = db.get(Account, session.account_id, with_for_update=True)
-            if not account or account.status != "active" or not account.email_verified_at:
+            if not account or account.status != "active" or not account.email_verified_at or erasure_ledger.denied(account.id):
                 return finish("invalid")
             if binding and binding.account_id != account.id:
                 return finish("conflict")
@@ -160,7 +161,7 @@ def callback(request: Request, db=Depends(database)):
             return finish("linked")
         if binding:
             account = db.get(Account, binding.account_id, with_for_update=True)
-            if not account or account.status not in {"active","pending"}:
+            if not account or account.status not in {"active","pending"} or erasure_ledger.denied(account.id):
                 return finish("invalid")
             if account.status != "active" or not account.email_verified_at:
                 return finish("verify")
@@ -208,8 +209,8 @@ def create_pending_account(db, provider, subject, email, name, grade, now):
 
 class Enrollment(BaseModel):
     email: EmailStr
-    display_name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
-    current_grade: Annotated[int, Field(ge=5, le=11, strict=True)]
+    display_name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)] = 'Ученик'
+    current_grade: Annotated[int, Field(ge=5, le=11, strict=True)] = 7
 
 
 def pending_enrollment(request, db, lock=False):
@@ -244,7 +245,7 @@ def enroll(data: Enrollment, request: Request, response: Response, db=Depends(da
         if db.get(ExternalIdentity, (row.provider, row.subject)) or db.scalar(select(Account).where(Account.email == email)):
             db.rollback()
             raise HTTPException(409, "Account already exists")
-        create_pending_account(db, row.provider, row.subject, email, data.display_name, data.current_grade, datetime.now(UTC))
+        create_pending_account(db, row.provider, row.subject, email, 'Ученик', 7, datetime.now(UTC))
         db.delete(row)
         db.commit()
     except IntegrityError:

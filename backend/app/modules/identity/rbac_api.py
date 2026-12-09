@@ -32,6 +32,13 @@ def root(request,db,write=False):
         raise HTTPException(403,"System administrator required")
     return actor
 
+def masked_email(value):
+    if not value:
+        return None
+    # Do not expose local part or domain, including identifying custom domains.
+    return "***@***"
+
+
 def serialize(row):
     return {k:str(v) if isinstance(v,UUID) else v.isoformat() if hasattr(v,"isoformat") else v for k,v in row.items()}
 
@@ -100,12 +107,12 @@ class AccountAction(BaseModel):
     action:Literal["block","unblock","revoke_sessions"]
 
 @router.get("/accounts")
-def accounts(request:Request,response:Response,search:Annotated[str,Query(max_length=120)]="",offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
+def accounts(request:Request,response:Response,search:Annotated[str,Query(max_length=254)]="",offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
     root(request,db)
     q=select(Account).where(Account.status!="deleted")
-    if search.strip():q=q.where(Account.email.icontains(search.strip(),autoescape=True))
+    if search.strip():q=q.where(Account.email == search.strip().lower())
     response.headers["Cache-Control"]="no-store"
-    return [{"id":str(x.id),"email":x.email,"status":x.status,"roles":account_roles(db,x.id)} for x in db.scalars(q.order_by(Account.email,Account.id).offset(offset).limit(50))]
+    return [{"id":str(x.id),"email":masked_email(x.email),"status":x.status,"roles":account_roles(db,x.id)} for x in db.scalars(q.order_by(Account.id).offset(offset).limit(50))]
 
 @router.get("/accounts/statistics")
 def account_statistics(request:Request,response:Response,db=Depends(database)):
@@ -140,7 +147,7 @@ def account_directory(request:Request,response:Response,search:Annotated[str,Que
     response.headers["Cache-Control"]="no-store"
     filters=[Account.status!="deleted"]
     if search.strip():
-        filters.append(or_(Account.email.icontains(search.strip(),autoescape=True),Profile.display_name.icontains(search.strip(),autoescape=True)))
+        filters.append(Account.email == search.strip().lower())
     if status!="all":
         filters.append(Account.status==status)
     if grade is not None:
@@ -152,22 +159,10 @@ def account_directory(request:Request,response:Response,search:Annotated[str,Que
     assigned={uid:[] for uid in ids}
     for uid,role in db.execute(select(roles.c.account_id,roles.c.role).where(roles.c.account_id.in_(ids))):
         assigned[uid].append(role)
-    providers={uid:[] for uid in ids}
-    for uid,provider in db.execute(select(ExternalIdentity.account_id,ExternalIdentity.provider).where(ExternalIdentity.account_id.in_(ids))):
-        providers[uid].append(provider)
-    passwords=set(db.scalars(select(PasswordCredential.account_id).where(PasswordCredential.account_id.in_(ids))))
-    reviewed=dict(db.execute(select(review_history.c.user_id,func.count()).where(review_history.c.user_id.in_(ids)).group_by(review_history.c.user_id)).all())
-    answered=dict(db.execute(select(attempts.c.user_id,func.count()).where(attempts.c.user_id.in_(ids)).group_by(attempts.c.user_id)).all())
-    exams=dict(db.execute(select(assessment_sessions.c.user_id,func.count()).where(assessment_sessions.c.user_id.in_(ids),assessment_sessions.c.mode=="exam",assessment_sessions.c.status=="completed").group_by(assessment_sessions.c.user_id)).all())
-    now=datetime.now(UTC)
-    live=dict(db.execute(select(Session.account_id,func.count()).where(Session.account_id.in_(ids),Session.revoked_at.is_(None),Session.expires_at>now).group_by(Session.account_id)).all())
     return {"total":total,"offset":offset,"limit":50,"rows":[
-        {"id":str(a.id),"email":a.email,"status":a.status,"roles":sorted(assigned[a.id]),
-         "display_name":profile.display_name if profile else None,"grade":profile.current_grade if profile else None,
-         "created_at":a.created_at,"last_login_at":a.last_login_at,"verified":a.email_verified_at is not None,
-         "providers":sorted(providers[a.id]+(["password"] if a.id in passwords else [])),
-         "reviews":reviewed.get(a.id,0),"answers":answered.get(a.id,0),"completed_exams":exams.get(a.id,0),
-         "live_sessions":live.get(a.id,0)} for a,profile in records]}
+        {"id":str(a.id),"email":masked_email(a.email),"status":a.status,"roles":sorted(assigned[a.id]),
+         "display_name":None,"grade":None,"verified":a.email_verified_at is not None}
+        for a,_ in records]}
 
 
 @router.put("/accounts/{uid}")

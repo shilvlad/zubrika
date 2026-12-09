@@ -15,6 +15,23 @@ from app.modules.identity.api import router as identity_router
 
 app = FastAPI(title="Zubrika", docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(identity_router)
+from app.modules.identity.erasure import router as erasure_router
+app.include_router(erasure_router)
+from app.modules.identity.erasure_ledger import LedgerUnavailable
+from app.modules.identity.erasure import replay_erasures
+
+@app.exception_handler(LedgerUnavailable)
+async def ledger_unavailable(request, exc):
+    return JSONResponse(status_code=503, content={"detail":"Identity temporarily unavailable"}, headers={"Cache-Control":"no-store"})
+
+@app.on_event("startup")
+def reconcile_deletion_ledger():
+    if os.getenv("APP_ENV") == "prod":
+        from app.modules.identity.api import session_factory
+        with session_factory()() as db:
+            replay_erasures(db)
+            db.commit()
+
 from app.modules.identity.vk import router as vk_router
 app.include_router(vk_router)
 from app import perf

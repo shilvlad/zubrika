@@ -117,6 +117,8 @@ jobs:
           docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$RUNNER_TEMP/grade7-acceptance:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
           docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_prod_identity.py
           docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_vk_enrollment.py
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_account_erasure.py
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_privacy_retention.py
           mkdir -p "$RUNNER_TEMP/grade7-pilot"
           cp -r "$RUNNER_TEMP/grade7-acceptance" "$RUNNER_TEMP/grade7-pilot/history"
           for subject in russian mathematics physics geography; do cp -r "data/$subject/grade7" "$RUNNER_TEMP/grade7-pilot/$subject"; done
@@ -185,7 +187,7 @@ jobs:
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/prod-deploy.yml
           python3 -m py_compile deploy/scripts/prepare_prod.py deploy/scripts/zubrika_alerts.py
           python3 deploy/scripts/test_zubrika_alerts.py
-          docker compose -f compose.yaml -f deploy/compose.mail.yaml -f deploy/compose.prod.yaml config -q
+          docker compose -f compose.yaml -f deploy/compose.mail.yaml -f deploy/compose.prod.yaml -f deploy/compose.privacy.yaml config -q
           docker compose -f compose.yaml -f deploy/compose.mail.yaml config -q
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/edge-auth.yml
           for script in deploy/scripts/*.sh; do bash -n "$script"; done

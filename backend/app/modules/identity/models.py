@@ -41,7 +41,7 @@ class Session(Base):
 
 class OneTimeToken(Base):
     __tablename__ = "one_time_tokens"
-    __table_args__ = (CheckConstraint("purpose IN ('verify_email','reset_password')", name="ck_token_purpose"), {"schema": "identity"})
+    __table_args__ = (CheckConstraint("purpose IN ('verify_email','reset_password','delete_account')", name="ck_token_purpose"), {"schema": "identity"})
     token_hash: Mapped[str] = mapped_column(String(64), primary_key=True)
     account_id: Mapped[UUID] = mapped_column(ForeignKey("identity.accounts.id", ondelete="CASCADE"), index=True)
     purpose: Mapped[str] = mapped_column(String(24))

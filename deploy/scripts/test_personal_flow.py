@@ -59,8 +59,9 @@ official=call(b,"/learning/cards?subject=history&grade=7&mode=all")[0]
 call(b,p+"/copy-official","POST",{"knowledge_item_id":official["knowledge_item_id"],"subject":"history","grade":7})
 assert len(call(b,p+"/cards"))==11
 call(b,"/admin/accounts",status=403)
-accounts=call(a,"/admin/accounts?search=assessment-other")
-assert accounts
+assert not call(a,"/admin/accounts?search=assessment-other")
+accounts=call(a,"/admin/accounts?search=assessment-other%40example.com")
+assert len(accounts)==1 and accounts[0]["email"]=="***@***"
 uid=accounts[0]["id"]
 call(a,"/admin/accounts/"+uid,"PUT",{"action":"block"})
 call(b,"/profile",status=401)

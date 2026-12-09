@@ -10,13 +10,19 @@ from app.modules.identity.models import OneTimeToken
 from datetime import UTC, datetime, timedelta
 
 os.environ.update(APP_ENV="prod", AUTH_PROD_ORIGIN="https://prod.example.com", AUTH_DEV_TEST="false")
+import tempfile
+from pathlib import Path
+ledger_dir=tempfile.TemporaryDirectory()
+ledger=Path(ledger_dir.name)/'erased.jsonl'
+ledger.touch()
+os.environ['ERASURE_LEDGER']=str(ledger)
 engine=make_engine()
 def request(path):
     return Request({"type":"http","method":"POST","path":path,"headers":[]})
 email="prod-identity@example.com"
 password="first-password-123"
 with Session(engine) as db, patch.object(api,"send_token") as mail:
-    data=api.Registration(email=email,password=password,display_name="Test",current_grade=7)
+    data=api.Registration(email=email,password=password)
     assert api.register(data,Response(),db)=={"accepted":True}
     token=mail.call_args.args[1]
     assert mail.call_args.args[2]=="verify_email"

@@ -8,6 +8,7 @@ from app.modules.identity.roles import is_admin,account_roles,permissions
 from app.modules.identity.security import hash_password, verify_password, new_token, token_hash
 from app.modules.users.service import create_profile, get_profile
 from functools import lru_cache
+from app.modules.identity import erasure_ledger
 
 @lru_cache(maxsize=1)
 def dummy_hash():
@@ -33,7 +34,7 @@ def verify_email(db: DbSession, token: str) -> bool:
         return False
     account = db.get(Account, entry.account_id, with_for_update=True)
     db.refresh(entry, with_for_update=True)
-    if not account or account.status != "pending" or entry.used_at or entry.expires_at <= now:
+    if not account or account.status != "pending" or erasure_ledger.denied(account.id) or entry.used_at or entry.expires_at <= now:
         return False
     entry.used_at = now
     account.email_verified_at = now
@@ -49,7 +50,7 @@ def login(db: DbSession, email: str, password: str) -> str | None:
     account = db.scalar(select(Account).where(Account.email == email).with_for_update())
     now = datetime.now(UTC)
     credential = db.get(PasswordCredential, account.id) if account else None
-    eligible = bool(account and credential and account.status == "active" and account.email_verified_at)
+    eligible = bool(account and credential and account.status == "active" and account.email_verified_at and not erasure_ledger.denied(account.id))
     if eligible:
         if account.login_window_at is None or now - account.login_window_at >= LOGIN_WINDOW:
             account.login_window_at = now
@@ -77,7 +78,7 @@ def current_account(db: DbSession, token: str | None):
     if not session or session.revoked_at or session.expires_at <= datetime.now(UTC):
         return None
     account = db.get(Account, session.account_id)
-    if not account or account.status != "active" or not account.email_verified_at:
+    if not account or account.status != "active" or not account.email_verified_at or erasure_ledger.denied(account.id):
         return None
     return account
 
@@ -97,7 +98,7 @@ def profile_data(db: DbSession, account: Account) -> dict:
 
 def issue_email_token(db: DbSession, email: str, purpose: str) -> str | None:
     account = db.scalar(select(Account).where(Account.email == email).with_for_update())
-    if not account or account.status != ("pending" if purpose == "verify_email" else "active"):
+    if not account or account.status != ("pending" if purpose == "verify_email" else "active") or erasure_ledger.denied(account.id):
         return None
     now = datetime.now(UTC)
     lifetime = timedelta(hours=24) if purpose == "verify_email" else timedelta(minutes=30)
@@ -120,7 +121,7 @@ def reset_password(db: DbSession, token: str, password: str) -> bool:
         return False
     account = db.get(Account, entry.account_id, with_for_update=True)
     db.refresh(entry, with_for_update=True)
-    if not account or account.status != "active" or entry.used_at or entry.expires_at <= now:
+    if not account or account.status != "active" or erasure_ledger.denied(account.id) or entry.used_at or entry.expires_at <= now:
         return False
     credential = db.get(PasswordCredential, account.id)
     if not credential:

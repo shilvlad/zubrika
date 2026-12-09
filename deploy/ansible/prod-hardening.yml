@@ -101,6 +101,16 @@
           MAILFROM=noreply@{{ lookup('ansible.builtin.env', 'PROD_DOMAIN') }}
           17 3 * * * zubrika-deploy output=$(/opt/zubrika/scripts/backup.sh 2>&1); rc=$?; if [ "$rc" -eq 0 ]; then logger -t zubrika-backup -- "$output"; else logger -p user.err -t zubrika-backup -- "$output"; echo "Zubrika PROD backup failed (exit $rc)"; echo "$output"; exit "$rc"; fi
       no_log: true
+    - name: Schedule daily privacy retention cleanup
+      ansible.builtin.copy:
+        dest: /etc/cron.d/zubrika-privacy
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          MAILTO={{ alert_recipient.stdout }}
+          37 2 * * * zubrika-deploy output=$(/opt/zubrika/scripts/privacy-cleanup.sh 2>&1); rc=$?; if [ "$rc" -eq 0 ]; then logger -t zubrika-privacy -- "$output"; else logger -p user.err -t zubrika-privacy -- "Retention cleanup failed"; echo "Zubrika retention cleanup failed (exit $rc)"; exit "$rc"; fi
+      no_log: true
     - name: Install alert checker
       ansible.builtin.copy:
         src: ../scripts/zubrika_alerts.py
