@@ -7,8 +7,8 @@ test('Регистрация через UI и подтверждение email',
  await page.goto('/#home');await page.getByRole('link',{name:'Создать аккаунт',exact:true}).click();
  await page.getByLabel('Email',{exact:true}).fill(email);
  await page.getByLabel('Пароль',{exact:true}).fill(password);
- await page.getByLabel('Псевдоним').fill('E2E регистрация');
- await page.getByRole('combobox',{name:/^Ваш класс/}).selectOption('7');
+ await expect(page.getByLabel('Псевдоним')).toHaveCount(0);
+ await expect(page.getByRole('combobox',{name:/^Класс изучаемых материалов/})).toHaveCount(0);
  await button(page,'Зарегистрироваться').click();
  await expect(page.getByLabel('Тестовый код')).toHaveValue(/^[A-Za-z0-9_-]{43}$/);
  await button(page,'Подтвердить').click();
