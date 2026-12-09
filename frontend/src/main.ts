@@ -370,10 +370,10 @@ createApp({
     function switchMode(value: Mode) { mode.value = value; error.value = ""; message.value = ""; }
     const submit = () => act(async () => {
       if (mode.value === "vk-enroll") {
-        try{await api("/auth/oauth/vk/enrollment","POST",{email:email.value,display_name:name.value,current_grade:grade.value});}catch(e){throw new Error((e instanceof Error&&e.message.includes("Конфликт"))?"Этот email или VK ID уже используется. Войдите в существующий аккаунт и привяжите VK в профиле.":e instanceof Error?e.message:"Не удалось завершить регистрацию.");}
+        try{await api("/auth/oauth/vk/enrollment","POST",{email:email.value});}catch(e){throw new Error((e instanceof Error&&e.message.includes("Конфликт"))?"Этот email или VK ID уже используется. Войдите в существующий аккаунт и привяжите VK в профиле.":e instanceof Error?e.message:"Не удалось завершить регистрацию.");}
         mode.value="login";message.value="Подтвердите email по письму Zubrika, затем войдите через VK ID.";
       } else if (mode.value === "register") {
-        const result = await api<{test_verification_token?:string}>("/auth/register", "POST", {email:email.value,password:password.value,display_name:name.value,current_grade:grade.value});
+        const result = await api<{test_verification_token?:string}>("/auth/register", "POST", {email:email.value,password:password.value});
         token.value = result.test_verification_token ?? ""; password.value = ""; mode.value = testEmail.value ? "verify" : "login";
         message.value = testEmail.value ? "Тестовый код получен. Подтвердите email." : "Если регистрация возможна, письмо для подтверждения отправлено.";
       } else if (mode.value === "verify") {
@@ -390,11 +390,11 @@ createApp({
       }
     });
     const field = (label: string, value: typeof email, attrs: Record<string,unknown> = {}) => h("label", [label,h("input",{...attrs,value:value.value,onInput:(e:Event)=>value.value=(e.target as HTMLInputElement).value})]);
-    const gradeField = () => h("label",["Ваш класс",h("select",{value:grade.value,onChange:(e:Event)=>grade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]);
+    const gradeField = () => h("label",["Класс изучаемых материалов",h("select",{value:grade.value,onChange:(e:Event)=>grade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]);
     const button = (label:string, action:()=>void) => h("button",{type:"button",disabled:busy.value,onClick:action},label);
     function alertPanel(){return [error.value?h("p",{role:"alert",class:"error notice"},error.value):null,message.value?h("p",{role:"status",class:"ok notice"},message.value):null];}
     function profilePanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value,require_card_rating:requireRating.value,honor_exclusions:honorExclusions.value}));message.value="Настройки сохранены.";});}},[
-        h("h2","Личный кабинет"),h("p",profile.value?.email),field("Псевдоним",name,{required:true,maxlength:60}),gradeField(),
+        h("h2","Личный кабинет"),h("p",profile.value?.email),field("Псевдоним (необязательно)",name,{maxlength:60}),gradeField(),
         h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
         field("Часовой пояс (IANA)",timezone,{required:true,maxlength:64,placeholder:"Europe/Moscow"}),
         h("label",["Дневная цель (материалов)",h("input",{type:"number",min:5,max:100,required:true,value:dailyLimit.value,onInput:(e:Event)=>dailyLimit.value=Number((e.target as HTMLInputElement).value)})]),
@@ -411,11 +411,11 @@ createApp({
     ]);}
     function authPanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void submit();}},[
         h("h2",({register:"Создать аккаунт",verify:"Подтвердить email",login:"Войти",forgot:"Восстановить пароль",reset:"Новый пароль",resend:"Повторить письмо","vk-enroll":"Завершить регистрацию через VK ID"})[mode.value]),
-        mode.value==="vk-enroll"?[h("p",{class:"hint"},"Укажите email, псевдоним и класс. Мы отправим ссылку для подтверждения."),field("Email",email,{type:"email",required:true,autocomplete:"email"}),field("Псевдоним",name,{required:true,maxlength:60}),gradeField()]:
+        mode.value==="vk-enroll"?[h("p",{class:"hint"},"Укажите email. Мы отправим ссылку для подтверждения."),field("Email",email,{type:"email",required:true,autocomplete:"email"})]:
         mode.value==="verify" ? (testEmail.value?field("Тестовый код",token,{required:true,autocomplete:"off"}):h("p","Подтвердите адрес электронной почты.")) : mode.value==="reset"?field("Новый пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:"new-password"}): [
           field("Email",email,{type:"email",required:true,autocomplete:"email"}),
           (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
-          mode.value==="register" ? [field("Псевдоним",name,{required:true,maxlength:60}),gradeField()] : null
+          null
         ],
         !testEmail.value&&mode.value==="login"?h("div",{class:"auth-forgot"},[authLink("Забыли пароль?","forgot")]):null,
         h("button",{type:"submit",class:"auth-submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо","vk-enroll":"Подтвердить email"})[mode.value]),
