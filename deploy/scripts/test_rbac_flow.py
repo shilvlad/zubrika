@@ -15,6 +15,10 @@ call(a,"/auth/login","POST",{"email":"student@example.com","password":"test-pass
 email="assessment-other@example.com"
 call(m,"/auth/login","POST",{"email":email,"password":"test-password-123"})
 assert call(a,"/profile")["is_admin"]
+rows=call(a,"/admin/accounts/directory")["rows"]
+assert rows and all(row["email"] in (None,"***@***") for row in rows)
+assert all(not ({"reviews","answers","completed_exams","last_login_at","live_sessions"} & set(row)) for row in rows)
+assert call(a,"/admin/accounts/statistics")["total"]>=2
 config=call(a,"/admin/rbac")
 assert "moderator" in {r["code"] for r in config["roles"]}
 call(m,"/admin/rbac",status=403)
