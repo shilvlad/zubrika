@@ -4,6 +4,7 @@ import os
 import smtplib
 import ssl
 from email.message import EmailMessage
+from email.utils import formatdate, make_msgid
 from urllib.parse import urlsplit
 
 logger = logging.getLogger(__name__)
@@ -35,6 +36,8 @@ def send_token(recipient, token, purpose):
     message = EmailMessage()
     message["From"] = sender
     message["To"] = recipient
+    message["Date"] = formatdate(usegmt=True)
+    message["Message-ID"] = make_msgid(domain=sender.rsplit("@", 1)[-1])
     message["Subject"] = {"verify":"Zubrika: подтверждение email","reset":"Zubrika: восстановление пароля","delete":"Zubrika: подтверждение удаления аккаунта"}[action]
     message.set_content(("Удаление необратимо. Войдите в свой аккаунт и подтвердите удаление. Ссылка действует 15 минут.\n\n" if action == "delete" else "") + f"Для продолжения откройте ссылку:\n{origin}/#{action}={token}\n\nЕсли вы не запрашивали это письмо, проигнорируйте его.")
     context = ssl.create_default_context()

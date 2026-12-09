@@ -1,0 +1,73 @@
+---
+- name: Install DKIM signing tools
+  ansible.builtin.apt:
+    name: [opendkim, opendkim-tools]
+    state: present
+    install_recommends: false
+    policy_rc_d: 101
+    cache_valid_time: 3600
+- name: Prepare persistent private key directory
+  ansible.builtin.file:
+    path: /etc/opendkim/zubrika
+    state: directory
+    owner: root
+    group: opendkim
+    mode: '0750'
+- name: Generate DKIM key only when absent
+  ansible.builtin.command:
+    argv: [opendkim-genkey, -b, '2048', -D, /etc/opendkim/zubrika, -d, "{{ mail_hostname }}", -s, zubrika2026]
+    creates: /etc/opendkim/zubrika/zubrika2026.private
+  no_log: true
+- name: Protect signing key
+  ansible.builtin.file:
+    path: /etc/opendkim/zubrika/zubrika2026.private
+    owner: opendkim
+    group: opendkim
+    mode: '0600'
+- name: Configure signing only for the application domain
+  ansible.builtin.copy:
+    dest: /etc/opendkim.conf
+    owner: root
+    group: root
+    mode: '0644'
+    content: |
+      Syslog yes
+      Mode s
+      Canonicalization relaxed/relaxed
+      Domain {{ mail_hostname }}
+      Selector zubrika2026
+      KeyFile /etc/opendkim/zubrika/zubrika2026.private
+      Socket inet:8891@127.0.0.1
+      UserID opendkim
+      UMask 007
+      InternalHosts /etc/opendkim/zubrika-internal
+      OversignHeaders From
+  register: dkim_config
+- name: Trust only local submissions and dedicated backend
+  ansible.builtin.copy:
+    dest: /etc/opendkim/zubrika-internal
+    owner: root
+    group: root
+    mode: '0644'
+    content: |
+      127.0.0.1
+      ::1
+      172.30.251.2
+  register: dkim_hosts
+- name: Validate OpenDKIM configuration
+  ansible.builtin.command: opendkim -n -x /etc/opendkim.conf
+  changed_when: false
+- name: Enable signing daemon
+  ansible.builtin.systemd_service:
+    name: opendkim
+    enabled: true
+    state: "{{ 'restarted' if dkim_config.changed or dkim_hosts.changed else 'started' }}"
+- name: Require signer loopback listener
+  ansible.builtin.wait_for:
+    host: 127.0.0.1
+    port: 8891
+    timeout: 10
+- name: Verify published DKIM key before enabling Postfix milter
+  ansible.builtin.command:
+    argv: [opendkim-testkey, -d, "{{ mail_hostname }}", -s, zubrika2026, -k, /etc/opendkim/zubrika/zubrika2026.private]
+  changed_when: false
