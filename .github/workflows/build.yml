@@ -117,6 +117,7 @@ jobs:
           docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$RUNNER_TEMP/grade7-acceptance:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
           docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_prod_identity.py
           docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_vk_enrollment.py
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_account_erasure.py
           mkdir -p "$RUNNER_TEMP/grade7-pilot"
           cp -r "$RUNNER_TEMP/grade7-acceptance" "$RUNNER_TEMP/grade7-pilot/history"
           for subject in russian mathematics physics geography; do cp -r "data/$subject/grade7" "$RUNNER_TEMP/grade7-pilot/$subject"; done
