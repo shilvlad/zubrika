@@ -18,6 +18,8 @@ def decode(raw):
     row = json.loads(raw)
     if not isinstance(row, dict) or set(row) != {"account_id", "recorded_at"}:
         raise ValueError("Invalid deletion record")
+    if not isinstance(row["account_id"], str) or not isinstance(row["recorded_at"], str):
+        raise ValueError("Invalid deletion record types")
     uid = UUID(row["account_id"])
     if datetime.fromisoformat(row["recorded_at"]).utcoffset() is None:
         raise ValueError("Invalid timestamp")
