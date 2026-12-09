@@ -1,14 +1,15 @@
 """Daily bounded retention cleanup. Run only against the intended database."""
 from datetime import UTC, datetime, timedelta
-from sqlalchemy import select, delete
+from sqlalchemy import select, delete, text
 from app.db import make_engine
 from sqlalchemy.orm import Session as DB
 from app.modules.identity.models import Account, Session, OneTimeToken, OAuthAttempt, OAuthEnrollment
 from app.modules.identity.roles import roles
-from app.modules.identity.erasure import erase, lock_account
+from app.modules.identity.erasure import erase, lock_account, replay_erasures
 
 def cleanup(db, now):
-    counts={}
+    db.execute(text('SELECT pg_advisory_xact_lock(73501,2)'))
+    counts={'replayed_erasures': replay_erasures(db)}
     for model, condition in [
         (OAuthAttempt, OAuthAttempt.expires_at <= now),
         (OAuthEnrollment, OAuthEnrollment.expires_at <= now),
