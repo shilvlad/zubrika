@@ -208,8 +208,8 @@ def create_pending_account(db, provider, subject, email, name, grade, now):
 
 class Enrollment(BaseModel):
     email: EmailStr
-    display_name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
-    current_grade: Annotated[int, Field(ge=5, le=11, strict=True)]
+    display_name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)] = 'Ученик'
+    current_grade: Annotated[int, Field(ge=5, le=11, strict=True)] = 7
 
 
 def pending_enrollment(request, db, lock=False):
@@ -244,7 +244,7 @@ def enroll(data: Enrollment, request: Request, response: Response, db=Depends(da
         if db.get(ExternalIdentity, (row.provider, row.subject)) or db.scalar(select(Account).where(Account.email == email)):
             db.rollback()
             raise HTTPException(409, "Account already exists")
-        create_pending_account(db, row.provider, row.subject, email, data.display_name, data.current_grade, datetime.now(UTC))
+        create_pending_account(db, row.provider, row.subject, email, 'Ученик', 7, datetime.now(UTC))
         db.delete(row)
         db.commit()
     except IntegrityError:
