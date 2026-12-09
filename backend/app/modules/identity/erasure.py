@@ -7,6 +7,7 @@ from app.modules.identity.api import COOKIE, database, local_enabled, require_ac
 from app.modules.identity.models import Account, OneTimeToken, Session, ExternalIdentity, OAuthAttempt, OAuthEnrollment
 from app.modules.identity.roles import roles, audit
 from app.modules.identity.security import new_token, token_hash
+from app.modules.identity import erasure_ledger
 from app.modules.identity.mail import send_token, MailUnavailable
 from app.modules.users.models import Profile, Settings
 from app.modules.learning.models import progress, history
@@ -49,8 +50,10 @@ def request_deletion(request: Request, response: Response, db=Depends(database))
     db.commit()
     return {"accepted": True} if os.getenv("APP_ENV") == "prod" else {"accepted": True, "test_deletion_token": token}
 
-def erase(db, account):
+def erase(db, account, *, record=True):
     uid = account.id
+    if record:
+        erasure_ledger.record(uid)
     hashes = select(Session.token_hash).where(Session.account_id == uid)
     db.execute(delete(OAuthAttempt).where(OAuthAttempt.session_hash.in_(hashes)))
     for provider, subject in db.execute(select(ExternalIdentity.provider, ExternalIdentity.subject).where(ExternalIdentity.account_id == uid)):
@@ -65,6 +68,17 @@ def erase(db, account):
     # All account FK cascades remove sessions, credentials, roles, assessments, decks, likes, flags, plans.
     db.delete(account)
     db.flush()
+
+def replay_erasures(db):
+    ids = erasure_ledger.read_ids()
+    db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
+    count = 0
+    for uid in sorted(ids):
+        account = db.get(Account, uid, with_for_update=True)
+        if account:
+            erase(db, account, record=False)
+            count += 1
+    return count
 
 @router.post("/profile/delete/confirm")
 def confirm_deletion(data: Verification, request: Request, response: Response, db=Depends(database)):
