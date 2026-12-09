@@ -1,0 +1,47 @@
+name: PROD readiness verification
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, audit, restore]
+        default: check
+      confirmation:
+        description: For isolated restore only type VERIFY-PROD-RESTORE
+        type: string
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: read
+jobs:
+  readiness:
+    if: github.ref == 'refs/heads/main'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+      DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+      ACTUAL_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+      PROD_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+      MODE: "${{ inputs.mode || 'check' }}"
+      RESTORE_CONFIRMATION: "${{ inputs.confirmation }}"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check external HTTPS
+        run: |
+          set -euo pipefail
+          [[ "$PROD_DOMAIN" =~ ^[a-z0-9][a-z0-9.-]+[a-z0-9]$ ]]
+          curl --fail --silent --show-error --max-time 15 --retry 2 "https://$PROD_DOMAIN/health" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["status"]=="ok" and d["environment"]=="prod"'
+      - name: Prepare verified SSH
+        env:
+          DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+        run: python3 deploy/scripts/prepare_ssh.py
+      - name: Verify backups, resources and optionally restore
+        run: python3 deploy/scripts/prod_readiness.py --mode "$MODE"
+      - name: Cleanup SSH
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh"
