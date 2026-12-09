@@ -18,9 +18,14 @@ assert call(a,"/profile")["is_admin"]
 config=call(a,"/admin/rbac")
 assert "moderator" in {r["code"] for r in config["roles"]}
 call(m,"/admin/rbac",status=403)
+for path in ("/admin/accounts", "/admin/accounts/statistics", "/admin/accounts/directory", "/admin/rbac/audit"):
+    call(m,path,status=403)
+call(client(),"/admin/accounts/directory",status=401)
 call(a,"/admin/rbac/account","PUT",{"email":email,"roles":["moderator"]})
 assert "content.publish" in call(m,"/profile")["permissions"]
 call(m,"/admin/imports")
+for path in ("/admin/accounts", "/admin/accounts/statistics", "/admin/accounts/directory"):
+    call(m,path,status=403)
 reports=call(m,"/admin/question-reports")
 assert reports
 call(m,"/admin/question-reports/"+reports[0]["attempt_id"],"PUT",{"status":"resolved","resolution":"CI checked"})

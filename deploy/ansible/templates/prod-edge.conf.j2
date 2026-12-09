@@ -37,6 +37,8 @@ server {
     return 301 https://{{ prod_domain }}$request_uri;
 }
 {% endif %}
+# Do not store query strings (admin email searches, OAuth parameters) in access logs.
+log_format zubrika_private '$remote_addr [$time_local] "$request_method $uri $server_protocol" $status $body_bytes_sent';
 limit_req_zone $binary_remote_addr zone=zubrika_prod_auth:10m rate=5r/m;
 limit_req_zone $binary_remote_addr zone=zubrika_prod_edge:10m rate=10r/s;
 server {
@@ -47,6 +49,7 @@ server {
     ssl_protocols TLSv1.2 TLSv1.3;
     # Public edge; application sessions and RBAC protect private endpoints.
     auth_basic off;
+    access_log /var/log/nginx/access.log zubrika_private;
     server_tokens off;
     add_header X-Content-Type-Options nosniff always;
     add_header Referrer-Policy no-referrer always;
