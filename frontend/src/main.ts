@@ -69,6 +69,32 @@ createApp({
     onUnmounted(()=>window.removeEventListener("hashchange",hashChanged));
     watch(page,async()=>{await nextTick();window.scrollTo(0,0);document.getElementById("page-title")?.focus({preventScroll:true});});
     const testEmail = ref(true);
+    const deletionToken=ref(""), deletionConfirmed=ref(false), deletionRequested=ref(false);
+    const deletionLink=location.hash.match(/^#delete=([A-Za-z0-9_-]{43})$/);
+    if(deletionLink){deletionToken.value=deletionLink[1];deletionRequested.value=true;window.history.replaceState(null,"",location.pathname+"#profile");}
+    function deletionPanel(){
+      return h("section",{class:"settings-card"},[
+        h("h2","Удаление аккаунта"),
+        h("p",{class:"hint"},"Аккаунт, личные наборы (включая опубликованные), прогресс и история будут удалены без возможности восстановления. Резервные копии удаляются по регламенту хранения."),
+        button("Запросить подтверждение удаления",()=>void act(async()=>{
+          const result=await api<{test_deletion_token?:string}>("/profile/delete/request","POST",{});
+          deletionRequested.value=true;deletionConfirmed.value=false;
+          deletionToken.value=result.test_deletion_token??"";
+          message.value="Подтвердите удаление по ссылке из письма.";
+        })),
+        deletionRequested.value?h("div",[
+          testEmail.value?field("Тестовый код удаления",deletionToken,{autocomplete:"off",maxlength:43}):h("p",{class:"hint"},"Откройте ссылку из письма в браузере, в котором выполнен вход."),
+          h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:deletionConfirmed.value,onChange:(e:Event)=>deletionConfirmed.value=(e.target as HTMLInputElement).checked}),"Я понимаю, что удаление необратимо"]),
+          h("button",{type:"button",disabled:busy.value||!deletionConfirmed.value||deletionToken.value.length!==43,onClick:()=>void act(async()=>{
+            await api("/profile/delete/confirm","POST",{token:deletionToken.value});
+            deletionToken.value="";deletionRequested.value=false;deletionConfirmed.value=false;
+            profile.value=null;password.value="";email.value="";name.value="";theme.value="system";mode.value="login";
+            message.value="Аккаунт удалён.";
+            location.replace(location.pathname);
+          })},"Удалить аккаунт навсегда")
+        ]):null
+      ]);
+    }
     const enabled = ref(false), ready = ref(false), busy = ref(false);
     const health = ref<Health | null>(null), profile = ref<Profile | null>(null);
     const vkEnabled=ref(false), vkLinked=ref(false);
@@ -730,7 +756,7 @@ createApp({
           !focused&&(p==="decks"||p==="community")?sectionSwitch([{page:"decks",label:"Мои наборы"},{page:"community",label:"Сообщество"}]):null,
           (p==="admin"||p==="rbac")&&profile.value.is_admin?h("div",{class:"mobile-admin-switch"},[sectionSwitch([{page:"admin",label:"Управление"},{page:"rbac",label:"Роли и права"}])]):null,
           ["home","study","training","exam","progress"].includes(p)&&!focused?filterPanel():null,
-          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),h("button",{type:"button",class:"secondary",onClick:()=>go("decks")},"Мои наборы"),h("button",{type:"button",class:"secondary",onClick:()=>go("community")},"Библиотека сообщества"),exclusionsPanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():p==="decks"?decksPanel():p==="community"?communityPanel():adminPanel()
+          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),deletionPanel(),h("button",{type:"button",class:"secondary",onClick:()=>go("decks")},"Мои наборы"),h("button",{type:"button",class:"secondary",onClick:()=>go("community")},"Библиотека сообщества"),exclusionsPanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():p==="decks"?decksPanel():p==="community"?communityPanel():adminPanel()
         ]),
         h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},[mobileItem("home","Главная",["home"]),mobileItem("study","Учить",["study"]),mobileItem("training","Тесты",["training","exam"],"exam"),mobileItem("decks","Наборы",["decks","community"]),mobileItem("progress","Прогресс",["progress"])])
       ]);
