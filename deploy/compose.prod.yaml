@@ -9,7 +9,7 @@ services:
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
     cap_drop: [ALL]
-    security_opt: ["no-new-privileges:true"]
+    # no-new-privileges is inherited from compose.yaml.
   frontend:
     mem_limit: 128m
     memswap_limit: 192m
