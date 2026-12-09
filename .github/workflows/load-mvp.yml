@@ -41,13 +41,16 @@ jobs:
         run: |
           docker build --target runtime -t "$BACKEND_IMAGE" backend
           docker build -t "$FRONTEND_IMAGE" frontend
-      - name: Seed grade 7 acceptance data and start stack
+      - name: Seed full published MVP catalogue and start stack
         run: |
           set -euo pipefail
-          python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/grade7"
+          mkdir -p "$RUNNER_TEMP/mvp"
+          python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/mvp/history"
+          for subject in russian mathematics physics geography; do cp -r "data/$subject/grade7" "$RUNNER_TEMP/mvp/$subject"; done
           docker compose up -d --wait --wait-timeout 120 db
           docker compose run --rm --no-deps -T backend alembic upgrade head
-          docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$RUNNER_TEMP/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
+          docker compose run --rm --no-deps -T -v "$RUNNER_TEMP/mvp:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_pilot.py
+          docker compose run --rm --no-deps -T -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
           docker compose up -d --wait --wait-timeout 180
       - name: Execute workload and capture resource snapshot
         run: |

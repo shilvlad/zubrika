@@ -2,6 +2,7 @@
 import argparse, concurrent.futures, http.cookiejar, json, math, secrets, statistics, threading, time, urllib.request, urllib.error
 from collections import defaultdict
 from pathlib import Path
+from uuid import uuid4
 
 parser=argparse.ArgumentParser()
 parser.add_argument("--users",type=int,choices=[5,20,50,100],default=5)
@@ -52,7 +53,14 @@ def work(user):
         while time.monotonic()<deadline:
             call(c,"/profile")
             call(c,"/catalog/topics?subject=history&grade=7")
-            call(c,"/learning/cards?subject=history&grade=7&mode=all")
+            cards=call(c,"/learning/cards?subject=history&grade=7&mode=all")
+            assert cards
+            card=cards[0]
+            review={k:card[k] for k in ("knowledge_item_id","card_id","direction","semantic_revision","version")}
+            review.update(request_id=str(uuid4()),rating=3,subject="history",grade=7)
+            call(c,"/learning/review","POST",review)
+            call(c,"/catalog/topics?subject=mathematics&grade=8")
+            call(c,"/learning/cards?subject=mathematics&grade=8&mode=all")
             exam=call(c,"/assessment/start","POST",{"subject":"history","grade":7,"mode":"exam","kind":"event"})
             for _ in range(10):
                 q=exam["question"]
@@ -72,7 +80,7 @@ summary={k:{"count":len(v),"p95_ms":p95(v),"max_ms":round(max(v),1)} for k,v in 
 report={"users":args.users,"duration_s":args.seconds,"endpoints":summary,"errors":dict(errors),"profile":{p+":"+k:{"p95":p95(v),"count":len(v)} for (p,k),v in profiles.items()}}
 args.output.write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2))
-if errors or not summary or "/assessment/start" not in summary or "/assessment/answer" not in summary:
+if errors or not {"/assessment/start","/assessment/answer","/learning/review"} <= summary.keys():
     raise SystemExit("Load scenario errors or incomplete coverage")
 violations=[]
 for path,metrics in summary.items():

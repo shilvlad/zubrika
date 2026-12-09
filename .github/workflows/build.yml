@@ -168,7 +168,7 @@ jobs:
           docker compose -f compose.yaml -f deploy/compose.mail.yaml config -q
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/edge-auth.yml
           for script in deploy/scripts/*.sh; do bash -n "$script"; done
-          python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py
+          python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py deploy/scripts/prod_readiness.py
       - name: Scan exact release images
         if: inputs.publish
         run: |
