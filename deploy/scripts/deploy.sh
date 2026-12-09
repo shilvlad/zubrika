@@ -12,7 +12,21 @@ compose=(docker compose --env-file config/.env --env-file "$candidate")
 "${compose[@]}" config -q
 # Only pull application digests missing on this VPS. PostgreSQL upgrade is a separate maintenance operation.
 "${compose[@]}" pull --policy missing backend frontend
-"${compose[@]}" up -d --no-recreate --pull missing --wait --wait-timeout 120 db
+# PROD policy changes require recreation once; never silently upgrade PostgreSQL.
+if grep -qx 'APP_ENV=prod' "$candidate" && grep -q 'compose.prod.yaml' "$candidate"; then
+  db_id=$("${compose[@]}" ps -q db)
+  if [[ -n "$db_id" ]]; then
+    running_image=$(docker inspect --format '{{.Image}}' "$db_id")
+    local_image=$(docker image inspect postgres:17-alpine --format '{{.Id}}')
+    [[ "$running_image" == "$local_image" ]] || { echo "PostgreSQL image differs; use separate maintenance"; exit 1; }
+    # The caller takes a verified backup before entering deployment.
+    "${compose[@]}" up -d --pull never --wait --wait-timeout 120 db
+  else
+    "${compose[@]}" up -d --pull missing --wait --wait-timeout 120 db
+  fi
+else
+  "${compose[@]}" up -d --no-recreate --pull missing --wait --wait-timeout 120 db
+fi
 expected_schema=$(sed -n 's/^SCHEMA_REVISION=//p' "$candidate")
 [[ "$expected_schema" =~ ^[A-Za-z0-9_]+$ ]]
 db_query() {
