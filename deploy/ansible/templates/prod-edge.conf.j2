@@ -52,8 +52,8 @@ server {
     ssl_protocols TLSv1.2 TLSv1.3;
     # Public edge; application sessions and RBAC protect private endpoints.
     auth_basic off;
-    access_log /var/log/nginx/zubrika-access.log zubrika_private;
-    error_log /var/log/nginx/zubrika-error.log crit;
+    access_log /var/log/zubrika-nginx/access.log zubrika_private;
+    error_log /var/log/zubrika-nginx/error.log crit;
     server_tokens off;
     proxy_hide_header X-Content-Type-Options;
     proxy_hide_header Referrer-Policy;
