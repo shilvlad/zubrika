@@ -34,6 +34,9 @@
         policy_rc_d: 101
       environment:
         DEBIAN_FRONTEND: noninteractive
+    - name: Configure PROD DKIM signer
+      ansible.builtin.include_tasks: opendkim.yml
+      when: lookup('ansible.builtin.env', 'ZUBRIKA_TARGET') == 'prod'
     - name: Configure restrictive Postfix settings
       ansible.builtin.copy:
         dest: /etc/postfix/main.cf
@@ -67,6 +70,12 @@
           minimal_backoff_time = 300s
           maximal_backoff_time = 3600s
           maillog_file = /var/log/zubrika-postfix.log
+          {% if lookup('ansible.builtin.env', 'ZUBRIKA_TARGET') == 'prod' %}
+          smtpd_milters = inet:127.0.0.1:8891
+          non_smtpd_milters = inet:127.0.0.1:8891
+          milter_protocol = 6
+          milter_default_action = tempfail
+          {% endif %}
       register: postfix_config
     - name: Install exact sender allowlist
       ansible.builtin.copy:
