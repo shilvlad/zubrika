@@ -107,7 +107,7 @@ class AccountAction(BaseModel):
     action:Literal["block","unblock","revoke_sessions"]
 
 @router.get("/accounts")
-def accounts(request:Request,response:Response,search:Annotated[str,Query(max_length=120)]="",offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
+def accounts(request:Request,response:Response,search:Annotated[str,Query(max_length=254)]="",offset:Annotated[int,Query(ge=0,le=100000)]=0,db=Depends(database)):
     root(request,db)
     q=select(Account).where(Account.status!="deleted")
     if search.strip():q=q.where(Account.email == search.strip().lower())
@@ -147,7 +147,7 @@ def account_directory(request:Request,response:Response,search:Annotated[str,Que
     response.headers["Cache-Control"]="no-store"
     filters=[Account.status!="deleted"]
     if search.strip():
-        filters.append(or_(Account.email.icontains(search.strip(),autoescape=True),Profile.display_name.icontains(search.strip(),autoescape=True)))
+        filters.append(Account.email == search.strip().lower())
     if status!="all":
         filters.append(Account.status==status)
     if grade is not None:
