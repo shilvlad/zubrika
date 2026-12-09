@@ -127,6 +127,7 @@ jobs:
           [[ "$RELEASE_SHA" == "$current" ]] || { echo "Release superseded by newer main"; exit 1; }
       - name: Promote release to PROD
         env:
+          ZUBRIKA_ALERT_EMAIL: "${{ vars.PROD_ALERT_EMAIL }}"
           VK_CLIENT_ID: "${{ vars.VK_CLIENT_ID }}"
           GHCR_USER: "${{ github.actor }}"
           GHCR_TOKEN: "${{ secrets.PROD_GHCR_READ_TOKEN || github.token }}"
