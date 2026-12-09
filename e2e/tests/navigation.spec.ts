@@ -50,3 +50,15 @@ test('Мобильная админка: ученик не видит кнопк
  await expect(page.locator('#page-title')).toHaveText('Главная');
  await request(page,'/admin/accounts/statistics','GET',undefined,403);
 });
+
+test('Администратор видит фактическую версию релиза',async({page})=>{
+ test.skip(remote,'Only isolated local or CI database');
+ await adminPage(page);
+ const health=await request(page,'/health');
+ await visit(page,'admin','Управление');
+ await expect(page.getByTestId('release-version')).toHaveText(health.version.slice(0,12));
+ if(health.version.length>12){await page.getByText('Полный SHA',{exact:true}).click();await expect(page.getByTestId('release-sha')).toHaveText(health.version);}
+ await button(page,'Обновить версию').click();
+ await expect(page.getByTestId('release-version')).toHaveText(health.version.slice(0,12));
+ await fit(page);
+});
