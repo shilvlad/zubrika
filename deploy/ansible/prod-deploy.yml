@@ -43,7 +43,7 @@
         src: "../scripts/{{ item }}"
         dest: "{{ app_dir }}/scripts/{{ item }}"
         mode: "0700"
-      loop: [deploy.sh, backup.sh, rollback.sh]
+      loop: [deploy.sh, backup.sh, rollback.sh, privacy-cleanup.sh]
     - name: Validate optional VK application ID
       ansible.builtin.assert:
         that:
