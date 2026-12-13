@@ -68,8 +68,37 @@ jobs:
       packages: write
     with:
       publish: true
+  ci-gate:
+    name: CI gate
+    if: always()
+    needs: [classify, content, check, publish]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Require successful selected checks
+        env:
+          ROUTE: ${{ needs.classify.outputs.route }}
+          CLASSIFY_RESULT: ${{ needs.classify.result }}
+          CONTENT_RESULT: ${{ needs.content.result }}
+          CHECK_RESULT: ${{ needs.check.result }}
+          PUBLISH_RESULT: ${{ needs.publish.result }}
+        run: |
+          set -euo pipefail
+          [[ "$CLASSIFY_RESULT" == success ]]
+          if [[ "$ROUTE" == content ]]; then
+            [[ "$CONTENT_RESULT" == success && "$CHECK_RESULT" == skipped && "$PUBLISH_RESULT" == skipped ]]
+          elif [[ "$ROUTE" == full ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+              [[ "$CHECK_RESULT" == success && "$PUBLISH_RESULT" == skipped ]]
+            else
+              [[ "$PUBLISH_RESULT" == success && "$CHECK_RESULT" == skipped ]]
+            fi
+            [[ "$CONTENT_RESULT" == success || "$CONTENT_RESULT" == skipped ]]
+          else
+            exit 1
+          fi
   deploy:
-    needs: publish
+    needs: [publish, ci-gate]
     if: >-
       github.ref == 'refs/heads/main' &&
       ((github.event_name == 'workflow_dispatch' && inputs.mode != 'build') ||
