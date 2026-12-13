@@ -40,5 +40,21 @@ with Session(engine) as db:
         assert all(len(set(q["options"])) == 4 and 0 <= q["correct_index"] < 4 for q in qs)
         print(topic, len(qs), "of 10 questions")
         # Shortages must be visible in logs; not all types support 10 questions.
+    # Full chapters must support a ten-question exam; small paragraphs need not.
+    for chapter in (r for r in data["topics.csv"] if r["parent_code"] in {"h7-russia", "h7-world"}):
+        codes = {chapter["code"]}
+        while True:
+            expanded = codes | {r["code"] for r in data["topics.csv"] if r["parent_code"] in codes}
+            if expanded == codes:
+                break
+            codes = expanded
+        ids = {r["external_id"] for r in data["item_topics.csv"] if r["topic_code"] in codes}
+        target = [r for r in pool if r["external_id"] in ids]
+        for seed in range(10):
+            qs = generate(target, target, limit=10, rng=Random(seed), kind="all")
+            assert len(qs) == 10, f"{chapter['code']}: insufficient chapter questions (seed {seed})"
+            assert len({q["knowledge_item_id"] for q in qs}) == 10
+            assert all(len(set(q["options"])) == 4 and 0 <= q["correct_index"] < 4 for q in qs)
+        print(chapter["code"], "10 of 10 questions across 10 seeds")
     print(f"Imported {expected} items; stable IDs and revisions on repeat import")
 engine.dispose()
