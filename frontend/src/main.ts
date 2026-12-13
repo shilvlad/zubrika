@@ -689,19 +689,19 @@ createApp({
     function releasePanel(){const v=health.value?.version;return h("section",{class:"admin-release","aria-label":"Версия приложения"},[h("div",[h("span",{class:"hint"},"Версия приложения"),h("code",{"data-testid":"release-version",title:v??""},v?.slice(0,12)??"Недоступна")]),v&&v.length>12?h("details",[h("summary","Полный SHA"),h("code",{"data-testid":"release-sha"},v)]):null,h("button",{type:"button",class:"secondary",onClick:()=>void refreshRelease()},"Обновить версию")]);}
     async function refreshRelease(){try{health.value=await api<Health>("/health");}catch{health.value=null;}}
     interface CoverageMetric {covered:number|null;total:number|null;percent:number|null}
-    interface CoverageRow {subject:string;grade:number;catalog_topics:number;published_materials:number;reference_version:string|null;source_url:string|null;structure:CoverageMetric;knowledge:CoverageMetric;functionality:CoverageMetric;editorial:CoverageMetric;mapped_topic_population?:CoverageMetric;sections:{id:string;name:string;state:string;mapped_topics:CoverageMetric;populated_topics:CoverageMetric;missing_codes:string[];empty_codes:string[]}[]}
-    const coverageRows=ref<CoverageRow[]>([]), coverageBusy=ref(false), coverageError=ref("");
+    interface CurriculumCoverageRow {subject:string;grade:number;catalog_topics:number;published_materials:number;reference_version:string|null;source_url:string|null;structure:CoverageMetric;knowledge:CoverageMetric;functionality:CoverageMetric;editorial:CoverageMetric;mapped_topic_population?:CoverageMetric;sections:{id:string;name:string;state:string;mapped_topics:CoverageMetric;populated_topics:CoverageMetric;missing_codes:string[];empty_codes:string[]}[]}
+    const curriculumCoverageRows=ref<CurriculumCoverageRow[]>([]), coverageBusy=ref(false), coverageError=ref("");
     let coverageGeneration=0;
-    watch(()=>profile.value?.email,()=>{coverageGeneration++;coverageRows.value=[];coverageBusy.value=false;coverageError.value="";});
-    watch(()=>can("content.import"),value=>{if(!value){coverageGeneration++;coverageRows.value=[];coverageBusy.value=false;coverageError.value="";}});
+    watch(()=>profile.value?.email,()=>{coverageGeneration++;curriculumCoverageRows.value=[];coverageBusy.value=false;coverageError.value="";});
+    watch(()=>can("content.import"),value=>{if(!value){coverageGeneration++;curriculumCoverageRows.value=[];coverageBusy.value=false;coverageError.value="";}});
     async function loadCoverage(){
       if(coverageBusy.value||!can("content.import"))return;
       const gen=++coverageGeneration;coverageBusy.value=true;coverageError.value="";
-      try{const rows=await api<CoverageRow[]>("/admin/curriculum-coverage");if(gen===coverageGeneration&&can("content.import"))coverageRows.value=rows;}
+      try{const rows=await api<CurriculumCoverageRow[]>("/admin/curriculum-coverage");if(gen===coverageGeneration&&can("content.import"))curriculumCoverageRows.value=rows;}
       catch{if(gen===coverageGeneration)coverageError.value="Не удалось загрузить отчёт покрытия.";}
       finally{if(gen===coverageGeneration)coverageBusy.value=false;}
     }
-    function coveragePanel(){
+    function curriculumCoveragePanel(){
       const names:Record<string,string>={history:"История",mathematics:"Математика",russian:"Русский язык",geography:"География",physics:"Физика"};
       const ratio=(m:CoverageMetric)=>m.total===null||m.total===0?"Не оценено":m.covered+" / "+m.total;
       return h("section",{class:"settings-card"},[
@@ -709,7 +709,7 @@ createApp({
         h("p",{class:"hint"},"Количество опубликованных материалов не равно полноте курса. Без проверенного эталона процент не рассчитывается."),
         h("button",{type:"button",disabled:coverageBusy.value,onClick:()=>void loadCoverage()},coverageBusy.value?"Загрузка…":"Обновить отчёт"),
         coverageError.value?h("p",{role:"alert",class:"error"},coverageError.value):null,
-        ...coverageRows.value.map(row=>h("details",{key:row.subject+":"+row.grade},[
+        ...curriculumCoverageRows.value.map(row=>h("details",{key:row.subject+":"+row.grade},[
           h("summary",row.grade+" класс · "+(names[row.subject]??row.subject)+" · "+row.published_materials+" материалов"),
           h("p","Узлов каталога: "+row.catalog_topics),
           h("p",{class:"hint"},"Структура: "+ratio(row.structure)+" · Знания: "+ratio(row.knowledge)+" · Режимы: "+ratio(row.functionality)+" · Редактура: "+ratio(row.editorial)),
@@ -724,7 +724,7 @@ createApp({
         ]))
       ]);
     }
-    function adminPanel(){return h("div",{class:"admin-grid"},[releasePanel(),can("content.import")?coveragePanel():null,profile.value?.is_admin?accountsPanel():null,can("content.publish")?structurePanel():null,can("content.publish")?editorPanel():null,can("community.moderate")?communityModeration():null,profile.value?.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа (RBAC)"):null,can("reports.view")?reportsPanel():null,can("content.import")?h("section",{class:"admin-import"},[
+    function adminPanel(){return h("div",{class:"admin-grid"},[releasePanel(),can("content.import")?curriculumCoveragePanel():null,profile.value?.is_admin?accountsPanel():null,can("content.publish")?structurePanel():null,can("content.publish")?editorPanel():null,can("community.moderate")?communityModeration():null,profile.value?.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа (RBAC)"):null,can("reports.view")?reportsPanel():null,can("content.import")?h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
         h("label",["ZIP-архив",h("input",{type:"file",accept:".zip,application/zip",disabled:importing.value,onChange:(e:Event)=>{resetImport();const file=(e.target as HTMLInputElement).files?.[0]??null;importFile.value=file&&file.size<=2*1024*1024?file:null;if(file&&!importFile.value)importError.value="Архив превышает 2 МиБ.";}})]),
