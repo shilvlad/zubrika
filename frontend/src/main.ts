@@ -354,7 +354,7 @@ createApp({
         if (enabled.value) {
           try {const vk=await api<{enabled:boolean,linked:boolean}>("/auth/oauth/vk/config");vkEnabled.value=vk.enabled;vkLinked.value=vk.linked;}catch{vkEnabled.value=false;}
           const result=window.location.hash.match(/^#vk=([a-z]+)$/);
-          if(result){const messages:Record<string,string>={success:"Вход через VK ID выполнен.",linked:"VK ID привязан.",verify:"Подтвердите email по письму Zubrika, затем войдите через VK ID.",conflict:"Этот email или VK ID уже используется. Войдите обычным способом и привяжите VK в профиле.",email:"VK не предоставил email. Укажите его для завершения регистрации.",invalid:"Срок авторизации истёк. Повторите вход.",cancelled:"Вход отменён.",provider:"VK ID временно недоступен."};window.history.replaceState(null,"",window.location.pathname);message.value=messages[result[1]]??"Повторите вход.";}
+          if(result){const messages:Record<string,string>={success:"Вход через VK ID выполнен.",linked:"VK ID привязан.",verify:"Подтвердите email по письму Zubrika, затем войдите через VK ID. Если письма нет, проверьте папку «Спам».",conflict:"Этот email или VK ID уже используется. Войдите обычным способом и привяжите VK в профиле.",email:"VK не предоставил email. Укажите его для завершения регистрации.",invalid:"Срок авторизации истёк. Повторите вход.",cancelled:"Вход отменён.",provider:"VK ID временно недоступен."};window.history.replaceState(null,"",window.location.pathname);message.value=messages[result[1]]??"Повторите вход.";}
           if(mode.value!=="verify"&&mode.value!=="reset"){try { setProfile(await api<Profile>("/profile")); } catch { profile.value = null; }}
           if(vkEnabled.value&&!profile.value&&mode.value==="login"){try{const enrollment=await api<{pending:boolean}>("/auth/oauth/vk/enrollment");if(enrollment.pending){mode.value="vk-enroll";}}catch{/* Restart VK login if enrollment expired. */}}
         }
@@ -371,17 +371,17 @@ createApp({
     const submit = () => act(async () => {
       if (mode.value === "vk-enroll") {
         try{await api("/auth/oauth/vk/enrollment","POST",{email:email.value});}catch(e){throw new Error((e instanceof Error&&e.message.includes("Конфликт"))?"Этот email или VK ID уже используется. Войдите в существующий аккаунт и привяжите VK в профиле.":e instanceof Error?e.message:"Не удалось завершить регистрацию.");}
-        mode.value="login";message.value="Подтвердите email по письму Zubrika, затем войдите через VK ID.";
+        mode.value="login";message.value="Подтвердите email по письму Zubrika, затем войдите через VK ID. Если письма нет, проверьте папку «Спам».";
       } else if (mode.value === "register") {
         const result = await api<{test_verification_token?:string}>("/auth/register", "POST", {email:email.value,password:password.value});
         token.value = result.test_verification_token ?? ""; password.value = ""; mode.value = testEmail.value ? "verify" : "login";
-        message.value = testEmail.value ? "Тестовый код получен. Подтвердите email." : "Если регистрация возможна, письмо для подтверждения отправлено.";
+        message.value = testEmail.value ? "Тестовый код получен. Подтвердите email." : "Если регистрация возможна, письмо для подтверждения отправлено. Проверьте папку «Спам». Если письма нет, запросите его повторно через 2 минуты.";
       } else if (mode.value === "verify") {
         await api("/auth/verify", "POST", {token:token.value});
         token.value = ""; mode.value = "login"; message.value = "Email подтверждён. Войдите в аккаунт.";
       } else if (mode.value === "forgot" || mode.value === "resend") {
         await api("/auth/"+mode.value,"POST",{email:email.value}); mode.value="login";
-        message.value="Если аккаунт существует и запрос допустим, письмо будет отправлено.";
+        message.value="Если аккаунт существует и запрос допустим, письмо будет отправлено. Проверьте папку «Спам». Повторный запрос возможен через 2 минуты.";
       } else if (mode.value === "reset") {
         await api("/auth/reset","POST",{token:token.value,password:password.value}); token.value=""; password.value=""; profile.value=null; mode.value="login"; message.value="Пароль изменён. Войдите снова.";
       } else {
@@ -417,6 +417,7 @@ createApp({
           (mode.value==="forgot"||mode.value==="resend")?null:field("Пароль",password,{type:"password",required:true,minlength:8,maxlength:128,autocomplete:mode.value==="register"?"new-password":"current-password"}),
           null
         ],
+        !testEmail.value&&mode.value==="resend"?h("p",{class:"hint"},"Проверьте папку «Спам». Повторное письмо можно запросить не чаще одного раза в 2 минуты. Используйте ссылку из последнего письма."):null,
         !testEmail.value&&mode.value==="login"?h("div",{class:"auth-forgot"},[authLink("Забыли пароль?","forgot")]):null,
         h("button",{type:"submit",class:"auth-submit",disabled:busy.value},({register:"Зарегистрироваться",verify:"Подтвердить",login:"Войти",forgot:"Отправить письмо",reset:"Сменить пароль",resend:"Отправить письмо","vk-enroll":"Подтвердить email"})[mode.value]),
         vkEnabled.value&&(mode.value==="login"||mode.value==="register")?h("div",{class:"auth-social"},[h("div",{class:"auth-separator"},[h("span","или")]),vkButton()]):null,
