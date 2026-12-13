@@ -1,5 +1,6 @@
 """Run only against a freshly migrated disposable PostgreSQL instance."""
 from pathlib import Path
+from copy import deepcopy
 import sys
 from sqlalchemy import select, func
 from sqlalchemy.orm import Session
@@ -26,9 +27,33 @@ with Session(engine) as db:
     db.commit()
     assert first == {r["external_id"]: (r["id"], r["revision"]) for r in db.execute(select(items)).mappings()}
     assert revision_count == db.scalar(select(func.count()).select_from(revisions))
+    # Reproduce a live catalogue where the now-retired IDs already existed.
+    archived = {r["external_id"] for n in ("events.csv", "terms.csv", "items.csv")
+                for r in data[n] if r["status"] == "archived"}
+    if archived:
+        previously_published = deepcopy(data)
+        for n in ("events.csv", "terms.csv", "items.csv"):
+            for r in previously_published[n]:
+                if r["external_id"] in archived:
+                    r["status"] = "published"
+        apply(db, manifest, previously_published, True)
+        db.commit()
+        before = {r["external_id"]: (r["id"], r["semantic_revision"]) for r in db.execute(select(items)).mappings()}
+        apply(db, manifest, data, True)
+        db.commit()
+        after = {r["external_id"]: r for r in db.execute(select(items)).mappings()}
+        assert before == {k: (v["id"], v["semantic_revision"]) for k, v in after.items()}
+        assert {k for k, v in after.items() if v["status"] == "archived"} == archived
+        from app.modules.content.service import catalog_items
+        visible = {r["external_id"] for r in catalog_items(db, "history", 7, None, None, 0)}
+        assert archived.isdisjoint(visible)
+        assert visible == set(after) - archived
+        print("Duplicate retirement preserves stable IDs and semantic revisions; archived items hidden")
     pool = []
     for name, typ in (("events.csv", "event"), ("terms.csv", "term"), ("items.csv", None)):
         for r in data[name]:
+            if r["status"] != "published":
+                continue
             attrs = {"year": int(r["year"])} if typ == "event" and r["year"] else {}
             pool.append(dict(id=first[r["external_id"]][0], external_id=r["external_id"], type=typ or r["type"],
                 title=r["title"], description=r.get("definition", r.get("description")), attributes=attrs, semantic_revision=1))

@@ -25,13 +25,17 @@ with Session(engine) as db:
         assert manifest["subject"]==code
         ids={r["external_id"] for k in ("events.csv","terms.csv","items.csv") for r in data[k]}
         assert len(ids)==expected
+        archived={r["external_id"] for k in ("events.csv","terms.csv","items.csv") for r in data[k] if r["status"]=="archived"}
+        assert len(archived)==(3 if code=="history" else 0)
+        active_ids=ids-archived
         assert len(data["curriculum.csv"])==1
         c=data["curriculum.csv"][0]
         assert (c["code"],c["version"])==("ru-ooo","2026-08-19")
         c["status"]="active"
         for k in ("topics.csv","events.csv","terms.csv","items.csv"):
             for r in data[k]:
-                r["status"]="published"
+                if k=="topics.csv" or r["status"]!="archived":
+                    r["status"]="published"
         subject=db.scalar(select(Subject).where(Subject.code==code))
         if subject is None:
             db.add(Subject(code=code,name=name,description="Учебные материалы 7 класса",status="published",sort_order=i*10))
@@ -40,10 +44,11 @@ with Session(engine) as db:
         db.flush()
         counts=apply(db,manifest,data,True)
         visible={r["external_id"] for r in catalog_items(db,code,7,None,None,0)}
-        assert ids<=visible, (code,len(ids-visible))
+        assert active_ids<=visible, (code,len(active_ids-visible))
+        assert archived.isdisjoint(visible), (code,"archived items are visible")
         visible_topics={r["code"] for r in catalog_topics(db,code,7)["topics"]}
         assert {r["code"] for r in data["topics.csv"]}<=visible_topics
-        report[code]={"published":len(ids),"visible":len(visible),"counts":dict(counts)}
+        report[code]={"published":len(active_ids),"archived":len(archived),"visible":len(visible),"counts":dict(counts)}
     db.commit()
     print(json.dumps(report,ensure_ascii=False))
 engine.dispose()

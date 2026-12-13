@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "retired": {
+    "h7-w1-slave-trade": {
+      "canonical_id": "h7-w3-slave-trade",
+      "reason": "Дублирующее понятие атлантической работорговли; общий термин используется в двух главах."
+    },
+    "h7-r1-yasak": {
+      "canonical_id": "h7-r3-yasak",
+      "reason": "Совпадающие определения ясака; общий термин для освоения Сибири в XVI и XVII веках."
+    },
+    "h7-r1-land-service": {
+      "canonical_id": "h7-r3-elite-service",
+      "reason": "Общая связь землевладения и государственной службы в XVI–XVII веках."
+    }
+  }
+}

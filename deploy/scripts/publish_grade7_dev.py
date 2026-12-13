@@ -11,9 +11,11 @@ from app.modules.content.service import catalog_items, catalog_topics
 if os.environ.get("APP_ENV") != "dev":
     raise SystemExit("DEV environment required")
 manifest, data = load_bundle(Path(sys.argv[1]))
-expected = {r["external_id"] for n in ("events.csv","terms.csv","items.csv") for r in data[n]}
+material_rows = [r for n in ("events.csv","terms.csv","items.csv") for r in data[n]]
+expected = {r["external_id"] for r in material_rows if r["status"] == "published"}
+archived = {r["external_id"] for r in material_rows if r["status"] == "archived"}
 codes = {r["code"] for r in data["topics.csv"]}
-assert manifest["subject"] == "history" and len(expected) == 675 and len(codes) == 58
+assert manifest["subject"] == "history" and len(material_rows) == 675 and len(expected) == 672 and len(archived) == 3 and len(codes) == 58
 assert len(data["curriculum.csv"]) == 1
 c = data["curriculum.csv"][0]
 engine = make_engine()
@@ -39,6 +41,6 @@ try:
         if visible != expected or visible_topics != codes:
             raise RuntimeError(f"Catalog verification failed: missing={len(expected-visible)}, extra={len(visible-expected)}, topic mismatch={len(visible_topics ^ codes)}")
         db.commit()
-        print(json.dumps({"published":len(visible),"topics":len(visible_topics),"legacy_topic_links_detached":detached,"counts":counts},ensure_ascii=False))
+        print(json.dumps({"published":len(visible),"archived":len(archived),"topics":len(visible_topics),"legacy_topic_links_detached":detached,"counts":counts},ensure_ascii=False))
 finally:
     engine.dispose()
