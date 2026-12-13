@@ -13,7 +13,7 @@ if os.environ.get("APP_ENV") != "dev":
 manifest, data = load_bundle(Path(sys.argv[1]))
 expected = {r["external_id"] for n in ("events.csv","terms.csv","items.csv") for r in data[n]}
 codes = {r["code"] for r in data["topics.csv"]}
-assert manifest["subject"] == "history" and len(expected) == 647 and len(codes) == 58
+assert manifest["subject"] == "history" and len(expected) == 675 and len(codes) == 58
 assert len(data["curriculum.csv"]) == 1
 c = data["curriculum.csv"][0]
 engine = make_engine()
