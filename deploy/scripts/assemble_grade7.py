@@ -29,6 +29,8 @@ def require(condition, message):
 def assemble(root, output=None, acceptance=False):
     data = {name: {} for name in HEADERS}
     seen_items = set()
+    archived_items = set()
+    titles = {}
     for area in ("russia", "world"):
         for chapter in range(1, 4):
             path = root / area / f"chapter{chapter}"
@@ -48,7 +50,10 @@ def assemble(root, output=None, acceptance=False):
                         if name in ITEM_FILES:
                             require(key[0] not in seen_items, f"duplicate material {key}")
                             seen_items.add(key[0])
-                            require(row["status"] == "draft" and row["title"].strip(), f"invalid draft {key}")
+                            require(row["status"] in {"draft", "archived"} and row["title"].strip(), f"invalid editorial status/title {key}")
+                            titles[key[0]] = " ".join(row["title"].casefold().replace("ё", "е").split())
+                            if row["status"] == "archived":
+                                archived_items.add(key[0])
                             require(1 <= int(row["difficulty"]) <= 5, f"difficulty {key}")
                             require(row.get("definition", row.get("description", "")).strip(), f"description {key}")
                             if name == "events.csv" and row["year"]:
@@ -84,7 +89,28 @@ def assemble(root, output=None, acceptance=False):
             covered.add(row[field])
         require(covered == allowed, f"missing grade links: {name}")
     leaves = {k[0] for k, row in data["topics.csv"].items() if row["name"].startswith("§")}
-    counts = Counter(row["topic_code"] for row in data["item_topics.csv"].values())
+    # Retire only explicit duplicates. Keep their stable IDs and original links.
+    retirement_path = root / "retired_duplicates.json"
+    retirement = json.loads(retirement_path.read_text(encoding="utf-8")) if retirement_path.exists() else {"schema_version": 1, "retired": {}}
+    require(retirement["schema_version"] == 1, "invalid retirement schema")
+    retired = retirement["retired"]
+    require(set(retired) == archived_items, "archived records must match explicit retirement inventory")
+    active_items = seen_items - archived_items
+    links = {}
+    for row in data["item_topics.csv"].values():
+        links.setdefault(row["external_id"], set()).add(row["topic_code"])
+    for duplicate, mapping in retired.items():
+        canonical = mapping["canonical_id"]
+        require(canonical in active_items and mapping["reason"].strip(), f"invalid retirement mapping: {duplicate}")
+        require(titles[duplicate] == titles[canonical], f"retirement title mismatch: {duplicate}")
+        require(links[duplicate] <= links[canonical], f"missing canonical topic coverage: {duplicate}")
+    normalized = {}
+    for iid in sorted(active_items):
+        normalized.setdefault(titles[iid], []).append(iid)
+    duplicates = {title: ids for title, ids in normalized.items() if len(ids) > 1}
+    require(not duplicates, f"duplicate active normalized titles: {duplicates}")
+    counts = Counter(row["topic_code"] for row in data["item_topics.csv"].values()
+                     if row["external_id"] in active_items)
     require(len(leaves) == 50 and all(counts[t] > 0 for t in leaves), "insufficient topic coverage")
     if output is not None:
         output.mkdir(parents=True, exist_ok=False)
@@ -96,7 +122,7 @@ def assemble(root, output=None, acceptance=False):
                 writer.writeheader()
                 for row in rows.values():
                     row = row.copy()
-                    if acceptance and name in (*ITEM_FILES, "topics.csv"):
+                    if acceptance and name in (*ITEM_FILES, "topics.csv") and row["status"] == "draft":
                         row["status"] = "published"
                     if acceptance and name == "curriculum.csv":
                         row["status"] = "active"
@@ -105,7 +131,7 @@ def assemble(root, output=None, acceptance=False):
     provisional = {}
     markers = ("провер", "сверк", "предварительн", "уточн")
     for row in data["item_sources.csv"].values():
-        if any(marker in row["locator"].casefold() for marker in markers):
+        if row["external_id"] in active_items and any(marker in row["locator"].casefold() for marker in markers):
             provisional.setdefault(row["external_id"], []).append(row["locator"])
     by_chapter = {}
     for key, row in data["topics.csv"].items():
@@ -115,18 +141,13 @@ def assemble(root, output=None, acceptance=False):
         children = {t["code"] for t in data["topics.csv"].values()
                     if t["parent_code"] == chapter}
         ids = {link["external_id"] for link in data["item_topics.csv"].values()
-               if link["topic_code"] in children | {chapter}}
+               if link["topic_code"] in children | {chapter} and link["external_id"] in active_items}
         by_chapter[chapter] = {
             "name": row["name"], "topic_nodes": len(children),
             "materials": len(ids), "provisional_sources": len(ids & provisional.keys()),
         }
-    normalized = {}
-    for name in ITEM_FILES:
-        for row in data[name].values():
-            key = " ".join(row["title"].casefold().replace("ё", "е").split())
-            normalized.setdefault(key, []).append(row["external_id"])
-    duplicates = {title: ids for title, ids in normalized.items() if len(ids) > 1}
-    return {"materials": len(seen_items), "topics": len(leaves),
+    return {"materials": len(seen_items), "active_materials": len(active_items),
+            "archived_materials": len(archived_items), "retired_duplicates": retired, "topics": len(leaves),
             "per_topic": dict(sorted(counts.items())),
             "chapters": by_chapter,
             "editorial_review": {
