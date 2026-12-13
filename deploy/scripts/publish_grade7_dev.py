@@ -15,7 +15,10 @@ material_rows = [r for n in ("events.csv","terms.csv","items.csv") for r in data
 expected = {r["external_id"] for r in material_rows if r["status"] == "published"}
 archived = {r["external_id"] for r in material_rows if r["status"] == "archived"}
 codes = {r["code"] for r in data["topics.csv"]}
-assert manifest["subject"] == "history" and len(material_rows) == 684 and len(expected) == 681 and len(archived) == 3 and len(codes) == 58
+# Preserve the accepted baseline; additions do not require a code change.
+# The assembler checks unique IDs, all links and explicit duplicate retirement.
+assert manifest["subject"] == "history" and len(material_rows) >= 684 and len(expected) >= 681 and len(archived) >= 3 and len(codes) == 58
+assert len(expected | archived) == len(material_rows) and expected.isdisjoint(archived)
 assert len(data["curriculum.csv"]) == 1
 c = data["curriculum.csv"][0]
 engine = make_engine()
