@@ -30,6 +30,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       route: ${{ steps.route.outputs.route }}
+      verify_fast_path: ${{ steps.route.outputs.verify_fast_path }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -46,7 +47,7 @@ jobs:
         run: python3 deploy/scripts/classify_ci.py
   content:
     needs: classify
-    if: needs.classify.outputs.route == 'content'
+    if: needs.classify.outputs.route == 'content' || (github.event_name == 'pull_request' && needs.classify.outputs.verify_fast_path == 'true')
     uses: ./.github/workflows/content-check.yml
     permissions:
       contents: read
