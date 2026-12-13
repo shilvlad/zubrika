@@ -8,7 +8,7 @@ from app.modules.content.import_csv import load_bundle, apply
 from app.modules.content.models import Curriculum, Subject
 from app.modules.content.service import catalog_items, catalog_topics
 
-EXPECTED = {"history": (647,"История"), "russian": (21,"Русский язык"), "mathematics": (29,"Математика"), "physics": (27,"Физика"), "geography": (29,"География")}
+EXPECTED = {"history": (675,"История"), "russian": (21,"Русский язык"), "mathematics": (29,"Математика"), "physics": (27,"Физика"), "geography": (29,"География")}
 if os.environ.get("APP_ENV") not in {"prod","local"}:
     raise SystemExit("Require PROD or isolated local test")
 root = Path(sys.argv[1])
