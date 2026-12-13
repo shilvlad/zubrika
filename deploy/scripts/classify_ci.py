@@ -3,7 +3,7 @@ import os
 import re
 import subprocess
 
-CONTENT = re.compile(r"data/(?:history|russian|mathematics|physics|geography)/grade(?:[5-9]|10|11)/(?:[A-Za-z0-9_-]+/)*(?:curriculum|topics|topic_grades|sources|events|terms|items|item_grades|item_topics|item_sources)\.csv")
+CONTENT = re.compile(r"data/history/grade7/(?:world|russia)/chapter[1-3]/(?:curriculum|topics|topic_grades|sources|events|terms|items|item_grades|item_topics|item_sources)\.csv")
 REVIEW = re.compile(r"data/history/grade7/(?:world/chapter[1-3]/|russia/chapter[1-3]/)?(?:atomic_review|coverage_review|federal_review_inventory|retired_duplicates)\.json")
 
 def classify(paths):
