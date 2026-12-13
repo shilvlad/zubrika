@@ -101,7 +101,40 @@ def assemble(root, output=None, acceptance=False):
                     if acceptance and name == "curriculum.csv":
                         row["status"] = "active"
                     writer.writerow(row)
-    return {"materials": len(seen_items), "topics": len(leaves), "per_topic": dict(sorted(counts.items()))}
+    # A citation is not proof of completed editorial review.
+    provisional = {}
+    markers = ("провер", "сверк", "предварительн", "уточн")
+    for row in data["item_sources.csv"].values():
+        if any(marker in row["locator"].casefold() for marker in markers):
+            provisional.setdefault(row["external_id"], []).append(row["locator"])
+    by_chapter = {}
+    for key, row in data["topics.csv"].items():
+        if row["parent_code"] not in ("h7-russia", "h7-world"):
+            continue
+        chapter = row["code"]
+        children = {t["code"] for t in data["topics.csv"].values()
+                    if t["parent_code"] == chapter}
+        ids = {link["external_id"] for link in data["item_topics.csv"].values()
+               if link["topic_code"] in children | {chapter}}
+        by_chapter[chapter] = {
+            "name": row["name"], "topic_nodes": len(children),
+            "materials": len(ids), "provisional_sources": len(ids & provisional.keys()),
+        }
+    normalized = {}
+    for name in ITEM_FILES:
+        for row in data[name].values():
+            key = " ".join(row["title"].casefold().replace("ё", "е").split())
+            normalized.setdefault(key, []).append(row["external_id"])
+    duplicates = {title: ids for title, ids in normalized.items() if len(ids) > 1}
+    return {"materials": len(seen_items), "topics": len(leaves),
+            "per_topic": dict(sorted(counts.items())),
+            "chapters": by_chapter,
+            "editorial_review": {
+                "materials_with_provisional_locators": len(provisional),
+                "provisional_locators": provisional,
+                "duplicate_title_candidates": duplicates,
+                "note": "Heuristic flags only; absence of flags does not establish historical accuracy."
+            }}
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
