@@ -143,3 +143,11 @@ async def upload(mode:str,request:Request,response:Response,allow_publish:bool=F
         raise HTTPException(503,"Database busy; check import history before retrying") from None
     response.headers["Cache-Control"]="no-store"
     return result
+
+
+@router.get("/curriculum-coverage")
+def curriculum_coverage(request: Request, response: Response, db=Depends(database)):
+    content_operator(request, db)
+    from app.modules.content.coverage import coverage_matrix
+    response.headers["Cache-Control"] = "no-store"
+    return coverage_matrix(db)

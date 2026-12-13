@@ -688,7 +688,43 @@ createApp({
     function structurePanel(){return h("section",{class:"admin-import"},[h("h2","Предметы и дерево тем"),...deckFeedback(),deckButton("Обновить",()=>void deckAction(reloadStructure)),...adminSubjects.value.map(s=>h("article",{class:"test-feedback",key:s.code},[h("strong",s.name+" · "+s.status),deckButton("Изменить",()=>editStructure(s,"subject")),deckButton("Темы",()=>{structureSubject.value=s.code;resetStructure("topic");void deckAction(reloadStructure);})])),structureSubject.value?h("div",[h("h3","Темы: "+structureSubject.value),...adminTopics.value.map(t=>h("article",{class:"test-feedback",key:t.code},[h("strong",t.name),h("p",t.code+" · "+t.status+" · "+(t.parent_code??"корень")+" · "+t.grades.join(", ")),deckButton("Изменить",()=>editStructure(t,"topic"))])),deckButton("Новая тема",()=>resetStructure("topic"))]):null,deckButton("Новый предмет",()=>resetStructure("subject")),h("h3",structureKind.value==="subject"?"Предмет":"Тема"),deckInput("Стабильный код",structureCode.value,v=>structureCode.value=v,96),deckInput("Название",structureName.value,v=>structureName.value=v,200),deckText("Описание",structureDesc.value,v=>structureDesc.value=v),h("label",["Статус",h("select",{value:structureStatus.value,onChange:(ev:Event)=>structureStatus.value=(ev.target as HTMLSelectElement).value},["draft","published","archived"].map(s=>h("option",{value:s},s)))]),h("label",["Порядок",h("input",{type:"number",min:0,max:1000000,value:structureOrder.value,onInput:(ev:Event)=>structureOrder.value=Number((ev.target as HTMLInputElement).value)})]),structureKind.value==="topic"?h("div",[h("label",["Родитель",h("select",{value:structureParent.value,onChange:(ev:Event)=>structureParent.value=(ev.target as HTMLSelectElement).value},[h("option",{value:""},"Корень"),...adminTopics.value.filter(t=>t.code!==structureCode.value).map(t=>h("option",{value:t.code},t.name))])]),...Array.from({length:7},(_,i)=>i+5).map(n=>h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:structureGrades.value.includes(n),onChange:(ev:Event)=>structureGrades.value=(ev.target as HTMLInputElement).checked?[...structureGrades.value,n]:structureGrades.value.filter(x=>x!==n)}),n+" класс"]))]):null,deckButton("Сохранить",saveStructure,!structureCode.value.trim()||!structureName.value.trim()||(structureKind.value==="topic"&&!structureSubject.value))]);}
     function releasePanel(){const v=health.value?.version;return h("section",{class:"admin-release","aria-label":"Версия приложения"},[h("div",[h("span",{class:"hint"},"Версия приложения"),h("code",{"data-testid":"release-version",title:v??""},v?.slice(0,12)??"Недоступна")]),v&&v.length>12?h("details",[h("summary","Полный SHA"),h("code",{"data-testid":"release-sha"},v)]):null,h("button",{type:"button",class:"secondary",onClick:()=>void refreshRelease()},"Обновить версию")]);}
     async function refreshRelease(){try{health.value=await api<Health>("/health");}catch{health.value=null;}}
-    function adminPanel(){return h("div",{class:"admin-grid"},[releasePanel(),profile.value?.is_admin?accountsPanel():null,can("content.publish")?structurePanel():null,can("content.publish")?editorPanel():null,can("community.moderate")?communityModeration():null,profile.value?.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа (RBAC)"):null,can("reports.view")?reportsPanel():null,can("content.import")?h("section",{class:"admin-import"},[
+    interface CoverageMetric {covered:number|null;total:number|null;percent:number|null}
+    interface CurriculumCoverageRow {subject:string;grade:number;catalog_topics:number;published_materials:number;reference_version:string|null;source_url:string|null;structure:CoverageMetric;knowledge:CoverageMetric;functionality:CoverageMetric;editorial:CoverageMetric;mapped_topic_population?:CoverageMetric;sections:{id:string;name:string;state:string;mapped_topics:CoverageMetric;populated_topics:CoverageMetric;missing_codes:string[];empty_codes:string[]}[]}
+    const curriculumCoverageRows=ref<CurriculumCoverageRow[]>([]), coverageBusy=ref(false), coverageError=ref("");
+    let coverageGeneration=0;
+    watch(()=>profile.value?.email,()=>{coverageGeneration++;curriculumCoverageRows.value=[];coverageBusy.value=false;coverageError.value="";});
+    watch(()=>can("content.import"),value=>{if(!value){coverageGeneration++;curriculumCoverageRows.value=[];coverageBusy.value=false;coverageError.value="";}});
+    async function loadCoverage(){
+      if(coverageBusy.value||!can("content.import"))return;
+      const gen=++coverageGeneration;coverageBusy.value=true;coverageError.value="";
+      try{const rows=await api<CurriculumCoverageRow[]>("/admin/curriculum-coverage");if(gen===coverageGeneration&&can("content.import"))curriculumCoverageRows.value=rows;}
+      catch{if(gen===coverageGeneration)coverageError.value="Не удалось загрузить отчёт покрытия.";}
+      finally{if(gen===coverageGeneration)coverageBusy.value=false;}
+    }
+    function curriculumCoveragePanel(){
+      const names:Record<string,string>={history:"История",mathematics:"Математика",russian:"Русский язык",geography:"География",physics:"Физика"};
+      const ratio=(m:CoverageMetric)=>m.total===null||m.total===0?"Не оценено":m.covered+" / "+m.total;
+      return h("section",{class:"settings-card"},[
+        h("h2","Покрытие учебной программы"),
+        h("p",{class:"hint"},"Количество опубликованных материалов не равно полноте курса. Без проверенного эталона процент не рассчитывается."),
+        h("button",{type:"button",disabled:coverageBusy.value,onClick:()=>void loadCoverage()},coverageBusy.value?"Загрузка…":"Обновить отчёт"),
+        coverageError.value?h("p",{role:"alert",class:"error"},coverageError.value):null,
+        ...curriculumCoverageRows.value.map(row=>h("details",{key:row.subject+":"+row.grade},[
+          h("summary",row.grade+" класс · "+(names[row.subject]??row.subject)+" · "+row.published_materials+" материалов"),
+          h("p","Узлов каталога: "+row.catalog_topics),
+          h("p",{class:"hint"},"Структура: "+ratio(row.structure)+" · Знания: "+ratio(row.knowledge)+" · Режимы: "+ratio(row.functionality)+" · Редактура: "+ratio(row.editorial)),
+          row.source_url?h("p",[h("a",{href:row.source_url,target:"_blank",rel:"noopener noreferrer"},"Эталон ФРП "+row.reference_version)]):null,
+          row.mapped_topic_population?h("p","Наполненные сопоставленные узлы: "+ratio(row.mapped_topic_population)+" (не процент программы)"):null,
+          ...row.sections.map(s=>h("div",{key:s.id},[
+            h("strong",s.name),h("p",{class:"hint"},"Узлы: "+ratio(s.mapped_topics)+" · С материалами: "+ratio(s.populated_topics)),
+            s.state==="not_assessed"?h("p",{class:"hint"},"Не оценено: региональный или ещё не сопоставленный раздел."):null,
+            s.missing_codes.length?h("p","Отсутствуют: "+s.missing_codes.join(", ")):null,
+            s.empty_codes.length?h("p","Нет материалов: "+s.empty_codes.join(", ")):null
+          ]))
+        ]))
+      ]);
+    }
+    function adminPanel(){return h("div",{class:"admin-grid"},[releasePanel(),can("content.import")?curriculumCoveragePanel():null,profile.value?.is_admin?accountsPanel():null,can("content.publish")?structurePanel():null,can("content.publish")?editorPanel():null,can("community.moderate")?communityModeration():null,profile.value?.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа (RBAC)"):null,can("reports.view")?reportsPanel():null,can("content.import")?h("section",{class:"admin-import"},[
         h("h2","Управление учебным контентом"),
         h("p",{class:"hint"},"ZIP до 2 МиБ; manifest.json и CSV в корне архива. Проверка не изменяет учебные материалы."),
         h("label",["ZIP-архив",h("input",{type:"file",accept:".zip,application/zip",disabled:importing.value,onChange:(e:Event)=>{resetImport();const file=(e.target as HTMLInputElement).files?.[0]??null;importFile.value=file&&file.size<=2*1024*1024?file:null;if(file&&!importFile.value)importError.value="Архив превышает 2 МиБ.";}})]),
