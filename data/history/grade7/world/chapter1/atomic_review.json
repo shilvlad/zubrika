@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "source_url": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/150/150.5/",
+  "source_sections": [
+    "150.5.1.1",
+    "150.5.1.2"
+  ],
+  "complete": false,
+  "note": "Рабочая декомпозиция программы, не дословный нормативный перечень. Candidate означает наличие релевантных материалов, не экспертное подтверждение. Partial и gap_candidate требуют доработки; точные параграфы учебника не сверены.",
+  "requirements": [
+    {
+      "id": "world-intro-01-period-definition",
+      "parent": "world-intro-01",
+      "title": "Понятие Нового времени",
+      "material_ids": [
+        "h7-w1-early-modern"
+      ],
+      "review": "partial",
+      "note": "Определение не раскрывает понятие Нового времени в целом."
+    },
+    {
+      "id": "world-intro-01-period-boundaries",
+      "parent": "world-intro-01",
+      "title": "Хронологические рамки изучаемой эпохи",
+      "material_ids": [],
+      "review": "gap_candidate",
+      "note": "Нет явного указания конца XV–XVII века как рамок данного курса."
+    },
+    {
+      "id": "world-intro-01-periodization",
+      "parent": "world-intro-01",
+      "title": "Периодизация Нового времени",
+      "material_ids": [],
+      "review": "gap_candidate",
+      "note": "Нет отдельного объяснения условности границ и периодизации."
+    },
+    {
+      "id": "world-intro-02-written",
+      "parent": "world-intro-02",
+      "title": "Письменные свидетельства",
+      "material_ids": [
+        "h7-w1-written-sources"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "world-intro-02-material",
+      "parent": "world-intro-02",
+      "title": "Вещественные свидетельства",
+      "material_ids": [
+        "h7-w1-material-sources"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-motives",
+      "parent": "discoveries-01",
+      "title": "Мотивы поиска пути на Восток",
+      "material_ids": [
+        "h7-w1-trade-motives"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-technology",
+      "parent": "discoveries-01",
+      "title": "Навигационные предпосылки",
+      "material_ids": [
+        "h7-w1-caravel",
+        "h7-w1-compass",
+        "h7-w1-astrolabe",
+        "h7-w1-navigation-effect"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-dias",
+      "parent": "discoveries-01",
+      "title": "Плавание Диаша",
+      "material_ids": [
+        "h7-w1-dias",
+        "h7-w1-dias-person"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-columbus",
+      "parent": "discoveries-01",
+      "title": "Первое плавание Колумба",
+      "material_ids": [
+        "h7-w1-columbus",
+        "h7-w1-columbus-person"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-columbus-later",
+      "parent": "discoveries-01",
+      "title": "Последующие экспедиции Колумба",
+      "material_ids": [
+        "h7-w1-columbus-person"
+      ],
+      "review": "partial",
+      "note": "Не раскрыты повторные плавания и их роль."
+    },
+    {
+      "id": "discoveries-01-gama",
+      "parent": "discoveries-01",
+      "title": "Морской путь в Индию",
+      "material_ids": [
+        "h7-w1-gama",
+        "h7-w1-gama-person"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-magellan",
+      "parent": "discoveries-01",
+      "title": "Кругосветная экспедиция",
+      "material_ids": [
+        "h7-w1-magellan-start",
+        "h7-w1-magellan-end",
+        "h7-w1-elcano",
+        "h7-w1-circumnavigation"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-01-australia",
+      "parent": "discoveries-01",
+      "title": "Европейские исследования Австралии",
+      "material_ids": [
+        "h7-w1-janszoon",
+        "h7-w1-tasman-1642",
+        "h7-w1-tasman-1644"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-02-tordesillas",
+      "parent": "discoveries-02",
+      "title": "Раздел сфер экспансии",
+      "material_ids": [
+        "h7-w1-tordesillas"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-02-cortes",
+      "parent": "discoveries-02",
+      "title": "Завоевание государства ацтеков",
+      "material_ids": [
+        "h7-w1-cortes",
+        "h7-w1-cortes-person",
+        "h7-w1-tenochtitlan"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-02-pizarro",
+      "parent": "discoveries-02",
+      "title": "Завоевание государства инков",
+      "material_ids": [
+        "h7-w1-pizarro",
+        "h7-w1-pizarro-person",
+        "h7-w1-inca"
+      ],
+      "review": "partial",
+      "note": "Пленение правителя не равнозначно завершению завоевания."
+    },
+    {
+      "id": "discoveries-03-english",
+      "parent": "discoveries-03",
+      "title": "Английские поселения в Северной Америке",
+      "material_ids": [
+        "h7-w1-jamestown"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-03-other",
+      "parent": "discoveries-03",
+      "title": "Французская и нидерландская колонизация Северной Америки",
+      "material_ids": [],
+      "review": "gap_candidate",
+      "note": "Нет отдельных карточек о поселениях и торговых центрах."
+    },
+    {
+      "id": "discoveries-04-barents",
+      "parent": "discoveries-04",
+      "title": "Поиск северо-восточного маршрута",
+      "material_ids": [
+        "h7-w1-barents"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-05-politics",
+      "parent": "discoveries-05",
+      "title": "Возникновение колониальной зависимости",
+      "material_ids": [
+        "h7-w1-colony",
+        "h7-w1-metropole",
+        "h7-w1-tordesillas"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-05-economics",
+      "parent": "discoveries-05",
+      "title": "Изменение торговли и цен",
+      "material_ids": [
+        "h7-w1-atlantic-trade",
+        "h7-w1-price-revolution",
+        "h7-w3-slave-trade"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-05-culture",
+      "parent": "discoveries-05",
+      "title": "Обмен культурами и сельскохозяйственными видами",
+      "material_ids": [
+        "h7-w1-columbian-exchange",
+        "h7-w1-exchange-crops"
+      ],
+      "review": "candidate",
+      "note": ""
+    },
+    {
+      "id": "discoveries-05-indigenous",
+      "parent": "discoveries-05",
+      "title": "Последствия для коренных народов",
+      "material_ids": [
+        "h7-w1-colonization-effects"
+      ],
+      "review": "candidate",
+      "note": ""
+    }
+  ]
+}
