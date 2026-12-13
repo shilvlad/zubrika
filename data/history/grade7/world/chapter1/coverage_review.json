@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "subject": "history",
+  "grade": 7,
+  "scope": "Diagnostic sample, not exhaustive federal or textbook inventory",
+  "reference": "ФРП истории, раздел 150.5; учебник 2025, глава 1, предварительное сопоставление",
+  "complete": false,
+  "requirements": [
+    {
+      "id": "world-discoveries-motives",
+      "title": "Предпосылки морских экспедиций",
+      "material_ids": [
+        "h7-w1-trade-motives",
+        "h7-w1-navigation-effect"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-navigation",
+      "title": "Развитие навигации",
+      "material_ids": [
+        "h7-w1-caravel",
+        "h7-w1-compass",
+        "h7-w1-astrolabe"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-columbus",
+      "title": "Экспедиции Колумба",
+      "material_ids": [
+        "h7-w1-columbus",
+        "h7-w1-columbus-person"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-tordesillas",
+      "title": "Раздел сфер заморской экспансии",
+      "material_ids": [
+        "h7-w1-tordesillas"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-gama",
+      "title": "Морской путь в Индию",
+      "material_ids": [
+        "h7-w1-gama"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-magellan",
+      "title": "Первое кругосветное плавание",
+      "material_ids": [
+        "h7-w1-magellan-start",
+        "h7-w1-magellan-end",
+        "h7-w1-circumnavigation"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-tasman",
+      "title": "Экспедиции Тасмана",
+      "material_ids": [
+        "h7-w1-tasman-1642",
+        "h7-w1-tasman-1644"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-australia",
+      "title": "Европейские исследования Австралии",
+      "material_ids": [
+        "h7-w1-janszoon",
+        "h7-w1-tasman-1644"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-northeast",
+      "title": "Поиски северо-восточного пути",
+      "material_ids": [
+        "h7-w1-barents"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-conquest",
+      "title": "Завоевания Кортеса и Писарро",
+      "material_ids": [
+        "h7-w1-cortes",
+        "h7-w1-pizarro",
+        "h7-w1-cortes-person",
+        "h7-w1-pizarro-person"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-north-america",
+      "title": "Колонизация Северной Америки",
+      "material_ids": [
+        "h7-w1-jamestown"
+      ],
+      "state": "partial",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-politics",
+      "title": "Политические последствия открытий",
+      "material_ids": [
+        "h7-w1-tordesillas",
+        "h7-w1-colony",
+        "h7-w1-metropole"
+      ],
+      "state": "partial",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-economics",
+      "title": "Экономические последствия",
+      "material_ids": [
+        "h7-w1-price-revolution",
+        "h7-w1-atlantic-trade",
+        "h7-w1-slave-trade"
+      ],
+      "state": "candidate",
+      "verified": false
+    },
+    {
+      "id": "world-discoveries-culture",
+      "title": "Культурные последствия",
+      "material_ids": [
+        "h7-w1-columbian-exchange",
+        "h7-w1-exchange-crops"
+      ],
+      "state": "partial",
+      "verified": false
+    }
+  ]
+}
