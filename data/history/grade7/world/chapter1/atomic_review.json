@@ -13,26 +13,31 @@
       "parent": "world-intro-01",
       "title": "Понятие Нового времени",
       "material_ids": [
-        "h7-w1-early-modern"
+        "h7-w1-early-modern",
+        "h7-w1-modern-age"
       ],
-      "review": "partial",
-      "note": "Определение не раскрывает понятие Нового времени в целом."
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "world-intro-01-period-boundaries",
       "parent": "world-intro-01",
       "title": "Хронологические рамки изучаемой эпохи",
-      "material_ids": [],
-      "review": "gap_candidate",
-      "note": "Нет явного указания конца XV–XVII века как рамок данного курса."
+      "material_ids": [
+        "h7-w1-early-modern-boundaries"
+      ],
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "world-intro-01-periodization",
       "parent": "world-intro-01",
       "title": "Периодизация Нового времени",
-      "material_ids": [],
-      "review": "gap_candidate",
-      "note": "Нет отдельного объяснения условности границ и периодизации."
+      "material_ids": [
+        "h7-w1-historical-periodization"
+      ],
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "world-intro-02-written",
@@ -104,10 +109,13 @@
       "parent": "discoveries-01",
       "title": "Последующие экспедиции Колумба",
       "material_ids": [
-        "h7-w1-columbus-person"
+        "h7-w1-columbus-person",
+        "h7-w1-columbus-second",
+        "h7-w1-columbus-third",
+        "h7-w1-columbus-fourth"
       ],
-      "review": "partial",
-      "note": "Не раскрыты повторные плавания и их роль."
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "discoveries-01-gama",
@@ -174,10 +182,11 @@
       "material_ids": [
         "h7-w1-pizarro",
         "h7-w1-pizarro-person",
-        "h7-w1-inca"
+        "h7-w1-inca",
+        "h7-w1-cusco-capture"
       ],
-      "review": "partial",
-      "note": "Пленение правителя не равнозначно завершению завоевания."
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "discoveries-03-english",
@@ -193,9 +202,13 @@
       "id": "discoveries-03-other",
       "parent": "discoveries-03",
       "title": "Французская и нидерландская колонизация Северной Америки",
-      "material_ids": [],
-      "review": "gap_candidate",
-      "note": "Нет отдельных карточек о поселениях и торговых центрах."
+      "material_ids": [
+        "h7-w1-quebec-founded",
+        "h7-w1-new-amsterdam",
+        "h7-w1-new-france"
+      ],
+      "review": "candidate",
+      "note": "Добавлены предварительные материалы; требуется сверка с учебником и проверка полноты."
     },
     {
       "id": "discoveries-04-barents",
