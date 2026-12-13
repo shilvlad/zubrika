@@ -32,7 +32,7 @@ concurrency:
   group: zubrika-prod-release
   cancel-in-progress: false
 jobs:
-  promote:
+  release_gate:
     if: >-
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirmation == 'DEPLOY-PROD') ||
       (github.event_name == 'workflow_run' && vars.PROD_AUTO_DEPLOY == 'true' &&
@@ -40,6 +40,32 @@ jobs:
        github.event.workflow_run.event == 'push' &&
        github.event.workflow_run.head_branch == 'main' &&
        github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      eligible: ${{ steps.gate.outputs.eligible }}
+    steps:
+      - name: Require actual release build and manifest
+        id: gate
+        env:
+          GH_TOKEN: "${{ github.token }}"
+          RELEASE_RUN: "${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.release_run }}"
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_RUN" =~ ^[0-9]+$ ]]
+          jobs=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN/jobs?filter=latest&per_page=100" --jq '.jobs[] | select(.name == "publish / build" and .conclusion == "success") | .id')
+          if [[ -z "$jobs" ]]; then
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+            echo "No successful application release build; no PROD promotion."
+            if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then exit 1; fi
+            exit 0
+          fi
+          manifests=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN/artifacts?per_page=100" --jq '.artifacts[] | select(.name == "release-manifest" and .expired == false) | .id')
+          [[ -n "$manifests" ]] || { echo "Missing release manifest"; exit 1; }
+          echo "eligible=true" >> "$GITHUB_OUTPUT"
+  promote:
+    needs: release_gate
+    if: needs.release_gate.outputs.eligible == 'true'
     environment: production
     runs-on: ubuntu-24.04
     timeout-minutes: 45

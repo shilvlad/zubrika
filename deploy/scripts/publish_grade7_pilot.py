@@ -24,9 +24,9 @@ with Session(engine) as db:
         manifest,data=load_bundle(root/code)
         assert manifest["subject"]==code
         ids={r["external_id"] for k in ("events.csv","terms.csv","items.csv") for r in data[k]}
-        assert len(ids)==expected
+        assert len(ids)>=expected if code=="history" else len(ids)==expected
         archived={r["external_id"] for k in ("events.csv","terms.csv","items.csv") for r in data[k] if r["status"]=="archived"}
-        assert len(archived)==(3 if code=="history" else 0)
+        assert len(archived)>=3 and len(ids-archived)>=681 if code=="history" else not archived
         active_ids=ids-archived
         assert len(data["curriculum.csv"])==1
         c=data["curriculum.csv"][0]

@@ -23,25 +23,82 @@ permissions:
   contents: read
 concurrency:
   group: zubrika-${{ github.event_name == 'pull_request' && github.ref || 'dev-release' }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  classify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      route: ${{ steps.route.outputs.route }}
+      verify_fast_path: ${{ steps.route.outputs.verify_fast_path }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test routing policy
+        run: python3 deploy/scripts/test_classify_ci.py
+      - name: Classify exact change
+        id: route
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python3 deploy/scripts/classify_ci.py
+  content:
+    needs: classify
+    if: needs.classify.outputs.route == 'content' || (github.event_name == 'pull_request' && needs.classify.outputs.verify_fast_path == 'true')
+    uses: ./.github/workflows/content-check.yml
+    permissions:
+      contents: read
   check:
-    if: github.event_name == 'pull_request'
+    needs: classify
+    if: github.event_name == 'pull_request' && needs.classify.outputs.route != 'content'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
     with:
       publish: false
   publish:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: classify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.classify.outputs.route != 'content'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
       packages: write
     with:
       publish: true
+  ci-gate:
+    name: CI gate
+    if: always()
+    needs: [classify, content, check, publish]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Require successful selected checks
+        env:
+          ROUTE: ${{ needs.classify.outputs.route }}
+          CLASSIFY_RESULT: ${{ needs.classify.result }}
+          CONTENT_RESULT: ${{ needs.content.result }}
+          CHECK_RESULT: ${{ needs.check.result }}
+          PUBLISH_RESULT: ${{ needs.publish.result }}
+        run: |
+          set -euo pipefail
+          [[ "$CLASSIFY_RESULT" == success ]]
+          if [[ "$ROUTE" == content ]]; then
+            [[ "$CONTENT_RESULT" == success && "$CHECK_RESULT" == skipped && "$PUBLISH_RESULT" == skipped ]]
+          elif [[ "$ROUTE" == full ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+              [[ "$CHECK_RESULT" == success && "$PUBLISH_RESULT" == skipped ]]
+            else
+              [[ "$PUBLISH_RESULT" == success && "$CHECK_RESULT" == skipped ]]
+            fi
+            [[ "$CONTENT_RESULT" == success || "$CONTENT_RESULT" == skipped ]]
+          else
+            exit 1
+          fi
   deploy:
-    needs: publish
+    needs: [publish, ci-gate]
     if: >-
       github.ref == 'refs/heads/main' &&
       ((github.event_name == 'workflow_dispatch' && inputs.mode != 'build') ||
