@@ -8,574 +8,807 @@
     "section": "150.5"
   },
   "complete": false,
-  "note": "Рабочая декомпозиция нормативного текста, не дословная копия и не исчерпывающий атомарный перечень. Покрытие не подтверждено.",
+  "note": "Рабочая декомпозиция нормативного текста, не дословная копия и не исчерпывающий атомарный перечень. Покрытие не подтверждено. Связи — предварительные примеры, не исчерпывающая экспертиза; отсутствие связи означает кандидата на пробел, а не доказанное отсутствие знания.",
   "requirements": [
     {
       "id": "world-intro-01",
       "section": "150.5.1.1",
       "title": "Периодизация Нового времени",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-early-modern"
+      ]
     },
     {
       "id": "world-intro-02",
       "section": "150.5.1.1",
       "title": "Исторические источники эпохи",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-historical-sources",
+        "h7-w1-written-sources",
+        "h7-w1-material-sources"
+      ]
     },
     {
       "id": "discoveries-01",
       "section": "150.5.1.2",
       "title": "Морские маршруты и мотивы экспедиций",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-columbus",
+        "h7-w1-gama",
+        "h7-w1-magellan-start",
+        "h7-w1-magellan-end"
+      ]
     },
     {
       "id": "discoveries-02",
       "section": "150.5.1.2",
       "title": "Колониальные завоевания и договоры",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-cortes",
+        "h7-w1-pizarro",
+        "h7-w1-tordesillas"
+      ]
     },
     {
       "id": "discoveries-03",
       "section": "150.5.1.2",
       "title": "Североамериканская колонизация",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-jamestown"
+      ]
     },
     {
       "id": "discoveries-04",
       "section": "150.5.1.2",
       "title": "Северо-восточный морской путь",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-barents"
+      ]
     },
     {
       "id": "discoveries-05",
       "section": "150.5.1.2",
       "title": "Последствия океанской экспансии",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w1-columbian-exchange",
+        "h7-w1-price-revolution",
+        "h7-w3-slave-trade"
+      ]
     },
     {
       "id": "europe-01",
       "section": "150.5.1.3",
       "title": "Техника и металлургия",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-blast-furnace",
+        "h7-w2-water-power",
+        "h7-w2-mining-technology"
+      ]
     },
     {
       "id": "europe-02",
       "section": "150.5.1.3",
       "title": "Мануфактуры и рынки",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-capitalism",
+        "h7-w2-world-market",
+        "h7-w2-bank",
+        "h7-w2-voc"
+      ]
     },
     {
       "id": "europe-03",
       "section": "150.5.1.3",
       "title": "Изменения сословий и быта",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-estate",
+        "h7-w2-bourgeoisie",
+        "h7-w2-enclosure"
+      ]
     },
     {
       "id": "europe-04",
       "section": "150.5.1.3",
       "title": "Реформация и религиозные конфликты",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-lutheranism",
+        "h7-w2-calvinism",
+        "h7-w2-trent-decisions"
+      ]
     },
     {
       "id": "europe-05",
       "section": "150.5.1.3",
       "title": "Габсбурги и колониальные империи",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-charles-v",
+        "h7-w2-philip-ii",
+        "h7-w2-habsburg-lands"
+      ]
     },
     {
       "id": "europe-06",
       "section": "150.5.1.3",
       "title": "Нидерландская революция",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-dutch-revolt"
+      ]
     },
     {
       "id": "europe-07",
       "section": "150.5.1.3",
       "title": "Французская монархия",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-richelieu",
+        "h7-w2-louis-xiv",
+        "h7-w2-fronde"
+      ]
     },
     {
       "id": "europe-08",
       "section": "150.5.1.3",
       "title": "Англия при Тюдорах",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-henry-viii",
+        "h7-w2-elizabeth-i"
+      ]
     },
     {
       "id": "europe-09",
       "section": "150.5.1.3",
       "title": "Английские революции",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-cromwell",
+        "h7-w2-english-revolution-causes"
+      ]
     },
     {
       "id": "europe-10",
       "section": "150.5.1.3",
       "title": "Речь Посполитая",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-commonwealth",
+        "h7-w2-sejm"
+      ]
     },
     {
       "id": "europe-11",
       "section": "150.5.1.3",
       "title": "Европейские войны и дипломатия",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-war-stages",
+        "h7-w2-westphalia-effects"
+      ]
     },
     {
       "id": "europe-12",
       "section": "150.5.1.3",
       "title": "Италия и славянские земли",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-florence"
+      ]
     },
     {
       "id": "europe-13",
       "section": "150.5.1.3",
       "title": "Возрождение и литература",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-leonardo",
+        "h7-w2-humanism",
+        "h7-w2-hamlet"
+      ]
     },
     {
       "id": "europe-14",
       "section": "150.5.1.3",
       "title": "Барокко и классицизм",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-baroque",
+        "h7-w2-classicism",
+        "h7-w2-rubens"
+      ]
     },
     {
       "id": "europe-15",
       "section": "150.5.1.3",
       "title": "Наука и рационализм",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w2-copernicus",
+        "h7-w2-kepler",
+        "h7-w2-newton",
+        "h7-w2-descartes"
+      ]
     },
     {
       "id": "asia-africa-01",
       "section": "150.5.1.4",
       "title": "Османское управление и войско",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-suleiman",
+        "h7-w3-timar",
+        "h7-w3-divan"
+      ]
     },
     {
       "id": "asia-africa-02",
       "section": "150.5.1.4",
       "title": "Сефевидский Иран",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-ismail",
+        "h7-w3-abbas-reform"
+      ]
     },
     {
       "id": "asia-africa-03",
       "section": "150.5.1.4",
       "title": "Могольская Индия и европейские компании",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-babur",
+        "h7-w3-akbar",
+        "h7-w2-voc"
+      ]
     },
     {
       "id": "asia-africa-04",
       "section": "150.5.1.4",
       "title": "Китай при Мин и Цин",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-ming",
+        "h7-w3-qing",
+        "h7-w3-li-zicheng"
+      ]
     },
     {
       "id": "asia-africa-05",
       "section": "150.5.1.4",
       "title": "Японское объединение и внешние связи",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-tokugawa",
+        "h7-w3-sakoku",
+        "h7-w3-dejima"
+      ]
     },
     {
       "id": "asia-africa-06",
       "section": "150.5.1.4",
       "title": "Культура восточных стран",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-taj-mahal"
+      ]
     },
     {
       "id": "asia-africa-07",
       "section": "150.5.1.4",
       "title": "Северная Африка и океанская торговля",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-w3-selim-egypt",
+        "h7-w3-saharan-trade",
+        "h7-w3-african-coastal-trade"
+      ]
     },
     {
       "id": "russia16-01",
       "section": "150.5.2.1",
       "title": "Регентство и боярские группировки",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-elena-glinskaya",
+        "h7-r1-boyar-rule"
+      ]
     },
     {
       "id": "russia16-02",
       "section": "150.5.2.1",
       "title": "Царский титул и советники",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-coronation",
+        "h7-r1-chosen-council"
+      ]
     },
     {
       "id": "russia16-03",
       "section": "150.5.2.1",
       "title": "Центральные, местные и налоговые реформы",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-money-reform",
+        "h7-r1-sudebnik",
+        "h7-r1-zemstvo-reform"
+      ]
     },
     {
       "id": "russia16-04",
       "section": "150.5.2.1",
       "title": "Военная организация",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-streltsy",
+        "h7-r1-service-code"
+      ]
     },
     {
       "id": "russia16-05",
       "section": "150.5.2.1",
       "title": "Поволжье и южные рубежи",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-kazan-capture",
+        "h7-r1-astrakhan-annexation",
+        "h7-r1-molodi"
+      ]
     },
     {
       "id": "russia16-06",
       "section": "150.5.2.1",
       "title": "Ливонская война",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-livonian-war-start",
+        "h7-r1-plussa"
+      ]
     },
     {
       "id": "russia16-07",
       "section": "150.5.2.1",
       "title": "Западная Сибирь",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-ermak",
+        "h7-r3-yasak",
+        "h7-r1-tobolsk"
+      ]
     },
     {
       "id": "russia16-08",
       "section": "150.5.2.1",
       "title": "Сословия и закрепощение",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-boyar",
+        "h7-r1-yuriev-day",
+        "h7-r1-urochnye-leta"
+      ]
     },
     {
       "id": "russia16-09",
       "section": "150.5.2.1",
       "title": "Народы и конфессии",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-kazan-khanate",
+        "h7-r1-patriarchate"
+      ]
     },
     {
       "id": "russia16-10",
       "section": "150.5.2.1",
       "title": "Опричнина",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-oprichnina",
+        "h7-r1-oprichnina-causes"
+      ]
     },
     {
       "id": "russia16-11",
       "section": "150.5.2.1",
       "title": "Конец династии Рюриковичей",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-fedor-death",
+        "h7-r1-dynastic-crisis"
+      ]
     },
     {
       "id": "russia16-12",
       "section": "150.5.2.1",
       "title": "Архитектура и искусство",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-pokrovsky-cathedral",
+        "h7-r1-tent-architecture"
+      ]
     },
     {
       "id": "russia16-13",
       "section": "150.5.2.1",
       "title": "Публицистика и книгопечатание",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-kurbsky",
+        "h7-r1-apostol",
+        "h7-r1-domostroy"
+      ]
     },
     {
       "id": "russia16-14",
       "section": "150.5.2.1",
       "title": "Технические знания",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r1-pishchal"
+      ]
     },
     {
       "id": "troubles-01",
       "section": "150.5.2.2",
       "title": "Годунов и голод",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-godunov-election",
+        "h7-r2-famine-period"
+      ]
     },
     {
       "id": "troubles-02",
       "section": "150.5.2.2",
       "title": "Самозванцы",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-false-dmitry-i",
+        "h7-r2-false-dmitry-ii"
+      ]
     },
     {
       "id": "troubles-03",
       "section": "150.5.2.2",
       "title": "Шуйский и Болотников",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-vasily-shuisky",
+        "h7-r2-bolotnikov"
+      ]
     },
     {
       "id": "troubles-04",
       "section": "150.5.2.2",
       "title": "Интервенция и оборона монастыря и Смоленска",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-smolensk-defense",
+        "h7-r2-swedish-intervention"
+      ]
     },
     {
       "id": "troubles-05",
       "section": "150.5.2.2",
       "title": "Семибоярщина и иностранные гарнизоны",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-seven-boyars",
+        "h7-r2-moscow-occupation"
+      ]
     },
     {
       "id": "troubles-06",
       "section": "150.5.2.2",
       "title": "Ополчения и освобождение Москвы",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-minin",
+        "h7-r2-pozharsky",
+        "h7-r2-moscow-liberation"
+      ]
     },
     {
       "id": "troubles-07",
       "section": "150.5.2.2",
       "title": "Избрание Романова",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-mikhail-election"
+      ]
     },
     {
       "id": "troubles-08",
       "section": "150.5.2.2",
       "title": "Казачьи выступления и мирные соглашения",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-stolbovo",
+        "h7-r2-deulino"
+      ]
     },
     {
       "id": "troubles-09",
       "section": "150.5.2.2",
       "title": "Последствия Смуты",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-smuta-economic-effects",
+        "h7-r2-smuta-social-effects"
+      ]
     },
     {
       "id": "russia17-01",
       "section": "150.5.2.3",
       "title": "Восстановление хозяйства и торговля",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-romanov-recovery",
+        "h7-r3-national-market",
+        "h7-r3-manufactory"
+      ]
     },
     {
       "id": "russia17-02",
       "section": "150.5.2.3",
       "title": "Сословия и сельская жизнь",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-serf",
+        "h7-r3-bobyli",
+        "h7-r3-luda"
+      ]
     },
     {
       "id": "russia17-03",
       "section": "150.5.2.3",
       "title": "Михаил Романов и Филарет",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r2-mikhail-romanov",
+        "h7-r2-filaret"
+      ]
     },
     {
       "id": "russia17-04",
       "section": "150.5.2.3",
       "title": "Центральная и местная администрация",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-local-admin",
+        "h7-r3-sobor-decline"
+      ]
     },
     {
       "id": "russia17-05",
       "section": "150.5.2.3",
       "title": "Армейские преобразования",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-new-order-regiments",
+        "h7-r3-reiters"
+      ]
     },
     {
       "id": "russia17-06",
       "section": "150.5.2.3",
       "title": "Алексей Михайлович и крепостное право",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-alexei",
+        "h7-r3-sobornoe"
+      ]
     },
     {
       "id": "russia17-07",
       "section": "150.5.2.3",
       "title": "Никон и раскол",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-nikon",
+        "h7-r3-avvakum",
+        "h7-r3-schism"
+      ]
     },
     {
       "id": "russia17-08",
       "section": "150.5.2.3",
       "title": "Городские и казачьи восстания",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-salt-riot",
+        "h7-r3-copper-riot",
+        "h7-r3-razin-start"
+      ]
     },
     {
       "id": "russia17-09",
       "section": "150.5.2.3",
       "title": "Смоленская война",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-smolensk-war-start",
+        "h7-r3-polyanovka"
+      ]
     },
     {
       "id": "russia17-10",
       "section": "150.5.2.3",
       "title": "Гетманщина и польская война",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-pereyaslav",
+        "h7-r3-andrusovo"
+      ]
     },
     {
       "id": "russia17-11",
       "section": "150.5.2.3",
       "title": "Шведская война",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-kardis"
+      ]
     },
     {
       "id": "russia17-12",
       "section": "150.5.2.3",
       "title": "Южные укрепления и османские войны",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-chigirin",
+        "h7-r3-bakhchisarai-peace"
+      ]
     },
     {
       "id": "russia17-13",
       "section": "150.5.2.3",
       "title": "Сибирские экспедиции и Китай",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-dezhnev",
+        "h7-r3-nerchinsk"
+      ]
     },
     {
       "id": "russia17-14",
       "section": "150.5.2.3",
       "title": "Калмыцкое ханство и межэтнические отношения",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-kalmyk-khanate",
+        "h7-r3-kalmyk-relations",
+        "h7-r3-ayuka"
+      ]
     },
     {
       "id": "russia17-15",
       "section": "150.5.2.3",
       "title": "Фёдор Алексеевич и реформы",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-fedor-reforms",
+        "h7-r3-mestnichestvo-end"
+      ]
     },
     {
       "id": "russia17-16",
       "section": "150.5.2.3",
       "title": "Литература и образование",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-academy",
+        "h7-r3-simeon-polotsky"
+      ]
     },
     {
       "id": "russia17-17",
       "section": "150.5.2.3",
       "title": "Архитектура и живопись",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-ushakov",
+        "h7-r3-new-jerusalem"
+      ]
     },
     {
       "id": "russia17-18",
       "section": "150.5.2.3",
       "title": "Светская культура и быт",
       "regional": false,
-      "review": "pending",
-      "material_ids": []
+      "review": "candidate",
+      "material_ids": [
+        "h7-r3-theatre",
+        "h7-r3-estate-life"
+      ]
     },
     {
       "id": "regional-01",
       "section": "150.5.3",
       "title": "Региональная история XX–XXI веков (зависит от региона)",
       "regional": true,
-      "review": "pending",
+      "review": "regional_pending",
       "material_ids": []
     }
   ]
