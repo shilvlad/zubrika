@@ -23,17 +23,44 @@ permissions:
   contents: read
 concurrency:
   group: zubrika-${{ github.event_name == 'pull_request' && github.ref || 'dev-release' }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  classify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      route: ${{ steps.route.outputs.route }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test routing policy
+        run: python3 deploy/scripts/test_classify_ci.py
+      - name: Classify exact change
+        id: route
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python3 deploy/scripts/classify_ci.py
+  content:
+    needs: classify
+    if: needs.classify.outputs.route == 'content'
+    uses: ./.github/workflows/content-check.yml
+    permissions:
+      contents: read
   check:
-    if: github.event_name == 'pull_request'
+    needs: classify
+    if: github.event_name == 'pull_request' && needs.classify.outputs.route != 'content'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
     with:
       publish: false
   publish:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: classify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.classify.outputs.route != 'content'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
