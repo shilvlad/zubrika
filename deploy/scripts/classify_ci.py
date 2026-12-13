@@ -16,16 +16,20 @@ def main():
     base = os.environ.get("BASE_SHA", "")
     head = os.environ.get("HEAD_SHA", "")
     route = "full"
+    verify_fast_path = True
     if event in {"push", "pull_request"} and all(re.fullmatch(r"[0-9a-f]{40}", x) and int(x, 16) for x in (base, head)):
         try:
             # Disable rename detection so both old and new paths are classified.
             diff = subprocess.check_output(["git", "diff", "--no-renames", "--name-only", "-z", base, head])
-            route = classify([p.decode("utf-8") for p in diff.split(b"\0") if p])
+            paths = [p.decode("utf-8") for p in diff.split(b"\0") if p]
+            route = classify(paths)
+            verify_fast_path = any(p.startswith((".github/workflows/", "deploy/scripts/")) for p in paths)
         except (subprocess.CalledProcessError, UnicodeError):
             pass
     print("CI route:", route)
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:
         print("route=" + route, file=out)
+        print("verify_fast_path=" + str(verify_fast_path).lower(), file=out)
 
 if __name__ == "__main__":
     main()
