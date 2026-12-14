@@ -141,3 +141,42 @@ test('Статистика и история завершённой контро
  await expect(page.getByText(/^Контрольные: .* \/ 10 верно$/)).toBeVisible();
  await button(page,'Результат').click();await expect(page.getByRole('heading',{name:/^Результат: /})).toBeVisible();
 });
+
+test('Уведомление о сохранении профиля исчезает по таймеру и при навигации',async({student:page})=>{
+ await visit(page,'profile','Профиль');
+ const notice=page.getByText('Настройки сохранены.',{exact:true});
+ await button(page,'Сохранить').click();
+ await expect(notice).toBeVisible();
+ await expect(notice).toHaveCount(0,{timeout:6000});
+ await button(page,'Сохранить').click();
+ await expect(notice).toBeVisible();
+ await visit(page,'home','Главная');
+ await expect(notice).toHaveCount(0);
+ await visit(page,'profile','Профиль');
+ await expect(notice).toHaveCount(0);
+ await button(page,'Сохранить').click();
+ await expect(notice).toBeVisible();
+});
+test('Поздний ответ сохранения профиля не показывает сообщение на другой странице',async({student:page})=>{
+ await visit(page,'profile','Профиль');
+ let release!:()=>void;
+ const gate=new Promise<void>(resolve=>{release=resolve;});
+ const pattern='**/api/v1/profile';
+ await page.route(pattern,async route=>{
+  if(route.request().method()!=='PUT'){await route.continue();return;}
+  await gate;
+  await route.continue();
+ });
+ try{
+  const sent=page.waitForRequest(r=>r.url().endsWith('/api/v1/profile')&&r.method()==='PUT');
+  const response=page.waitForResponse(r=>r.url().endsWith('/api/v1/profile')&&r.request().method()==='PUT');
+  await button(page,'Сохранить').click();
+  await sent;
+  await visit(page,'home','Главная');
+  release();
+  expect((await response).status()).toBe(200);
+  await visit(page,'profile','Профиль');
+  await expect(button(page,'Сохранить')).toBeEnabled();
+  await expect(page.getByText('Настройки сохранены.',{exact:true})).toHaveCount(0);
+ }finally{release();await page.unroute(pattern);}
+});

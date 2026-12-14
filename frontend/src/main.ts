@@ -76,11 +76,11 @@ createApp({
       return h("section",{class:"settings-card"},[
         h("h2","Удаление аккаунта"),
         h("p",{class:"hint"},"Аккаунт, личные наборы (включая опубликованные), прогресс и история будут удалены без возможности восстановления. Резервные копии удаляются по регламенту хранения."),
-        button("Запросить подтверждение удаления",()=>void act(async()=>{
+        button("Запросить подтверждение удаления",()=>void act(async generation=>{
           const result=await api<{test_deletion_token?:string}>("/profile/delete/request","POST",{});
           deletionRequested.value=true;deletionConfirmed.value=false;
           deletionToken.value=result.test_deletion_token??"";
-          message.value="Подтвердите удаление по ссылке из письма.";
+          if(generation===noticeGeneration)message.value="Подтвердите удаление по ссылке из письма.";
         })),
         deletionRequested.value?h("div",[
           testEmail.value?field("Тестовый код удаления",deletionToken,{autocomplete:"off",maxlength:43}):h("p",{class:"hint"},"Откройте ссылку из письма в браузере, в котором выполнен вход."),
@@ -102,6 +102,25 @@ createApp({
     const mode = ref<Mode>("login"), email = ref(""), password = ref(""), name = ref(""), grade = ref(7);
     const timezone=ref("Europe/Moscow"), dailyLimit=ref(20), requireRating=ref(true),honorExclusions=ref(false);
     const theme = ref<Profile["theme"]>("system"), token = ref(""), message = ref(""), error = ref("");
+    let noticeGeneration=0, successTimer:ReturnType<typeof setTimeout>|undefined;
+    function clearGlobalNotice(){
+      if(successTimer!==undefined){clearTimeout(successTimer);successTimer=undefined;}
+      message.value="";error.value="";
+    }
+    function showPageSuccess(value:string,generation:number){
+      if(generation!==noticeGeneration||!profile.value)return;
+      clearGlobalNotice();message.value=value;
+      successTimer=setTimeout(()=>{
+        successTimer=undefined;
+        if(generation===noticeGeneration&&message.value===value)message.value="";
+      },3000);
+    }
+    watch(page,()=>{
+      noticeGeneration++;
+      // Keep login/verification instructions visible in the authentication shell.
+      if(profile.value)clearGlobalNotice();
+    },{flush:"sync"});
+    onUnmounted(()=>{noticeGeneration++;clearGlobalNotice();});
     const subjects = ref<Subject[]>([]), selectedSubject = ref("history"), catalogGrade = ref(7);
     const catalog = ref<Catalog|null>(null), catalogError = ref(""), catalogLoading = ref(false);
     let catalogRequest = 0;
@@ -362,12 +381,16 @@ createApp({
       finally { ready.value = true; }
     }
     onMounted(refresh);
-    async function act(action: () => Promise<void>) {
-      busy.value = true; error.value = ""; message.value = "";
-      try { await action(); } catch (e) { error.value = e instanceof Error ? e.message : "Ошибка запроса."; }
+    async function act(action: (generation:number) => Promise<void>) {
+      if(busy.value)return;
+      const generation=noticeGeneration, authenticated=!!profile.value;
+      busy.value = true; clearGlobalNotice();
+      try { await action(generation); } catch (e) {
+        if(!authenticated||generation===noticeGeneration)error.value = e instanceof Error ? e.message : "Ошибка запроса.";
+      }
       finally { busy.value = false; }
     }
-    function switchMode(value: Mode) { mode.value = value; error.value = ""; message.value = ""; }
+    function switchMode(value: Mode) { mode.value = value; clearGlobalNotice(); }
     const submit = () => act(async () => {
       if (mode.value === "vk-enroll") {
         try{await api("/auth/oauth/vk/enrollment","POST",{email:email.value});}catch(e){throw new Error((e instanceof Error&&e.message.includes("Конфликт"))?"Этот email или VK ID уже используется. Войдите в существующий аккаунт и привяжите VK в профиле.":e instanceof Error?e.message:"Не удалось завершить регистрацию.");}
@@ -393,7 +416,7 @@ createApp({
     const gradeField = () => h("label",["Класс изучаемых материалов",h("select",{value:grade.value,onChange:(e:Event)=>grade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},String(i+5))))]);
     const button = (label:string, action:()=>void) => h("button",{type:"button",disabled:busy.value,onClick:action},label);
     function alertPanel(){return [error.value?h("p",{role:"alert",class:"error notice"},error.value):null,message.value?h("p",{role:"status",class:"ok notice"},message.value):null];}
-    function profilePanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async()=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value,require_card_rating:requireRating.value,honor_exclusions:honorExclusions.value}));message.value="Настройки сохранены.";});}},[
+    function profilePanel(){return h("form",{onSubmit:(e:Event)=>{e.preventDefault();void act(async generation=>{setProfile(await api<Profile>("/profile","PUT",{display_name:name.value,current_grade:grade.value,theme:theme.value,timezone:timezone.value,daily_review_limit:dailyLimit.value,require_card_rating:requireRating.value,honor_exclusions:honorExclusions.value}));showPageSuccess("Настройки сохранены.",generation);});}},[
         h("h2","Личный кабинет"),h("p",profile.value?.email),field("Псевдоним (необязательно)",name,{maxlength:60}),gradeField(),
         h("label",["Тема",h("select",{value:theme.value,onChange:(e:Event)=>theme.value=(e.target as HTMLSelectElement).value as Profile["theme"]},[h("option",{value:"system"},"Системная"),h("option",{value:"light"},"Светлая"),h("option",{value:"dark"},"Тёмная")])]),
         field("Часовой пояс (IANA)",timezone,{required:true,maxlength:64,placeholder:"Europe/Moscow"}),
