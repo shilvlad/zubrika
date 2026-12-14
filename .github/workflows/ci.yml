@@ -32,7 +32,7 @@ jobs:
       route: ${{ steps.route.outputs.route }}
       verify_fast_path: ${{ steps.route.outputs.verify_fast_path }}
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -119,11 +119,11 @@ jobs:
       GHCR_USER: "${{ vars.DEV_GHCR_USER || github.actor }}"
       MODE: "${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'deploy' }}"
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
       - name: Restore Ansible pip cache
-        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
         with:
           path: ~/.cache/pip
           key: pip-ansible-ubuntu24-${{ runner.arch }}-${{ hashFiles('deploy/ansible/requirements.txt') }}

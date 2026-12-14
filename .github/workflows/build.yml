@@ -11,15 +11,20 @@ on:
       frontend:
         value: "${{ jobs.build.outputs.frontend }}"
       schema:
-        value: "${{ jobs.build.outputs.schema }}"
+        value: "${{ jobs.images.outputs.schema }}"
 jobs:
-  build:
+  images:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     outputs:
-      backend: "${{ steps.push.outputs.backend }}"
-      frontend: "${{ steps.push.outputs.frontend }}"
       schema: "${{ steps.images.outputs.schema }}"
+      backend_source: "${{ steps.images.outputs.backend_source }}"
+      frontend_source: "${{ steps.images.outputs.frontend_source }}"
+      backend_reused: "${{ steps.images.outputs.backend_reused }}"
+      frontend_reused: "${{ steps.images.outputs.frontend_reused }}"
+      backend_id: "${{ steps.bundle.outputs.backend_id }}"
+      frontend_id: "${{ steps.bundle.outputs.frontend_id }}"
+      bundle_name: "${{ steps.bundle.outputs.bundle_name }}"
     env:
       POSTGRES_PASSWORD: ci-only-password
       HTTP_BIND: 127.0.0.1
@@ -31,31 +36,16 @@ jobs:
       FRONTEND_IMAGE: zubrika-frontend:ci
       PUBLISH: "${{ inputs.publish }}"
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
       - name: Restore BuildKit layer cache
-        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
         with:
           path: ${{ runner.temp }}/zubrika-build-cache
           key: buildkit-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('backend/**', 'frontend/**') }}
           restore-keys: |
             buildkit-v1-${{ runner.os }}-${{ runner.arch }}-
-      - name: Restore Ansible pip cache
-        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
-        with:
-          path: ~/.cache/pip
-          key: pip-ansible-ubuntu24-${{ runner.arch }}-${{ hashFiles('deploy/ansible/requirements.txt') }}
-          restore-keys: |
-            pip-ansible-ubuntu24-${{ runner.arch }}-
-      - name: Restore Trivy database cache
-        if: inputs.publish
-        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
-        with:
-          path: ${{ runner.temp }}/zubrika-trivy-cache
-          key: trivy-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: |
-            trivy-v1-${{ runner.os }}-
       - name: Authenticate to private registry (trusted main only)
         if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
@@ -69,11 +59,69 @@ jobs:
       - name: Build changed images or reuse verified component images
         id: images
         run: bash deploy/scripts/ci-build.sh
+      - name: Export immutable candidate images
+        id: bundle
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/candidate-images"
+          cd "$RUNNER_TEMP/candidate-images"
+          echo "bundle_name=candidate-images-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+          echo "backend_id=$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" >> "$GITHUB_OUTPUT"
+          echo "frontend_id=$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" >> "$GITHUB_OUTPUT"
+          docker save "$BACKEND_IMAGE" "$FRONTEND_IMAGE" | gzip -1 > images.tar.gz
+          sha256sum images.tar.gz > SHA256SUMS
+      - name: Upload candidate images for isolated tests
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: ${{ steps.bundle.outputs.bundle_name }}
+          path: ${{ runner.temp }}/candidate-images
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+      - name: Cleanup registry credentials
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-registry"
+  application:
+    needs: images
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: "18080"
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      APP_VERSION: "${{ github.sha }}"
+      BACKEND_IMAGE: zubrika-backend:ci
+      FRONTEND_IMAGE: zubrika-frontend:ci
+      PUBLISH: "${{ inputs.publish }}"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Download exact candidate images from this run
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: ${{ needs.images.outputs.bundle_name }}
+          path: ${{ runner.temp }}/candidate-images
+      - name: Verify and load candidate images
+        env:
+          BACKEND_ID: "${{ needs.images.outputs.backend_id }}"
+          FRONTEND_ID: "${{ needs.images.outputs.frontend_id }}"
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/candidate-images"
+          sha256sum -c SHA256SUMS
+          docker load -i images.tar.gz
+          [[ "$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" == "$BACKEND_ID" ]]
+          [[ "$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" == "$FRONTEND_ID" ]]
       - name: Backend unit tests against release image
         run: docker run --rm -v "$PWD/backend/tests:/app/tests:ro" "$BACKEND_IMAGE" python -m unittest discover -s tests -v
       - name: Integration test exact release images and migrations
         env:
-          SCHEMA_REVISION: "${{ steps.images.outputs.schema }}"
+          SCHEMA_REVISION: "${{ needs.images.outputs.schema }}"
         run: |
           set -euo pipefail
           docker compose up -d --wait --wait-timeout 120 db
@@ -84,25 +132,100 @@ jobs:
           curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[1] and x["version"]==sys.argv[2], x' "$SCHEMA_REVISION" "$GITHUB_SHA"
           curl --fail --silent --show-error http://127.0.0.1:18080/api/v1/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
           curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
-      - name: Verify PROD runtime restrictions on disposable CI stack
+      - name: Test transactional CSV import on isolated DB
+        run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
+      - name: Test user registration and profile on isolated DB
+        run: python3 deploy/scripts/test_identity_flow.py
+      - name: Test web import RBAC and transaction flow
+        run: |
+          python3 deploy/scripts/test_web_import.py student
+          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
+          python3 deploy/scripts/test_web_import.py admin
+          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
+          python3 deploy/scripts/test_web_import.py student
+      - name: Test assessment generator, training, exam and statistics
+        run: |
+          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_assessment_fixture.py
+          python3 deploy/scripts/test_assessment_flow.py
+      - name: Test configurable RBAC and moderator isolation
+        run: |
+          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
+          python3 deploy/scripts/test_rbac_flow.py
+          python3 deploy/scripts/test_personal_flow.py
+          python3 deploy/scripts/test_final_p1_flow.py
+          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
+      - name: Seed dedicated E2E administrator on isolated CI stack
+        run: |
+          python3 deploy/scripts/ui-admin.py
+          docker compose exec -T backend python -m app.modules.identity.roles grant e2e-admin@example.com
+      - name: Restore npm download cache
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
+        with:
+          path: ~/.npm
+          key: npm-e2e-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('e2e/package-lock.json') }}
+          restore-keys: |
+            npm-e2e-v1-${{ runner.os }}-${{ runner.arch }}-
+      - name: Restore Playwright browser cache
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-ubuntu24-v1-${{ runner.arch }}-${{ hashFiles('e2e/package-lock.json') }}
+      - name: Install locked Playwright dependencies
+        working-directory: e2e
+        run: |
+          npm ci --no-audit --no-fund --prefer-offline
+          npx playwright install --with-deps chromium webkit
+      - name: E2E browser regression on isolated release stack
+        working-directory: e2e
+        run: npx playwright test --project=desktop-chromium --project=iphone
+      - name: Upload UI failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: ui-diagnostics
+          path: |
+            e2e/playwright-report/
+            e2e/test-results/
+          retention-days: 7
+      - name: Cleanup integration containers
+        if: always()
+        run: docker compose down -v --remove-orphans
+  editorial:
+    needs: images
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: "18080"
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      APP_VERSION: "${{ github.sha }}"
+      BACKEND_IMAGE: zubrika-backend:ci
+      FRONTEND_IMAGE: zubrika-frontend:ci
+      PUBLISH: "${{ inputs.publish }}"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Download exact candidate images from this run
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: ${{ needs.images.outputs.bundle_name }}
+          path: ${{ runner.temp }}/candidate-images
+      - name: Verify and load candidate images
+        env:
+          BACKEND_ID: "${{ needs.images.outputs.backend_id }}"
+          FRONTEND_ID: "${{ needs.images.outputs.frontend_id }}"
         run: |
           set -euo pipefail
-          prod=(docker compose -f compose.yaml -f deploy/compose.prod.yaml)
-          export COMPOSE_PROJECT_NAME=zubrika-prod-policy HTTP_PORT=18082
-          trap '"${prod[@]}" down -v --remove-orphans' EXIT
-          "${prod[@]}" up -d --wait --wait-timeout 120 db
-          "${prod[@]}" run --rm --no-deps -T backend alembic upgrade head
-          "${prod[@]}" up -d --wait --wait-timeout 180
-          curl -fsS http://127.0.0.1:18082/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["database"]=="ok"'
-          curl -fsS http://127.0.0.1:18082/ | grep -F 'id="app"'
-          for part in backend frontend db; do
-            docker inspect "$("${prod[@]}" ps -q "$part")" | python3 -c 'import json,sys; h=json.load(sys.stdin)[0]["HostConfig"]; assert h["Memory"]>0 and h["PidsLimit"]>0 and h["NanoCpus"]>0 and "no-new-privileges:true" in h["SecurityOpt"] and "ALL" in h["CapDrop"]'
-          done
-          "${prod[@]}" exec -T db pg_dump -U zubrika -d zubrika -Fc > "$RUNNER_TEMP/prod-policy.dump"
-          "${prod[@]}" exec -T db pg_restore -l < "$RUNNER_TEMP/prod-policy.dump" >/dev/null
-          "${prod[@]}" restart db
-          "${prod[@]}" up -d --wait --wait-timeout 180
-          curl -fsS http://127.0.0.1:18082/health
+          cd "$RUNNER_TEMP/candidate-images"
+          sha256sum -c SHA256SUMS
+          docker load -i images.tar.gz
+          [[ "$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" == "$BACKEND_ID" ]]
+          [[ "$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" == "$FRONTEND_ID" ]]
       - name: Validate grade 7 editorial catalogue
         run: python3 deploy/scripts/assemble_grade7.py
       - name: Test grade 7 import in separate disposable stack
@@ -135,49 +258,71 @@ jobs:
           docker compose run --rm --no-deps -T -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/test_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
-      - name: Test transactional CSV import on isolated DB
-        run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
-      - name: Test user registration and profile on isolated DB
-        run: python3 deploy/scripts/test_identity_flow.py
-      - name: Test web import RBAC and transaction flow
-        run: |
-          python3 deploy/scripts/test_web_import.py student
-          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
-          python3 deploy/scripts/test_web_import.py admin
-          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
-          python3 deploy/scripts/test_web_import.py student
-      - name: Test assessment generator, training, exam and statistics
-        run: |
-          docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_assessment_fixture.py
-          python3 deploy/scripts/test_assessment_flow.py
-      - name: Test configurable RBAC and moderator isolation
-        run: |
-          docker compose exec -T backend python -m app.modules.identity.roles grant student@example.com
-          python3 deploy/scripts/test_rbac_flow.py
-          python3 deploy/scripts/test_personal_flow.py
-          python3 deploy/scripts/test_final_p1_flow.py
-          docker compose exec -T backend python -m app.modules.identity.roles revoke student@example.com
-      - name: Seed dedicated E2E administrator on isolated CI stack
-        run: |
-          python3 deploy/scripts/ui-admin.py
-          docker compose exec -T backend python -m app.modules.identity.roles grant e2e-admin@example.com
-      - name: Install Playwright UI test dependencies
-        working-directory: e2e
-        run: |
-          npm install --no-audit --no-fund
-          npx playwright install --with-deps chromium webkit
-      - name: E2E browser regression on isolated release stack
-        working-directory: e2e
-        run: npx playwright test --project=desktop-chromium --project=iphone
-      - name: Upload UI failure diagnostics
-        if: failure()
-        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+      - name: Cleanup integration containers
+        if: always()
+        run: docker compose down -v --remove-orphans
+  runtime-policy:
+    needs: images
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: "18080"
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      APP_VERSION: "${{ github.sha }}"
+      BACKEND_IMAGE: zubrika-backend:ci
+      FRONTEND_IMAGE: zubrika-frontend:ci
+      PUBLISH: "${{ inputs.publish }}"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
-          name: ui-diagnostics
-          path: |
-            e2e/playwright-report/
-            e2e/test-results/
-          retention-days: 7
+          persist-credentials: false
+      - name: Restore Ansible pip cache
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
+        with:
+          path: ~/.cache/pip
+          key: pip-ansible-ubuntu24-${{ runner.arch }}-${{ hashFiles('deploy/ansible/requirements.txt') }}
+          restore-keys: |
+            pip-ansible-ubuntu24-${{ runner.arch }}-
+      - name: Download exact candidate images from this run
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: ${{ needs.images.outputs.bundle_name }}
+          path: ${{ runner.temp }}/candidate-images
+      - name: Verify and load candidate images
+        env:
+          BACKEND_ID: "${{ needs.images.outputs.backend_id }}"
+          FRONTEND_ID: "${{ needs.images.outputs.frontend_id }}"
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/candidate-images"
+          sha256sum -c SHA256SUMS
+          docker load -i images.tar.gz
+          [[ "$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" == "$BACKEND_ID" ]]
+          [[ "$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" == "$FRONTEND_ID" ]]
+      - name: Verify PROD runtime restrictions on disposable CI stack
+        run: |
+          set -euo pipefail
+          prod=(docker compose -f compose.yaml -f deploy/compose.prod.yaml)
+          export COMPOSE_PROJECT_NAME=zubrika-prod-policy HTTP_PORT=18082
+          trap '"${prod[@]}" down -v --remove-orphans' EXIT
+          "${prod[@]}" up -d --wait --wait-timeout 120 db
+          "${prod[@]}" run --rm --no-deps -T backend alembic upgrade head
+          "${prod[@]}" up -d --wait --wait-timeout 180
+          curl -fsS http://127.0.0.1:18082/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["database"]=="ok"'
+          curl -fsS http://127.0.0.1:18082/ | grep -F 'id="app"'
+          for part in backend frontend db; do
+            docker inspect "$("${prod[@]}" ps -q "$part")" | python3 -c 'import json,sys; h=json.load(sys.stdin)[0]["HostConfig"]; assert h["Memory"]>0 and h["PidsLimit"]>0 and h["NanoCpus"]>0 and "no-new-privileges:true" in h["SecurityOpt"] and "ALL" in h["CapDrop"]'
+          done
+          "${prod[@]}" exec -T db pg_dump -U zubrika -d zubrika -Fc > "$RUNNER_TEMP/prod-policy.dump"
+          "${prod[@]}" exec -T db pg_restore -l < "$RUNNER_TEMP/prod-policy.dump" >/dev/null
+          "${prod[@]}" restart db
+          "${prod[@]}" up -d --wait --wait-timeout 180
+          curl -fsS http://127.0.0.1:18082/health
       - name: Test automatic PROD promotion gate
         run: python3 deploy/scripts/test_auto_prod.py
       - name: Test production administration inputs
@@ -200,6 +345,68 @@ jobs:
           "$RUNNER_TEMP/ansible/bin/ansible-playbook" -i 'localhost,' --syntax-check deploy/ansible/edge-auth.yml
           for script in deploy/scripts/*.sh; do bash -n "$script"; done
           python3 -m py_compile deploy/scripts/prepare_ssh.py deploy/scripts/check_schema.py deploy/scripts/prod_readiness.py
+      - name: Cleanup integration containers
+        if: always()
+        run: docker compose down -v --remove-orphans
+  build:
+    needs: [images, application, editorial, runtime-policy]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      backend: "${{ steps.push.outputs.backend }}"
+      frontend: "${{ steps.push.outputs.frontend }}"
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+      HTTP_BIND: 127.0.0.1
+      HTTP_PORT: "18080"
+      APP_ENV: local
+      AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
+      APP_VERSION: "${{ github.sha }}"
+      BACKEND_IMAGE: zubrika-backend:ci
+      FRONTEND_IMAGE: zubrika-frontend:ci
+      PUBLISH: "${{ inputs.publish }}"
+    steps:
+      - name: Require all independent checks
+        run: echo "Application, editorial and runtime-policy checks passed"
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Restore Trivy database cache
+        if: inputs.publish
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
+        with:
+          path: ${{ runner.temp }}/zubrika-trivy-cache
+          key: trivy-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            trivy-v1-${{ runner.os }}-
+      - name: Authenticate to private registry (trusted main only)
+        if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GHCR_TOKEN: "${{ github.token }}"
+        run: |
+          set -euo pipefail
+          export DOCKER_CONFIG="$RUNNER_TEMP/zubrika-registry"
+          mkdir -m 700 -p "$DOCKER_CONFIG"
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          echo "DOCKER_CONFIG=$DOCKER_CONFIG" >> "$GITHUB_ENV"
+      - name: Download exact candidate images from this run
+        if: inputs.publish
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: ${{ needs.images.outputs.bundle_name }}
+          path: ${{ runner.temp }}/candidate-images
+      - name: Verify and load candidate images
+        if: inputs.publish
+        env:
+          BACKEND_ID: "${{ needs.images.outputs.backend_id }}"
+          FRONTEND_ID: "${{ needs.images.outputs.frontend_id }}"
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/candidate-images"
+          sha256sum -c SHA256SUMS
+          docker load -i images.tar.gz
+          [[ "$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" == "$BACKEND_ID" ]]
+          [[ "$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" == "$FRONTEND_ID" ]]
       - name: Scan exact release images
         if: inputs.publish
         run: |
@@ -215,17 +422,17 @@ jobs:
         id: push
         if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
-          BACKEND_SOURCE: "${{ steps.images.outputs.backend_source }}"
-          FRONTEND_SOURCE: "${{ steps.images.outputs.frontend_source }}"
-          BACKEND_REUSED: "${{ steps.images.outputs.backend_reused }}"
-          FRONTEND_REUSED: "${{ steps.images.outputs.frontend_reused }}"
+          BACKEND_SOURCE: "${{ needs.images.outputs.backend_source }}"
+          FRONTEND_SOURCE: "${{ needs.images.outputs.frontend_source }}"
+          BACKEND_REUSED: "${{ needs.images.outputs.backend_reused }}"
+          FRONTEND_REUSED: "${{ needs.images.outputs.frontend_reused }}"
         run: bash deploy/scripts/ci-publish.sh
       - name: Record immutable release manifest
         if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           BACKEND: "${{ steps.push.outputs.backend }}"
           FRONTEND: "${{ steps.push.outputs.frontend }}"
-          SCHEMA: "${{ steps.images.outputs.schema }}"
+          SCHEMA: "${{ needs.images.outputs.schema }}"
         run: |
           python3 - <<'PY'
           import json, os
@@ -234,14 +441,11 @@ jobs:
           PY
       - name: Upload immutable release manifest
         if: inputs.publish && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: release-manifest
           path: release-manifest.json
           retention-days: 90
-      - name: Cleanup integration containers
-        if: always()
-        run: docker compose down -v --remove-orphans
       - name: Cleanup registry credentials
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-registry"

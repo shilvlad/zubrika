@@ -80,7 +80,7 @@ jobs:
       DEV_DOMAIN: "${{ vars.DEV_DOMAIN }}"
       ZUBRIKA_TARGET: prod
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
       - name: Verify successful main release and download manifest
@@ -97,7 +97,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 deploy/scripts/check_auto_prod.py
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           ref: "${{ env.RELEASE_SHA }}"
           persist-credentials: false
