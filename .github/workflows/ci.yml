@@ -99,9 +99,14 @@ jobs:
           fi
   deploy:
     needs: [publish, ci-gate]
+    # The unselected CI paths are intentionally skipped. Require the selected
+    # release build and aggregate gate explicitly rather than implicit success().
     if: >-
+      !cancelled() &&
+      needs.publish.result == 'success' &&
+      needs.ci-gate.result == 'success' &&
       github.ref == 'refs/heads/main' &&
-      ((github.event_name == 'workflow_dispatch' && inputs.mode != 'build') ||
+      ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'deploy' || inputs.mode == 'bootstrap')) ||
        (github.event_name == 'push' && vars.DEV_AUTO_DEPLOY == 'true' && vars.DEV_SERVER_HOST != ''))
     runs-on: ubuntu-24.04
     timeout-minutes: 35
