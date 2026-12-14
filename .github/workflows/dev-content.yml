@@ -83,7 +83,7 @@ jobs:
           set -euo pipefail
           git merge-base --is-ancestor "$CONTENT_SHA" HEAD
           git diff --quiet "$CONTENT_SHA" HEAD -- data/history/grade7 backend deploy/scripts/assemble_grade7.py
-          git rev-parse HEAD >> "$RUNNER_TEMP/checked-main"
+          git rev-parse HEAD > "$RUNNER_TEMP/checked-main"
           mkdir -p "$RUNNER_TEMP/publish"
           gh run download "$CONTENT_RUN" -n editorial-acceptance -D "$RUNNER_TEMP/publish/history"
           python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/reproduced"
