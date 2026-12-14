@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "source_url": "https://trojden.com/books/world-history/history-of-the-modern-age-xv-xvii-7-class-medinskii-2025/6",
+  "source_sections": [
+    "§ 4, пункты 1–7"
+  ],
+  "complete": false,
+  "note": "Первый этап аудита главы II. Доступная онлайн-копия издания 2025 года; проверка печатного оригинала и остальных параграфов не завершена. Рабочие группы требований не равны полной атомарной матрице.",
+  "requirements": [
+    {
+      "id": "world-ch2-p4-population",
+      "parent": "h7-w-p4",
+      "title": "Население и смертность",
+      "material_ids": [
+        "h7-w2-population-mortality",
+        "h7-w2-little-ice-age"
+      ],
+      "review": "partial",
+      "note": "Проверить также динамику численности населения."
+    },
+    {
+      "id": "world-ch2-p4-money",
+      "parent": "h7-w-p4",
+      "title": "Денежное хозяйство и торговля",
+      "material_ids": [
+        "h7-w2-price-revolution",
+        "h7-w2-mercantilism",
+        "h7-w2-protectionism",
+        "h7-w2-bank",
+        "h7-w2-exchange",
+        "h7-w2-world-market"
+      ],
+      "review": "partial",
+      "note": "Причины и последствия роста цен; роль торгового посредничества требует уточнения."
+    },
+    {
+      "id": "world-ch2-p4-industry",
+      "parent": "h7-w-p4",
+      "title": "Мануфактуры и капиталистическое производство",
+      "material_ids": [
+        "h7-w2-capital",
+        "h7-w2-capitalism",
+        "h7-w2-profit",
+        "h7-w2-capital-reinvestment",
+        "h7-w2-factory-system",
+        "h7-w2-central-manufactory",
+        "h7-w2-division-labor",
+        "h7-w2-wage-labor"
+      ],
+      "review": "partial",
+      "note": "Сравнение с цеховым ремеслом требует отдельной проверки."
+    },
+    {
+      "id": "world-ch2-p4-agriculture",
+      "parent": "h7-w-p4",
+      "title": "Аграрная революция и рыночное хозяйство",
+      "material_ids": [
+        "h7-w2-agrarian-revolution",
+        "h7-w2-marketability",
+        "h7-w2-specialization",
+        "h7-w2-western-farming"
+      ],
+      "review": "partial",
+      "note": "Повседневность сельского населения и условия аренды проверить дополнительно."
+    },
+    {
+      "id": "world-ch2-p4-regional",
+      "parent": "h7-w-p4",
+      "title": "Различия аграрного развития Европы",
+      "material_ids": [
+        "h7-w2-western-farming",
+        "h7-w2-eastern-serfdom"
+      ],
+      "review": "partial",
+      "note": "Сопоставление западных и центральноевропейских земель."
+    },
+    {
+      "id": "world-ch2-p4-city",
+      "parent": "h7-w-p4",
+      "title": "Городская жизнь и риски",
+      "material_ids": [
+        "h7-w2-urban-sanitation",
+        "h7-w2-great-fire-london",
+        "h7-w2-london-plague"
+      ],
+      "review": "partial",
+      "note": "Рост портовых городов и благоустройство требуют дополнительного покрытия."
+    }
+  ]
+}
