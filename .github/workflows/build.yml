@@ -255,6 +255,9 @@ jobs:
           for subject in russian mathematics physics geography; do cp -r "data/$subject/grade7" "$RUNNER_TEMP/grade7-pilot/$subject"; done
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$RUNNER_TEMP/grade7-pilot:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_pilot.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$RUNNER_TEMP/grade7-pilot:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_pilot.py
+          for attempt in 1 2; do
+            docker compose run --rm --no-deps -T -e APP_ENV=local -e EXPECTED_RELEASE_SHA="$GITHUB_SHA" -v "$PWD/data/geography/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_geography_grade7.py
+          done
           docker compose run --rm --no-deps -T -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/test_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
