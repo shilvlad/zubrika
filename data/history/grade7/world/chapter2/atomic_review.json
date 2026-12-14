@@ -5,6 +5,10 @@
     "§ 4, пункты 1–7",
     "§ 5, пункты 1–3",
     "§ 6, пункты 1–4",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
     "§ 11",
     "§ 12",
     "§ 13",
@@ -14,7 +18,7 @@
     "§ 19"
   ],
   "complete": false,
-  "note": "Первый этап аудита главы II. Доступная онлайн-копия издания 2025 года; проверка печатного оригинала и остальных параграфов не завершена. Рабочие группы требований не равны полной атомарной матрице. Дополнительно начата сверка § 5–6; онлайн-копии: /7 и /8 того же издания. Параграфы не закрыты полностью.",
+  "note": "Первый этап аудита главы II. Доступная онлайн-копия издания 2025 года; проверка печатного оригинала и остальных параграфов не завершена. Рабочие группы требований не равны полной атомарной матрице. Дополнительно начата сверка § 5–6; онлайн-копии: /7 и /8 того же издания. Параграфы не закрыты полностью. § 7–10: сверены заголовочные понятия, лица и события с существующими тематическими привязками; онлайн-копии /9–/12 того же издания. Пробелы перечислены как кандидаты на межпакетную проверку, не подтверждённые отсутствия. Полнота не установлена.",
   "requirements": [
     {
       "id": "world-ch2-p4-population",
@@ -198,6 +202,209 @@
       ],
       "review": "partial",
       "note": "Оставшиеся пункты § 6 требуют сверки; Франциск Ксаверий пока не добавлен."
+    },
+    {
+      "id": "world-ch2-p7-empire",
+      "parent": "h7-w-p7",
+      "title": "Имперские институты и власть князей",
+      "material_ids": [
+        "h7-w2-holy-roman-empire",
+        "h7-w2-reichstag",
+        "h7-w2-elector",
+        "h7-w2-imperial-fragmentation",
+        "h7-w2-charles-v",
+        "h7-w2-frederick-wise"
+      ],
+      "review": "partial",
+      "note": "Проверить различия княжеской и имперской централизации."
+    },
+    {
+      "id": "world-ch2-p7-peasant-war",
+      "parent": "h7-w-p7",
+      "title": "Крестьянская война и проекты преобразований",
+      "material_ids": [
+        "h7-w2-peasant-war",
+        "h7-w2-muntzer",
+        "h7-w2-twelve-articles",
+        "h7-w2-heilbronn-program",
+        "h7-w2-knights-revolt"
+      ],
+      "review": "partial",
+      "note": "Проверить причины, итоги и связь с Реформацией."
+    },
+    {
+      "id": "world-ch2-p7-habsburgs",
+      "parent": "h7-w-p7",
+      "title": "Габсбурги, Чехия, Венгрия и османское наступление",
+      "material_ids": [
+        "h7-w2-ferdinand-i",
+        "h7-w2-louis-ii-hungary",
+        "h7-w2-danubian-monarchy",
+        "h7-w2-habsburg-lands",
+        "h7-w2-mohacs",
+        "h7-w2-vienna",
+        "h7-w2-prague-revolt-1547",
+        "h7-w2-rudolf-ii",
+        "h7-w2-frederick-william",
+        "h7-w2-leopold-i",
+        "h7-w2-vienna-1683",
+        "h7-w2-holy-league-1684"
+      ],
+      "review": "partial",
+      "note": "Даты и ключевые имена из заголовка представлены; проверить причинные связи и развитие Бранденбурга."
+    },
+    {
+      "id": "world-ch2-p8-government",
+      "parent": "h7-w-p8",
+      "title": "Испанская монархия и сословия",
+      "material_ids": [
+        "h7-w2-charles-v",
+        "h7-w2-philip-ii",
+        "h7-w2-philip-iv",
+        "h7-w2-grandes",
+        "h7-w2-hidalgo",
+        "h7-w2-cortes",
+        "h7-w2-madrid-capital",
+        "h7-w2-escorial",
+        "h7-w2-dynastic-union"
+      ],
+      "review": "partial",
+      "note": "Проверить особенности управления составной монархией."
+    },
+    {
+      "id": "world-ch2-p8-communeros",
+      "parent": "h7-w-p8",
+      "title": "Восстание комунерос",
+      "material_ids": [
+        "h7-w2-communeros",
+        "h7-w2-villalar"
+      ],
+      "review": "partial",
+      "note": "Проверить программу участников и последствия поражения."
+    },
+    {
+      "id": "world-ch2-p8-foreign-policy",
+      "parent": "h7-w-p8",
+      "title": "Внешняя политика и расширение монархии",
+      "material_ids": [
+        "h7-w2-philip-accession",
+        "h7-w2-lepanto",
+        "h7-w2-don-juan",
+        "h7-w2-armada",
+        "h7-w2-portugal-union"
+      ],
+      "review": "partial",
+      "note": "Проверить связи Испании с Россией, включая посольство П. И. Потёмкина."
+    },
+    {
+      "id": "world-ch2-p8-decline",
+      "parent": "h7-w-p8",
+      "title": "Экономические трудности Испании",
+      "material_ids": [
+        "h7-w2-mesta",
+        "h7-w2-olivares",
+        "h7-w2-spanish-finance",
+        "h7-w2-inquisition"
+      ],
+      "review": "partial",
+      "note": "Проверить изгнание морисков и восстановление независимости Португалии; отдельные записи могут существовать в иных пакетах."
+    },
+    {
+      "id": "world-ch2-p9-revolt",
+      "parent": "h7-w-p9",
+      "title": "Освободительная борьба Нидерландов",
+      "material_ids": [
+        "h7-w2-william-orange",
+        "h7-w2-alba",
+        "h7-w2-geuzen",
+        "h7-w2-iconoclasm",
+        "h7-w2-iconoclasm-term",
+        "h7-w2-dutch-revolt",
+        "h7-w2-brielle",
+        "h7-w2-utrecht",
+        "h7-w2-abjuration",
+        "h7-w2-dutch-recognition"
+      ],
+      "review": "partial",
+      "note": "Проверить перемирие 1609 года и возобновление войны в 1621 году."
+    },
+    {
+      "id": "world-ch2-p9-republic",
+      "parent": "h7-w-p9",
+      "title": "Устройство республики",
+      "material_ids": [
+        "h7-w2-united-provinces",
+        "h7-w2-states-general-dutch",
+        "h7-w2-stadtholder",
+        "h7-w2-grand-pensionary",
+        "h7-w2-jan-de-witt"
+      ],
+      "review": "partial",
+      "note": "Проверить различия полномочий органов и политических групп."
+    },
+    {
+      "id": "world-ch2-p9-economy",
+      "parent": "h7-w-p9",
+      "title": "Хозяйственное развитие Нидерландов",
+      "material_ids": [
+        "h7-w2-polder",
+        "h7-w2-dutch-golden-age"
+      ],
+      "review": "partial",
+      "note": "Проверить специализацию провинций, колониальную торговлю и посольство в Китай."
+    },
+    {
+      "id": "world-ch2-p10-institutions",
+      "parent": "h7-w-p10",
+      "title": "Королевская власть и сословия",
+      "material_ids": [
+        "h7-w2-monarchy-limits",
+        "h7-w2-french-fundamental-laws",
+        "h7-w2-french-parlements",
+        "h7-w2-intendant",
+        "h7-w2-sword-nobility",
+        "h7-w2-robe-nobility",
+        "h7-w2-francis-i"
+      ],
+      "review": "partial",
+      "note": "Проверить роль парламентов и ограничения власти; отдельно проверить понятие дуэли."
+    },
+    {
+      "id": "world-ch2-p10-religion",
+      "parent": "h7-w-p10",
+      "title": "Религиозные войны и их последствия",
+      "material_ids": [
+        "h7-w2-huguenots",
+        "h7-w2-vassy",
+        "h7-w2-bartholomew",
+        "h7-w2-henry-iv",
+        "h7-w2-henry-accession",
+        "h7-w2-nantes",
+        "h7-w2-religious-peace",
+        "h7-w2-sully",
+        "h7-w2-nantes-revoke"
+      ],
+      "review": "partial",
+      "note": "Проверить хронологию и положения Нантского эдикта."
+    },
+    {
+      "id": "world-ch2-p10-centralization",
+      "parent": "h7-w-p10",
+      "title": "Укрепление абсолютизма в XVII веке",
+      "material_ids": [
+        "h7-w2-louis-xiii",
+        "h7-w2-richelieu",
+        "h7-w2-richelieu-minister",
+        "h7-w2-mazarin",
+        "h7-w2-fronde",
+        "h7-w2-louis-xiv",
+        "h7-w2-louis-personal",
+        "h7-w2-versailles",
+        "h7-w2-colbert",
+        "h7-w2-colbertism"
+      ],
+      "review": "partial",
+      "note": "Проверить участие Франции в Тридцатилетней войне и роль Фронды; использовать существующие записи о Вестфальском мире."
     },
     {
       "id": "world-ch2-p11-supplement",
