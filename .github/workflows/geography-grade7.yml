@@ -1,0 +1,77 @@
+name: Grade 7 geography import
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Target environment
+        type: choice
+        options: [dev, prod]
+        required: true
+      release_run:
+        description: Successful current main Full CI run ID
+        required: true
+        type: string
+      confirmation:
+        description: IMPORT-GEOGRAPHY-DEV or IMPORT-GEOGRAPHY-PROD
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: zubrika-${{ inputs.target }}-release
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-GEOGRAPHY-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-GEOGRAPHY-PROD'))
+    environment: ${{ inputs.target == 'prod' && 'production' || 'development' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      RELEASE_RUN: "${{ inputs.release_run }}"
+      TARGET: "${{ inputs.target }}"
+      DEV_HOST: "${{ inputs.target == 'prod' && vars.PROD_SERVER_HOST || vars.DEV_SERVER_HOST }}"
+      DEV_PORT: "${{ inputs.target == 'prod' && (vars.PROD_SERVER_PORT || '22') || (vars.DEV_SERVER_PORT || '22') }}"
+      TARGET_DOMAIN: "${{ inputs.target == 'prod' && vars.PROD_DOMAIN || vars.DEV_DOMAIN }}"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Require current main release and successful tests
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_RUN" =~ ^[0-9]+$ ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN" | python3 -c 'import json,os,sys; r=json.load(sys.stdin); assert r["head_sha"]==os.environ["GITHUB_SHA"] and r["head_branch"]=="main" and r["event"]=="push" and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN/jobs?filter=latest&per_page=100" | python3 -c 'import json,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert all(j.get(k)=="success" for k in ("publish / editorial","publish / build","CI gate","deploy"))'
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/security-check.yml/runs?head_sha=$GITHUB_SHA&branch=main&event=push&per_page=100" | python3 -c 'import json,sys,os; rows=[x for x in json.load(sys.stdin)["workflow_runs"] if x["head_sha"]==os.environ["GITHUB_SHA"]]; assert rows and max(rows,key=lambda x:x["id"])["conclusion"]=="success"'
+      - name: Verify target and prepare SSH
+        env:
+          DEV_PRIVATE_KEY: "${{ inputs.target == 'prod' && secrets.PROD_SERVER_SSH_PRIVATE_KEY || secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ inputs.target == 'prod' && secrets.PROD_SERVER_SSH_HOST_KEY || secrets.DEV_SERVER_SSH_HOST_KEY }}"
+          EXPECTED_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+          EXPECTED_PROD_HOST: "${{ vars.PROD_SERVER_HOST }}"
+        run: |
+          set -euo pipefail
+          python3 -c 'import os,ipaddress; a=ipaddress.ip_address(os.environ["EXPECTED_DEV_HOST"]); b=ipaddress.ip_address(os.environ["EXPECTED_PROD_HOST"]); assert a!=b and ipaddress.ip_address(os.environ["DEV_HOST"])==(b if os.environ["TARGET"]=="prod" else a)'
+          python3 deploy/scripts/prepare_ssh.py
+      - name: Backup and transactionally import geography only
+        run: |
+          set -euo pipefail
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
+          mkdir -p "$RUNNER_TEMP/publish/history"
+          cp -r data/geography/grade7/. "$RUNNER_TEMP/publish/history/"
+          cp deploy/scripts/publish_geography_grade7.py "$RUNNER_TEMP/publish/publish.py"
+          remote=$(python3 -c 'import shlex,sys; print("bash -c "+shlex.quote(open(sys.argv[1]).read())+" -- "+shlex.quote(sys.argv[2])+" "+shlex.quote(sys.argv[3]))' deploy/scripts/import-prod-content.sh "$GITHUB_SHA" "$TARGET")
+          tar -C "$RUNNER_TEMP/publish" -cf - history publish.py |
+            ssh -T -p "$DEV_PORT" -i "$SSH_WORKDIR/deploy_key" -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$SSH_WORKDIR/known_hosts" -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=10 "zubrika-deploy@$DEV_HOST" "$remote"
+      - name: Verify health after import
+        run: |
+          set -euo pipefail
+          base="http://$DEV_HOST"
+          if [[ -n "$TARGET_DOMAIN" ]]; then base="https://$TARGET_DOMAIN"; fi
+          curl -fsS --max-time 15 "$base/health" | python3 -c 'import json,os,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["version"]==os.environ["GITHUB_SHA"]'
+      - name: Cleanup
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/zubrika-ssh" "$RUNNER_TEMP/publish"
