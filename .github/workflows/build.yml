@@ -258,6 +258,13 @@ jobs:
           docker compose run --rm --no-deps -T -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/test_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
           docker compose run --rm --no-deps -T -e APP_ENV=local -v "$PWD/data:/starter:ro" backend python - /starter < deploy/scripts/publish_grades5_9.py
+      - name: Upload validated editorial package for main release
+        if: inputs.publish
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: editorial-acceptance
+          path: ${{ runner.temp }}/grade7-acceptance
+          retention-days: 7
       - name: Cleanup integration containers
         if: always()
         run: docker compose down -v --remove-orphans
