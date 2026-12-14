@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "source_url": "https://trojden.com/books/world-history/history-of-the-modern-age-xv-xvii-7-class-medinskii-2025/",
+  "source_sections": [
+    "§ 20",
+    "§ 21",
+    "§ 22",
+    "§ 23"
+  ],
+  "complete": false,
+  "note": "Тематическая инвентаризация по оглавлению издания 2025 года и ФРП 150.5. Не является атомарной матрицей всех знаний или экспертной приёмкой. Ссылки показывают состав каталога; архивные записи требуют исключения при оценке опубликованного покрытия.",
+  "requirements": [
+    {
+      "id": "h7-w-p20-catalogue-review",
+      "parent": "h7-w-p20",
+      "title": "§ 20 Османская империя и Иран",
+      "material_ids": [
+        "h7-w3-selim-egypt",
+        "h7-w3-suleiman-accession",
+        "h7-w3-safavid-start",
+        "h7-w3-chaldiran",
+        "h7-w3-suleiman",
+        "h7-w3-ismail",
+        "h7-w3-abbas",
+        "h7-w3-sultan",
+        "h7-w3-janissary",
+        "h7-w3-shia",
+        "h7-w3-isfahan",
+        "h7-w3-ottoman-safavid",
+        "h7-w3-timar",
+        "h7-w3-divan",
+        "h7-w3-vizier",
+        "h7-w3-abbas-reform",
+        "h7-w3-selim-i",
+        "h7-w3-sinan",
+        "h7-w3-suleiman-laws",
+        "h7-w2-vienna",
+        "h7-w2-mohacs"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-w-p21-catalogue-review",
+      "parent": "h7-w-p21",
+      "title": "§ 21 Империя Великих Моголов",
+      "material_ids": [
+        "h7-w3-panipat",
+        "h7-w3-akbar-accession",
+        "h7-w3-aurangzeb-accession",
+        "h7-w3-babur",
+        "h7-w3-akbar",
+        "h7-w3-shah-jahan",
+        "h7-w3-aurangzeb",
+        "h7-w3-mansab",
+        "h7-w3-agra",
+        "h7-w3-taj-mahal",
+        "h7-w3-mughal-integration",
+        "h7-w3-akbar-tolerance",
+        "h7-w3-jizya",
+        "h7-w3-mughal-decline",
+        "h7-w3-english-east-india-company",
+        "h7-w2-voc"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-w-p22-catalogue-review",
+      "parent": "h7-w-p22",
+      "title": "§ 22 Китай и Япония",
+      "material_ids": [
+        "h7-w3-qing-beijing",
+        "h7-w3-sekigahara",
+        "h7-w3-tokugawa",
+        "h7-w3-tokugawa-ieyasu",
+        "h7-w3-toyotomi",
+        "h7-w3-oda",
+        "h7-w3-shogun",
+        "h7-w3-daimyo",
+        "h7-w3-samurai",
+        "h7-w3-edo",
+        "h7-w3-japan-restrictions",
+        "h7-w3-ming",
+        "h7-w3-qing",
+        "h7-w3-li-zicheng",
+        "h7-w3-ming-collapse",
+        "h7-w3-sakoku",
+        "h7-w3-dejima",
+        "h7-w3-chongzhen"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-w-p23-catalogue-review",
+      "parent": "h7-w-p23",
+      "title": "§ 23 Африканские государства",
+      "material_ids": [
+        "h7-w3-timbuktu",
+        "h7-w3-luanda",
+        "h7-w3-cape-settlement",
+        "h7-w3-askia",
+        "h7-w3-nzinga",
+        "h7-w3-jan-van-riebeeck",
+        "h7-w3-songhai",
+        "h7-w3-kongo",
+        "h7-w3-timbuktu-place",
+        "h7-w3-slave-trade",
+        "h7-w3-slave-trade-effects",
+        "h7-w3-benin",
+        "h7-w3-ethiopia",
+        "h7-w3-saharan-trade",
+        "h7-w3-african-coastal-trade",
+        "h7-w3-maghreb",
+        "h7-w3-hayreddin",
+        "h7-w3-maghreb-ottomans"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    }
+  ]
+}

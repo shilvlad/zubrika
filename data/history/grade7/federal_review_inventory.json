@@ -8,7 +8,7 @@
     "section": "150.5"
   },
   "complete": false,
-  "note": "Рабочая декомпозиция нормативного текста, не дословная копия и не исчерпывающий атомарный перечень. Покрытие не подтверждено. Связи — предварительные примеры, не исчерпывающая экспертиза; отсутствие связи означает кандидата на пробел, а не доказанное отсутствие знания.",
+  "note": "Рабочая декомпозиция нормативного текста, не дословная копия и не исчерпывающий атомарный перечень. Покрытие не подтверждено. Связи — предварительные примеры, не исчерпывающая экспертиза; отсутствие связи означает кандидата на пробел, а не доказанное отсутствие знания. Дополнены связи с материалами по всемирной и российской истории; 50 тем каталога наполнены. Региональная история, полнота атомарного перечня и экспертная приёмка остаются открыты.",
   "requirements": [
     {
       "id": "world-intro-01",
@@ -135,7 +135,8 @@
       "material_ids": [
         "h7-w2-lutheranism",
         "h7-w2-calvinism",
-        "h7-w2-trent-decisions"
+        "h7-w2-trent-decisions",
+        "h7-w2-francis-xavier"
       ]
     },
     {
@@ -147,7 +148,8 @@
       "material_ids": [
         "h7-w2-charles-v",
         "h7-w2-philip-ii",
-        "h7-w2-habsburg-lands"
+        "h7-w2-habsburg-lands",
+        "h7-w2-morisco-expulsion"
       ]
     },
     {
@@ -157,7 +159,8 @@
       "regional": false,
       "review": "candidate",
       "material_ids": [
-        "h7-w2-dutch-revolt"
+        "h7-w2-dutch-revolt",
+        "h7-w2-twelve-years-truce"
       ]
     },
     {
@@ -202,7 +205,9 @@
       "review": "candidate",
       "material_ids": [
         "h7-w2-commonwealth",
-        "h7-w2-sejm"
+        "h7-w2-sejm",
+        "h7-r1-batory",
+        "h7-r2-sigismund-iii"
       ]
     },
     {
@@ -223,7 +228,8 @@
       "regional": false,
       "review": "candidate",
       "material_ids": [
-        "h7-w2-florence"
+        "h7-w2-florence",
+        "h7-w2-italian-states"
       ]
     },
     {
@@ -272,7 +278,9 @@
       "material_ids": [
         "h7-w3-suleiman",
         "h7-w3-timar",
-        "h7-w3-divan"
+        "h7-w3-divan",
+        "h7-w3-selim-i",
+        "h7-w3-suleiman-laws"
       ]
     },
     {
@@ -295,7 +303,8 @@
       "material_ids": [
         "h7-w3-babur",
         "h7-w3-akbar",
-        "h7-w2-voc"
+        "h7-w2-voc",
+        "h7-w3-english-east-india-company"
       ]
     },
     {
@@ -307,7 +316,8 @@
       "material_ids": [
         "h7-w3-ming",
         "h7-w3-qing",
-        "h7-w3-li-zicheng"
+        "h7-w3-li-zicheng",
+        "h7-w3-chongzhen"
       ]
     },
     {
@@ -329,7 +339,8 @@
       "regional": false,
       "review": "candidate",
       "material_ids": [
-        "h7-w3-taj-mahal"
+        "h7-w3-taj-mahal",
+        "h7-w3-sinan"
       ]
     },
     {
@@ -341,7 +352,10 @@
       "material_ids": [
         "h7-w3-selim-egypt",
         "h7-w3-saharan-trade",
-        "h7-w3-african-coastal-trade"
+        "h7-w3-african-coastal-trade",
+        "h7-w3-maghreb",
+        "h7-w3-hayreddin",
+        "h7-w3-maghreb-ottomans"
       ]
     },
     {
@@ -375,7 +389,8 @@
       "material_ids": [
         "h7-r1-money-reform",
         "h7-r1-sudebnik",
-        "h7-r1-zemstvo-reform"
+        "h7-r1-zemstvo-reform",
+        "h7-r1-measure-unification"
       ]
     },
     {
@@ -386,7 +401,8 @@
       "review": "candidate",
       "material_ids": [
         "h7-r1-streltsy",
-        "h7-r1-service-code"
+        "h7-r1-service-code",
+        "h7-r1-pushkari"
       ]
     },
     {
@@ -433,7 +449,8 @@
       "material_ids": [
         "h7-r1-boyar",
         "h7-r1-yuriev-day",
-        "h7-r1-urochnye-leta"
+        "h7-r1-urochnye-leta",
+        "h7-r1-children-boyars"
       ]
     },
     {
@@ -444,7 +461,9 @@
       "review": "candidate",
       "material_ids": [
         "h7-r1-kazan-khanate",
-        "h7-r1-patriarchate"
+        "h7-r1-patriarchate",
+        "h7-r1-service-tatars",
+        "h7-r1-yasak-people"
       ]
     },
     {
@@ -477,7 +496,10 @@
       "review": "candidate",
       "material_ids": [
         "h7-r1-pokrovsky-cathedral",
-        "h7-r1-tent-architecture"
+        "h7-r1-tent-architecture",
+        "h7-r1-fedor-kon",
+        "h7-r1-kitay-gorod",
+        "h7-r1-barma-postnik"
       ]
     },
     {
@@ -489,7 +511,9 @@
       "material_ids": [
         "h7-r1-kurbsky",
         "h7-r1-apostol",
-        "h7-r1-domostroy"
+        "h7-r1-domostroy",
+        "h7-r1-ivan-kurbsky-letters",
+        "h7-r1-feodosy-kosoy"
       ]
     },
     {
@@ -543,7 +567,8 @@
       "review": "candidate",
       "material_ids": [
         "h7-r2-smolensk-defense",
-        "h7-r2-swedish-intervention"
+        "h7-r2-swedish-intervention",
+        "h7-r2-trinity-siege-start"
       ]
     },
     {
@@ -566,7 +591,8 @@
       "material_ids": [
         "h7-r2-minin",
         "h7-r2-pozharsky",
-        "h7-r2-moscow-liberation"
+        "h7-r2-moscow-liberation",
+        "h7-r2-moscow-uprising-1611"
       ]
     },
     {
@@ -587,7 +613,9 @@
       "review": "candidate",
       "material_ids": [
         "h7-r2-stolbovo",
-        "h7-r2-deulino"
+        "h7-r2-deulino",
+        "h7-r2-vladislav-campaign",
+        "h7-r2-zarutsky"
       ]
     },
     {
@@ -722,7 +750,8 @@
       "regional": false,
       "review": "candidate",
       "material_ids": [
-        "h7-r3-kardis"
+        "h7-r3-kardis",
+        "h7-r3-swedish-war-start"
       ]
     },
     {
@@ -733,7 +762,11 @@
       "review": "candidate",
       "material_ids": [
         "h7-r3-chigirin",
-        "h7-r3-bakhchisarai-peace"
+        "h7-r3-bakhchisarai-peace",
+        "h7-r3-azov-cossacks",
+        "h7-r3-azov-siege",
+        "h7-r3-belgorod-line",
+        "h7-r3-rus-turkish-war-start"
       ]
     },
     {
@@ -756,7 +789,9 @@
       "material_ids": [
         "h7-r3-kalmyk-khanate",
         "h7-r3-kalmyk-relations",
-        "h7-r3-ayuka"
+        "h7-r3-ayuka",
+        "h7-r3-siberian-resettlement",
+        "h7-r3-missionary"
       ]
     },
     {
@@ -778,7 +813,10 @@
       "review": "candidate",
       "material_ids": [
         "h7-r3-academy",
-        "h7-r3-simeon-polotsky"
+        "h7-r3-simeon-polotsky",
+        "h7-r3-synopsis",
+        "h7-r3-innokenty-gizel",
+        "h7-r3-kalyazin-petition"
       ]
     },
     {
@@ -789,7 +827,10 @@
       "review": "candidate",
       "material_ids": [
         "h7-r3-ushakov",
-        "h7-r3-new-jerusalem"
+        "h7-r3-new-jerusalem",
+        "h7-r3-stone-affairs",
+        "h7-r3-rostov-kremlin",
+        "h7-r3-yaroslavl-icon-painting"
       ]
     },
     {
@@ -800,7 +841,8 @@
       "review": "candidate",
       "material_ids": [
         "h7-r3-theatre",
-        "h7-r3-estate-life"
+        "h7-r3-estate-life",
+        "h7-r3-german-quarter"
       ]
     },
     {

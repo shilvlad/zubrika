@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "source_url": "https://trojden.com/books/russian-history/russian-history-xvi-xvii-vek-7-class-medinskii-2025/",
+  "source_sections": [
+    "§ 20",
+    "§ 21-22",
+    "§ 23-24",
+    "§ 25-26",
+    "§ 27-28"
+  ],
+  "complete": false,
+  "note": "Тематическая инвентаризация по оглавлению издания 2025 года и ФРП 150.5. Не является атомарной матрицей всех знаний или экспертной приёмкой. Ссылки показывают состав каталога; архивные записи требуют исключения при оценке опубликованного покрытия.",
+  "requirements": [
+    {
+      "id": "h7-r-p20-catalogue-review",
+      "parent": "h7-r-p20",
+      "title": "§ 20 Предпосылки Смуты",
+      "material_ids": [
+        "h7-r2-godunov-election",
+        "h7-r2-famine-start",
+        "h7-r2-khlopok",
+        "h7-r2-smuta",
+        "h7-r2-dynastic-crisis",
+        "h7-r2-imposture",
+        "h7-r2-famine",
+        "h7-r2-khlopok-person",
+        "h7-r2-famine-effects",
+        "h7-r2-dynasty-effects",
+        "h7-r2-fedor-godunov",
+        "h7-r2-godunov-policy",
+        "h7-r2-famine-period"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-r-p21-22-catalogue-review",
+      "parent": "h7-r-p21-22",
+      "title": "§ 21-22 Начало Смуты и самозванство",
+      "material_ids": [
+        "h7-r2-false-dmitry-invasion",
+        "h7-r2-dobrynichi",
+        "h7-r2-boris-death",
+        "h7-r2-false-dmitry-accession",
+        "h7-r2-false-dmitry-death",
+        "h7-r2-shuisky-accession",
+        "h7-r2-false-dmitry-i",
+        "h7-r2-marina-mniszech",
+        "h7-r2-vasily-shuisky",
+        "h7-r2-yuri-mniszech",
+        "h7-r2-cross-kissing-record",
+        "h7-r2-impostor-support",
+        "h7-r2-imposture-causes"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-r-p23-24-catalogue-review",
+      "parent": "h7-r-p23-24",
+      "title": "§ 23-24 Кризис государства",
+      "material_ids": [
+        "h7-r2-bolotnikov-start",
+        "h7-r2-tula-fall",
+        "h7-r2-tushino-camp",
+        "h7-r2-vyborg-treaty",
+        "h7-r2-smolensk-siege",
+        "h7-r2-klushino",
+        "h7-r2-shuisky-deposition",
+        "h7-r2-seven-boyars",
+        "h7-r2-bolotnikov",
+        "h7-r2-false-dmitry-ii",
+        "h7-r2-skopin-shuisky",
+        "h7-r2-sigismund-iii",
+        "h7-r2-vladislav-vasa",
+        "h7-r2-seven-boyars-term",
+        "h7-r2-intervention",
+        "h7-r2-tushino",
+        "h7-r2-dual-power",
+        "h7-r2-bolotnikov-causes",
+        "h7-r2-swedish-intervention",
+        "h7-r2-novgorod-occupation",
+        "h7-r2-smolensk-defense",
+        "h7-r2-moscow-occupation",
+        "h7-r2-trinity-siege-start"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-r-p25-26-catalogue-review",
+      "parent": "h7-r-p25-26",
+      "title": "§ 25-26 Народные ополчения",
+      "material_ids": [
+        "h7-r2-first-militia",
+        "h7-r2-lyapunov-death",
+        "h7-r2-second-militia",
+        "h7-r2-yaroslavl-council",
+        "h7-r2-moscow-liberation",
+        "h7-r2-minin",
+        "h7-r2-pozharsky",
+        "h7-r2-lyapunov",
+        "h7-r2-trubetskoy",
+        "h7-r2-hermogenes",
+        "h7-r2-militia",
+        "h7-r2-nizhny-novgorod",
+        "h7-r2-yaroslavl",
+        "h7-r2-first-militia-collapse",
+        "h7-r2-second-militia-success",
+        "h7-r2-council-land",
+        "h7-r2-moscow-uprising-1611"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    },
+    {
+      "id": "h7-r-p27-28-catalogue-review",
+      "parent": "h7-r-p27-28",
+      "title": "§ 27-28 Окончание Смуты",
+      "material_ids": [
+        "h7-r2-mikhail-election",
+        "h7-r2-stolbovo",
+        "h7-r2-deulino",
+        "h7-r2-filaret-return",
+        "h7-r2-mikhail-romanov",
+        "h7-r2-filaret",
+        "h7-r2-truce",
+        "h7-r2-stolbovo-treaty",
+        "h7-r2-deulino-truce",
+        "h7-r2-smuta-economic-effects",
+        "h7-r2-romanov-election-effect",
+        "h7-r2-peace-effects",
+        "h7-r2-smuta-social-effects",
+        "h7-r2-romanov-recovery",
+        "h7-r2-vladislav-campaign",
+        "h7-r2-zarutsky"
+      ],
+      "review": "partial",
+      "note": "Сверка тематической структуры и наличия материалов; не является проверкой всех фактов или подтверждением полноты текста."
+    }
+  ]
+}
