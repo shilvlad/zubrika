@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       content_run:
-        description: Successful main Content CI run ID
+        description: Successful main CI run ID with editorial-acceptance artifact
         required: true
         type: string
       content_sha:
@@ -51,7 +51,7 @@ jobs:
           git diff --quiet "$CONTENT_SHA" HEAD -- data/history/grade7 backend deploy/scripts/assemble_grade7.py
           git diff --quiet "$RELEASE_SHA" "$CONTENT_SHA" -- backend
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CONTENT_RUN" | python3 -c 'import json,os,sys; r=json.load(sys.stdin); assert r["head_sha"]==os.environ["CONTENT_SHA"] and r["head_branch"]=="main" and r["event"]=="push" and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml"'
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CONTENT_RUN/jobs?filter=latest&per_page=100" | python3 -c 'import json,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert j.get("content / editorial")=="success" and j.get("CI gate")=="success"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CONTENT_RUN/jobs?filter=latest&per_page=100" | python3 -c 'import json,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert j.get("CI gate")=="success" and (j.get("content / editorial")=="success" or (j.get("publish / editorial")=="success" and j.get("publish / build")=="success")), "No accepted editorial package"'
           gh api "repos/$GITHUB_REPOSITORY/actions/workflows/security-check.yml/runs?head_sha=$CONTENT_SHA&branch=main&event=push&per_page=100" | python3 -c 'import json,sys,os; rows=[x for x in json.load(sys.stdin)["workflow_runs"] if x["head_sha"]==os.environ["CONTENT_SHA"] and x["event"]=="push" and x["head_branch"]=="main"]; assert rows and max(rows,key=lambda x:x["id"])["conclusion"]=="success"'
       - name: Download and independently reproduce validated package
         run: |
