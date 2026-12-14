@@ -17,14 +17,14 @@ jobs:
       HTTP_PORT: "18080"
       AUTH_LOCAL_ORIGIN: http://127.0.0.1:18080
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
       - name: Validate editorial catalogue and assemble acceptance bundle
         run: |
           python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/grade7"
       - name: Restore backend build cache
-        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
         with:
           path: ${{ runner.temp }}/content-build-cache
           key: content-backend-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('backend/**') }}
@@ -50,7 +50,7 @@ jobs:
           docker compose run --rm --no-deps -T -v "$RUNNER_TEMP/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/test_grade7_import.py
           docker compose run --rm --no-deps -T -e APP_ENV=dev -v "$RUNNER_TEMP/grade7:/grade7:ro" backend python - /grade7 < deploy/scripts/publish_grade7_dev.py
       - name: Upload validated editorial package
-        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: editorial-acceptance
           path: ${{ runner.temp }}/grade7
