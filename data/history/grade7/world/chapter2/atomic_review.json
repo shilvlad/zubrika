@@ -2,10 +2,12 @@
   "schema_version": 1,
   "source_url": "https://trojden.com/books/world-history/history-of-the-modern-age-xv-xvii-7-class-medinskii-2025/6",
   "source_sections": [
-    "§ 4, пункты 1–7"
+    "§ 4, пункты 1–7",
+    "§ 5, пункты 1–3",
+    "§ 6, пункты 1–4"
   ],
   "complete": false,
-  "note": "Первый этап аудита главы II. Доступная онлайн-копия издания 2025 года; проверка печатного оригинала и остальных параграфов не завершена. Рабочие группы требований не равны полной атомарной матрице.",
+  "note": "Первый этап аудита главы II. Доступная онлайн-копия издания 2025 года; проверка печатного оригинала и остальных параграфов не завершена. Рабочие группы требований не равны полной атомарной матрице. Дополнительно начата сверка § 5–6; онлайн-копии: /7 и /8 того же издания. Параграфы не закрыты полностью.",
   "requirements": [
     {
       "id": "world-ch2-p4-population",
@@ -85,6 +87,110 @@
       ],
       "review": "partial",
       "note": "Рост портовых городов и благоустройство требуют дополнительного покрытия."
+    },
+    {
+      "id": "world-ch2-p5-state",
+      "parent": "h7-w-p5",
+      "title": "Государство и абсолютизм",
+      "material_ids": [
+        "h7-w2-royal-domain",
+        "h7-w2-new-state",
+        "h7-w2-court-etiquette",
+        "h7-w2-monarchy-limits",
+        "h7-w2-absolute-monarchy",
+        "h7-w2-standing-army",
+        "h7-w2-state-centralization"
+      ],
+      "review": "partial",
+      "note": "Проверить налоговую политику и таможенные ставки."
+    },
+    {
+      "id": "world-ch2-p5-estates",
+      "parent": "h7-w-p5",
+      "title": "Сословия и привилегии",
+      "material_ids": [
+        "h7-w2-estate",
+        "h7-w2-third-estate",
+        "h7-w2-burgher",
+        "h7-w2-bourgeoisie",
+        "h7-w2-clergy-functions",
+        "h7-w2-noble-status"
+      ],
+      "review": "partial",
+      "note": "Проверить приобретение дворянства и различия прав."
+    },
+    {
+      "id": "world-ch2-p5-home",
+      "parent": "h7-w-p5",
+      "title": "Дом и повседневность",
+      "material_ids": [
+        "h7-w2-enfilade",
+        "h7-w2-domestic-privacy"
+      ],
+      "review": "partial",
+      "note": "Одежда, питание, воспитание и другие пункты остаются открыты."
+    },
+    {
+      "id": "world-ch2-p6-luther",
+      "parent": "h7-w-p6",
+      "title": "Учение и причины Реформации",
+      "material_ids": [
+        "h7-w2-reform-causes",
+        "h7-w2-luther",
+        "h7-w2-faith-alone",
+        "h7-w2-scripture-alone",
+        "h7-w2-secularization",
+        "h7-w2-frederick-wise",
+        "h7-w2-theses",
+        "h7-w2-worms"
+      ],
+      "review": "partial",
+      "note": "Проверить церковные обряды и роль печати."
+    },
+    {
+      "id": "world-ch2-p6-directions",
+      "parent": "h7-w-p6",
+      "title": "Распространение Реформации",
+      "material_ids": [
+        "h7-w2-radical-reformation",
+        "h7-w2-muntzer",
+        "h7-w2-peasant-war",
+        "h7-w2-speyer-protest",
+        "h7-w2-princes-reformation",
+        "h7-w2-augsburg",
+        "h7-w2-supremacy"
+      ],
+      "review": "partial",
+      "note": "Проверить географию и последствия."
+    },
+    {
+      "id": "world-ch2-p6-calvin",
+      "parent": "h7-w-p6",
+      "title": "Учение Кальвина",
+      "material_ids": [
+        "h7-w2-calvin",
+        "h7-w2-calvinism",
+        "h7-w2-predestination",
+        "h7-w2-calvin-institutes",
+        "h7-w2-servetus"
+      ],
+      "review": "partial",
+      "note": "Проверить устройство женевской церкви."
+    },
+    {
+      "id": "world-ch2-p6-counter",
+      "parent": "h7-w-p6",
+      "title": "Контрреформация",
+      "material_ids": [
+        "h7-w2-counter-reformation",
+        "h7-w2-loyola",
+        "h7-w2-jesuits",
+        "h7-w2-trent-start",
+        "h7-w2-trent-decisions",
+        "h7-w2-jesuit-education"
+      ],
+      "review": "partial",
+      "note": "Оставшиеся пункты § 6 требуют сверки; Франциск Ксаверий пока не добавлен."
     }
   ]
 }
