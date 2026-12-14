@@ -24,6 +24,7 @@ jobs:
       frontend_reused: "${{ steps.images.outputs.frontend_reused }}"
       backend_id: "${{ steps.bundle.outputs.backend_id }}"
       frontend_id: "${{ steps.bundle.outputs.frontend_id }}"
+      bundle_name: "${{ steps.bundle.outputs.bundle_name }}"
     env:
       POSTGRES_PASSWORD: ci-only-password
       HTTP_BIND: 127.0.0.1
@@ -64,6 +65,7 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/candidate-images"
           cd "$RUNNER_TEMP/candidate-images"
+          echo "bundle_name=candidate-images-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
           echo "backend_id=$(docker image inspect --format '{{.Id}}' "$BACKEND_IMAGE")" >> "$GITHUB_OUTPUT"
           echo "frontend_id=$(docker image inspect --format '{{.Id}}' "$FRONTEND_IMAGE")" >> "$GITHUB_OUTPUT"
           docker save "$BACKEND_IMAGE" "$FRONTEND_IMAGE" | gzip -1 > images.tar.gz
@@ -71,17 +73,18 @@ jobs:
       - name: Upload candidate images for isolated tests
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: candidate-images
+          name: ${{ steps.bundle.outputs.bundle_name }}
           path: ${{ runner.temp }}/candidate-images
           compression-level: 0
           if-no-files-found: error
           retention-days: 7
-          overwrite: true
       - name: Cleanup registry credentials
         if: always()
         run: rm -rf "$RUNNER_TEMP/zubrika-registry"
   application:
     needs: images
+    permissions:
+      contents: read
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
@@ -101,7 +104,7 @@ jobs:
       - name: Download exact candidate images from this run
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
-          name: candidate-images
+          name: ${{ needs.images.outputs.bundle_name }}
           path: ${{ runner.temp }}/candidate-images
       - name: Verify and load candidate images
         env:
@@ -189,6 +192,8 @@ jobs:
         run: docker compose down -v --remove-orphans
   editorial:
     needs: images
+    permissions:
+      contents: read
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
@@ -208,7 +213,7 @@ jobs:
       - name: Download exact candidate images from this run
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
-          name: candidate-images
+          name: ${{ needs.images.outputs.bundle_name }}
           path: ${{ runner.temp }}/candidate-images
       - name: Verify and load candidate images
         env:
@@ -258,6 +263,8 @@ jobs:
         run: docker compose down -v --remove-orphans
   runtime-policy:
     needs: images
+    permissions:
+      contents: read
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
@@ -284,7 +291,7 @@ jobs:
       - name: Download exact candidate images from this run
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
-          name: candidate-images
+          name: ${{ needs.images.outputs.bundle_name }}
           path: ${{ runner.temp }}/candidate-images
       - name: Verify and load candidate images
         env:
@@ -386,7 +393,7 @@ jobs:
         if: inputs.publish
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
-          name: candidate-images
+          name: ${{ needs.images.outputs.bundle_name }}
           path: ${{ runner.temp }}/candidate-images
       - name: Verify and load candidate images
         if: inputs.publish
