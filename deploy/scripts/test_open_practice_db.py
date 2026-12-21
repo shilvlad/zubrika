@@ -404,5 +404,29 @@ class OpenPracticeTests(unittest.TestCase):
         self.assertEqual(len({f["properties"]["city"] for f in feature_collection["features"]}), 6)
 
 
+    def test_09_approved_ethnicity_map_is_an_empty_contour_download(self):
+        rows = jsonlib.loads((Path(__file__).resolve().parents[2] /
+            "docs/content/federal-curriculum/full/practice-drafts.json").read_text())["items"]
+        row = next(item for item in rows if item["id"] == "g8-geography-practice-titular-ethnos-classed-grid")
+        path = CATALOG + "/assets/ethnicity-contours.svg"
+        self.assertEqual(self.request("GET", path, who="student").status_code, 404)
+        payload = approval("ethnicity-contour", grade=row["grade"], subject=row["subject"], kind=row["kind"],
+                           scope=row["level"], external_id=row["id"], prompt=row["prompt"],
+                           rubric=row["rubric"], source_section=row["section"])
+        response = self.publish(payload)
+        self.assertEqual(response.status_code, 200, response.text)
+        listed = self.catalog(subject="geography", grade=8).json()
+        self.assertEqual(next(item for item in listed if item["id"] == row["id"])["attachments"], [path])
+        self.assertEqual(self.request("GET", path, who=None).status_code, 401)
+        asset = self.request("GET", path, who="student")
+        self.assertEqual(asset.status_code, 200, asset.text[:100])
+        self.assertEqual(asset.headers["content-type"], "image/svg+xml")
+        self.assertIn("attachment", asset.headers["content-disposition"])
+        self.assertIn("sandbox", asset.headers["content-security-policy"])
+        self.assertIn("Ненецкий", asset.text)
+        self.assertNotIn("16,2%", asset.text)
+        self.assertNotIn("<script", asset.text.lower())
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

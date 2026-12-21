@@ -1,0 +1,134 @@
+{
+  "stage": "author-drafts-not-reviewed",
+  "baseline": "2070e8b",
+  "items": [
+    {
+      "id": "g10-physics-practice-next-short-two-geometrical-approximations",
+      "requirement": "g10-physics-results-models-particle-and-rigid-body",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "a892eca0ddd46597218a2d6877b7ada75d6c06accd7de796f6b1813eeeea6e4d"
+    },
+    {
+      "id": "g10-physics-practice-next-short-frame-tolerance-trolley",
+      "requirement": "g10-physics-results-model-inertial-frame",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "958f482d2e5c5fea5d220d2a1205a68e564b2edf3f00f9f47c30cb79419a4853"
+    },
+    {
+      "id": "g10-physics-practice-next-short-opposite-motion-relative-interval",
+      "requirement": "g10-physics-results-mechanical-relation-formula",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "e5cc0a52e9b1ccfb5b74753a9cdb631ce839ab2bbc98c98128c66467a3e5c5c2"
+    },
+    {
+      "id": "g10-physics-practice-next-short-water-vapour-two-states",
+      "requirement": "g10-physics-results-explain-humidity",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "1ce4b138c2da8603dde4595c706b5e02c9c09649c9f1a89e5dcfba97261b32f1"
+    },
+    {
+      "id": "g10-physics-practice-next-short-thermal-capacity-unit-conversion",
+      "requirement": "g10-physics-results-thermal-relation-formula",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "7f4f5dd3f9427ef1aad6ff999c4586f2b91ee8a3aa7ee79b008800bc78f02d8d"
+    },
+    {
+      "id": "g10-physics-practice-next-short-first-law-energy-ledger",
+      "requirement": "g10-physics-results-law-first-thermodynamics",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "50a2781f162e8b58920ab5d6708ec1a357765af196779ff71356ede0247748dd"
+    },
+    {
+      "id": "g10-physics-practice-next-short-virtual-power-energy-units",
+      "requirement": "g10-physics-results-electrical-relation-formula",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "f0dd872a518176c4764c85e21869a3661fb87062582ea8fdc214587ba3061d81"
+    },
+    {
+      "id": "g10-physics-practice-next-short-abstract-charge-distance-limit",
+      "requirement": "g10-physics-results-law-coulomb",
+      "section": "115.8.4",
+      "pdf_page_numbered_index": 2606,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "draft_sha256": "dee02ad44c58e1c00f14a8814b9fe6e84be47c5ccd9c704d17c632674d81a623"
+    },
+    {
+      "id": "g11-physics-practice-next-short-series-resistor-voltage-ledger",
+      "requirement": "g11-physics-results-law-series-circuit",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "16af3f6e372af11e2efb3b0eefa6dccf4f95147a0c19ab51f986e663efd662ef"
+    },
+    {
+      "id": "g11-physics-practice-next-short-joule-average-power-distinction",
+      "requirement": "g11-physics-results-law-joule-lenz",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "9467388055124c51bd1d6f4eb74ba572883679c7e94a728fb19171350175a4fc"
+    },
+    {
+      "id": "g11-physics-practice-next-short-ohm-material-range",
+      "requirement": "g11-physics-results-law-ohm",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "d6467ceee62542c920021afe7005fe5e91fe4c57bb3b45581559f8c0c63d6d1e"
+    },
+    {
+      "id": "g11-physics-practice-next-short-induction-single-ramp-zero-tail",
+      "requirement": "g11-physics-results-law-induction",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "7d3c9c815a2ecf74dc5cdf7e07e6348f8ce5d54c9ee4e5de3ff17704a090ec42"
+    },
+    {
+      "id": "g11-physics-practice-next-short-mirror-angle-from-surface",
+      "requirement": "g11-physics-results-law-light-reflection",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "a8e208a0282e6c02914894b2596f88d30c6c3aeab53725c7824bb5932a9a388a"
+    },
+    {
+      "id": "g11-physics-practice-next-short-straight-light-ray-model-limit",
+      "requirement": "g11-physics-results-law-straight-light",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "d71c61729639123330094ccbc69e5325d464c613d3278a4a2ccb214a189226e7"
+    },
+    {
+      "id": "g11-physics-practice-next-short-mirror-image-off-axis-arrow",
+      "requirement": "g11-physics-results-construct-plane-mirror-image",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "f0a64793637fba89508a816599cedb44af13dffc8c01add9c45d1c8822b9d556"
+    },
+    {
+      "id": "g11-physics-practice-next-short-thin-lens-inside-focus",
+      "requirement": "g11-physics-results-construct-thin-lens-image",
+      "section": "115.8.5",
+      "pdf_page_numbered_index": 2608,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "draft_sha256": "16bb68f756f5219fd115977918923b4b135afb6e0fa4a336f98c5a1e93521a3b"
+    }
+  ]
+}

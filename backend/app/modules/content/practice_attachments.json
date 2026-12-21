@@ -42,5 +42,14 @@
     "level": "advanced",
     "section": "126.4.1.2",
     "prompt_sha256": "359a7c2efa04d1c3f29dc898732c7f101cb6726637d8374d412eef6356c24a96"
+  },
+  "ethnicity-contours.svg": {
+    "id": "g8-geography-practice-titular-ethnos-classed-grid",
+    "editorial_asset_review_required": true,
+    "subject": "geography",
+    "grade": 8,
+    "level": "basic",
+    "section": "152.6.3.3",
+    "prompt_sha256": "b8bedc3c845136902adb555a2338a46320d36e8fc54320732663c007da57e60d"
   }
 }
