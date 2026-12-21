@@ -10784,6 +10784,1434 @@
       "candidate_requirements": [
         "g11-russian-content-artistic-embedded-register-function"
       ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-polyline-work-and-power",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.4",
+      "kind": "written",
+      "prompt": "В готовой модели силы на тележке график Fₓ(x) задан точками (0 м;0 Н), (1 м;3 Н), (2 м;3 Н), (3 м;−1 Н); промежутки прямые. Первый метр тележка прошла за 3 с, второй за 2 с, третий за 1 с. Построй Fₓ(x), найди работу силы на каждом метре и сравни средние мощности. Где на третьем метре сила совершает отрицательную работу?",
+      "rubric": [
+        "По знаковой площади: 1,5; 3; 1 Дж соответственно; ноль на третьем участке при x=2,75 м, после него вклад отрицателен.",
+        "Средние мощности 0,50; 1,50; 1,00 Вт, наибольшая на втором метре. Н·м = Дж, Дж/с = Вт."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-4-force-graph-work"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-shelf-threshold-centre-gravity",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.3",
+      "kind": "written",
+      "prompt": "Готовая схема трёх моделей. А: центр тяжести лёгкой коробки над серединой широкой опоры; после малого наклона вокруг края он поднимается. Б: модель имеет центр тяжести над остриём и при малом отклонении он опускается. В: однородный цилиндр перекатывается по ровной плоскости, высота его центра тяжести не меняется. Классифицируй равновесие и объясни роль проекции центра тяжести относительно края опоры для А.",
+      "rubric": [
+        "А устойчивое: малое отклонение повышает потенциальную энергию и возникает возвращающий момент; Б неустойчивое: отклонение снижает высоту и модель уходит из исходного положения.",
+        "В безразличное: высота и потенциальная энергия сохраняются. У коробки при переходе проекции центра тяжести за край возвращающий момент исчезает или меняет знак."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-3-center-gravity-support"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-skater-angular-momentum-two-poses",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.4",
+      "kind": "written",
+      "prompt": "В готовой модели вращения фигуриста момент инерции относительно вертикальной оси в первой позе 3,0 кг·м², угловая скорость 1,2 рад/с. Во второй позе момент инерции 1,8 кг·м². Внешним моментом относительно оси пренебречь. Найди момент импульса и угловую скорость во второй позе. Может ли при этом измениться кинетическая энергия и откуда берётся её изменение?",
+      "rubric": [
+        "L=Iω=3,6 кг·м²/с; при нулевом внешнем моменте L сохраняется, ω₂=2,0 рад/с.",
+        "Eₖ меняется с 2,16 до 3,60 Дж: фигурист совершает внутреннюю работу при изменении позы. Сохранение L не означает сохранения одной только вращательной энергии."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-4-angular-momentum-central"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-gas-parcels-abstract-dalton",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.3.1",
+      "kind": "written",
+      "prompt": "В табличной модели смеси идеальных газов в одном условном объёме 2,0 м³ при 300 К содержатся 3,0 моль A и 1,0 моль Б; R=8,31 Дж/(моль·К). Найди парциальные и полное давления по модели. Затем сопоставь три отдельные записи с типами процесса при постоянном количестве вещества: (I) pV постоянно, (II) V постоянно, p/T постоянно, (III) p постоянно, V/T постоянно. Только расчёт на абстрактных данных, не сосуд или опыт.",
+      "rubric": [
+        "p_A≈3,74 кПа, p_Б≈1,25 кПа, p≈4,99 кПа по сумме Дальтона.",
+        "I — изотерма, II — изохора, III — изобара; в отношениях нужна абсолютная температура."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-3-1-gas-laws-dalton"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-heat-capacity-three-scales",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.3.2",
+      "kind": "written",
+      "prompt": "В модели 0,50 моль одноатомного идеального газа той же массы 0,020 кг; молярная теплоёмкость при постоянном объёме 12,5 Дж/(моль·К). Возьми R=8,3 Дж/(моль·К). По соотношению Майера найди молярную теплоёмкость при постоянном давлении, затем теплоёмкость всей порции и удельную теплоёмкость по массе при этом процессе. Объясни разницу между тремя единицами.",
+      "rubric": [
+        "Cₚ,мол=Cᵥ,мол+R=20,8 Дж/(моль·К); вся порция 0,50·20,8=10,4 Дж/К.",
+        "Удельная cₚ=10,4/0,020=520 Дж/(кг·К); различены единица массы, моль вещества и конкретная порция."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-3-2-heat-capacities-mayer"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-single-solid-liquid-drag",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.2",
+      "kind": "written",
+      "prompt": "В готовых данных для сухого скольжения нормальные силы N=2, 4, 6 Н дают силы трения 0,6; 1,2; 1,8 Н. Для другого сценария этого же лёгкого макета модель сопротивления жидкости при скоростях 0,1; 0,2; 0,3 м/с даёт 0,02; 0,08; 0,18 Н. Сравни, от какой величины строится каждый график; найди наклон первого, проверь, подходит ли линейная зависимость для второго в данных точках.",
+      "rubric": [
+        "Первый график Fтр(N) линейный с наклоном 0,30 Н/Н, коэффициент безразмерен.",
+        "Второй Fс(v) нелинеен: при удвоении v сила выросла вчетверо; данные согласуются с v² на этих точках, не доказывают закон во всём диапазоне."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-2-friction-drag-dependence"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-lc-two-model-traces",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.2.2",
+      "kind": "written",
+      "prompt": "Даны две идеальные модели контуров одинаковой ёмкости и одинаковой амплитуды заряда. Для А период 4 мс; индуктивность Б в четыре раза выше. По формуле Томсона сравни периоды, затем амплитуды тока, используя I_max=ωq_max. Сравни максимальные энергии электрического поля и объясни, когда она становится нулевой. Только математическая модель.",
+      "rubric": [
+        "Период Б 8 мс; частота и ω вдвое меньше, поэтому I_max Б вдвое меньше.",
+        "Максимумы энергии q_max²/(2C) одинаковы; при q=0 энергия электрического поля нулевая, в идеальной модели вся энергия в магнитном поле."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-2-2-lc-thomson-energy"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-sound-record-spectrum-room",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.2.3",
+      "kind": "written",
+      "prompt": "В готовой таблице два тихих звуковых сигнала A и Б: частоты основной компоненты обе 250 Гц. В относительных единицах амплитуда основной компоненты у A равна 1, у Б 2; у Б дополнительно заметна компонента 500 Гц. Последовательность откликов условного помещения на 200, 250, 300 Гц: 1, 4, 1 условных единиц при одинаковом входе. Сравни высоту, возможную громкость, тембр и укажи резонансный признак. Объясни, чего не хватит для реального вывода о шумовой нагрузке.",
+      "rubric": [
+        "Высота основной ноты одинакова; при прочих равных Б может быть громче и имеет другой тембр из-за дополнительной гармоники.",
+        "Готовая серия имеет максимальный отклик при 250 Гц; для оценки нагрузки нужны калиброванный уровень звука и длительность воздействия, условные амплитуды их не заменяют."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-2-3-acoustics-data"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-coating-phase-bookkeeping",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.2.4",
+      "kind": "written",
+      "prompt": "Даны две модельные точки отражения от тонкой плёнки. Для каждой уже учтены сдвиги фаз при отражении; итоговая разность фаз двух равных по амплитуде лучей для красного света в A — 2π, для синего — π; в Б наоборот. Для каждой точки укажи, какой цвет усиливается, какой гасится и почему это не результат поглощения красителя. Что изменится при неравных амплитудах?",
+      "rubric": [
+        "При 2π усиление, при π гашение; A усиливает красный, Б — синий в сравнении двух компонент.",
+        "Цвет возникает от фазового сложения; не требуется поглощение красителем. При разных амплитудах минимум не обязан быть нулём."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-2-4-interference-thin-films"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-grating-photo-measurement",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.2.4",
+      "kind": "written",
+      "prompt": "На готовом снимке учебной дифракционной картины период решётки d=2,0 мкм, для первого максимума sin θ=0,30. Оцени длину волны по d sin θ=mλ. Определи, возможен ли четвёртый максимум этой же волны в идеальной модели и почему геометрическое чтение угла на готовом снимке не требует повторять опыт.",
+      "rubric": [
+        "λ=2,0 мкм·0,30=0,60 мкм=600 нм при m=1.",
+        "Для m=4 потребовалось бы sin θ=1,20, что невозможно. Используются только напечатанные параметры; источник света не нужен."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-2-4-grating-prepared-spectrum"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-polaroid-two-rotations",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.2.4",
+      "kind": "written",
+      "prompt": "В условной серии A исходный пучок неполяризован; один идеальный поляроид при повороте оставляет ту же интенсивность. В серии Б на том же поляроиде после отражения от гладкой поверхности виден максимум в одном положении и минимум через 90°. Что можно заключить о свете в А и Б? Если минимум Б ненулевой, означает ли это, что результат вообще не связан с поляризацией?",
+      "rubric": [
+        "В A нет выделенного направления, поворот анализатора не меняет яркость. В Б вращение выявляет предпочтительное направление электрического поля после отражения.",
+        "Ненулевой минимум совместим с частичной поляризацией или неидеальными условиями; из двух показаний нельзя доказать полное гашение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-2-4-polarisation-records"
+      ]
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-wien-peaks-two-curves",
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "116.7.4.1",
+      "kind": "written",
+      "prompt": "Готовые кривые двух идеализированных тепловых источников имеют максимум спектральной яркости по длине волны при 500 и 750 нм. Используй λ_max T = 2,90·10⁻³ м·К, найди температуры и сравни их отношение. Объясни, что в идее Планка квантуется при обмене энергией и почему длина волны максимума не единственная длина волны в спектре.",
+      "rubric": [
+        "После перевода нм в м: T≈5800 и 3867 К; отношение 1,5. Максимум сдвигается к меньшей длине волны при росте температуры.",
+        "В школьной модели обмен энергией идёт порциями hν; тепловой спектр содержит диапазон волн, максимум не превращает его в монохроматическое излучение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-phy-advanced-c-116-7-4-1-blackbody-wien-planck"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-mental-boxes-distributive",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.1",
+      "kind": "written",
+      "prompt": "В 17 коробках лежит по 19 конвертов. Посчитай их удобно через 17·(20−1), запиши цепочку равенств и назови использованное свойство.",
+      "rubric": [
+        "17·(20−1)=17·20−17·1=340−17.",
+        "Всего 323 конверта; названо распределительное свойство умножения относительно вычитания."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-distributive-calculation"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-club-posters-remainder",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.1",
+      "kind": "written",
+      "prompt": "Для стенда 67 листов раскладывают в папки по 8, заполняя каждую до предела. Сколько полных папок и сколько листов останется? Запиши проверочное равенство и объясни, почему остаток не может быть 8.",
+      "rubric": [
+        "8 полных папок, 3 листа; 67=8·8+3.",
+        "Остаток 3 меньше 8: из восьми оставшихся листов можно было бы заполнить ещё папку."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-remainder-meaning"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-ribbon-decimal-to-rational",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.2",
+      "kind": "written",
+      "prompt": "На ярлыке ленты стоит 0,45 м. Запиши это число обыкновенной несократимой дробью метра. Нарисуй полоску из 20 равных долей и покажи соответствующую длину.",
+      "rubric": [
+        "0,45=45/100=9/20, сокращение на 5.",
+        "Отмечено 9 из 20 равных долей метра; не перепутаны доли и число целых метров."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-decimal-as-common-fraction"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-pitcher-equal-cups",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.3",
+      "kind": "written",
+      "prompt": "Для школьного чаепития из кувшина вместимостью 1 л 200 мл налили по 180 мл в пять чашек. Были ли пять чашек заполнены указанным количеством и сколько воды осталось, если кувшин был полон? Запиши расчёт в одной единице.",
+      "rubric": [
+        "1 л 200 мл=1200 мл; 5·180=900 мл, этого достаточно для пяти порций.",
+        "1200−900=300 мл остатка; не смешаны миллилитры и литры."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-capacity-units-in-context"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-notched-panel-perimeter",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "kind": "written",
+      "prompt": "На плане прямоугольная деталь 9×6 см имеет прямоугольный вырез глубиной 2 см и шириной 3 см посередине верхней стороны. Найди периметр новой границы. Изобрази схему и объясни, какую сторону убираешь и какие добавляешь.",
+      "rubric": [
+        "Периметр целого прямоугольника 30 см; из верхней стороны убираем 3 см, добавляем дно выреза 3 см и боковины по 2 см.",
+        "Окончательный периметр 34 см; стороны выреза не выброшены как внутренние."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-result-composite-rectangles-perimeter"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-mixed-next-ascii-workshop-bar-scale",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.2",
+      "kind": "written",
+      "prompt": "На готовой диаграмме мастерской один знак ■ означает 4 поделки; у всех столбцов общий нуль.\nA: ■■■■■\nБ: ■■■\nВ: ■■■■■■\nПрочитай число поделок у каждой группы. Какие две группы различаются меньше всего и на сколько поделок?",
+      "rubric": [
+        "A=20, Б=12, В=24; использован общий масштаб 4 за знак.",
+        "Ближайшие А и В: 24−20=4 поделки; остальные разности 8 и 12."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-result-read-bar-chart"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-school-plan-two-way-scale",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.2",
+      "kind": "written",
+      "prompt": "План школы в масштабе 1:250. Один коридор занимает на плане 3,6 см, а другой имеет в натуре длину 12,5 м. Найди длину первого в натуре и второго на плане, покажи перевод единиц.",
+      "rubric": [
+        "3,6·250=900 см=9 м.",
+        "12,5 м=1250 см; 1250:250=5 см на плане."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-scale-plan-reverse"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-rectangle-square-parameter-labels",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.4",
+      "kind": "written",
+      "prompt": "У прямоугольника стороны a и b сантиметров, у квадрата сторона a сантиметров. Запиши формулы периметров и площадей обеих фигур. Объясни единицы и проверь, что при b=a формулы прямоугольника совпадают с формулами квадрата.",
+      "rubric": [
+        "Pпр=2(a+b), Sпр=ab; Pкв=4a, Sкв=a².",
+        "Периметры измеряются в см, площади в см²; подстановка b=a даёт 2(a+a)=4a и a·a=a²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-rectangle-square-formula-model"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-archive-floor-relative-zero",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.3",
+      "kind": "written",
+      "prompt": "В учебном макете уровень входа принят за 0 м, пол подвала на 2,4 м ниже, площадка над входом на 1,8 м выше. Запиши три высоты со знаками, найди разность высот между площадками и поясни, что изменится, если нулём считать пол подвала.",
+      "rubric": [
+        "Относительно входа −2,4; 0; +1,8 м, крайние уровни отстоят на 4,2 м.",
+        "Относительно пола подвала значения 0; +2,4; +4,2 м; разность не меняется даже при переносе точки отсчёта."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-signed-quantities-in-context"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-scanner-pages-time-rate",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.3",
+      "kind": "written",
+      "prompt": "Два режима учебного сканера обрабатывают один и тот же документ из 96 страниц с постоянной скоростью: 8 и 12 страниц в минуту. Найди время в каждом режиме. Покажи, как связано время с объёмом работы и производительностью, и сравни результаты.",
+      "rubric": [
+        "t=объём/производительность, единицы (страницы)/(страницы/мин)=мин. Времена 96:8=12 и 96:12=8 минут.",
+        "Второй режим быстрее на 4 минуты; при большей производительности время меньше для того же объёма."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-work-volume-rate-time"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-badges-orderly-count",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.5",
+      "kind": "written",
+      "prompt": "Для значка выбирают рамку одного из цветов: синего, зелёного или оранжевого. Внутри ставят круг или квадрат, но оранжевый квадрат не выпускают. Перечисли все допустимые значки систематически и объясни, почему пропусков и повторов нет.",
+      "rubric": [
+        "Перечислены синий круг и квадрат, зелёный круг и квадрат, оранжевый круг: пять вариантов.",
+        "Выбор шёл по каждому цвету и двум формам, исключена ровно одна указанная пара; разные пары описывают разные значки."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-organized-complete-enumeration"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-mixed-next-reading-slope-chart-grid",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.3",
+      "kind": "written",
+      "prompt": "Готовая текстовая линейная диаграмма содержит по одной отметке для каждого дня; соседние отмеченные точки соединены. По вертикали — число страниц, по горизонтали — дни:\n25 | · · · ●\n20 | · ● · ·\n15 | · · ● ·\n10 | ● · · ·\n     Пн Вт Ср Чт\nНазови значения за вторник и среду, самый большой рост между соседними днями и все переходы, где он наблюдался.",
+      "rubric": [
+        "Во вторник 20 страниц, в среду 15; убывание на 5.",
+        "Рост на 10 страниц наблюдается дважды: Пн→Вт и Ср→Чт. Сравнение производится по приращениям, а не только по самой высокой точке."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-read-line-chart"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-isosceles-reflection-proof",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.2.2",
+      "kind": "proof",
+      "prompt": "В равнобедренном треугольнике ABC стороны AB и AC равны. Луч AD — биссектриса угла A, D лежит на BC. Докажи, что отражение относительно прямой AD меняет местами B и C и переводит весь треугольник в себя.",
+      "rubric": [
+        "Отражение фиксирует A и переводит луч AB в AC, так как углы к оси равны.",
+        "Сохраняется расстояние от A: образ B на луче AC на расстоянии AB=AC совпадает с C. Обратное верно; стороны и треугольник переходят в себя."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-content-axis-invariant-triangle"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-half-hypotenuse-by-reflection",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.2.4",
+      "kind": "proof",
+      "prompt": "В прямоугольном треугольнике ABC угол C прямой, угол A равен 30°. Отрази B относительно прямой AC и обозначь образ B′. Докажи, что ABB′ — равносторонний, и выведи отношение BC к AB.",
+      "rubric": [
+        "AB=AB′ и угол BAB′=60°, значит у равнобедренного треугольника остальные углы тоже по 60°.",
+        "B,C,B′ коллинеарны, C — середина BB′. Следовательно BC=BB′/2=AB/2."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-content-thirty-degree-right-triangle-proof"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-intersection-circle-and-bisector",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.2.6",
+      "kind": "written",
+      "prompt": "На сетке заданы точки A(−3;0), B(3;0) и O(0;0). Построй все точки, равноудалённые от A и B и находящиеся от O на расстоянии 4 единицы. Объясни, почему других точек нет.",
+      "rubric": [
+        "Первое условие задаёт серединный перпендикуляр x=0, второе — окружность с центром O радиуса 4.",
+        "Пересечения (0;−4) и (0;4), обе точки удовлетворяют обоим условиям; на прямой x=0 других точек окружности нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-content-locus-intersection-construction"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-rare-ticket-and-complement",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.6.2",
+      "kind": "written",
+      "prompt": "В закрытой учебной коробке 100 одинаковых по форме жетонов: один помечен звездой. Один жетон выбирают равновероятно. Рассчитай вероятности звезды и отсутствия звезды, назови редкое и практически достоверное события и объясни, почему второе не гарантировано.",
+      "rubric": [
+        "Вероятности 1/100 и 99/100 соответственно; события противоположны.",
+        "Звезда редка, её отсутствие практически достоверно, но не гарантировано: существует один исход со звездой."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-content-practical-certainty-and-rare-event"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-grouped-rain-gauge-histogram",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.6.5.1",
+      "kind": "written",
+      "prompt": "Даны длительности 12 условных наблюдений в минутах: 1, 2, 4, 5, 6, 6, 8, 9, 10, 11, 12, 14. Сгруппируй по интервалам [0;5), [5;10), [10;15). Построй гистограмму частот с соседними прямоугольниками без зазоров и подпиши оси. Объясни, в какую группу попадает 10.",
+      "rubric": [
+        "Частоты 3, 5, 4; 10 в третьей группе, потому что правый конец второго интервала исключён.",
+        "Ось абсцисс в минутах, по вертикали частота; три равных по ширине примыкающих столбца высот 3, 5, 4."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-statistics-result-construct-histogram"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-mixed-next-museum-route-graph",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.6.5.1",
+      "kind": "written",
+      "prompt": "В залах A, B, C, D и E двусторонние проходы: AB, AC, BD, CD и DE. Нарисуй граф. Найди кратчайший маршрут из A в E по числу проходов, перечисли все маршруты такой длины и объясни, почему короче нельзя.",
+      "rubric": [
+        "Изображены пять вершин и ровно заданные рёбра; кратчайшие A–B–D–E и A–C–D–E, по три прохода.",
+        "К E можно попасть только из D; из A до D нет прямого прохода, нужны два. Поэтому меньше трёх невозможно, другие маршруты той же длины отсутствуют."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-statistics-result-solve-with-graphs"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-content-complex-de-moivre",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.3.1",
+      "kind": "written",
+      "prompt": "Представь z=−1+i в тригонометрической форме и по формуле Муавра вычисли z³. Проверь результат отдельным вычислением через z²·z в алгебраической форме.",
+      "rubric": [
+        "Модуль √2, аргумент 3π/4 с точностью до 2π. Муавр даёт модуль 2√2 и аргумент 9π/4≡π/4, откуда z³=2+2i.",
+        "Независимая проверка: (−1+i)²=−2i и (−2i)(−1+i)=2+2i."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-complex-de-moivre"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-content-differential-equation-check",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.3.4",
+      "kind": "written",
+      "prompt": "Для уравнения y′=2y−4 и условия y(0)=3 даны f(x)=2+exp(2x), g(x)=2−exp(2x), h(x)=1+2exp(2x). Выбери подходящую функцию. Для каждой покажи, выполняется ли уравнение и выполняется ли начальное условие.",
+      "rubric": [
+        "Подстановка производной: f′=2e²ˣ=2f−4, g′=−2e²ˣ=2g−4, а h′=4e²ˣ≠4e²ˣ−2=2h−4.",
+        "f(0)=3, g(0)=1, h(0)=3, поэтому одновременно двум требованиям удовлетворяет только f."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-differential-equation-check"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-content-chebyshev-probability-bound",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.9.3",
+      "kind": "written",
+      "prompt": "Для случайной величины X известно E(X)=30 и Var(X)=9. Оцени сверху P(|X−30|≥6) по неравенству Чебышёва. Позволяют ли эти сведения заключить, что вероятность именно такая? Объясни.",
+      "rubric": [
+        "P(|X−30|≥6)≤9/6²=1/4. Подставлена дисперсия 9, не её квадрат.",
+        "1/4 — верхняя граница, не установленная точная вероятность; форма распределения не дана."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-chebyshev-probability-bound"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-content-uniform-continuous-density",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.9.3",
+      "kind": "written",
+      "prompt": "Случайная величина X равномерно распределена на [−3;5]. Найди высоту плотности и вероятность события −1≤X≤2 как площадь. Объясни, изменится ли ответ при исключении обеих границ события.",
+      "rubric": [
+        "Постоянная плотность 1/8 на [−3;5], поскольку ширина 8 и общая площадь 1.",
+        "Площадь на отрезке [−1;2] равна 3·1/8=3/8. У отдельных точек вероятность 0, открытые границы не меняют результат."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-uniform-continuous-density"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-content-covariance-sign",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.9.3",
+      "kind": "written",
+      "prompt": "Даны вероятности четырёх исходов (X;Y): P(0;0)=0,1, P(0;2)=0,4, P(1;0)=0,3, P(1;2)=0,2. Вычисли E(X), E(Y), E(XY) и ковариацию. Что говорит её знак о линейной связи, и что он не доказывает?",
+      "rubric": [
+        "E(X)=0,5, E(Y)=1,2, E(XY)=0,4, поэтому Cov(X,Y)=0,4−0,5·1,2=−0,2.",
+        "Знак отрицательный: положительные отклонения одной величины статистически связаны с отрицательными отклонениями другой в смысле линейной связи. Причинное влияние не следует."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-covariance-sign"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-irrational-inequalities",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши √(x+2) > x. Раздели допустимую область по знаку правой части, поясни, когда можно возвести обе части в квадрат, и укажи, включены ли концы ответа.",
+      "rubric": [
+        "ОДЗ x≥−2. На [−2;0) левая часть неотрицательна и всегда больше отрицательной правой.",
+        "Для x≥0 обе части неотрицательны: x+2>x² ⇔ (x−2)(x+1)<0, отсюда [0;2). Объединение [−2;2); −2 подходит, 2 даёт равенство."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-irrational-inequalities"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-exponential-inequalities",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши (1/3)^(2x−1) ≥ (1/3)^(x+2). Обоснуй направление неравенства между показателями и проверь граничное значение.",
+      "rubric": [
+        "Основание между 0 и 1, показательная функция убывает; поэтому 2x−1≤x+2.",
+        "Ответ x≤3. При x=3 оба показателя равны 5, так что граница входит."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-exponential-inequalities"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-logarithmic-inequalities",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши log с основанием 1/2 от (x−1) > log с тем же основанием от (5−x). Запиши ОДЗ, объясни смену знака и проверь концы найденного промежутка.",
+      "rubric": [
+        "ОДЗ 1<x<5. Логарифмическая функция с основанием 1/2 убывает, поэтому x−1<5−x, то есть x<3.",
+        "Решение (1;3); при x=1 левый логарифм не определён, а при x=3 аргументы совпадают."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-logarithmic-inequalities"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-solve-trig-inequalities",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши cos(2x)≤−1/2 на множестве действительных чисел. Сначала укажи решение для угла t=2x на одном обороте, затем выпиши все промежутки для x.",
+      "rubric": [
+        "На одном обороте t∈[2π/3;4π/3], обе границы включены. Все копии получаются добавлением 2πk.",
+        "Деление концов и периода на 2 даёт x∈[π/3+πk;2π/3+πk], k целое."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-solve-trig-inequalities"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-geometric-inequality-region",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.3",
+      "kind": "written",
+      "prompt": "На клетчатой плоскости изобрази область x²+y²≤4 и y>x. Построй границы, отметь, где они входят в решение, и приведи одну допустимую точку и одну граничную точку, не входящую в решение.",
+      "rubric": [
+        "Область — часть диска радиуса 2 с центром O строго выше прямой y=x. На окружности включена только дуга y>x; отрезок прямой и две точки пересечения (√2;√2) и (−√2;−√2) исключены.",
+        "Например, (0;1) удовлетворяет обоим условиям; (0;0) находится на исключённой границе y=x. Допустимы другие точки, если проверены оба условия."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-geometric-inequality-region"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-closed-interval-extrema",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.4",
+      "kind": "written",
+      "prompt": "Найди наименьшее и наибольшее значения f(x)=x³−3x на отрезке [−2;3] и все точки, где они достигаются. Проверь концы отрезка и внутренние стационарные точки.",
+      "rubric": [
+        "f′=3(x²−1); проверяем −2, −1, 1, 3. Значения соответственно −2, 2, −2, 18.",
+        "Минимум −2 достигается в двух точках −2 и 1, максимум 18 только при x=3. Непрерывность на отрезке и проверка всех кандидатов обосновывают полноту."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-closed-interval-extrema"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-senior-model-algebra-result-newton-leibniz",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.4",
+      "kind": "written",
+      "prompt": "По формуле Ньютона–Лейбница вычисли определённый интеграл от −1 до 2 функции 3x²−2x+1. Выпиши первообразную, значения на обоих концах и их разность.",
+      "rubric": [
+        "Первообразная F(x)=x³−x²+x+C; производная совпадает с подынтегральной функцией.",
+        "F(2)=6+C, F(−1)=−3+C; F(2)−F(−1)=9, постоянная сокращается."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-newton-leibniz"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-drawer-pronoun-spelling-three-modes",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Раскрой скобки и перепиши заметку. «(Кто)то вернул коробку на верхнюю полку. Я попросил (кое)у(кого) схему, но (ни)у(кого) её не оказалось. Резервный ключ (ни)кто не взял». Укажи, какие элементы и в каких случаях требуют дефиса, пробелов или слитного написания.",
+      "rubric": [
+        "Записано «кто-то», «кое у кого», «ни у кого», «никто».",
+        "Объяснены дефис при -то, раздельность в сочетаниях с предлогом у и слитность отрицательного местоимения без предлога."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-038"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-boat-drift-impersonal-verb",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Придумай две короткие фразы с формами глагола «нести»: одну о том, что кто-то несёт предмет, а вторую о том, что лодку или коврик непроизвольно несёт течением или ветром, без подлежащего. Выдели форму глагола и поясни, почему во второй фразе нет действующего лица в грамматической основе.",
+      "rubric": [
+        "В первой фразе форма «нести» имеет подлежащее, обозначающее исполнителя; во второй та же лексема употреблена безлично, а перемещаемый предмет не назван подлежащим.",
+        "Оба контекста самостоятельно построены или содержательно дополнены; верно объяснено, что форму винительного падежа («лодку» и подобные) нельзя принять за подлежащее."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-039"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-prototype-ne-participle-context",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.7",
+      "kind": "written",
+      "prompt": "Раскрой скобки и объясни каждое написание: «На нижней полке лежит (не)подписанная коробка». «На верхней лежит (не)подписанная дежурным коробка». «Коробки ещё (не)подписаны». Сравни, почему одна и та же основа в трёх фразах не определяет написание автоматически.",
+      "rubric": [
+        "Записано «неподписанная», «не подписанная дежурным» и «не подписаны».",
+        "Объяснено: полное причастие без зависимого слова и противопоставления в первой фразе; зависимый исполнитель «дежурным» во второй; краткая форма в третьей."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-7-021"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-field-journal-preposition-v-techenie",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.12",
+      "kind": "written",
+      "prompt": "Перепиши выдержки, вставив окончания в «в течени_». 1. «В течени_ часа установка работала без перерыва». 2. «В течени_ ручья заметили резкий поворот». 3. «В течени_ недели снова сравним результаты». Определи, где перед тобой производный предлог, а где существительное с предлогом, и назови признак.",
+      "rubric": [
+        "Записано «в течение часа», «в течении ручья», «в течение недели»; все сочетания пишутся раздельно.",
+        "В 1 и 3 выделен производный временной предлог с неизменяемым е; во 2 существительное «течение» стоит в предложном падеже, обозначая движение воды и сохраняя значение предмета."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-12-005"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-backstage-gerund-stress-live",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.8",
+      "kind": "oral",
+      "prompt": "После 20 секунд молчаливой подготовки прочитай учителю эти две фразы целиком, не отмечая ударения письменно: «Выслушав замечание, мы, начав репетицию заново, сделали паузу в нужном месте. Балуясь с лентой, помощник задел стойку». Темп обычный, на чтение до минуты. Учитель оценивает произнесённое; если живой ответ невозможен, нужна доступная учителю запись речи.",
+      "rubric": [
+        "Раздельно проверено место ударения в формах «выслушав» и «начав» при чтении в связном тексте.",
+        "Раздельно зафиксировано место ударения в форме «балуясь»; письменная расстановка знаков не принимается вместо произнесения."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-8-020"
+      ],
+      "teacher_script": "russian-gerund-stress-teacher-7.md"
+    },
+    {
+      "id": "g8-russian-practice-storage-both-parallel-groups",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "written",
+      "prompt": "Перестрой две реплики, сохранив факты и используя «как… так и» для подчёркивания равноправия. 1. «Для стенда нужны прозрачные файлы и плотные папки». 2. «Ребята успели уточнить время встречи и проверить маршрут». Подчеркни, какие два однородных члена соединяет двойной союз, и объясни запятую.",
+      "rubric": [
+        "В первом предложении обе части союза стоят перед параллельными группами с однородными подлежащими; во втором — перед параллельными однородными инфинитивами с зависимыми словами при общем «успели».",
+        "Факты сохранены, запятая поставлена перед второй частью «так и», а не после первой «как», объяснено её положение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-8-064"
+      ]
+    },
+    {
+      "id": "g9-russian-practice-roof-bsp-conjunction-equivalence",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.8",
+      "kind": "written",
+      "prompt": "Передай каждую мысль другим видом сложного предложения, сохранив причину и следствие. 1. Бессоюзное → союзное: «Мы вернулись в фойе: дождь усилился». 2. Союзное → бессоюзное: «Мы перенесли репетицию в фойе, потому что на сцене проверяли звук». Объясни, какие слова или знак выражают причину после преобразования.",
+      "rubric": [
+        "В первом предложении выбран причинный союз или равнозначное союзное оформление, обе части и их смысл сохранены.",
+        "Во втором устранён союз, и двоеточие вводит причину первой части. Объяснены как причинный союз, так и значение знака."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-8-009"
+      ]
+    },
+    {
+      "id": "g5-geography-practice-next-source-map-directions",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "kind": "map",
+      "prompt": "На приложенной контурной карте world-map-worksheet.svg определи примерное направление от A к B и обратно, пользуясь севером и градусной сетью. Покажи два направления стрелками и объясни, какие две координаты меняются. Западные и восточные долготы считай с учётом нулевого меридиана.",
+      "rubric": [
+        "A→B на северо-восток, B→A на юго-запад в пределах данной учебной проекции.",
+        "Широта при A→B увеличивается, долгота переходит от западной к восточной; обратные стрелки и направления согласованы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-geo-result-map-directions"
+      ]
+    },
+    {
+      "id": "g5-geography-practice-next-source-map-symbols",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "kind": "map",
+      "prompt": "Открой world-map-worksheet.svg. Для следующего урока выбери точки, в которых ученики могли бы искать записи о речных измерениях, а не названия городов. Обведи нужные знаки, выпиши буквы и объясни, какой элемент легенды отличает эти места. Потом назови по легенде назначение утолщённых линий.",
+      "rubric": [
+        "Указаны C и D: треугольники обозначают гидропосты; A и B — городские опорные точки с кругом.",
+        "Из легенды правильно названы экватор и нулевой меридиан; знаки не выданы за границы государств или глубины."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-geo-result-map-symbols"
+      ]
+    },
+    {
+      "id": "g5-geography-practice-next-source-locate-continents",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "kind": "map",
+      "prompt": "Покажи учителю на world-map-worksheet.svg Африку, Северную Америку, Австралию и Антарктиду. Обведи приблизительно каждый материк карандашом или поставь номер внутри него; у двух материков опиши один опознавательный признак на карте.",
+      "rubric": [
+        "Африка — материк западнее Индийского океана, пересечённый экватором; Северная Америка — северный из материков западного полушария на карте.",
+        "Австралия находится юго-восточнее Евразии; Антарктида — вытянутая в нижней части карты суша вокруг Южного полюса.",
+        "Два опознавательных признака соответствуют показанным материкам; речь не подменена указанием страны или одного острова."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-geo-result-locate-continents"
+      ]
+    },
+    {
+      "id": "g5-geography-practice-next-source-locate-oceans",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "kind": "map",
+      "prompt": "На world-map-worksheet.svg покажи и подпиши три океана: Атлантический, Индийский и Тихий. У каждого сохрани подпись на воде. Объясни, почему Тихий океан виден у двух краёв листа.",
+      "rubric": [
+        "Атлантический показан между Америками и Европой/Африкой; Индийский — между Африкой, югом Евразии и Австралией.",
+        "Тихий показан к западу от Америк и/или к востоку от Азии/Австралии; объяснено, что края карты соответствуют разрезу изображения глобуса, а не двум разным океанам."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-geo-result-locate-oceans"
+      ]
+    },
+    {
+      "id": "g6-geography-practice-next-source-hemisphere-location",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "kind": "map",
+      "prompt": "На world-map-worksheet.svg найди гидропост C. Расскажи, в каких полушариях он лежит, находится ли он севернее или южнее 60° с. ш. и на каком материке показан. Одним предложением объясни, как точки и подписанные линии карты помогли прочитать положение.",
+      "rubric": [
+        "Точка C находится в Северном и Восточном полушариях, севернее параллели 60° с. ш., в Евразии.",
+        "В объяснении упомянуты экватор, нулевой меридиан или сравнение с ближайшей подписанной параллелью; положение прочитано с карты, не подменено названием города."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-geo-result-hemisphere-location"
+      ]
+    },
+    {
+      "id": "g6-geography-practice-next-source-river-regime",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "kind": "written",
+      "prompt": "Архив наблюдений Государственного гидрологического института R-ArcticNET: Обь у Салехарда, 1936 год. Средние месячные расходы (м³/с, январь–декабрь): 4540, 3580, 3010, 2680, 7740, 29900, 26100, 23700, 12000, 10200, 6390, 4150. Назови месяцы минимума и максимума, опиши подъём и спад по значениям и объясни, что этот год говорит о сезонном ходе, а чего за многолетний период он не доказывает. Источник: https://www.r-arcticnet.sr.unh.edu/Points/P7142.html .",
+      "rubric": [
+        "Минимум в апреле, 2680 м³/с; максимум в июне, 29 900 м³/с.",
+        "Назван выраженный подъём в мае–июне и последующее снижение; наблюдение одного года не обобщено на каждый год."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-geo-result-river-regime"
+      ]
+    },
+    {
+      "id": "g6-geography-practice-next-source-rivers-comparison",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "kind": "written",
+      "prompt": "Сравни Обь у Салехарда и Лену у Кюсюра по одинаковым признакам. Координаты: Обь 66,63° с. ш., 66,60° в. д.; Лена 70,68° с. ш., 127,39° в. д. Среднемесячные расходы апреля, июня и октября 1936 г. соответственно (м³/с): Обь 2680, 29900, 10200; Лена 1210, 63700, 18200. Укажи, какой створ севернее, сравни величины в каждом из трёх месяцев и найди разницу расходов двух рек в июне. Источники: https://www.r-arcticnet.sr.unh.edu/Points/P7142.html и https://www.r-arcticnet.sr.unh.edu/Points/P6342.html .",
+      "rubric": [
+        "Кюсюр севернее; в апреле расход Оби выше, в июне и октябре — Лены.",
+        "В июне разница 63 700−29 900=33 800 м³/с; вывод относится к этим створам и выбранным месяцам, не к средней или мгновенной скорости."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-geo-result-rivers-comparison"
+      ]
+    },
+    {
+      "id": "g6-geography-practice-next-source-river-climate-chains",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "kind": "written",
+      "prompt": "У Лены у Кюсюра в 1936 году средние расходы апреля, мая и июня составили 1210, 7310 и 63700 м³/с по архиву R-ArcticNET. Для северного бассейна с долгой холодной зимой объясни цепочку «накопление зимних осадков → источник питания весной и в начале лета → подъём расхода». Где в ответе наблюдение, а где объяснение, которое надо проверять? Источники: https://www.r-arcticnet.sr.unh.edu/Points/P6342.html и описание бассейна https://arcticgreatrivers.org/rivers/ .",
+      "rubric": [
+        "Из ряда достоверно следует подъём от апреля к июню, а не измеренный состав воды или причина события.",
+        "Правдоподобный механизм: снег накапливается в холодный сезон, затем тает, талые воды пополняют сток в конце весны и начале лета.",
+        "Для проверки назван источник о снегозапасах, датах снеготаяния или осадках соответствующего года; один ряд не исключает других вкладов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-geo-result-river-climate-chains"
+      ]
+    },
+    {
+      "id": "g7-geography-practice-next-source-spatial-relief-patterns",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "kind": "map",
+      "prompt": "Возьми реальную карту высот NASA SRTM «Topography of South America» с текстовым пояснением цветов: https://science.nasa.gov/earth/earth-observatory/topography-of-south-america-3581/ . На ней найди протяжённую высокую полосу на западе и широкую низкую область дальше к востоку в бассейне Амазонки. На своей схеме подпиши высотные области и направления, затем сформулируй закономерность для указанного поперечного перехода. Если карта в классе недоступна, заранее нужна печатная версия этой карты; текст не заменяет её чтение.",
+      "rubric": [
+        "Правильно указаны западная полоса Анд и более низкая Амазонская область к востоку; подписаны стороны света и различие высот.",
+        "Сделан вывод о пространственном контрасте запад→восток на выбранном участке, а не универсальное утверждение, что вся восточная часть материка низкая.",
+        "Опора на шкалу/пояснение высот и положение полосы; цвет не принят за автоматически измеренную конкретную высоту."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-geo-result-spatial-relief-patterns"
+      ]
+    },
+    {
+      "id": "g7-geography-practice-next-source-calculate-density",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "kind": "written",
+      "prompt": "Используй условные учебные карточки, не статистику реальных стран: территория А — 126 тыс. жителей и площадь 9000 км²; территория Б — 180 тыс. жителей и площадь 18 000 км². Найди среднюю плотность каждой, определи, какая территория плотнее заселена, и поясни смысл показателя на примере территории Б.",
+      "rubric": [
+        "А: 126 000/9000=14 чел./км²; Б: 180 000/18 000=10 чел./км². А имеет более высокую среднюю плотность при меньшей численности.",
+        "10 чел./км² — среднее на квадратный километр, а не одинаковое фактическое число жителей в каждой точке территории."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-geo-result-calculate-density"
+      ]
+    },
+    {
+      "id": "g7-geography-practice-next-source-classify-climate",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "kind": "written",
+      "prompt": "Две условные станции, не настоящие измерения. А: средняя температура января +26 °C, июля +25 °C; каждый месяц обильные осадки. Б: январь +9 °C, июль +25 °C; дождливая прохладная зима и сухое жаркое лето. Определи наиболее подходящий тип среди экваториального, субтропического средиземноморского и арктического. Обоснуй выбор и температурой, и осадками для обеих.",
+      "rubric": [
+        "А — экваториальный: высокая температура в оба месяца и обильные осадки весь год.",
+        "Б — субтропический средиземноморский: тёплое/жаркое сухое лето, мягкая влажная зима.",
+        "Ни один вариант не показан как арктический; не делается вывод о реальной станции по условной модели."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-geo-result-classify-climate"
+      ]
+    },
+    {
+      "id": "g7-geography-practice-next-source-explain-territory-nature",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "kind": "written",
+      "prompt": "ЮНЕСКО описывает Байкал как очень древний и глубокий пресноводный водоём, в котором много эндемичных видов, встречающихся только там. Найди в карточке источника эту характеристику и объясни, почему длительное существование озера как особой водной среды могло способствовать формированию эндемиков. Что именно сказано в источнике, а что является твоим объяснением? Источник: https://whc.unesco.org/en/list/754/ .",
+      "rubric": [
+        "Верно названы глубокая, древняя пресноводная система и наличие местных эндемиков; не вводятся недоказанные численные сведения.",
+        "Выстроено возможное объяснение через длительность формирования и относительную обособленность среды; не утверждается, что глубина сама по себе гарантирует эндемизм.",
+        "Факты карточки отделены от причинной интерпретации; предложен другой способ проверки, например сравнение родственных видов или изучение заселения озера."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-geo-result-explain-territory-nature"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-periodical-press-evidence-grid",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.2",
+      "kind": "written",
+      "prompt": "Для школьной выставки собраны три записи: в Париже в 1631 году Теофраст Ренодо основал «Газету»; в Гейдельбергском университете хранится сохранившийся годовой комплект страсбургского издания «Реляция» за 1609 год; Иоганн Каролус начал печатать «Реляцию» в Страсбурге в 1605 году. Построй таблицу, расположив факты по времени. Заведи столбцы «год», «город издания», «издание», «какой факт подтверждён». Если город хранения отличается, укажи его отдельно.",
+      "rubric": [
+        "Три строки идут 1605, 1609, 1631; Страсбург стоит в первых двух как место издания, Париж в третьей. Гейдельберг, если указан, отмечен как место хранения, не печати.",
+        "В таблице различены начало печати «Реляции», год сохранившегося комплекта и начало «Газеты». Одна колонка, смешивающая даты и события, не засчитывается."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-fact-visualisation"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-charter-powers-source-synthesis",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.4",
+      "kind": "written",
+      "prompt": "Авторские пересказы двух королевских грамот. А, 1662: Карл II предоставил Королевскому обществу в Лондоне статус официально учреждённого объединения. Б, 1669: Карл II пожаловал Обществу земли при Челсийском колледже и разрешил президенту назначать из совета двух или более заместителей, которые могли действовать в его отсутствие. Сделай две строки таблицы «дата — даритель — получатель — что изменяется — откуда это известно». По таблице объясни, что общего у документов и чем отличаются их решения.",
+      "rubric": [
+        "У обеих строк верно указаны даты, даритель, получатель и источник А/Б. Для А выделено учреждение объединения, для Б — пожалование земель и изменение правила заместительства.",
+        "Сформулирован общий признак: королевские грамоты об одном обществе; последующая грамота меняет или дополняет отдельные права, а не заново учреждает другую организацию."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-source-synthesis"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-merian-naturalist-portrait",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.5",
+      "kind": "written",
+      "prompt": "Материал: Мария Сибилла Мериан (1647–1717) работала художницей и изучала насекомых. В Нюрнберге в 1679 году вышла первая часть её книги о гусеницах. В ней она описывала превращения насекомых, изображала их вместе с растениями, которыми они питаются, и подчёркивала, что рисовала с натуры. По карточке составь краткий исторический портрет: биографический факт, два вида деятельности и одно личное качество, которое можно осторожно вывести из этих занятий. Подкрепи предположение о качестве конкретной деталью.",
+      "rubric": [
+        "Назван биографический факт (годы жизни или публикация в 1679 году) и соединены работа художницы и наблюдение/описание насекомых, а не только перечислены даты.",
+        "Предложено обоснованное качество, например наблюдательность или тщательность; доказательство — изображения с натуры либо фиксация растения и стадии развития. Неподтверждённое мнение о характере не засчитывается."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-person-portrait"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-parish-poor-law-social-change",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.6",
+      "kind": "written",
+      "prompt": "Учебный пересказ начала английского закона 1601 года. В приходах назначают людей, ответственных за помощь бедным. Они могут собирать местные платежи: часть средств идёт на помощь тем, кто не способен работать, часть — на организацию работы для людей без средств к жизни. Какую существенную черту общественной жизни отражает этот закон? Объясни, кто отвечал за помощь, за чей счёт и почему источник не показывает, сколько помощи реально получили люди.",
+      "rubric": [
+        "Выявлена институционализация помощи бедным на уровне прихода, а не только случайные пожертвования. Названы назначаемые ответственные и местный сбор средств.",
+        "Из текста показаны различающиеся формы обеспечения; не делается вывод, что закон автоматически устранил бедность или гарантирует конкретный объём помощи."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-society"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-augsburg-confessions-and-limits",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.6",
+      "kind": "written",
+      "prompt": "Учебный пересказ Аугсбургского религиозного мира 1555 года: соглашение признавало право имперских сословий сохранять католичество или вероисповедание Аугсбургского исповедания, связанного с лютеранством. Другие исповедания это соглашение не охватывало. Подданным, не желавшим жить при установленном в их земле вероисповедании, допускался переезд при выполнении условий. Объясни на примере документа, как Реформация изменила религиозную и политическую жизнь империи и почему это не равная свобода веры для каждого жителя.",
+      "rubric": [
+        "Показано, что наряду с католицизмом лютеранство получило юридическое признание у имперских сословий и вопрос устройства церкви решался также политически, а не только в богословии.",
+        "Назван предел: другие исповедания не охвачены и подданный не получал безусловного личного выбора для своей территории; условный переезд отличён от такого права."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-reformation"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-lueneburg-apprenticeship-case",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.6",
+      "kind": "written",
+      "prompt": "Учебный пересказ устава сапожного ремесла Люнебурга 1525 года: о юноше, желающем обучаться ремеслу, сообщают мастерам; устав предусматривает трёхлетний срок обучения и обязанности мастеров и учащихся. Примени понятие «цеховое ученичество». Объясни, какие два признака отличают этот порядок от свободной разовой работы за плату, и что нельзя заключить об остальных городах по одному уставу.",
+      "rubric": [
+        "Случай правильно определён как цеховое ученичество: специальное обучение в течение установленного срока и подчинение правилам объединения мастеров.",
+        "Указаны две опоры в материале и предел обобщения: три года относятся к этому уставу, а не ко всем школам, ремёслам и городам."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-concept-case"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-abjuration-authors-reason",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.6",
+      "kind": "written",
+      "prompt": "Учебный пересказ Акта об отречении от нидерландского государя, 1581 год. А: составители утверждают, что правитель обязан защищать подданных и править справедливо. Б: они утверждают, что прежние обращения к государю и переговоры не дали ожидаемого урегулирования и защиты, поэтому прежнее подчинение не может продолжаться. В: Генеральные штаты объявляют, что больше не признают государя. Найди, где авторы называют причину отказа, и изложи её своими словами. Чем причина отличается от провозглашённого решения?",
+      "rubric": [
+        "Ученик выделяет Б и излагает довод: попытки договориться не помогли восстановить то, что составители считали защитой и справедливым правлением.",
+        "В правильно названо решением, А — общим принципом, с которым сверяется поведение государя. Причина подаётся как мотивировка составителей, не как доказанный исчерпывающий диагноз."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-find-causes"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-fontainebleau-explicit-consequence",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.6",
+      "kind": "written",
+      "prompt": "Учебный пересказ Эдикта Фонтенбло 1685 года. А: король отменяет Нантский эдикт 1598 года. Б: в качестве прямого следствия отмены документ предписывает снести протестантские храмы и запрещает проводить богослужения реформатской церкви в местах, где они ранее допускались. Найди в тексте объяснение связи решения и его последствий. Назови два правовых последствия и поясни, чего этот текст не доказывает о реальной жизни всех общин.",
+      "rubric": [
+        "Из Б извлечены закрытие возможности проводить богослужения в прежде допускавшихся местах и предписание снести храмы; оба связаны с отменой прежнего порядка в А.",
+        "Решение отличено от правовых последствий и от фактического исполнения. Неизвестны скорость реализации и судьба каждой общины без других источников."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-find-effects"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-apian-copernicus-world-models",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.8",
+      "kind": "written",
+      "prompt": "Перед тобой два описания старых астрономических книг. Первая, по традиции Птолемея, показывает Землю неподвижной в центре, а небесные тела движутся вокруг неё. В книге Коперника 1543 года Земля — одна из планет: она совершает годовое обращение вокруг Солнца и суточное вращение. Объясни, как изменилось представление о месте Земли и толкование видимого движения неба. Почему появление новой книги не означает, что старые представления исчезли сразу?",
+      "rubric": [
+        "Изменение места названо точно: Земля уже не центр системы, а движущаяся планета. Суточное видимое движение небесных тел можно связывать с вращением Земли.",
+        "Объяснено различие между опубликованной моделью и её общественным принятием; сосуществование старой и новой схем не представлено мгновенным отказом одного населения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-worldview-transition"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-limited-toleration-public-values",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.8",
+      "kind": "written",
+      "prompt": "Два фрагмента по английским законам XVII века. А: Акт о единообразии 1662 года требовал от священнослужителей государственной церкви применять установленный порядок богослужения. Б: Акт о веротерпимости, принятый парламентом в 1689 году, разрешал некоторым протестантам вне государственной церкви открыто проводить службы при соблюдении условий, в том числе регистрации мест собраний. Что эти нормы показывают об изменении допустимых общественных ценностей: от требования единообразия к чему и в каких пределах? Не называй ограниченную терпимость всеобщим равноправием.",
+      "rubric": [
+        "Сопоставлены стандарт единой публичной службы в А и признание ограниченной возможности проводить иные протестантские службы в Б. Пояснено, что терпимость стала допустимой ценностью в рамках части общества.",
+        "Указано ограничение круга допущенных и/или условия регистрации; государственную церковь не объявляют отменённой, а изменения не приписывают всему Новому времени одновременно."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-values-transition"
+      ]
+    },
+    {
+      "id": "g7-history-practice-literacy-amsterdam-townhall-original-role",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "section": "150.8.3.4.8",
+      "kind": "written",
+      "prompt": "Городской архив Амстердама описывает новую ратушу на площади Дам, открывшуюся в 1655 году. Старая ратуша перестала соответствовать нуждам растущего торгового города; новой постройкой городское управление получило крупное здание, а её торжественный облик представлял богатство и влияние Амстердама. По этим данным объясни две разные причины, почему памятник был важен в XVII веке. Для каждой приведи одну деталь и не используй сегодняшний статус королевского дворца как старинную функцию.",
+      "rubric": [
+        "Раскрыта практическая роль для растущего города с опорой на недостаточность старой ратуши и/или новое административное здание.",
+        "Раскрыта символическая роль торжественного здания в представлении торгового города; современные функции и историческая роль различены."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-hist-res-early-modern-heritage-contemporary-role"
+      ]
+    },
+    {
+      "id": "g8-history-practice-fop-short2-wollstonecraft-question-and-limit",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "section": "150.8.3.5.4",
+      "kind": "written",
+      "prompt": "Библиотека Конгресса хранит издание трактата Мэри Уолстонкрафт «В защиту прав женщины» (1792). В учебном пересказе одного довода: если девочкам дают меньше возможностей развивать разум, то различия в подготовке нельзя объяснять одной природой; автор предлагает улучшить их образование. Сформулируй один исторический вопрос конца XVIII века, на который этот фрагмент помогает ответить, и один похожий вопрос, который нельзя решить по нему одному. Объясни разницу.",
+      "rubric": [
+        "Полезный вопрос связан с доводами автора или с одним примером публичной дискуссии об образовании женщин; объяснение опирается на конкретную мысль фрагмента.",
+        "Предел касается, например, реальной доли учившихся девочек, распространённости взглядов или изменений школьной практики. Объяснено, что авторская позиция не измеряет эти сведения; назван уместный иной источник или сформулировано, чего не хватает."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-hist-res-source-information-value"
+      ]
+    },
+    {
+      "id": "g8-history-practice-fop-short2-uffizi-painter-at-work",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "section": "150.8.3.5.5",
+      "kind": "written",
+      "prompt": "Опиши памятник для музейной этикетки в 3–4 предложениях. Карточка Уффици: Элизабет Виже-Лебрен, «Автопортрет», 1790, живопись маслом на холсте. Художница показала себя с палитрой перед холстом; на нём намечен портрет Марии-Антуанетты. Она написала работу в Риме для флорентийского собрания автопортретов. Укажи вид памятника и автора; поясни по двум деталям, как художница представила себя и на чём основан вывод.",
+      "rubric": [
+        "Указаны имя, год, название и техника; произведение описано как автопортрет, а не как портрет только королевы.",
+        "Интерпретация связана с наблюдаемыми деталями: палитра и незавершённое изображение на втором холсте показывают автора за работой; допускается дополнительное пояснение связи с королевой, но не догадка о принадлежности её вещей."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-hist-res-art-heritage-description"
+      ]
+    },
+    {
+      "id": "g8-history-practice-fop-short2-soho-shared-steam-drive",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "section": "150.8.3.5.6",
+      "kind": "written",
+      "prompt": "Музей науки хранит вращательную паровую машину 1788 года Болтона и Уатта. В мануфактуре Сохо в Бирмингеме она приводила в действие 43 машины для полировки металла. Объясни по этому примеру одну существенную черту экономического развития Британии конца XVIII века: что менялось в организации производства в таких мастерских? Отдельно укажи, какой вывод о всей стране нельзя сделать из одного музейного предмета.",
+      "rubric": [
+        "По музейным данным объяснена механизация: один паровой двигатель мог обеспечивать работу многих производственных машин, здесь полировальных, а не только выполнять отдельную операцию.",
+        "Различены пример и масштаб явления; один предмет не показывает, сколько мастерских по стране имели паровые двигатели или как быстро исчезал ручной труд."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-hist-res-economic-development"
+      ]
+    },
+    {
+      "id": "g8-history-practice-fop-short2-french-declaration-law-and-citizens",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "section": "150.8.3.5.6",
+      "kind": "written",
+      "prompt": "Франция, Декларация прав человека и гражданина 1789 года, статья 6, учебный пересказ: закон выражает общую волю; граждане вправе участвовать в его составлении сами или через представителей; закон одинаков для всех при защите и наказании. Сформулируй два связанных изменения в заявленных принципах устройства общества и власти: кто должен участвовать в создании законов и как закон применяется. Не утверждай, что эти принципы немедленно стали повседневной практикой.",
+      "rubric": [
+        "Описано заявленное институциональное изменение: граждане участвуют в создании закона лично или через представителей, а не только подчиняются готовому распоряжению власти.",
+        "Описан принцип равного применения закона вместо разных правовых мер в зависимости от положения; отделён провозглашённый принцип от фактического исполнения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-hist-res-revolutions-structural-change"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short2-pendleton-find-civil-service-rules",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.4",
+      "kind": "written",
+      "prompt": "Закон Пендлтона о гражданской службе США (1883), учебный пересказ трёх положений. А: для охваченных правилами должностей предусматриваются открытые конкурсные экзамены. Б: после отбора возможен испытательный срок до окончательного назначения. В: чиновникам запрещено требовать у федеральных служащих взносы на политические цели. Найди нормы для двух случаев: руководитель хочет заменить конкурсное испытание выбором знакомого; федеральный чиновник требует у подчинённого взнос на политическую кампанию. Назови букву и объясни, какой признак случая совпадает с нормой.",
+      "rubric": [
+        "Первый случай правильно отнесён к А: для рассматриваемых должностей принцип отбора — открытый конкурс, а не выбор знакомого; Б решает вопрос после отбора.",
+        "Второй случай правильно отнесён к В: речь именно о политическом взносе, который чиновник требует от служащего, а не о проверке способностей кандидата."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-extract-written-evidence"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short2-railway-public-incentives",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.6",
+      "kind": "written",
+      "prompt": "Закон США о Тихоокеанской железной дороге (1862), учебный пересказ: строительство трансконтинентального пути поручалось компаниям; федеральная власть предоставляла землю и поддерживала строительство кредитом через государственные облигации. Объясни по двум деталям одну существенную черту развития инфраструктуры США: как в этом проекте сочетались государственная поддержка и работа предприятий? Укажи, чего нельзя узнать только из этого закона о результатах строительства.",
+      "rubric": [
+        "Названы оба участника и их разные роли: федеральная власть предоставляла земельные участки и финансовую поддержку, компании строили и оснащали путь.",
+        "Сделан обобщённый вывод о государственном стимулировании крупного инфраструктурного проекта с работой компаний; содержание закона не выдано за сведения об объёме перевозок, сроке завершения или итоговой стоимости."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-economic-development"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short2-bell-office-image-source-type",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.4",
+      "kind": "written",
+      "prompt": "О предмете из Библиотеки Конгресса известно: изображение запечатлело интерьер офиса Bell Telephone в Гамбурге, штат Нью-Йорк; в кадре четыре работника, двое из них у коммутатора. В каталоге указаны съёмка с натуры, фотографический отпечаток и датировка около 1900 года. На отдельной музейной карточке современный сотрудник кратко объясняет, что видно на изображении. Назови тип и конкретный вид основного источника и отличи его от современной подписи. Используй два проверяемых признака из справки.",
+      "rubric": [
+        "Основной объект определён как визуальный источник и фотография (фотографический отпечаток), не газетная статья, рисунок или современная подпись.",
+        "Приведены два независимых признака, например съёмка с натуры и фотографический отпечаток; современная подпись распознана как отдельный письменный текст, не часть кадра и не оригинальная запись работников."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-source-medium-and-genre"
+      ]
     }
   ]
 }

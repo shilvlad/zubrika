@@ -1,0 +1,249 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "02ba295e79d90b6f4fe64d9cc71d5c6d77bd5360",
+  "items": [
+    {
+      "requirement": "g6-russian-result-7-002",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "artifact": "g6-russian-content-closed-scribe-nearest-base-noun",
+      "candidate_hash": "c10a7dc43c01881b0c8103dc40f8e9e4222ce3fb39a1ae5743e52ebb5d5f2077",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g6-russian-result-8-015",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "artifact": "g6-russian-content-closed-carpentry-verb-direct-object",
+      "candidate_hash": "55016831940af52d4035a4519e90b54c7472c76ea9c81e98aa6258458f1178d7",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g6-russian-result-8-038",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "artifact": "g6-russian-practice-drawer-pronoun-spelling-three-modes",
+      "candidate_hash": "5ad0b964916a18472da8a74578715d092d7a65dce1c5da72b87aa0b93bc6c124",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g6-russian-result-8-039",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "artifact": "g6-russian-practice-boat-drift-impersonal-verb",
+      "candidate_hash": "a20a2d3557dc9a90d3d5217117c9f004837fb90928c5faa5a30a48f2439941b4",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-7-006",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "artifact": "g7-russian-content-closed-curtain-active-passive-participles",
+      "candidate_hash": "8ad97e12f297a4690cac2bace8efd21e59de456c5d060897ce4a0c3d9f757092",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-7-007",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "artifact": "g7-russian-content-closed-dispatch-full-short-passive",
+      "candidate_hash": "27f829f649d780593fc69a2560ccef7b2ebaaef0664bd06b74baa582304bacad",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-7-021",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.7",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "artifact": "g7-russian-practice-prototype-ne-participle-context",
+      "candidate_hash": "22010a959e00d7a590c8aa2568969907854be5d6a59f5aac1f2d51a577037aa2",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-12-005",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.12",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "artifact": "g7-russian-practice-field-journal-preposition-v-techenie",
+      "candidate_hash": "4fb1c56c0bc3907f337dface9f1b922ae1b3c705f57c03fc1bdf6734fd52443c",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-8-020",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.8",
+      "area": "results",
+      "kind": "oral",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "artifact": "g7-russian-practice-backstage-gerund-stress-live",
+      "candidate_hash": "60e53fbb726b87a1c8486eca50a31de7c6eb51bd2f525dab0d51b0cc4881106d",
+      "method": "teacher-observation",
+      "teacher_script_sha256": "9a77857f5a36fa08da8cc3764f1c3cb31fbda953866ab3c02a38514e39d086bd"
+    },
+    {
+      "requirement": "g8-russian-result-8-027",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "artifact": "g8-russian-content-closed-foyer-incomplete-or-one-part",
+      "candidate_hash": "09365daa44b64246836feef1366a9d49826f841564a014f75365ed2ae6abb1b7",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-result-8-047",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        69,
+        69
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=69",
+      "artifact": "g8-russian-content-closed-hall-parenthetic-insertion-vs-viewpoint",
+      "candidate_hash": "63c2da5558e8a07e1536710690187de1deeb16bb9f473c08356275e26fdd7b03",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-result-8-064",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "artifact": "g8-russian-practice-storage-both-parallel-groups",
+      "candidate_hash": "f5c79081f4c8af307587ac1f71287ca84f78c545949cc6bb7432075de9643d09",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g9-russian-result-7-005",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        72,
+        72
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=72",
+      "artifact": "g9-russian-content-closed-harbor-chto-conjunction-relative",
+      "candidate_hash": "734465c1e110afce1959d4d45b8e6dfab5ec142c4dbab9737a4723aab5561e91",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g9-russian-result-8-009",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "artifact": "g9-russian-practice-roof-bsp-conjunction-equivalence",
+      "candidate_hash": "0b098960befdc99ee18d93615fc0e67248c1105cc1da90264217628b61009825",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g9-russian-result-9-001",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.9",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "artifact": "g9-russian-content-closed-bell-waves-three-boundaries",
+      "candidate_hash": "3d17fea3f23af9811b56e8df60589e500364a7fd14552939e86eea6b967def23",
+      "method": "independent-check"
+    }
+  ]
+}

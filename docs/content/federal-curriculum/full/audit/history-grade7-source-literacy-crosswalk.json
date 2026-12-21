@@ -1,0 +1,390 @@
+[
+  {
+    "artifact": "g7-history-fop-literacy-official-private-literary-genres",
+    "requirement": "g7-hist-res-early-modern-written-genres",
+    "objective": "Отличить официальный, личный и литературный письменный источник XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.4",
+    "locator": {
+      "reference": "150.8.3.4.4",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        4738,
+        4738
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+    "historical_sources": [
+      {
+        "title": "Английские статуты, факсимиле сборника на сайте японского Национального института общественного здравоохранения, 43 Elizabeth c.2, PDF с.124",
+        "url": "https://www.niph.go.jp/toshokan/koten/Britain/PDF/100716580007.pdf#page=124"
+      },
+      {
+        "title": "Рукопись из Pepys Library, Magdalene College, описана в каталоге Folger; личный дневник 1659/60–1669",
+        "url": "https://celm.folger.edu/repositories/magdalene-college-cambridge-pepys-library.html"
+      },
+      {
+        "title": "Национальная библиотека Франции, печатное издание комедии Мольера «Тартюф», 1669; запись FRBNF35651325",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35651325j"
+      }
+    ],
+    "candidate_digest": "4a9e5f36ff1c7c01aebeffe64317a392e2c19752a2c3ddbca04f087631a94c0a",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-periodical-press-evidence-grid",
+    "requirement": "g7-hist-res-early-modern-fact-visualisation",
+    "objective": "Представить заданные факты XVI–XVII веков в связной таблице или схеме.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.2",
+    "locator": {
+      "reference": "150.8.3.4.2",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        4738,
+        4738
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+    "historical_sources": [
+      {
+        "title": "Национальная библиотека Франции: издательская история Relation по архиву Страсбурга, BnF 45449535",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb45449535w"
+      },
+      {
+        "title": "Университетская библиотека Гейдельберга: цифровое факсимиле сохранившегося комплекта 1609",
+        "url": "https://digi.ub.uni-heidelberg.de/diglit/relation1609"
+      },
+      {
+        "title": "Gallica, Национальная библиотека Франции: издательская дата Gazette Ренодо 1631",
+        "url": "https://gallica.bnf.fr/selections/fr/html/presse-et-revues"
+      }
+    ],
+    "candidate_digest": "f11e2de232c187ef4c49f3be6752779d7e21326ab798764dc52da0bd5f70cd53",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-charter-powers-source-synthesis",
+    "requirement": "g7-hist-res-early-modern-source-synthesis",
+    "objective": "Систематизировать сведения нескольких однотипных источников, сохраняя различия между ними.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.4",
+    "locator": {
+      "reference": "150.8.3.4.4",
+      "paragraph_index": 4,
+      "pdf_pages": [
+        4738,
+        4738
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+    "historical_sources": [
+      {
+        "title": "Royal Society Archives: серия DC/1, три королевские грамоты",
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=DC%2F1&src=CalmView.Catalog"
+      },
+      {
+        "title": "Royal Society Archives: оригинальная первая грамота, DC/1/1",
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=DC%2F1%2F1&src=CalmView.Catalog"
+      },
+      {
+        "title": "Royal Society Archives: оригинальная третья грамота, DC/1/3; земля и назначение заместителей из совета",
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=DC%2F1%2F3&src=CalmView.Catalog"
+      }
+    ],
+    "candidate_digest": "8f5ea74e1f24f32505db6ac5d2f93abec0e0a2b54d9edc3e55fbb36a4eb29f67",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-merian-naturalist-portrait",
+    "requirement": "g7-hist-res-early-modern-person-portrait",
+    "objective": "Составить краткий портрет деятеля XVI–XVII веков, соединив биографию, качества и деятельность.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.5",
+    "locator": {
+      "reference": "150.8.3.4.5",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Biodiversity Heritage Library: цифровое издание книги о гусеницах Мериан, Нюрнберг 1679–1683, титульные данные",
+        "url": "https://www.biodiversitylibrary.org/item/285746"
+      },
+      {
+        "title": "Museum für Naturkunde / BHL: история экземпляра и первая часть 1679",
+        "url": "https://blog.biodiversitylibrary.org/2021/06/mfn-explores-maria-sibylla-merian-legacy"
+      }
+    ],
+    "candidate_digest": "80b4768d0d951cde00ac2c8214ee7d679d55e094ba8963095da02a3032dc43bf",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-parish-poor-law-social-change",
+    "requirement": "g7-hist-res-early-modern-society",
+    "objective": "Выделить существенную черту социального развития России или другой страны XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Английские статуты, факсимиле сборника на сайте японского Национального института общественного здравоохранения, 43 Elizabeth c.2, PDF с.124",
+        "url": "https://www.niph.go.jp/toshokan/koten/Britain/PDF/100716580007.pdf#page=124"
+      }
+    ],
+    "candidate_digest": "2f8b9b12caa06e071ce895a241791c3d3012240171c3b3e94263d055765691a0",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-augsburg-confessions-and-limits",
+    "requirement": "g7-hist-res-early-modern-reformation",
+    "objective": "Объяснить существенные черты европейской Реформации на историческом примере.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "German Historical Institute: полный текст Аугсбургского мира, §§15–17 и 24",
+        "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4386"
+      }
+    ],
+    "candidate_digest": "3a91a10e4f21590b635796f4e89eefc7b8910a8e82a971fc9d924a194cd51b27",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-lueneburg-apprenticeship-case",
+    "requirement": "g7-hist-res-early-modern-concept-case",
+    "objective": "Применить ключевое понятие XVI–XVII веков к конкретному событию или исторической ситуации.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "German Historical Institute: устав сапожников Люнебурга от 8.02.1525, §§1, 10",
+        "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-3964"
+      }
+    ],
+    "candidate_digest": "12e0a9d68683b6292e6271deb9c38149393409d92d6a96f69ce5f00272538be8",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-abjuration-authors-reason",
+    "requirement": "g7-hist-res-early-modern-find-causes",
+    "objective": "Найти и изложить в историческом тексте объяснение причин события XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Национальный архив Нидерландов: подлинник и описание Акта 1581",
+        "url": "https://www.nationaalarchief.nl/beleven/product/the-act-of-abjuration"
+      },
+      {
+        "title": "Текст Акта в английском переводе: вступление, доклад о бесплодных обращениях, резолютивная часть",
+        "url": "https://losthistory.net/~usa/D/1501-1600/plakkaat/plakkaaten.htm"
+      }
+    ],
+    "candidate_digest": "d3b68d0c7e9277a8da4e4648cbb064b310d47566d7cc6f4b5090d5fb8d20d1fa",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-fontainebleau-explicit-consequence",
+    "requirement": "g7-hist-res-early-modern-find-effects",
+    "objective": "Найти и изложить в историческом тексте объяснение последствий события XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Национальное собрание Франции: подлинник эдикта Людовика XIV, Archives nationales AEII 887",
+        "url": "https://www.assemblee-nationale.fr/histoire/eglise-etat/revoc-edit-nantes.asp"
+      },
+      {
+        "title": "Департаментский архив Landes: выдержки из Эдикта Фонтенбло и соотнесение последствий, PDF с. 2",
+        "url": "https://archives.landes.fr/fichier/459764/7967#page=2"
+      }
+    ],
+    "candidate_digest": "16c64d5ab0444309d16ef771dd831eddb8724d1cf63bc42911d9e3f26fa20968",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-apian-copernicus-world-models",
+    "requirement": "g7-hist-res-early-modern-worldview-transition",
+    "objective": "Объяснить, как при переходе от Средневековья к Новому времени менялись представления о мире.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.8",
+    "locator": {
+      "reference": "150.8.3.4.8",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Library of Congress: исходная книга Апиана с птолемеевой моделью и первое издание Коперника",
+        "url": "https://www.loc.gov/exhibits/world/heavens.html"
+      },
+      {
+        "title": "Oxford History of Science Museum: подлинник «О вращении» 1543 и комментарий о годовом и суточном движении",
+        "url": "https://www.mhs.ox.ac.uk/exhibits/the-renaissance-in-astronomy/objects/15-copernicus-de-revolutionibus-orbium-coelestium-1543/"
+      }
+    ],
+    "candidate_digest": "dcf5651f8edb0ec6b1d533c5a7c5f19b4ece616bda32311dfaa46b7caa70815c",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-limited-toleration-public-values",
+    "requirement": "g7-hist-res-early-modern-values-transition",
+    "objective": "Показать на историческом примере изменение общественных ценностей при переходе к Новому времени.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.8",
+    "locator": {
+      "reference": "150.8.3.4.8",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "UK legislation: первоначальный текст Акта о единообразии 1662 года",
+        "url": "https://www.legislation.gov.uk/aep/Cha2/14/4/introduction/enacted"
+      },
+      {
+        "title": "UK legislation: первоначальный текст Toleration Act 1688, название реестра, принят в 1689 по современному счёту",
+        "url": "https://www.legislation.gov.uk/aep/WillandMar/1/18/enacted"
+      },
+      {
+        "title": "UK Parliament: парламентское принятие в 1689, предел действия",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/catholicsnonconformists-/"
+      }
+    ],
+    "candidate_digest": "68c06954f89234914a4c58b778098a08f24cfbc214baffb2c5690c9e44d49e1c",
+    "ref": "486133c"
+  },
+  {
+    "artifact": "g7-history-practice-literacy-amsterdam-townhall-original-role",
+    "requirement": "g7-hist-res-early-modern-heritage-contemporary-role",
+    "objective": "Объяснить значение памятника XVI–XVII веков для создавшего его общества.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.8",
+    "locator": {
+      "reference": "150.8.3.4.8",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Городской архив Амстердама: история ратуши, открытие в 1655, функции и публичный образ",
+        "url": "https://www.amsterdam.nl/stadsarchief/1648-city-hall"
+      },
+      {
+        "title": "Хранитель здания, Koninklijk Paleis Amsterdam: ратуша и нынешний дворец",
+        "url": "https://www.paleisamsterdam.nl/en/about-palace/"
+      }
+    ],
+    "candidate_digest": "e04a4d8217f9be8bae4d07d6d814ae617de60796392ebba0880d0f3b7acfb6ed",
+    "ref": "486133c"
+  }
+]

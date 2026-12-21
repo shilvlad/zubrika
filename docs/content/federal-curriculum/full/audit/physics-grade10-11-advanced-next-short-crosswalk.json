@@ -1,0 +1,102 @@
+{
+  "stage": "author-drafts-not-reviewed",
+  "baseline": "486133c",
+  "items": [
+    {
+      "id": "g10-physics-advanced-practice-next-senior-polyline-work-and-power",
+      "requirement": "g10-phy-advanced-c-116-6-2-4-force-graph-work",
+      "section": "116.6.2.4",
+      "pdf_page_numbered_index": 2634,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2634",
+      "draft_sha256": "74e0356e57069beb32bea31fda5fcbf92c5c4e1dd90365692d7fa39dc8b09ca5"
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-shelf-threshold-centre-gravity",
+      "requirement": "g10-phy-advanced-c-116-6-2-3-center-gravity-support",
+      "section": "116.6.2.3",
+      "pdf_page_numbered_index": 2634,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2634",
+      "draft_sha256": "4f94a3b475a17eae4eacbd71860d921c8ec0b439c73e61ee0234e7b6893370ff"
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-skater-angular-momentum-two-poses",
+      "requirement": "g10-phy-advanced-c-116-6-2-4-angular-momentum-central",
+      "section": "116.6.2.4",
+      "pdf_page_numbered_index": 2634,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2634",
+      "draft_sha256": "39309c8371dd4dde436f524aeff2f77ffb85e66839665919af275be6b8220c53"
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-gas-parcels-abstract-dalton",
+      "requirement": "g10-phy-advanced-c-116-6-3-1-gas-laws-dalton",
+      "section": "116.6.3.1",
+      "pdf_page_numbered_index": 2636,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2636",
+      "draft_sha256": "c4fcc67f3dca756f8d183b24297adb6d39b96e652507bb463cccb1c430529e27"
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-heat-capacity-three-scales",
+      "requirement": "g10-phy-advanced-c-116-6-3-2-heat-capacities-mayer",
+      "section": "116.6.3.2",
+      "pdf_page_numbered_index": 2637,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2637",
+      "draft_sha256": "05a4d1b9c237ea06d13aeb8e6c4a099b1a9584bab463887f4279af1f9b94c71f"
+    },
+    {
+      "id": "g10-physics-advanced-practice-next-senior-single-solid-liquid-drag",
+      "requirement": "g10-phy-advanced-c-116-6-2-2-friction-drag-dependence",
+      "section": "116.6.2.2",
+      "pdf_page_numbered_index": 2632,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2632",
+      "draft_sha256": "9c97893d45f183f3794ecba6db239ecc34755a09f32843f1398de41993014c64"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-lc-two-model-traces",
+      "requirement": "g11-phy-advanced-c-116-7-2-2-lc-thomson-energy",
+      "section": "116.7.2.2",
+      "pdf_page_numbered_index": 2648,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2648",
+      "draft_sha256": "b4705e71c9ae9471369840e1c58db782b9becae12a5376b01013ddd52315499d"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-sound-record-spectrum-room",
+      "requirement": "g11-phy-advanced-c-116-7-2-3-acoustics-data",
+      "section": "116.7.2.3",
+      "pdf_page_numbered_index": 2649,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2649",
+      "draft_sha256": "cca5b123c4c96a2c0bfdcd032851a82701c49ea73dddd78aae032540c0818220"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-coating-phase-bookkeeping",
+      "requirement": "g11-phy-advanced-c-116-7-2-4-interference-thin-films",
+      "section": "116.7.2.4",
+      "pdf_page_numbered_index": 2650,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2650",
+      "draft_sha256": "c9816e22857de68dc319c8d93b7dea14d73bcf8eb8f275dd50308226d2ff6303"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-grating-photo-measurement",
+      "requirement": "g11-phy-advanced-c-116-7-2-4-grating-prepared-spectrum",
+      "section": "116.7.2.4",
+      "pdf_page_numbered_index": 2650,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2650",
+      "draft_sha256": "1bb0368ea5376b5d260fe270fbb0379c394429004ffef7eaba90c0365c5a4d21"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-polaroid-two-rotations",
+      "requirement": "g11-phy-advanced-c-116-7-2-4-polarisation-records",
+      "section": "116.7.2.4",
+      "pdf_page_numbered_index": 2650,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2650",
+      "draft_sha256": "38ef936fdd4fe2eb08c7cf9259837cd2fa57ca39d546900a905268ca1c4f7ce5"
+    },
+    {
+      "id": "g11-physics-advanced-practice-next-senior-wien-peaks-two-curves",
+      "requirement": "g11-phy-advanced-c-116-7-4-1-blackbody-wien-planck",
+      "section": "116.7.4.1",
+      "pdf_page_numbered_index": 2652,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2652",
+      "draft_sha256": "33d0016e9250d3a26a46a0e9f8a30c1a3d96a171ef341b27d8042630289aaede"
+    }
+  ]
+}

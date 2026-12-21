@@ -1,0 +1,376 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "source_revision": "2026-08-19",
+  "base_HEAD": "486133c9a88fb72504767f592df6cde43273260c",
+  "items": [
+    {
+      "requirement": "g8-hist-res-event-place",
+      "artifact": "g8-history-fop-short2-federal-convention-city",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.5.2",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.2",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "file": "editorial/history-grade8-source-economy-short2.json",
+      "candidate_hash": "1ec60bab224b8df30ab1ee50fd4b1c49e544ba90502399b6d16d657581421790",
+      "objective": "Указать место заданного ключевого события отечественной или всеобщей истории XVIII — начала XIX века.",
+      "fact_sources": [
+        "https://www.archives.gov/milestone-documents/constitution"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-event-outcome",
+      "artifact": "g8-history-fop-short2-congress-independence-result",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.5.2",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.2",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "file": "editorial/history-grade8-source-economy-short2.json",
+      "candidate_hash": "b5d8501e1b83d4d32b74fcede57d61b86e766eb8c8410a36a6b97104ab9c1e1f",
+      "objective": "Указать результат заданного ключевого события XVIII — начала XIX века.",
+      "fact_sources": [
+        "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-source-type",
+      "artifact": "g8-history-fop-short2-convention-three-document-types",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.5.4",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.4",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "file": "editorial/history-grade8-source-economy-short2.json",
+      "candidate_hash": "41c6f4953ed743dc57b71356304c029516e81353c5a62914af3e8dbe8cc9b8d7",
+      "objective": "Различить по признакам официальный документ, источник личного происхождения и публицистический текст.",
+      "fact_sources": [
+        "https://www.archives.gov/milestone-documents/constitution",
+        "https://loc.gov/exhibits/creating-the-united-states/convention-and-ratification.html",
+        "https://www.loc.gov/item/sn83030007/1787-11-22/ed-1/"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-press-opinion-source",
+      "artifact": "g9-history-fop-short2-zola-open-letter-evidence",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-source-economy-short2.json",
+      "candidate_hash": "27271c7e55c236af6151049fa8bde9519480ed9e59f6982f5436905b6876b52a",
+      "objective": "Объяснить информационную специфику газетной публицистики как источника по XIX — началу XX века.",
+      "fact_sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb180498819",
+        "https://www.bnf.fr/fr/agenda/lecture-de-jaccuse-demile-zola"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-party-programme-source",
+      "artifact": "g9-history-fop-short2-erfurt-platform-not-implementation",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-source-economy-short2.json",
+      "candidate_hash": "08da3d13d49e236bcfb8d5b017da30d0bcde10a2350586abfbc844609c109057",
+      "objective": "Объяснить, как по политической программе определяют заявленные цели партии и почему она не доказывает фактического исполнения этих целей.",
+      "fact_sources": [
+        "https://germanhistorydocs.org/wilhelmine-germany-and-the-first-world-war-1890-1918/the-erfurt-program-1891"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-statistical-source",
+      "artifact": "g9-history-fop-short2-census-1900-metadata",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-source-economy-short2.json",
+      "candidate_hash": "e40b02c19a246b1cf09acac60d63b69ea9390b93f1591ae8f1b1deda8e3a4c9f",
+      "objective": "Назвать признаки статистического источника, по которым определяют показатель, период и круг учтённых наблюдений.",
+      "fact_sources": [
+        "https://www.census.gov/about/history/historical-censuses-and-surveys/decade-facts.1900.html"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-source-information-value",
+      "artifact": "g8-history-practice-fop-short2-wollstonecraft-question-and-limit",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.4",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.4",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "file": "practice-drafts.json",
+      "candidate_hash": "a567c2af4d0fcbf2517306b5f41ed462dea46d2cff307ec16397264f3aa34c2f",
+      "objective": "Назвать исторический вопрос, для которого источник полезен, и обозначить предел возможного вывода.",
+      "fact_sources": [
+        "https://www.loc.gov/item/34033009/",
+        "https://wwws.loc.gov/rr/rarebook/coll/016.html"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-art-heritage-description",
+      "artifact": "g8-history-practice-fop-short2-uffizi-painter-at-work",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.5",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.5",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "file": "practice-drafts.json",
+      "candidate_hash": "5651f89df028a9575d175ddfa762e4278d855b4ef2e69cb9fdc88aec6110d342",
+      "objective": "Подготовить сообщение или аннотацию о памятнике художественной культуры изучаемой эпохи.",
+      "fact_sources": [
+        "https://www.uffizi.it/en/artworks/self_portrait_vigee_le_brun"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-economic-development",
+      "artifact": "g8-history-practice-fop-short2-soho-shared-steam-drive",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.6",
+      "physical_pdf_pages": [
+        4741,
+        4741
+      ],
+      "locator": {
+        "reference": "150.8.3.5.6",
+        "pdf_pages": [
+          4741,
+          4741
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "file": "practice-drafts.json",
+      "candidate_hash": "16ad06ae87d658422a8fe52d825c1bbf045f1a80815f3d2fc00ac3d785db1a7b",
+      "objective": "Раскрыть существенную черту экономического развития России или другой страны в XVIII — начале XIX века.",
+      "fact_sources": [
+        "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788-beam-engine-steam-engine"
+      ]
+    },
+    {
+      "requirement": "g8-hist-res-revolutions-structural-change",
+      "artifact": "g8-history-practice-fop-short2-french-declaration-law-and-citizens",
+      "grade": 8,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.6",
+      "physical_pdf_pages": [
+        4741,
+        4741
+      ],
+      "locator": {
+        "reference": "150.8.3.5.6",
+        "pdf_pages": [
+          4741,
+          4741
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "file": "practice-drafts.json",
+      "candidate_hash": "3e71ca5562e797d1b4f3fab7660a520f25def7d51689e98cd8c7f448a509d4d3",
+      "objective": "Охарактеризовать общественные или институциональные изменения, связанные с революцией XVIII — начала XIX века.",
+      "fact_sources": [
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-extract-written-evidence",
+      "artifact": "g9-history-practice-fop-short2-pendleton-find-civil-service-rules",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "practice-drafts.json",
+      "candidate_hash": "a7a40940ea0580ac04ccf7369ec4527d689d955d81195a6ab35e83975a0b42e5",
+      "objective": "Извлечь относящиеся к вопросу сведения о событии XIX — начала XX века из письменного свидетельства.",
+      "fact_sources": [
+        "https://www.archives.gov/milestone-documents/pendleton-act"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-economic-development",
+      "artifact": "g9-history-practice-fop-short2-railway-public-incentives",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.6",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.6",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "8f87092585c186f6312ff3aa34defa273d17bc1f568eb6bc9e8cd90400b3850b",
+      "objective": "Раскрыть существенную черту экономического развития России или другой страны XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.archives.gov/milestone-documents/pacific-railway-act"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-source-medium-and-genre",
+      "artifact": "g9-history-practice-fop-short2-bell-office-image-source-type",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "practice-drafts.json",
+      "candidate_hash": "cbb6600c7b7f39e9e692b5c0e641ade2062143ba31ade70e93dd51f4593e8050",
+      "objective": "Определить тип и вид письменного или визуального источника по проверяемым признакам.",
+      "fact_sources": [
+        "https://www.loc.gov/pictures/item/2013647225/",
+        "https://www.loc.gov/resource/cph.3a14208/"
+      ]
+    }
+  ]
+}

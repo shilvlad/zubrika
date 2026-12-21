@@ -1,0 +1,110 @@
+[
+  {
+    "requirement": "g11-math-advanced-content-complex-de-moivre",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-content-complex-de-moivre",
+    "section": "112.7.3.1",
+    "area": "content",
+    "physical_pdf_page": 2513,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2513",
+    "artifact_sha256": "5567e1880abc614b63324d6ce12df0f262b617e2f8511883b3484066515f5b16"
+  },
+  {
+    "requirement": "g11-math-advanced-content-differential-equation-check",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-content-differential-equation-check",
+    "section": "112.7.3.4",
+    "area": "content",
+    "physical_pdf_page": 2514,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2514",
+    "artifact_sha256": "17a59e40fe49c13c1d435d37daea74bee48919d6305e1f8fe723515216bf5828"
+  },
+  {
+    "requirement": "g11-math-advanced-content-chebyshev-probability-bound",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-content-chebyshev-probability-bound",
+    "section": "112.9.3",
+    "area": "content",
+    "physical_pdf_page": 2527,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2527",
+    "artifact_sha256": "f61497263a92dd6cc9c9c4f2660b6c814dcc0705750d180f3322470738018d4d"
+  },
+  {
+    "requirement": "g11-math-advanced-content-uniform-continuous-density",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-content-uniform-continuous-density",
+    "section": "112.9.3",
+    "area": "content",
+    "physical_pdf_page": 2527,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2527",
+    "artifact_sha256": "56edf71316bdb2f5222ebacdd53b3ed150a4596aa24e3438f3e3734f76fac791"
+  },
+  {
+    "requirement": "g11-math-advanced-content-covariance-sign",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-content-covariance-sign",
+    "section": "112.9.3",
+    "area": "content",
+    "physical_pdf_page": 2527,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2527",
+    "artifact_sha256": "be4742589e77639d118e1f53500af8902f2fc8f398272bb3d9b50efcecf1c49e"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-irrational-inequalities",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-irrational-inequalities",
+    "section": "112.7.4.2.2",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "d8cf124d600df611bd1a507e2fc6e9346f5eabc408f8b7ec31f479677d803b13"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-exponential-inequalities",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-exponential-inequalities",
+    "section": "112.7.4.2.2",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "736393b6f8e4141f356b056eece9685f0aea236fa5e135a64361b74a57ff085b"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-logarithmic-inequalities",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-logarithmic-inequalities",
+    "section": "112.7.4.2.2",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "e34aef603074273ba1e7b356b03dec9823c763c179481f869852fc272711e1c3"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-solve-trig-inequalities",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-solve-trig-inequalities",
+    "section": "112.7.4.2.2",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "014ec3054c51d3a1c555595ffd04e4ebb02947142e730ef8bf9ef24ffc6e87ed"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-geometric-inequality-region",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-geometric-inequality-region",
+    "section": "112.7.4.2.3",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "356a9b82e78bee145aff4b7ef5107558521e17c2e4e2fccc62f79f8d09f1de29"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-closed-interval-extrema",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-closed-interval-extrema",
+    "section": "112.7.4.2.4",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "b5b6369389a63a0a3fd695014c991610d6ff6bcf5464f96c7d1b94155e6a940f"
+  },
+  {
+    "requirement": "g11-math-advanced-algebra-result-newton-leibniz",
+    "artifact": "g11-mathematics-advanced-practice-senior-model-algebra-result-newton-leibniz",
+    "section": "112.7.4.2.4",
+    "area": "results",
+    "physical_pdf_page": 2518,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2518",
+    "artifact_sha256": "a217626a847a8d955d78be85465b5c74abd5fa8609d89eddeffd29e2bce788b3"
+  }
+]
