@@ -132,6 +132,20 @@ jobs:
           curl --fail --silent --show-error http://127.0.0.1:18080/health | python3 -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and x["database"]=="ok" and x["schema_revision"]==sys.argv[1] and x["version"]==sys.argv[2], x' "$SCHEMA_REVISION" "$GITHUB_SHA"
           curl --fail --silent --show-error http://127.0.0.1:18080/api/v1/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"]=="ok"'
           curl --fail --silent --show-error http://127.0.0.1:18080/ | grep -F 'id="app"'
+      - name: Test five-subject curriculum MVP on a clean PostgreSQL catalogue
+        run: |
+          set -euo pipefail
+          db_id="$(docker compose ps -q db)"
+          docker compose exec -T db createdb -U zubrika zubrika_editorial_ci
+          docker run --rm --network "container:$db_id" -e APP_ENV=local \
+            -e DB_HOST=127.0.0.1 -e DB_USER=zubrika -e DB_NAME=zubrika_editorial_ci \
+            -e POSTGRES_PASSWORD -e PYTHONPATH=/app -e MVP_RUNTIME_DIR=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
+              alembic upgrade head
+              python /repo/deploy/scripts/validate_curriculum_editorial.py
+              python -m unittest discover -s /repo/deploy/scripts -p test_curriculum_editorial.py
+              python /repo/deploy/scripts/smoke_curriculum_editorial_db.py
+              python /repo/deploy/scripts/smoke_curriculum_mvp.py
+            '
       - name: Test transactional CSV import on isolated DB
         run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
       - name: Test user registration and profile on isolated DB

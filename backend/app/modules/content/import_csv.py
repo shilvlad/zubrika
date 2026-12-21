@@ -10,10 +10,11 @@ from urllib.parse import urlsplit
 from uuid import uuid4
 from sqlalchemy import select, insert, update, text, func
 from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.models import Subject, Curriculum, Topic, TopicCurriculum, Grade
-from app.modules.content.knowledge import types, items, sources, item_topics, item_grades, item_sources, revisions, TYPE_NAMES
+from app.modules.content.knowledge import types, items, sources, item_topics, item_grades, item_sources, revisions, manual, TYPE_NAMES
 
 HEADERS = {
     "curriculum.csv": "code,version,name,source_url,status",
@@ -137,9 +138,11 @@ def upsert(db, table, keys, values, counts):
         counts["unchanged"]+=1
     return {**old,**values}
 
-def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
+def apply(db, manifest, data, allow_publish=False, restrict_drafts=False, *, draft_manual=None):
     # One importer transaction at a time, including validation and dry-run.
     db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
+    if draft_manual is not None and (allow_publish or restrict_drafts):
+        raise ImportFailure("manual sidecars require the isolated draft importer")
     counts=Counter()
     subject=db.execute(select(Subject.__table__).filter_by(code=manifest["subject"])).mappings().one_or_none()
     if subject is None:
@@ -219,6 +222,8 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
             values={"subject_id":sid,"type_id":type_id,"title":required(row,"title",240),"description":desc,
                     "attributes":attrs,"difficulty":integer(row,"difficulty",1,5),"language_code":"ru","status":status(row)}
             old=db.execute(select(items).filter_by(external_id=key)).mappings().one_or_none()
+            if draft_manual is not None and (values["status"]!="draft" or old is not None and old["status"]!="draft"):
+                fail(row,"status","editorial import targets only new or existing draft items")
             if old and (old["subject_id"]!=sid or old["type_id"]!=type_id):
                 fail(row,"external_id","subject/type of stable ID cannot change")
             semantic=old is None or any(old[k]!=values[k] for k in ("title","description","attributes"))
@@ -231,8 +236,12 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
             else:
                 iid=old["id"]
             affected[key]={"row":row,"id":iid,"old":old,"values":values,"changed":changed,"semantic":semantic}
+    if draft_manual is not None and set(draft_manual)!=set(affected):
+        raise ImportFailure("every editorial item must have exactly one sidecar")
     def touch(row):
         key=code(row,"external_id")
+        if draft_manual is not None and key not in affected:
+            fail(row,"external_id","editorial import cannot link unrelated items")
         found=item(row)
         if key not in affected:
             affected[key]={"row":row,"id":found["id"],"old":found,"values":{},"changed":False,"semantic":False}
@@ -253,6 +262,12 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
         old=target["old"]
         iid=target["id"]
         values=target["values"]
+        material=None if draft_manual is None else draft_manual[key]
+        if material is not None:
+            prior=db.execute(select(manual).where(manual.c.knowledge_item_id==iid)).mappings().one_or_none()
+            if (prior is None or any(prior[k]!=material[k] for k in ("card","question"))
+                    or old is not None and prior["semantic_revision"]!=old["semantic_revision"]):
+                target["changed"]=target["semantic"]=True
         if old is not None and target["changed"]:
             db.execute(update(items).where(items.c.id==iid).values(**values,revision=old["revision"]+1,
                 semantic_revision=old["semantic_revision"]+int(target["semantic"]),updated_at=func.now(),
@@ -261,6 +276,10 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
         elif old is not None:
             counts["unchanged"]+=1
         current=db.execute(select(items).where(items.c.id==iid)).mappings().one()
+        if material is not None and target["semantic"]:
+            fields=dict(**material,semantic_revision=current["semantic_revision"],updated_at=func.now())
+            db.execute(pg_insert(manual).values(knowledge_item_id=iid,**fields)
+                .on_conflict_do_update(index_elements=[manual.c.knowledge_item_id],set_=fields))
         links={}
         for name,table in (("topics",item_topics),("grades",item_grades),("sources",item_sources)):
             links[name]=[{k:str(v) if k.endswith("_id") and k!="grade_id" else v for k,v in r.items()}
@@ -276,6 +295,8 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False):
         if target["changed"]:
             snapshot={k:current[k] for k in ("external_id","title","description","attributes","difficulty","language_code","status")}
             snapshot.update(subject_id=str(sid),type_id=str(current["type_id"]),links=links)
+            if material is not None:
+                snapshot.update(manual_card=material["card"],manual_question=material["question"])
             db.execute(insert(revisions).values(knowledge_item_id=iid,revision=current["revision"],
                 semantic_revision=current["semantic_revision"],snapshot=snapshot,
                 change_type="semantic" if target["semantic"] else "editorial",change_reason=manifest["change_reason"]))

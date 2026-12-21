@@ -43,7 +43,7 @@ def main():
         with Session(engine) as db:
             db.execute(text("SET LOCAL lock_timeout='30s'"))
             db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-            active = db.scalar(select(Curriculum).where(Curriculum.status == "active"))
+            active = db.scalar(select(Curriculum).where(Curriculum.status == "active", Curriculum.code == "ru-ooo"))
             require(active and (active.code, active.version) == (c["code"], c["version"]), "Refusing curriculum change")
             require(db.scalar(select(Subject).where(Subject.code == "geography", Subject.status == "published")), "Geography unavailable")
             before = {r["external_id"]: (r["id"], r["revision"], r["status"]) for r in db.execute(select(items)).mappings()}

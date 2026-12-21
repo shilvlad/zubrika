@@ -19,7 +19,7 @@ engine = make_engine()
 with Session(engine) as db:
     db.execute(text("SET LOCAL lock_timeout='30s'"))
     db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-    active = db.scalar(select(Curriculum).where(Curriculum.status=="active"))
+    active = db.scalar(select(Curriculum).where(Curriculum.status=="active", Curriculum.code=="ru-ooo"))
     assert active and (active.code,active.version)==("ru-ooo","2026-08-19"), "Unexpected active curriculum"
     before = {r["external_id"]: (r["id"],r["revision"],r["status"]) for r in db.execute(select(items)).mappings()}
     imported = set()

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 10,
+  "subject": "mathematics",
+  "strand": "algebra-and-analysis",
+  "topic_title": "Тригонометрия",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "111.7.2.2",
+      "111.7.2.3"
+    ],
+    "supporting_pages": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_baz.pdf#page=15"
+  },
+  "items": [
+    {
+      "external_id": "g10-mathematics-trigonometry-radian",
+      "card": {
+        "title": "Радиан",
+        "definition": "Радиан — угол, которому соответствует дуга длиной в радиус. 180° = π рад."
+      },
+      "question": {
+        "prompt": "Запишите 150° в радианах.",
+        "options": [
+          "5π/6",
+          "3π/4",
+          "2π/3",
+          "7π/6"
+        ],
+        "correct_index": 0,
+        "explanation": "150·π/180 = 5π/6 рад."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-circle-turn",
+      "card": {
+        "title": "Поворот на единичной окружности",
+        "definition": "Угол откладывают из (1; 0): положительный против часовой стрелки, отрицательный по часовой."
+      },
+      "question": {
+        "prompt": "К какой точке ведёт угол −3π/2 рад?",
+        "options": [
+          "(0; −1)",
+          "(0; 1)",
+          "(1; 0)",
+          "(−1; 0)"
+        ],
+        "correct_index": 1,
+        "explanation": "Угол отличается от π/2 на полный оборот."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-cosine",
+      "card": {
+        "title": "Косинус",
+        "definition": "Косинус — горизонтальная координата точки единичной окружности после поворота на заданный угол."
+      },
+      "question": {
+        "prompt": "Вычислите cos(5π/6).",
+        "options": [
+          "√3/2",
+          "−1/2",
+          "−√3/2",
+          "1/2"
+        ],
+        "correct_index": 2,
+        "explanation": "5π/6 = π − π/6. Отражение относительно вертикальной оси даёт −cos(π/6)."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-sine",
+      "card": {
+        "title": "Синус",
+        "definition": "Синус — вертикальная координата точки единичной окружности после поворота на заданный угол."
+      },
+      "question": {
+        "prompt": "Вычислите sin(7π/6).",
+        "options": [
+          "1/2",
+          "−√3/2",
+          "√3/2",
+          "−1/2"
+        ],
+        "correct_index": 3,
+        "explanation": "7π/6 = π + π/6. Дополнительный полуоборот меняет знак координаты y."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-tangent",
+      "card": {
+        "title": "Тангенс",
+        "definition": "Тангенс равен sin α / cos α при cos α ≠ 0."
+      },
+      "question": {
+        "prompt": "Вычислите tg(5π/4).",
+        "options": [
+          "1",
+          "−1",
+          "0",
+          "√3"
+        ],
+        "correct_index": 0,
+        "explanation": "Обе координаты равны −√2/2; их отношение равно 1."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-quadrant-signs",
+      "card": {
+        "title": "Знаки синуса и косинуса",
+        "definition": "Знаки синуса и косинуса совпадают соответственно со знаками y и x. В IV четверти y < 0, x > 0."
+      },
+      "question": {
+        "prompt": "Какие знаки у sin(11π/6) и cos(11π/6) соответственно?",
+        "options": [
+          "плюс, плюс",
+          "минус, плюс",
+          "минус, минус",
+          "плюс, минус"
+        ],
+        "correct_index": 1,
+        "explanation": "Угол лежит в IV четверти: y < 0 и x > 0."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-pythagorean",
+      "card": {
+        "title": "Основное тригонометрическое тождество",
+        "definition": "На единичной окружности sin² α + cos² α = 1. При извлечении корня знак определяет четверть."
+      },
+      "question": {
+        "prompt": "Вычислите sin α, если cos α = −12/13 и π/2 < α < π.",
+        "options": [
+          "−5/13",
+          "12/13",
+          "5/13",
+          "−12/13"
+        ],
+        "correct_index": 2,
+        "explanation": "sin² α = 1 − 144/169 = 25/169, а во II четверти синус положителен."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-reflection",
+      "card": {
+        "title": "Синус и косинус отрицательного угла",
+        "definition": "При замене α на −α точка отражается относительно горизонтальной оси: синус меняет знак, косинус нет."
+      },
+      "question": {
+        "prompt": "Вычислите sin(−π/3) + cos(−π/3).",
+        "options": [
+          "(1 + √3)/2",
+          "(√3 − 1)/2",
+          "−(1 + √3)/2",
+          "(1 − √3)/2"
+        ],
+        "correct_index": 3,
+        "explanation": "Синус равен −√3/2, косинус равен 1/2."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-full-turn",
+      "card": {
+        "title": "Добавление полного оборота",
+        "definition": "После прибавления 2πk, где k — целое число, точка не меняется. Значения синуса и косинуса остаются прежними."
+      },
+      "question": {
+        "prompt": "Вычислите sin(17π/4).",
+        "options": [
+          "√2/2",
+          "−√2/2",
+          "1/2",
+          "1"
+        ],
+        "correct_index": 0,
+        "explanation": "17π/4 − 4π = π/4. Синус этого угла равен √2/2."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-addition",
+      "card": {
+        "title": "Синус суммы",
+        "definition": "sin(α + β) = sin α · cos β + cos α · sin β."
+      },
+      "question": {
+        "prompt": "Вычислите sin(π/3 + π/4).",
+        "options": [
+          "(√6 − √2)/4",
+          "(√6 + √2)/4",
+          "1/2",
+          "√3/2"
+        ],
+        "correct_index": 1,
+        "explanation": "Подстановка даёт (√3/2)(√2/2) + (1/2)(√2/2)."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-double-angle",
+      "card": {
+        "title": "Косинус двойного угла",
+        "definition": "cos(2α) = cos² α − sin² α = 2cos² α − 1."
+      },
+      "question": {
+        "prompt": "Вычислите cos(2α), если cos α = 2/3.",
+        "options": [
+          "1/9",
+          "4/9",
+          "−1/9",
+          "−5/9"
+        ],
+        "correct_index": 2,
+        "explanation": "2·(2/3)² − 1 = 8/9 − 1 = −1/9."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-trigonometry-sine-equation",
+      "card": {
+        "title": "Уравнение на синус",
+        "definition": "На одном обороте решения sin α = a — углы, которым соответствуют точки единичной окружности с координатой y = a."
+      },
+      "question": {
+        "prompt": "Найдите все решения sin x = 1/2 при 0 ≤ x < 2π.",
+        "options": [
+          "π/6 и 7π/6",
+          "π/3 и 5π/3",
+          "5π/6 и 7π/6",
+          "π/6 и 5π/6"
+        ],
+        "correct_index": 3,
+        "explanation": "Прямая y = 1/2 пересекает окружность в I и II четвертях: π/6 и π − π/6."
+      }
+    }
+  ]
+}
