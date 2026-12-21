@@ -1,0 +1,131 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-history-practice-written2173-egypt-social-pyramid",
+      "sha256": "9f728bd062ae026cd297a95920855e466af031626e430f3efe1a979325c39985",
+      "requirement": "g5-hist-res-social-groups",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/545281"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written2173-egypt-objects-general-example",
+      "sha256": "62f2aa8616798d7346bb6c76cd17a402a32b530c8f953b63cf0f8ea26b3df6bf",
+      "requirement": "g5-hist-res-examples-of-phenomena",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/545281",
+        "https://www.metmuseum.org/art/collection/search/545451"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written2173-solon-cause-reform",
+      "sha256": "73494a56dc284d8af3900734ee0058d3b68606a3a6da24336926e3b38d30ffdc",
+      "requirement": "g5-hist-res-event-causes",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://avalon.law.yale.edu/ancient/athe1.asp",
+        "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written2173-solon-consequence-reform",
+      "sha256": "e333b2606d5b7b8222a0c0e070ed02150dced67d5cf0d5491372368bfbccb2e6",
+      "requirement": "g5-hist-res-event-effects",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://avalon.law.yale.edu/ancient/athe1.asp",
+        "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written2173-gutenberg-published-assessment",
+      "sha256": "dbf7e32df38384a9378adbc68b3a04713ef1b8d9e4e6ad00aa8947b2a571f199",
+      "requirement": "g6-hist-res-medieval-published-assessment",
+      "section": "150.8.3.3.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written2173-gutenberg-assessment-evidence",
+      "sha256": "3ffac7d805704db1121eaebe1d866b7027ad46d4c92e9190e814f5a759d13407",
+      "requirement": "g6-hist-res-medieval-assessment-evidence",
+      "section": "150.8.3.3.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.themorgan.org/exhibitions/online/imperial-splendor/gutenberg-bible",
+        "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written2173-encyclopedia-historiography-question",
+      "sha256": "f6f3c136500db72eda10930ce8c55611a325a3dfc9df6d9671c83b3ec90305e8",
+      "requirement": "g8-hist-res-historiography-question",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://dash.harvard.edu/entities/publication/73120378-ebd0-6bd4-e053-0100007fdf3b",
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=5",
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=16",
+        "https://catalogue.bnf.fr/ark:/12148/cb32029368p"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written2173-encyclopedia-historiography-position",
+      "sha256": "8863aad22f0064a2b54f06321b8b3e3f10399f5f8673e24d86790b6a794ceafc",
+      "requirement": "g8-hist-res-historiography-position",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://dash.harvard.edu/entities/publication/73120378-ebd0-6bd4-e053-0100007fdf3b",
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=5",
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=16",
+        "https://catalogue.bnf.fr/ark:/12148/cb32029368p"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written2173-encyclopedia-historiography-persuasive",
+      "sha256": "3ac081ac1bdcad8f5d7e64c3fb8d39c49bd45760eefe37d37d6b46debdd821bf",
+      "requirement": "g8-hist-res-historiography-persuasiveness",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://dash.harvard.edu/entities/publication/73120378-ebd0-6bd4-e053-0100007fdf3b",
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=5"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written2173-encyclopedia-mini-project",
+      "sha256": "827614d221d009c9aa95d8901c0f1ae6bd7699ef9e8d398ac50895092cf88165",
+      "requirement": "g8-hist-res-history-project",
+      "section": "150.8.3.5.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://bibnum.institutdefrance.fr/records/item/2112-l-encyclopedie-prospectus?offset=3",
+        "https://catalogue.bnf.fr/ark:/12148/cb32029368p",
+        "https://dash.harvard.edu/entities/publication/73120378-ebd0-6bd4-e053-0100007fdf3b"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written2173-duma-1905-institutional-change",
+      "sha256": "c7530ff27f686dd8959af154cc5df2027e255abf1003b94215344b2d830a10fe",
+      "requirement": "g9-hist-res-revolution-political-social-change",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.prlib.ru/node/619233",
+        "https://www.prlib.ru/collections/1313035",
+        "https://www.prlib.ru/node/1001304"
+      ]
+    }
+  ]
+}
