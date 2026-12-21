@@ -189,6 +189,105 @@
         "7/10=0,70, 197/250=0,788; абсолютные отклонения 0,10 и 0,012. Длинная серия здесь ближе, сами 0,70 и 0,788 — наблюдённые частоты, 0,80 — параметр модели.",
         "При большом числе независимых повторов с неизменной вероятностью частота с высокой вероятностью близка к 0,80; не обязана равняться ему в каждой серии, следующий день не предопределён прошлым отклонением."
       ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2550-library-decimal-stock-estimate",
+      "artifact_sha256": "c294a7e468fa74929f0ffef79b4df819d9f3d3585f8b439fb081494fde862306",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-estimate-before-calculating",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "editorial_model_sha256": "76c85567d148b44a609a3d1a4cc54ec0d7d7df8f6450cfeed34a0fd7913d083d",
+      "review_notes": "Рубрика принимает любые обоснованные достаточно узкие границы без точного произведения. 2,9<2,95<3 даёт 52,2<M<54, а значит и 50<M<60; 540 не тот порядок.",
+      "worked_solution": [
+        "Масса около 18·3=54 кг. Из 2,9<2,95<3 получаем 52,2<M<54 кг, поскольку 18>0. Можно также указать 50<M<60 кг, ослабив эти строгие неравенства.",
+        "540 кг примерно на порядок больше обоснованной оценки; вывод сделан без точного умножения исходных чисел."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-2550-two-transport-lines-graphical",
+      "artifact_sha256": "da88d4a928f13b2a4e8d1ca33e11e8c4b25d25f99f2bee3d1fb6f6477380835e",
+      "section": "146.5.5.1.3",
+      "requirement": "g7-math-algebra-result-solve-linear-system-graph",
+      "physical_pdf_pages": [
+        4570,
+        4570
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4570",
+      "editorial_model_sha256": "b966aada8f65ccc8e7354b0577076321341e8e47be711f199605b6a26bf1f228",
+      "review_notes": "Редакторский SVG реально показывает обе прямые на равномерной координатной сетке: пересечение (2;3), вычисленные наклоны 2 и −1, при x=0 значения −1 и 5. Модель готовая, ученическое условие неизменно и не получает SVG с ответом.",
+      "worked_solution": [
+        "Для y=2x−1 подходят (0;−1), (3;5), для y=−x+5 — (0;5), (4;1). На чертеже две разные прямые и одна общая точка, оси и шкала видны.",
+        "Чтение даёт (2;3); 2·2−1=3 и −2+5=3. Разные наклоны исключают другие пересечения. Оценивается построение, а не только алгебраическая проверка.",
+        "Готовое построение с обеими прямыми: math2550-linear-system-model.svg (SHA-256 02c3029082e7ae1b22259f0e0d7ca78383beec5d5aec9ce0ecc2e30207162be8). Модель для проверки; ученику до ответа не показывать."
+      ],
+      "editorial_asset_sha256": {
+        "math2550-linear-system-model.svg": "02c3029082e7ae1b22259f0e0d7ca78383beec5d5aec9ce0ecc2e30207162be8"
+      }
+    },
+    {
+      "artifact": "g8-mathematics-practice-2550-bookstall-bar-to-share-table",
+      "artifact_sha256": "48a4e99bae05437568f3ae5b9f23feb223de040dfa37a1cc4036d8b648d5aa1f",
+      "section": "146.7.5.2",
+      "requirement": "g8-math-statistics-result-transform-data-representation",
+      "physical_pdf_pages": [
+        4581,
+        4581
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4581",
+      "editorial_model_sha256": "0cbd1e70ecbc9737746cb60be3052ebc7271de2db27142998f0a17bc8766a03f",
+      "review_notes": "Задание использует по строке на жанр без риска моноширинного форматирования; 4/3/2 блока по 2 → 8/6/4 из 18. Модель содержит настоящие три строки с pipe-разделителями и долями 4/9,1/3,2/9; пояснение о сохранении данных и вычисленном столбце явно.",
+      "worked_solution": [
+        "Выдано за один обеденный перерыв:\nЖанр | Число книг | Доля от общего числа\nСказки | 8 | 4/9\nРассказы | 6 | 1/3\nСтихи | 4 | 2/9",
+        "Всего 8+6+4=18 книг. После преобразования таблица сохраняет жанры и исходные количества без изменения, а в новом столбце показывает доли (их сумма равна 1)."
+      ]
+    },
+    {
+      "artifact": "g9-mathematics-practice-2550-paper-spare-stickers-distribution",
+      "artifact_sha256": "e88b77b07f8c8dab0b88f631693116df0dd2c2f19d5255b9372f8d6377eccc69",
+      "section": "146.7.5.3",
+      "requirement": "g9-math-statistics-result-read-probability-distribution",
+      "physical_pdf_pages": [
+        4582,
+        4582
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4582",
+      "editorial_model_sha256": "9793d228efab05805d7637961c19c7efc92112db2d1040b1f94e7c4073dfc9ba",
+      "review_notes": "Вероятности сопоставлены по явным парным строкам, не пробелам: 0→0,10; 1→0,35; 2→0,40; 4→0,15. Сумма 1, P(X≤1)=0,45, P(3)=0. Условие, критерии и модель согласованы.",
+      "worked_solution": [
+        "P(X=2)=0,40; вероятность 0,15 соответствует X=4. Для X≤1 складывают P(0)+P(1)=0,45.",
+        "Вероятности записанных значений суммируются в 1, поэтому X=3 имеет вероятность ноль. Не интерполировать между записанными значениями."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-2550-cup-deliveries-plateau-text-plot",
+      "artifact_sha256": "e88ce5c3efc51531480d5b3058c141db925b68417e4bbf23c9993a6e93394cdb",
+      "section": "146.5.5.1.4",
+      "requirement": "g7-math-algebra-result-interpret-real-process-graph",
+      "physical_pdf_pages": [
+        4571,
+        4571
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "editorial_model_sha256": "163113e039bf8143dfcfa2e6d45dab47b73b56d34579fc7a8687ff86ef32f35a",
+      "review_notes": "Модель, исходный SVG и учебная цель проверены ранее. В локальном staging теперь подтверждены побайтовое совпадение файла, уникальная серверная привязка learner SVG к exact ID/subject/grade/level/section/prompt, ожидаемый MIME и клиентский фильтр, показывающий ссылку только для выданного сервером URL и нужного задания. Сверено с пакетом фактического локального прогона: авторизованная выдача с защитными заголовками, неавторизованная 401, несовпадение или снятая версия 404 (по переданному отчёту прогона). SVG решения системы остаётся вне runtime. Пройдено локально, без вывода о деплое.",
+      "prompt_sha256": "3307e9407ab768c47c86a4a380e6ce97931f327966943fba70a21e6e0cc2876c",
+      "asset_sha256": {
+        "math2550-cumulative-books.svg": "77ec82cc31b990a6f6ebd2fc84f1762ae33414116c2291ec01786d993c964998"
+      },
+      "asset_review": {
+        "filename": "math2550-cumulative-books.svg",
+        "sha256": "77ec82cc31b990a6f6ebd2fc84f1762ae33414116c2291ec01786d993c964998",
+        "usage": "original author SVG; learner-required; exact staging mapping and bundled bytes verified",
+        "runtime_proof": "local staging, not deployment"
+      },
+      "worked_solution": [
+        "В точках 10 и 30 мин по 20 книг, соединённый участок горизонтален. К обоим моментам всего было передано 20, за промежуток не добавилось ни одной.",
+        "За 0–10 минут передано 20−0=20, за 30–40 — 40−20=20. Сравниваются приросты накопленного показателя, не высоты двух точек."
+      ]
     }
   ]
 }

@@ -329,5 +329,41 @@
       "prompt_sha256": "494dfdaa01bdaf2132cc96aa907d6c40e37ccc914a350f93a31f97facbc44f87",
       "editorial_asset_review_required": true
     }
-  ]
+  ],
+  "kneeling-donor-met.jpg": {
+    "id": "g6-history-practice-written2550-donor-kneeling-image",
+    "subject": "history",
+    "grade": 6,
+    "section": "150.8.3.3.4",
+    "prompt_sha256": "13f999fb6786815261fc0adc770c43a2bcad54105f7c63717b140a7068dc585b",
+    "editorial_asset_review_required": true,
+    "level": "basic"
+  },
+  "abbot-seal-met.jpg": {
+    "id": "g6-history-practice-written2550-abbey-seal-circle-meaning",
+    "subject": "history",
+    "grade": 6,
+    "section": "150.8.3.3.4",
+    "prompt_sha256": "24bf6d0f75a84c0995fed36e89ce2590b48b13ea40363819a2045e93af5e3017",
+    "editorial_asset_review_required": true,
+    "level": "basic"
+  },
+  "dedication-leaf-met.jpg": {
+    "id": "g6-history-practice-written2550-dedication-leaf-visual-position",
+    "subject": "history",
+    "grade": 6,
+    "section": "150.8.3.3.4",
+    "prompt_sha256": "9e6d71fb3a9737cf1f28ea036461b3725537678c88584b13bd0159496ffdf24c",
+    "editorial_asset_review_required": true,
+    "level": "basic"
+  },
+  "math2550-cumulative-books.svg": {
+    "id": "g7-mathematics-practice-2550-cup-deliveries-plateau-text-plot",
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.5.5.1.4",
+    "editorial_asset_review_required": true,
+    "prompt_sha256": "3307e9407ab768c47c86a4a380e6ce97931f327966943fba70a21e6e0cc2876c"
+  }
 }

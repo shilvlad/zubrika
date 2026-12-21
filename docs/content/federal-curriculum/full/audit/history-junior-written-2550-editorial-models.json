@@ -1,0 +1,230 @@
+{
+  "scope": "Independently reviewed exact worked examples for editorial audit only. Three Met Open Access CC0 JPEGs independently matched to original bytes and basic subject/grade/section/item; disposable local HTTP verified exact registry and authentication, wrong task properties and withdrawal denied. No DEV/PROD or publication.",
+  "items": [
+    {
+      "artifact": "g6-history-practice-written2550-donor-kneeling-image",
+      "artifact_sha256": "48eb56818acd946a0c86bacda5453e21d6dd6ca17538e78ded68992c18a87ed3",
+      "section": "150.8.3.3.4",
+      "requirement": "g6-hist-res-medieval-visual-symbols",
+      "physical_pdf_pages": [
+        4737,
+        4737
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "reviewed_model_sha256": "cca8c0ddf4e0182fdcbc4210241fc09e0eeb21b396ff5db5092e91c2f2a414a6",
+      "review_notes": "Met 473458 реально показывает профиль коленопреклонённой фигуры и согнутые поднятые руки; модель не додумывает пальцы и условно выводит молитву/почтение. Точный JPEG совпал с primaryImage, API true, официальная карточка Public Domain.",
+      "independent_source_urls": [
+        "https://www.metmuseum.org/art/collection/search/473458"
+      ],
+      "model_answer": "Фигура стоит на коленях, руки согнуты и вынесены вперёд. Такая поза позволяет предположить молитву или почтение, но по ней нельзя узнать имя человека.",
+      "asset_review": {
+        "file_sha256": "f2aaf681b3c2fd17206c181d69ccf1c2fb0570115fd27bf9a84473a6f5962279",
+        "primary_catalog": "https://www.metmuseum.org/art/collection/search/473458",
+        "primary_image": "https://images.metmuseum.org/CRDImages/cl/web-large/LC-25_120_369-001.jpg",
+        "matches_primary_bytes": true,
+        "reuse_status": "CC0 / verified Met API isPublicDomain=true"
+      }
+    },
+    {
+      "artifact": "g6-history-practice-written2550-abbey-seal-circle-meaning",
+      "artifact_sha256": "02c0840fccebd9d4ef34f70955475631fe2b9dcf90c1acf7c7165c07e235d4c3",
+      "section": "150.8.3.3.4",
+      "requirement": "g6-hist-res-medieval-material-symbols",
+      "physical_pdf_pages": [
+        4737,
+        4737
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "reviewed_model_sha256": "78b917222a7e839f6d60ff2313db0bc20717ff33d1f280968db5144cc48242a5",
+      "review_notes": "Met 464026: точный основной снимок sf17-190-143s2 показывает фигуру, голову/плечи и кольцо знаков; роль распознавания владельца соответствует функции печати из каталога, не выдаётся за перевод. API true и официальная карточка Public Domain, JPEG совпал.",
+      "independent_source_urls": [
+        "https://www.metmuseum.org/art/collection/search/464026"
+      ],
+      "model_answer": "В середине показана человеческая фигура с различимыми головой и плечами, по внешнему кольцу идут отдельные знаки надписи. Центральный образ удобен как узнаваемый знак владельца печати и может подчёркивать религиозный характер аббатства.",
+      "asset_review": {
+        "file_sha256": "50a73cd418cdb5ba1749a726f3d20ce41bb20e73bcd687c41cfaad9f0d22ff54",
+        "primary_catalog": "https://www.metmuseum.org/art/collection/search/464026",
+        "primary_image": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-143s2.jpg",
+        "matches_primary_bytes": true,
+        "reuse_status": "CC0 / verified Met API isPublicDomain=true"
+      }
+    },
+    {
+      "artifact": "g6-history-practice-written2550-dedication-leaf-visual-position",
+      "artifact_sha256": "012c152a4062e4e0874d673330bb274c8ece95b1608b182f48f6c927f28b21fc",
+      "section": "150.8.3.3.4",
+      "requirement": "g6-hist-res-medieval-visual-position",
+      "physical_pdf_pages": [
+        4737,
+        4737
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "reviewed_model_sha256": "6ec341f1de551c57a45674bcbcceb2434e44759b5de43dba40b0619b108236c1",
+      "review_notes": "Met 473473: точный JPEG и API true. Видны крупная центральная фигура на троне и меньшая фигура, обращённая слева; почтительность следует из масштаба, положения и композиции, а не приписана биографическим убеждениям неизвестного мастера.",
+      "independent_source_urls": [
+        "https://www.metmuseum.org/art/collection/search/473473"
+      ],
+      "model_answer": "Фигура Богоматери занимает крупное центральное место и сидит на возвышенном троне, а меньшая фигура слева обращена к ней снизу. Разница масштаба и обращение подчёркивают почтение: изображение представляет посвящение как значимое действие, но не рассказывает о частных чувствах мастера.",
+      "asset_review": {
+        "file_sha256": "49c90ebce70d853481308894d56b618045028e43af51735929cab414fe68d80f",
+        "primary_catalog": "https://www.metmuseum.org/art/collection/search/473473",
+        "primary_image": "https://images.metmuseum.org/CRDImages/md/web-large/sf39-156-2s1.jpg",
+        "matches_primary_bytes": true,
+        "reuse_status": "CC0 / verified Met API isPublicDomain=true"
+      }
+    },
+    {
+      "artifact": "g7-history-practice-written2550-glorious-revolution-two-assessments",
+      "artifact_sha256": "caffd421b8d3a80aad21939dcec74a52be0efef74692f22e788584f9f82fedf7",
+      "section": "150.8.3.4.7",
+      "requirement": "g7-hist-res-early-modern-alternative-assessments",
+      "physical_pdf_pages": [
+        4739,
+        4739
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "reviewed_model_sha256": "02c05ae1793b404d7c1a4561fa552452c2cfa8d580df20e70f87a860f28c4496",
+      "review_notes": "OpenStax §4.2 подчёркивает закрепление конституционной монархии и парламентские права, Brooks §10.10 — переход власти к парламентским элитам. Учебная выжимка передаёт совместимые институциональный и социальный акценты; модель не строит ложного противоречия и называет обоих.",
+      "independent_source_urls": [
+        "https://openstax.org/books/us-history/pages/4-2-the-glorious-revolution-and-the-english-empire",
+        "https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_%28Brooks%29/10%3A_Absolutism/10.10%3A_Great_Britain_After_the_Glorious_Revolution",
+        "https://assets.openstax.org/oscms-prodcms/media/documents/US_History_-_WEB.pdf#page=110"
+      ],
+      "model_answer": "OpenStax подчёркивает, что корона стала зависеть от парламента в новых формах конституционной монархии. Брукс отмечает, что расширение роли парламента не означало широкой демократии: доступ к политике сохранялся прежде всего у обеспеченных людей. Они оценивают разные стороны одного события."
+    },
+    {
+      "artifact": "g8-history-practice-written2550-urban-corporate-charter",
+      "artifact_sha256": "7e70d88daaed07cc3b2d122901c5afcd2f517fbb0740d05fcde75205962306db",
+      "section": "150.8.3.5.6",
+      "requirement": "g8-hist-res-social-development",
+      "physical_pdf_pages": [
+        4741,
+        4741
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "reviewed_model_sha256": "b40e33e8f7ebf5882427c0088fe4287f0d09029c04bd602608b0672931d66714",
+      "review_notes": "Городская грамота 1785 предусматривала категории жителей и думы, дворянская — корпоративные права дворян. Модель показывает новую возможность местного участия и ограничение состава, не провозглашает всеобщее равенство.",
+      "independent_source_urls": [
+        "https://www.prlib.ru/history/619213",
+        "https://www.prlib.ru/item/715080",
+        "https://www.prlib.ru/node/619213"
+      ],
+      "model_answer": "Городская грамота институционально оформила городское общество и выборные органы. Это увеличило возможность управлять местными делами, но участие зависело от принадлежности к установленным разрядам, а не от равного голоса каждого жителя."
+    },
+    {
+      "artifact": "g8-history-practice-written2550-versailles-absolutism-form",
+      "artifact_sha256": "b4487c6bf370e8b278a2d7d460b323e2702c40fc04d2547690e13827cb0b7b7e",
+      "section": "150.8.3.5.6",
+      "requirement": "g8-hist-res-absolutism-form",
+      "physical_pdf_pages": [
+        4741,
+        4741
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "reviewed_model_sha256": "10c4d3c6728ad3e4e6de6eaf39a697e1e7f15df9564b3a524bced344932cc756",
+      "review_notes": "Официальные материалы Версаля подтверждают решение 1661 г., сохранение советов и руководство короля; двор зависел от доступа к государю. Два признака с опорами представлены; из абсолютизма не выводится отсутствие законов или советов.",
+      "independent_source_urls": [
+        "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
+        "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+        "https://en.chateauversailles.fr/discover/history/key-dates/places-power"
+      ],
+      "model_answer": "Король отказался передавать руководство первому министру и оставался верховным центром решений, хотя пользовался советами. Версаль усиливал зависимость придворных от доступа к государю. Советы помогали управлению, а не служили независимым противовесом."
+    },
+    {
+      "artifact": "g8-history-practice-written2550-neutral-shipping-context",
+      "artifact_sha256": "4eac31c9c0c4225407d1d78ba660c1d19ee68466c3c299563d83e0e99d529429",
+      "section": "150.8.3.5.6",
+      "requirement": "g8-hist-res-russian-foreign-policy-context",
+      "physical_pdf_pages": [
+        4741,
+        4741
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "reviewed_model_sha256": "2f99c9e32df1131f924daf905040caa7fc41e728d324af18d20f25e0fc685023",
+      "review_notes": "Декларация 1780 в НЭБ подтверждает нейтральное торговое судоходство и исключение контрабанды; дипломатическая мера не объявлена участием в конфликте. Ученическая работа только историческая, без тактики или практической реконструкции.",
+      "independent_source_urls": [
+        "https://rusneb.ru/catalog/000199_000009_003962316_47168/",
+        "https://www.vostlit.info/Texts/Dokumenty/S.America/XVIII/1760-1780/Russ_USA/21-40/38.phtml"
+      ],
+      "model_answer": "В ходе международного конфликта поставили под угрозу торговое судоходство нейтральных стран. Россия защищала возможность торговли через провозглашение общих принципов, а не присоединилась к воюющим; для контрабанды оговаривалось исключение."
+    },
+    {
+      "artifact": "g9-history-practice-written2550-railways-historical-views",
+      "artifact_sha256": "d152c35649429fd65c38e3511c5a08540168bf72676ca0c91f8e4fc1983515ea",
+      "section": "150.8.3.6.7",
+      "requirement": "g9-hist-res-historiography-compare",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "reviewed_model_sha256": "49db20664d30f3f7a61a33e88ad6e53f899ab0c7b4859bb8a87c58cfa54ba3c9",
+      "review_notes": "Статья самого Литвина §§ V–VI цитирует позицию Шивельбуша и прямо критикует единое описание пространственного опыта, указывая на неодинаковый доступ. Модель сравнивает акценты, не утверждает, что ускорение оспаривается.",
+      "independent_source_urls": [
+        "https://www.jstor.org/stable/10.1525/j.ctt6wqbk7",
+        "https://www.cambridge.org/core/journals/historical-journal/article/annihilation-of-space-a-bad-historical-concept/4F468F5C4AC58E18836E0C2EC4318DF6"
+      ],
+      "model_answer": "Шивельбуш объясняет, как железная дорога преобразовывала опыт поездки и ощущение расстояния. Литвин предупреждает, что эта метафора не описывает сразу всех людей, особенно при различном доступе, целях и привычках. Их разногласие касается масштаба обобщения."
+    },
+    {
+      "artifact": "g9-history-practice-written2550-railways-historiographic-bases",
+      "artifact_sha256": "ffe8d20a050c00ffb868db56bde5fdaad72a7feaca4c9d69b133158f243cdc92",
+      "section": "150.8.3.6.7",
+      "requirement": "g9-hist-res-historiography-basis",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "reviewed_model_sha256": "f63f5c9ef89d7c1fe27487e8c8335af560c9193b58eb2d0d5176554b4beec832",
+      "review_notes": "Литвин приводит три корпуса газет и периодики, в отличие от анализа переживания поездки; оригинальная карта Allen 1883 (Osher, также UW History of Cartography) подтверждает стандартизацию времени, не внутреннее переживание. Модель различает вопросы и ограничения.",
+      "independent_source_urls": [
+        "https://www.jstor.org/stable/10.1525/j.ctt6wqbk7",
+        "https://www.cambridge.org/core/journals/historical-journal/article/annihilation-of-space-a-bad-historical-concept/4F468F5C4AC58E18836E0C2EC4318DF6",
+        "https://oshermaps.org/map/3731.0003",
+        "https://geography.wisc.edu/histcart/railroad-mapping/"
+      ],
+      "model_answer": "Шивельбуш задаёт вопрос о переживании поездки, а Литвин — о том, можно ли из разных исторических текстов вывести общее переживание. Разные материалы поддерживают разные выводы: карта часовых поясов говорит о согласовании расписаний, но не показывает, как все пассажиры ощущали расстояние."
+    },
+    {
+      "artifact": "g9-history-practice-written2550-railways-historiographic-strength",
+      "artifact_sha256": "9abf12484c0714306879dba7e324fc7c564024fee080e178269001d116f40ad3",
+      "section": "150.8.3.6.7",
+      "requirement": "g9-hist-res-historiography-persuasiveness",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "reviewed_model_sha256": "6f811cfae32ec09aec52f478505183e7bf4525f81580555c7c5195a5293d35bf",
+      "review_notes": "Литвин прямо обсуждает разные гендерные и территориальные группы и нерепрезентативность отдельных оценок; карта подтверждает организации времени, не восприятие. Модель выбирает свидетельство в зависимости от части тезиса и называет ограничения.",
+      "independent_source_urls": [
+        "https://www.jstor.org/stable/10.1525/j.ctt6wqbk7",
+        "https://www.cambridge.org/core/journals/historical-journal/article/annihilation-of-space-a-bad-historical-concept/4F468F5C4AC58E18836E0C2EC4318DF6",
+        "https://oshermaps.org/map/3731.0003",
+        "https://geography.wisc.edu/histcart/railroad-mapping/"
+      ],
+      "model_answer": "Общий вывод лучше ограничить по Литвину: разные группы могут быть представлены неравно и ездили по-разному. Шивельбуш убедителен как объяснение конкретного изменения опыта пассажира. Карта проверяет организацию времени, а не ощущения."
+    },
+    {
+      "artifact": "g9-history-practice-written2550-railways-argue-own-judgement",
+      "artifact_sha256": "a160e1a6fd4f8ccc144d6bc8a32c22e9b743030859d5ac8c39d521fc0e513db8",
+      "section": "150.8.3.6.7",
+      "requirement": "g9-hist-res-historiography-argument",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "reviewed_model_sha256": "d9c303c9e25a709c399c81cdf4dab475107e1cef1eb0d32cfe6b7f732e453398",
+      "review_notes": "Есть собственный условный тезис о метафоре, два различимых основания А/В (опыт/организация) и контрсоображение Б. Карта не трактуется как свидетельство одинакового восприятия.",
+      "independent_source_urls": [
+        "https://www.jstor.org/stable/10.1525/j.ctt6wqbk7",
+        "https://www.cambridge.org/core/journals/historical-journal/article/annihilation-of-space-a-bad-historical-concept/4F468F5C4AC58E18836E0C2EC4318DF6",
+        "https://oshermaps.org/map/3731.0003",
+        "https://geography.wisc.edu/histcart/railroad-mapping/"
+      ],
+      "model_answer": "Я бы употреблял метафору только с оговоркой. Шивельбуш (А) объясняет новый опыт движения, а карта (В) показывает, как железная дорога меняла организацию времени. Но это не значит, что она одинаково влияла на всех, о чём напоминает Литвин (Б). Даже ускорение поездки не доказывает единой реакции."
+    }
+  ]
+}

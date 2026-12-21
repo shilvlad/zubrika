@@ -37,6 +37,10 @@ const files=[
   ["australia-oceania-physical-worksheet.jpg", "g5-geography-practice-next-map-draw-two-australian-relief-regions", "Скачать физическую карту Австралии и Океании (JPEG)"],
   ["australia-oceania-physical-worksheet.jpg", "g6-geography-practice-next-map-locate-tasman-sea-chart", "Скачать физическую карту Австралии и Океании (JPEG)"],
   ["australia-oceania-physical-worksheet.jpg", "g7-geography-practice-next-map-mainland-versus-oceania", "Скачать физическую карту Австралии и Океании (JPEG)"],
+  ["kneeling-donor-met.jpg", "g6-history-practice-written2550-donor-kneeling-image", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
+  ["abbot-seal-met.jpg", "g6-history-practice-written2550-abbey-seal-circle-meaning", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
+  ["dedication-leaf-met.jpg", "g6-history-practice-written2550-dedication-leaf-visual-position", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
+  ["math2550-cumulative-books.svg", "g7-mathematics-practice-2550-cup-deliveries-plateau-text-plot", "Скачать график накопленного числа книг (SVG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
