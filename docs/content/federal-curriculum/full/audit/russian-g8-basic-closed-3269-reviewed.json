@@ -648,6 +648,48 @@
           69
         ]
       }
+    },
+    {
+      "requirement": "g8-russian-result-3-003",
+      "artifact": "g8-russian-result-closed-3269-agreement-between-sentences",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        66,
+        66
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=66",
+      "clause_search_phrase": "грамматической связи предложений",
+      "objective": "Найти грамматические связи между предложениями.",
+      "artifact_sha256": "fb7eb2e2ae43a0d7de68ae6a2bc35d10a83318c86f788a9f091b2b8f6029e79f",
+      "candidate_hash": "fb7eb2e2ae43a0d7de68ae6a2bc35d10a83318c86f788a9f091b2b8f6029e79f",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-3269.json",
+      "fact_sources": [],
+      "item_index": 0,
+      "correct_index": 2,
+      "correct_option": "Местоимение «ними» во множественном числе отсылает к слову «ширмы».",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Числительное «две» действительно удалено. В «принесли складные ширмы» — винительный множественного числа неодушевлённого существительного; «за ними» — творительный множественного числа личного местоимения, отсылает к ширмам. Теперь пояснение о сохранении числа и изменении падежа верно. «Тихий» согласовано с «уголок» и не заменяет «ширмы»; прежние неверные варианты также не конкурируют. Остальные 15 канонические пары свёрены по исходному пакету.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Местоимение «ними» во множественном числе отсылает к слову «ширмы».",
+      "independent_supplemental_sources": [],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "batch_file_sha256": "dd58e807321195c0b53d1aaf5b45f790913653910acddfc5fcf69dde23573ec2",
+      "prompt_sha256": "ae4d082da254a05f6ae285d7a8e9f43e18e9d959db33e4546e81e80aaba93265",
+      "locator": {
+        "reference": "19.11.7.3",
+        "pdf_pages": [
+          66,
+          66
+        ]
+      }
     }
   ]
 }

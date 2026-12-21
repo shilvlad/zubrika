@@ -42683,6 +42683,25 @@
         "g7-hist-res-early-modern-social-life"
       ],
       "teacher_script": "history-g7-oral-3292-work-and-households-russia-england.md"
+    },
+    {
+      "id": "g5-russian-practice-written-3260-stationery-word-dictation-private",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.2",
+      "kind": "written",
+      "prompt": "Запиши слова, которые по одному продиктует учитель. Пиши в том же порядке и отделяй каждое слово от следующего. После повторного чтения проверь запись. Без диктовки учителем это задание не выполняют; исходный список до конца не показывают.",
+      "rubric": [
+        "Записаны 18 услышанных слов в заданном порядке; отсутствие слова или его подстановка учитываются отдельно от ошибки в написании.",
+        "Проверяется нормативное написание в окончательной записи после самопроверки. Списывание или запись по открытому ключу не оцениваются как диктант."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-2-024"
+      ],
+      "teacher_script": "russian-g5-private-dictation-3260.md"
     }
   ]
 }
