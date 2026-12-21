@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="plan-title plan-desc">
+<title id="plan-title">Учебный план посёлка Луговой</title>
+<desc id="plan-desc">Вымышленный метрический план с севером вверху, условными обозначениями, путями, точками для определения азимута и горизонталями холма.</desc>
+<style>
+text{font-family:"DejaVu Sans",Arial,sans-serif;fill:#203b4e}.title{font-size:30px;font-weight:bold}.subtitle{font-size:14px}
+.small{font-size:14px}.tiny{font-size:12px}.heading{font-size:19px;font-weight:bold}.point{font-size:17px;font-weight:bold;paint-order:stroke;stroke:#fcfdf9;stroke-width:4px;stroke-linejoin:round}.elev{font-size:13px;font-weight:bold;fill:#704b35;paint-order:stroke;stroke:#fdf9ee;stroke-width:4px}
+.canvas{fill:white}.frame{fill:#f4f8ef;stroke:#405d68;stroke-width:1.6}.legend{fill:#f4f8fa;stroke:#c8d8dd;stroke-width:1}.grid{stroke:#829694;stroke-width:.7;stroke-dasharray:3 5;opacity:.65}.path{stroke:#52666e;stroke-width:3.1;stroke-linecap:round}.sight{stroke:#436490;stroke-width:1.6;stroke-dasharray:5 5}.contour{fill:none;stroke:#92674b;stroke-width:1.7}.dot{fill:#193f57;stroke:#fff;stroke-width:1.45}.bar-d{fill:#203b4e;stroke:#203b4e}.bar-l{fill:#fff;stroke:#203b4e}.north{stroke:#193f57;stroke-width:2.2;fill:#193f57}.hill{fill:#f8eddb;stroke:none}
+</style>
+<rect x="0" y="0" width="1000" height="610" rx="0" class="canvas"/>
+<text x="54" y="48" class="title" text-anchor="start">Учебный план посёлка Луговой</text>
+<text x="55" y="75" class="subtitle" text-anchor="start">Местность вымышленная; все расстояния и взаимное положение объектов заданы в масштабе.</text>
+<rect x="55" y="90" width="630" height="400" rx="0" class="frame"/>
+<ellipse cx="620" cy="260" rx="51" ry="73" class="hill"/>
+<line x1="155" y1="490" x2="155" y2="90" class="grid"/>
+<line x1="255" y1="490" x2="255" y2="90" class="grid"/>
+<line x1="355" y1="490" x2="355" y2="90" class="grid"/>
+<line x1="455" y1="490" x2="455" y2="90" class="grid"/>
+<line x1="555" y1="490" x2="555" y2="90" class="grid"/>
+<line x1="655" y1="490" x2="655" y2="90" class="grid"/>
+<line x1="55" y1="390" x2="685" y2="390" class="grid"/>
+<line x1="55" y1="290" x2="685" y2="290" class="grid"/>
+<line x1="55" y1="190" x2="685" y2="190" class="grid"/>
+<line x1="125" y1="370" x2="325" y2="370" class="path"/>
+<line x1="325" y1="370" x2="325" y2="220" class="path"/>
+<line x1="325" y1="220" x2="525" y2="220" class="path"/>
+<line x1="125" y1="370" x2="125" y2="120" class="path"/>
+<line x1="125" y1="120" x2="525" y2="120" class="path"/>
+<line x1="525" y1="120" x2="525" y2="220" class="path"/>
+<line x1="325" y1="370" x2="405" y2="450" class="sight"/>
+<circle cx="125" cy="370" r="5" class="dot"/>
+<text x="111" y="374" class="point" text-anchor="middle">А</text>
+<circle cx="325" cy="370" r="5" class="dot"/>
+<text x="325" y="356" class="point" text-anchor="middle">Б</text>
+<circle cx="325" cy="220" r="5" class="dot"/>
+<text x="325" y="207" class="point" text-anchor="middle">В</text>
+<circle cx="525" cy="220" r="5" class="dot"/>
+<text x="525" y="207" class="point" text-anchor="middle">Г</text>
+<circle cx="125" cy="120" r="5" class="dot"/>
+<text x="111" y="124" class="point" text-anchor="middle">Д</text>
+<circle cx="525" cy="120" r="5" class="dot"/>
+<text x="525" y="107" class="point" text-anchor="middle">Е</text>
+<circle cx="405" cy="450" r="5" class="dot"/>
+<text x="420" y="455" class="point" text-anchor="middle">К</text>
+<text x="136" y="396" class="tiny" text-anchor="start">школа</text>
+<text x="336" y="355" class="tiny" text-anchor="start">библиотека</text>
+<text x="337" y="206" class="tiny" text-anchor="start">ворота парка</text>
+<text x="515" y="247" class="tiny" text-anchor="middle">беседка</text>
+<text x="136" y="140" class="tiny" text-anchor="start">кленовый угол</text>
+<text x="536" y="139" class="tiny" text-anchor="start">столб</text>
+<g transform="translate(245 370)" fill="white" stroke="#236d9c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -5 -1 V -4 H 1 V -1 H 5 M 5 -1 V 1 M 4.9 3.7 V 4.5"/>
+</g>
+<g transform="translate(415 220)" fill="white" stroke="#2f694c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -5 -1 H 5 M -4 0 V 4 M 4 0 V 4 M -5 -4 H 5"/>
+</g>
+<g transform="translate(525 167)" fill="white" stroke="#236d9c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -5 -1 V -4 H 1 V -1 H 5 M 5 -1 V 1 M 4.9 3.7 V 4.5"/>
+</g>
+<g transform="translate(125 260)" fill="white" stroke="#624880" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -4 -5 H 4 V 1 H -4 Z M 0 1 V 5 M -2 -2 H 2"/>
+</g>
+<ellipse cx="620" cy="260" rx="50" ry="72" class="contour"/>
+<text x="620" y="192" class="elev" text-anchor="middle">100</text>
+<ellipse cx="620" cy="260" rx="39" ry="53" class="contour"/>
+<text x="581" y="264" class="elev" text-anchor="middle">110</text>
+<ellipse cx="620" cy="260" rx="26" ry="34" class="contour"/>
+<text x="646" y="264" class="elev" text-anchor="middle">120</text>
+<ellipse cx="620" cy="260" rx="13" ry="15" class="contour"/>
+<text x="620" y="249" class="elev" text-anchor="middle">130</text>
+<circle cx="620" cy="332" r="5" class="dot"/>
+<text x="603" y="349" class="point" text-anchor="middle">М</text>
+<circle cx="620" cy="294" r="5" class="dot"/>
+<text x="604" y="285" class="point" text-anchor="middle">Н</text>
+<path d="M 648 183 V 131 M 648 128 L 642 143 L 648 139 L 654 143 Z" class="north"/>
+<text x="648" y="119" class="point" text-anchor="middle">С</text>
+<rect x="65" y="523" width="100" height="10" rx="0" class="bar-d"/>
+<rect x="165" y="523" width="100" height="10" rx="0" class="bar-l"/>
+<text x="65" y="551" class="small" text-anchor="middle">0</text>
+<text x="165" y="551" class="small" text-anchor="middle">100</text>
+<text x="265" y="551" class="small" text-anchor="middle">200 м</text>
+<text x="66" y="577" class="small" text-anchor="start">Сторона клетки сетки: 100 м. Высоты подписаны в метрах.</text>
+<rect x="714" y="90" width="247" height="400" rx="12" class="legend"/>
+<text x="735" y="130" class="heading" text-anchor="start">Условные знаки</text>
+<line x1="738" y1="165" x2="770" y2="165" class="path"/>
+<text x="783" y="170" class="small" text-anchor="start">пешеходная дорожка</text>
+<line x1="738" y1="200" x2="770" y2="200" class="sight"/>
+<text x="783" y="205" class="small" text-anchor="start">линия визирования</text>
+<line x1="738" y1="235" x2="770" y2="235" class="contour"/>
+<text x="783" y="240" class="small" text-anchor="start">горизонталь</text>
+<circle cx="753" cy="270" r="5" class="dot"/>
+<text x="783" y="275" class="small" text-anchor="start">точка с обозначением</text>
+<g transform="translate(753 305)" fill="white" stroke="#236d9c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -5 -1 V -4 H 1 V -1 H 5 M 5 -1 V 1 M 4.9 3.7 V 4.5"/>
+</g>
+<text x="783" y="310" class="small" text-anchor="start">кран с водой</text>
+<g transform="translate(753 340)" fill="white" stroke="#2f694c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -5 -1 H 5 M -4 0 V 4 M 4 0 V 4 M -5 -4 H 5"/>
+</g>
+<text x="783" y="345" class="small" text-anchor="start">скамейка</text>
+<g transform="translate(753 375)" fill="white" stroke="#624880" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="9"/>
+<path d="M -4 -5 H 4 V 1 H -4 Z M 0 1 V 5 M -2 -2 H 2"/>
+</g>
+<text x="783" y="380" class="small" text-anchor="start">информационный щит</text>
+<text x="735" y="421" class="small" text-anchor="start">Сверху — север.</text>
+<text x="735" y="446" class="tiny" text-anchor="start">Синим пунктиром показано</text>
+<text x="735" y="466" class="tiny" text-anchor="start">направление, не дорожка.</text>
+</svg>

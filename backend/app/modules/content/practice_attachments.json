@@ -383,5 +383,70 @@
     "prompt_sha256": "0da5ff84184d7dc69dbed54b0f63e9a9dbd79ebd6822adab9620af40002a8d65",
     "editorial_asset_review_required": true,
     "level": "basic"
-  }
+  },
+  "physics2599-orbit.svg": {
+    "id": "g9-physics-practice-2599-cloth-and-orbit",
+    "subject": "physics",
+    "grade": 9,
+    "level": "basic",
+    "section": "153.5.1",
+    "prompt_sha256": "5815046f0a39d3c32dc180e914315b22a6cc6357e05170160b0ca5f2e7e43772",
+    "editorial_asset_review_required": true
+  },
+  "physics2599-oscillograms.svg": {
+    "id": "g9-physics-practice-2599-three-oscillation-records",
+    "subject": "physics",
+    "grade": 9,
+    "level": "basic",
+    "section": "153.5.2",
+    "prompt_sha256": "5aed45d77c8cf85a9023957c6be27692752d863d37cc73954c87781d04e2bf88",
+    "editorial_asset_review_required": true
+  },
+  "lugh-school-locality-plan.svg": [
+    {
+      "id": "g5-geography-practice-next-plan-three-leg-route-instructions",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3.2.1",
+      "prompt_sha256": "7d33303c4cb0313de8ee432f515598efe801a620c4268dcb1dabf1c706d115b7",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-plan-use-cardinal-directions-from-park-gate",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "880d2d09fcdaade29433da45c53174bdbb23da7bf35dfca58e5b49537042c9d3",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-plan-determine-clockwise-azimuth-to-k",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "27faea08c053554abeffb342c87942949377f69f1883d55c9adea742d62fa676",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-plan-follow-elevation-up-the-hill",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "8acfe24495da44ffa96347e6415e6768cdc2ec1e22b70fc615663474ff757517",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-plan-read-three-plan-symbols",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "35d578ee473e4b5f81645654a11fb3844cbc068ff508799bbef71de8442345ab",
+      "editorial_asset_review_required": true
+    }
+  ]
 }

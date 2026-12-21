@@ -460,6 +460,163 @@
         "https://whc.unesco.org/en/list/2/",
         "https://whc.unesco.org/en/statesparties/ru"
       ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-metro-consequences-hypothesis",
+      "artifact_sha256": "02c9ea982f47136101ad5a9979fec694adae241ae38c85eaf44f716c1c8e5a37",
+      "section": "121.5.5.5",
+      "requirement": "g10-hist-res-possible-effects-hypothesis",
+      "physical_pdf_pages": [
+        2854,
+        2854
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "review_notes": "PDF34 физ. 2854, §121.5.5.5. Указана реальная ветвь от «Охотного Ряда» к «Смоленской» (городской архивный портал схемы 1935 года) и дата открытия 15.05.1935 по городской истории и приказу №118/ц. Модель отдельно предлагает сопоставимые трамвайные поездки до/после и проверку изменений маршрутов/частоты; факт запуска не выдан за доказательство спада.",
+      "editorial_model_sha256": "9185af5667d1092f10540c352f7ddb6c16daf259a992bdf12f8eb29ae024706f",
+      "model_answer": "На направлении от «Охотного Ряда» к «Смоленской» трамвайных поездок могло стать меньше. Факт: в 1935 г. там открылась ветвь метро; при выборе трассы учитывали нагрузку на трамвай. Нужно найти совпадающий участок по трамвайной схеме и сравнить поездки по нему за сопоставимые недели до и после 15 мая, проверив изменения маршрутов и частоты движения. Сам приказ спада поездок не доказывает.",
+      "fact_sources": [
+        {
+          "title": "Приказ об открытии движения по линиям первой очереди",
+          "url": "https://www.metro.ru/library/docs/53/",
+          "locator": "приказ НКПС, опубликованный в материалах 1935 года",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Московский метрополитен: история",
+          "url": "https://www.mosmetro.ru/about/history",
+          "locator": "1931 и 15 мая 1935: решение, открытие, направления",
+          "source_kind": "operator-archive"
+        },
+        {
+          "title": "Единый транспортный портал Москвы: история первых проектов",
+          "url": "https://transport.mos.ru/mostrans/all_news/3871",
+          "locator": "выбор маршрута на основе изучения пассажиропотоков трамвая",
+          "source_kind": "official-context"
+        },
+        {
+          "title": "Транспорт Москвы: история открытия направления от «Охотного Ряда» к «Смоленской»",
+          "url": "https://transport.mos.ru/mostrans/all_news/55429",
+          "locator": "факт открытия направления в 1935 г.; фактическая разгрузка трамвая не утверждается",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.metro.ru/library/docs/53/",
+        "https://www.mosmetro.ru/about/history",
+        "https://transport.mos.ru/mostrans/all_news/3871",
+        "https://transport.mos.ru/mostrans/all_news/55429",
+        "https://transport.mos.ru/mostrans/all_news/112183"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-education-evidence-summary",
+      "artifact_sha256": "213bde0433a9851ded3ea9672db5b0eccf2898c945231b9ba3ab43b193778ff9",
+      "section": "121.5.6.4",
+      "requirement": "g11-hist-res-summarise-evidence",
+      "physical_pdf_pages": [
+        2860,
+        2860
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "review_notes": "PDF34 физ. 2860, §121.5.6.4. Статья 4(a) точно различает бесплатное обязательное начальное и доступное всем среднее в разных формах, без утверждения обязательной бесплатности средней школы. Статья 2(a) полностью передана: разрешённость в государстве, эквивалентный доступ, преподаватели одинакового уровня квалификации, одинаковое качество помещений и оснащения, доступ к тем же либо равноценным курсам. Это условная оговорка международного текста для его участников, не утверждение о конкретном национальном праве.",
+      "editorial_model_sha256": "d43ffd87425451ab61c7de80d7dd953064c485f0309df6ef7463007d5ee25a95",
+      "model_answer": "Для государств-участников ст. 4(a) требует бесплатного обязательного начального и доступного всем среднего образования в разных формах. Среднее статья не объявляет обязательно бесплатным. По ст. 2(a) исключение действует, если раздельные школы для учащихся разных полов разрешены в стране и обеспечивают равноценный доступ, одинаковый уровень квалификации учителей, одинаковое качество помещений и оборудования и те же либо равноценные курсы.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция о борьбе с дискриминацией в области образования",
+          "url": "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+          "locator": "преамбула и принятие; ст. 1(1)(a)–(b), 2(a), 4(a)",
+          "source_kind": "primary"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-education-argument-comparison",
+      "artifact_sha256": "fb3d12d8c897aabdbf68bd92be8c6ccb7a5ba55f3faa56c3a839335b2a7a5a21",
+      "section": "121.5.6.3",
+      "requirement": "g11-hist-res-compare-arguments",
+      "physical_pdf_pages": [
+        2860,
+        2860
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "review_notes": "PDF34 физ. 2860, §121.5.6.3. Общее определение ст.1 и оговорка ст.2(a) сопоставлены, без превращения оговорки в разрешение любой раздельности. Модель сохраняет узкую категорию учащихся разных полов, государственное разрешение и все отдельные параметры; прямо говорит о возможности проходить те же или равноценные курсы. Не выводится национальная применимость вне условий статьи.",
+      "editorial_model_sha256": "0a0fb12741222e33d0dbbd247ff39202edc02fdd16b6c7c8897718bcbbf56b50",
+      "model_answer": "Позиция А неверно делает из общего правила ст. 1 абсолютный запрет. Позиция Б лучше обоснована ст. 2(a), но только для раздельных школ для учащихся разных полов, разрешённых в стране: нужен равноценный доступ, учителя с одинаковым уровнем квалификации, одинаковое качество помещений и оснащения и возможность проходить те же или равноценные курсы. Равный доступ сам по себе недостаточен.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция о борьбе с дискриминацией в области образования",
+          "url": "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+          "locator": "преамбула и принятие; ст. 1(1)(a)–(b), 2(a), 4(a)",
+          "source_kind": "primary"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-heritage-event-process",
+      "artifact_sha256": "a8bc2922f110ee81ac1c6fcc68384aa2d93fa59811304d4344c294d6ce75caf9",
+      "section": "121.5.6.4",
+      "requirement": "g11-hist-res-event-phenomenon-process",
+      "physical_pdf_pages": [
+        2860,
+        2860
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "review_notes": "PDF34 физ. 2860, §121.5.6.4. Образец теперь использует обе датированные записи подлинного списка: город Кито, Эквадор, 1978, и Кижский погост, Карелия, 1990 (решение 14 COM VII.A). Принятие конвенции в 1972 — событие; наличие объектов в разных странах — явление; две записи иллюстрируют пополнение перечня как процесс. 1988 остаётся фоном и не заменяет дату признания.",
+      "editorial_model_sha256": "af1bb1427c8197e0ec644734c8c627b12029d8da4d501b2a643c4a9f87a1f156",
+      "model_answer": "Принятие конвенции в 1972 г. — событие: состоялось в определённое время. Наличие признанных объектов в разных странах — явление: характеристика международной охраны наследия. Внесение Кито в 1978 г. и Кижского погоста в 1990 г. — два отдельных наблюдения, показывающих процесс пополнения перечня.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция об охране всемирного культурного и природного наследия, 1972",
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "locator": "ст. 11(1)–(3): перечни, решение Комитета, согласие государства",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Комитет всемирного наследия: вторая сессия",
+          "url": "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+          "locator": "1978: внесение Кито, Эквадор",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Государства-участники: Российская Федерация",
+          "url": "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+          "locator": "депонирование ратификационной грамоты СССР 12.10.1988",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (СССР)",
+          "url": "https://whc.unesco.org/en/decisions/3564",
+          "locator": "решение 1990 года, номер 544",
+          "source_kind": "primary-decision"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (544)",
+          "url": "https://whc.unesco.org/en/list/544/",
+          "locator": "местоположение, Республика Карелия",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "ЮНЕСКО: Кито (Эквадор), запись № 2",
+          "url": "https://whc.unesco.org/en/list/2/",
+          "locator": "Date of Inscription: 1978",
+          "source_kind": "primary-register"
+        }
+      ],
+      "supporting_sources": [
+        "https://whc.unesco.org/en/conventiontext/",
+        "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+        "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/",
+        "https://whc.unesco.org/en/list/2/"
+      ]
     }
   ]
 }

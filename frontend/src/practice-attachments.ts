@@ -43,6 +43,13 @@ const files=[
   ["math2550-cumulative-books.svg", "g7-mathematics-practice-2550-cup-deliveries-plateau-text-plot", "Скачать график накопленного числа книг (SVG)"],
   ["egypt-scarab-met.jpg", "g5-history-practice-written2550-scarab-protection-symbol", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
   ["chicago-basin-smithsonian-401356.jpg", "g9-history-practice-written2550-chicago-illustrated-account", "Скачать изображение из коллекции Смитсоновского института (JPEG)"],
+  ["physics2599-orbit.svg", "g9-physics-practice-2599-cloth-and-orbit", "Скачать схему орбиты (SVG)"],
+  ["physics2599-oscillograms.svg", "g9-physics-practice-2599-three-oscillation-records", "Скачать три осциллограммы (SVG)"],
+  ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-three-leg-route-instructions", "Скачать учебный план местности (SVG)"],
+  ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-use-cardinal-directions-from-park-gate", "Скачать учебный план местности (SVG)"],
+  ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-determine-clockwise-azimuth-to-k", "Скачать учебный план местности (SVG)"],
+  ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-follow-elevation-up-the-hill", "Скачать учебный план местности (SVG)"],
+  ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-read-three-plan-symbols", "Скачать учебный план местности (SVG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
