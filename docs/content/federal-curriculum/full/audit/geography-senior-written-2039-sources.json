@@ -128,6 +128,22 @@
       "section": "126.3.3.2",
       "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3122",
       "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-sustainable-development-document-coding",
+      "sha256": "243736e4c9c5b2c2adf22cc44cd48252e3d33adaafff1ebd856ebe7e4cf830b8",
+      "requirement": "g10-geo-advanced-content-sustainable-development-document-coding",
+      "section": "126.4.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3124",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-gdp-versus-employment-structures",
+      "sha256": "e8bc9c0a4d43611c6e69ff2d5dfc17ead00870befe077da5c66726198c63fa8b",
+      "requirement": "g10-geo-advanced-content-gdp-versus-employment-structures",
+      "section": "126.4.6.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3137",
+      "source_urls": []
     }
   ]
 }

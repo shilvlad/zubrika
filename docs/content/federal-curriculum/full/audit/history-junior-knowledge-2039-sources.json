@@ -1,0 +1,195 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-history-fop-2039-phoenician-alphabet-purple",
+      "sha256": "ba7f5fa4e1f2c5598642d526ee7117f5b9b67be813f220cda911ce43f60da14a",
+      "requirement": "g5-hist-content-phoenician-innovations",
+      "section": "150.3.3.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "source_urls": [
+        "https://www.metmuseum.org/en/essays/the-phoenicians-1500-300-b-c",
+        "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2039-hellenic-knowledge-genres",
+      "sha256": "0faa777a85f2e94f0fb30cdfbf5f437e60f30a46d260f00a0899ade0050dd807",
+      "requirement": "g5-hist-content-greek-ideas",
+      "section": "150.3.3.7.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "source_urls": [
+        "https://www.metmuseum.org/essays/intellectual-pursuits-of-the-hellenistic-age"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2039-hellenic-theatre-olympia",
+      "sha256": "f99124756d67b63e0d70ef5606d65498e830c16c8001ee42e38e901af49cae1a",
+      "requirement": "g5-hist-content-greek-leisure",
+      "section": "150.3.3.7.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "source_urls": [
+        "https://www.metmuseum.org/essays/theater-in-ancient-greece",
+        "https://whc.unesco.org/en/list/517/"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2039-cleisthenes-civic-result",
+      "sha256": "b9881108d9b7361a39ab307b214d2ca2e8e981c1b2a4ca36365316164d1a5500",
+      "requirement": "g5-hist-res-event-outcome",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.ascsa.edu.gr/excavations/athenian-agora/about-the-excavations/agorahistory",
+        "https://avalon.law.yale.edu/ancient/athe3.asp"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2039-rus-source-kinds",
+      "sha256": "c5d226bc2b0b2fa37a36baca392db24be758b833db8f3bb386aee3ea3454dbb7",
+      "requirement": "g6-hist-content-russia-sources",
+      "section": "150.4.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "source_urls": [
+        "https://www.prlib.ru/item/1091536",
+        "https://novgorodmuseum.ru/o-muzee-zapovednike/novosti/v-velikom-novgorode-najdena-1236-ya-berestyanaya-gramota",
+        "https://novgorodmuseum.ru/o-muzee-zapovednike/novosti/na-chem-stoyal-hram-raskryty-derevyannye-konstrukcii-v-osnovanii-fundamenta-hrama-borisa-i-gleba-v-novgorodskom-detince"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2039-charlemagne-actors",
+      "sha256": "678a6a1a4ae0dfd94780dbd8681b641f4074909c13e7abb1a0710f2e9850b03a",
+      "requirement": "g6-hist-res-medieval-actors",
+      "section": "150.8.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://www.aachenerdom.de/en/a-place-of-history/charlemagne/"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2039-medieval-written-forms",
+      "sha256": "989d3fd9c59a69e84cc02c63fb5b5ffa17f8f7045e22a68b9082afbf79117d97",
+      "requirement": "g6-hist-res-medieval-written-genres",
+      "section": "150.8.3.3.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://www.prlib.ru/item/1091536",
+        "https://www.prlib.ru/item/438751",
+        "https://www.prlib.ru/item/355487",
+        "https://novgorodmuseum.ru/o-muzee-zapovednike/novosti/v-velikom-novgorode-najdena-1236-ya-berestyanaya-gramota"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2039-tudor-religion-government",
+      "sha256": "1560d13ae8f98b045aadb7537fabe2e7da26967ea64fb6df3b31c33a2db8d087",
+      "requirement": "g7-hist-content-henry-elizabeth",
+      "section": "150.5.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/",
+        "https://www.shakespearesglobe.com/discover/shakespeares-world/the-globe/"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2039-ulozhenie-outcome",
+      "sha256": "b185a6564fe29efde505aa90dbef0b5ebe606e251e9bc8f8802ece9ad2c77177",
+      "requirement": "g7-hist-res-early-modern-outcome",
+      "section": "150.8.3.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://www.prlib.ru/node/685470"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2039-parliamentary-monarchy-meaning",
+      "sha256": "99c994cb01593ed1b7eb97be546a77ef7ed394f86f193565128f261fb78b10ec",
+      "requirement": "g7-hist-res-early-modern-concept-meaning",
+      "section": "150.8.3.4.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2039-french-rights-constitutional-role",
+      "sha256": "8dcbc0d5df81451c3e0bc00e15b67f73728d3039b8ea0065dd252eaebfef3814",
+      "requirement": "g8-hist-content-rights-declaration",
+      "section": "150.6.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "source_urls": [
+        "https://www.elysee.fr/la-presidence/la-declaration-des-droits-de-l-homme-et-du-citoyen.fr",
+        "https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2039-petrine-offices",
+      "sha256": "4cc978860ec6ac0f739bba464700eec8a67075c549fa08f5f2b5b2a7d362097e",
+      "requirement": "g8-hist-content-senate-colleges",
+      "section": "150.6.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "source_urls": [
+        "https://www.prlib.ru/history/619074",
+        "https://www.prlib.ru/history/618969",
+        "https://www.prlib.ru/history/619299"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2039-petrine-secular-learning",
+      "sha256": "74ff6c11739e0c956bed09dc67539981e66061a908867774a63fb475c4a9e1a1",
+      "requirement": "g8-hist-content-peter-secular-culture",
+      "section": "150.6.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "source_urls": [
+        "https://www.prlib.ru/history/619299",
+        "https://www.kunstkamera.ru/exposition/kunst_hist/",
+        "https://www.prlib.ru/history/1942708"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2039-academy-expedition-msu",
+      "sha256": "5d1c4332765a1a6ec23789312750aebc59627c25ec60d970136d9eb820943f7b",
+      "requirement": "g8-hist-content-mid-century-science",
+      "section": "150.6.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4719",
+      "source_urls": [
+        "https://www.prlib.ru/history/1942708",
+        "https://www.prlib.ru/history/618970",
+        "https://www.ras.ru/lomoexpedition/fea76729-bf14-47e8-b3bf-a1f743e11bcd.aspx"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2039-victorian-industrial-workshop",
+      "sha256": "93c922943965eb621a0bc3f308289b8168f4611e2290e8af85f6e5f964fa8ce5",
+      "requirement": "g9-hist-content-victorian-industry",
+      "section": "150.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "source_urls": [
+        "https://www.vam.ac.uk/shop/books/decorative-arts/design-and-the-decorative-arts-victorian-britain-1837-1901-67811.html",
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2039-nicholas-office-functions",
+      "sha256": "95c061271488fb1bedb2ec4c296a57c6ea7e72be697c52bab6ec234a8fa554c6",
+      "requirement": "g9-hist-content-nicholas-government",
+      "section": "150.7.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4724",
+      "source_urls": [
+        "https://www.prlib.ru/item/890451",
+        "https://www.prlib.ru/history/619386",
+        "https://www.prlib.ru/history/619361"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2039-serf-emancipation-result",
+      "sha256": "69817270c060be6d84432725d3953c994dbdf29ea0e67bba01bc59a91c4f9bb9",
+      "requirement": "g9-hist-res-event-outcome",
+      "section": "150.8.3.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.prlib.ru/history/619069"
+      ]
+    }
+  ]
+}
