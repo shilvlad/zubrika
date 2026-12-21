@@ -33010,6 +33010,2117 @@
           "verification_method": "independent-check"
         }
       ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1",
+      "requirements": [
+        {
+          "id": "g5-russian-content-linguistics-science",
+          "kind": "knowledge",
+          "objective": "Объяснять, что лингвистика изучает язык.",
+          "locator": {
+            "reference": "19.6.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              23,
+              23
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2",
+      "requirements": [
+        {
+          "id": "g5-russian-content-polylogue",
+          "kind": "knowledge",
+          "objective": "Отличать полилог от диалога по числу участников речевого обмена.",
+          "locator": {
+            "reference": "19.6.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-speech-activities-features",
+          "kind": "knowledge",
+          "objective": "Различать говорение, слушание, чтение и письмо по способу получения или передачи сообщения.",
+          "locator": {
+            "reference": "19.6.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-spoken-narrator-shift",
+          "kind": "oral",
+          "objective": "Устно пересказывать прочитанный или прослушанный текст со сменой лица рассказчика.",
+          "locator": {
+            "reference": "19.6.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          },
+          "verification_method": "teacher-observation"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.3",
+      "requirements": [
+        {
+          "id": "g5-russian-content-selective-retelling-written",
+          "kind": "written",
+          "objective": "Писать выборочное изложение прочитанного или прослушанного текста, сохраняя сведения по заданной теме.",
+          "locator": {
+            "reference": "19.6.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5.1",
+      "requirements": [
+        {
+          "id": "g5-russian-content-sound-contrast",
+          "kind": "knowledge",
+          "objective": "Показывать на паре слов смыслоразличительную роль замены одного звука.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-phonetic-transcription",
+          "kind": "written",
+          "objective": "Передавать звуковой состав слова с помощью изученных элементов фонетической транскрипции.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-stress-properties",
+          "kind": "knowledge",
+          "objective": "Объяснять изученные свойства русского ударения на примерах слов и форм.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-j-notation",
+          "kind": "knowledge",
+          "objective": "Определять, каким способом на письме передан звук [й’] в данном слове.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-palatalization-notation",
+          "kind": "knowledge",
+          "objective": "Определять, каким способом на письме обозначена мягкость согласного.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-phonetic-expression",
+          "kind": "knowledge",
+          "objective": "Узнавать изученное фонетическое средство выразительности в отрывке.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-letter-case",
+          "kind": "knowledge",
+          "objective": "Различать прописные и строчные формы букв.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-intonation-elements",
+          "kind": "knowledge",
+          "objective": "Определять изученные элементы интонации в звучащем высказывании.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-intonation-function",
+          "kind": "knowledge",
+          "objective": "Объяснять, как интонация меняет смысл звучащего высказывания.",
+          "locator": {
+            "reference": "19.6.5.1",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5.2",
+      "requirements": [
+        {
+          "id": "g5-russian-content-orthography-domain",
+          "kind": "knowledge",
+          "objective": "Объяснять, что относится к области орфографии.",
+          "locator": {
+            "reference": "19.6.5.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5.8",
+      "requirements": [
+        {
+          "id": "g5-russian-content-root-ber-bir",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне бер/бир по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-blest-blist",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне блест/блист по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-der-dir",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне дер/дир по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-zheg-zhig",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне жег/жиг по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-mer-mir",
+          "kind": "written",
+          "objective": "Выбирать е или и в чередующемся корне мер/мир по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-per-pir",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне пер/пир по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-stel-stil",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне стел/стил по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-russian-content-root-ter-tir",
+          "kind": "written",
+          "objective": "Выбирать е или и в корне тер/тир по изученному правилу.",
+          "locator": {
+            "reference": "19.6.5.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5.9",
+      "requirements": [
+        {
+          "id": "g5-russian-content-phrase-links",
+          "kind": "knowledge",
+          "objective": "Объяснять, какими языковыми средствами связано главное и зависимое слово в словосочетании.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              28,
+              29
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-sentence-intonation",
+          "kind": "oral",
+          "objective": "Воспроизводить интонацию предложения с учётом цели высказывания и эмоциональной окраски.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g5-russian-content-object-types",
+          "kind": "knowledge",
+          "objective": "Различать прямое и косвенное дополнение в предложении.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-adverbial-types",
+          "kind": "knowledge",
+          "objective": "Определять смысловой разряд обстоятельства в изученном предложении.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-homogeneous-intonation",
+          "kind": "oral",
+          "objective": "Передавать интонацией однородность членов предложения.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g5-russian-content-address-intonation",
+          "kind": "oral",
+          "objective": "Выделять обращение интонацией в устной речи.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g5-russian-content-coordination-subordination-intro",
+          "kind": "knowledge",
+          "objective": "Различать сочинительную и подчинительную связь в простых учебных примерах сложных предложений.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              29,
+              29
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-russian-content-punctuation-domain",
+          "kind": "knowledge",
+          "objective": "Объяснять, что относится к области пунктуации.",
+          "locator": {
+            "reference": "19.6.5.9",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              30,
+              30
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.1",
+      "requirements": [
+        {
+          "id": "g6-russian-content-stylistic-registers",
+          "kind": "knowledge",
+          "objective": "Различать нейтральную, высокую и сниженную лексику по употреблению в контексте.",
+          "locator": {
+            "reference": "19.7.5.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              31,
+              31
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.2",
+      "requirements": [
+        {
+          "id": "g6-russian-content-etymology-domain",
+          "kind": "knowledge",
+          "objective": "Объяснять на простом примере, что изучает этимология.",
+          "locator": {
+            "reference": "19.7.5.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              31,
+              31
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.3.1",
+      "requirements": [
+        {
+          "id": "g6-russian-content-noun-morphology",
+          "kind": "written",
+          "objective": "Проводить морфологический разбор существительного на материале 6 класса.",
+          "locator": {
+            "reference": "19.7.5.3.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              32,
+              32
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.3.5",
+      "requirements": [
+        {
+          "id": "g6-russian-content-verb-inflection",
+          "kind": "written",
+          "objective": "Нормативно образовывать формы изученных глаголов по заданному наклонению и грамматическому контексту.",
+          "locator": {
+            "reference": "19.7.5.3.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              33,
+              33
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-russian-content-verb-stress",
+          "kind": "oral",
+          "objective": "Произносить изученную глагольную форму с нормативным ударением.",
+          "locator": {
+            "reference": "19.7.5.3.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              33,
+              33
+            ]
+          },
+          "verification_method": "teacher-observation"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.3",
+      "requirements": [
+        {
+          "id": "g7-russian-content-reasoning-composition",
+          "kind": "knowledge",
+          "objective": "Находить в тексте-рассуждении тезис, его обоснование и вывод, если он выражен явно.",
+          "locator": {
+            "reference": "19.8.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              34,
+              34
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.4",
+      "requirements": [
+        {
+          "id": "g7-russian-content-adverb-degree-forms",
+          "kind": "knowledge",
+          "objective": "Различать сравнительную и превосходную степени наречия, а также простые и составные формы.",
+          "locator": {
+            "reference": "19.8.5.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-russian-content-adverb-prefix-series",
+          "kind": "written",
+          "objective": "Выбирать суффикс -а или -о в изученных наречиях с приставками из-, до-, с-, в-, на-, за-.",
+          "locator": {
+            "reference": "19.8.5.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.7",
+      "requirements": [
+        {
+          "id": "g7-russian-content-preposition-po-case",
+          "kind": "written",
+          "objective": "Нормативно употреблять падежную форму после по в изученном контексте.",
+          "locator": {
+            "reference": "19.8.5.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-preposition-blagodarya-case",
+          "kind": "written",
+          "objective": "Нормативно употреблять падежную форму после благодаря.",
+          "locator": {
+            "reference": "19.8.5.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-preposition-soglasno-case",
+          "kind": "written",
+          "objective": "Нормативно употреблять падежную форму после согласно.",
+          "locator": {
+            "reference": "19.8.5.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-preposition-vopreki-case",
+          "kind": "written",
+          "objective": "Нормативно употреблять падежную форму после вопреки.",
+          "locator": {
+            "reference": "19.8.5.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-preposition-naperez-case",
+          "kind": "written",
+          "objective": "Нормативно употреблять падежную форму после наперерез.",
+          "locator": {
+            "reference": "19.8.5.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.8",
+      "requirements": [
+        {
+          "id": "g7-russian-content-coordinating-patterns",
+          "kind": "knowledge",
+          "objective": "Различать одиночные, двойные и повторяющиеся сочинительные союзы.",
+          "locator": {
+            "reference": "19.8.5.8",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-russian-content-compound-conjunction-spelling",
+          "kind": "written",
+          "objective": "Нормативно писать изученные составные союзы.",
+          "locator": {
+            "reference": "19.8.5.8",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.9",
+      "requirements": [
+        {
+          "id": "g7-russian-content-particle-ne-ni-meaning",
+          "kind": "knowledge",
+          "objective": "Объяснять смысловое различие между не и ни в заданном контексте.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-russian-content-particle-ne-ni-choice",
+          "kind": "written",
+          "objective": "Выбирать не или ни в изученных письменных конструкциях.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-particle-ne-prefix",
+          "kind": "knowledge",
+          "objective": "Различать приставку не- и частицу не.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-russian-content-particle-ne-cross-class",
+          "kind": "written",
+          "objective": "Выбирать слитное или раздельное написание не с изученными частями речи при сопоставлении разных правил.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-particle-by-li-zhe",
+          "kind": "written",
+          "objective": "Нормативно писать частицы бы, ли, же отдельно от других слов.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-russian-content-particle-to-taki-ka",
+          "kind": "written",
+          "objective": "Применять изученные условия дефисного написания частиц -то, -таки, -ка.",
+          "locator": {
+            "reference": "19.8.5.9",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.10",
+      "requirements": [
+        {
+          "id": "g7-russian-content-interjection-origin",
+          "kind": "knowledge",
+          "objective": "Различать производные и непроизводные междометия.",
+          "locator": {
+            "reference": "19.8.5.10",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-russian-content-interjection-intonation",
+          "kind": "oral",
+          "objective": "Интонационно выделять междометия в высказывании.",
+          "locator": {
+            "reference": "19.8.5.10",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g7-russian-content-onomatopoeia-intonation",
+          "kind": "oral",
+          "objective": "Интонационно выделять звукоподражательные слова в высказывании.",
+          "locator": {
+            "reference": "19.8.5.10",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g7-russian-content-onomatopoeia-punctuation",
+          "kind": "written",
+          "objective": "Пунктуационно выделять звукоподражательные слова в изученной конструкции.",
+          "locator": {
+            "reference": "19.8.5.10",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              37,
+              37
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.2.1",
+      "requirements": [
+        {
+          "id": "g5-math-content-natural-sequence-zero",
+          "kind": "knowledge",
+          "objective": "Понимать нуль и ряд натуральных чисел: назвать предыдущее или следующее число и объяснить место нуля на числовой прямой."
+        },
+        {
+          "id": "g5-math-content-positional-versus-roman",
+          "kind": "written",
+          "objective": "На простых примерах сравнить десятичную позиционную запись с римской нумерацией и объяснить различие роли знака."
+        },
+        {
+          "id": "g5-math-content-place-value-expanded",
+          "kind": "written",
+          "objective": "Разложить многозначное натуральное число по десятичным разрядам и восстановить его из разрядных слагаемых."
+        },
+        {
+          "id": "g5-math-content-zero-addition-multiplication",
+          "kind": "knowledge",
+          "objective": "Объяснить различие между действием нуля при сложении и нуля и единицы при умножении."
+        },
+        {
+          "id": "g5-math-content-inverse-operations",
+          "kind": "written",
+          "objective": "Использовать обратную связь сложения с вычитанием и умножения с делением, восстанавливая недостающий компонент."
+        },
+        {
+          "id": "g5-math-content-operation-components",
+          "kind": "knowledge",
+          "objective": "Назвать компоненты четырёх арифметических действий и связать их с результатом соответствующей операции."
+        },
+        {
+          "id": "g5-math-content-commutative-associative-calculation",
+          "kind": "written",
+          "objective": "Упростить вычисление перестановкой или перегруппировкой слагаемых либо множителей и назвать применённое свойство."
+        },
+        {
+          "id": "g5-math-content-distributive-calculation",
+          "kind": "written",
+          "objective": "Применить распределительное свойство в удобном вычислении, показав равенство исходного и преобразованного выражений."
+        },
+        {
+          "id": "g5-math-content-letter-for-operation-law",
+          "kind": "written",
+          "objective": "Записать свойство арифметического действия с помощью букв и проверить его на числовом примере."
+        },
+        {
+          "id": "g5-math-content-divisor-multiple",
+          "kind": "knowledge",
+          "objective": "Различать делитель и кратное заданного натурального числа по отношению делимости."
+        },
+        {
+          "id": "g5-math-content-prime-composite",
+          "kind": "knowledge",
+          "objective": "Классифицировать небольшое число как простое, составное или единицу с объяснением по его делителям."
+        },
+        {
+          "id": "g5-math-content-divisibility-signs",
+          "kind": "written",
+          "objective": "Применить уместный признак делимости на 2, 5, 10, 3 или 9 с указанием признака."
+        },
+        {
+          "id": "g5-math-content-remainder-meaning",
+          "kind": "written",
+          "objective": "Представить деление с остатком через делимое, делитель, частное и остаток; проверить, что остаток меньше делителя."
+        },
+        {
+          "id": "g5-math-content-natural-exponent",
+          "kind": "knowledge",
+          "objective": "Объяснить степень с натуральным показателем как произведение одинаковых множителей и распознать основание и показатель."
+        },
+        {
+          "id": "g5-math-content-evaluation-order",
+          "kind": "written",
+          "objective": "Установить порядок вычислений в натуральном числовом выражении со скобками, степенью и разными арифметическими действиями."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.2.2",
+      "requirements": [
+        {
+          "id": "g5-math-content-fraction-as-part",
+          "kind": "knowledge",
+          "objective": "Соотнести дробь с моделью части величины и объяснить, какую роль играют равные доли."
+        },
+        {
+          "id": "g5-math-content-proper-improper",
+          "kind": "knowledge",
+          "objective": "Различать правильные и неправильные дроби по сравнению числителя и знаменателя."
+        },
+        {
+          "id": "g5-math-content-mixed-fraction-conversion",
+          "kind": "written",
+          "objective": "Представить смешанное число неправильной дробью и выделить целую часть из неправильной дроби."
+        },
+        {
+          "id": "g5-math-content-fraction-number-line",
+          "kind": "written",
+          "objective": "Отметить обыкновенную дробь на числовой прямой с выбранным разбиением единичного отрезка."
+        },
+        {
+          "id": "g5-math-content-equivalent-fractions",
+          "kind": "written",
+          "objective": "Объяснить сохранение значения при согласованном изменении числителя и знаменателя и получить равную дробь с указанным допустимым знаменателем."
+        },
+        {
+          "id": "g5-math-content-reduce-fraction",
+          "kind": "written",
+          "objective": "Сократить обыкновенную дробь, указав общий делитель и сохранив её значение."
+        },
+        {
+          "id": "g5-math-content-fraction-reciprocal",
+          "kind": "knowledge",
+          "objective": "Распознать пару взаимно обратных ненулевых дробей по произведению."
+        },
+        {
+          "id": "g5-math-content-part-and-whole",
+          "kind": "written",
+          "objective": "Решить две взаимно обратные задачи: вычислить часть целого и восстановить целое по его части."
+        },
+        {
+          "id": "g5-math-content-decimal-as-common-fraction",
+          "kind": "written",
+          "objective": "Записать конечную десятичную дробь обыкновенной с подходящим знаменателем."
+        },
+        {
+          "id": "g5-math-content-decimal-number-line",
+          "kind": "written",
+          "objective": "Отметить десятичную дробь на числовой прямой с подходящим масштабом."
+        },
+        {
+          "id": "g5-math-content-decimal-add-subtract",
+          "kind": "written",
+          "objective": "Сложить или вычесть десятичные дроби, согласовав соответствующие разряды."
+        },
+        {
+          "id": "g5-math-content-decimal-multiply-divide",
+          "kind": "written",
+          "objective": "Перемножить или разделить десятичные дроби с обоснованием положения запятой."
+        },
+        {
+          "id": "g5-math-content-round-decimal",
+          "kind": "written",
+          "objective": "Округлить десятичную дробь до указанного разряда."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.2.3",
+      "requirements": [
+        {
+          "id": "g5-math-content-logic-elimination",
+          "kind": "written",
+          "objective": "Решить простую логическую задачу, исключая варианты по нескольким условиям, и объяснить, почему оставшийся ответ подходит."
+        },
+        {
+          "id": "g5-math-content-capacity-units-in-context",
+          "kind": "written",
+          "objective": "Выбрать или преобразовать единицы объёма жидкости или вместимости в сюжетной задаче, не подменяя объём длиной либо массой."
+        },
+        {
+          "id": "g5-math-content-fraction-scenario-selection",
+          "kind": "written",
+          "objective": "По контексту отличить задачу на часть от целого, восстановление целого по части или сравнение части и целого и выбрать подходящий расчёт."
+        },
+        {
+          "id": "g5-math-content-present-data-table",
+          "kind": "written",
+          "objective": "Самостоятельно представить набор данных в подписанной таблице, а не только считывать готовую запись."
+        },
+        {
+          "id": "g5-math-content-present-data-bars",
+          "kind": "written",
+          "objective": "Построить столбчатую диаграмму для данных с обозначенными категориями, единицами и общим масштабом."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.2.4",
+      "requirements": [
+        {
+          "id": "g5-math-content-polyline-length",
+          "kind": "written",
+          "objective": "Вычислить длину незамкнутой ломаной, не добавляя отсутствующее звено."
+        },
+        {
+          "id": "g5-math-content-recognize-triangle",
+          "kind": "knowledge",
+          "objective": "Распознать треугольник как частный случай многоугольника, в том числе в составе наглядной конфигурации."
+        },
+        {
+          "id": "g5-math-content-equal-figures-by-fitting",
+          "kind": "written",
+          "objective": "Проверить равенство простых фигур наложением, разбиением по клеткам или другим наглядным способом."
+        },
+        {
+          "id": "g5-math-content-measure-angle-protractor",
+          "kind": "written",
+          "objective": "Измерить угол транспортиром, правильно выбирая начальное деление, и записать результат в градусах."
+        },
+        {
+          "id": "g5-math-content-construct-angle-protractor",
+          "kind": "written",
+          "objective": "Построить угол заданной меры транспортиром и проверить меру."
+        },
+        {
+          "id": "g5-math-content-compound-line-circle-construction",
+          "kind": "written",
+          "objective": "Построить конфигурацию из частей прямых и окружностей на клетчатой или нелинованной бумаге по заданным условиям."
+        },
+        {
+          "id": "g5-math-content-represent-simple-polyhedra",
+          "kind": "written",
+          "objective": "Изобразить простой многогранник так, чтобы различались видимые и скрытые элементы, если это нужно для чтения рисунка."
+        },
+        {
+          "id": "g5-math-content-match-box-nets",
+          "kind": "written",
+          "objective": "Определить по развёртке, где после складывания окажутся грани куба или прямоугольного параллелепипеда."
+        },
+        {
+          "id": "g5-math-content-make-polyhedron-model",
+          "kind": "written",
+          "objective": "Изготовить безопасную бумажную или пластилиновую модель многогранника по схеме и сопоставить её с задуманной фигурой."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.1",
+      "requirements": [
+        {
+          "id": "g6-math-content-brackets-order",
+          "kind": "written",
+          "objective": "Сравнить вычисление с разной расстановкой скобок в выражении с многозначными натуральными числами."
+        },
+        {
+          "id": "g6-math-content-number-properties-by-purpose",
+          "kind": "written",
+          "objective": "Выбрать подходящее переместительное, сочетательное или распределительное свойство для конкретного упрощения натурального вычисления."
+        },
+        {
+          "id": "g6-math-content-gcd-and-lcm-selection",
+          "kind": "written",
+          "objective": "На малых школьных числах найти НОД и НОК и пояснить, какое понятие отвечает заданному условию."
+        },
+        {
+          "id": "g6-math-content-sum-product-divisibility",
+          "kind": "written",
+          "objective": "Использовать делимость суммы или произведения в простой учебной числовой ситуации вместо лишних вычислений."
+        },
+        {
+          "id": "g6-math-content-division-with-remainder-object-model",
+          "kind": "written",
+          "objective": "Истолковать частное и остаток при разбиении небольшого количества предметов на группы и отметить допустимый диапазон остатка."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.2",
+      "requirements": [
+        {
+          "id": "g6-math-content-fraction-quotient",
+          "kind": "knowledge",
+          "objective": "Объяснять значение записи a/b как результата деления a на ненулевое b."
+        },
+        {
+          "id": "g6-math-content-equivalent-fractions-reduction",
+          "kind": "written",
+          "objective": "Применять основное свойство дроби, чтобы получить равную дробь, и выбирать обоснованное сокращение."
+        },
+        {
+          "id": "g6-math-content-terminating-decimal-possibility",
+          "kind": "written",
+          "objective": "Определить на простых школьных примерах, может ли обыкновенная дробь быть представлена конечной десятичной записью, и объяснить предложенный способ."
+        },
+        {
+          "id": "g6-math-content-decimal-metric-link",
+          "kind": "written",
+          "objective": "Выразить показание в метрической системе десятичной дробью большей единицы и прочитать его в меньших единицах."
+        },
+        {
+          "id": "g6-math-content-mixed-fraction-expression",
+          "kind": "written",
+          "objective": "Выбрать удобную форму записи при вычислении общего выражения с обыкновенными и десятичными дробями."
+        },
+        {
+          "id": "g6-math-content-split-given-ratio",
+          "kind": "written",
+          "objective": "Разделить заданную величину в указанном отношении и проверить сумму найденных частей."
+        },
+        {
+          "id": "g6-math-content-scale-plan-reverse",
+          "kind": "written",
+          "objective": "Использовать масштаб в обоих направлениях и проверить согласование единиц на плане и на местности."
+        },
+        {
+          "id": "g6-math-content-proportion-solving",
+          "kind": "written",
+          "objective": "Не только составить, но и решить пропорцию по данным практической задачи с проверкой неизвестного члена."
+        },
+        {
+          "id": "g6-math-content-percent-decimal-representation",
+          "kind": "written",
+          "objective": "Связать процент с десятичной и обыкновенной записью соответствующей доли и сделать обратный перевод."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.3",
+      "requirements": [
+        {
+          "id": "g6-math-content-signed-quantities-in-context",
+          "kind": "written",
+          "objective": "Интерпретировать положительные, отрицательные и нулевые значения относительно выбранной точки отсчёта в простом бытовом сюжете."
+        },
+        {
+          "id": "g6-math-content-modulus-distance",
+          "kind": "written",
+          "objective": "Объяснить модуль числа как расстояние до начала отсчёта и связать его со знаками противоположных чисел."
+        },
+        {
+          "id": "g6-math-content-number-intervals",
+          "kind": "written",
+          "objective": "Читать или изображать числовой промежуток, различая включение и исключение концов."
+        },
+        {
+          "id": "g6-math-content-plane-abscissa-ordinate",
+          "kind": "knowledge",
+          "objective": "Различать абсциссу и ординату и объяснять порядок записи пары координат."
+        },
+        {
+          "id": "g6-math-content-construct-figure-from-coordinates",
+          "kind": "written",
+          "objective": "Построить фигуру по нескольким заданным координатам и проверить порядок соединения и масштаб осей."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.4",
+      "requirements": [
+        {
+          "id": "g6-math-content-letter-general-statement",
+          "kind": "written",
+          "objective": "Записать математическое утверждение с переменными и проверить, является ли оно общей закономерностью или верно лишь при некоторых значениях."
+        },
+        {
+          "id": "g6-math-content-letter-arithmetic-property",
+          "kind": "written",
+          "objective": "Использовать буквенную запись свойства арифметических действий для обоснования равенства двух выражений."
+        },
+        {
+          "id": "g6-math-content-rectangle-square-formula-model",
+          "kind": "written",
+          "objective": "Составить параметрические формулы периметра и площади прямоугольника и квадрата, различая смысл и единицы результата."
+        },
+        {
+          "id": "g6-math-content-box-cube-volume-formula-model",
+          "kind": "written",
+          "objective": "Составить буквенную формулу объёма параллелепипеда или куба и пояснить роль каждого размера до подстановки чисел."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.5",
+      "requirements": [
+        {
+          "id": "g6-math-content-logic-constraint-model",
+          "kind": "written",
+          "objective": "Решить логическую сюжетную задачу, выделив ограничения и исключив несовместимые предположения."
+        },
+        {
+          "id": "g6-math-content-organized-complete-enumeration",
+          "kind": "written",
+          "objective": "Представить все варианты в упорядоченном переборе и объяснить отсутствие пропусков или повторов."
+        },
+        {
+          "id": "g6-math-content-applied-rounding-decision",
+          "kind": "written",
+          "objective": "Округлить ответ с учётом смысла сюжета и объяснить, почему формально ближайшее значение может быть непригодным."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3.6",
+      "requirements": [
+        {
+          "id": "g6-math-content-position-of-lines",
+          "kind": "knowledge",
+          "objective": "Различать пересекающиеся, параллельные и перпендикулярные прямые на плоскости."
+        },
+        {
+          "id": "g6-math-content-triangle-by-angles",
+          "kind": "knowledge",
+          "objective": "Распознавать остроугольный, прямоугольный и тупоугольный треугольники по их углам."
+        },
+        {
+          "id": "g6-math-content-triangle-by-sides",
+          "kind": "knowledge",
+          "objective": "Распознавать равнобедренный и равносторонний треугольники и объяснять соответствующие признаки на рисунке."
+        },
+        {
+          "id": "g6-math-content-classify-quadrilateral-examples",
+          "kind": "knowledge",
+          "objective": "Распознавать четырёхугольник и различать изученные частные примеры по наглядному чертежу."
+        },
+        {
+          "id": "g6-math-content-rectangle-square-diagonals",
+          "kind": "written",
+          "objective": "Использовать свойства сторон, углов и диагоналей прямоугольника или квадрата в задаче либо построении."
+        },
+        {
+          "id": "g6-math-content-set-square-plain-construction",
+          "kind": "written",
+          "objective": "Выполнять на нелинованной бумаге построение с применением угольника, линейки, циркуля или транспортира по задаче, объясняя выбор инструмента."
+        },
+        {
+          "id": "g6-math-content-approximate-irregular-area",
+          "kind": "written",
+          "objective": "Оценивать площадь нерегулярной плоской фигуры по квадратной сетке и пояснять границы приближения."
+        },
+        {
+          "id": "g6-math-content-approximate-circle-length",
+          "kind": "written",
+          "objective": "Получать приближённую длину окружности безопасным школьным измерением и обосновывать шаги."
+        },
+        {
+          "id": "g6-math-content-approximate-disk-area",
+          "kind": "written",
+          "objective": "Оценивать площадь круга по покрытию сеткой и объяснять, почему расчёт является приближением."
+        },
+        {
+          "id": "g6-math-content-symmetry-types",
+          "kind": "knowledge",
+          "objective": "Различать центральную, осевую и зеркальную симметрию по наглядным плоским или пространственным моделям."
+        },
+        {
+          "id": "g6-math-content-symmetric-grid-construction",
+          "kind": "written",
+          "objective": "Построить симметричный образ на сетке по заданной оси или центру и проверить соответствие пар точек."
+        },
+        {
+          "id": "g6-math-content-recognize-prism",
+          "kind": "knowledge",
+          "objective": "Распознать призму на модели и отличить её от пирамиды и тел вращения."
+        },
+        {
+          "id": "g6-math-content-sphere-ball-distinction",
+          "kind": "knowledge",
+          "objective": "Различать сферу и шар по тому, рассматривается ли только граница или всё тело."
+        },
+        {
+          "id": "g6-math-content-draw-simple-spatial-figure",
+          "kind": "written",
+          "objective": "Выполнить читаемое изображение простой пространственной фигуры с понятными обозначениями её частей."
+        },
+        {
+          "id": "g6-math-content-nets-cylinder-cone",
+          "kind": "written",
+          "objective": "Соотнести развёртки цилиндра и конуса с соответствующими телами и указать, какие части соединяются после складывания."
+        },
+        {
+          "id": "g6-math-content-make-spatial-model",
+          "kind": "written",
+          "objective": "Изготовить безопасную бумажную или пластилиновую модель изученного тела и проверить согласованность деталей с изображением."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.1.1",
+      "requirements": [
+        {
+          "id": "g8-geo-content-historical-boundaries-map-table",
+          "kind": "map",
+          "objective": "Сопоставить карты разных исторических этапов и составить таблицу изменений внешних границ с указанием периода и источника."
+        },
+        {
+          "id": "g8-geo-content-historical-map-transitions",
+          "kind": "written",
+          "objective": "Различить типы территориального изменения на изученных картах XI–XX веков: заселение, расширение политического контроля и изменение внешней границы."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.1.2",
+      "requirements": [
+        {
+          "id": "g8-geo-content-russia-border-types",
+          "kind": "map",
+          "objective": "Различить на подписанной карте сухопутные и морские участки границы, территориальные воды и пределы предоставленной пространственной схемы."
+        },
+        {
+          "id": "g8-geo-content-russia-neighbours-and-seas",
+          "kind": "map",
+          "objective": "По актуальной датированной физической и политической карте определить государства-соседи и омывающие Россию моря, различая тип соседства."
+        },
+        {
+          "id": "g8-geo-content-position-types",
+          "kind": "knowledge",
+          "objective": "Различить физико-географическое, транспортно-географическое и экономико-географическое положение в типовых примерах из характеристики России."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.1.3",
+      "requirements": [
+        {
+          "id": "g8-geo-content-local-zone-time-distinction",
+          "kind": "knowledge",
+          "objective": "Различить местное солнечное, поясное и установленное зональное время на примере транспортного расписания России."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.1.4",
+      "requirements": [
+        {
+          "id": "g8-geo-content-districts-macroregions-outline-overlay",
+          "kind": "map",
+          "objective": "Нанести на контурную карту федеральные округа и макрорегионы разными знаками, затем объяснить одно несовпадение границ или состава."
+        },
+        {
+          "id": "g8-geo-content-federal-subjects-equality-and-diversity",
+          "kind": "knowledge",
+          "objective": "Различить равноправие субъектов и разнообразие их видов; подобрать примеры без вывода об иерархии правового статуса."
+        },
+        {
+          "id": "g8-geo-content-western-eastern-geographic-regions",
+          "kind": "map",
+          "objective": "Сопоставить границу и состав Западного и Восточного макрорегионов с границами названных крупных географических районов на карте с явно указанной схемой районирования."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.2.1",
+      "requirements": [
+        {
+          "id": "g8-geo-content-local-resource-capital-profile",
+          "kind": "local-study",
+          "objective": "Охарактеризовать природно-ресурсный капитал своего края по местной карте и датированной статистике, отделив наличие ресурса от доступности и использования."
+        },
+        {
+          "id": "g8-geo-content-resource-bases-land-seas",
+          "kind": "map",
+          "objective": "Найти на тематической карте основные ресурсные базы и сопоставить виды ресурсов суши и омывающих Россию морей."
+        },
+        {
+          "id": "g8-geo-content-rational-resource-use-method",
+          "kind": "written",
+          "objective": "Для выбранной ресурсной базы оценить одну меру рационального использования через ожидаемый результат и наблюдаемый показатель."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.2.2",
+      "requirements": [
+        {
+          "id": "g8-geo-content-geochronological-sequence",
+          "kind": "written",
+          "objective": "По геохронологической таблице связать основные этапы формирования земной коры России с последовательностью заданных событий."
+        },
+        {
+          "id": "g8-geo-content-structure-relief-mineral-overlay",
+          "kind": "map",
+          "objective": "Сопоставить карты тектоники, рельефа и полезных ископаемых, чтобы проверить связь строения и размещения конкретных групп ресурсов."
+        },
+        {
+          "id": "g8-geo-content-ancient-modern-glaciation-traces",
+          "kind": "written",
+          "objective": "По заданным данным различить след древнего оледенения и свидетельство современного оледенения в России."
+        },
+        {
+          "id": "g8-geo-content-human-generated-landforms",
+          "kind": "knowledge",
+          "objective": "Распознать антропогенную форму рельефа и объяснить, какая деятельность её создала."
+        },
+        {
+          "id": "g8-geo-content-local-relief-explanation",
+          "kind": "local-study",
+          "objective": "Объяснить формы рельефа своего края по собственному пространственному профилю или местным картам и проверяемым источникам."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.2.3",
+      "requirements": [
+        {
+          "id": "g8-geo-content-russia-five-climate-fields",
+          "kind": "map",
+          "objective": "По картам сопоставить солнечную радиацию, температуры января и июля, годовые осадки и испаряемость; объяснить одну закономерность для каждого показателя."
+        },
+        {
+          "id": "g8-geo-content-radiation-components",
+          "kind": "knowledge",
+          "objective": "Различить прямую и рассеянную солнечную радиацию и связать их с суммарной в простом примере."
+        },
+        {
+          "id": "g8-geo-content-tropical-cyclone-exposure-russia",
+          "kind": "map",
+          "objective": "По карте траекторий и датированному источнику выявить устойчиво затрагиваемую часть России и отличить её от единичного отклонения."
+        },
+        {
+          "id": "g8-geo-content-agroclimate-russia-thresholds",
+          "kind": "written",
+          "objective": "Определить пригодность российского района для заданной культуры по условным сведениям о тепле, заморозках и влаге."
+        },
+        {
+          "id": "g8-geo-content-local-climate-impact",
+          "kind": "local-study",
+          "objective": "По климатическим показателям своего края оценить одно последствие для жизни и одно для хозяйства; указать источник и период."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.2.4",
+      "requirements": [
+        {
+          "id": "g8-geo-content-compare-two-russian-river-regimes",
+          "kind": "written",
+          "objective": "Сопоставить характер течения и режим двух российских рек по согласованному плану с картой и сезонным рядом."
+        },
+        {
+          "id": "g8-geo-content-ocean-basin-assignment",
+          "kind": "map",
+          "objective": "Отнести главные речные системы России к океанским бассейнам или внутреннему стоку по физической карте и направлениям стока."
+        },
+        {
+          "id": "g8-geo-content-sea-aquatic-complex",
+          "kind": "written",
+          "objective": "Охарактеризовать море у берегов России как природный комплекс, связав воды, климат, ледовые условия и жизнь."
+        },
+        {
+          "id": "g8-geo-content-regional-water-availability",
+          "kind": "written",
+          "objective": "Сопоставить обеспеченность крупных регионов России водными ресурсами, различив объём, качество и неравномерность потребления."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.2.5",
+      "requirements": [
+        {
+          "id": "g8-geo-content-soil-management-solutions",
+          "kind": "written",
+          "objective": "Сопоставить мелиорацию, меры против эрозии и предотвращение загрязнения по применимости к конкретным проблемам почв."
+        },
+        {
+          "id": "g8-geo-content-mountain-altitude-belt-contrast",
+          "kind": "map",
+          "objective": "Сопоставить два высотных профиля российских гор и объяснить различия структуры поясов с учётом положения и локальных условий."
+        },
+        {
+          "id": "g8-geo-content-climate-change-source-viewpoints",
+          "kind": "written",
+          "objective": "Сопоставить аргументы нескольких источников о последствиях климатических изменений для природы, жизни и хозяйства в российских зонах; отделить мнение от наблюдений."
+        },
+        {
+          "id": "g8-geo-content-russia-natural-world-heritage",
+          "kind": "knowledge",
+          "objective": "Различить примеры природного Всемирного наследия России и охраняемых территорий с другим статусом по датированному реестру."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.3.1",
+      "requirements": [
+        {
+          "id": "g8-geo-content-census-series-and-demographic-forecast",
+          "kind": "written",
+          "objective": "Сопоставить переписной ряд населения России с двумя сценариями прогноза, разделив наблюдения, допущения и варианты."
+        },
+        {
+          "id": "g8-geo-content-historic-and-current-migration-flows",
+          "kind": "map",
+          "objective": "По схемам двух исторических периодов сравнить направления внутренних или внешних миграционных потоков и объяснить одно изменение."
+        },
+        {
+          "id": "g8-geo-content-migration-demographic-policy-distinction",
+          "kind": "written",
+          "objective": "Сопоставить изученные меры демографической и миграционной политики по их цели и ожидаемому показателю."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.3.2",
+      "requirements": [
+        {
+          "id": "g8-geo-content-city-function-monofunctional",
+          "kind": "knowledge",
+          "objective": "Классифицировать российские города по ведущим функциям и отличить монофункциональный город от многофункционального по данным."
+        },
+        {
+          "id": "g8-geo-content-rural-settlement-change",
+          "kind": "written",
+          "objective": "На датированных источниках назвать и объяснить современную тенденцию сельского расселения в выбранной части России."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.3.3",
+      "requirements": [
+        {
+          "id": "g8-geo-content-russian-peoples-language-geography",
+          "kind": "knowledge",
+          "objective": "Соотнести изученные народы России с языковыми группами и основными ареалами расселения, не приписывая один язык всем жителям региона."
+        },
+        {
+          "id": "g8-geo-content-titular-ethnos-choropleth",
+          "kind": "map",
+          "objective": "Построить картограмму долей указанных в учебном наборе титульных этносов по республикам и автономным округам: проверить знаменатель, легенду, сопоставимость даты и источника."
+        },
+        {
+          "id": "g8-geo-content-religions-and-cultural-heritage-russia",
+          "kind": "map",
+          "objective": "Сопоставить карту религий России с расположением выбранных объектов культурного Всемирного наследия, не выводя причинную связь из совпадения."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.3.4",
+      "requirements": [
+        {
+          "id": "g8-geo-content-sex-age-pyramids-dynamics",
+          "kind": "written",
+          "objective": "По двум половозрастным пирамидам России разного времени объяснить изменение одной возрастной группы, учитывая различие долей и абсолютных чисел."
+        },
+        {
+          "id": "g8-geo-content-demographic-dependency-ratio",
+          "kind": "written",
+          "objective": "Рассчитать демографическую нагрузку по заданным возрастным группам и использовать её для сопоставления регионов."
+        },
+        {
+          "id": "g8-geo-content-life-expectancy-sex-gap",
+          "kind": "written",
+          "objective": "По датированным данным сравнить ожидаемую продолжительность жизни мужчин и женщин в российских регионах; отделить разницу от предполагаемых причин."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "152.6.3.5",
+      "requirements": [
+        {
+          "id": "g8-geo-content-federal-district-movement-classification",
+          "kind": "written",
+          "objective": "Классифицировать федеральные округа одновременно по знакам или величинам естественного и миграционного движения из сопоставимой статистики."
+        },
+        {
+          "id": "g8-geo-content-russian-employment-spatial-factors",
+          "kind": "written",
+          "objective": "На сравнимых региональных данных объяснить географическое различие занятости или распределения трудоспособного населения."
+        },
+        {
+          "id": "g8-geo-content-russian-hdi-geography",
+          "kind": "written",
+          "objective": "Сопоставить географические различия ИЧР внутри России по методологически согласованному набору и назвать ограничения показателя."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.1",
+      "requirements": [
+        {
+          "id": "g9-geo-content-industry-resource-dependence-groups",
+          "kind": "knowledge",
+          "objective": "Сгруппировать отрасли хозяйства по характеру связи с природными ресурсами и обосновать один пограничный пример."
+        },
+        {
+          "id": "g9-geo-content-russia-spatial-development-policy-map",
+          "kind": "written",
+          "objective": "По указанной редакции Стратегии пространственного развития до 2030 года связать один приоритет с конкретной территорией и объяснить, как определён её статус."
+        },
+        {
+          "id": "g9-geo-content-production-capital-distribution",
+          "kind": "map",
+          "objective": "По карте или картограмме описать территориальные различия производственного капитала и назвать измеряемый показатель."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.2",
+      "requirements": [
+        {
+          "id": "g9-geo-content-fuel-fields-refineries-pipelines",
+          "kind": "map",
+          "objective": "Нанести на схему районы добычи, переработки и основные трубопроводные связи для выбранного топлива и проследить путь поставок."
+        },
+        {
+          "id": "g9-geo-content-power-stations-and-cascade",
+          "kind": "map",
+          "objective": "Различить типы электростанций на карте, показать пример каскада ГЭС и объяснить его связь с одной рекой и энергосистемой."
+        },
+        {
+          "id": "g9-geo-content-regional-household-electricity-prices",
+          "kind": "written",
+          "objective": "По датированным статистическим и текстовым данным сравнить стоимость электроэнергии для населения двух регионов, приведя одинаковую категорию тарифа и период."
+        },
+        {
+          "id": "g9-geo-content-energy-strategy-2050",
+          "kind": "written",
+          "objective": "Из указанной редакции Энергетической стратегии до 2050 года выделить заявленную цель и отличить целевой показатель от исходного состояния отрасли."
+        },
+        {
+          "id": "g9-geo-content-international-renewables-contrast",
+          "kind": "written",
+          "objective": "Сравнить возможности развития ВИЭ на примерах регионов разных стран по одной шкале ресурсов, сетевых условий и ограничений."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.3",
+      "requirements": [
+        {
+          "id": "g9-geo-content-ferrous-nonferrous-location",
+          "kind": "knowledge",
+          "objective": "Различить основные различия технологии и факторов размещения чёрной и цветной металлургии на учебных примерах."
+        },
+        {
+          "id": "g9-geo-content-metallurgical-bases-and-centres",
+          "kind": "map",
+          "objective": "По картам связать изученные металлургические базы и центры с источниками сырья, топлива или электроэнергии."
+        },
+        {
+          "id": "g9-geo-content-metallurgy-cost-factors",
+          "kind": "written",
+          "objective": "На примере предприятий двух регионов сопоставить факторы себестоимости металлургии, не выдавая неподтверждённое влияние за измеренный вклад."
+        },
+        {
+          "id": "g9-geo-content-metallurgy-strategy-analysis",
+          "kind": "written",
+          "objective": "По указанной редакции отраслевой стратегии до 2030 года связать одну цель развития металлургии с региональным фактором размещения или экологическим ограничением."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.4",
+      "requirements": [
+        {
+          "id": "g9-geo-content-machine-building-enterprise-case",
+          "kind": "written",
+          "objective": "По нескольким источникам обосновать размещение выбранного машиностроительного предприятия и проверить альтернативное объяснение."
+        },
+        {
+          "id": "g9-geo-content-machine-building-substitution-and-efficiency",
+          "kind": "knowledge",
+          "objective": "На изученных примерах различить роль машиностроения в замещении импортной техники и в выпуске экологически эффективного оборудования."
+        },
+        {
+          "id": "g9-geo-content-machine-building-development-document",
+          "kind": "written",
+          "objective": "По одному актуальному на дату задания отраслевому документу сопоставить цель развития машиностроения с картой существующих центров, указав название и редакцию."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.5",
+      "requirements": [
+        {
+          "id": "g9-geo-content-chemical-subsector-location-compare",
+          "kind": "map",
+          "objective": "Сопоставить размещение двух химических подотраслей на карте с разными ограничениями: сырьём, водой, энергией, спросом или экологией."
+        },
+        {
+          "id": "g9-geo-content-forest-industry-stage-geography",
+          "kind": "map",
+          "objective": "Связать на схеме лесозаготовку, деревообработку и целлюлозно-бумажное производство с конкретными типами факторов размещения."
+        },
+        {
+          "id": "g9-geo-content-forest-forecast-strategy-reading",
+          "kind": "written",
+          "objective": "Сопоставить заданные главы прогноза и стратегии лесного комплекса до 2030 года, выделить одну проблему и одно перспективное направление и показать основания в каждом документе."
+        },
+        {
+          "id": "g9-geo-content-chemistry-2030-strategy",
+          "kind": "written",
+          "objective": "По указанной редакции стратегии химического и нефтехимического комплекса выделить один приоритет и назвать географическое условие его реализации."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.6",
+      "requirements": [
+        {
+          "id": "g9-geo-content-agricultural-land-structure",
+          "kind": "written",
+          "objective": "Сравнить структуру сельскохозяйственных угодий двух районов по одной основе расчёта, выделить связь с специализацией растениеводства или животноводства."
+        },
+        {
+          "id": "g9-geo-content-agroindustrial-natural-social-factors",
+          "kind": "written",
+          "objective": "Для выбранного звена АПК сопоставить природные и социальные факторы размещения и обосновать, какой из них ограничивает конкретное производство."
+        },
+        {
+          "id": "g9-geo-content-food-light-industry-factors",
+          "kind": "knowledge",
+          "objective": "Различить типичные факторы размещения пищевого и лёгкого производства на примерах сырьеёмких и ориентированных на сбыт предприятий."
+        },
+        {
+          "id": "g9-geo-content-local-agroindustrial-chain",
+          "kind": "local-study",
+          "objective": "Охарактеризовать цепочку АПК своего края, связав одно местное сельскохозяйственное производство, переработку и сбыт по источникам."
+        },
+        {
+          "id": "g9-geo-content-agro-fishery-strategy-2030",
+          "kind": "written",
+          "objective": "По датированной редакции Стратегии агропромышленного и рыбохозяйственного комплексов до 2030 года выделить конкретную цель и проверить, какой показатель мог бы отразить её выполнение."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.7",
+      "requirements": [
+        {
+          "id": "g9-geo-content-maritime-basin-freight-share",
+          "kind": "written",
+          "objective": "Определить доли морских бассейнов в заданном сопоставимом ряду грузоперевозок и объяснить одно различие маршрутами или грузовой специализацией."
+        },
+        {
+          "id": "g9-geo-content-local-tourism-potential",
+          "kind": "local-study",
+          "objective": "Охарактеризовать туристско-рекреационный потенциал своего края с картой доступности и подтверждаемыми природными, культурными или сервисными ресурсами."
+        },
+        {
+          "id": "g9-geo-content-information-infrastructure-and-transport",
+          "kind": "map",
+          "objective": "На сравнимых схемах различить транспортные пути и линии связи и объяснить роль одного инфраструктурного узла."
+        },
+        {
+          "id": "g9-geo-content-transport-and-information-policy",
+          "kind": "written",
+          "objective": "Сопоставить одну задачу Стратегии развития транспорта и одну задачу федерального проекта информационной инфраструктуры с показателями разных типов связности."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.1.8",
+      "requirements": [
+        {
+          "id": "g9-geo-content-clusters-sez-tor-distinction",
+          "kind": "knowledge",
+          "objective": "Различить промышленный кластер, особую экономическую зону и территорию опережающего развития по способу организации и статусу."
+        },
+        {
+          "id": "g9-geo-content-sector-pollution-contribution-calculation",
+          "kind": "written",
+          "objective": "На одном статистическом наборе рассчитать доли отраслей в выбранном виде загрязнения и пояснить, почему эти доли нельзя переносить на другие виды загрязнения."
+        },
+        {
+          "id": "g9-geo-content-environmental-policy-and-sustainability",
+          "kind": "written",
+          "objective": "По одному указанному документу экологического планирования сопоставить отраслевую меру с экологическим показателем и критерием устойчивости."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.2.1",
+      "requirements": [
+        {
+          "id": "g9-geo-content-western-district-specific-comparison",
+          "kind": "written",
+          "objective": "На нескольких источниках сравнить ЭГП двух названных районов Западного макрорегиона и объяснить различия, опираясь на конкретные узлы и соседство."
+        },
+        {
+          "id": "g9-geo-content-western-district-subject-clusters",
+          "kind": "written",
+          "objective": "На статистических материалах классифицировать субъекты одного района Западного макрорегиона, обосновав показатели, пороги и внутригрупповое различие."
+        },
+        {
+          "id": "g9-geo-content-western-macroregion-internal-differences",
+          "kind": "written",
+          "objective": "Сопоставить ресурсную основу, население и хозяйство двух западных районов и назвать по одному самостоятельному ограничению развития."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.2.2",
+      "requirements": [
+        {
+          "id": "g9-geo-content-eastern-human-capital-comparison",
+          "kind": "written",
+          "objective": "Сравнить человеческий капитал двух районов или субъектов Восточного макрорегиона по единым заданным показателям, отличая количество людей от качества ресурсов труда."
+        },
+        {
+          "id": "g9-geo-content-far-east-industrial-cluster-siting",
+          "kind": "map",
+          "objective": "На схеме ресурсов, логистики и рынков выявить факторы размещения предприятий одного дальневосточного промышленного кластера."
+        },
+        {
+          "id": "g9-geo-content-siberia-far-east-contrast",
+          "kind": "written",
+          "objective": "Сравнить Сибирь и Дальний Восток по природно-ресурсному потенциалу, населению и специализации и назвать экологическое ограничение для каждого."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.2.3",
+      "requirements": [
+        {
+          "id": "g9-geo-content-arctic-programme-goal-evidence",
+          "kind": "written",
+          "objective": "По действующей на дату задания редакции программы развития Арктической зоны связать одну цель с территорией и показателем, различив цель и отчёт о её выполнении."
+        },
+        {
+          "id": "g9-geo-content-federal-and-regional-programmes",
+          "kind": "knowledge",
+          "objective": "По двум примерам отличить федеральную и региональную целевые программы по органу, охвату и ожидаемому результату."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "152.7.3",
+      "requirements": [
+        {
+          "id": "g9-geo-content-russia-cis-eaeu-membership",
+          "kind": "knowledge",
+          "objective": "Различить функции и состав СНГ и ЕАЭС на датированных официальных источниках, определив место России в каждом объединении."
+        },
+        {
+          "id": "g9-geo-content-russia-external-economic-organisations",
+          "kind": "written",
+          "objective": "Сопоставить два вида российских международных связей через конкретное экономическое или политическое объединение, отделив участие от фактического эффекта."
+        },
+        {
+          "id": "g9-geo-content-russia-heritage-meaning",
+          "kind": "written",
+          "objective": "Пояснить, какую природную, культурную или экономическую ценность российского географического пространства иллюстрирует выбранный объект Всемирного наследия."
+        }
+      ]
     }
   ]
 }

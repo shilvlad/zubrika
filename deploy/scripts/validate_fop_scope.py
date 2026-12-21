@@ -97,7 +97,7 @@ def report(index, reviews):
         require(isinstance(record["artifact"], str) and ARTIFACT.fullmatch(record["artifact"])
                 and type(record["revision"]) is int and record["revision"] >= 1,
                 f"evidence needs a stable reviewed revision: {key}/{section}")
-        uid = (*key, area, section, record["artifact"], record["revision"])
+        uid = (*key, area, section, record["artifact"], record["revision"], record.get("requirement"))
         require(uid not in coverage, f"duplicate evidence: {uid}")
         coverage.add(uid)
     stats["reviewed_links"] = len(coverage)

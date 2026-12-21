@@ -202,6 +202,13 @@ class ScopeTests(unittest.TestCase):
         with self.assertRaisesRegex(InvalidScope, "practical observation"):
             report(self.scope, [row])
 
+    def test_one_artifact_can_give_evidence_for_two_named_requirements(self):
+        row = self.example(requirement="first-atom")
+        other = dict(row, requirement="second-atom")
+        self.assertEqual(report(self.scope, [row, other])["reviewed_links"], 2)
+        with self.assertRaisesRegex(InvalidScope, "duplicate evidence"):
+            report(self.scope, [row, other, dict(other)])
+
     def test_wrong_grade_and_duplicates_rejected(self):
         row = self.example()
         with self.assertRaisesRegex(InvalidScope, "outside track"):
