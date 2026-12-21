@@ -104,6 +104,22 @@
       "section": "152.7.1.3",
       "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4874",
       "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1932-result-hydrosphere-objects",
+      "sha256": "8afb4778dcfbe99c8dfa666260057ef0dec33f2d82f7a12a034f87ef543b630e",
+      "requirement": "g6-geo-result-hydrosphere-objects",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1932-result-rational-resource-use",
+      "sha256": "bf712e9ffd32154877af111b10a8ff576332ae7b767376648e597ada2a1c231c",
+      "requirement": "g8-geo-result-rational-resource-use",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
     }
   ]
 }

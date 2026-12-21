@@ -28690,5 +28690,33 @@
     "artifact_sha256": "484ad52f5779451a29b3cd516c2126e2fa6c418387b39708c7f6e31f9716e31d",
     "review_notes": "В заданном доменном примере ключ связывает железорудное сырьё и кокс, а в случае алюминия — электролиз и потребность в электроэнергии. Альтернативы явно неверны; не создаёт практической инструкции.",
     "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-geography-knowledge-next1932-result-hydrosphere-objects",
+    "requirement": "g6-geo-result-hydrosphere-objects",
+    "artifact_sha256": "8afb4778dcfbe99c8dfa666260057ef0dec33f2d82f7a12a034f87ef543b630e",
+    "review_notes": "Все шесть объектов перечислены и классифицируются в каждом варианте. Окраинное море относится к океану; озеро, река, подземные воды, болото и горный ледник — воды суши. Три дистрактора ошибочно относят к океану по одному объекту вод суши. Спорные внутренние «моря» исключены формулировкой.",
+    "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 8,
+    "level": "basic",
+    "section": "152.8.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g8-geography-knowledge-next1932-result-rational-resource-use",
+    "requirement": "g8-geo-result-rational-resource-use",
+    "artifact_sha256": "bf712e9ffd32154877af111b10a8ff576332ae7b767376648e597ada2a1c231c",
+    "review_notes": "В ключе есть отдельная защита подверженной смыву почвы и действие при недостаточном возобновлении: остановить заготовку, обеспечить восстановление молодняка и проверить результат перед возобновлением. Мониторинг больше не выдаётся за само восстановление. Другие варианты нарушают хотя бы одно заданное условие.",
+    "revision": 1
   }
 ]
