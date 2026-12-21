@@ -16459,6 +16459,654 @@
       "candidate_requirements": [
         "g10-hist-adv-res-authentic-source-information"
       ]
+    },
+    {
+      "id": "g5-mathematics-practice-1420-missing-terms",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.1",
+      "kind": "written",
+      "prompt": "Восстанови числа в □+38=103 и 7·△=84. Покажи два обратных действия и проверь ответы подстановкой.",
+      "rubric": [
+        "□=103−38=65; 65+38=103.",
+        "△=84:7=12; 7·12=84."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-inverse-operations"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-1420-power-parentheses",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.1",
+      "kind": "written",
+      "prompt": "Вычисли 72:(4+2)²+3·5. Запиши все шаги и объясни, когда нужно возводить в квадрат и почему сложение выполняется последним.",
+      "rubric": [
+        "Сначала скобки: 4+2=6; возводят в квадрат всю сумму: 6²=36.",
+        "До последнего сложения находят 72:36=2 и 3·5=15; итог 17."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-evaluation-order"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-1420-library-fractions",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.2",
+      "kind": "written",
+      "prompt": "Из 48 новых книг 5/8 отправили в зал. Сколько отправили? Во второй партии в зал отправили 35 книг, это 5/8 партии. Сколько было во второй партии? Покажи, что в каждой задаче принимается за одну восьмую.",
+      "rubric": [
+        "48:8=6 книг на одну восьмую, 6·5=30 отправленных книг.",
+        "35:5=7 книг на одну восьмую, 7·8=56 книг во второй партии."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-part-and-whole"
+      ]
+    },
+    {
+      "id": "g5-mathematics-practice-1420-open-walkway",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.4",
+      "kind": "written",
+      "prompt": "Маршрут вдоль незамкнутой ломаной идёт по A–B–C–D. AB=9 м, BC=6 м, CD=8 м. Расстояние напрямую от A до D равно 11 м. Найди длину маршрута и объясни, надо ли добавлять 11 м.",
+      "rubric": [
+        "AB+BC+CD=9+6+8=23 м.",
+        "DA не является звеном заданной ломаной, поэтому 11 м не добавляют."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-polyline-length"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1420-notebooks-gcd-lcm",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.1",
+      "kind": "written",
+      "prompt": "Найди НОД и НОК чисел 18 и 24. Объясни, какое число решает задачу о наибольшем числе одинаковых наборов из всех 18 тетрадей и 24 карандашей, а какое — о первом общем кратном двух шагов счёта.",
+      "rubric": [
+        "НОД(18,24)=6 с обоснованием списком или разложением. Шесть одинаковых наборов по 3 тетради и 4 карандаша.",
+        "НОК(18,24)=72: 72=18·4=24·3, и меньшего положительного общего кратного нет. Это первый общий результат шагов счёта."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-gcd-and-lcm-selection"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1420-beads-remainder",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.1",
+      "kind": "written",
+      "prompt": "В коробку входит ровно 7 бусин. Есть 59 бусин; раскладывают по полным коробкам, остальные оставляют отдельно. Найди число полных коробок, остаток и объясни, почему остаток не может быть 7 или больше.",
+      "rubric": [
+        "59=7·8+3: восемь полных коробок, остаются три бусины.",
+        "Допустимый остаток от 0 до 6: при 7 бусинах можно было бы заполнить ещё коробку."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-division-with-remainder-object-model"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1420-percent-both-directions",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.2",
+      "kind": "written",
+      "prompt": "Запиши 37,5% как десятичную дробь и несократимую обыкновенную дробь. Затем запиши 11/20 как процент. Покажи связь процента с сотой долей.",
+      "rubric": [
+        "37,5%=37,5/100=0,375=375/1000=3/8.",
+        "11/20=55/100=55%; процент — число сотых долей."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-percent-decimal-representation"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1420-aisle-zero",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.3",
+      "kind": "written",
+      "prompt": "В схеме коридора точка отсчёта 0, две метки имеют координаты −7 и +7 м. Найди расстояние до нуля для каждой, объясни смысл знака координаты и назови все координаты с модулем 7.",
+      "rubric": [
+        "Обе отметки на расстоянии 7 м от нуля: модуль каждой координаты 7.",
+        "Знак задаёт сторону от нуля, не отрицательную длину. Все такие координаты — −7 и +7."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-modulus-distance"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1420-crate-letter-volume",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.4",
+      "kind": "written",
+      "prompt": "У прямоугольного ящика внутренние длина a, ширина b и высота h в сантиметрах. Запиши формулу объёма до подстановки, объясни роль произведения ab и высоты, найди объём при a=9, b=4, h=5.",
+      "rubric": [
+        "V=abh. Произведение ab — площадь основания в см²; множитель h учитывает высоту.",
+        "V=9·4·5=180 см³; использованы кубические единицы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-box-cube-volume-formula-model"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1420-short-cathetus",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.6.2",
+      "kind": "written",
+      "prompt": "Треугольник ABC прямоугольный при C, ∠A=30°, AB=18 см. Найди катет напротив угла A, объясни выбор и почему нельзя по этому же правилу назначить другому катету длину 9 см.",
+      "rubric": [
+        "Гипотенуза AB, напротив ∠A расположен BC. Катет напротив 30° равен половине гипотенузы: BC=9 см.",
+        "AC прилежит к углу A; правило не применяется к нему."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-geometry-right-thirty-half"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1420-aisle-perpendicular",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.6.2",
+      "kind": "written",
+      "prompt": "Из точки A к прямой l опущен перпендикуляр AH=6 см. На l лежат разные точки B и C, не совпадающие с H. По измерению AB=10 см. Назови расстояние от A до l и сравни AC с 6 см. Можно ли по этим данным сравнить AC с 10 см?",
+      "rubric": [
+        "Расстояние AH=6 см. AC длиннее перпендикуляра, поскольку AC — гипотенуза прямоугольного AHC.",
+        "Положение C относительно H и B неизвестно: AC может быть меньше, равно или больше 10 см. Допустимо рассуждение о длинах HC и HB."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-geometry-perpendicular-vs-oblique"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1420-park-components",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.7.2",
+      "kind": "written",
+      "prompt": "Двусторонние тропинки между площадками: AB, BC, CA и DE, других нет. Связна ли схема из пяти площадок? Укажи пример существующего пути и пример пары без пути. Добавь ровно одну тропинку, чтобы все площадки стали достижимы друг из друга.",
+      "rubric": [
+        "A,B,C образуют одну компоненту, D,E — другую. Например, A–B–C существует, а из A в D пути нет.",
+        "Нужна тропинка между компонентами, например CD; внутри компоненты новая тропинка не соединит две группы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-probability-connected-graph"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1420-museum-one-way",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.7.2",
+      "kind": "written",
+      "prompt": "В односторонней схеме есть только A→Б, Б→В, В→Г и Г→Б. Можно ли пройти A→Б→В→Г? Можно ли тем же путём вернуться назад? Если нет, найди возможный путь из Г в В.",
+      "rubric": [
+        "Прямой маршрут допустим: каждое ребро имеет нужное направление. Обратный невозможен уже на шаге Г→В.",
+        "Из Г в В можно пройти Г→Б→В по двум данным стрелкам."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-probability-oriented-route"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1420-typical-wait",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.7.5.2",
+      "kind": "written",
+      "prompt": "Время ожидания в одной серии: 3, 5, 5, 6 и 31 минута. Вычисли среднее и медиану. Какое число лучше описывает обычное ожидание в этой серии? Объясни выбор по данным.",
+      "rubric": [
+        "Среднее (3+5+5+6+31):5=10 мин, медиана — 5 мин.",
+        "Медиана лучше для обычного ожидания: четыре результата между 3 и 6 мин, а 31 мин тянет среднее вверх. Вывод ограничен этой серией."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-statistics-result-describe-data-by-center"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1420-independent-card-pairs",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.7.5.2",
+      "kind": "written",
+      "prompt": "На пяти одинаковых карточках числа 1–5, на трёх других одинаковых карточках буквы А, Б, В. Из каждой группы независимо выбирают по одной карточке наугад. Найди вероятность, что число больше 3, а буква не В. Покажи число всех равновозможных пар и число подходящих.",
+      "rubric": [
+        "Всего 5·3=15 равновозможных пар по условию независимого равномерного выбора.",
+        "Числа 4 или 5, буквы А или Б: 2·2=4 подходящие пары, вероятность 4/15."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-statistics-result-uniform-probability"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1420-club-complement",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.7.5.2",
+      "kind": "written",
+      "prompt": "Список класса U={Аня, Боря, Вера, Глеб, Дина, Егор}. Кружок рисования R={Аня, Глеб, Егор}. Напиши дополнение R относительно U и объясни, почему Жанну, не названную ни в одном списке, нельзя включить. Проверь ответ пересечением и объединением.",
+      "rubric": [
+        "U∖R={Боря, Вера, Дина}; дополнение содержит элементы U вне R, Жанна не в U.",
+        "R и дополнение не пересекаются; их объединение восстанавливает ровно U."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-statistics-result-set-complement"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1420-sign-pole-angle",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "От точки наблюдения на горизонтальной площадке до основания вертикальной стойки 12 м. Угол между горизонталью на уровне глаз и лучом взгляда на верх стойки равен 30°. Высота глаз 1,5 м. Сделай схему с прямым углом, выбери тригонометрическое отношение и найди высоту стойки с точностью до 0,1 м.",
+      "rubric": [
+        "На схеме горизонтальный катет 12 м и вертикальный катет Δh от уровня глаз: tan 30°=Δh/12.",
+        "Δh=12/√3=4√3≈6,93 м. Добавляют 1,5 м, полная высота ≈8,4 м."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-practical-trigonometry-model"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1420-return-rate-threshold",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.7.5.2",
+      "kind": "written",
+      "prompt": "Пункт проката записал минуты задержки: 0, 4, 1, 0, 5, 3, 0, 2, 4, 1. Событие A — задержка не менее 3 минут. Найди число наступлений и относительную частоту A. Входит ли задержка ровно 3 минуты?",
+      "rubric": [
+        "Подходят 4, 5, 3 и 4: абсолютная частота 4. Ровно 3 входит, так как «не менее» означает ≥.",
+        "Относительная частота 4/10=0,4=40%. Это доля наблюдений, не гарантия для следующего возврата."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-statistics-result-event-frequency"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1420-wooden-ring-chords",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Хорды AB и CD пересекаются внутри окружности в P. PA=4 см, PB=9 см, PC=6 см. Определи PD. Затем сравни длины целых хорд и объясни, почему в исходную формулу не подставляют целую AB.",
+      "rubric": [
+        "Для частей хорд PA·PB=PC·PD. Значит PD=4·9/6=6 см; AB целиком — сумма частей, не множитель.",
+        "AB=4+9=13 см, CD=6+6=12 см. Первая хорда длиннее на 1 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-chords"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1420-slanted-basis",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Даны u=(1;2), v=(2;1) и w=(7;8). Убедись, что u и v неколлинеарны, и разложи w как a·u+b·v. Проверь коэффициенты по обеим координатам.",
+      "rubric": [
+        "u и v не пропорциональны (отношения 2/1 и 1/2 различны); a+2b=7, 2a+b=8.",
+        "a=3, b=2; 3(1;2)+2(2;1)=(7;8)."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-vector-basis"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1420-pascal-six-choose-two",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.7.4",
+      "kind": "written",
+      "prompt": "Строка 5 треугольника Паскаля: 1, 5, 10, 10, 5, 1; верхняя строка имеет номер 0. Построй всю следующую строку по правилу сложения, затем найди число способов выбрать двух из шести участников фотогруппы без учёта порядка.",
+      "rubric": [
+        "Поставлены единицы по краям и сложены соседние числа: строка 1, 6, 15, 20, 15, 6, 1.",
+        "C(6,2) — коэффициент с индексом 2 при нумерации с нуля, равно 15; перестановка порядка не создаёт новый выбор."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-content-probability-pascal-combinations"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1420-uniform-circular-track",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.7.4",
+      "kind": "written",
+      "prompt": "На окружности длиной 84 м случайно и равномерно по длине выбирают точку. Участок P занимает дугу длиной 21 м, длина соединяющей её концы хорды примерно 19 м. Найди вероятность попасть на участок P и объясни, почему 19 м не используется.",
+      "rubric": [
+        "Равномерность по окружности: вероятность = длина дуги / длина окружности =21/84=1/4.",
+        "Хорда идёт по прямой внутри круга и не составляет часть длины пространства исходов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-content-probability-geometric-uniform-segment-arc"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1420-weighted-spread",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.7.4",
+      "kind": "written",
+      "prompt": "У X значения 0, 2 и 4 с вероятностями 1/2, 1/4 и 1/4 соответственно. Найди ожидание и дисперсию, показав взвешенные квадраты отклонений. Почему нельзя просто усреднить три квадрата без весов?",
+      "rubric": [
+        "E(X)=0·1/2+2·1/4+4·1/4=1,5. Отклонения от 1,5: −1,5; 0,5; 2,5.",
+        "D(X)=2,25·1/2+0,25·1/4+6,25·1/4=2,75. Равное усреднение соответствовало бы другой вероятностной модели."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-content-probability-random-variable-variance"
+      ]
+    },
+    {
+      "id": "g5-russian-practice-1420-pockets",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.11",
+      "kind": "written",
+      "prompt": "В витрине лежат замоч...к и ключ...к. Запиши оба слова полностью, поставь каждое в родительный падеж единственного числа и объясни выбор суффикса.",
+      "rubric": [
+        "Записаны «замочек» и «ключик» с правильными суффиксами.",
+        "Образованы «замочка» и «ключика»; объяснено, что е выпадает, а и сохраняется."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-11-014"
+      ]
+    },
+    {
+      "id": "g5-russian-practice-1420-before-opening",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "kind": "written",
+      "prompt": "В памятке напечатали «Испеч хлеб до открытия и стереч его до прихода гостей». Исправь два инфинитива и объясни, почему им нужен мягкий знак.",
+      "rubric": [
+        "Написаны «испечь» и «стеречь».",
+        "Обе формы определены как инфинитивы; после конечной ч в этих формах написан ь."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-13-013"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-1420-half-notes",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Редактор оставил пробелы: «Положили рядом полу круг, рассмотрели полу тень, сделали полу оборот». Запиши исправленную строку и сформулируй, как пишется полу- в этих словах.",
+      "rubric": [
+        "«Полукруг», «полутень», «полуоборот» написаны слитно.",
+        "Сформулировано правило слитности полу-, в том числе перед гласной в «полуоборот»."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-022"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-1420-badges",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Напиши словами числа с табличек: 17 человек, 70 жетонов, 500 значков. Укажи место ь в каждом числительном.",
+      "rubric": [
+        "Записаны «семнадцать», «семьдесят», «пятьсот».",
+        "Отличены конечный ь в «семнадцать» и ь в середине «семьдесят», «пятьсот»; лишних ь нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-030"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-1420-oven-instructions",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "В инструкции нужно обратиться к нескольким участникам: «отреж...те край, спряч...те этикетку, намаж...те деталь клеем». Восстанови формы и объясни место ь.",
+      "rubric": [
+        "Написаны «отрежьте», «спрячьте», «намажьте».",
+        "Объяснено, что у этих форм повелительного наклонения мягкий знак после шипящей остаётся перед -те."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-040"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-1420-after-closing",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.5.7",
+      "kind": "written",
+      "prompt": "Составь две строки для отчёта, употребив «по» в значении «после» перед словами «завершение проверки» и «прибытие поезда». В каждой строке подчеркни управляемое слово и подпиши падеж.",
+      "rubric": [
+        "Употреблены «по завершении проверки» и «по прибытии поезда» в значении «после».",
+        "В обеих строках выделены «завершении» и «прибытии», назван предложный падеж."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-content-preposition-po-case"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-1420-prototype",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.5.9",
+      "kind": "written",
+      "prompt": "Исправь запись «Скажи ка, опыт то повторили? Повторили таки». Меняя нужные пробелы на дефисы, выдели три сочетания с частицами и объясни их написание.",
+      "rubric": [
+        "Записаны «опыт-то», «скажи-ка», «повторили-таки» с дефисами.",
+        "Названы частицы -то, -ка, -таки; указано, что в третьем случае -таки стоит после глагола."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-content-particle-to-taki-ka"
+      ]
+    },
+    {
+      "id": "g8-russian-practice-1420-tour-hours",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "written",
+      "prompt": "Поставь знаки в ответах экскурсовода: «Да мы открыты до шести. Нет выставку не закрыли». Объясни функцию обоих начальных слов и почему после них здесь нужен знак.",
+      "rubric": [
+        "«Да, мы открыты до шести. Нет, выставку не закрыли».",
+        "«Да» и «нет» выражают подтверждение и отрицание и отделяются от последующего предложения запятой."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-8-062"
+      ]
+    },
+    {
+      "id": "g8-russian-practice-1420-toolboxes",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "written",
+      "prompt": "В накладной однородные дополнения перечислены парами: «В коробки сложили ножницы и линейки кисти и губки карандаши и ластики». Поставь запятые, выпиши границы трёх пар и объясни выбор мест.",
+      "rubric": [
+        "Запятые после «линейки» и «губки»; внутри каждой пары запятых нет.",
+        "Выделены ровно три исходные пары, объяснено, что разделяются пары, соединённые внутри одиночным и."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-8-065"
+      ]
+    },
+    {
+      "id": "g8-russian-practice-1420-schedule-sources",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "written",
+      "prompt": "Составь два полных сообщения о переносе встречи на пятницу. В первом употреби «по словам организатора» как указание на источник, во втором — «вероятно» как указание на степень уверенности. Поставь знаки, подчеркни вводные конструкции.",
+      "rubric": [
+        "Сохранены смысл переноса на пятницу и обе требуемые вводные конструкции, каждая в своём предложении.",
+        "Вводные конструкции выделены запятыми по их позиции; если стоят в начале, после них есть запятая, если внутри — с обеих сторон."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-8-077"
+      ]
+    },
+    {
+      "id": "g9-russian-practice-1420-announcement-fix",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "written",
+      "prompt": "Отредактируй объявление «Во вторник клуб впервые дебютирует с выставкой макетов. Затем состоится совместное сотрудничество клуба и библиотеки». Убери две речевые избыточности, сохрани обстоятельства и назови, какие значения повторялись.",
+      "rubric": [
+        "Устранены «впервые дебютирует» и «совместное сотрудничество»; сохранены вторник, выставка макетов, последовательность, клуб и библиотека.",
+        "Объяснено, что дебют уже означает первый выход, а сотрудничество — совместную деятельность."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-4-027"
+      ]
+    },
+    {
+      "id": "g9-russian-practice-1420-button-room",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.6",
+      "kind": "written",
+      "prompt": "В каждом предложении две независимые части без общего члена: «Дежурный нажал кнопку и табло погасло. Стол опустел но мастерская не закрылась». Поставь запятые и выпиши по две грамматические основы.",
+      "rubric": [
+        "Поставлены только запятые перед «и» и «но».",
+        "Указаны четыре основы: «дежурный нажал», «табло погасло», «стол опустел», «мастерская не закрылась»."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-6-015"
+      ]
+    },
+    {
+      "id": "g9-russian-practice-1420-two-messages",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.10",
+      "kind": "written",
+      "prompt": "Преобразуй записи в косвенную речь без кавычек, оставив слова автора в начале: «Марина сообщила: “Кружок начнётся в пять”»; «Саша спросил: “Кружок начнётся в пять?”». Поставь запятые и конечные знаки.",
+      "rubric": [
+        "Получены «Марина сообщила, что кружок начнётся в пять.» и «Саша спросил, начнётся ли кружок в пять.» без двоеточий и кавычек.",
+        "В сообщении использовано «что», в вопросе «ли»; запятые стоят на границах частей, косвенный вопрос завершён точкой."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-10-011"
+      ]
     }
   ]
 }
