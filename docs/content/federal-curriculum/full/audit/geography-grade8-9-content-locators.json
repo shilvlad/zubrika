@@ -140,7 +140,7 @@
       "grade": 8,
       "level": "basic",
       "subject": "geography",
-      "kind": "local-study",
+      "kind": "written",
       "result_section_compared": "152.8.6",
       "content_locator": {
         "section": "152.6.2.1",
@@ -238,7 +238,7 @@
       "grade": 8,
       "level": "basic",
       "subject": "geography",
-      "kind": "local-study",
+      "kind": "written",
       "result_section_compared": "152.8.6",
       "content_locator": {
         "section": "152.6.2.2",
@@ -308,7 +308,7 @@
       "grade": 8,
       "level": "basic",
       "subject": "geography",
-      "kind": "local-study",
+      "kind": "written",
       "result_section_compared": "152.8.6",
       "content_locator": {
         "section": "152.6.2.3",
@@ -938,7 +938,7 @@
       "grade": 9,
       "level": "basic",
       "subject": "geography",
-      "kind": "local-study",
+      "kind": "written",
       "result_section_compared": "152.8.7",
       "content_locator": {
         "section": "152.7.1.6",
@@ -980,7 +980,7 @@
       "grade": 9,
       "level": "basic",
       "subject": "geography",
-      "kind": "local-study",
+      "kind": "written",
       "result_section_compared": "152.8.7",
       "content_locator": {
         "section": "152.7.1.7",

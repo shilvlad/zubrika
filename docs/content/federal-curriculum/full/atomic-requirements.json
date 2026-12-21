@@ -12695,7 +12695,7 @@
         },
         {
           "id": "g8-geo-result-local-protected-areas",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Найти в местном официальном источнике охраняемую территорию своего края и указать её тип."
         },
         {
@@ -12740,7 +12740,7 @@
         },
         {
           "id": "g8-geo-result-local-demographic-trend",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "По доступным местным данным определить вклад демографических процессов в динамику своего края."
         },
         {
@@ -13179,7 +13179,7 @@
         },
         {
           "id": "g9-geo-result-evaluate-local-environment",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Сформулировать доказательную оценку местного воздействия хозяйства на окружающую среду."
         },
         {
@@ -34548,7 +34548,7 @@
       "requirements": [
         {
           "id": "g8-geo-content-local-resource-capital-profile",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Охарактеризовать природно-ресурсный капитал своего края по местной карте и датированной статистике, отделив наличие ресурса от доступности и использования."
         },
         {
@@ -34592,7 +34592,7 @@
         },
         {
           "id": "g8-geo-content-local-relief-explanation",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Объяснить формы рельефа своего края по собственному пространственному профилю или местным картам и проверяемым источникам."
         }
       ]
@@ -34626,7 +34626,7 @@
         },
         {
           "id": "g8-geo-content-local-climate-impact",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "По климатическим показателям своего края оценить одно последствие для жизни и одно для хозяйства; указать источник и период."
         }
       ]
@@ -34968,7 +34968,7 @@
         },
         {
           "id": "g9-geo-content-local-agroindustrial-chain",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Охарактеризовать цепочку АПК своего края, связав одно местное сельскохозяйственное производство, переработку и сбыт по источникам."
         },
         {
@@ -34992,7 +34992,7 @@
         },
         {
           "id": "g9-geo-content-local-tourism-potential",
-          "kind": "local-study",
+          "kind": "written",
           "objective": "Охарактеризовать туристско-рекреационный потенциал своего края с картой доступности и подтверждаемыми природными, культурными или сервисными ресурсами."
         },
         {
@@ -35119,6 +35119,4555 @@
           "id": "g9-geo-content-russia-heritage-meaning",
           "kind": "written",
           "objective": "Пояснить, какую природную, культурную или экономическую ценность российского географического пространства иллюстрирует выбранный объект Всемирного наследия."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.1",
+      "requirements": [
+        {
+          "id": "g6-hist-content-medieval-periods",
+          "kind": "knowledge",
+          "objective": "Выделять основные этапы Средневековья и объяснять условность их границ.",
+          "locator": {
+            "reference": "150.4.1.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.2",
+      "requirements": [
+        {
+          "id": "g6-hist-content-post-roman-kingdoms",
+          "kind": "knowledge",
+          "objective": "Связывать распад власти Западной Римской империи с возникновением новых королевств.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-centuries",
+          "kind": "knowledge",
+          "objective": "Характеризовать этапы развития Византии в VI–XI веках.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-justinian-law",
+          "kind": "knowledge",
+          "objective": "Объяснять значение кодификации при Юстиниане.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-society",
+          "kind": "knowledge",
+          "objective": "Описывать состав населения Византии, отношения императорской власти и Церкви и роль соборов.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-contacts",
+          "kind": "knowledge",
+          "objective": "Различать внешние связи Византии со славянами и культурное влияние на Русь.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-culture",
+          "kind": "knowledge",
+          "objective": "Различать византийские памятники книжности, архитектуры, мозаики, фрески и иконописи.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-regions-map",
+          "kind": "map",
+          "objective": "Находить Константинополь и основные земли Византии VI–XI веков.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-clovis",
+          "kind": "knowledge",
+          "objective": "Связывать политику Хлодвига, христианизацию франков и укрепление королевской власти.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-salic-law",
+          "kind": "knowledge",
+          "objective": "Определять, какие отношения в обществе раскрывает Салическая правда.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-carolingians",
+          "kind": "knowledge",
+          "objective": "Различать усиление майордомов при Карле Мартелле и имперское правление Карла Великого.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-verdun",
+          "kind": "knowledge",
+          "objective": "Объяснять причины и политические последствия Верденского раздела.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-carolingian-culture",
+          "kind": "knowledge",
+          "objective": "Узнавать культурные явления Каролингского возрождения.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-early-europe-states-map",
+          "kind": "map",
+          "objective": "Находить раннесредневековые государства на территориях современной Франции, Германии, Италии, Британии и Ирландии, славянские земли и Венгерское королевство.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-norse",
+          "kind": "knowledge",
+          "objective": "Связывать общественный строй норманнов с расселением и политическим влиянием в Европе.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-christianization",
+          "kind": "knowledge",
+          "objective": "Различать роль светских правителей и пап в христианизации Европы.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-holy-roman-origin",
+          "kind": "knowledge",
+          "objective": "Отличать образование Священной Римской империи от возникновения других ранних европейских государств.",
+          "locator": {
+            "reference": "150.4.1.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.3",
+      "requirements": [
+        {
+          "id": "g6-hist-content-arabia-map",
+          "kind": "map",
+          "objective": "Находить Аравийский полуостров и связывать природные условия с занятиями жителей.",
+          "locator": {
+            "reference": "150.4.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-islam-origins",
+          "kind": "knowledge",
+          "objective": "Связывать возникновение ислама с Мухаммадом, хиджрой и Кораном; отличать новую религию от предшествующих верований.",
+          "locator": {
+            "reference": "150.4.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-islam-expansion",
+          "kind": "knowledge",
+          "objective": "Объяснять, как утверждение единой общины и расширение власти арабов изменили регион.",
+          "locator": {
+            "reference": "150.4.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-caliphate",
+          "kind": "knowledge",
+          "objective": "Различать этапы возникновения, расцвета и распада халифата.",
+          "locator": {
+            "reference": "150.4.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-islamic-culture",
+          "kind": "knowledge",
+          "objective": "Объяснять роль арабского языка в образовании, науке и литературе и отличать памятники искусства и архитектуры исламского мира.",
+          "locator": {
+            "reference": "150.4.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.4",
+      "requirements": [
+        {
+          "id": "g6-hist-content-feudal-economy",
+          "kind": "knowledge",
+          "objective": "Связывать натуральное хозяйство и феодальное землевладение с зависимостью и повинностями крестьян.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-knights",
+          "kind": "knowledge",
+          "objective": "Описывать статус рыцарей и знати; объяснять место замка и куртуазной культуры в их жизни.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-schism",
+          "kind": "knowledge",
+          "objective": "Различать католицизм и православие в историческом контексте разделения Церквей.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-pope-authority",
+          "kind": "knowledge",
+          "objective": "Объяснять спор пап и светских правителей о церковной самостоятельности.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-heresies",
+          "kind": "knowledge",
+          "objective": "Объяснять причины распространения средневековых ересей и реакцию церковных институтов.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-communes",
+          "kind": "knowledge",
+          "objective": "Сравнивать крестьянскую общину и городской порядок самоуправления.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-city",
+          "kind": "knowledge",
+          "objective": "Различать состав населения средневековых городов, их быт, городские республики и внешние признаки городской среды.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-guilds",
+          "kind": "knowledge",
+          "objective": "Различать функции цехов, купеческих гильдий и ярмарок.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-hanse-map",
+          "kind": "map",
+          "objective": "Находить балтийские и средиземноморские пути торговли и объяснять роль Ганзы.",
+          "locator": {
+            "reference": "150.4.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.5",
+      "requirements": [
+        {
+          "id": "g6-hist-content-crusades",
+          "kind": "knowledge",
+          "objective": "Различать цели, участников и долговременные результаты крестовых походов и роль духовно-рыцарских орденов.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-estates-monarchy",
+          "kind": "knowledge",
+          "objective": "Объяснять, как сословное представительство сочеталось с усилением монархии.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-english-french-states",
+          "kind": "knowledge",
+          "objective": "Сравнивать образование централизованных государств в Англии и Франции.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-iberian-kingdoms",
+          "kind": "knowledge",
+          "objective": "Связывать Реконкисту с образованием централизованных государств на Пиренейском полуострове.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-european-states-map",
+          "kind": "map",
+          "objective": "Локализовать Священную Римскую империю, итальянские государства и территории, на которых развивались польские и литовские земли.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-medieval-growth",
+          "kind": "knowledge",
+          "objective": "Определять основные направления роста экономики зрелого Средневековья.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-byzantine-slavic-world",
+          "kind": "knowledge",
+          "objective": "Характеризовать отношения Византии и славянских государств в XI–XIII веках.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-worldview",
+          "kind": "knowledge",
+          "objective": "Объяснять место религии в мировоззрении и образовании; различать школы и университеты.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-literature",
+          "kind": "knowledge",
+          "objective": "Соотносить эпос, рыцарскую литературу и городской или крестьянский фольклор с их средой.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-architecture-comparison",
+          "kind": "knowledge",
+          "objective": "Различать признаки романского и готического стилей.",
+          "locator": {
+            "reference": "150.4.1.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4705,
+              4705
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.6",
+      "requirements": [
+        {
+          "id": "g6-hist-content-mongol-governance",
+          "kind": "knowledge",
+          "objective": "Связывать общественный строй монгольских племён, расширение власти Чингисхана и его наследников и управление подвластными землями.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-china",
+          "kind": "knowledge",
+          "objective": "Характеризовать управление средневековыми китайскими империями и смену власти под воздействием завоеваний.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-japan",
+          "kind": "knowledge",
+          "objective": "Различать статус императора и полномочия сёгуна.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-china-japan-culture",
+          "kind": "knowledge",
+          "objective": "Сопоставлять примеры памятников средневековых Китая и Японии.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-delhi-sultanate",
+          "kind": "knowledge",
+          "objective": "Различать раздробленный порядок индийских княжеств и власть Делийского султаната.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-india-medieval-science",
+          "kind": "knowledge",
+          "objective": "Распознавать достижения культуры и науки средневековой Индии.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-eastern-arts",
+          "kind": "knowledge",
+          "objective": "Распознавать характерные образцы литературы, архитектуры и ремесла народов Востока.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-medieval-africa",
+          "kind": "knowledge",
+          "objective": "Приводить примеры государств средневековой Африки и их исторического и культурного наследия.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-american-civilizations",
+          "kind": "knowledge",
+          "objective": "Сравнивать устройство, религиозные представления и культурные памятники майя, ацтеков и инков.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-america-contact",
+          "kind": "knowledge",
+          "objective": "Различать историю доколумбовых цивилизаций и период европейского завоевания.",
+          "locator": {
+            "reference": "150.4.1.6",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.1.7",
+      "requirements": [
+        {
+          "id": "g6-hist-content-hundred-years",
+          "kind": "knowledge",
+          "objective": "Объяснять политические причины и последствия Столетней войны и значение Жанны д’Арк.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-jacquerie-tyler",
+          "kind": "knowledge",
+          "objective": "Сопоставлять социальные причины Жакерии и выступления Уота Тайлера.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-hussites",
+          "kind": "knowledge",
+          "objective": "Различать религиозные и политические предпосылки гуситского движения.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-ottoman-balkans-map",
+          "kind": "map",
+          "objective": "Показывать на карте Балканы и Константинополь и объяснять политический смысл османского расширения.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-late-kings",
+          "kind": "knowledge",
+          "objective": "Определять признаки укрепления королевской власти в позднесредневековой Европе.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-humanism",
+          "kind": "knowledge",
+          "objective": "Отличать идеи гуманизма и произведения раннего Возрождения от характерных явлений зрелого Средневековья.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-gutenberg",
+          "kind": "knowledge",
+          "objective": "Объяснять последствия распространения европейского книгопечатания для доступности знаний.",
+          "locator": {
+            "reference": "150.4.1.7",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.2.1",
+      "requirements": [
+        {
+          "id": "g6-hist-content-russia-world",
+          "kind": "knowledge",
+          "objective": "Размещать события отечественного Средневековья в общеевропейском и евразийском контексте.",
+          "locator": {
+            "reference": "150.4.2.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-russia-chronology",
+          "kind": "knowledge",
+          "objective": "Различать раннюю Русь, самостоятельные земли и единое государство как этапы курса.",
+          "locator": {
+            "reference": "150.4.2.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-russia-sources",
+          "kind": "knowledge",
+          "objective": "Различать письменные и вещественные источники по истории Руси.",
+          "locator": {
+            "reference": "150.4.2.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.2.2",
+      "requirements": [
+        {
+          "id": "g6-hist-content-ancient-towns-map",
+          "kind": "map",
+          "objective": "Находить на современной исторической карте античные города-государства, существовавшие на территории современной России.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-migration-goths-huns",
+          "kind": "knowledge",
+          "objective": "Различать переселение готов и перемещения гуннов в контексте Великого переселения народов.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4706,
+              4706
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-eurasia-peoples-map",
+          "kind": "map",
+          "objective": "Распознавать на карте расселение изучаемых народов Восточной Европы, Сибири и Дальнего Востока.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-slavic-branches-map",
+          "kind": "map",
+          "objective": "Различать три ветви славян и области их расселения; отделять установленные сведения от гипотез о прародине.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-early-steppe-states-map",
+          "kind": "map",
+          "objective": "Локализовать Тюркский, Аварский и Хазарский каганаты и Волжскую Булгарию.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-early-east-slavs",
+          "kind": "knowledge",
+          "objective": "Различать славянские общности Восточной Европы.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-slavic-neighbors",
+          "kind": "knowledge",
+          "objective": "Объяснять характер контактов восточных славян с балтами, финно-уграми и варягами.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-slavic-economy",
+          "kind": "knowledge",
+          "objective": "Связывать хозяйство восточных славян с общинным укладом и традиционными верованиями.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-princely-power",
+          "kind": "knowledge",
+          "objective": "Объяснять предпосылки складывания княжеской власти.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-state-conditions",
+          "kind": "knowledge",
+          "objective": "Различать природные и политические предпосылки образования государства Русь.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-first-rus-evidence",
+          "kind": "knowledge",
+          "objective": "Различать ранние свидетельства о Руси и более поздние объяснения происхождения государства.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rurikid-origins",
+          "kind": "knowledge",
+          "objective": "Соотносить начало династии Рюриковичей с вопросом о роли скандинавов на Руси.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-early-princes",
+          "kind": "knowledge",
+          "objective": "Связывать политику первых князей с формированием территории и сбора дани.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-tribute-polyudie",
+          "kind": "knowledge",
+          "objective": "Различать дань и полюдье по их месту в ранней организации управления.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-trade-map",
+          "kind": "map",
+          "objective": "Различать Волжский путь и путь из варяг в греки и объяснять их торговое значение.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-baptism-of-rus",
+          "kind": "knowledge",
+          "objective": "Объяснять значение принятия христианства и усвоения византийского наследия.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-centers-map",
+          "kind": "map",
+          "objective": "Локализовать крупнейшие центры Руси и объяснять значение Новгорода для связей с севером Восточной Европы.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-prince-veche",
+          "kind": "knowledge",
+          "objective": "Различать функции князя и веча.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-yaroslav-monomakh",
+          "kind": "knowledge",
+          "objective": "Соотносить борьбу наследников Владимира, правление Ярослава, Ярославичей и Мономаха с развитием органов власти и Церкви.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-social-roles",
+          "kind": "knowledge",
+          "objective": "Различать функции и положение князей, дружины, духовенства, городских жителей и купцов.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-law",
+          "kind": "knowledge",
+          "objective": "Различать Русскую Правду и церковные уставы, соотнося правовые нормы с положением рядового и зависимого населения.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-byzantium",
+          "kind": "knowledge",
+          "objective": "Характеризовать внешние и культурные связи Руси с Византией и Херсонесом.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-eurasia",
+          "kind": "knowledge",
+          "objective": "Сопоставлять контакты Руси со странами Европы, Волжской Булгарией, печенегами и половцами.",
+          "locator": {
+            "reference": "150.4.2.2",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.2.3",
+      "requirements": [
+        {
+          "id": "g6-hist-content-rus-principalities-map",
+          "kind": "map",
+          "objective": "Локализовать основные самостоятельные земли ветвей Рюриковичей в XII–XIII веках.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-political-fragmentation",
+          "kind": "knowledge",
+          "objective": "Объяснять переход к самостоятельным княжествам без отождествления его с исчезновением Руси.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4707,
+              4707
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-kyiv-novgorod",
+          "kind": "knowledge",
+          "objective": "Различать особое положение Киева и Новгорода и функции посадника и тысяцкого.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-novgorod-hanse",
+          "kind": "knowledge",
+          "objective": "Связывать хозяйственные и внешние связи русских земель с торговлей Новгорода и Ганзы.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-literature",
+          "kind": "knowledge",
+          "objective": "Распознавать памятники летописания и литературы по жанру и историческому контексту.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-white-stone-architecture",
+          "kind": "knowledge",
+          "objective": "Соотносить памятники Владимиро-Суздальской земли с белокаменным зодчеством; отличать икону как иной вид искусства.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-rus-daily-life",
+          "kind": "knowledge",
+          "objective": "Сравнивать повседневность сельских и городских жителей в древнерусский и раннемосковский периоды.",
+          "locator": {
+            "reference": "150.4.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.2.4",
+      "requirements": [
+        {
+          "id": "g6-hist-content-horde-origins",
+          "kind": "knowledge",
+          "objective": "Связывать расширение Монгольской империи, эпоху Батыя и образование Золотой Орды.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-horde-dependence",
+          "kind": "knowledge",
+          "objective": "Объяснять формы зависимости русских земель от ханов и различия в судьбах русских земель.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-horde-society",
+          "kind": "knowledge",
+          "objective": "Различать городской и кочевой уклады Золотой Орды, её политический строй, хозяйство и население.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-horde-islam",
+          "kind": "knowledge",
+          "objective": "Объяснять значение принятия ислама для государства и культурной жизни Орды.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-black-sea-factories-map",
+          "kind": "map",
+          "objective": "Находить Каффу, Тану и Солдайю и объяснять назначение итальянских торговых факторий.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-lithuania-rus-map",
+          "kind": "map",
+          "objective": "Находить западные и южные русские земли, вошедшие в Великое княжество Литовское.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-alexander-nevsky",
+          "kind": "knowledge",
+          "objective": "Сопоставлять западные отношения русских земель при Александре Невском и политику по отношению к Орде.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-tver-moscow",
+          "kind": "knowledge",
+          "objective": "Объяснять соперничество Твери и Москвы за владимирское великое княжение.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-princes",
+          "kind": "knowledge",
+          "objective": "Различать вклад Ивана Калиты и Дмитрия Донского в усиление Москвы.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-kulikovo-significance",
+          "kind": "knowledge",
+          "objective": "Объяснять политическое значение Куликовской битвы и отличать его от прекращения зависимости от Орды.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-lithuania",
+          "kind": "knowledge",
+          "objective": "Характеризовать политическое соперничество Москвы и Великого княжества Литовского.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-church-metropolis",
+          "kind": "knowledge",
+          "objective": "Объяснять значение переноса митрополичьей кафедры и роль митрополита Алексия и Сергия Радонежского.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-horde-timur",
+          "kind": "knowledge",
+          "objective": "Связывать ослабление Орды во второй половине XIV века с внешними и внутренними потрясениями.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-timur",
+          "kind": "knowledge",
+          "objective": "Соотносить конфликт с Тимуром с ослаблением Золотой Орды и его политическими последствиями.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-post-horde-map",
+          "kind": "map",
+          "objective": "Находить основные ханства и Ногайскую Орду после распада Золотой Орды и различать их с землями Северного Кавказа.",
+          "locator": {
+            "reference": "150.4.2.4",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "150.4.2.5",
+      "requirements": [
+        {
+          "id": "g6-hist-content-vasily-dark",
+          "kind": "knowledge",
+          "objective": "Объяснять влияние междоусобного спора при Василии Тёмном на объединение русских земель.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-florence-autocephaly",
+          "kind": "knowledge",
+          "objective": "Связывать Флорентийскую унию с обстоятельствами установления самостоятельности Русской церкви.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4708,
+              4708
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-novgorod-pskov",
+          "kind": "knowledge",
+          "objective": "Сопоставлять управление и внешние связи Новгорода и Пскова в XV веке.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-byzantium",
+          "kind": "knowledge",
+          "objective": "Объяснять влияние падения Византии на церковно-политическую роль Москвы.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4708,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-ivan-iii-unification-map",
+          "kind": "map",
+          "objective": "Локализовать Новгород и Тверь и связывать их подчинение Москве с эпохой Ивана III.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-ivan-iii-sovereignty",
+          "kind": "knowledge",
+          "objective": "Объяснять связь прекращения зависимости от Орды, великокняжеского титула и формирования единого государства.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-ivan-iii-court-symbols",
+          "kind": "knowledge",
+          "objective": "Соотносить Судебник, государственную символику и новое строительство Московского Кремля с централизацией при Иване III.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-josephites-nonpossessors",
+          "kind": "knowledge",
+          "objective": "Различать позиции иосифлян и нестяжателей в споре о церковном землевладении.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-vasily-iii-unification-map",
+          "kind": "map",
+          "objective": "Локализовать вхождение Пскова, Смоленска и Рязани при Василии III.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g6-hist-content-central-government-growth",
+          "kind": "knowledge",
+          "objective": "Характеризовать первые признаки централизованного управления в правление Василия III.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-vasily-iii-diplomacy",
+          "kind": "knowledge",
+          "objective": "Различать направления политики в отношении Литвы, Крымского и Казанского ханств и европейских государств.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-third-rome",
+          "kind": "knowledge",
+          "objective": "Объяснять, как представление о Москве как о третьем Риме связано с религиозным обоснованием власти.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-institutions",
+          "kind": "knowledge",
+          "objective": "Различать полномочия великого князя, Боярской думы, Дворца и Казны.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-law",
+          "kind": "knowledge",
+          "objective": "Объяснять значение общегосударственных правовых норм и их влияние на социальные отношения.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-feeding-precedence",
+          "kind": "knowledge",
+          "objective": "Различать местничество, кормления, полномочия наместников и волостелей.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-cultural-space",
+          "kind": "knowledge",
+          "objective": "Характеризовать культурные и интеллектуальные связи Руси с Евразией позднего Средневековья.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-architecture",
+          "kind": "knowledge",
+          "objective": "Распознавать памятники искусства и архитектуры складывающегося единого государства.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-writing-journeys",
+          "kind": "knowledge",
+          "objective": "Различать летопись, тексты Куликовского цикла, житие и путевые записи Афанасия Никитина.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g6-hist-content-moscow-painters-builders",
+          "kind": "knowledge",
+          "objective": "Соотносить Феофана Грека, Андрея Рублёва, Дионисия и Аристотеля Фиораванти с их видами искусства.",
+          "locator": {
+            "reference": "150.4.2.5",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4709,
+              4709
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.1.1",
+      "requirements": [
+        {
+          "id": "g7-hist-content-early-modern-period",
+          "kind": "knowledge",
+          "objective": "Определять рамки и периодизацию Нового времени и распознавать виды источников его раннего этапа.",
+          "locator": {
+            "reference": "150.5.1.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.1.2",
+      "requirements": [
+        {
+          "id": "g7-hist-content-discoveries-drivers",
+          "kind": "knowledge",
+          "objective": "Различать хозяйственные, политические и навигационные предпосылки поисков морских путей в страны Востока.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-voyages-map",
+          "kind": "map",
+          "objective": "Соотносить основные морские экспедиции эпохи с маршрутами и направлениями на карте.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-colonial-effects",
+          "kind": "knowledge",
+          "objective": "Объяснять, как географические открытия меняли мировую торговлю и положение народов колонизированных земель.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-voyages-people",
+          "kind": "knowledge",
+          "objective": "Соотносить Колумба, Васко да Гаму, экспедицию Магеллана и Тасмана с результатами плаваний.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-tordesillas",
+          "kind": "knowledge",
+          "objective": "Объяснять назначение Тордесильясского договора и его значение для колониальной конкуренции.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-conquest-americas",
+          "kind": "knowledge",
+          "objective": "Различать испанское завоевание в Центральной и Южной Америке и европейское присутствие на севере континента.",
+          "locator": {
+            "reference": "150.5.1.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.1.3",
+      "requirements": [
+        {
+          "id": "g7-hist-content-economic-change",
+          "kind": "knowledge",
+          "objective": "Связывать развитие техники, горного дела и металлообработки с изменениями производства.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-manufactures",
+          "kind": "knowledge",
+          "objective": "Различать мануфактуру и цеховое производство и объяснять изменения в социальной структуре.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-social-life",
+          "kind": "knowledge",
+          "objective": "Сопоставлять изменения повседневности, труда и социальных групп в городе и деревне.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-absolute-estates",
+          "kind": "knowledge",
+          "objective": "Различать абсолютизм и сословное представительство как формы политической организации.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-reformation-luther",
+          "kind": "knowledge",
+          "objective": "Объяснять причины Реформации и связывать выступление Лютера с религиозными и социальными изменениями в Германии.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-reformation-branches",
+          "kind": "knowledge",
+          "objective": "Различать течения Реформации и меры католического ответа на неё.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-german-peasants",
+          "kind": "knowledge",
+          "objective": "Сопоставлять религиозные и социальные мотивы Крестьянской войны в Германии.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-early-colonial-empires-map",
+          "kind": "map",
+          "objective": "Находить ранние колониальные владения и объяснять их связь с политическим соперничеством европейских держав.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-habsburg-danube",
+          "kind": "knowledge",
+          "objective": "Характеризовать складывание дунайских владений Габсбургов.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-spanish-habsburgs",
+          "kind": "knowledge",
+          "objective": "Характеризовать внутреннюю и внешнюю политику испанской ветви Габсбургов.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-dutch-independence",
+          "kind": "knowledge",
+          "objective": "Различать причины, участников и политические результаты борьбы Нидерландов за независимость.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-french-centralization",
+          "kind": "knowledge",
+          "objective": "Объяснять усиление власти французского монарха и централизацию управления.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-huguenots",
+          "kind": "knowledge",
+          "objective": "Различать конфессиональные противоречия и политическое урегулирование религиозных войн во Франции.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-french-absolutism",
+          "kind": "knowledge",
+          "objective": "Распознавать признаки французского абсолютизма в решениях власти и придворных институтах.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-france-edict-fronde",
+          "kind": "knowledge",
+          "objective": "Расположить Нантский эдикт, политику Людовика XIII и Ришелье, Фронду и правление Людовика XIV в политической хронологии.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-english-enclosures",
+          "kind": "knowledge",
+          "objective": "Объяснять связь огораживаний с хозяйственными изменениями в английской деревне.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-english-crown",
+          "kind": "knowledge",
+          "objective": "Связывать усиление королевской власти и религиозные преобразования в Англии с эпохой Тюдоров.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-henry-elizabeth",
+          "kind": "knowledge",
+          "objective": "Различать королевскую Реформацию Генриха VIII и политико-культурные явления эпохи Елизаветы I.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-english-revolution",
+          "kind": "knowledge",
+          "objective": "Различать причины, участников и этапы Английской революции; объяснять роль Кромвеля.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-restoration",
+          "kind": "knowledge",
+          "objective": "Сопоставлять республику, Реставрацию и установление ограниченной монархии.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-commonwealth-union",
+          "kind": "knowledge",
+          "objective": "Объяснять значение Люблинской унии для образования Речи Посполитой и устройство шляхетской монархии.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-commonwealth-society",
+          "kind": "knowledge",
+          "objective": "Характеризовать особенности хозяйства и социальной структуры Речи Посполитой.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-commonwealth-politics",
+          "kind": "knowledge",
+          "objective": "Соотносить правление Стефана Батория и Сигизмунда III с политическими и конфессиональными процессами в Речи Посполитой.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4710,
+              4710
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-westphalia",
+          "kind": "knowledge",
+          "objective": "Связывать международные и конфессиональные причины Тридцатилетней войны с изменениями, закреплёнными Вестфальским миром.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-international-rivalry",
+          "kind": "knowledge",
+          "objective": "Сопоставлять колониальную конкуренцию, борьбу за торговлю и противостояние османскому расширению.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-continental-europe-map",
+          "kind": "map",
+          "objective": "Различать территории Габсбургов, германские и итальянские государства и районы расселения славянских народов.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-renaissance-comparison",
+          "kind": "knowledge",
+          "objective": "Соотносить памятники Высокого и Северного Возрождения с их художественной традицией.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-early-modern-literature",
+          "kind": "knowledge",
+          "objective": "Соотносить Сервантеса и Шекспира с литературой раннего Нового времени.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-baroque-classicism",
+          "kind": "knowledge",
+          "objective": "Различать барокко и классицизм, включая французский классический театр.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-scientific-revolution",
+          "kind": "knowledge",
+          "objective": "Объяснять, как идеи Коперника и Ньютона и утверждение рационализма меняли представление о мире.",
+          "locator": {
+            "reference": "150.5.1.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.1.4",
+      "requirements": [
+        {
+          "id": "g7-hist-content-ottoman-suleiman",
+          "kind": "knowledge",
+          "objective": "Объяснять политическую и законодательную роль Сулеймана I и особенности управления многонациональной империей.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ottoman-institutions",
+          "kind": "knowledge",
+          "objective": "Характеризовать войско как институт Османской империи, не рассматривая боевые приёмы.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-safavid-iran",
+          "kind": "knowledge",
+          "objective": "Связывать правление Аббаса I с укреплением государства Сефевидов.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-mughal-india",
+          "kind": "knowledge",
+          "objective": "Характеризовать Индию Великих Моголов и отличать торговую деятельность Ост-Индских компаний от местной государственной власти.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ming-qing",
+          "kind": "knowledge",
+          "objective": "Сопоставлять хозяйственную и социальную политику Мин и обстоятельства утверждения Цин.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-tokugawa",
+          "kind": "knowledge",
+          "objective": "Объяснять переход к сёгунату Токугава и смысл ограничений связей Японии с иностранцами.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-eastern-arts",
+          "kind": "knowledge",
+          "objective": "Распознавать примеры художественной культуры стран Востока XVI–XVII веков.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-africa-discovery-effects",
+          "kind": "knowledge",
+          "objective": "Объяснять последствия новых морских путей для Средиземноморской Африки и других африканских регионов.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-early-modern-legacy",
+          "kind": "knowledge",
+          "objective": "Оценивать примеры исторического и культурного наследия раннего Нового времени.",
+          "locator": {
+            "reference": "150.5.1.4",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.2.1",
+      "requirements": [
+        {
+          "id": "g7-hist-content-glinskaya-reforms",
+          "kind": "knowledge",
+          "objective": "Различать денежную реформу, унификацию мер и начало губного преобразования при Елене Глинской.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-boyar-government",
+          "kind": "knowledge",
+          "objective": "Связывать борьбу боярских групп с периодом до укрепления власти Ивана IV и Московским восстанием 1547 года.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4711,
+              4711
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-iv-tsar",
+          "kind": "knowledge",
+          "objective": "Объяснять политический смысл принятия царского титула и роль Избранной рады.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-iv-central-reforms",
+          "kind": "knowledge",
+          "objective": "Различать задачи Земских соборов, приказов и Судебника 1550 года.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-iv-church-reforms",
+          "kind": "knowledge",
+          "objective": "Связывать Стоглавый собор с упорядочением церковной жизни.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-iv-local-reforms",
+          "kind": "knowledge",
+          "objective": "Объяснять переход от кормлений к выборным должностям и связь местных преобразований с налоговой реформой.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-iv-service-reforms",
+          "kind": "knowledge",
+          "objective": "Характеризовать изменение порядка службы при Иване IV по Уложению о службе и созданию стрелецкого войска.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4711,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-volga-siberia-map",
+          "kind": "map",
+          "objective": "Находить Казанское, Астраханское и Сибирское ханства и различать этапы расширения Российского государства.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-livonian-war",
+          "kind": "knowledge",
+          "objective": "Объяснять причины, дипломатические последствия и результаты Ливонской войны.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-crimean-relations",
+          "kind": "knowledge",
+          "objective": "Описывать отношения с Крымским ханством и политическое значение битвы при Молодях для южного рубежа.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-service-estates",
+          "kind": "knowledge",
+          "objective": "Различать служилых по отечеству и по прибору, Государев двор и служилые города.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-social-groups",
+          "kind": "knowledge",
+          "objective": "Сопоставлять положение духовенства, торговых людей, посадских, холопов и вольных казаков.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-peasantry",
+          "kind": "knowledge",
+          "objective": "Различать категории крестьян и объяснять значение заповедных лет.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-multinational-state",
+          "kind": "knowledge",
+          "objective": "Объяснять положение финно-угорских и поволжских народов, ясачных людей и служилых татар.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-confessions",
+          "kind": "knowledge",
+          "objective": "Характеризовать сосуществование православной церкви и мусульманского духовенства в многонациональном государстве.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-oprichnina",
+          "kind": "knowledge",
+          "objective": "Различать причины, характер и последствия опричнины, включая последствия для Новгорода.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-assessment",
+          "kind": "knowledge",
+          "objective": "Сопоставлять изменения в управлении, обществе и внешней политике при оценке эпохи Ивана IV.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-fyodor-godunov",
+          "kind": "knowledge",
+          "objective": "Характеризовать власть при Фёдоре Ивановиче, роль Бориса Годунова, учреждение патриаршества и прекращение правящей линии Рюриковичей.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-tyavzino",
+          "kind": "knowledge",
+          "objective": "Объяснять территориальные результаты Тявзинского мира и задачи политики на южном рубеже.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-fixed-years",
+          "kind": "knowledge",
+          "objective": "Различать заповедные и урочные лета по их действию на положение крестьян.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-architecture",
+          "kind": "knowledge",
+          "objective": "Распознавать памятники храмового и городского зодчества XVI века и соотносить их с именами мастеров.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-literacy",
+          "kind": "knowledge",
+          "objective": "Различать памятники летописания, публицистики, бытовой литературы и раннего книгопечатания.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-intellectual-life",
+          "kind": "knowledge",
+          "objective": "Характеризовать религиозные искания, прикладное искусство и техническую культуру XVI века.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-ivan-monuments",
+          "kind": "knowledge",
+          "objective": "Соотносить Покровский собор, укреплённые ансамбли и ранние книжные памятники с культурой XVI века.",
+          "locator": {
+            "reference": "150.5.2.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.2.2",
+      "requirements": [
+        {
+          "id": "g7-hist-content-godunov-election-famine",
+          "kind": "knowledge",
+          "objective": "Соотносить избрание Бориса Годунова, его отношения с сословиями и последствия голода.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-troubles-causes",
+          "kind": "knowledge",
+          "objective": "Различать экономическую, социальную и династическую стороны Смуты; сопоставлять объяснения её причин.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-false-dmitry",
+          "kind": "knowledge",
+          "objective": "Характеризовать самозванство, политику Лжедмитрия I и её политические последствия.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4712,
+              4712
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-shuiskii-crisis",
+          "kind": "knowledge",
+          "objective": "Связывать ослабление власти Шуйского с выступлением Болотникова и появлением Лжедмитрия II.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-foreign-intervention",
+          "kind": "knowledge",
+          "objective": "Различать вмешательство Речи Посполитой, соглашение со Швецией, роль Скопина-Шуйского и значение сопротивления в Смоленске и Троице-Сергиевом монастыре.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-seven-boyars",
+          "kind": "knowledge",
+          "objective": "Связывать свержение Шуйского, переход власти к Семибоярщине, соглашение о Владиславе и вовлечение Москвы и Новгорода в международный конфликт.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-militias",
+          "kind": "knowledge",
+          "objective": "Сопоставлять земские ополчения и объяснять роли Гермогена, Минина, Пожарского и Совета всея земли.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-zemsky-1613",
+          "kind": "knowledge",
+          "objective": "Объяснять значение Земского собора для восстановления центральной власти.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-mikhail-romanov",
+          "kind": "knowledge",
+          "objective": "Связывать избрание Михаила Романова с завершением политической фазы Смуты и восстановлением управления.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-stolbovo-deulino-map",
+          "kind": "map",
+          "objective": "Сопоставлять территориальные последствия Столбовского мира и Деулинского перемирия.",
+          "locator": {
+            "reference": "150.5.2.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "150.5.2.3",
+      "requirements": [
+        {
+          "id": "g7-hist-content-early-romanovs-sequence",
+          "kind": "knowledge",
+          "objective": "Устанавливать последовательность царствований первых Романовых.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-economic-recovery",
+          "kind": "knowledge",
+          "objective": "Характеризовать восстановление хозяйства после Смуты.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-territorial-recovery-map",
+          "kind": "map",
+          "objective": "Показывать на карте территории, возвращённые после Смуты, и отделять это от дальнейшего расширения государства.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-seventeenth-trade",
+          "kind": "knowledge",
+          "objective": "Связывать мануфактуры, ярмарки и специализацию регионов с расширением внутреннего рынка.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-trade-statutes",
+          "kind": "knowledge",
+          "objective": "Различать задачи Торгового и Новоторгового уставов и их связь с внешней торговлей.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-estates",
+          "kind": "knowledge",
+          "objective": "Сопоставлять права и обязанности основных групп общества и описывать уклад деревни XVII века.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-mikhail-governance",
+          "kind": "knowledge",
+          "objective": "Объяснять роль Михаила Фёдоровича, Филарета и земских соборов в возобновлении управления.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-offices",
+          "kind": "knowledge",
+          "objective": "Различать функции Думы, приказов, приказных людей и местных должностей.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-foreign-formation-institution",
+          "kind": "knowledge",
+          "objective": "Распознавать полки нового строя как изменение государственного института без изучения его практического применения.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4713,
+              4713
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-council-code",
+          "kind": "knowledge",
+          "objective": "Связывать Соборное уложение с оформлением крепостного права и укреплением самодержавия.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-aleksei-government",
+          "kind": "knowledge",
+          "objective": "Объяснять усиление приказов и воевод, сокращение земского самоуправления и изменение роли Думы и Земских соборов.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-morozov-government",
+          "kind": "knowledge",
+          "objective": "Соотносить деятельность правительства Морозова с управлением при Алексее Михайловиче.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-nikon-schism",
+          "kind": "knowledge",
+          "objective": "Различать церковную реформу, спор Никона с царской властью и становление старообрядчества при Аввакуме.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4713,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-urban-revolts",
+          "kind": "knowledge",
+          "objective": "Сопоставлять причины Соляного бунта, городских выступлений 1650-х годов и Медного бунта.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-razin",
+          "kind": "knowledge",
+          "objective": "Связывать бегство крестьян и общественные противоречия с движением Степана Разина.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-monetary-reform",
+          "kind": "knowledge",
+          "objective": "Объяснять связь денежной реформы 1654 года с социальным недовольством.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-smolensk-polyanovka",
+          "kind": "knowledge",
+          "objective": "Связывать Смоленскую войну и Поляновский мир с послесмутными отношениями России с Речью Посполитой.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-hetmanate",
+          "kind": "knowledge",
+          "objective": "Различать восстание Хмельницкого, Переяславскую раду и последующие договорные изменения статуса территорий.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-andrusovo-map",
+          "kind": "map",
+          "objective": "Находить земли, статус которых изменился по итогам Андрусовского перемирия, и отличать их от направлений отношений со Швецией.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-southern-borders",
+          "kind": "knowledge",
+          "objective": "Характеризовать отношения с Османской империей и значение Бахчисарайского договора, Азовского вопроса и укрепления южной границы.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-western-eastern-relations",
+          "kind": "knowledge",
+          "objective": "Различать западноевропейские связи России и продвижение в Восточную Сибирь и Даурию.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-pacific-amur-map",
+          "kind": "map",
+          "objective": "Показывать географию выхода к Тихому океану и изучения бассейна Амура; различать вклад Дежнёва, Хабарова и Пояркова.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-hist-content-nerchinsk",
+          "kind": "knowledge",
+          "objective": "Объяснять значение Нерчинского договора для отношений России и Китая.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-frontier",
+          "kind": "knowledge",
+          "objective": "Связывать переселение, ясак и миссионерство с изменением отношений народов Поволжья и Сибири.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-kalmyk-khanate",
+          "kind": "knowledge",
+          "objective": "Характеризовать место Калмыцкого ханства и многонациональной элиты в отношениях центра и регионов.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-fyodor-reforms",
+          "kind": "knowledge",
+          "objective": "Различать значение отмены местничества и податной реформы при Фёдоре Алексеевиче.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-literature",
+          "kind": "knowledge",
+          "objective": "Различать сатиру, житие и придворную литературу и связывать русскую культуру с деятельностью Симеона Полоцкого.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-architecture",
+          "kind": "knowledge",
+          "objective": "Распознавать основные архитектурные ансамбли и признаки московского барокко.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-painting",
+          "kind": "knowledge",
+          "objective": "Различать иконопись, ярославскую школу, творчество Симона Ушакова и парсуну.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-romanov-education",
+          "kind": "knowledge",
+          "objective": "Связывать развитие школ, исторических пособий и европейских контактов с усилением светских элементов и переменами быта.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-hist-content-gizel-and-schools",
+          "kind": "knowledge",
+          "objective": "Различать назначение Синопсиса Иннокентия Гизеля и школ при Аптекарском и Посольском приказах.",
+          "locator": {
+            "reference": "150.5.2.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              4714,
+              4714
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-1-phenomena-families",
+          "kind": "knowledge",
+          "objective": "Различить типы физических явлений на бытовых примерах: движение, нагревание, свет, звук, электричество или магнетизм.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-quantities-si-resolution",
+          "kind": "written",
+          "objective": "На примере измерений длины и объёма сопоставить величину, числовое значение, единицу СИ и разумную точность записи.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-method-and-model",
+          "kind": "written",
+          "objective": "Разобрать один школьный пример на наблюдение, вопрос, гипотезу и проверку; указать, какую деталь модель оставляет за рамками.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.1.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-1-1-demo-readings-two-instruments",
+          "kind": "written",
+          "objective": "По готовым изображениям аналоговой шкалы и цифрового дисплея сравнить способ получения прямого отсчёта и последнюю значимую цифру.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-1-demo-observation-vs-explanation",
+          "kind": "written",
+          "objective": "Выделить то, что видно на безопасной записи физического явления, отдельно от предположения о его причине.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.1.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-1-2-measure-scale-length",
+          "kind": "lab",
+          "objective": "Под наблюдением получить несколько отсчётов длины школьной линейкой и записать их с ценой деления.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-2-measure-displacement-volume",
+          "kind": "lab",
+          "objective": "Установить объём жидкости или лёгкого совместимого с водой тела по показаниям безопасного школьного мерного сосуда.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-2-measure-small-objects",
+          "kind": "lab",
+          "objective": "Оценить характерный размер нескольких одинаковых небольших школьных предметов с помощью группового измерения и объяснить преимущество метода.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-2-compare-temperature-sensors",
+          "kind": "lab",
+          "objective": "Сравнить показания разрешённого школьного термометра без ртути с цифровым датчиком при комнатной температуре и дождаться стабилизации.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-1-2-horizontal-motion-provided-trials",
+          "kind": "written",
+          "objective": "По предоставленным данным опытов с лёгким шариком проверить, меняется ли горизонтальное перемещение при изменении начальной высоты; не считать анализ данных самостоятельным опытом.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-2-evidence-discrete-matter",
+          "kind": "written",
+          "objective": "Различить модель атомов и молекул и данные, которые служат косвенным свидетельством дискретного строения вещества.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-2-random-motion-diffusion",
+          "kind": "knowledge",
+          "objective": "Разграничить диффузию и наблюдаемое броуновское движение, связав оба явления с тепловым движением частиц.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-2-particle-interaction-states",
+          "kind": "written",
+          "objective": "Объяснить различие форм и объёмов веществ в трёх состояниях через взаимодействие и подвижность частиц; отдельно разобрать необычное поведение воды.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.2.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-2-1-demo-diffusion-brownian",
+          "kind": "written",
+          "objective": "Сопоставить две готовые микропроекции или учебные записи и отметить, где видно траекторию включения, а где меняется распределение вещества.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-2-1-demo-attraction",
+          "kind": "written",
+          "objective": "По наблюдаемому сцеплению или упругому отклику безопасного образца выбрать обоснованную качественную модель взаимодействия частиц.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.2.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-2-2-photo-rows",
+          "kind": "written",
+          "objective": "Оценить масштаб малого объекта на предоставленном калиброванном изображении с рядом повторяющихся размеров и назвать источник неопределённости.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-2-2-thermal-expansion-provided-data",
+          "kind": "written",
+          "objective": "По готовой серии данных сравнить наблюдение теплового расширения газа с наблюдением, поддерживающим модель межчастичного притяжения.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.3",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-3-uniform-and-average",
+          "kind": "written",
+          "objective": "По измеренным отрезкам пути и времени различить равномерность и среднюю скорость, не усредняя скорости без учёта длительностей.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-inertia-density",
+          "kind": "written",
+          "objective": "Разделить массу как меру инертности, объём и плотность; объяснить закон инерции в наблюдаемой ситуации.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-weight-and-gravity",
+          "kind": "written",
+          "objective": "Различить силу тяжести, вес и их точки приложения на схеме, включая качественный пример невесомости.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-elasticity-resultant",
+          "kind": "written",
+          "objective": "Применить линейную модель упругости и найти равнодействующую направленных вдоль одной прямой сил.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-static-sliding",
+          "kind": "written",
+          "objective": "По условиям объяснить, когда трение покоя препятствует началу движения, а трение скольжения действует на движущееся тело.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.3.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-3-1-demo-inertia-interaction",
+          "kind": "written",
+          "objective": "По демонстрации тележек отделить движение без заметного изменения скорости от изменения вследствие взаимодействия и сделать вывод о массе сравниваемых тел.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-1-demo-collinear-force",
+          "kind": "written",
+          "objective": "По показаниям безопасной демонстрационной модели сопоставить направления и модули сил с видами наблюдаемого движения.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.3.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-3-2-measure-speed-board",
+          "kind": "lab",
+          "objective": "Снять расстояние и время для лёгкой тележки в пределах устойчивой настольной дорожки, сравнив скорости на двух отрезках.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-2-measure-solid-density",
+          "kind": "lab",
+          "objective": "По собственным измерениям массы и объёма лёгкого образца вычислить его плотность, подписать единицы и проверить порядок величины.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-3-2-spring-friction-observation",
+          "kind": "lab",
+          "objective": "Под учителем сравнить безопасные малые измерения удлинения пружины либо трения лёгкого бруска при двух заданных условиях; число опытов и диапазон выводов оговорить.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.4",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-4-contact-pressure",
+          "kind": "written",
+          "objective": "Сравнить давление опоры при одной силе и разных площадях контакта, не смешивая силу и давление.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-gas-pascal",
+          "kind": "written",
+          "objective": "По модели различить влияние объёма и температуры на газ и передачу изменения давления в паскалевской модели жидкости или газа.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-hydrostatic-equal-levels",
+          "kind": "written",
+          "objective": "Сопоставить гидростатическое давление на равной глубине в сосудах разной формы и объяснить уровни в сообщающихся сосудах.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-atmosphere-measurement",
+          "kind": "written",
+          "objective": "Объяснить роль тяготения в существовании атмосферы и прочитать готовые барометрические данные по высоте; опыт Торричелли только как историческая схема.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-archimedes-air-and-water",
+          "kind": "written",
+          "objective": "В модели выбрать вытесненный объём и плотность среды, а затем сравнить подъёмную силу с весом для плавания в воде или воздухоплавания.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.4.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-4-1-demo-pressure-pascal",
+          "kind": "written",
+          "objective": "По записи демонстрации различить давление газа, равновесие уровней и передачу давления в гидравлической модели.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-1-demo-buoyancy-displaced",
+          "kind": "written",
+          "objective": "По подготовленным данным объяснить, почему выталкивающая сила зависит от погружённого объёма и плотности среды, а не от массы покоящегося полностью погружённого образца при равных условиях.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.4.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-4-2-measure-apparent-weight-water",
+          "kind": "lab",
+          "objective": "На штатной школьной модели определить изменение показания при погружении лёгкого тела и сравнить две заданные глубины погружения с учётом погружённого объёма.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-4-2-measure-float-capacity",
+          "kind": "lab",
+          "objective": "Под наблюдением проверить плавание маленькой бумажной или пластиковой модели с лёгкими школьными грузами и записать условную границу вместимости.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.5",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-5-work-vs-power",
+          "kind": "written",
+          "objective": "Различить работу и мощность на данных о той же самой механической работе за разные промежутки времени.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-5-lever-pulley-and-efficiency",
+          "kind": "written",
+          "objective": "Связать равновесие простого механизма, ход и силу, а измеренный КПД не путать с идеальным выигрышем в силе.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-5-mechanical-energy-balance",
+          "kind": "written",
+          "objective": "Разложить энергию на кинетическую и потенциальную и назвать условия, при которых механическая энергия не сохраняется.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.5.1",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-5-1-demo-simple-mechanism",
+          "kind": "written",
+          "objective": "Определить в бытовой демонстрации, где приложена сила, что перемещается и как изменяется удобство выполнения работы.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "153.3.5.2",
+      "requirements": [
+        {
+          "id": "g7-phy-basic-c-153-3-5-2-measure-lever-ramp",
+          "kind": "lab",
+          "objective": "Получить данные о равновесии лёгкого рычага или КПД учебной наклонной плоскости, удерживая диапазон нагрузок безопасным.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g7-phy-basic-c-153-3-5-2-measure-friction-energy",
+          "kind": "lab",
+          "objective": "Под наблюдением собрать сведения о работе трения или превращении механической энергии в безопасной маломасштабной системе и сравнить их с моделью.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.1",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-1-particle-states-thermal",
+          "kind": "written",
+          "objective": "Сопоставить модели частиц для твёрдого, жидкого и газообразного состояний и использовать их для объяснения расширения или сжатия.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-crystalline-amorphous",
+          "kind": "knowledge",
+          "objective": "Выделить признаки кристаллического и аморфного материала по готовым наблюдениям или температурным данным.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-wetting-capillary",
+          "kind": "written",
+          "objective": "Различить смачивание и капиллярное явление на сравнении двух поверхностей и объяснить существенное отличие наблюдений.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-internal-energy-transfer",
+          "kind": "written",
+          "objective": "Отличить изменение внутренней энергии посредством работы от теплообмена; в примере разделить теплопроводность, конвекцию и излучение.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-heat-capacity-balance",
+          "kind": "written",
+          "objective": "Записать тепловой баланс без смешивания теплоёмкости материала, массы, количества теплоты и температуры.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-phase-change-plateau",
+          "kind": "written",
+          "objective": "Разобрать температурный график нагревания либо охлаждения, отделив изменение температуры от фазового перехода.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-evaporation-boiling-humidity",
+          "kind": "written",
+          "objective": "Различить испарение и кипение, связать температуру кипения с давлением и интерпретировать предоставленные показатели влажности.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-fuel-engine-efficiency-environment",
+          "kind": "written",
+          "objective": "Сравнить варианты тепловых машин по удельной энергии топлива, КПД и одному экологическому ограничению на готовых данных, без практического сжигания топлива.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.1.1",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-1-1-demo-thermal-evidence",
+          "kind": "written",
+          "objective": "Различить по готовым наблюдениям молекулярное движение, капиллярные эффекты и тепловое расширение.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-1-demo-gas-heat-safety",
+          "kind": "written",
+          "objective": "Интерпретировать демонстрационные графики изменения давления газа и теплообмена без работы с нагретыми или герметично закрытыми сосудами.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-1-demo-latent-heat",
+          "kind": "written",
+          "objective": "По записи наблюдений отличить размягчение или нагревание от режима, при котором температура сохраняется около температуры фазового перехода.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.1.2",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-1-2-lab-crystal-or-evaporation-observation",
+          "kind": "lab",
+          "objective": "Под наблюдением зарегистрировать рост кристаллов соли из водного раствора при комнатных условиях или изменение поверхности воды при комнатном испарении.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-2-lab-humidity-and-temperature",
+          "kind": "lab",
+          "objective": "Сравнить показания школьного датчика влажности либо безопасного датчика температуры, используя заранее заданный протокол без нагревания оборудования.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-1-2-provided-mixing-and-air-pressure",
+          "kind": "written",
+          "objective": "Обработать предоставленные данные смешивания, теплового баланса или давления воздуха по школьной модели, не воспроизводя работу с горячими телами или газом под давлением.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.2",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-2-charge-coulomb-field",
+          "kind": "written",
+          "objective": "Сравнить характер взаимодействия зарядов при изменении расстояния и качественно учесть наложение электрических полей.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-conductors-current-media",
+          "kind": "knowledge",
+          "objective": "Различить проводник и диэлектрик, носителей в изученных средах и условия, при которых возможен электрический ток.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-circuit-resistance-graphs",
+          "kind": "written",
+          "objective": "Прочитать учебную схему участка, сопоставить ток, напряжение и сопротивление; отличить омическую зависимость от нелинейной на готовом графике.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-circuit-series-parallel",
+          "kind": "written",
+          "objective": "По готовой схеме вычислить сопротивление и сравнить общие и ветвевые значения тока или напряжения для двух способов соединения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-current-work-power-and-short",
+          "kind": "written",
+          "objective": "Связать работу, мощность и тепловое действие тока; объяснить короткое замыкание по учебной схеме, не воспроизводя его.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-magnetism-motors",
+          "kind": "written",
+          "objective": "Объяснить поле постоянного магнита и тока, роль магнитного поля Земли и гражданский пример преобразования энергии в электродвигателе.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-lenz-and-renewables",
+          "kind": "written",
+          "objective": "По наблюдательной схеме индукции объяснить направление отклика по правилу Ленца и сравнить принципы мирного получения электроэнергии.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.2.1",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-2-1-demo-electroscope-and-fields",
+          "kind": "written",
+          "objective": "Сравнить записи демонстраций электризации и индукции, выделив смысл показаний электроскопа и ограничения схемы силовых линий.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-1-demo-current-and-magnets",
+          "kind": "written",
+          "objective": "По записи сравнить показания амперметра и вольтметра, наблюдения магнитов и электрические эффекты, включая газовый разряд только по готовому материалу.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-1-demo-motor-vs-generator",
+          "kind": "written",
+          "objective": "Отличить наблюдение поля и движения в модели двигателя от появления индукционного тока в модели генератора по готовой школьной демонстрации.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "153.4.2.2",
+      "requirements": [
+        {
+          "id": "g8-phy-basic-c-153-4-2-2-lab-low-voltage-reading",
+          "kind": "lab",
+          "objective": "На готовом безопасном низковольтном школьном наборе под наблюдением получить показания тока и напряжения и обосновать их сравнение.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-2-lab-low-voltage-series-parallel",
+          "kind": "lab",
+          "objective": "Под учителем проверить на измерениях одно из правил последовательного либо параллельного соединения, используя допущенную школьную установку.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-2-analysis-current-work-resistance",
+          "kind": "written",
+          "objective": "По готовым данным сравнить сопротивление образцов и вычислить электрическую работу, мощность либо КПД, отдельно указав допущения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-2-lab-static-and-magnets",
+          "kind": "lab",
+          "objective": "Наблюдать безопасную электризацию обычных школьных материалов или взаимодействие штатных небольших магнитов и зарегистрировать наблюдаемые различия.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g8-phy-basic-c-153-4-2-2-analysis-induction-motor",
+          "kind": "written",
+          "objective": "Проанализировать журнал демонстрации индукции или учебного мотора и объяснить, что изменилось и что осталось неизмеренным.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-1-reference-point-and-motion",
+          "kind": "written",
+          "objective": "Указать тело отсчёта, выбрать приближение материальной точки и сравнить среднюю и мгновенную скорости по готовым данным.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-accelerated-motion-and-fall",
+          "kind": "written",
+          "objective": "Определить ускорение из графика, различить равномерное и равноускоренное движение и объяснить школьную модель свободного падения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-uniform-circular",
+          "kind": "written",
+          "objective": "Связать линейную и угловую скорости с периодом и частотой обращения, отличить направление скорости от направления ускорения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-newton-superposition",
+          "kind": "written",
+          "objective": "Построить диаграмму сил, связать равнодействующую с ускорением и отличить пары взаимодействия разных тел от сил, приложенных к одному телу.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-friction-gravity-orbit",
+          "kind": "written",
+          "objective": "Выбрать модель трения или упругости для настольной системы, а для готовой астрономической схемы качественно объяснить орбиту, вес, невесомость и перегрузку.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-equilibrium-center",
+          "kind": "written",
+          "objective": "Проверить условия равновесия точки и школьной модели рычага, указав влияние центра тяжести на устойчивость.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-impulse-and-momentum",
+          "kind": "written",
+          "objective": "Рассчитать импульс безопасного настольного столкновения и объяснить, почему он сохраняется только для подходящей выбранной системы.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-mechanical-work-energy",
+          "kind": "written",
+          "objective": "Связать работу силы с изменением кинетической энергии, а суммарную механическую энергию отличить от энергии отдельного её вида.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.1.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-1-1-demo-reference-collision",
+          "kind": "written",
+          "objective": "По записи школьных тележек сравнить траектории в двух системах отсчёта и интерпретировать изменения движения при взаимодействии.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-1-demo-spring-gravity-energy",
+          "kind": "written",
+          "objective": "Сопоставить две готовые записи преобразования энергии и назвать, какие наблюдения поддерживают или ограничивают вывод о сохранении.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.1.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-1-2-lab-track-speed-distance",
+          "kind": "lab",
+          "objective": "Отследить пройденный путь лёгкой тележки по устойчивой учебной дорожке и сравнить полученную зависимость с моделью движения из покоя.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-2-lab-spring-or-friction",
+          "kind": "lab",
+          "objective": "Под наблюдением получить серию показаний для небольшой школьной пружины или лёгкого бруска и оценить разброс вычисленной характеристики.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-1-2-lab-energy-small-model",
+          "kind": "lab",
+          "objective": "Сопоставить собственные данные для двух состояний безопасной маломасштабной механической модели и ограничить вывод возможными потерями энергии.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-2-pendulums-energy",
+          "kind": "written",
+          "objective": "Найти амплитуду, период и частоту по графику, сравнить нитеобразную и пружинную модели маятника и описать переходы энергии.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-forced-damped-resonance",
+          "kind": "written",
+          "objective": "По готовым кривым отличить затухание, вынужденные колебания и резонанс, не приписывая амплитуде рост при любой частоте.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-wave-speed-types",
+          "kind": "written",
+          "objective": "Различить направление переноса возмущения и движения частиц; связать длину волны, скорость и частоту, включая школьное описание сейсмической волны.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-loudness-pitch-reflection",
+          "kind": "knowledge",
+          "objective": "Отличить высоту тона от громкости, эхо от исходного звука, а инфразвук и ультразвук от слышимого диапазона.",
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.2.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-2-1-demo-pendulum-resonance",
+          "kind": "written",
+          "objective": "Интерпретировать тихую запись вынужденных колебаний и найти наблюдаемый признак резонансного отклика.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-1-demo-wave-propagation",
+          "kind": "written",
+          "objective": "Сопоставить готовые модели продольной и поперечной волны с характером перемещения среды и изменением слышимого тона.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.2.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-2-2-lab-paper-pendulum",
+          "kind": "lab",
+          "objective": "Снять серию времён лёгкого закреплённого учителем маятника и сравнить периоды для двух длин или двух малых грузов без сильных колебаний.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-2-lab-spring-period",
+          "kind": "lab",
+          "objective": "Определить период по нескольким полным колебаниям лёгкой школьной пружинной модели и отметить, что изменялось между сериями.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-2-2-analyse-gravity-from-period",
+          "kind": "written",
+          "objective": "По предоставленным измерениям длины и периода оценить g в рамках школьной модели малого отклонения и указать ограничение оценки.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.3",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-3-em-spectrum-mobile",
+          "kind": "knowledge",
+          "objective": "Без устройства передатчиков соотнести области электромагнитного спектра со свойствами и гражданским примером мобильной связи.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-3-wave-light-model",
+          "kind": "written",
+          "objective": "Сопоставить электромагнитную природу и скорость света с безопасным наблюдением, в котором существенно волновое описание.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.3.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-3-1-demo-em-optical-wave",
+          "kind": "written",
+          "objective": "По безопасной школьной записи выделить наблюдаемый признак электромагнитной волны или волнового свойства света.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.3.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-3-2-provided-mobile-observation",
+          "kind": "written",
+          "objective": "Сравнить предоставленные наблюдения уровня связи без сбора сетевых идентификаторов и выделить контролируемые условия; анализ не засчитывать как натурный эксперимент.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.4",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-4-ray-geometry-shadow",
+          "kind": "written",
+          "objective": "На лучевой схеме отличить источник, тень и полутень и объяснить затмение как взаимное положение тел без наблюдения Солнца напрямую.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-mirror-normal",
+          "kind": "written",
+          "objective": "Построить отражённый луч и изображение в плоском зеркале, правильно отсчитывая угол от нормали.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-refraction-fibre",
+          "kind": "written",
+          "objective": "По границе двух сред различить отражение, преломление и полное внутреннее отражение, объяснив принцип гражданского световода.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-eye-lens-correction",
+          "kind": "written",
+          "objective": "Сопоставить ход лучей в линзах с изображением в технической модели и с коррекцией близорукости или дальнозоркости в общей школьной схеме.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-colour-spectrum",
+          "kind": "written",
+          "objective": "Отличить дисперсию белого света от сложения цветных составляющих и объяснить наблюдение через фильтр.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.4.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-4-1-demo-mirrors-lenses",
+          "kind": "written",
+          "objective": "По безопасной записи сравнить изображение в плоском, вогнутом или выпуклом зеркале и ход лучей в разных линзах.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-1-demo-eye-instruments-colour",
+          "kind": "written",
+          "objective": "Выделить наблюдаемый эффект оптического прибора, модели глаза или дисперсии по подготовленной записи.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.4.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-4-2-lab-shadow-or-mirror",
+          "kind": "lab",
+          "objective": "На настольной модели с обычным рассеянным светом или плоским зеркалом снять наблюдения о тени, углах либо изображении; пучки на глаза не направлять.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-2-lab-lens-and-colour",
+          "kind": "lab",
+          "objective": "На готовом школьном наборе сравнить изображения собирающей линзы или наблюдения через цветовые фильтры с мягким рассеянным освещением.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-4-2-provided-focus-power",
+          "kind": "written",
+          "objective": "По предоставленным расстояниям для учебной линзы определить фокусное расстояние либо оптическую силу и объяснить согласование единиц.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.5",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-5-atomic-models-spectra",
+          "kind": "written",
+          "objective": "Сравнить планетарную модель с моделью уровней и связать раздельные спектральные линии с испусканием либо поглощением света атомами.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-nucleus-isotope-half-life",
+          "kind": "knowledge",
+          "objective": "По абстрактным школьным данным различить состав ядра, изотопы и понятие периода полураспада, не обращаясь с источниками.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-radiation-kinds-context",
+          "kind": "knowledge",
+          "objective": "Различить альфа-, бета- и гамма-излучение и природный фон на уровне свойств, описания и безопасного понимания риска.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-nuclear-conservation-and-stars",
+          "kind": "written",
+          "objective": "На схематическом школьном примере описать сохранение массового и зарядового чисел, связи массы и энергии и качественное различие процессов в звёздах и мирной энергетике; не рассчитывать устройства.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.5.1",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-5-1-provided-emission-absorption",
+          "kind": "written",
+          "objective": "Отличить готовые записи спектров испускания и поглощения и сопоставить положение характерных линий водорода на размеченных изображениях.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-1-provided-detector-and-traces",
+          "kind": "written",
+          "objective": "По готовым изображениям следов и журналу показаний объяснить, какие наблюдения фиксирует прибор; не воспроизводить регистрацию с источниками.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.5.2",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-5-2-provided-spectrum-comparison",
+          "kind": "written",
+          "objective": "Определить наблюдаемый отличительный признак сплошного и линейчатого спектров на предоставленных изображениях.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-2-provided-trace-scale",
+          "kind": "written",
+          "objective": "Оценить длину готового изображения следа по шкале и сравнить значения по предоставленной учебной таблице без работы с источниками.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-5-2-provided-background-series",
+          "kind": "written",
+          "objective": "Сопоставить разброс готовой серии показаний естественного фона с заявленным выводом; самостоятельное измерение не подтверждается этим заданием.",
+          "verification_method": "rubric",
+          "scope_limitation": "Использовать предоставленные данные или безопасную запись. Это не доказательство самостоятельного проведения нормативного опыта."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "153.5.6",
+      "requirements": [
+        {
+          "id": "g9-phy-basic-c-153-5-6-integrated-diagnostic-reasoning",
+          "kind": "written",
+          "objective": "Связать физическое объяснение бытовой ситуации с данными, явно указав допущение и ограничение вывода; не принимать такой разбор за готовность к экзамену.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-basic-c-153-5-6-supervised-integrated-investigation",
+          "kind": "lab",
+          "objective": "Под наблюдением выполнить школьное исследование низкого риска с гипотезой, повторными измерениями и выводом, подтверждаемым собственным протоколом.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Учитель наблюдает действия на безопасном школьном оборудовании; по готовым данным можно оценить анализ, но не выполнение опыта."
         }
       ]
     }

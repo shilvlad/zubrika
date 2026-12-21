@@ -46,6 +46,16 @@ class ScopeTests(unittest.TestCase):
             with self.assertRaisesRegex(InvalidScope, "mismatched reviewed requirement"):
                 validate_atomic(numbered, inventory, [dict(row, **override)])
 
+    def test_national_local_examples_do_not_require_regional_program(self):
+        numbered, inventory = self.atomic_example()
+        atom = next(atom for block in inventory["sections"]
+                    if block["subject"] == "geography" and block["area"] == "content"
+                    for atom in block["requirements"] if atom["id"] == "g8-geo-content-local-resource-capital-profile")
+        self.assertEqual(atom["kind"], "written")
+        atom["kind"] = "local-study"
+        with self.assertRaisesRegex(InvalidScope, "invalid requirement"):
+            validate_atomic(numbered, inventory, [])
+
     def test_duplicate_atomic_ids_are_invalid(self):
         numbered, inventory = self.atomic_example()
         inventory["sections"][0]["requirements"].append(inventory["sections"][0]["requirements"][0])

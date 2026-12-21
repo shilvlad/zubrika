@@ -177,7 +177,7 @@ def validate_atomic(numbered, inventory, reviews):
             uid, kind, objective = atom["id"], atom["kind"], atom["objective"]
             require(isinstance(uid, str) and ARTIFACT.fullmatch(uid) and uid not in atoms,
                     f"duplicate or invalid requirement ID: {uid}")
-            require(kind in KINDS and (area != "regional" or kind == "local-study")
+            require(kind in KINDS and ((area == "regional") == (kind == "local-study"))
                     and isinstance(objective, str) and objective.strip(),
                     f"invalid requirement: {uid}")
             if "locator" in atom:
