@@ -1,0 +1,174 @@
+{
+  "scope": "Reviewed models for editorial audit only; practice records provide the learner-facing prompts and rubrics.",
+  "items": [
+    {
+      "artifact": "g9-russian-practice-written-2380-guide-indirect-color",
+      "artifact_sha256": "c711d22b491e3480e6496770b765a1fbc80b15c3d69789faaac796525a40d941",
+      "section": "19.10.5.3",
+      "requirement": "g9-russian-content-explanatory-kakoy",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "editorial_model_sha256": "6e963a9bdd3d12d2c721fe45f13e7eedd1c87d183dfe056252df0e2c05301d64",
+      "editorial_model": "Экскурсовод спросил, какой цвет лучше виден в полутёмной комнате. Спросил о чём? Какой цвет лучше виден в полутёмной комнате."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-locker-indirect-choice",
+      "artifact_sha256": "201e60d0df63d1d920238778c9338646c6d1a91b4e15b1fea649efed3c6267f8",
+      "section": "19.10.5.3",
+      "requirement": "g9-russian-content-explanatory-kotoriy",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "editorial_model_sha256": "386b7d70a303b62e5b3e47ecf31b0f1c3513a9dae8c897fdf394b6b7f375573a",
+      "editorial_model": "Дежурный уточнил, в который из двух шкафчиков положили папку. Придаточное поясняет сказуемое «уточнил»."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-late-library-reading-opinion",
+      "artifact_sha256": "d0a51aa797e81e088c060d6543e4afa5464d3beec0481b5135718359590c7e53",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-015",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "editorial_model_sha256": "ed7a12dde07e982930bc7098cc84bdeb2681ef992a9e6b71518798a8776dfa37",
+      "editorial_model": "Мне нравится, что Мила не стала просто ждать у закрытой двери. Список книг с выставки поможет ей вернуться за конкретными названиями."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-reading-room-scheme-description",
+      "artifact_sha256": "1371f7b643bf22498a2eec45edddb3c4f02ffcc0067704a1c59065ace098d0d8",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-023",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "62d82b7f2a0397a5ba16fa672f0fa0b28eca6c7252752722efd16dd2d72fa2d4",
+      "editorial_model": "Посетитель сдаёт номерок, а сотрудник сверяет его с записью. Если сведения совпадают, сотрудник выдаёт папку. Если они различаются, он просит посетителя назвать фамилию и повторно сверяет запись."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-exhibition-note-information-edit",
+      "artifact_sha256": "30b5c6009cc4ddb75e5a3fd56aebfba2a83e00c278423665ceb5c95d97f20e41",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-030",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "2466f7c6a62df1e11b0a6dc7e2241b8c9d70f53bdaae3724157c41a367e95180",
+      "editorial_model": "18 апреля в 12:00 в читальном зале на втором этаже пройдёт встреча «Как описывать старые фотографии». Принесите одну фотографию или её копию; вход свободный."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-courtyard-argument-miniature",
+      "artifact_sha256": "59caf400a7d1189fea14116adb25dc29113be83cc7486e9c18b15d22880cd055",
+      "section": "19.11.8.4",
+      "requirement": "g9-russian-result-4-017",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "fab893634be8a4d17f0f408199b9aac02be931560c24dc89dd5b1d2b4f1a8e5d",
+      "editorial_model": "Схему двора стоит повесить у калитки. Она поможет тем, кто пришёл впервые: например, посетитель увидит, с какой стороны входить в актовый зал. Значит, такая схема сократит время поиска."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-club-official-room-request",
+      "artifact_sha256": "12f5fd6d6afefe5ebeb4e4e8041fc81b5899b4cdccbf08b8ec89c563f23ce0d3",
+      "section": "19.11.8.4",
+      "requirement": "g9-russian-result-4-018",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "4fc568db44a304bcfdb7c6e87fb8902cf7b437c5093208c15ffe905c14f5ac8a",
+      "editorial_model": "Прошу предоставить читальный зал для репетиции кружка 22 октября с 15:00 до 16:00. В репетиции примут участие восемь человек."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-practice-notes-archive-objects",
+      "artifact_sha256": "00aa630303e90744a203e6b1843d1fa6cbf5e81cce2f501b52a3293ba29359f9",
+      "section": "19.11.8.4",
+      "requirement": "g9-russian-result-4-020",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "869d9f161eeaba947bbd9da7a0701e119515a0dedf77617a3e8730f7e8ef413a",
+      "editorial_model": "Учёт предметов в школьном архиве. Сохранить вещь означает сохранить и сведения о ней. 1. Присвоить номер и описать предмет. 2. Записать, откуда и от кого он получен. 3. Неизвестное происхождение отметить, не заменяя его догадкой."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-lost-gloves-target-check",
+      "artifact_sha256": "4d06914cdd9d6fa4b0a8c1a0f5e07763101e004d1f8fc767f0ce176d31eaa928",
+      "section": "19.11.8.4",
+      "requirement": "g9-russian-result-4-024",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "934274f0e69a8b9a708b271aa5ec35c7d9759d2fcba56ce69fc61f973b95472e",
+      "editorial_model": "Текст сообщает о находке, но не даёт владельцу способа её забрать. Важнее всего назвать, где она теперь находится. «Забрать перчатки можно у дежурного на первом этаже»."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-curator-word-order-agreement",
+      "artifact_sha256": "a150844c93121a09c49ad77443ea6a65d0520eb3395f4b3e0ca9a874e140e138",
+      "section": "19.11.8.4",
+      "requirement": "g9-russian-result-4-026",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "5d78415e635bc0873b1106b14ee248b5c072a416bc505866cb7be0a3d297dd7a",
+      "editorial_model": "«Согласно расписанию экскурсия начнётся в десять. Каждый экспонат находится рядом со входом». Предлог требует дательного. «Экспонат» стоит в единственном числе, поэтому сказуемое «находится» тоже в единственном."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-reading-room-embedded-fragment",
+      "artifact_sha256": "576e03fa60c9b515724024723b5936e7735fea4838c97bf32145b6d693fdc1c8",
+      "section": "19.11.8.10",
+      "requirement": "g9-russian-result-10-005",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "editorial_model_sha256": "835d6e09ff70de8c5184a0eb206577e96e3e97e6141822aa43c00f553df37507",
+      "editorial_model": "Согласно отчёту, встреча начинается «с короткого чтения». Цитата отвечает на вопрос «с чего начинается?» в том же предложении; это не отдельная реплика."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-reading-room-self-contained-quote",
+      "artifact_sha256": "4ae257c61cb5b6612b64618b089049dfe9adaee49605aaea61f9d94a5f58a1f1",
+      "section": "19.11.8.10",
+      "requirement": "g9-russian-result-10-006",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "editorial_model_sha256": "3c2e4c574ab296c7df03194348e3289a2487928c188b8684153aa17c1bf254a0",
+      "editorial_model": "В дневнике кружка записано: «Сегодня мы впервые показали макет». Двоеточие вводит полную цитату после слов автора, кавычки выделяют её границы."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-reading-room-direct-question",
+      "artifact_sha256": "f76f8ac0c9edace94535b74ec6d107683cabc57abd532b6b13a9812a54e57043",
+      "section": "19.11.8.10",
+      "requirement": "g9-russian-result-10-010",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "editorial_model_sha256": "5999b9d64b7724ee95d39efe5f09e7475ac95607c92eb68f027ee960914c40a9",
+      "editorial_model": "«Где хранится папка?» — спросила посетительница. Вопросительный знак завершает реплику внутри кавычек, тире отделяет слова автора."
+    }
+  ]
+}
