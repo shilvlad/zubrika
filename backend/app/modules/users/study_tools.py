@@ -9,6 +9,7 @@ from sqlalchemy import Table,Column,Uuid,String,SmallInteger,Date,ForeignKey,sel
 from sqlalchemy.dialects.postgresql import JSONB
 from app.db import Base
 from app.modules.identity.api import database,local_enabled,require_account
+from app.modules.content.scope import BASIC_SCOPE,SCOPE_LENGTH
 from app.modules.content.service import catalog_items,catalog_topics
 from app.modules.users.service import get_profile
 from app.modules.learning.models import progress
@@ -27,6 +28,7 @@ class Plan(BaseModel):
 class Reset(BaseModel):
     subject:str
     grade:Annotated[int,Field(ge=5,le=11,strict=True)]
+    scope:Annotated[str,Field(max_length=SCOPE_LENGTH)]=BASIC_SCOPE
     topic:Annotated[str,Field(min_length=1,max_length=96)]
     confirm:bool=False
 def owner(db,table,uid,iid):
@@ -104,9 +106,9 @@ def reset_progress(data:Reset,request:Request,response:Response,db=Depends(datab
     uid=require_account(request,db).id
     if not data.confirm:raise HTTPException(422,"Confirmation required")
     db.execute(text("SELECT pg_advisory_xact_lock(hashtextextended(:key,0))"),{"key":f"learning:{uid}"});lock(db)
-    catalog=catalog_topics(db,data.subject,data.grade)
+    catalog=catalog_topics(db,data.subject,data.grade,scope=data.scope)
     if not catalog or data.topic not in {t["code"] for t in catalog["topics"]}:raise HTTPException(404,"Topic not found")
-    rows=catalog_items(db,data.subject,data.grade,data.topic,None,0,internal=True) or []
+    rows=catalog_items(db,data.subject,data.grade,data.topic,None,0,internal=True,catalog=catalog,scope=data.scope) or []
     ids=[r["id"] for r in rows]
     result=db.execute(delete(progress).where(progress.c.user_id==uid,progress.c.knowledge_item_id.in_(ids)))
     db.commit();cache(response);return {"reset":result.rowcount,"history_preserved":True}

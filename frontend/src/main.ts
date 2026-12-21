@@ -10,6 +10,7 @@ interface Profile { honor_exclusions:boolean;roles:string[];permissions:string[]
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
+interface ProgramScope {code:string;name:string}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
 interface StudyCard {excluded:boolean;card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
@@ -25,7 +26,7 @@ interface Question {id:string;prompt:string;options:string[];direction:string}
 interface ReportRow {attempt_id:string;reason:string;comment:string;status:string;created_at:string;resolution:string|null;subject:string;grade:number;topic:string|null;mode:string;external_id:string;semantic_revision:number;current_revision:number;question:Question&{correct_index:number;explanation:string};selected_index:number}
 interface ReportDraft {open:boolean;reason:string;comment:string;busy:boolean;sent:boolean;error:string}
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
-interface TestSession {topics?:string[];grade_version?:string;id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
+interface TestSession {scope?:string;topics?:string[];grade_version?:string;id:string;mode:TestMode;status:"active"|"completed"|"abandoned";kind?:KnowledgeKind;errors_only?:boolean;subject:string;grade:number;topic:string|null;version:number;answered:number;total:number|null;question:Question|null;feedback:Feedback|null;score:number|null;correct?:number;result:Feedback[]|null}
 interface Statistics {materials:number;learned:number;modes:Record<TestMode,{total:number;correct:number}>;weak_topics:{topic:string;total:number;errors:number}[];exams:{id:string;score:number;finished_at:string}[];mistakes:(Feedback&{answered_at:string})[]}
 type Mode = "login" | "register" | "verify" | "forgot" | "reset" | "resend" | "vk-enroll";
 type Page = "home"|"study"|"training"|"exam"|"progress"|"profile"|"admin"|"rbac"|"decks"|"community";
@@ -123,6 +124,14 @@ createApp({
     onUnmounted(()=>{noticeGeneration++;clearGlobalNotice();});
     const subjects = ref<Subject[]>([]), selectedSubject = ref("history"), catalogGrade = ref(7);
     const catalog = ref<Catalog|null>(null), catalogError = ref(""), catalogLoading = ref(false);
+    const basicScope:ProgramScope={code:"basic",name:"Базовая программа"};
+    const programScope=ref("basic"), programScopes=ref<ProgramScope[]>([basicScope]);
+    const gradeProgramFilter=()=>new URLSearchParams({subject:selectedSubject.value,grade:String(catalogGrade.value)}).toString();
+    const programFilter=()=>gradeProgramFilter()+"&scope="+encodeURIComponent(programScope.value);
+    const programLabel=(code:string)=>programScopes.value.find(x=>x.code===code)?.name??
+      (code==="advanced"?"Углублённая программа":code.startsWith("region-")?"Региональный курс ("+code.slice(7).toUpperCase()+")":basicScope.name);
+    watch([selectedSubject,catalogGrade],()=>{programScope.value="basic";programScopes.value=[basicScope];},{flush:"sync"});
+
     let catalogRequest = 0;
     async function loadCatalog() {
       const request = ++catalogRequest;
@@ -132,13 +141,18 @@ createApp({
         if (request !== catalogRequest) return;
         subjects.value = list;
         if (!list.some(s=>s.code===selectedSubject.value)) selectedSubject.value = list[0]?.code ?? "";
-        const result = selectedSubject.value ? await api<Catalog>("/catalog/topics?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value) : null;
+        if(!selectedSubject.value)return;
+        const choices=await api<ProgramScope[]>("/catalog/scopes?"+gradeProgramFilter());
+        if (request !== catalogRequest) return;
+        programScopes.value=choices;
+        if(!choices.some(x=>x.code===programScope.value))programScope.value="basic";
+        const result = await api<Catalog>("/catalog/topics?"+programFilter());
         if (request === catalogRequest) catalog.value = result;
       } catch { if (request === catalogRequest) catalogError.value = "Не удалось загрузить каталог."; }
       finally { if (request === catalogRequest) catalogLoading.value = false; }
     }
-    watch(()=>profile.value?.email, (value)=>{ if(value){catalogGrade.value=profile.value?.current_grade??7;void loadCatalog();}else{++catalogRequest;subjects.value=[];catalog.value=null;} });
-    watch([selectedSubject,catalogGrade],()=>{if(profile.value)void loadCatalog();});
+    watch(()=>profile.value?.email, (value)=>{ if(value){catalogGrade.value=profile.value?.current_grade??7;void loadCatalog();}else{++catalogRequest;subjects.value=[];catalog.value=null;programScope.value="basic";programScopes.value=[basicScope];} });
+    watch([selectedSubject,catalogGrade,programScope],()=>{if(profile.value)void loadCatalog();});
     function topicRows(items: Topic[]) {
       const children = new Map<string|null,Topic[]>();
       for(const item of items){const siblings=children.get(item.parent_id)??[];siblings.push(item);children.set(item.parent_id,siblings);}
@@ -201,7 +215,7 @@ createApp({
     const dbSize=ref<number|null>(null), studyTopic=ref(""), studyMode=ref<StudyMode>("today"), studyCards=ref<StudyCard[]>([]), studyIndex=ref(0), flipped=ref(false), studyBusy=ref(false), studyError=ref(""), studyStarted=ref(false), studyNotice=ref("");
     const dailyQueue=ref<DailyQueue|null>(null), queueError=ref(""), queueLoading=ref(false);
     let queueRequest=0, studyGeneration=0, reviewRequest="", pendingRating=0;
-    function studyFilter(){return "subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
+    function studyFilter(){return programFilter()+"&kind="+kind.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):"");}
     async function loadQueue(){
       const id=++queueRequest;
       queueError.value="";
@@ -216,7 +230,7 @@ createApp({
       if(!card||studyBusy.value)return;
       studyBusy.value=true;studyError.value="";
       try{
-        const r=await api<{favorite:boolean}>("/learning/favorites/"+encodeURIComponent(card.knowledge_item_id),"PUT",{favorite:!card.favorite,subject:selectedSubject.value,grade:catalogGrade.value});
+        const r=await api<{favorite:boolean}>("/learning/favorites/"+encodeURIComponent(card.knowledge_item_id),"PUT",{favorite:!card.favorite,subject:selectedSubject.value,grade:catalogGrade.value,scope:programScope.value});
         if(g!==studyGeneration)return;
         card.favorite=r.favorite;
         if(studyMode.value==="favorites"&&!r.favorite){studyCards.value.splice(studyIndex.value,1);flipped.value=false;reviewRequest="";pendingRating=0;}
@@ -226,16 +240,16 @@ createApp({
     }
     const studyOrder=ref("priority"),studyCollection=ref(""),studyOffset=ref(0),studyPageFull=ref(false),studySeen=ref<string[]>([]),studyPaused=ref(false),ratedCards=ref<string[]>([]);
     function clearStudy(){studySeen.value=[];studyOffset.value=0;studyPageFull.value=false;studyPaused.value=false;ratedCards.value=[];studyGeneration++;studyCards.value=[];studyIndex.value=0;flipped.value=false;studyStarted.value=false;studyBusy.value=false;studyError.value="";studyNotice.value="";reviewRequest="";pendingRating=0;}
-    watch([selectedSubject,catalogGrade],()=>{studyTopic.value="";clearStudy();});
+    watch([selectedSubject,catalogGrade,programScope],()=>{studyTopic.value="";clearStudy();},{flush:"sync"});
     watch([studyTopic,studyMode,kind,studyOrder,studyCollection],clearStudy,{flush:"sync"});
-    watch([selectedSubject,catalogGrade,studyTopic,kind,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
+    watch([selectedSubject,catalogGrade,programScope,studyTopic,kind,()=>profile.value?.email,()=>profile.value?.timezone,()=>profile.value?.daily_review_limit],()=>void loadQueue());
     watch(()=>profile.value?.email,()=>{clearStudy();dailyQueue.value=null;dbSize.value=null;if(can("system.monitor"))void loadDbSize();});
     async function loadDbSize(){if(!can("system.monitor")){dbSize.value=null;return;}try{dbSize.value=(await api<{database_size_bytes:number}>("/technical/database")).database_size_bytes;}catch{dbSize.value=null;}}
     async function startStudy(offset=0,continuing=false){
       const seen=continuing?[...studySeen.value,...studyCards.value.map(c=>c.knowledge_item_id)]:[];
       clearStudy();studySeen.value=Array.from(new Set(seen)).slice(-100);studyOffset.value=offset;const g=studyGeneration;studyBusy.value=true;
       try{
-        const rows=await api<StudyCard[]>("/learning/cards?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&mode="+studyMode.value+"&kind="+kind.value+"&order="+studyOrder.value+"&offset="+offset+(studySeen.value.length?"&skip="+encodeURIComponent(studySeen.value.join(",")):"")+(studyCollection.value?"&collection="+studyCollection.value:"")+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
+        const rows=await api<StudyCard[]>("/learning/cards?"+programFilter()+"&mode="+studyMode.value+"&kind="+kind.value+"&order="+studyOrder.value+"&offset="+offset+(studySeen.value.length?"&skip="+encodeURIComponent(studySeen.value.join(",")):"")+(studyCollection.value?"&collection="+studyCollection.value:"")+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));
         if(g!==studyGeneration)return;
         studyCards.value=rows;studyPageFull.value=rows.length===100;studyStarted.value=true;
         if(rows.length){await nextTick();if(g===studyGeneration&&page.value==="study")window.scrollTo({top:0,behavior:"auto"});}
@@ -253,7 +267,7 @@ createApp({
       if(!reviewRequest){reviewRequest=crypto.randomUUID();pendingRating=rating;}
       if(pendingRating!==rating){studyBusy.value=false;studyError.value="Повторите прежнюю оценку.";return;}
       try{
-        const r=await api<{next_review_at:string}>("/learning/review","POST",{request_id:reviewRequest,knowledge_item_id:card.knowledge_item_id,card_id:card.card_id,direction:card.direction,semantic_revision:card.semantic_revision,version:card.version,rating,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null});
+        const r=await api<{next_review_at:string}>("/learning/review","POST",{request_id:reviewRequest,knowledge_item_id:card.knowledge_item_id,card_id:card.card_id,direction:card.direction,semantic_revision:card.semantic_revision,version:card.version,rating,subject:selectedSubject.value,grade:catalogGrade.value,scope:programScope.value,topic:studyTopic.value||null});
         if(g!==studyGeneration)return;
         studyNotice.value="Следующее повторение: "+new Date(r.next_review_at).toLocaleString("ru-RU");
         ratedCards.value.push(card.card_id);studyIndex.value++;flipped.value=false;reviewRequest="";pendingRating=0;void loadQueue();void loadMap();
@@ -262,13 +276,13 @@ createApp({
     }
     const testMode=ref<TestMode>("training"),testSession=ref<TestSession|null>(null),testBusy=ref(false),testError=ref(""),stats=ref<Statistics|null>(null),statsError=ref("");
     let testGeneration=0,statsGeneration=0,mapGeneration=0;
-    async function loadMap(){const g=++mapGeneration;knowledgeMap.value=null;mapError.value="";if(!profile.value||!selectedSubject.value)return;try{const result=await api<KnowledgeMap>("/assessment/knowledge-map?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+"&kind="+kind.value);if(g===mapGeneration&&profile.value)knowledgeMap.value=result;}catch{if(g===mapGeneration)mapError.value="Не удалось загрузить карту знаний.";}}
-    watch([selectedSubject,catalogGrade,kind,()=>profile.value?.email],()=>void loadMap());
+    async function loadMap(){const g=++mapGeneration;knowledgeMap.value=null;mapError.value="";if(!profile.value||!selectedSubject.value)return;try{const result=await api<KnowledgeMap>("/assessment/knowledge-map?"+programFilter()+"&kind="+kind.value);if(g===mapGeneration&&profile.value)knowledgeMap.value=result;}catch{if(g===mapGeneration)mapError.value="Не удалось загрузить карту знаний.";}}
+    watch([selectedSubject,catalogGrade,programScope,kind,()=>profile.value?.email],()=>void loadMap());
     function resetTest(){testGeneration++;testSession.value=null;testBusy.value=false;testError.value="";}
     async function loadStats(){
       const g=++statsGeneration;stats.value=null;statsError.value="";
       if(!profile.value||!selectedSubject.value)return;
-      try{const r=await api<Statistics>("/assessment/statistics?subject="+encodeURIComponent(selectedSubject.value)+"&grade="+catalogGrade.value+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));if(g===statsGeneration&&profile.value)stats.value=r;}
+      try{const r=await api<Statistics>("/assessment/statistics?"+programFilter()+(studyTopic.value?"&topic="+encodeURIComponent(studyTopic.value):""));if(g===statsGeneration&&profile.value)stats.value=r;}
       catch{if(g===statsGeneration)statsError.value="Не удалось загрузить статистику.";}
     }
     function activeTest(){return testSession.value?.status==="active"&&testSession.value.mode===page.value;}
@@ -280,7 +294,7 @@ createApp({
       finally{if(g===testGeneration)testBusy.value=false;}
     }
     function resumeTest(){void testAction(()=>api<TestSession|null>("/assessment/active?mode="+testMode.value));}
-    function startTest(){void testAction(()=>api<TestSession>("/assessment/start","POST",{mode:testMode.value,subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value||null,kind:kind.value,errors_only:testMode.value==="training"&&errorsOnly.value}));}
+    function startTest(){void testAction(()=>api<TestSession>("/assessment/start","POST",{mode:testMode.value,subject:selectedSubject.value,grade:catalogGrade.value,scope:programScope.value,topic:studyTopic.value||null,kind:kind.value,errors_only:testMode.value==="training"&&errorsOnly.value}));}
     function answerTest(index:number){const s=testSession.value;if(s?.question&&!s.feedback)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/answer","POST",{question_id:s.question!.id,selected_index:index,version:s.version}));}
     function nextTest(){const s=testSession.value;if(s)void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/next","POST",{version:s.version}));}
     function abandonTest(){const s=testSession.value;if(s&&window.confirm("Завершить текущий раунд? Незаконченная контрольная не оценивается."))void testAction(()=>api<TestSession>("/assessment/sessions/"+s.id+"/abandon","POST",{}));}
@@ -323,11 +337,11 @@ createApp({
         h("h2",page.value==="exam"?"Проверь себя":"Потренируйся"),
         h("p",{class:"hint"},"Активный раунд сохраняет исходные фильтры. Чтобы изменить их, завершите раунд."),
         page.value==="training"?h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:errorsOnly.value,disabled:testBusy.value||s?.status==="active",onChange:(e:Event)=>errorsOnly.value=(e.target as HTMLInputElement).checked}),"Только работа над ошибками"]):null,
-        h("button",{type:"button",class:"primary",disabled:testBusy.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
+        h("button",{type:"button",class:"primary",disabled:testBusy.value||catalogLoading.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
         h("button",{type:"button",class:"secondary",disabled:testBusy.value,onClick:resumeTest},"Возобновить раунд")]):null,
         testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
         activeTest()&&s?h("article",{class:"test-question"},[
-          h("div",{class:"assessment-round-meta"},[h("span",{class:"hint"},s.grade+" класс · "+(kinds.find(k=>k[0]===(s.kind??"event"))?.[1]??"")),h("strong",s.mode==="exam"?(s.answered+1)+" / 10":s.errors_only?"Ошибки":"Тренировка")]),s.mode==="exam"?h("progress",{max:10,value:s.answered,"aria-label":"Выполнено вопросов"}):null,
+          h("div",{class:"assessment-round-meta"},[h("span",{class:"hint"},s.grade+" класс · "+programLabel(s.scope??"basic")+" · "+(kinds.find(k=>k[0]===(s.kind??"event"))?.[1]??"")),h("strong",s.mode==="exam"?(s.answered+1)+" / 10":s.errors_only?"Ошибки":"Тренировка")]),s.mode==="exam"?h("progress",{max:10,value:s.answered,"aria-label":"Выполнено вопросов"}):null,
           s.feedback?h("div",{id:"round-question",tabindex:-1},[h("strong",{class:s.feedback.correct?"ok":"error"},s.feedback.correct?"Верно":"Неверно"),h("p",s.feedback.prompt),h("p","Ваш ответ: "+s.feedback.options[s.feedback.selected_index]),h("p","Правильный ответ: "+s.feedback.options[s.feedback.correct_index]),reportView(s.feedback),h("button",{type:"button",class:"next-question",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос →"),h("p",{class:"hint"},s.feedback.explanation)]):s.question?[h("h3",{id:"round-question",tabindex:-1},s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
           h("details",{class:"round-context"},[h("summary","Параметры раунда"),h("p",{class:"hint"},(subjects.value.find(x=>x.code===s.subject)?.name??s.subject)+" · "+(s.topic?(catalog.value?.topics.find(t=>t.code===s.topic)?.name??s.topic):"Все темы"))]),
           h("button",{type:"button",class:"secondary round-finish",disabled:testBusy.value,onClick:abandonTest},s.mode==="exam"?"Отменить контрольную":"Завершить тренировку")
@@ -355,7 +369,7 @@ createApp({
     watch(page,p=>{if(p==="training"||p==="exam"){if(testMode.value!==p)testMode.value=p;else if(!testSession.value)resumeTest();}if(p==="progress"){void loadStats();void loadMap();}if(p==="admin"){void refreshRelease();if(can("system.monitor")){void loadMonitoring();void loadDbSize();}if(can("content.import"))void loadHistory();if(can("audit.view"))void loadAudit();}});
     watch(()=>profile.value?.email,(v,old)=>{if(!v){page.value="home";location.hash="home";}else if(!old){if(!allowedPage(page.value))go("home");if(page.value==="exam")testMode.value="exam";}});
     watch(()=>profile.value?.email,()=>{resetTest();if(profile.value)resumeTest();});
-    watch([selectedSubject,catalogGrade,studyTopic,()=>profile.value?.email],()=>void loadStats());
+    watch([selectedSubject,catalogGrade,programScope,studyTopic,()=>profile.value?.email],()=>void loadStats());
     watch(theme, value => document.documentElement.dataset.theme = value, {immediate: true});
     function setProfile(value: Profile) {
       profile.value = value;
@@ -452,6 +466,7 @@ createApp({
       h("div",{class:"filter-grid"},[
         h("label",["Предмет",h("select",{value:selectedSubject.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>selectedSubject.value=(e.target as HTMLSelectElement).value},subjects.value.map(s=>h("option",{value:s.code},s.name)))]),
         h("label",["Класс",h("select",{value:catalogGrade.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>catalogGrade.value=Number((e.target as HTMLSelectElement).value)},Array.from({length:7},(_,i)=>h("option",{value:i+5},(i+5)+" класс")))]),
+        programScopes.value.length>1?h("label",["Программа",h("select",{value:programScope.value,disabled:studyBusy.value||testBusy.value||catalogLoading.value,onChange:(e:Event)=>programScope.value=(e.target as HTMLSelectElement).value},programScopes.value.map(x=>h("option",{value:x.code,key:x.code},x.name)))]):null,
         h("label",["Тип материала",h("select",{value:kind.value,disabled:studyBusy.value||testBusy.value,onChange:(e:Event)=>kind.value=(e.target as HTMLSelectElement).value as KnowledgeKind},kinds.map(k=>h("option",{value:k[0]},k[1])))]),
         h("label",{class:"topic-filter"},["Тема",h("select",{value:studyTopic.value,disabled:studyBusy.value||testBusy.value||catalogLoading.value,onChange:(e:Event)=>studyTopic.value=(e.target as HTMLSelectElement).value},[h("option",{value:""},"Все темы"),...(catalog.value?.topics??[]).map(t=>h("option",{value:t.code},t.name))])])
       ]),
@@ -610,10 +625,10 @@ createApp({
     function privateAnswer(i:number){const r=privateRound.value,did=deckId.value;if(!r?.question)return;void deckAction(async g=>{const v=await api<PrivateRound>("/personal/decks/"+did+"/rounds/"+r.id+"/answer","POST",{question_id:r.question!.id,selected_index:i,version:r.version});if(g===deckGeneration){privateRound.value=v;privateFeedback.value=v.mode==="training";}});}
     function privateResult(f:PrivateFeedback){return h("article",{class:"test-feedback"},[h("strong",f.prompt),h("p",f.correct?"Верно":"Неверно"),h("p","Правильный ответ: "+f.options[f.correct_index]),h("p",f.explanation)]);}
     function privateTestPanel(r:PrivateRound){return h("section",{class:"study-card"},[h("h2",r.mode==="exam"?"Личная контрольная":"Личная тренировка"),h("p",r.answered+" / "+r.total),...deckFeedback(),r.status==="completed"?h("div",[r.score!==null?h("h3","Оценка: "+r.score):h("h3","Раунд завершён"),...(r.result??[]).map(privateResult)]):privateFeedback.value&&r.feedback?h("div",[privateResult(r.feedback),deckButton("Следующий вопрос",()=>privateFeedback.value=false)]):r.question?h("div",[h("h3",r.question.prompt),...r.question.options.map((x,i)=>h("button",{type:"button",class:"test-option",disabled:deckBusy.value,onClick:()=>privateAnswer(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",x)]))]):null,deckButton("К набору",()=>{privateRound.value=null;void deckAction(g=>reloadCards(g));}),r.status==="active"?deckButton("Прервать",()=>{if(window.confirm("Прервать раунд?"))void deckAction(async g=>{await api("/personal/decks/"+deckId.value+"/rounds/"+r.id+"/abandon","POST",{});if(g===deckGeneration){privateRound.value=null;await reloadCards(g);}});}):null]);}
-    function copyStudyCard(){const c=studyCards.value[studyIndex.value];if(!c)return;void deckAction(async g=>{const list=await api<DeckSummary[]>("/personal/decks");if(g!==deckGeneration)return;myDecks.value=list;copyMaterial.value={id:c.knowledge_item_id,subject:selectedSubject.value,grade:catalogGrade.value};copyTarget.value=list[0]?.id??"";});}
-    const copyMaterial=ref<{id:string;subject:string;grade:number}|null>(null),copyTarget=ref("");
-    watch(()=>profile.value?.email,()=>{copyMaterial.value=null;copyTarget.value="";});
-    function copyPanel(){return copyMaterial.value?h("section",{class:"test-feedback"},[h("label",["Копировать в набор",h("select",{value:copyTarget.value,onChange:(e:Event)=>copyTarget.value=(e.target as HTMLSelectElement).value},myDecks.value.map(d=>h("option",{value:d.id},d.name)))]),deckButton("Копировать",()=>void deckAction(async g=>{const c=copyMaterial.value;if(!c)return;await api("/personal/decks/"+copyTarget.value+"/copy-official","POST",{knowledge_item_id:c.id,subject:c.subject,grade:c.grade});if(g===deckGeneration){copyMaterial.value=null;studyNotice.value="Личная копия создана.";}}),!copyTarget.value),!myDecks.value.length?deckButton("Создать набор",()=>{copyMaterial.value=null;go("decks");}):null,deckButton("Отмена",()=>copyMaterial.value=null),...deckFeedback()]):null;}
+    function copyStudyCard(){const c=studyCards.value[studyIndex.value];if(!c)return;const material={id:c.knowledge_item_id,subject:selectedSubject.value,grade:catalogGrade.value,scope:programScope.value};const current=studyGeneration;void deckAction(async g=>{const list=await api<DeckSummary[]>("/personal/decks");if(g!==deckGeneration||current!==studyGeneration)return;myDecks.value=list;copyMaterial.value=material;copyTarget.value=list[0]?.id??"";});}
+    const copyMaterial=ref<{id:string;subject:string;grade:number;scope:string}|null>(null),copyTarget=ref("");
+    watch([selectedSubject,catalogGrade,programScope,()=>profile.value?.email],()=>{copyMaterial.value=null;copyTarget.value="";});
+    function copyPanel(){return copyMaterial.value?h("section",{class:"test-feedback"},[h("label",["Копировать в набор",h("select",{value:copyTarget.value,onChange:(e:Event)=>copyTarget.value=(e.target as HTMLSelectElement).value},myDecks.value.map(d=>h("option",{value:d.id},d.name)))]),deckButton("Копировать",()=>void deckAction(async g=>{const c=copyMaterial.value;if(!c)return;await api("/personal/decks/"+copyTarget.value+"/copy-official","POST",{knowledge_item_id:c.id,subject:c.subject,grade:c.grade,scope:c.scope});if(g===deckGeneration){copyMaterial.value=null;studyNotice.value="Личная копия создана.";}}),!copyTarget.value),!myDecks.value.length?deckButton("Создать набор",()=>{copyMaterial.value=null;go("decks");}):null,deckButton("Отмена",()=>copyMaterial.value=null),...deckFeedback()]):null;}
     function publicationLabel(status?:string){return ({pending:"На модерации",approved:"Опубликован",rejected:"Отклонён",withdrawn:"Снят с публикации"} as Record<string,string>)[status??""]??"Личный";}
     function deckBack(){if(deckBusy.value)return;deckId.value="";deckCards.value=[];deckRound.value=[];privateRound.value=null;privateHistory.value=[];deckForm.value=false;cardForm.value=false;deckLoaded.value=false;deckError.value="";deckMessage.value="";}
     function beginDeckForm(d?:DeckSummary){editDeckId.value=d?.id??"";deckName.value=d?.name??"";deckSubject.value=d?.subject??"История";deckGrade.value=d?.grade??profile.value?.current_grade??7;deckForm.value=true;}
@@ -649,15 +664,15 @@ createApp({
     interface PlanSummary{materials:number;pending:number;days:number;daily_target:number;exam_ready:boolean}
     const collections=ref<CollectionRow[]>([]),plans=ref<PlanRow[]>([]),planName=ref(""),planDate=ref(""),planTopics=ref<string[]>([]),planEditId=ref(""),planSummary=ref<Record<string,PlanSummary>>({});
     watch(()=>profile.value?.email,()=>{collections.value=[];plans.value=[];planSummary.value={};planEditId.value="";planName.value="";planDate.value="";planTopics.value=[];studyCollection.value="";if(profile.value)void reloadStudyTools(deckGeneration);});
-    watch([selectedSubject,catalogGrade],()=>{planTopics.value=[];planEditId.value="";});
+    watch([selectedSubject,catalogGrade,programScope],()=>{planTopics.value=[];planEditId.value="";});
     async function reloadStudyTools(g:number){try{const [c,p]=await Promise.all([api<CollectionRow[]>("/users/collections"),api<PlanRow[]>("/users/plans")]);if(g===deckGeneration){collections.value=c;plans.value=p;}}catch{if(g===deckGeneration)deckError.value="Не удалось загрузить подборки и планы.";}}
     function createCollection(){const name=window.prompt("Название подборки");if(name?.trim())void deckAction(async g=>{await api("/users/collections","POST",{name,item_ids:[]});await reloadStudyTools(g);});}
     function addToCollection(id:string){if(!collections.value.length){const name=window.prompt("Название новой подборки");if(name?.trim())void deckAction(async g=>{await api("/users/collections","POST",{name,item_ids:[id]});await reloadStudyTools(g);});return;}const name=window.prompt("Выберите номер подборки:\n"+collections.value.map((c,i)=>(i+1)+". "+c.name).join("\n"));const c=collections.value[Number(name)-1];if(c)void deckAction(async g=>{await api("/users/collections/"+c.id+"/member","PUT",{knowledge_item_id:id,included:true});await reloadStudyTools(g);if(g===deckGeneration)studyNotice.value="Добавлено в подборку.";});}
     function collectionControls(){const c=collections.value.find(x=>x.id===studyCollection.value);return h("div",[deckButton("Новая подборка",createCollection),c?deckButton("Удалить подборку",()=>{if(window.confirm("Удалить подборку? Материалы останутся."))void deckAction(async g=>{await api("/users/collections/"+c.id,"DELETE");if(g===deckGeneration)studyCollection.value="";await reloadStudyTools(g);});}):null,...deckFeedback()]);}
-    function resetTopicProgress(){if(!studyTopic.value||!window.confirm("Сбросить интервальный прогресс выбранной темы? История ответов и повторений сохранится. Общие материалы затронут все связанные темы."))return;void deckAction(async g=>{await api("/users/progress/reset","POST",{subject:selectedSubject.value,grade:catalogGrade.value,topic:studyTopic.value,confirm:true});if(g===deckGeneration){clearStudy();void loadStats();void loadQueue();void loadMap();}});}
-    function savePlan(){void deckAction(async g=>{await api("/users/plans"+(planEditId.value?"/"+planEditId.value:""),planEditId.value?"PUT":"POST",{name:planName.value,subject:selectedSubject.value,grade:catalogGrade.value,topics:planTopics.value,exam_date:planDate.value});if(g===deckGeneration){planName.value="";planDate.value="";planTopics.value=[];planEditId.value="";await reloadStudyTools(g);}});}
+    function resetTopicProgress(){if(!studyTopic.value||!window.confirm("Сбросить интервальный прогресс выбранной темы? История ответов и повторений сохранится. Общие материалы затронут все связанные темы."))return;void deckAction(async g=>{await api("/users/progress/reset","POST",{subject:selectedSubject.value,grade:catalogGrade.value,scope:programScope.value,topic:studyTopic.value,confirm:true});if(g===deckGeneration){clearStudy();void loadStats();void loadQueue();void loadMap();}});}
+    function savePlan(){if(programScope.value!=="basic")return;void deckAction(async g=>{await api("/users/plans"+(planEditId.value?"/"+planEditId.value:""),planEditId.value?"PUT":"POST",{name:planName.value,subject:selectedSubject.value,grade:catalogGrade.value,topics:planTopics.value,exam_date:planDate.value});if(g===deckGeneration){planName.value="";planDate.value="";planTopics.value=[];planEditId.value="";await reloadStudyTools(g);}});}
     function startPlanExam(p:PlanRow){void deckAction(async g=>{const r=await api<TestSession>("/users/plans/"+p.id+"/exam","POST",{});if(g!==deckGeneration)return;go("exam");await nextTick();if(g!==deckGeneration)return;resetTest();testSession.value=r;});}
-    function plansPanel(){return h("section",{class:"admin-import"},[h("h2","Подготовка к контрольной"),...deckFeedback(),deckInput("Название",planName.value,v=>planName.value=v),h("label",["Дата",h("input",{type:"date",value:planDate.value,onInput:(ev:Event)=>planDate.value=(ev.target as HTMLInputElement).value})]),h("p","Темы выбранного предмета и класса"),h("div",{class:"plan-topics"},(catalog.value?.topics??[]).map(t=>h("label",{class:"check-label",key:t.code},[h("input",{type:"checkbox",checked:planTopics.value.includes(t.code),onChange:(ev:Event)=>{planTopics.value=(ev.target as HTMLInputElement).checked?[...planTopics.value,t.code]:planTopics.value.filter(x=>x!==t.code);}}),t.name]))),deckButton("Сохранить план",savePlan,!planName.value.trim()||!planDate.value||!planTopics.value.length),...plans.value.map(p=>h("article",{class:"test-feedback",key:p.id},[h("strong",p.name),h("p",p.exam_date+" · "+p.grade+" класс · "+p.topics.length+" тем"),deckButton("План на день",()=>void deckAction(async g=>{const r=await api<PlanSummary>("/users/plans/"+p.id+"/summary");if(g===deckGeneration)planSummary.value={...planSummary.value,[p.id]:r};})),planSummary.value[p.id]?h("p","Материалов: "+planSummary.value[p.id].materials+" · К изучению/повторению: "+planSummary.value[p.id].pending+" · В день: "+planSummary.value[p.id].daily_target+" · "+(planSummary.value[p.id].exam_ready?"Доступна пробная контрольная":"Недостаточно вопросов")):null,deckButton("Пробная контрольная",()=>startPlanExam(p)),deckButton("Редактировать",()=>{if(p.subject!==selectedSubject.value||p.grade!==catalogGrade.value){deckError.value="Сначала выберите предмет и класс плана.";return;}planEditId.value=p.id;planName.value=p.name;planDate.value=p.exam_date;planTopics.value=[...p.topics];}),deckButton("Удалить",()=>{if(window.confirm("Удалить план?"))void deckAction(async g=>{await api("/users/plans/"+p.id,"DELETE");await reloadStudyTools(g);});})]))]);}
+    function plansPanel(){return h("section",{class:"admin-import"},[h("h2","Подготовка к контрольной"),...deckFeedback(),deckInput("Название",planName.value,v=>planName.value=v),h("label",["Дата",h("input",{type:"date",value:planDate.value,onInput:(ev:Event)=>planDate.value=(ev.target as HTMLInputElement).value})]),h("p",programScope.value==="basic"?"Темы выбранного предмета и класса":"Создание плана пока доступно для базовой программы."),h("div",{class:"plan-topics"},(programScope.value==="basic"?catalog.value?.topics??[]:[]).map(t=>h("label",{class:"check-label",key:t.code},[h("input",{type:"checkbox",checked:planTopics.value.includes(t.code),onChange:(ev:Event)=>{planTopics.value=(ev.target as HTMLInputElement).checked?[...planTopics.value,t.code]:planTopics.value.filter(x=>x!==t.code);}}),t.name]))),deckButton("Сохранить план",savePlan,!planName.value.trim()||!planDate.value||!planTopics.value.length),...plans.value.map(p=>h("article",{class:"test-feedback",key:p.id},[h("strong",p.name),h("p",p.exam_date+" · "+p.grade+" класс · "+p.topics.length+" тем"),deckButton("План на день",()=>void deckAction(async g=>{const r=await api<PlanSummary>("/users/plans/"+p.id+"/summary");if(g===deckGeneration)planSummary.value={...planSummary.value,[p.id]:r};})),planSummary.value[p.id]?h("p","Материалов: "+planSummary.value[p.id].materials+" · К изучению/повторению: "+planSummary.value[p.id].pending+" · В день: "+planSummary.value[p.id].daily_target+" · "+(planSummary.value[p.id].exam_ready?"Доступна пробная контрольная":"Недостаточно вопросов")):null,deckButton("Пробная контрольная",()=>startPlanExam(p)),deckButton("Редактировать",()=>{if(programScope.value!=="basic"||p.subject!==selectedSubject.value||p.grade!==catalogGrade.value){deckError.value="Сначала выберите предмет и класс плана.";return;}planEditId.value=p.id;planName.value=p.name;planDate.value=p.exam_date;planTopics.value=[...p.topics];}),deckButton("Удалить",()=>{if(window.confirm("Удалить план?"))void deckAction(async g=>{await api("/users/plans/"+p.id,"DELETE");await reloadStudyTools(g);});})]))]);}
     interface ManagedAccount{id:string;email:string|null;status:string;roles:string[];verified:boolean}
     interface AccountStatistics{total:number;active:number;pending:number;blocked:number;verified:number;new_24h:number;new_7d:number;new_30d:number;login_7d:number;login_30d:number;vk_linked:number;with_live_session:number;learning_7d:number;grades:{grade:number;count:number}[];sampled_at:string}
     interface EditableMaterial{id:string;external_id:string;title:string;description:string;kind:string;subject:string;status:string;revision:number;difficulty:number;quarantined:boolean;attributes:{year?:number};topics?:string[];grades?:number[];sources?:{external_id:string;locator:string}[]}

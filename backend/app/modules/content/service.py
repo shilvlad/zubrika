@@ -2,7 +2,7 @@ from sqlalchemy import and_, or_, select
 from fastapi import HTTPException
 from sqlalchemy.orm import Session
 from app.modules.content.models import Subject, Grade, Curriculum, Topic, TopicCurriculum
-from app.modules.content.scope import BASIC_SCOPE, audience_codes
+from app.modules.content.scope import ADVANCED_SCOPE, BASIC_SCOPE, SHARED_SCOPE, audience_codes
 
 
 def selected_audiences(subject, grade, scope):
@@ -69,7 +69,7 @@ def catalog_topics(db: Session, subject_code: str, grade: int, *, scope=BASIC_SC
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
 
 
-def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False, *, scope=BASIC_SCOPE):
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False, *, scope=BASIC_SCOPE, require_scope=False):
     from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources, manual
     if catalog is None:
         catalog = catalog_topics(db, subject_code, grade, scope=scope)
@@ -78,6 +78,8 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
     if not catalog["curriculum"]:
         return []
     allowed = selected_audiences(subject_code, grade, scope)
+    if require_scope:
+        allowed = (scope,)
     visible = catalog["topics"]
     if topic_code:
         root = next((t for t in visible if t["code"] == topic_code), None)
@@ -115,3 +117,30 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
         if not learning_only:
             query=query.add_columns(manual.c.question.label('manual_question'))
     return [dict(r) for r in db.execute(query).mappings()]
+
+def available_program_scopes(db: Session, subject_code: str, grade: int):
+    """Advertise an optional scope only when it has its own visible published material."""
+    from app.modules.content.knowledge import items, item_grades
+
+    subject = db.scalar(select(Subject).where(Subject.code == subject_code, Subject.status == "published"))
+    if subject is None:
+        return None
+    choices = [{"code": BASIC_SCOPE, "name": "Базовая программа"}]
+    curriculum = active_curriculum(db, grade)
+    if curriculum is None:
+        return choices
+    candidates = db.scalars(select(item_grades.c.scope_code).join(items,
+        items.c.id == item_grades.c.knowledge_item_id).where(
+            items.c.subject_id == subject.id, items.c.status == "published", items.c.quarantined.is_(False),
+            item_grades.c.curriculum_id == curriculum.id, item_grades.c.grade_id == grade,
+            item_grades.c.scope_code.not_in((BASIC_SCOPE, SHARED_SCOPE)))
+        .distinct().order_by(item_grades.c.scope_code))
+    for scope in list(candidates):
+        try:
+            audience_codes(subject_code, grade, scope)
+        except ValueError:
+            continue
+        if catalog_items(db, subject_code, grade, None, 1, 0, ids_only=True, scope=scope, require_scope=True):
+            name = "Углублённая программа" if scope == ADVANCED_SCOPE else f"Региональный курс ({scope[7:].upper()})"
+            choices.append({"code": scope, "name": name})
+    return choices

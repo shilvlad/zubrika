@@ -145,6 +145,7 @@ def exercise():
                 assert exam["status"] == "completed" and (grade < 10 or exam["correct"] == 10), params
                 coverage[grade] += 1
         assert sum(coverage.values()) == 33 and dict(memory()) == before
+        assert call("/catalog/scopes?subject=history&grade=10") == [{"code": "basic", "name": "Базовая программа"}]
         exercise_scopes(engine, call)
         assert dict(memory()) == before
         print("HTTP acceptance passed: 33 subject/grade pairs; grade 7 progress retained.")
@@ -206,6 +207,7 @@ def exercise_scopes(engine, call):
         else:
             raise AssertionError(f"Expected HTTP {code} at {path}")
 
+    assert {x["code"] for x in query("/catalog/scopes")} == {"basic", *scopes.keys()} - {"shared"}
     basic = query("/catalog/topics")
     assert {t["code"] for t in basic["topics"] if t["code"].startswith("scope-smoke-")} == {"scope-smoke-shared"}
     assert {x["title"] for x in query("/catalog/items", "advanced")} == known["advanced"] | known["shared"]
