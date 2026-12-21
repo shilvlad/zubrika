@@ -1,4 +1,4 @@
-"""Publish geography grade 7 only, with stable IDs and transactional verification."""
+"""Publish one approved grade 7 subject, preserving existing IDs and revisions."""
 import json
 import os
 import sys
@@ -11,6 +11,8 @@ from app.modules.content.models import Curriculum, Subject
 from app.modules.content.knowledge import items
 from app.modules.content.service import catalog_items, catalog_topics
 
+EXPECTED = {"geography": (293, 30), "physics": (272, 26)}
+
 def require(condition, message):
     if not condition:
         raise RuntimeError(message)
@@ -19,12 +21,16 @@ def main():
     require(os.environ.get("APP_ENV") in {"dev", "prod", "local"}, "Unexpected environment")
     require(os.environ.get("EXPECTED_RELEASE_SHA") and os.environ.get("APP_VERSION") == os.environ.get("EXPECTED_RELEASE_SHA"), "Unexpected running release")
     manifest, data = load_bundle(Path(sys.argv[1]))
+    subject = manifest["subject"]
+    require(subject in EXPECTED, "Unsupported subject")
+    expected_rows, expected_topics = EXPECTED[subject]
     rows = data["terms.csv"]
     ids = {r["external_id"] for r in rows}
     topics = {r["code"] for r in data["topics.csv"]}
-    require(manifest["subject"] == "geography" and len(rows) == len(ids) == 293 and len(topics) == 30, "Incomplete geography package")
+    require(len(rows) == len(ids) == expected_rows and len(topics) == expected_topics, "Incomplete subject package")
     require(not data["events.csv"] and not data["items.csv"], "Unexpected material types")
-    require(all(i.startswith("g7-geography-") for i in ids) and all(t.startswith("g7-geography-") for t in topics), "Unexpected IDs")
+    prefix = f"g7-{subject}-"
+    require(all(i.startswith(prefix) for i in ids) and all(t.startswith(prefix) for t in topics), "Unexpected IDs")
     require(all(r["status"] == "draft" for r in rows + data["topics.csv"]), "Expected editorial drafts")
     require(len(data["curriculum.csv"]) == 1, "Expected curriculum")
     c = data["curriculum.csv"][0]
@@ -45,17 +51,17 @@ def main():
             db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
             active = db.scalar(select(Curriculum).where(Curriculum.status == "active", Curriculum.code == "ru-ooo"))
             require(active and (active.code, active.version) == (c["code"], c["version"]), "Refusing curriculum change")
-            require(db.scalar(select(Subject).where(Subject.code == "geography", Subject.status == "published")), "Geography unavailable")
+            require(db.scalar(select(Subject).where(Subject.code == subject, Subject.status == "published")), "Subject unavailable")
             before = {r["external_id"]: (r["id"], r["revision"], r["status"]) for r in db.execute(select(items)).mappings()}
-            visible_before = {r["external_id"] for r in catalog_items(db, "geography", 7, None, None, 0)}
+            visible_before = {r["external_id"] for r in catalog_items(db, subject, 7, None, None, 0)}
             counts = apply(db, manifest, data, True)
             after = {r["external_id"]: (r["id"], r["revision"], r["status"]) for r in db.execute(select(items)).mappings()}
             require(all(after.get(k) == v for k, v in before.items() if k not in ids or v[2] == "published"), "Existing published or unrelated material changed")
-            visible = {r["external_id"] for r in catalog_items(db, "geography", 7, None, None, 0)}
-            visible_topics = {r["code"] for r in catalog_topics(db, "geography", 7)["topics"]}
+            visible = {r["external_id"] for r in catalog_items(db, subject, 7, None, None, 0)}
+            visible_topics = {r["code"] for r in catalog_topics(db, subject, 7)["topics"]}
             require(ids <= visible and visible_before <= visible and topics <= visible_topics, "Catalog verification failed")
             db.commit()
-            print(json.dumps({"before": len(visible_before), "package": len(ids), "visible": len(visible), "topics": len(visible_topics), "counts": counts}, ensure_ascii=False))
+            print(json.dumps({"subject": subject, "before": len(visible_before), "package": len(ids), "visible": len(visible), "topics": len(visible_topics), "counts": counts}, ensure_ascii=False))
     finally:
         engine.dispose()
 

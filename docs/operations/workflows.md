@@ -13,7 +13,7 @@
 | Просто прогнать регрессию без поставки | Full regression (manual) → main. |
 | Выпустить проверенный релиз на PROD | PROD manual release promotion → main → release_run, release_sha, mode=deploy, DEPLOY-PROD. |
 | Изменили только историю 7 класса | Content CI автоматически; далее DEV history content import (при выключенном автоимпорте — вручную), после проверки и согласования PROD history content import. |
-| Изменили географию 7 класса | Full CI, DEV/PROD на текущем SHA, затем Grade 7 geography import отдельно для каждого окружения. |
+| Изменили географию или физику 7 класса | Full CI, DEV/PROD на текущем SHA, затем Grade 7 subject import отдельно для предмета и окружения. |
 | Проверить PROD без пересборки | PROD readiness verification → check (или audit). |
 | Проверить возможность восстановления | Isolated PostgreSQL restore verification (синтетические данные) или PROD readiness verification → restore (реальная локальная копия, изолированный контейнер). |
 
@@ -51,7 +51,7 @@
 |---|---|---|
 | [DEV history content import](../../.github/workflows/dev-content.yml) | Ручной content_run, content_sha; автоматический workflow_run при DEV_CONTENT_AUTO_IMPORT=true и успешном Content CI | История 7 класса: проверяет успешный main push CI (руками допустим Full CI с successful publish/editorial и build), security, воспроизводит пакет, проверяет совместимость backend, делает backup и транзакционный импорт в работающий DEV. Заменяет прежний DEV grade 7 content acceptance. |
 | [PROD history content import](../../.github/workflows/prod-content.yml) | Ручной content_run, content_sha, release_sha, IMPORT-HISTORY-PROD | История 7 класса после приёмки на DEV. Принимает Content CI или Full CI main push с пакетом и успешным security; release_sha — фактический SHA приложения PROD, не обязательно content_sha. Backup, проверка точного релиза/совместимости и транзакционный импорт. |
-| [Grade 7 geography import](../../.github/workflows/geography-grade7.yml) | Ручной target=dev/prod, release_run, IMPORT-GEOGRAPHY-DEV или IMPORT-GEOGRAPHY-PROD | Изолированная публикация только географии 7 класса. Требует текущий успешный main push Full CI (publish/editorial, publish/build, CI gate, deploy) и security; целевой сервер должен уже работать на этом SHA. Сначала DEV, потом PROD. Проверить SHA и каталог. Нет подстановки DEV SSH/доменов при пустых PROD значениях. |
+| [Grade 7 subject import](../../.github/workflows/geography-grade7.yml) | Ручной subject=geography/physics, target=dev/prod, release_run, IMPORT-GEOGRAPHY-DEV / IMPORT-GEOGRAPHY-PROD / IMPORT-PHYSICS-DEV / IMPORT-PHYSICS-PROD | Изолированная публикация выбранного предмета 7 класса (имя YAML сохранено для совместимости). Требует текущий успешный main push Full CI (publish/editorial, publish/build, CI gate, deploy) и security; целевой сервер должен уже работать на этом SHA. Сначала DEV, потом PROD. Проверить SHA и каталог. Нет подстановки DEV SSH/доменов при пустых PROD значениях. |
 | [PROD grade 7 pilot content](../../.github/workflows/prod-grade7-pilot.yml) | Ручной PUBLISH-GRADE7-PILOT | Первоначальное наполнение 7 класса целиком (пять предметов). Backup и импорт стартовых материалов. Оставлен для чистой инсталляции/восстановления каталога; не использовать для обычного точечного обновления. Перед запуском отдельно проверить совместимость версии, одобренность всех материалов и успешный CI. |
 | [PROD publish grades 5 6 8 9](../../.github/workflows/prod-grades5-9.yml) | Ручной PUBLISH-GRADES-5-9 | Стартовый пакет 5,6,8,9 классов (358 записей на дату ревизии). Аналогично только начальное наполнение после успешного CI; не универсальный редакторский импорт. |
 
@@ -75,7 +75,7 @@ classify ─┬─ content / editorial (разрешённые изменени�
 | content / editorial | Быстрый импорт только разрешённого контента истории | Оставить. На PR изменения workflow/scripts дополнительно проверяют fast path — это проверка маршрута, не регулярный дубль. |
 | check/publish / images | Сборка/повторное использование проверенных image, export SHA256 и IDs | Оставить. Артефакт общий для трёх параллельных проверок. |
 | check/publish / application | Backend unit, DB migrations, API/identity/RBAC/assessments, Playwright Chromium + iPhone | Оставить обязательным. |
-| check/publish / editorial | Валидация, импорт истории, replay PROD+география, изоляция, privacy/identity, стартовые пакеты | Оставить обязательным. |
+| check/publish / editorial | Валидация, импорт истории, replay PROD+география+физика, изоляция, privacy/identity, стартовые пакеты | Оставить обязательным. |
 | check/publish / runtime-policy | Ресурсные/security-ограничения контейнеров, проверка backup-архива, рестарт БД, Ansible, shell, alerts, gates | Оставить обязательным. Не заменяет actual restore. |
 | check/publish / build | Агрегация результатов; для publish=true сканирование и публикация GHCR и manifest | Сохранён стабильный job name (используется downstream gate); checkout/cleanup без publish удалены. |
 | CI gate | Успех выбранного маршрута, защита от неожиданного skip | Оставить обязательным. |
@@ -91,7 +91,7 @@ classify ─┬─ content / editorial (разрешённые изменени�
 2. Найти успешный **main push** CI / DEV bootstrap and deploy: job publish / build, CI gate и deploy должны быть success для обычного DEV-релиза. Проверить health/version на DEV. Если автодеплой отключён, можно вручную запустить CI mode=deploy; для новых импортеров, которые требуют именно push, отдельно проверить исходный push-run и его jobs.
 3. Для ручного PROD выбрать PROD manual release promotion. release_run — числовой ID успешного main CI с release-manifest; release_sha — полный SHA из этого run, равный текущему main. mode=deploy и confirmation=DEPLOY-PROD. Дополнительно убедиться, что security для SHA зелёный (manual flow сам требует сканирование CRITICAL образов, но отдельный repository security gate принудителен именно в auto flow). Прочитать health/HTTPS, зафиксировать итог.
 4. Импорт контента — отдельная операция после выпуска подходящей версии; проверять видимость и количество карточек на целевом окружении. Для PROD latest accepted content и release_sha проверять отдельно.
-5. Если manifest истёк (90 дней) либо editorial-acceptance истёк (7 дней), не подставлять произвольный run/SHA. Для релиза собрать текущий main заново. Для истории/географии нужен новый успешный push-run с подходящими условиями: ручной build не заменяет требование event=push. Не обходить gate.
+5. Если manifest истёк (90 дней) либо editorial-acceptance истёк (7 дней), не подставлять произвольный run/SHA. Для релиза собрать текущий main заново. Для истории/географии/физики нужен новый успешный push-run с подходящими условиями: ручной build не заменяет требование event=push. Не обходить gate.
 
 ## Управляющие настройки
 
