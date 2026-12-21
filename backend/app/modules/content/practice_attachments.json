@@ -365,5 +365,23 @@
     "section": "146.5.5.1.4",
     "editorial_asset_review_required": true,
     "prompt_sha256": "3307e9407ab768c47c86a4a380e6ce97931f327966943fba70a21e6e0cc2876c"
+  },
+  "egypt-scarab-met.jpg": {
+    "id": "g5-history-practice-written2550-scarab-protection-symbol",
+    "subject": "history",
+    "grade": 5,
+    "section": "150.8.3.2.2",
+    "prompt_sha256": "16900da6a8779ce9c0b5d86f818da08fa32f15f5f82133b68ea41bfab61d6643",
+    "editorial_asset_review_required": true,
+    "level": "basic"
+  },
+  "chicago-basin-smithsonian-401356.jpg": {
+    "id": "g9-history-practice-written2550-chicago-illustrated-account",
+    "subject": "history",
+    "grade": 9,
+    "section": "150.8.3.6.5",
+    "prompt_sha256": "0da5ff84184d7dc69dbed54b0f63e9a9dbd79ebd6822adab9620af40002a8d65",
+    "editorial_asset_review_required": true,
+    "level": "basic"
   }
 }

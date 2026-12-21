@@ -30,6 +30,8 @@ MEDIA_TYPES = {
     "senior-physics-wien-normalised.svg": "image/svg+xml",
     "vermeer-milkmaid-sk-a-2344.jpg": "image/jpeg",
     "siberia-rivers-lakes-relief.jpg": "image/jpeg",
+    "egypt-scarab-met.jpg": "image/jpeg",
+    "chicago-basin-smithsonian-401356.jpg": "image/jpeg",
     "math2550-cumulative-books.svg": "image/svg+xml",
     "kneeling-donor-met.jpg": "image/jpeg",
     "abbot-seal-met.jpg": "image/jpeg",

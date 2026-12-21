@@ -41,6 +41,8 @@ const files=[
   ["abbot-seal-met.jpg", "g6-history-practice-written2550-abbey-seal-circle-meaning", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
   ["dedication-leaf-met.jpg", "g6-history-practice-written2550-dedication-leaf-visual-position", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
   ["math2550-cumulative-books.svg", "g7-mathematics-practice-2550-cup-deliveries-plateau-text-plot", "Скачать график накопленного числа книг (SVG)"],
+  ["egypt-scarab-met.jpg", "g5-history-practice-written2550-scarab-protection-symbol", "Скачать изображение из коллекции Метрополитен-музея (JPEG)"],
+  ["chicago-basin-smithsonian-401356.jpg", "g9-history-practice-written2550-chicago-illustrated-account", "Скачать изображение из коллекции Смитсоновского института (JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

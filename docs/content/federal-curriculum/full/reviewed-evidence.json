@@ -36578,5 +36578,81 @@
     "asset_sha256": {
       "math2550-cumulative-books.svg": "77ec82cc31b990a6f6ebd2fc84f1762ae33414116c2291ec01786d993c964998"
     }
+  },
+  {
+    "subject": "history",
+    "grade": 7,
+    "level": "basic",
+    "section": "150.8.3.4.7",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-history-practice-written2550-glorious-revolution-evidence-basis",
+    "requirement": "g7-hist-res-early-modern-assessment-basis",
+    "artifact_sha256": "c348f3edbb81531ffe7db4d186f7c0b52acba8b6c45d5009c49d7d106ed8447a",
+    "review_notes": "Физ. p4739, точная строка о фактической основе оценок. Норма о сборах отделена от оценки OpenStax и проверена по акту британского парламента (название 1688 в базе, общепринятая дата принятия 1689). Brooks §10.10 прямо пишет о переходе власти к парламентским элитам; вывод об ограниченном участии теперь обоснован этим наблюдением, не выдуманной статьёй о цензе.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 8,
+    "level": "basic",
+    "section": "150.8.3.5.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g8-history-practice-written2550-rural-groups-across-countries",
+    "requirement": "g8-hist-res-social-group-lives",
+    "artifact_sha256": "1a8add1415de87c1d82b31e731e9c1d01936c68c176b01f30c2dc87376dcb903",
+    "review_notes": "Физ. p4741, описание разных групп населения. Модель связывает право со свободой распорядиться временем/имением, барщину с обработкой своего участка в воскресенье (точно в «Любанях»), бюджет Дэвиса с покупкой еды. Это три разные узкие связи, не сплошное обобщение об отдельных сословиях/странах.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 9,
+    "level": "basic",
+    "section": "150.8.3.6.7",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-history-practice-written2550-riis-own-and-historical-values",
+    "requirement": "g9-hist-res-express-view-on-past-values",
+    "artifact_sha256": "aa2270a5fdd6c324122312b6ce3c32034d9fb682ca92d448d3d290d9a4293d26",
+    "review_notes": "Физ. p4743, исторические и современные ценности. LOC подтверждает книгу 1890 и деятельность реформатора. Модель теперь даёт аргумент за общественную огласку (возможность реформ) и отдельный аргумент о согласии (сохранение достоинства и контроля), не помещая современную оценку в сознание Рииса.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 5,
+    "level": "basic",
+    "section": "150.8.3.2.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-history-practice-written2550-scarab-protection-symbol",
+    "requirement": "g5-hist-res-source-visual-symbols",
+    "artifact_sha256": "fece35571fc5de43008f4fa56b60facb53c924b63185eb05f32f895ce1d0ccbb",
+    "review_notes": "Физ. p4735 §150.8.3.2.2. Вопрос локализует одну фигуру, рубрика разрешает два точных видимых признака без имени или перевода. Видны звериная голова и крыло к картушу. Met 545161 Public Domain, API isPublicDomain=true и совпадающее имя primaryImage, независимая загрузка побайтно совпала. Нужна отдельная проверка runtime. Независимо сверены нормализованный и авторский draft, whole/model/prompt/asset SHA-256, физическая страница ФОП, исходные JPEG и уникальные привязки ID/предмета/класса/уровня/раздела/prompt в фактическом checkout, MIME и клиентский фильтр; файл и ID найдены в собранном JS. Отдельно прочитаны журналы успешного HTTP-прогона родительского агента на изолированной локальной PostgreSQL и его Vue-сборки; HTTP независимо не запускался. Learner item в общем локальном реестре совпадает с проверенным draft. Пройдено в локальном staging, не подтверждение деплоя.",
+    "revision": 1,
+    "asset_sha256": {
+      "egypt-scarab-met.jpg": "8b82d87a4331a8fcf754d207baffc1a4d16ff4f99d340a2bc2f7e70715a8c793"
+    }
+  },
+  {
+    "subject": "history",
+    "grade": 9,
+    "level": "basic",
+    "section": "150.8.3.6.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-history-practice-written2550-chicago-illustrated-account",
+    "requirement": "g9-hist-res-illustrated-event-account",
+    "artifact_sha256": "aa548cbbb7b5c42fb3f3f897cf5c4dad6570b9bbe4e59af082b1f8b9438cdd08",
+    "review_notes": "Физ. p4743 §150.8.3.6.5. В точном Smithsonian фото видны бассейн, гондола, фонтан и крупные здания; автор не переносит видимый фрагмент на всю выставку, не угадывает намерения организаторов. Первичный справочник содержит электрический раздел и план. Официальные item-level Smithsonian 401356 и архив SIA_000095_B61_F09_011 отмечают само медиа Public Domain/CC0, а не только метаданные. Загрузка точного Smithsonian IIIF JPEG независимо совпала по SHA. Старый LOC-файл не используется и не одобрен. Нужна отдельная проверка runtime. Независимо сверены нормализованный и авторский draft, whole/model/prompt/asset SHA-256, физическая страница ФОП, исходные JPEG и уникальные привязки ID/предмета/класса/уровня/раздела/prompt в фактическом checkout, MIME и клиентский фильтр; файл и ID найдены в собранном JS. Отдельно прочитаны журналы успешного HTTP-прогона родительского агента на изолированной локальной PostgreSQL и его Vue-сборки; HTTP независимо не запускался. Learner item в общем локальном реестре совпадает с проверенным draft. Пройдено в локальном staging, не подтверждение деплоя. Фотография LOC не зарегистрирована; прежний хеш отсутствует среди упакованных материалов.",
+    "revision": 1,
+    "asset_sha256": {
+      "chicago-basin-smithsonian-401356.jpg": "f648f8f3e44a63c418368acfca87dee67321ae136fda210a35bc436206f5de1b"
+    }
   }
 ]
