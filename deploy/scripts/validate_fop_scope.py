@@ -2,6 +2,7 @@
 import argparse
 import csv
 from collections import Counter
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -129,7 +130,7 @@ def validate_numbered(index, numbered):
     return count
 
 
-def validate_drafts(index, numbered, directory, baseline=()):
+def validate_drafts(index, numbered, directory, baseline=(), review_artifacts=None):
     seen = {key: "existing content" for key in baseline}
     scopes = {(t["subject"], t["grade"], t["level"]): t for t in index["tracks"]}
     exact = {(t["subject"], t["grade"], t["level"]): set(t["content"]) | set(t["results"])
@@ -149,6 +150,10 @@ def validate_drafts(index, numbered, directory, baseline=()):
         for section in batch["source"]["sections"]:
             require(section in exact[key],
                     f"{path}: section outside subject/grade/level: {section}")
+        if review_artifacts is not None:
+            for item in batch["items"]:
+                review_artifacts[item["external_id"]] = (key, "knowledge", "independent-check",
+                    set(batch["source"]["sections"]), set(), review_digest(item))
     return dict(counts)
 
 
@@ -347,6 +352,38 @@ def baseline_ids():
     return ids
 
 
+
+def review_digest(item):
+    """Fingerprint the exact artifact text and metadata; cosmetic JSON formatting is immaterial."""
+    encoded = json.dumps(item, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False)
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
+def validate_review_artifacts(reviews, artifacts, practice):
+    """Require a repo artifact and the exact independently reviewed snapshot before counting a link."""
+    available = dict(artifacts)
+    for item in (practice or {}).get("items", []):
+        key = (item["subject"], item["grade"], item["level"])
+        require(item["id"] not in available, f"ambiguous artifact ID: {item['id']}")
+        available[item["id"]] = (key, item["kind"], item["verification"],
+            {item["section"]}, set(item.get("candidate_requirements", [])), review_digest(item))
+    for row in reviews:
+        artifact = row["artifact"]
+        found = available.get(artifact)
+        require(bool(found), f"reviewed artifact not found: {artifact}")
+        scope, kind, verification, sections, candidates, digest = found
+        require(scope == (row["subject"], row["grade"], row["level"])
+                and kind == row["kind"] and verification == row["verification"]
+                and any(related(row["section"], anchor) for anchor in sections),
+                f"reviewed artifact does not match scope, source or assessment: {artifact}")
+        require(bool(row.get("requirement"))
+                and (kind == "knowledge" or row["requirement"] in candidates),
+                f"review does not identify a valid artifact-to-requirement link: {artifact}")
+        require(row.get("artifact_sha256") == digest, f"reviewed artifact revision changed: {artifact}")
+        require(isinstance(row.get("review_notes"), str) and row["review_notes"].strip(),
+                f"missing review rationale: {artifact}")
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--scope", type=Path, default=SCOPE)
@@ -361,7 +398,8 @@ def main(argv=None):
         stats["numbered_sections"] = validate_numbered(index, numbered)
         inventory = json.loads((args.scope / "atomic-requirements.json").read_text(encoding="utf-8"))
         stats.update(validate_atomic(numbered, inventory, reviews))
-        stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
+        artifacts = {}
+        stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids(), artifacts))
         regional = json.loads((args.scope / "regional-sources.json").read_text(encoding="utf-8"))
         regional_sources = validate_regional_sources(numbered, regional)
         stats["regional_source_references"] = len(regional_sources)
@@ -373,6 +411,7 @@ def main(argv=None):
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
+        validate_review_artifacts(reviews, artifacts, practice)
         output = gap_report(numbered, inventory, reviews, practice, regional_slots) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:

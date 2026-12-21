@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, validate_regional_sources, validate_regional_text_slots
+from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, review_digest, validate_review_artifacts, validate_regional_sources, validate_regional_text_slots
 
 
 class ScopeTests(unittest.TestCase):
@@ -86,6 +86,39 @@ class ScopeTests(unittest.TestCase):
         regional[item["regional_reference"]]["grade"] = 10
         with self.assertRaisesRegex(InvalidScope, "invalid regional practice reference"):
             validate_practice(self.scope, numbered, practice, inventory, regional)
+
+    def test_review_must_match_exact_practice_and_revision(self):
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        item = next(i for i in practice["items"] if i["id"] == "g10-mathematics-practice-plane-common-line")
+        row = dict(subject=item["subject"], grade=item["grade"], level=item["level"],
+                   area="results", section=item["section"], verification=item["verification"],
+                   kind=item["kind"], revision=1, artifact=item["id"],
+                   requirement=item["candidate_requirements"][0], artifact_sha256=review_digest(item),
+                   review_notes="Check the decisive non-collinear-point argument.")
+        validate_review_artifacts([row], {}, practice)
+        for override, regex in (
+            ({"artifact": "missing"}, "not found"),
+            ({"grade": 9}, "does not match"),
+            ({"verification": "independent-check"}, "does not match"),
+            ({"requirement": "other"}, "valid artifact-to-requirement"),
+            ({"review_notes": ""}, "review rationale"),
+        ):
+            with self.assertRaisesRegex(InvalidScope, regex):
+                validate_review_artifacts([dict(row, **override)], {}, practice)
+        item["rubric"][0] += " changed"
+        with self.assertRaisesRegex(InvalidScope, "revision changed"):
+            validate_review_artifacts([row], {}, practice)
+
+    def test_knowledge_artifact_review_can_reference_a_narrower_locator(self):
+        item = {"external_id": "original-one", "card": {"title": "test"}}
+        row = dict(self.example(), artifact="original-one", section="150.5.2.1",
+                   requirement="g7-test-knowledge", artifact_sha256=review_digest(item),
+                   review_notes="Verified date and all distractors against a source.")
+        idx = {"original-one": (("history", 7, "basic"), "knowledge", "independent-check",
+                                {"150.5.2"}, set(), review_digest(item))}
+        validate_review_artifacts([row], idx, None)
+        with self.assertRaisesRegex(InvalidScope, "does not match"):
+            validate_review_artifacts([dict(row, section="150.6.1")], idx, None)
 
     def test_gap_report_keeps_drafts_and_reviews_distinct(self):
         numbered, inventory = self.atomic_example()

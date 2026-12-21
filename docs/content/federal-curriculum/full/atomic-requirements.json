@@ -26313,6 +26313,2149 @@
           "objective": "Описать собственные интересы в физико-технических специальностях без выставления оценки за выраженность мотивации."
         }
       ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-1-phenomena",
+          "kind": "knowledge",
+          "objective": "Классифицировать наблюдение как механическое, тепловое, электрическое, магнитное, световое или звуковое явление.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-1-units-scales",
+          "kind": "written",
+          "objective": "Перевести измеренный результат в СИ и объяснить связь эталона, шкалы, цены деления и точности.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-1-scientific-method",
+          "kind": "written",
+          "objective": "Отличить вопрос, проверяемую гипотезу, опыт и объяснение; назвать границу упрощённой модели.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.1.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-1-1-demo-direct-measure",
+          "kind": "written",
+          "objective": "По безопасной демонстрации сравнить получение прямых показаний аналоговым и цифровым прибором.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-1-1-demo-phenomena",
+          "kind": "written",
+          "objective": "По демонстрационной записи выделить наблюдаемый признак изучаемого явления и отличить его от объяснения.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.1.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-1-2-lab-size-volume-time",
+          "kind": "lab",
+          "objective": "Снять и записать показания приборов расстояния, времени и объёма; для формы без готовой формулы обосновать оценку по сетке.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-1-2-lab-small-size",
+          "kind": "lab",
+          "objective": "Получить оценку малого размера по серии одинаковых объектов и указать источник погрешности.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-1-2-lab-hypothesis",
+          "kind": "lab",
+          "objective": "Сравнить безопасные школьные наблюдения для двух условий и установить, подтвердилось ли предположение.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-2-particle-model",
+          "kind": "knowledge",
+          "objective": "Сопоставить наблюдения с атомно-молекулярным строением, тепловым движением и межчастичным взаимодействием.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-2-states-water",
+          "kind": "written",
+          "objective": "Сравнить свойства трёх состояний вещества через расположение и движение частиц, выделив особенность воды.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.2.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-2-1-demo-particles",
+          "kind": "written",
+          "objective": "Отличить наблюдаемое броуновское движение или диффузию от вывода о невидимых частицах.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.2.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-2-2-lab-expansion-attraction",
+          "kind": "lab",
+          "objective": "Сравнить признаки расширения газа и молекулярного притяжения на одобренной школьной установке.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-2-2-photo-size-estimate",
+          "kind": "written",
+          "objective": "Оценить характерный размер по предоставленным масштабированным изображениям и объяснить ограничение оценки.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.3",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-3-kinematic-description",
+          "kind": "written",
+          "objective": "Различить путь и перемещение, найти среднюю скорость, прочитать график движения и учесть параллельное движение системы отсчёта.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-3-inertia-density",
+          "kind": "written",
+          "objective": "Связать изменение скорости с взаимодействием, отличить инертность от плотности и применить объёмную, поверхностную либо линейную плотность.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-3-forces-weight",
+          "kind": "written",
+          "objective": "Различить вес и силу тяжести, объяснить невесомость; найти равнодействующую коллинеарных сил.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-3-elasticity-friction",
+          "kind": "written",
+          "objective": "Применить линейную модель упругости в допустимой области и отличить покой, скольжение и вязкое трение.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.3.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-3-1-demo-motion-forces",
+          "kind": "written",
+          "objective": "Из демонстрации достать признаки изменения скорости, инерции или компенсации коллинеарных сил.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.3.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-3-2-lab-motion-density",
+          "kind": "lab",
+          "objective": "По школьным измерениям определить скорость или плотность твёрдого тела и проверить согласованность единиц.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-3-2-lab-force-dependence",
+          "kind": "lab",
+          "objective": "Проверить закономерность для пружины или трения и связать вывод с измеренными величинами.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.4",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-4-pressure-transfer",
+          "kind": "written",
+          "objective": "Рассчитать давление при заданной площади и объяснить действие закона Паскаля в модели жидкости или газа.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-4-hydrostatics",
+          "kind": "written",
+          "objective": "Сравнить давления по глубине и связать с гидростатическим парадоксом, сообщающимися сосудами или моделью водоснабжения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-4-atmosphere",
+          "kind": "written",
+          "objective": "Объяснить наличие атмосферного давления и его изменение с высотой по показаниям барометрических приборов или готовым данным.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-4-buoyancy",
+          "kind": "written",
+          "objective": "Предсказать положение тела в жидкости или газе, сравнив силы и плотности; отметить роль доступа жидкости под тело.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.4.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-4-1-demo-pressure-flow",
+          "kind": "written",
+          "objective": "По демонстрации объяснить передачу давления, сифон или работу гидравлической модели.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-4-1-demo-buoyancy",
+          "kind": "written",
+          "objective": "Сравнить условия погружения и объяснить, чем обусловлено изменение выталкивающей силы.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.4.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-4-2-lab-buoyancy",
+          "kind": "lab",
+          "objective": "Из школьных измерений оценить выталкивающую силу и проверить выбранную зависимость от объёма, массы тела или среды.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-4-2-lab-float-design",
+          "kind": "lab",
+          "objective": "Представить наблюдения для учебной модели ареометра или лодки и отделить экспериментальный предел от предположения.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.5",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-5-work-power",
+          "kind": "written",
+          "objective": "Вычислить работу сонаправленной или противоположно направленной силы и различить работу и скорость её совершения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-5-simple-machines",
+          "kind": "written",
+          "objective": "Для простого механизма связать момент, равновесие, выигрыши в силе и перемещении и реальные потери.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-5-mechanical-energy",
+          "kind": "written",
+          "objective": "Распознать превращения механической энергии и проверить применимость её сохранения.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.5.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-5-1-demo-machines",
+          "kind": "written",
+          "objective": "Определить по демонстрации вид простого механизма и ожидаемый обмен силы на перемещение.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.3.5.2",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-c-154-3-5-2-lab-machines",
+          "kind": "lab",
+          "objective": "Под наблюдением исследовать равновесие рычага, работу блока или КПД учебной механической установки.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-c-154-3-5-2-lab-energy",
+          "kind": "lab",
+          "objective": "Сравнить механическую энергию в двух состояниях школьной системы и оценить, согласуются ли данные с моделью сохранения.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "154.6.4.1",
+      "requirements": [
+        {
+          "id": "g7-phy-adv-r-01-terms-method",
+          "kind": "knowledge",
+          "objective": "Выбрать подходящие понятия для наблюдения, гипотезы, эксперимента и модели на примере школьного исследования.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-01-terms-material-motion",
+          "kind": "knowledge",
+          "objective": "Распознать агрегатное состояние, траекторию, деформацию, невесомость и сообщающиеся сосуды по описанию обычных явлений.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-02-phenomena-identify",
+          "kind": "knowledge",
+          "objective": "Различить по наблюдениям диффузию, инерцию, изменение скорости, равновесие, плавание и превращения механической энергии.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-03-real-world-abstraction",
+          "kind": "written",
+          "objective": "Перевести бытовое наблюдение о движении, трении, плавании или рычаге в физическую задачу и указать, какие детали можно отбросить.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-04-quantities-units",
+          "kind": "knowledge",
+          "objective": "Соотнести обозначение и единицу СИ с величиной из школьной механики, гидростатики или измерений.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-04-quantity-graph",
+          "kind": "written",
+          "objective": "Построить и объяснить график одной измеряемой зависимости; обозначить величины и подписать единицы на обеих осях.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-05-laws-formulation",
+          "kind": "written",
+          "objective": "Записать выбранное правило или закон словами и формулой, назвав условия применения; различить силы, давления или энергии.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-06-model",
+          "kind": "written",
+          "objective": "Выбрать простую модель для реального объекта, указать существенные свойства и объяснить, что ограничивает модель.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-07-infer-causal",
+          "kind": "written",
+          "objective": "Связать наблюдение с причиной, опираясь на изученный закон, и дать грубую оценку масштаба величины при необходимости.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              5027,
+              5027
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-08-solve-multistep",
+          "kind": "written",
+          "objective": "Записать краткое условие и решить задачу в несколько действий с обоснованным выбором модели.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5027,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-08-solve-check",
+          "kind": "written",
+          "objective": "Отделить лишние данные от недостающих, найти нужное справочное значение, сверить размерность и реалистичность ответа.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5027,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-09-hypothesis",
+          "kind": "written",
+          "objective": "Сформулировать проверяемую гипотезу и предсказать различимый результат двух возможных исходов исследования.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-10-observe-setup",
+          "kind": "lab",
+          "objective": "Под наблюдением выбрать оборудование для простого опыта, зарегистрировать наблюдение и отдельно сформулировать вывод.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-r-11-direct-measure",
+          "kind": "lab",
+          "objective": "Выбрать аналоговый или цифровой прибор, провести серию прямых измерений в одинаковых условиях и записать показания с единицами.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-r-11-indirect-measure",
+          "kind": "lab",
+          "objective": "Из школьных измерений вычислить косвенную величину, использовать среднее серии и оценить точность результата.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-r-12-design-variable",
+          "kind": "lab",
+          "objective": "С учителем поставить вопрос о зависимости и на безопасной установке следить за изменяемой, измеряемой и контролируемыми величинами.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-r-12-plot-and-conclude",
+          "kind": "written",
+          "objective": "По своим или предоставленным данным построить таблицу и график, учесть рассеяние и ограничить вывод проверенным диапазоном.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-13-lab-safety",
+          "kind": "lab",
+          "objective": "Продемонстрировать соблюдение правил работы с допущенным учителем лабораторным оборудованием.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g7-phy-adv-r-14-read-instruments",
+          "kind": "knowledge",
+          "objective": "Соотнести весы, термометр, динамометр или барометр с физическим принципом их работы.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-15-technology-principles",
+          "kind": "written",
+          "objective": "Объяснить действие выбранного водопровода, простого механизма, насоса или измерителя давления по его описанию.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-16-apply-diagram",
+          "kind": "written",
+          "objective": "Найти на схеме измерителя или механизма необходимые элементы и использовать их для ответа на прикладной вопрос.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              5028,
+              5028
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-17-safety-environment",
+          "kind": "written",
+          "objective": "Обосновать безопасное или экологичное решение бытовой ситуации с помощью изученного физического эффекта.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 17,
+            "pdf_pages": [
+              5028,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-18-source-screen",
+          "kind": "written",
+          "objective": "Составить поисковый запрос, сравнить независимые источники и указать, что в спорном утверждении требует проверки.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 18,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-19-source-transform",
+          "kind": "written",
+          "objective": "Сделать краткие заметки и преобразовать данные из текста в схему, график или таблицу без искажения смысла.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-20-write-report",
+          "kind": "written",
+          "objective": "Подготовить объяснение учебного результата, разделяя собственные наблюдения и сведения из двух или трёх источников.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 20,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g7-phy-adv-r-20-present-report",
+          "kind": "oral",
+          "objective": "Представить исследовательский вывод по наглядному материалу и ответить на уточнение учителя.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 20,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          },
+          "scope_limitation": "Подготовленный текст не заменяет наблюдение выступления и ответа на уточняющий вопрос."
+        },
+        {
+          "id": "g7-phy-adv-r-21-group-contribution",
+          "kind": "field",
+          "objective": "Во время школьной групповой работы соблюдать согласованные обязанности и по наблюдаемому ходу работы оценить свой вклад.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.1",
+            "paragraph_index": 21,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          },
+          "scope_limitation": "Категория означает наблюдаемую проектную работу; самостоятельный текст не подтверждает вклад в группу."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.1",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-1-mkt-states",
+          "kind": "written",
+          "objective": "Объяснить свойства фаз и различие кристаллического и аморфного состояния через модель частиц; указать, чем объясняются свойства графена и алмаза.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-capillary-and-gas",
+          "kind": "written",
+          "objective": "Различить поверхностное натяжение, смачивание и капиллярность; объяснить качественное влияние объёма и температуры на давление газа.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-temperature-energy",
+          "kind": "written",
+          "objective": "Сопоставить температуру с тепловым движением, перевести шкалы и объяснить изменение внутренней энергии посредством работы или теплопередачи.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-heat-transfer-balance",
+          "kind": "written",
+          "objective": "Различить способы теплопередачи и составить тепловой баланс; объяснить, когда упрощённая модель охлаждения уместна.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-phase-change-humidity",
+          "kind": "written",
+          "objective": "Проанализировать график фазового перехода или оценить теплоту и влажность по заданным данным, учитывая давление и насыщение.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-heat-machines-efficiency",
+          "kind": "written",
+          "objective": "Оценить теплоту сгорания, КПД тепловой машины или потери теплосети и объяснить границу модели и экологический компромисс.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.1.1",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-1-1-demo-thermal-properties",
+          "kind": "written",
+          "objective": "По демонстрационным наблюдениям различить фазовые и поверхностные эффекты, расширение и теплопередачу.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-1-demo-thermal-energy",
+          "kind": "written",
+          "objective": "Объяснить различие нагревания при работе и нагревания при теплообмене по видеозаписи или школьной демонстрации.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.1.2",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-1-2-lab-thermal-sensor",
+          "kind": "lab",
+          "objective": "Сравнить шкалу и датчик, зафиксировать тепловую зависимость и оценить повторяемость измерений.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-2-lab-thermal-process",
+          "kind": "lab",
+          "objective": "Под наблюдением исследовать допустимый тепловой процесс: расширение, теплообмен, испарение или изменение тепловых свойств.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-1-2-lab-heat-quantities",
+          "kind": "lab",
+          "objective": "По разрешённым школьным измерениям оценить теплоёмкость, тепловые потери, относительную влажность или теплоту плавления.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.2",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-2-electrostatic-law",
+          "kind": "written",
+          "objective": "Связать электризацию, два знака заряда, закон Кулона, напряжённость и качественную суперпозицию полей.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-transport-and-safety",
+          "kind": "knowledge",
+          "objective": "Различить носители в средах, проводник, диэлектрик и полупроводник; классифицировать действия тока и функцию защиты.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-dc-circuit",
+          "kind": "written",
+          "objective": "Прочитать и рассчитать учебную цепь, применив закон Ома, правила соединения и, при необходимости, правила Кирхгофа.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-source-and-power",
+          "kind": "written",
+          "objective": "Найти ЭДС или параметры полной цепи по данным и оценить работу, мощность или тепловой эффект тока.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-magnetic-field",
+          "kind": "written",
+          "objective": "Объяснить поле постоянного магнита и тока, направление силы на проводник и принцип школьной модели электродвигателя.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-induction-energy",
+          "kind": "written",
+          "objective": "Определить направление индукционного эффекта в учебной модели и сравнить способы получения электричества по принципу и последствиям.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.2.1",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-2-1-demo-electric",
+          "kind": "written",
+          "objective": "Интерпретировать демонстрацию электризации, прибора, действия тока или магнитного поля без повторения опасных опытов.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-1-demo-induction",
+          "kind": "written",
+          "objective": "По данным демонстрации отличить действие магнитного поля на проводник от индукционного возникновения тока.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.4.2.2",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-c-154-4-2-2-lab-low-voltage",
+          "kind": "lab",
+          "objective": "Под наблюдением измерить параметры учебной низковольтной цепи и проверить связь тока, напряжения и сопротивления.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-2-lab-circuit-laws",
+          "kind": "lab",
+          "objective": "Сопоставить измерения школьной цепи с правилами соединения, законом Ома или ожидаемой нелинейной характеристикой.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-2-lab-magnetism-and-induction",
+          "kind": "lab",
+          "objective": "В существующей школьной установке сравнить наблюдения магнитного взаимодействия, маломощного мотора или индукционного эффекта.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-c-154-4-2-2-lab-electrical-energy",
+          "kind": "lab",
+          "objective": "По безопасным школьным измерениям оценить мощность, работу тока или КПД учебной установки; предъявить данные и оценку точности.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "154.6.4.2",
+      "requirements": [
+        {
+          "id": "g8-phy-adv-r-01-terms-thermal-electro",
+          "kind": "knowledge",
+          "objective": "Применить понятия модели вещества, насыщения пара, заряда, электрического или магнитного поля к коротким ситуациям.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-02-phenomena-identify",
+          "kind": "knowledge",
+          "objective": "По признакам отличить фазовый переход, капиллярное явление, способ теплопередачи, электризацию или магнитное взаимодействие.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              5029,
+              5029
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-03-real-world-abstraction",
+          "kind": "written",
+          "objective": "Объяснить природный пример теплового, электрического или магнитного явления, выделив определяющие факторы.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              5029,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-04-quantities-units",
+          "kind": "knowledge",
+          "objective": "Соотнести обозначения и единицы с теплотехническими и электрическими величинами, включая ЭДС и удельное сопротивление.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-04-quantity-graph",
+          "kind": "written",
+          "objective": "Самостоятельно построить график тепловой зависимости или вольт-амперной характеристики и объяснить его форму.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-05-laws-thermal",
+          "kind": "written",
+          "objective": "Выбрать принцип теплового баланса или сохранения энергии, записать его и проверить границы применимости.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-05-laws-electrical",
+          "kind": "written",
+          "objective": "Записать применимый закон электростатики или цепи, сопоставив физические допущения со знаками и формулой.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-06-model",
+          "kind": "written",
+          "objective": "Выбрать модель теплообмена, вещества или электрической цепи и указать, какие детали она упрощает.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-07-infer-causal",
+          "kind": "written",
+          "objective": "Построить объяснение явления с причинной связью и проверить численную оценку характерной величины.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-08-solve-multistep",
+          "kind": "written",
+          "objective": "Решить тепловую или электрическую задачу с несколькими уравнениями, включая обоснование модели и необходимые промежуточные расчёты.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-08-solve-check",
+          "kind": "written",
+          "objective": "Проверить единицы и правдоподобие расчёта, отличить недостаточные данные от лишних и при необходимости применить графический метод.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-09-hypothesis",
+          "kind": "written",
+          "objective": "Предложить проверяемый способ ответить на физический вопрос и объяснить, какой результат различал бы две гипотезы.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              5030,
+              5030
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-10-observe-thermal",
+          "kind": "lab",
+          "objective": "В школьном опыте сравнить наблюдения теплового или капиллярного эффекта и записать вывод в связи с гипотезой.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              5030,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-10-observe-electric-magnetic",
+          "kind": "lab",
+          "objective": "При наблюдении безопасного школьного электрического или магнитного опыта установить, какой признак изменился при изменении условия.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              5030,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-11-direct-measure",
+          "kind": "lab",
+          "objective": "Снять серию показаний школьных приборов температуры, влажности, силы тока или напряжения и обосновать выбор прибора.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-11-indirect-measure",
+          "kind": "lab",
+          "objective": "Из измеренных величин вычислить сопротивление, теплоёмкость, работу или мощность с оценкой точности.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-12-design-variable",
+          "kind": "lab",
+          "objective": "Проверить тепловую или электрическую зависимость в школьной установке; сформулировать гипотезу, выбор измерений и порядок сравнения.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-12-plot-and-conclude",
+          "kind": "written",
+          "objective": "Отразить теплообмен или зависимость в цепи таблицей и графиком, оценив неопределённость вывода.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-13-lab-safety",
+          "kind": "lab",
+          "objective": "Соблюдать проверяемые учителем правила безопасной работы с лабораторным оборудованием, включая учебные низковольтные цепи.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g8-phy-adv-r-14-device-principles",
+          "kind": "written",
+          "objective": "По описанию объяснить работу теплообменного, измерительного, защитного или магнитного устройства, не вмешиваясь в реальное устройство.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-15-recognize-schematic",
+          "kind": "knowledge",
+          "objective": "Выбрать по обозначениям подходящую схему прибора или электрической цепи.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-15-draw-schematic",
+          "kind": "written",
+          "objective": "Самостоятельно составить схему последовательной или параллельной школьной цепи и обозначить измерительные приборы.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-16-safety-environment",
+          "kind": "written",
+          "objective": "Обосновать безопасное использование устройства или уменьшение тепловых потерь на физической модели ситуации.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-17-source-screen",
+          "kind": "written",
+          "objective": "Сравнить дополнительные источники по физическому вопросу и объяснить, почему конкретное утверждение вызывает сомнение.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 17,
+            "pdf_pages": [
+              5031,
+              5031
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-18-source-transform",
+          "kind": "written",
+          "objective": "Перенести сведения из справочного материала в собственную таблицу, схему или конспект с корректными подписями.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 18,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-19-write-report",
+          "kind": "written",
+          "objective": "Сопоставить результаты проекта с данными нескольких источников и оформить информативный короткий текст.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g8-phy-adv-r-19-present-report",
+          "kind": "oral",
+          "objective": "Объяснить ход и вывод исследования аудитории, сопровождая выступление подходящей визуализацией.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          },
+          "scope_limitation": "Подготовленный текст не заменяет наблюдение выступления и ответа на уточняющий вопрос."
+        },
+        {
+          "id": "g8-phy-adv-r-20-group-contribution",
+          "kind": "field",
+          "objective": "Выполнить согласованную роль в школьном проекте, отследить план, обсудить исправления и оценить собственный вклад.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.2",
+            "paragraph_index": 20,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          },
+          "scope_limitation": "Категория означает наблюдаемую проектную работу; самостоятельный текст не подтверждает вклад в группу."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-1-reference-vectors",
+          "kind": "written",
+          "objective": "Описать движение относительно выбранной системы отсчёта и связать таблицу, график, формулу и проекции вектора.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-accelerated-motion",
+          "kind": "written",
+          "objective": "Различить среднюю и мгновенную скорости, определить ускорение или перемещение и интерпретировать график равноускоренного движения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-motion-plane-circle",
+          "kind": "written",
+          "objective": "Сравнить направления скорости и ускорения в учебной модели движения на плоскости или по окружности и связать линейную и угловую величины.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-newton-friction",
+          "kind": "written",
+          "objective": "Построить диаграмму сил и решить модель взаимодействия по законам Ньютона с учётом упругости или трения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-bernoulli-gravity",
+          "kind": "written",
+          "objective": "Сравнить качественную модель потока около профиля и модель гравитационной орбиты, указав ограничения каждого объяснения.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-equilibrium-moments",
+          "kind": "written",
+          "objective": "Проверить условия равновесия и объяснить устойчивость или положение центра тяжести на схеме.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-momentum-energy",
+          "kind": "written",
+          "objective": "Выбрать баланс импульса или механической энергии в задаче о столкновении, пружине или трении и объяснить условия применимости.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.1.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-1-1-demo-kinematics",
+          "kind": "written",
+          "objective": "Из демонстрационных данных выделить наблюдаемые признаки движения, равновесия или взаимодействия.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-1-demo-conservation",
+          "kind": "written",
+          "objective": "По демонстрации сравнить предполагаемое сохранение импульса и энергии с доступными измерениями.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.1.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-1-2-lab-kinematics",
+          "kind": "lab",
+          "objective": "По данным школьной тележки или безопасного движения определить ускорение либо проверить зависимость пути от времени.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-1-2-lab-force-work",
+          "kind": "lab",
+          "objective": "Под наблюдением измерить трение, жёсткость или работу силы, оценив разброс повторных измерений.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-2-oscillations",
+          "kind": "written",
+          "objective": "По графику отличить свободные, затухающие и вынужденные колебания, найти характеристики и объяснить резонанс.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-2-pendulums",
+          "kind": "written",
+          "objective": "Сравнить от чего зависит период разных моделей маятника и как в них перераспределяется механическая энергия.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-2-waves-sound",
+          "kind": "written",
+          "objective": "Сопоставить тип механической волны с направлением колебаний и объяснить связь частоты, длины волны, скорости и звукового наблюдения.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.2.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-2-1-demo-waves",
+          "kind": "written",
+          "objective": "По демонстрации различить резонанс, интерференцию, дифракцию или зависимость высоты звука от частоты.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.2.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-2-2-lab-pendulum",
+          "kind": "lab",
+          "objective": "Снять в безопасном школьном опыте серию периодов, проверить одну зависимость и обсудить чувствительность измерений.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.3",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-3-em-spectrum",
+          "kind": "knowledge",
+          "objective": "Соотнести области электромагнитного спектра с их свойствами и гражданскими применениями связи.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-3-optical-waves",
+          "kind": "written",
+          "objective": "Пояснить, когда для света нужна волновая модель, различив интерференцию и дифракцию по наблюдаемому признаку.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.3.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-3-1-demo-em-optics",
+          "kind": "written",
+          "objective": "По безопасной демонстрации интерпретировать волновой эффект и сформулировать ограничение используемой модели.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.3.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-3-2-lab-em-optics",
+          "kind": "lab",
+          "objective": "Записать наблюдения безопасной школьной оптической установки или учебной демонстрации свойств радиоволн без настройки передатчиков.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.4",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-4-rays-and-mirrors",
+          "kind": "written",
+          "objective": "Построить лучевую схему отражения, тени или затмения, обозначая плоскость зеркала или границы модели.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-4-refraction",
+          "kind": "written",
+          "objective": "Интерпретировать преломление и полное внутреннее отражение по схеме и связать эффект с гражданским применением световода.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-4-lenses-systems",
+          "kind": "written",
+          "objective": "Рассчитать или построить изображение тонкой линзы и объяснить одну оптическую систему на схеме.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-4-color-dispersion",
+          "kind": "written",
+          "objective": "Различить дисперсию, сложение цветов света и цвет, наблюдаемый после фильтра.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.4.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-4-1-demo-rays-and-spectrum",
+          "kind": "written",
+          "objective": "Интерпретировать запись опыта по геометрической оптике или цвету, не направляя световые пучки на глаза.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.4.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-4-2-lab-refraction-and-lens",
+          "kind": "lab",
+          "objective": "В школьной оптической установке сравнить углы или оценить фокусное расстояние с указанием погрешности.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-4-2-lab-color",
+          "kind": "lab",
+          "objective": "Показать наблюдаемое различие цветов при работе с безопасными школьными фильтрами или дисперсионным элементом.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.5",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-5-atomic-spectra",
+          "kind": "written",
+          "objective": "Сопоставить атомные модели с наблюдениями и объяснить дискретный спектр переходами между энергетическими состояниями.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-5-nucleus-decay",
+          "kind": "knowledge",
+          "objective": "Распознать нуклонный состав, изотопы, виды естественных излучений и смысл периода полураспада по готовым данным.",
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-5-nuclear-conservation",
+          "kind": "written",
+          "objective": "Проверить сохранение массового и зарядового чисел в готовом учебном уравнении; описать различие синтеза и деления на уровне понятий.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-5-radiation-and-energy-context",
+          "kind": "knowledge",
+          "objective": "Различить естественный фон, радиационную защиту и мирные энергетические применения без действий с источниками.",
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.5.1",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-5-1-demo-spectra-traces",
+          "kind": "written",
+          "objective": "Сравнить готовые спектрограммы, изображения следов и результаты демонстрационного счёта по указанным признакам.",
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.5.2",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-5-2-practical-spectrum-data",
+          "kind": "written",
+          "objective": "Интерпретировать готовые спектры, фотографии треков или анонимную запись измерений фона; не считать это практикой с источниками.",
+          "verification_method": "rubric",
+          "scope_limitation": "Только готовые изображения или предоставленные записи; не оценивать как работу с источниками излучения."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "154.5.6",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-c-154-5-6-synthesis-problems",
+          "kind": "written",
+          "objective": "Решить задачу на несколько разделов и дать физическое объяснение повседневной ситуации.",
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-6-research-practicum",
+          "kind": "lab",
+          "objective": "Запланировать допустимое школьное исследование, объяснить выбор измерений и представить данные и ограничения вывода.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-c-154-5-6-project-review",
+          "kind": "oral",
+          "objective": "Представить проект, связав вывод с наблюдениями и ответив на содержательное уточнение.",
+          "verification_method": "teacher-observation",
+          "scope_limitation": "Подготовленный текст не заменяет наблюдение выступления и ответа на уточняющий вопрос."
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "154.6.4.3",
+      "requirements": [
+        {
+          "id": "g9-phy-adv-r-01-terms-mechanics-waves",
+          "kind": "knowledge",
+          "objective": "Различить понятия системы отсчёта, перегрузки, центра тяжести, звука, волны и областей электромагнитного спектра.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-01-terms-optics-nuclear",
+          "kind": "knowledge",
+          "objective": "По учебному описанию различить оптические эффекты, виды спектров и базовые характеристики ядра и естественного фона.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-02-phenomena-identify",
+          "kind": "knowledge",
+          "objective": "По данным или описанию отличить виды движения, колебания и волны, световые эффекты и естественные квантовые явления.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-03-real-world-abstraction",
+          "kind": "written",
+          "objective": "Из природного примера выделить физический эффект и существенные параметры; отделить научное объяснение от бытового описания.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              5032,
+              5032
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-04-quantities-units",
+          "kind": "knowledge",
+          "objective": "Соотнести обозначения и единицы с кинематическими, энергетическими, волновыми и оптическими величинами.",
+          "verification_method": "independent-check",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5032,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-04-quantity-graph",
+          "kind": "written",
+          "objective": "Построить и объяснить график движения, колебаний или оптической зависимости, подписав оси и единицы.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              5032,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-05-laws-mechanics",
+          "kind": "written",
+          "objective": "Применить подходящий закон динамики, тяготения, импульса или механической энергии и записать ограничения принятой модели.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-05-laws-optics-nuclear",
+          "kind": "written",
+          "objective": "Показать связь формулировки и математической записи закона оптики или сохранения массового и зарядового чисел в заданном учебном примере.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-06-model",
+          "kind": "written",
+          "objective": "Построить идеализированную схему явления, указать допущения и объяснить, какие наблюдения модель может описать.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-07-infer-causal",
+          "kind": "written",
+          "objective": "Объяснить практический пример причинной цепочкой из нескольких шагов и проверить порядок величины при необходимости.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-08-solve-multistep",
+          "kind": "written",
+          "objective": "Развернуто решить задачу, обосновав модель и метод; проверить результат посредством размерности, графика или оценки масштаба.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-08-solve-data",
+          "kind": "written",
+          "objective": "Распознать недостающие и лишние данные, указать справочные значения и проверить соответствие итоговых единиц вопросу.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-09-hypothesis",
+          "kind": "written",
+          "objective": "Оценить воспроизводимость предложенного порядка исследования и объяснить, согласуется ли результат с гипотезой.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              5033,
+              5033
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-10-observe-mechanics-optics",
+          "kind": "lab",
+          "objective": "В школьном опыте с низким риском установить, какое наблюдение подтверждает гипотезу о движении, колебаниях или световом явлении.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              5033,
+              5034
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-r-10-observe-spectra",
+          "kind": "written",
+          "objective": "Сопоставить готовые изображения линейчатого и непрерывного спектров и указать различающий наблюдаемый признак.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              5033,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-11-direct-measure",
+          "kind": "lab",
+          "objective": "По серии прямых измерений определить среднее и оценить точность, объяснив выбор измерительного средства.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-r-12-indirect-measure",
+          "kind": "lab",
+          "objective": "Планировать безопасное школьное косвенное измерение механической или оптической величины и объяснить влияние погрешности исходных измерений.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-r-12-background-data",
+          "kind": "written",
+          "objective": "Интерпретировать предоставленную серию показаний естественного фона и объяснить ограничение такого сравнения.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Только готовые изображения или предоставленные записи; не оценивать как работу с источниками излучения."
+        },
+        {
+          "id": "g9-phy-adv-r-13-design-variable",
+          "kind": "lab",
+          "objective": "Под наблюдением проверить выбранную связь в механике, индукции, оптике или колебаниях, обосновав план измерения и вывод.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-r-13-provided-traces",
+          "kind": "written",
+          "objective": "Сопоставить предоставленные изображения следов частиц по подготовленной шкале, описывая неопределённость без работы с источниками.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Только готовые изображения или предоставленные записи; не оценивать как работу с источниками излучения."
+        },
+        {
+          "id": "g9-phy-adv-r-13-plot-and-conclude",
+          "kind": "written",
+          "objective": "Построить таблицу и график проверяемой зависимости и отметить, какие выводы данные допускают, а какие нет.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-14-lab-safety",
+          "kind": "lab",
+          "objective": "Показать соблюдение правил школьной лаборатории на безопасной проверке, не используя опасные источники света или излучения.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          },
+          "scope_limitation": "Личное выполнение фиксирует учитель на допустимом школьном оборудовании; анализ файла подтверждает только обработку данных."
+        },
+        {
+          "id": "g9-phy-adv-r-15-device-principles",
+          "kind": "written",
+          "objective": "Объяснить работу выбранного гражданского измерительного или оптического прибора по учебной схеме.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-15-draw-optics",
+          "kind": "written",
+          "objective": "Построить и обосновать ход лучей в модели плоского зеркала или собирающей линзы.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-16-safety-environment",
+          "kind": "written",
+          "objective": "Обосновать бытовое решение по безопасному или экологичному использованию приборов с помощью изученной физики.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-17-source-screen",
+          "kind": "written",
+          "objective": "Сформулировать запрос, выбрать надёжный справочный источник и объяснить процедуру проверки спорного сообщения.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 17,
+            "pdf_pages": [
+              5034,
+              5034
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-18-source-transform",
+          "kind": "written",
+          "objective": "Преобразовать сведения из источника в таблицу, краткий текст, диаграмму или схему с сохранением контекста и единиц.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 18,
+            "pdf_pages": [
+              5034,
+              5035
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-19-write-report",
+          "kind": "written",
+          "objective": "Составить письменный отчёт по нескольким источникам с отдельным описанием данных, объяснения и ограничений.",
+          "verification_method": "rubric",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              5035,
+              5035
+            ]
+          }
+        },
+        {
+          "id": "g9-phy-adv-r-19-present-report",
+          "kind": "oral",
+          "objective": "Представить исследование аудитории и ответить на вопрос о доказательности вывода, используя подходящую визуализацию.",
+          "verification_method": "teacher-observation",
+          "locator": {
+            "reference": "154.6.4.3",
+            "paragraph_index": 19,
+            "pdf_pages": [
+              5035,
+              5035
+            ]
+          },
+          "scope_limitation": "Подготовленный текст не заменяет наблюдение выступления и ответа на уточняющий вопрос."
+        }
+      ]
     }
   ]
 }
