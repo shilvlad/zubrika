@@ -14399,5 +14399,61 @@
     "revision": 1,
     "artifact_sha256": "68abdd1ec1336918645c4839749278b2a016e303fa6df33c53ae00e0385301d4",
     "review_notes": "Условие и рубрика теперь спрашивают именно момент отправки, а не момент получения. В момент 31 декабря 22:40 UTC станция UTC+5 показывает 1 января 03:40, станция UTC−4 — 31 декабря 18:40. Через ровно 3 часа ответ отправлен 1 января в 01:40 UTC. Длительность доставки не требуется, смена даты и обе конверсии явно проверяются."
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "advanced",
+    "section": "122.9.6.2",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g10-history-advanced-practice-civilian-dessau-school-building-functions",
+    "requirement": "g10-hist-adv-res-world-heritage-description",
+    "revision": 1,
+    "artifact_sha256": "8201c9cd53f538ce1eba8a0a7addff72e5138de01a316410990c1d1a1f23e5b6",
+    "review_notes": "Stiftung Bauhaus Dessau подтверждает работающие как единый комплекс разные корпуса и остеклённое рабочее крыло, Bauhaus Archiv и музейная выставка — связь мастерских с промышленным проектированием. Теперь историческая связь выделенного крыла с практикой обучения явно обязательна; визуальный комментарий сам по себе недостаточен."
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "advanced",
+    "section": "122.9.6.3",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g10-history-advanced-practice-civilian-lange-misapplied-caption-external-check",
+    "requirement": "g10-hist-adv-res-apply-source-method",
+    "revision": 1,
+    "artifact_sha256": "a208bd7b2ce2fb019db88e4ee534b33437ed0a229e75786fddd151bf2d5ca15b",
+    "review_notes": "LOC 2017759646 подтверждает правильный LC-USF34-001813-C и соответствующий отпечаток LOT 344; LC-USF34-1790-C является идентификатором исходной фотографии чужой этикетки. Ученик реально сопоставляет два идентификатора, не путая LOT с единичным номером и не приписывая проверке вывод об изображении."
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "advanced",
+    "section": "122.9.7.4",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g11-history-advanced-practice-civilian-europe-integration-many-milestones",
+    "requirement": "g11-hist-adv-res-separate-process-stages",
+    "revision": 1,
+    "artifact_sha256": "66d6ad5d8b32a6fa69f82f11afa03a20841dc0c1f81df69ba2e04d306b91ecc6",
+    "review_notes": "Римский договор, ст. 2, и EUR-Lex по ЕЭС подтверждают задачу общего рынка, Маастрихт Title V — расширение сотрудничества за пределы экономики, Совет ЕС — ввод евро для электронных расчётов 1999 и наличных 2002. Все требуемые основанием этапов изменения теперь даны в материале и различены с датами."
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "advanced",
+    "section": "122.9.7.2",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g11-history-advanced-practice-civilian-tarkovsky-solaris-cannes-evidence",
+    "requirement": "g11-hist-adv-res-artist-international-contribution",
+    "revision": 1,
+    "artifact_sha256": "41499429291227189926f921b58f506eee19a1d62ba7bf5ff58294a63d625582",
+    "review_notes": "Официальная программа Cannes и карточка отмечают основной конкурс, список 1972 — Jury’s Special Grand Prix. Оба независимых показателя профессионального отклика присутствуют в самом задании; рубрика отделяет выбор фестиваля от решения жюри и массовой реакции."
   }
 ]
