@@ -114,6 +114,106 @@
       ],
       "verification": "teacher-observation",
       "requires_regional_edition": true
+    },
+    {
+      "id": "g9-mathematics-practice-sight-lines",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.5.3",
+      "kind": "written",
+      "prompt": "С тротуара на расстоянии 18 м от стены верх здания виден под углом 38° к горизонтали. Глаза наблюдателя на высоте 1,6 м. Нарисуй схему, вычисли высоту здания до десятых долей метра и назови допущение о поверхности.",
+      "rubric": [
+        "На схеме 18 м — горизонтальный катет; высота над глазами найдена как 18·tan 38°.",
+        "Получена высота около 15,7 м с учётом 1,6 м.",
+        "Указано, что тротуар у здания и у наблюдателя на одном уровне."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-solve-right-triangle",
+        "g9-math-geometry-model-real-problem"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-coordinate-crossings",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Окружность имеет центр (1; −2) и радиус 5. Прямая проходит через точки (−4; 1) и (6; 1). Запиши оба уравнения, найди точки пересечения и длину вырезанной хордой части прямой.",
+      "rubric": [
+        "Записаны (x−1)²+(y+2)²=25 и y=1.",
+        "После подстановки получены точки (−3; 1) и (5; 1).",
+        "Длина хорды равна 8; показано, как она найдена."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-line-circle-equations",
+        "g9-math-geometry-coordinate-intersections",
+        "g9-math-geometry-coordinate-method"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-park-triangle",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "От входа в парк до двух фонтанов 80 и 120 м, угол между направлениями 60°. Найди кратчайшее расстояние между фонтанами, если между ними можно пройти по прямой. Проверь, что ответ лежит между разностью и суммой известных сторон.",
+      "rubric": [
+        "Угол 60° расположен между известными сторонами; применена теорема косинусов.",
+        "Получено √11200 м, или примерно 105,8 м.",
+        "Проверено 40 < 105,8 < 200 и указано, что это расстояние по прямой."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-triangle-cosine",
+        "g9-math-geometry-triangle-context"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-arc-and-sector",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "На дорожке радиуса 12 м отмечена дуга, стягиваемая центральным углом 75°. Запиши угол в радианах и вычисли длину дуги точно и с округлением до сантиметров. Объясни, почему нельзя подставить 75 в формулу s = rθ.",
+      "rubric": [
+        "Угол равен 5π/12 радиан.",
+        "Длина составляет 5π м, примерно 15,71 м.",
+        "Объяснено, что формула s = rθ использует радианы, а не градусы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-circumference"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-inverse-motion",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Треугольник A(1; 0), B(3; 0), C(1; 2) повернули вокруг начала координат на 90° против часовой стрелки, затем перенесли на вектор (2; −1). Найди координаты промежуточного и конечного образов. Покажи, что длина AB не меняется.",
+      "rubric": [
+        "Промежуточный образ: (0; 1), (0; 3), (−2; 1).",
+        "Конечный образ: (2; 0), (2; 2), (0; 0).",
+        "Исходный и конечный отрезки AB имеют длину 2; порядок преобразований соблюдён."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-translations",
+        "g9-math-geometry-rotations"
+      ]
     }
   ]
 }

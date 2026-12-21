@@ -188,10 +188,12 @@ def validate_atomic(numbered, inventory, reviews):
             "requirements_with_reviewed_links": len(reviewed)}
 
 
-def validate_practice(index, numbered, bundle):
+def validate_practice(index, numbered, bundle, inventory=None):
     require(bundle["schema_version"] == 1 and bundle["school_year"] == index["school_year"]
             and bundle["stage"] == "draft-practice-not-a-completion-record", "incorrect practice stage")
     tracks = {(r["subject"], r["grade"], r["level"]): r for r in numbered["tracks"]}
+    atoms = {atom["id"]: (block["subject"], block["grade"], block["level"], block["section"], atom["kind"])
+             for block in (inventory or {}).get("sections", []) for atom in block["requirements"]}
     ids = set()
     for row in bundle["items"]:
         subject, grade, level = row["subject"], row["grade"], row["level"]
@@ -203,6 +205,11 @@ def validate_practice(index, numbered, bundle):
         kind, section = row["kind"], row["section"]
         require(kind in KINDS - {"knowledge"} and section in set(track["content"]) | set(track["results"]),
                 f"invalid practice category or source: {uid}")
+        candidates = row.get("candidate_requirements", [])
+        require(isinstance(candidates, list) and all(isinstance(item, str) for item in candidates)
+                and len(set(candidates)) == len(candidates)
+                and all(atoms.get(item) == (subject, grade, level, section, kind) for item in candidates),
+                f"invalid practice candidate requirement: {uid}")
         require(row["verification"] == ("teacher-observation" if kind in PRACTICAL else "rubric"),
                 f"incorrect practice verification: {uid}")
         require(row["requires_regional_edition"] is (kind == "local-study")
@@ -243,7 +250,7 @@ def main(argv=None):
         practice_path = args.scope / "practice-drafts.json"
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
-            stats["draft_practice"] = validate_practice(index, numbered, practice)
+            stats["draft_practice"] = validate_practice(index, numbered, practice, inventory)
         print(json.dumps(stats, sort_keys=True))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
         print(str(error), file=sys.stderr)

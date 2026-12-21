@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, report, validate_atomic, validate_numbered
+from validate_fop_scope import InvalidScope, SCOPE, report, validate_atomic, validate_numbered, validate_practice
 
 
 class ScopeTests(unittest.TestCase):
@@ -47,6 +47,15 @@ class ScopeTests(unittest.TestCase):
         inventory["sections"][0]["requirements"].append(inventory["sections"][0]["requirements"][0])
         with self.assertRaisesRegex(InvalidScope, "duplicate or invalid requirement ID"):
             validate_atomic(numbered, inventory, [])
+
+    def test_practice_candidate_must_match_its_scope_and_skill(self):
+        numbered, inventory = self.atomic_example()
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        self.assertGreater(validate_practice(self.scope, numbered, practice, inventory), 7)
+        row = next(item for item in practice["items"] if item.get("candidate_requirements"))
+        row["candidate_requirements"] = ["g9-math-geometry-trig-extended"]
+        with self.assertRaisesRegex(InvalidScope, "invalid practice candidate"):
+            validate_practice(self.scope, numbered, practice, inventory)
 
     def test_missing_advanced_track_is_not_complete_inventory(self):
         self.scope["tracks"].pop()
