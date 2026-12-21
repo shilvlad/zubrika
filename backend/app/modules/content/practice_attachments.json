@@ -513,5 +513,14 @@
     "section": "152.5.3.2",
     "prompt_sha256": "15e2bfc2a30805d0816eababc94e46af32e0bb016a791074e3a42035295bf69b",
     "editorial_asset_review_required": true
+  },
+  "history-g8-erie-canal-williams-1826-loc.jpg": {
+    "id": "g8-history-practice-map3337-erie-transport-change",
+    "subject": "history",
+    "grade": 8,
+    "level": "basic",
+    "section": "150.8.3.5.3",
+    "prompt_sha256": "3e880f3dc4c112e54c89a36589d9167279ebc9c66b7905aa80c52ead2e36044f",
+    "editorial_asset_review_required": true
   }
 }

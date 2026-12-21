@@ -1,0 +1,262 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-3339-number-line-by-four",
+      "artifact_sha256": "4244c8b790df255b29196aab4a4ecf7de2b7aafe5bea6d622d06f310166d197a",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-plot-natural-number",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "Ученик действительно чертит шкалу; шаг 4, первый штрих 4, K=16 на четвёртом. Лишних подписей нет.",
+      "editorial_model_sha256": "9c628db3c85b9ab2ee147f66370dd38896cf4b35476b0494749e35ff8070a45a",
+      "worked_solution": [
+        "Первый штрих после 0 — 4, следующие 8, 12, 16, 20. Так как 16=4·4, точка K стоит на четвёртом штрихе справа от 0, перед штрихом 20. Подписывать все остальные числа необязательно."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-two-shelves-comparison-bar-model",
+      "artifact_sha256": "cea3a06533e11976c047793c9b8de7ee97757d9f444db720966de9f1eca88655",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-problem-diagram",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Ученик самостоятельно строит представление и отмечает целое и разность. (38−6)/2=16 внизу; 16+6=22 наверху; обе проверки точны.",
+      "editorial_model_sha256": "9235d822ef05170d797922fc90e33ec383f0f976ee16af679d9b62a6fed816a2",
+      "worked_solution": [
+        "Схема: две полоски с общим началом, полоска верхней полки длиннее на отрезок 6; скобка 38 относится к двум полным полоскам вместе. После удаления лишней части 6 остаются две равные части, их общая длина соответствует 38−6=32 книгам.",
+        "Нижняя: 32÷2=16 книг. Верхняя: 16+6=22 книги. Проверка: 16+22=38, 22−16=6 в пользу верхней полки."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-trail-distance-start-to-library",
+      "artifact_sha256": "9ba253235fe7ec8743d1f58e5b40a284a18a7bc9f538bb73a135b92a4d32311b",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-distance-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "1250+860+390=2500 м=2 км 500 м.",
+      "editorial_model_sha256": "b3f9e4311be3c44eb70658c2c70c78e3c89b8d09c7fb11b94424419344669c59",
+      "worked_solution": [
+        "1 км=1000 м, значит 1 км 250 м=1250 м. Общая длина 1250+860+390=2500 м. Это 2 км 500 м."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-walking-rate-kilometres-to-metres",
+      "artifact_sha256": "475942476de311ea7389c92a3fd9ff49c404d42a49e89c3aadbd019fcb150d9f",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-speed-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "6000/60=100 м/мин, за 15 мин 1500 м; постоянство скорости дано.",
+      "editorial_model_sha256": "a7343bbc9607381ddbb280cd329b4cd045fd2e3737d934b83b2e3f10844d21d0",
+      "worked_solution": [
+        "6 км=6000 м, 1 ч=60 мин. При постоянной скорости за минуту проходят 6000÷60=100 м, скорость 100 м/мин. За 15 минут проходят 100·15=1500 м."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-model-shape-of-a-real-object",
+      "artifact_sha256": "4bc95db66a275771cd11aa57cc8b5a21371b5d9ae79cfd43cee46bfcf74bd630",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-real-shape-example",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Нужен собственный предмет с двумя признаками и указанием упрощения; образец отделяет плоскую грань от объёмной коробки.",
+      "editorial_model_sha256": "ebcd577ef5cb3cb8c5213fa7388d8f61dda2ef86ebefa9efb280b610637b399b",
+      "worked_solution": [
+        "Пример: лицевую поверхность закрытой прямоугольной коробки для карандашей, не всю коробку, моделирую прямоугольником. На виде прямо спереди у поверхности четыре угла, близкие к прямым; противоположные стороны попарно равны. Модель не учитывает скругление уголков корпуса."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-construct-47-millimetres",
+      "artifact_sha256": "1959bd5db6ceab7377a89510c1f086e1aab7c504f56eb211b1db141499322faa",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-construct-given-segment",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "4 см 7 мм=47 мм. Требуются реальный чертёж с линейкой и контрольное измерение. Ненулевое начало и разность показаний допустимы.",
+      "editorial_model_sha256": "ab01a0487678dbc52beaa29d4168094ded954ea3c9c75b2f2f61436066c7a590",
+      "worked_solution": [
+        "4 см 7 мм=47 мм. На бумаге ставим M у нулевого деления, ставим N у деления 47 мм и соединяем точки линейкой. Для проверки снова совмещаем M с нулём и читаем деление у N. Допустимо начинать с ненулевой отметки и вычитать показания концов; например, от 10 до 57 мм тоже 47 мм."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-circle-with-radial-check",
+      "artifact_sha256": "d97546f50733a60a2a7c6a3e448f023609afdf871b5a4076c9693c5c9b2bc1f7",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-construct-given-circle",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Требуются циркуль, реальный чертёж и радиальный контроль линейкой; 23 мм — радиус. Модель оговаривает погрешность.",
+      "editorial_model_sha256": "9409d3331bee68c7515c1e33de5db3806203ee6c0782c7986006a9f35dba296e",
+      "worked_solution": [
+        "Циркуль раскрыт на 23 мм, игла поставлена в O, грифель очерчивает полный круг без изменения раствора. Любая точка на полученной линии равноудалена от O. Отмечаем A на линии, соединяем с O и линейкой проверяем OA≈23 мм. При оценке бумажного чертежа допустима ошибка около 1 мм."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-grid-rectangle-from-one-corner",
+      "artifact_sha256": "99389f9e10c43d6392563718169dfba0778fc031e7bb4726f331b03233859516",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-construct-rectangle",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Фигура строится на клетках: при A=(0;0), B=(7;0), D=(0;3) имеем C=(7;3). Проверяются прямые углы и противоположные стороны.",
+      "editorial_model_sha256": "23968017b16dba8ea9a48ccb387215a17608d7cf44939012df57c500691456a9",
+      "worked_solution": [
+        "Принимая A за начало местного счёта клеток, B находится на (7;0), D на (0;3), C на (7;3); можно считать клетки без записи координат. Через B идём вверх по линии клетки, через D — вправо; их пересечение C. Все углы прямые, поскольку горизонтальные линии клеток перпендикулярны вертикальным. Противоположные стороны имеют 7 и 3 клетки соответственно."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-plain-square-check-with-set-square",
+      "artifact_sha256": "5238d4f899ba9f5f98617b735f89074679c7c891365117c83a727bce687a3b4a",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-construct-square",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Предъявляется квадрат, построенный линейкой и угольником; две перпендикулярные стороны идут в одной полуплоскости, проверяются длины и углы.",
+      "editorial_model_sha256": "220c428be7da04afac4241f7e899c0d8caa432ac9dd9b91f02604761fa435fe2",
+      "worked_solution": [
+        "Начертим KL=3 см. В K и L угольником проведём перпендикуляры к KL в одной полуплоскости, отложим KN=LM=3 см, соединим N и M. На чертеже K–L–M–N идут по контуру. Проверим линейкой каждую сторону (около 3 см), а угольником приложим прямой угол к вершинам."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-border-around-an-exhibit-card",
+      "artifact_sha256": "1a38bbb9b227d70d8b3b3339c7d29f194216aaf7c00bbe925cbe0e1326127749",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-rectangle-perimeter",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "2(18+11)=58 см; толщина исключена и периметр отличён от площади.",
+      "editorial_model_sha256": "77dc9ccceed7319a3739fb38502bec7f5cbce1c061d59a1c2ebc881f95721e12",
+      "worked_solution": [
+        "Длина замкнутого края равна 18+11+18+11=58 см, или 2·(18+11)=58 см. Нужна только линия по контуру, поэтому находим периметр, а не площадь."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-labels-on-a-rectangular-sheet",
+      "artifact_sha256": "e580d22bd61464a381b06a42911f5439dad8e7a933cd07103914260cbe4cba10",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-rectangle-area",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "17 единичных клеток ×8 рядов =136 см²; связь с единичной площадью явна.",
+      "editorial_model_sha256": "f887c243d4d274076c48ecb176ff4598710b8918973b452f88ec9631f6d0067a",
+      "worked_solution": [
+        "В каждом ряду вдоль длинной стороны помещается 17 квадратов по 1 см², всего поперёк листа 8 таких рядов. Получаем 17·8=136 квадратов, то есть 136 см²."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-edge-around-square-display",
+      "artifact_sha256": "17686d9ea3462560a63f5624104901f7d8751b743e093df96fd9e795b58ac66e",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-square-perimeter",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "4×13=52 см; равенство четырёх сторон обосновывает достаточность одного измерения.",
+      "editorial_model_sha256": "b1ccb56f9b586ff28917ab6adb33292bdb103f0628b7da3b3ab0bc02757b9980",
+      "worked_solution": [
+        "Все четыре стороны квадрата равны 13 см, поэтому периметр 13+13+13+13=4·13=52 см. Другие размеры измерять не нужно."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-two-square-patches-compare-areas",
+      "artifact_sha256": "11a37257d50c64fa7ccafcad91445929a60f19272853a772f6f089fdd455bbe0",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-square-area",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "36 и 81 см², разность 45 см², а (9−6)²=9 см². Ошибка проверяется арифметикой.",
+      "editorial_model_sha256": "e4ad182232b7cf404cd4abc0dad07ce2f8263b4d57abb8a5b94b1596761e3c83",
+      "worked_solution": [
+        "Площади 6·6=36 см² и 9·9=81 см². Разность 81−36=45 см². Квадрат разности сторон имеет площадь (9−6)·(9−6)=9 см² и описывает маленький квадрат со стороной 3 см, а не всю недостающую площадь."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-convert-label-area-two-directions",
+      "artifact_sha256": "24f42e5781dc64eaa5cf8bd40be694c428600d974a0243366144c740cba4fc74",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-geometry-area-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "1 дм²=100 см² из двух размерностей; 300 и 250 см², разность 50 см².",
+      "editorial_model_sha256": "1d3bb74ce9167a8fc4a6a7bbeb9a8bfb8af6f8f4bb2163dbed6de26879d0ef39",
+      "worked_solution": [
+        "В квадрате 1 дм × 1 дм сторона 10 см. В нём 10 рядов по 10 квадратов площадью 1 см², значит, 1 дм²=100 см². Тогда первая площадь 300 см², вторая 250 см². Первая больше на 50 см²."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-storage-box-volume-by-layers",
+      "artifact_sha256": "f55fe24a44c7fe48a31cf90dcdd5ebeb937027b43b5b7c0163abf88dcfad5bc8",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-box-volume",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "В слое 8×5=40 единичных кубиков, слоёв 3, объём 120 см³.",
+      "editorial_model_sha256": "0c394c26d3a27ac8403c7a722efeb4ad1a24980f0758cd9ef27cf4d75f1d05b4",
+      "worked_solution": [
+        "В одном слое восемь кубиков вдоль коробки и пять поперёк в каждом ряду: 8·5=40 кубиков. По высоте три слоя, значит 40·3=120 кубиков объёмом по 1 см³. Внутренний объём 120 см³."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3339-cube-blocks-edge-vs-volume",
+      "artifact_sha256": "3b2ae9b9cd6da85793dfc07bd32d19d9077f4c8f3bb4aa7223645ecb812573f1",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-cube-volume",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "4³=64 см³, 8³=512 см³, отношение 8; объяснены три удвоенные линейные размерности.",
+      "editorial_model_sha256": "bf567ebc657eafba6489918bb5f520790a4bcb7c447acb7ab78fd68c7078fa1e",
+      "worked_solution": [
+        "Размеры меньшего куба 4×4×4 см, объём 64 см³. Большего — 8×8×8 см, объём 512 см³. Отношение 512÷64=8. Увеличились вдвое длина, ширина и высота, поэтому множитель объёма 2·2·2=8."
+      ]
+    }
+  ]
+}

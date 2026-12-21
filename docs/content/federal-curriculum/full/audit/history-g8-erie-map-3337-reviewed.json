@@ -1,0 +1,98 @@
+{
+  "scope": "Точный образец ответа, историческое происхождение карты и тест локальной выдачи. Не означает публикацию, реальный зачёт или выпуск.",
+  "sources": {
+    "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+    "map": {
+      "title": "William Williams and S. Stiles, The Traveller’s pocket map of New York",
+      "date": "1826",
+      "catalogue": "https://www.loc.gov/resource/g3800.ct006496/",
+      "stable_id": "LCCN 83694242 / g3800.ct006496",
+      "credit": "Library of Congress, Geography and Map Division",
+      "rights": "LOC item Rights & Access: free to use and reuse unless an advisory indicates otherwise; no advisory displayed on this record. 1826 historical publication.",
+      "direct": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006496/full/3200,/0/default.jpg",
+      "width": 3200,
+      "height": 4261,
+      "sha256": "3918b99c7063c5d1efac8c3e77b9f8779b3ece416997291af64ba9c0fd5bb2ff"
+    },
+    "corroboration": {
+      "title": "Library of Congress, Opening of the Erie Canal",
+      "url": "https://guides.loc.gov/this-month-in-business-history/october/opening-erie-canal",
+      "locator": "1825 opening, Hudson–Lake Erie connection, Albany–Buffalo and trade"
+    }
+  },
+  "items": [
+    {
+      "artifact": "g8-history-practice-map3337-erie-transport-change",
+      "worked_solution": [
+        "На карте западная отметка — Buffalo (Буффало) у озера Эри, восточная — город Albany (Олбани) на реке Гудзон. Не путать название города с надписью округа ALBANY. Между ними отметить, например, Rochester (Рочестер) или Utica (Ютика). При движении с запада на восток Рочестер расположен перед Ютикой.",
+        "На карте видны раздельные подписи Grand Canal на трассе, а внизу — профиль с Buffalo слева и Albany справа. Приблизительные стрелки Буффало → выбранная промежуточная точка → Олбани годятся, если ученик отмечает, что это не точная трассировка. Не засчитывать линию через озеро Онтарио или вдоль канала Шамплейн.",
+        "Подпись: после открытия в 1825 году по новому внутреннему водному пути стало возможно перевозить товары между озером Эри и Гудзоном, с дальнейшим выходом по реке к порту Нью-Йорка. Карта не доказывает, что прежде не было сухопутной или иной торговли."
+      ]
+    }
+  ],
+  "independent_review": [
+    {
+      "artifact": "g8-history-practice-map3337-erie-transport-change",
+      "requirement": "g8-hist-res-map-socioeconomic-change",
+      "objective": "Показать на исторической карте изменения, связанные с социально-экономическим процессом XVIII — начала XIX века.",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "map",
+      "area": "results",
+      "verification": "rubric",
+      "section": "150.8.3.5.3",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "locator": {
+        "reference": "150.8.3.5.3",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "clause_search_phrase": "выявлять и показывать на карте изменения",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "fact_sources": [
+        {
+          "title": "William Williams and S. Stiles, The Traveller’s pocket map of New York",
+          "date": "1826",
+          "catalogue": "https://www.loc.gov/resource/g3800.ct006496/",
+          "stable_id": "LCCN 83694242 / g3800.ct006496",
+          "credit": "Library of Congress, Geography and Map Division",
+          "rights": "LOC item Rights & Access: free to use and reuse unless an advisory indicates otherwise; no advisory displayed on this record. 1826 historical publication.",
+          "direct": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006496/full/3200,/0/default.jpg",
+          "width": 3200,
+          "height": 4261,
+          "sha256": "3918b99c7063c5d1efac8c3e77b9f8779b3ece416997291af64ba9c0fd5bb2ff"
+        },
+        {
+          "title": "Library of Congress, Opening of the Erie Canal",
+          "url": "https://guides.loc.gov/this-month-in-business-history/october/opening-erie-canal",
+          "locator": "1825 opening, Hudson–Lake Erie connection, Albany–Buffalo and trade"
+        }
+      ],
+      "artifact_sha256": "4747de6c5b9ffb88c24fd87d666f7c878070e92fb9359adf0ed71b5bef5f178f",
+      "prompt_sha256": "3e880f3dc4c112e54c89a36589d9167279ebc9c66b7905aa80c52ead2e36044f",
+      "editorial_model_sha256": "f3fb8a586ad3af8da6082ca023f7eabc1daab363d4c138cbf295ab3258fb0665",
+      "editorial_models_file_sha256": "5f1a443197eec80f2d8b27f8862bafb347da8fc859ffaf23ad97a78a28dd4cb3",
+      "asset_sha256": {
+        "history-g8-erie-canal-williams-1826-loc.jpg": "3918b99c7063c5d1efac8c3e77b9f8779b3ece416997291af64ba9c0fd5bb2ff"
+      },
+      "runtime_claimed": false,
+      "verdict": "PASS",
+      "review_status": "content-pass-staging-only",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "review_notes": "PDF33 физ. с.4740, точный §150.8.3.5.3. Отмечается реальное социально-экономическое изменение на подлинной карте, не только называется факт. В первичной карте 1826 г. и профиле при увеличении читаются Buffalo, Rochester, Utica, Albany именно в этом порядке; Lake Erie на западе; город Albany отличается от одноимённого округа; Hudson R. подписана ниже по течению и прослеживается до Albany. Повторяющаяся подпись Grand Canal не совпадает с отдельным каналом Шамплейн. Если трассу трудно читать полностью, профиль позволяет обосновать порядок и условные стрелки. Карта издана после открытия конца 1825 года, а модель не утверждает отсутствия прежней торговли. Library of Congress допускает повторное использование записи без специальной оговорки; кредит есть. Независимая загрузка IIIF совпала байт-в-байт. Публикация и runtime не проверялись. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точную карту JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "attachment_state": "Exact reviewed map bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    }
+  ],
+  "runtime_smoke": [
+    "anonymous 401; no approved or withdraw 404",
+    "wrong grade, section, prompt or another task never unlocks the image",
+    "approved fixture object returns exact SHA, MIME and safe attachment headers",
+    "production Vue build served locally; desktop and mobile downloaded JPEG, no horizontal overflow"
+  ]
+}

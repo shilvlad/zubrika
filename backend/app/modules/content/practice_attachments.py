@@ -30,6 +30,7 @@ MEDIA_TYPES = {
     "senior-physics-wien-normalised.svg": "image/svg+xml",
     "vermeer-milkmaid-sk-a-2344.jpg": "image/jpeg",
     "siberia-rivers-lakes-relief.jpg": "image/jpeg",
+    "history-g8-erie-canal-williams-1826-loc.jpg": "image/jpeg",
     "g7-canada-climate-worksheet.jpg": "image/jpeg",
     "g7-pacific-seismic-volcano-worksheet.jpg": "image/jpeg",
     "history-g8-hogarth-looms-met.jpg": "image/jpeg",
