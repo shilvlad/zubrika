@@ -1,0 +1,122 @@
+{
+  "scope": "Independently checked worked solutions for editorial audit only.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-archive-packets-divisibility",
+      "artifact_sha256": "836f108a8b8b4697a44de630136f1888fa76ab4e504acee665b4456d6d4ac934",
+      "section": "146.4.2.1",
+      "requirement": "g5-math-content-divisibility-signs",
+      "physical_pdf_pages": [
+        4558
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4558",
+      "model": "2 + 3 + 7 + 6 = 18, а 18 делится на 9: пакеты по 9 подходят. Число оканчивается на 6, а на 5 делятся числа, которые оканчиваются на 0 или 5: пакеты по 5 не подходят.",
+      "model_sha256": "3d5300e3724078f6727495224607d4e569ea1b5e906b3674c0a181b9a4e13348",
+      "review_notes": "PDF33 физ. 4558, §146.4.2.1. Сумма цифр 18 кратна 9, последняя цифра 6 не подходит для 5. Оба решения по признакам. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g5-mathematics-practice-trail-distance-rounding",
+      "artifact_sha256": "e50acfaa82218c182d81f8a0e6c2e4092ae11f007282d64ffdccba5ff7ae0c3a",
+      "section": "146.4.2.2",
+      "requirement": "g5-math-content-round-decimal",
+      "physical_pdf_pages": [
+        4558
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4558",
+      "model": "До сотых: тысячных 8, поэтому 2,968 округляется до 2,97 км. До десятых: сотых 6, поэтому 9 десятых увеличиваем до десяти десятых, то есть получаем 3,0 км.",
+      "model_sha256": "90ffae8a112e96c0fa3ad0027673538ac4380b96509f9d23285098d56c3ce9e7",
+      "review_notes": "PDF33 физ. 4558, §146.4.2.2. 2,968 км → 2,97 по цифре 8 и → 3,0 по цифре 6 с переносом. Оба округления непосредственно от исходного числа, разряд сохранён. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-two-thicknesses-power-ten-compare",
+      "artifact_sha256": "a81a1eafe01dc26dc1f20bafe0bb1a201fadea7abb9f4bc53a3b83c5df0daada",
+      "section": "146.5.4.1",
+      "requirement": "g9-math-content-algebra-quantity-orders",
+      "physical_pdf_pages": [
+        4568
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4568",
+      "model": "Бумага: 80 × 10⁻⁶ м = 8 × 10⁻⁵ м. Картон: 2,4 × 10⁻³ м. Разность показателей (−3) − (−5) = 2. Отношение (2,4 / 8) × 10² = 30.",
+      "model_sha256": "783fdf374b022502e8ffd0ddcb439ea2436f64cbb9adb1836e9a66a40d555c42",
+      "review_notes": "PDF33 физ. 4568, §146.5.4.1. Перевод даёт 8·10⁻⁵ и 2,4·10⁻³ м; разность порядковых показателей 2, физическое отношение 30. Коэффициенты нормализованы. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-triangle-sine-30-45",
+      "artifact_sha256": "b1e98e29623a6f5521ef211cd7f70ae839759090d8e35a13d7846f9c3d558154",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-triangle-sine",
+      "physical_pdf_pages": [
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "model": "C = 180° − 30° − 45° = 105°. По теореме синусов BC / sin A = 4/(1/2) = 8 см. AC = 8 sin 45° = 4√2 см. AB = 8 sin 105° ≈ 7,73 см; по формуле синуса суммы это 2(√6 + √2) см.",
+      "model_sha256": "e3cf849a94a493873c6300b5094f470d9f849d42c02998df6399f02c561e6e86",
+      "review_notes": "PDF33 физ. 4575, §146.6.4. C=105°, BC/sin A=8 см; AC=4√2≈5,66 см; AB=2(√6+√2)≈7,73 см. Сопоставление сторон с противолежащими углами верно. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-similarity-marker-order",
+      "artifact_sha256": "733074c8dbecb1a1c529223d2aa156ec2074e4ba45c74c29d32236128da2abbc",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-similarity",
+      "physical_pdf_pages": [
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "model": "AB ↔ RP, BC ↔ PQ; RP = 6 × 1,5 = 9 см, PQ = 8 × 1,5 = 12 см. Вершина A переходит в R, а B — в P, поэтому углы PRQ и RPQ равны соответственно 50° и 65°.",
+      "model_sha256": "e42f1b3517371173a6378204e6f8b03346eb330fa4ed50866ae1801f0aaa99b0",
+      "review_notes": "PDF33 физ. 4575, §146.6.4. AB↔RP, BC↔PQ, коэффициент 1,5: 9 и 12 см; вершины R и P дают 50° и 65°. Обоснование сохраняет углы и порядок соответствия. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-secants-inner-segment",
+      "artifact_sha256": "46b134afca1c46d447b2bfd082cf0acb64aac24c36b4a26ed60ab0f8d1e2d66f",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-secants",
+      "physical_pdf_pages": [
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "model": "PB = PA + AB = 12 см. По теореме о двух секущих 4 × 12 = 6 × PD, откуда PD = 8 см. CD = PD − PC = 2 см.",
+      "model_sha256": "f43a13cc5ab19a38c9fd421c84f6ddd0248d570c8561cdf8956f91e325bacd33",
+      "review_notes": "PDF33 физ. 4575, §146.6.4. Из порядка P,A,B и P,C,D: PB=12, 4·12=6·PD, PD=8, CD=2 см. Корректно отделены полный и внутренний отрезки. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-tangent-and-secant-check",
+      "artifact_sha256": "f63f06d82983ef5050317e97adbd1dab5ee0ef80693ab032085ed0136bf147f7",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-tangent",
+      "physical_pdf_pages": [
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "model": "KN = KM + MN = 16 см. Теорема связывает квадрат касательной с произведением внешнего отрезка на весь отрезок секущей, а MN — лишь часть внутри окружности. KT = √(9 × 16) = 12 см.",
+      "model_sha256": "f6e1ccf3a356f4f1694ca90e9a4694b7d67993f37661c061a51cf1822c42b19d",
+      "review_notes": "PDF33 физ. 4575, §146.6.4. KN=9+7=16 см, KT²=9·16, положительное KT=12 см. MN не является полным расстоянием от внешней точки. Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-vectors-pair-and-negative-scale",
+      "artifact_sha256": "c90cca02f73aeb037a60fb566e1a64165726aed7db9de1fc4b039250c9f1da9a",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-vector-arithmetic",
+      "physical_pdf_pages": [
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "model": "u + v = (3 + (−1); −2 + 4) = (2; 2). u − v = (3 − (−1); −2 − 4) = (4; −6). −2v = ((−2)(−1); (−2)·4) = (2; −8).",
+      "model_sha256": "fac70f9328309ad3e4010623645ecde583481bb58f76efb5106184c502592423",
+      "review_notes": "PDF33 физ. 4575, §146.6.4. Условие и рубрика теперь явно требуют расчёт хотя бы одной координаты каждой из трёх операций. Внешний пример показывает обе координаты в каждом случае: (2;2), (4;−6), (2;−8). Пересчитан хеш после нормативного префикса; содержание модели/задания не изменилось относительно проверенной версии. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    },
+    {
+      "artifact": "g9-mathematics-practice-rectangle-nonsquare-axis-center",
+      "artifact_sha256": "97aee1118122d20f6ef0e47696d4cd7b2f0372bd34327cdcae77526e2d90886c",
+      "section": "146.6.4",
+      "requirement": "g9-math-geometry-symmetries",
+      "physical_pdf_pages": [
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "model": "Оси x = 0, y = 0: крайние координаты по каждой оси противоположны. Центр (0; 0) переводит каждую вершину в противоположную, например, (3; 1) переходит в (−3; −1). Отражение относительно y = x переводит (3; 1) в (1; 3), вне прямоугольника. Других осей нет: отражение должно переставлять равнодлинные стороны; середины двух длинных сторон оно либо обе сохраняет (ось x = 0), либо меняет местами (ось y = 0).",
+      "model_sha256": "9f4559cd444abdb19674c26359080eec13e488e469fb936d13fb38a6a3c622a2",
+      "review_notes": "PDF33 физ. 4576, §146.6.4. После миграции ID условие и рубрика проверяют две оси x=0 и y=0, центр (0;0), центральный переход (3;1)→(−3;−1), и отличие отражения по y=x: (3;1)→(1;3) вне фигуры. Внешний пример теперь явно содержит обе разные пары, доказательство полноты по серединам двух длинных сторон верно. Финальная редакция добавляет лишь точную привязку candidate_requirements; проверены оба репозиторных валидатора."
+    }
+  ]
+}

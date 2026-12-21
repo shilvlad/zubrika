@@ -29,6 +29,10 @@ const files=[
   ["south-america-relief.jpg", "g5-geography-practice-next-map-point-to-large-relief-areas", "Скачать карту рельефа Южной Америки (NOAA ETOPO1, JPEG)"],
   ["south-america-relief.jpg", "g7-geography-practice-next-map-place-lake-titicaca-on-continent", "Скачать карту рельефа Южной Америки (NOAA ETOPO1, JPEG)"],
   ["south-atlantic-10s-profile.jpg", "g5-geography-practice-next-map-read-south-atlantic-seafloor-profile", "Скачать профиль дна Южной Атлантики (NOAA ETOPO1, JPEG)"],
+  ["siberia-rivers-lakes-relief.jpg", "g6-geography-practice-next-map-locate-lena-delta-physical", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
+  ["siberia-rivers-lakes-relief.jpg", "g7-geography-practice-next-map-compare-siberian-river-courses", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
+  ["siberia-rivers-lakes-relief.jpg", "g8-geography-practice-next-map-point-to-ob-and-yenisey", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
+  ["siberia-rivers-lakes-relief.jpg", "g8-geography-practice-next-map-point-to-baikal-and-taymyr", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

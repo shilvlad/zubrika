@@ -253,5 +253,43 @@
     "section": "152.3.4.1",
     "prompt_sha256": "8f53aaaaa68d52e1896e999b66b29c2e060e4f37f1bf1e6c3b9ec84a9ad23fe2",
     "editorial_asset_review_required": true
-  }
+  },
+  "siberia-rivers-lakes-relief.jpg": [
+    {
+      "id": "g6-geography-practice-next-map-locate-lena-delta-physical",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "prompt_sha256": "9b67a23bc5a6f7d9dbf6e5382155d31ceed51cb7443fe571b0da98d5f766aaa4",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g7-geography-practice-next-map-compare-siberian-river-courses",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "prompt_sha256": "270dd0d39751e302560d7b077d461120f6ca97aa68a5eee1406599e0ebc42d06",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g8-geography-practice-next-map-point-to-ob-and-yenisey",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "prompt_sha256": "17c24ae4b84d5bf364996e45bd8a9f73c869cdaa82fdc09b65bf3dbd97611da5",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g8-geography-practice-next-map-point-to-baikal-and-taymyr",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "prompt_sha256": "1bc925a595247271fae09d17be6251e47f2e805fdccff6f0559f6736ea717ce5",
+      "editorial_asset_review_required": true
+    }
+  ]
 }

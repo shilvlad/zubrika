@@ -1,0 +1,205 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-history-fop-2380-rock-art-and-settlement",
+      "sha256": "5af7dc0f026c912c5a4603038501dae344d1918e4d8a6dd8626a4ffeaf0c6d54",
+      "requirement": "g5-hist-content-russia-archaeology",
+      "section": "150.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4699",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/1654",
+        "https://ar.culture.ru/ru/museum/istoriko-arheologicheskiy-muzey-zapovednik-arkaim",
+        "https://whc.unesco.org/document/189287#page=1",
+        "https://ar.culture.ru/en/museum/istoriko-arheologicheskiy-muzey-zapovednik-arkaim"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2380-roman-speech-and-history",
+      "sha256": "83f4b28a78c168729ad295e471f61f8cdc68dd20dc73ddbbb9dd22f34d0fbf3b",
+      "requirement": "g5-hist-content-rome-orators",
+      "section": "150.3.3.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "source_urls": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0474.phi013.perseus-lat2/",
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AlatinLit%3Aphi0914.phi001.opp-eng19"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2380-time-measures-century-millennium",
+      "sha256": "8da86e00982bb6a908861a7cec07fbea7cf45950fb32f768df64da4fac30379c",
+      "requirement": "g5-hist-res-timeline-terms",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.open.edu/openlearn/history-the-arts/classical-studies/introducing-the-classical-world/content-section-5.1"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2380-eras-which-direction",
+      "sha256": "81b8b0e1037e9f5d88cd691eb717670af18bf3f3db81c6ddc88e34d10c6a3974",
+      "requirement": "g5-hist-res-chronological-eras",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.open.edu/openlearn/history-the-arts/classical-studies/introducing-the-classical-world/content-section-5.1"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2380-papacy-secular-investiture",
+      "sha256": "24ad13fda96ea7fc3f75aaca1b08ab3f00c04c052d64880edc76574884ea5bdf",
+      "requirement": "g6-hist-content-pope-authority",
+      "section": "150.4.1.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "source_urls": [
+        "https://sourcebooks.fordham.edu/source/worms1.asp"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2380-religion-schools-universities",
+      "sha256": "7d4d52c68ffe282e1254fd5b23e8e803272b8dd5797bc9bb32f551951880b777",
+      "requirement": "g6-hist-content-medieval-worldview",
+      "section": "150.4.1.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "source_urls": [
+        "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/the-birth-of-the-studium-and-the-commune",
+        "https://www.bnf.fr/fr/le-manuscrit-enchaine-de-la-bnf",
+        "https://www.history.ox.ac.uk/twelfth-century-renaissance",
+        "https://www.law.berkeley.edu/research/the-robbins-collection/exhibitions/medieval-law-school/"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2380-novgorod-hanse-trade-links",
+      "sha256": "e69574c503a11d5e60a5f77afe757a7cbb737b7882197b37ddec5804cbf87239",
+      "requirement": "g6-hist-content-novgorod-hanse",
+      "section": "150.4.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4708",
+      "source_urls": [
+        "https://www.hanse.org/en/the-medieval-hanseatic-league/die-kontore",
+        "https://novgorodmuseum.ru/o-muzee-zapovednike/novosti/arheologam-udalos-najti-mesto-vezda-na-nemeckij-dvor-v-velikom-novgorode",
+        "https://www.hanse.org/en/the-medieval-hanseatic-league/the-origins"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2380-science-new-world-models",
+      "sha256": "11b3f49694b2dd9eeca9a8a1dfd098872aa5fdc7ad3ab7db9afa2d9a4ea0a2ef",
+      "requirement": "g7-hist-content-scientific-revolution",
+      "section": "150.5.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "source_urls": [
+        "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/heavens-and-earth/heavens/artifact10-heaven.html",
+        "https://www.cam.ac.uk/news/understanding-gravity-from-newton-to-hawking"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2380-first-three-romanovs",
+      "sha256": "988d33433372a1b0252dbdfbf2cd50d31ebf891e7ccdd4a93cc2f1ccb70b488a",
+      "requirement": "g7-hist-content-early-romanovs-sequence",
+      "section": "150.5.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "source_urls": [
+        "https://www.prlib.ru/node/457730",
+        "https://www.prlib.ru/node/619402",
+        "https://www.prlib.ru/item/460849"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2380-stoglav-church-order",
+      "sha256": "9a65e9a52287761691d561d06850a51ab6b94c2e855500b0863396901493f066",
+      "requirement": "g7-hist-content-iv-church-reforms",
+      "section": "150.5.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "source_urls": [
+        "https://www.prlib.ru/item/454049"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-2380-ivan-book-genres",
+      "sha256": "5cb5d9fc8e7386d0fa4633dac9640d6f9f873a84ce1d6869cb1608c9a0328dc7",
+      "requirement": "g7-hist-content-ivan-literacy",
+      "section": "150.5.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4712",
+      "source_urls": [
+        "https://www.prlib.ru/events/664696",
+        "https://www.prlib.ru/item/818785",
+        "https://kp.rusneb.ru/item/material/domostroy",
+        "https://www.prlib.ru/news/674626",
+        "https://lib2.pushkinskijdom.ru/tabid-8867-2"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2380-capital-classicism-two-buildings",
+      "sha256": "0d485aa1ea259bbac037a9a55f914d20ae2e3c08e153194d8cd694a993a129b5",
+      "requirement": "g8-hist-content-architecture-classicism",
+      "section": "150.6.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "source_urls": [
+        "https://registration.iacis.ru/About_IPA_CIS/Tavricheskiy_palace_eng",
+        "https://www.culture.ru/persons/8380/matvei-kazakov"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2380-painted-and-sculpted-portraits",
+      "sha256": "edefe5d820c0de4106c942366f053f551a64ade379260cef901dca7aebdd6151",
+      "requirement": "g8-hist-content-russian-art-eighteenth",
+      "section": "150.6.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "source_urls": [
+        "https://rusmuseum.ru/restoration/restoration/restoration-masterpieces-rest-levitsky-smol-main1/",
+        "https://rusmuseumvrm.ru/data/collections/sculpture/18_20/sk-312/?lang=ru",
+        "https://rusmuseumvrm.ru/online_resources/art_gallery/vo_slavu_otechestva/index.php?lang=ru&p=0&page=1&ps=500&show=alpha&t=828"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2380-enlightenment-journal-and-book",
+      "sha256": "a87055f9a697564c6b56ca68142a03a695029e067aefea87dc34e50d29f4ed42",
+      "requirement": "g8-hist-content-russian-enlightenment-print",
+      "section": "150.6.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "source_urls": [
+        "https://www.prlib.ru/history/619227",
+        "https://www.prlib.ru/item/361413",
+        "https://www.prlib.ru/item/1565316",
+        "https://www.prlib.ru/collections/1276517"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2380-everyday-travel-and-messages",
+      "sha256": "c234af744a8b9584bf555d70be1ee6e2ec29667c5f89ffa62ecd08836a90e9f1",
+      "requirement": "g9-hist-content-technology-everyday-life",
+      "section": "150.7.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4726",
+      "source_urls": [
+        "https://polymus.ru/collection/detail/ruchnoy-telefonnyy-kommutator-na-100-nomerov",
+        "https://www.museum.dp.ua/uk/article0833/",
+        "https://www.pamyatky.kiev.ua/streets/naberezhne-shose/pamyatne-mistse-pershoyi-liniyi-elektrichnogo-tramvayu-v-kiyevi-1892",
+        "https://talan.bank.gov.ua/uploads/navchalni_materialy/210kh297-putivnik-istoriia-grivni-vulitsiami-kiieva.pdf?v=6#page=8"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2380-stage-film-gymnastics",
+      "sha256": "5eba2d4edab1fca129b8840261213845bfa46191adef1aa9dc34fc6b6d6594a7",
+      "requirement": "g9-hist-content-stage-cinema-leisure",
+      "section": "150.7.2.9",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4728",
+      "source_urls": [
+        "https://www.loc.gov/collections/ballets-russes-de-serge-diaghilev/articles-and-essays/timeline-of-ballets-russes/",
+        "https://www.prlib.ru/news/1901183",
+        "https://mr.rgub.ru/stories/18_12.php",
+        "https://www.loc.gov/exhibits/ballets-russes/overview.html"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2380-victorian-reform-examples",
+      "sha256": "b01212ddd0afae147be590b90c3a76a1e4c9625fa67edd029aa5fdc3c0b9a603",
+      "requirement": "g9-hist-content-victorian-reforms",
+      "section": "150.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "source_urls": [
+        "https://www.tuc.org.uk/our-history",
+        "https://api.parliament.uk/historic-hansard/lords/1867/aug/09/no-296-second-reading",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/laterfactoryleg/"
+      ]
+    }
+  ]
+}
