@@ -221,6 +221,41 @@ def validate_practice(index, numbered, bundle, inventory=None):
     return len(ids)
 
 
+def gap_report(numbered, inventory, reviews, practice):
+    """Distinguish undecomposed official references from known but unverified skills."""
+    tracked = {(b["subject"], b["grade"], b["level"], b["area"], b["section"]): b
+               for b in inventory["sections"]}
+    reviewed = {row["requirement"] for row in reviews if row.get("requirement")}
+    practice_by_atom = {}
+    for draft in (practice or {}).get("items", []):
+        for uid in draft.get("candidate_requirements", []):
+            practice_by_atom.setdefault(uid, []).append(draft["id"])
+
+    tracks = []
+    for track in numbered["tracks"]:
+        key = (track["subject"], track["grade"], track["level"])
+        missing = {}
+        open_requirements = []
+        verified_count = 0
+        for area in ("content", "results", "regional"):
+            # Some numbered references are umbrella headings. Not atomized != confirmed missing content.
+            missing[area] = [dict(section=section, page=page) for section, page in track[area].items()
+                             if (*key, area, section) not in tracked]
+            for section in track[area]:
+                block = tracked.get((*key, area, section))
+                for atom in block["requirements"] if block else ():
+                    uid = atom["id"]
+                    if uid in reviewed:
+                        verified_count += 1
+                    else:
+                        open_requirements.append({**atom, "area": area, "section": section,
+                                                  "candidate_practice_ids": practice_by_atom.get(uid, [])})
+        tracks.append(dict(subject=key[0], grade=key[1], level=key[2],
+                           references_not_atomized=missing, unverified_requirements=open_requirements,
+                           requirements_with_reviewed_links=verified_count))
+    return dict(school_year=numbered["school_year"], inventory_stage=inventory["stage"], tracks=tracks)
+
+
 def baseline_ids():
     ids = set()
     for path in (ROOT / "data").rglob("*.csv"):
@@ -236,6 +271,7 @@ def baseline_ids():
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--scope", type=Path, default=SCOPE)
+    cli.add_argument("--gaps", action="store_true", help="print per-track JSON for references and unverified skills")
     args = cli.parse_args(argv)
     try:
         index = json.loads((args.scope / "programs.json").read_text(encoding="utf-8"))
@@ -247,11 +283,13 @@ def main(argv=None):
         inventory = json.loads((args.scope / "atomic-requirements.json").read_text(encoding="utf-8"))
         stats.update(validate_atomic(numbered, inventory, reviews))
         stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
+        practice = None
         practice_path = args.scope / "practice-drafts.json"
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory)
-        print(json.dumps(stats, sort_keys=True))
+        output = gap_report(numbered, inventory, reviews, practice) if args.gaps else stats
+        print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
         print(str(error), file=sys.stderr)
         return 1

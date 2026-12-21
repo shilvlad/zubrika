@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, report, validate_atomic, validate_numbered, validate_practice
+from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice
 
 
 class ScopeTests(unittest.TestCase):
@@ -57,6 +57,19 @@ class ScopeTests(unittest.TestCase):
         row["candidate_requirements"] = ["g9-math-geometry-trig-extended"]
         with self.assertRaisesRegex(InvalidScope, "invalid practice candidate"):
             validate_practice(self.scope, numbered, practice, inventory)
+
+    def test_gap_report_keeps_drafts_and_reviews_distinct(self):
+        numbered, inventory = self.atomic_example()
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        gap = gap_report(numbered, inventory, [], practice)
+        self.assertEqual(len(gap["tracks"]), 47)
+        track = next(t for t in gap["tracks"] if (t["subject"], t["grade"], t["level"])
+                     == ("mathematics", 9, "basic"))
+        self.assertEqual(len(track["unverified_requirements"]), 33)
+        self.assertEqual(track["requirements_with_reviewed_links"], 0)
+        self.assertTrue(any(x["candidate_practice_ids"] for x in track["unverified_requirements"]))
+        self.assertTrue(track["references_not_atomized"]["content"])
+        self.assertNotIn("146.6.4", {e["section"] for e in track["references_not_atomized"]["content"]})
 
     def test_missing_advanced_track_is_not_complete_inventory(self):
         self.scope["tracks"].pop()
