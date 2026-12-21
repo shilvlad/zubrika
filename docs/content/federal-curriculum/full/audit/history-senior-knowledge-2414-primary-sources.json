@@ -144,6 +144,59 @@
         "https://unesco.ru/en/news/51-semeiskie/",
         "https://ich.unesco.org/fr/RL/l-espace-culturel-et-la-culture-orale-des-semeiskie-00017"
       ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-factory-assembly-work",
+      "sha256": "1d0791f65a8340ba2a4ececc1717df5a2aa41c7ec85474e4b6b07aeb628e65d9",
+      "requirement": "g10-hist-content-industrial-civilization",
+      "section": "121.3.1.1.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "source_urls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-assembly-line",
+        "https://www.thehenryford.org/collections/explore/articles/fords-five-dollar-day",
+        "https://www.highlandparkmi.gov/media/cfabxtk5/hdsc-report-1.pdf#page=9",
+        "https://www.thehenryford.org/collections/explore/artifact/14502"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-financial-crisis-policy-response",
+      "sha256": "71501f93e0582332fe414c9a422a69cccbe0a517ff25bb00269f31f3bac2d1b4",
+      "requirement": "g11-hist-content-financial-crisis-nineties",
+      "section": "121.4.2.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2844",
+      "source_urls": [
+        "https://base.garant.ru/4002491/",
+        "https://base.garant.ru/10104910/",
+        "https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml",
+        "https://www.elibrary.imf.org/display/book/9781589060821/ch03.xml",
+        "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9935"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-eec-and-french-institutions",
+      "sha256": "dd78ae0a9d11c7fe63b2bc437579a8442bb768e28dad06d800712264aba62a5c",
+      "requirement": "g11-hist-content-western-integration",
+      "section": "121.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A11957E%2FTXT",
+        "https://www.elysee.fr/en/french-presidency/constitution-of-4-october-1958"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-environment-energy-public",
+      "sha256": "432217ca290d0ab45ab032a5eeba7523bdb0f38b7b7fdd4265f81211f02add13",
+      "requirement": "g11-hist-content-western-ecology-energy",
+      "section": "121.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "source_urls": [
+        "https://digitallibrary.un.org/record/523249?ln=en",
+        "https://www.loc.gov/item/2003673996/",
+        "https://prologue.blogs.archives.gov/2012/04/03/the-legacy-of-the-1970s-energy-crisis/",
+        "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog",
+        "https://www.legislation.gov.uk/ukpga/Eliz2/4-5/52/enacted",
+        "https://docsteach.org/document/gas-rationing-system-announced/"
+      ]
     }
   ]
 }

@@ -1,0 +1,228 @@
+{
+  "scope": "Primary-source audit for exact independently reviewed closed pairs.",
+  "items": [
+    {
+      "artifact": "g5-geography-knowledge-next2473-content-atlas-navigation-gis",
+      "artifact_sha256": "725b11ecaa320efd5f8c85a663addcfc9432cd7328b83b674a9e61185722e4fe",
+      "section": "152.3.2.2",
+      "requirement": "g5-geo-content-atlas-navigation-gis",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863",
+      "review_notes": "PDF33 физ. 4863, §152.3.2.2. Атлас читает готовые карты; GPS.gov описывает расчёт позиции приёмником по сигналам; USGS описывает сопоставление пространственных слоёв в GIS. Выбор не подменяет анализ карты и не зависит от того, может ли один телефон сочетать три инструмента.",
+      "supporting_sources": [
+        "https://www.usgs.gov/faqs/what-a-geographic-information-system-gis",
+        "https://www.gps.gov/gps",
+        "https://www.usgs.gov/educational-resources/topographic-mapping",
+        "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-maps-national-atlas"
+      ],
+      "physical_pdf_pages": [
+        4863
+      ]
+    },
+    {
+      "artifact": "g5-geography-knowledge-next2473-result-identify-rocks-minerals",
+      "artifact_sha256": "8f79682a5e4822c58f2649d6b8813dbed312e7f434cf0d9dc8d314debcbef12e",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-identify-rocks-minerals",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "review_notes": "PDF33 физ. 4882, §152.8.3. USGS Bulletin 663 физ. PDF30 / печ.27 подтверждает состав гранита из полевых шпатов, кварца, часто слюды; гранит — порода, а кварц — компонент. Не утверждается, что это единственная порода с таким составом вне вариантов.",
+      "supporting_sources": [
+        "https://pubs.usgs.gov/bul/0663/report.pdf#page=30"
+      ],
+      "physical_pdf_pages": [
+        4882
+      ]
+    },
+    {
+      "artifact": "g5-geography-knowledge-next2473-result-landform-shape-class",
+      "artifact_sha256": "b08657717ff61426c6ffa78ab782b8268645f9e1a39201ea324155f7b70888cd",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-landform-shape-class",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "review_notes": "PDF33 физ. 4882, §152.8.3. USGS Thesaurus 832 прямо задаёт большую сравнительно ровную приподнятую поверхность и возможный крутой уступ. Из четырёх вариантов подходит только плоскогорье.",
+      "supporting_sources": [
+        "https://apps.usgs.gov/thesaurus/term-simple.php?code=832&thcode=3"
+      ],
+      "physical_pdf_pages": [
+        4882
+      ]
+    },
+    {
+      "artifact": "g5-geography-knowledge-next2473-result-lithosphere-plate-application",
+      "artifact_sha256": "6279619b00c8b47a1b8c452029f299c09cf105bb61e59759a745d6bf25573591",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-lithosphere-plate-application",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "review_notes": "PDF33 физ. 4882, §152.8.3. USGS различает медленное движение плит и внезапное скольжение на разломе, вызывающее дрожание. Извержение отделено по отсутствию признаков выхода вулканических продуктов, не объявлено просто другим словом для толчка.",
+      "supporting_sources": [
+        "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+        "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen"
+      ],
+      "physical_pdf_pages": [
+        4882
+      ]
+    },
+    {
+      "artifact": "g5-geography-knowledge-next2473-result-internal-relief-sign",
+      "artifact_sha256": "ec9bbf7fa8a1864b26f14dbeb2300ed8bada7ab6e90103fa0fc66fb6a711928c",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-internal-relief-sign",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "review_notes": "PDF33 физ. 4882, §152.8.3. Застывание извергнутой лавы наращивает вулканический конус, тогда как ливневые промоины, ветер и русловые наносы — поверхностные процессы.",
+      "supporting_sources": [
+        "https://www.usgs.gov/special-topics/subduction-zone-science/science/introduction-subduction-zones-amazing-events"
+      ],
+      "physical_pdf_pages": [
+        4882
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-content-mineral-springs-and-wetlands",
+      "artifact_sha256": "6a182da1719cc1e96c43ebd559b5fc50fa657b271200daf9fdc434363f0b0f8a",
+      "section": "152.4.1.1",
+      "requirement": "g6-geo-content-mineral-springs-and-wetlands",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4864",
+      "review_notes": "PDF33 физ. 4864–4865, §152.4.1.1. Растворённые минералы в подземной воде по USGS и устойчивое переувлажнение/гидрофильная растительность по EPA. ФОП точная составная привязка: источники физ. 4864 и «Болота, их образование» физ. 4865, продолжение того же §.",
+      "supporting_sources": [
+        "https://www.usgs.gov/mission-areas/water-resources/science/groundwater-basics",
+        "https://www.epa.gov/wetlands/what-wetland",
+        "https://www.usgs.gov/centers/new-york-water-science-center/science/hydrologic-cycle"
+      ],
+      "physical_pdf_pages": [
+        4864,
+        4865
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-content-water-energy-use",
+      "artifact_sha256": "0e732f1569bbdfbaa2bdb8a85658ebd1a4422416343eabfd4ff5ddbdc80638e0",
+      "section": "152.4.1.1",
+      "requirement": "g6-geo-content-water-energy-use",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4865",
+      "review_notes": "PDF33 физ. 4865, §152.4.1.1. DOE: энергия зависит от расхода и перепада высоты (напора), именно для заданной напорной станции. Без расчётов, проекта и использования конкретного объекта; режимы иных типов ГЭС не исключаются.",
+      "supporting_sources": [
+        "https://www.energy.gov/cmei/water/how-hydropower-works"
+      ],
+      "physical_pdf_pages": [
+        4865
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-result-air-properties",
+      "artifact_sha256": "86bca86b8efecd5a0f923a7ff154e9ff4d9a1060231e857435d5228401f05a41",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-air-properties",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "review_notes": "PDF33 физ. 4884, §152.8.4. NASA Boyle: при постоянных температуре и количестве газа меньший объём означает большее давление, проявление сжимаемости. Закрытое теоретическое чтение, не фактический лабораторный опыт.",
+      "supporting_sources": [
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boyles-law/"
+      ],
+      "physical_pdf_pages": [
+        4884
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-result-climate-factors",
+      "artifact_sha256": "f66e9e3c1c569ed0513680ad2b3f39b556626aa3a98c6cc067bc562fe4b19e0f",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-climate-factors",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "review_notes": "PDF33 физ. 4884, §152.8.4. Высота — единственная заданная существенно различающаяся климатообразующая характеристика. NOAA даёт физический фон охлаждения при подъёме; карточка говорит «обычно», без ложного универсального градиента или исключения инверсий.",
+      "supporting_sources": [
+        "https://www.noaa.gov/jetstream/upperair/parcel-theory",
+        "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-systems-patterns"
+      ],
+      "physical_pdf_pages": [
+        4884
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-result-precipitation-application",
+      "artifact_sha256": "ad1f5d54a7519849da8d72538ffe4ebf1e887f1a3d353640beea4325f359b1eb",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-precipitation-application",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "review_notes": "PDF33 физ. 4884, §152.8.4. USGS Streamflow и Runoff: осадки либо инфильтрируют, либо стекают под действием тяжести; из условия «не успела просочиться» следует возможный быстрый подъём расхода, не гарантируется абсолютный размер или срок пика.",
+      "supporting_sources": [
+        "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle",
+        "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle"
+      ],
+      "physical_pdf_pages": [
+        4884
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-result-air-mass-application",
+      "artifact_sha256": "a765bb6ff874b329b9a1406d59b2406910b2ba80e0f4cd1786e867dd6bb33cb2",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-air-mass-application",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "review_notes": "PDF33 физ. 4884, §152.8.4. NOAA Air Masses подтверждает определение по температуре/влаге. Задана замена воздуха более тёплым/влажным; осадки не гарантированы одной влажностью.",
+      "supporting_sources": [
+        "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-systems-patterns",
+        "https://www.noaa.gov/jetstream/synoptic/air-masses"
+      ],
+      "physical_pdf_pages": [
+        4884
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next2473-result-natural-complex-application",
+      "artifact_sha256": "d3702ae57bd7c0e0d71745268421ddd47fa4faee97f1456837f93d3bd7d59dad",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-natural-complex-application",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "review_notes": "PDF33 физ. 4885, §152.8.4. EPA подтверждает связь переувлажнения, почвы и влаголюбивых растений; для одной поймы ключ единственный одновременно связывает низкий рельеф, затопление, почву и растительность.",
+      "supporting_sources": [
+        "https://www.usgs.gov/science/science-explorer/biology/ecosystems",
+        "https://www.epa.gov/wetlands/what-wetland"
+      ],
+      "physical_pdf_pages": [
+        4885
+      ]
+    },
+    {
+      "artifact": "g7-geography-knowledge-next2473-result-tropical-monsoon-origin",
+      "artifact_sha256": "ac8c98eccd5503c9108ec9bf78759ce8c79f936ab520e8cfb910069fd3696f7f",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-tropical-monsoon-origin",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "review_notes": "PDF33 физ. 4885, §152.8.5. NOAA NESDIS подтверждает летний перенос океан→суша и зимнюю смену; ключ и объяснение связывают это с сезонным контрастом нагревания и полем давления. Явно упрощённая модель и оговорена крупномасштабная циркуляция; нет универсального закона «всегда от холодного к тёплому».",
+      "supporting_sources": [
+        "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+        "https://repository.library.noaa.gov/view/noaa/54700/noaa_54700_DS1.pdf#page=8"
+      ],
+      "physical_pdf_pages": [
+        4885
+      ]
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2473-content-industry-resource-dependence-groups",
+      "artifact_sha256": "eef1322059e19d1437c363762231347c647e1af50a1b0ed93076bca988487f79",
+      "section": "152.7.1.1",
+      "requirement": "g9-geo-content-industry-resource-dependence-groups",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4873",
+      "review_notes": "PDF33 физ. 4873, §152.7.1.1. UNSD ISIC Rev.5 B/05 подтверждает добычу угля и исключает дальнейшую переработку; 2824 классифицирует производство техники отдельно. Ключ отделяет извлечение, переработку привозной руды и косвенную зависимость оборудования через заказчиков.",
+      "supporting_sources": [
+        "https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/2095/B",
+        "https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/2095/2824"
+      ],
+      "physical_pdf_pages": [
+        4873
+      ]
+    },
+    {
+      "artifact": "g8-geography-knowledge-next2473-result-nature-determining-processes",
+      "artifact_sha256": "43abcc6ad412771babae77c7ac31fe61ef3dca9f749157d062c18e6e69996fa6",
+      "section": "152.8.6",
+      "requirement": "g8-geo-result-nature-determining-processes",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "review_notes": "PDF33 физ. 4888, §152.8.6. Это теперь явно учебная схема типичного процесса Центральной Якутии, а не утверждение о прямом наблюдении стадий в одном месте. Ulrich et al. (2017), §§2, 4.1–4.2 и 5: в районе Юкэчи изучали молодые термокарстовые озёра на льдистой многолетней мерзлоте и оценивали просадку; оттаивание грунтового льда плюс просадка, а не наличие воды или обычное сезонное оттаивание, выделяют термокарст. Единственно верен ключ 1; остальные 14 пар не менялись.",
+      "supporting_sources": [
+        "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016WR019267"
+      ],
+      "physical_pdf_pages": [
+        4888
+      ]
+    }
+  ]
+}
