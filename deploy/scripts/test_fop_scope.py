@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, report, validate_numbered
+from validate_fop_scope import InvalidScope, SCOPE, report, validate_atomic, validate_numbered
 
 
 class ScopeTests(unittest.TestCase):
@@ -18,6 +18,35 @@ class ScopeTests(unittest.TestCase):
         result = report(self.scope, [])
         self.assertEqual((result["basic_tracks"], result["advanced_tracks"]), (33, 14))
         self.assertEqual(result["reviewed_links"], 0)
+
+    def atomic_example(self):
+        numbered = json.loads((SCOPE / "numbered-sections.json").read_text(encoding="utf-8"))
+        inventory = json.loads((SCOPE / "atomic-requirements.json").read_text(encoding="utf-8"))
+        return numbered, inventory
+
+    def test_atomic_inventory_does_not_assert_completion(self):
+        numbered, inventory = self.atomic_example()
+        row = dict(self.example(), subject="mathematics", grade=9, section="146.6.4")
+        report(self.scope, [row])
+        result = validate_atomic(numbered, inventory, [row])
+        self.assertEqual(result["indexed_requirements"], 33)
+        self.assertEqual(result["requirements_with_reviewed_links"], 0)
+
+    def test_review_only_counts_for_exact_requirement_and_skill_type(self):
+        numbered, inventory = self.atomic_example()
+        row = dict(self.example(), subject="mathematics", grade=9, section="146.6.4",
+                   requirement="g9-math-geometry-trig-extended")
+        report(self.scope, [row])
+        self.assertEqual(validate_atomic(numbered, inventory, [row])["requirements_with_reviewed_links"], 1)
+        for override in ({"section": "146.6.5.3"}, {"level": "advanced"}, {"kind": "written"}):
+            with self.assertRaisesRegex(InvalidScope, "mismatched reviewed requirement"):
+                validate_atomic(numbered, inventory, [dict(row, **override)])
+
+    def test_duplicate_atomic_ids_are_invalid(self):
+        numbered, inventory = self.atomic_example()
+        inventory["sections"][0]["requirements"].append(inventory["sections"][0]["requirements"][0])
+        with self.assertRaisesRegex(InvalidScope, "duplicate or invalid requirement ID"):
+            validate_atomic(numbered, inventory, [])
 
     def test_missing_advanced_track_is_not_complete_inventory(self):
         self.scope["tracks"].pop()

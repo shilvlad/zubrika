@@ -152,6 +152,42 @@ def validate_drafts(index, numbered, directory, baseline=()):
     return dict(counts)
 
 
+def validate_atomic(numbered, inventory, reviews):
+    """Count only named, independently reviewed requirements; a section link is not completion."""
+    require(inventory["schema_version"] == 1 and inventory["school_year"] == numbered["school_year"]
+            and inventory["stage"] == "partial-atomic-inventory", "incorrect atomic inventory edition")
+    tracks = {(r["subject"], r["grade"], r["level"]): r for r in numbered["tracks"]}
+    atoms = {}
+    sections = set()
+    for block in inventory["sections"]:
+        track = (block["subject"], block["grade"], block["level"])
+        area, section = block["area"], block["section"]
+        key = (*track, area, section)
+        require(track in tracks and area in {"content", "results", "regional"}
+                and section in tracks[track][area] and key not in sections,
+                f"duplicate or unknown atomic section: {key}")
+        sections.add(key)
+        require(block["requirements"], f"empty atomic section: {key}")
+        for atom in block["requirements"]:
+            uid, kind, objective = atom["id"], atom["kind"], atom["objective"]
+            require(isinstance(uid, str) and ARTIFACT.fullmatch(uid) and uid not in atoms,
+                    f"duplicate or invalid requirement ID: {uid}")
+            require(kind in KINDS and (area != "regional" or kind == "local-study")
+                    and isinstance(objective, str) and objective.strip(),
+                    f"invalid requirement: {uid}")
+            atoms[uid] = (*key, kind)
+    reviewed = set()
+    for row in reviews:
+        uid = row.get("requirement")
+        if uid is None:
+            continue
+        key = tuple(row[k] for k in ("subject", "grade", "level", "area", "section", "kind"))
+        require(atoms.get(uid) == key, f"unknown or mismatched reviewed requirement: {uid}")
+        reviewed.add(uid)
+    return {"atomized_sections": len(sections), "indexed_requirements": len(atoms),
+            "requirements_with_reviewed_links": len(reviewed)}
+
+
 def validate_practice(index, numbered, bundle):
     require(bundle["schema_version"] == 1 and bundle["school_year"] == index["school_year"]
             and bundle["stage"] == "draft-practice-not-a-completion-record", "incorrect practice stage")
@@ -201,6 +237,8 @@ def main(argv=None):
         numbered = json.loads((args.scope / "numbered-sections.json").read_text(encoding="utf-8"))
         stats = report(index, reviews)
         stats["numbered_sections"] = validate_numbered(index, numbered)
+        inventory = json.loads((args.scope / "atomic-requirements.json").read_text(encoding="utf-8"))
+        stats.update(validate_atomic(numbered, inventory, reviews))
         stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
         practice_path = args.scope / "practice-drafts.json"
         if practice_path.is_file():

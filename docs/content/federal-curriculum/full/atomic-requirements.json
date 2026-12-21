@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "partial-atomic-inventory",
+  "sections": [
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "146.6.4",
+      "requirements": [
+        {
+          "id": "g9-math-geometry-trig-extended",
+          "kind": "knowledge",
+          "objective": "Определить тригонометрическую функцию угла до 180°."
+        },
+        {
+          "id": "g9-math-geometry-trig-identity",
+          "kind": "written",
+          "objective": "Применить основное тождество и формулы приведения."
+        },
+        {
+          "id": "g9-math-geometry-triangle-sine",
+          "kind": "written",
+          "objective": "Решить треугольник по теореме синусов."
+        },
+        {
+          "id": "g9-math-geometry-triangle-cosine",
+          "kind": "written",
+          "objective": "Решить треугольник по теореме косинусов."
+        },
+        {
+          "id": "g9-math-geometry-triangle-context",
+          "kind": "written",
+          "objective": "Выбрать подходящую теорему и проверить результат в прикладной задаче."
+        },
+        {
+          "id": "g9-math-geometry-similarity",
+          "kind": "written",
+          "objective": "Найти соответствующие углы и отрезки после преобразования подобия."
+        },
+        {
+          "id": "g9-math-geometry-chords",
+          "kind": "written",
+          "objective": "Найти неизвестный отрезок через произведения частей пересекающихся хорд."
+        },
+        {
+          "id": "g9-math-geometry-secants",
+          "kind": "written",
+          "objective": "Найти неизвестный отрезок через произведения длин для двух секущих."
+        },
+        {
+          "id": "g9-math-geometry-tangent",
+          "kind": "written",
+          "objective": "Связать длины касательной и секущей."
+        },
+        {
+          "id": "g9-math-geometry-vector-properties",
+          "kind": "knowledge",
+          "objective": "Распознать коллинеарность, направление, равенство и модуль векторов."
+        },
+        {
+          "id": "g9-math-geometry-vector-arithmetic",
+          "kind": "written",
+          "objective": "Вычислить сумму, разность и произведение вектора на число."
+        },
+        {
+          "id": "g9-math-geometry-vector-basis",
+          "kind": "written",
+          "objective": "Разложить вектор по двум неколлинеарным векторам."
+        },
+        {
+          "id": "g9-math-geometry-vector-coordinates",
+          "kind": "written",
+          "objective": "Найти координаты вектора и его длину."
+        },
+        {
+          "id": "g9-math-geometry-dot-product",
+          "kind": "written",
+          "objective": "Вычислить скалярное произведение и использовать его для нахождения угла или длины."
+        },
+        {
+          "id": "g9-math-geometry-line-circle-equations",
+          "kind": "written",
+          "objective": "Составить координатное уравнение прямой или окружности."
+        },
+        {
+          "id": "g9-math-geometry-coordinate-intersections",
+          "kind": "written",
+          "objective": "Определить точки пересечения прямых и окружностей заданного вида."
+        },
+        {
+          "id": "g9-math-geometry-coordinate-method",
+          "kind": "written",
+          "objective": "Решить геометрическую задачу методом координат."
+        },
+        {
+          "id": "g9-math-geometry-regular-polygons",
+          "kind": "written",
+          "objective": "Рассчитать элементы правильного многоугольника."
+        },
+        {
+          "id": "g9-math-geometry-circumference",
+          "kind": "written",
+          "objective": "Найти длину окружности и дуги, переводя между градусами и радианами."
+        },
+        {
+          "id": "g9-math-geometry-circle-area",
+          "kind": "written",
+          "objective": "Вычислить площади круга, сектора и сегмента."
+        },
+        {
+          "id": "g9-math-geometry-symmetries",
+          "kind": "written",
+          "objective": "Определить внутренние симметрии плоской фигуры."
+        },
+        {
+          "id": "g9-math-geometry-translations",
+          "kind": "written",
+          "objective": "Построить образ при параллельном переносе."
+        },
+        {
+          "id": "g9-math-geometry-rotations",
+          "kind": "written",
+          "objective": "Построить образ при повороте."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "146.6.5.3",
+      "requirements": [
+        {
+          "id": "g9-math-geometry-solve-right-triangle",
+          "kind": "written",
+          "objective": "Решить прямоугольный треугольник, в том числе с нетабличным углом и калькулятором."
+        },
+        {
+          "id": "g9-math-geometry-relate-trig-functions",
+          "kind": "written",
+          "objective": "Вывести соотношение между тригонометрическими величинами."
+        },
+        {
+          "id": "g9-math-geometry-solve-general-triangle",
+          "kind": "written",
+          "objective": "Вычислить элементы произвольного треугольника по теоремам синусов и косинусов."
+        },
+        {
+          "id": "g9-math-geometry-apply-similarity",
+          "kind": "written",
+          "objective": "Обосновать подобие, вычислить недостающие элементы и привести реальный пример."
+        },
+        {
+          "id": "g9-math-geometry-power-of-point",
+          "kind": "written",
+          "objective": "Решить задачи на хорды, секущие и касательную с обоснованием формулы."
+        },
+        {
+          "id": "g9-math-geometry-apply-vectors",
+          "kind": "written",
+          "objective": "Составить векторную модель геометрической или физической задачи и применить скалярное произведение."
+        },
+        {
+          "id": "g9-math-geometry-apply-coordinate-method",
+          "kind": "written",
+          "objective": "Построить и использовать координатную модель в геометрическом и прикладном контекстах."
+        },
+        {
+          "id": "g9-math-geometry-apply-circle-measurements",
+          "kind": "written",
+          "objective": "В прикладной задаче использовать радианы, длины дуг, свойства правильного многоугольника и площади частей круга."
+        },
+        {
+          "id": "g9-math-geometry-apply-plane-motions",
+          "kind": "written",
+          "objective": "Найти ось или центр симметрии и построить результат движения плоскости."
+        },
+        {
+          "id": "g9-math-geometry-model-real-problem",
+          "kind": "written",
+          "objective": "Решить реальную задачу с помощью подобия или тригонометрии и истолковать ответ."
+        }
+      ]
+    }
+  ]
+}
