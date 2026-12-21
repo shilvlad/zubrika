@@ -1,0 +1,133 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-geography-practice-junior2115-daylength-latitude",
+      "sha256": "ff0c2a52da20537ea77c26dacbdee5c801e1f167e982993798d3137d4afef115",
+      "requirement": "g5-geo-result-daylength-latitude",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-practice-junior2115-local-lithosphere-professions",
+      "sha256": "8ac2b78d9a2509182b1818166d826bd782aa6e3790928d5a7c3d106c37e6d818",
+      "requirement": "g5-geo-result-local-lithosphere-professions",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-practice-junior2115-phenology-description",
+      "sha256": "4c46b49229b9bb89103e47b1801a67feaf3ba89b6406563161b32600c7f3407d",
+      "requirement": "g5-geo-result-phenology-description",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-practice-junior2115-weather-table",
+      "sha256": "726843f1b1030eb0d93e073af8e0ba53542cac591ef50986f4837c74d7c02b70",
+      "requirement": "g5-geo-result-weather-table",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-junior2115-wind-rose",
+      "sha256": "5d11253093bbe1d5e4820ea3b13606e2e8df72c7f23a47c129326fcded756214",
+      "requirement": "g6-geo-content-wind-rose",
+      "section": "152.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4865",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-junior2115-atmosphere-elevation",
+      "sha256": "355af8e27774461cde82f3906f6e2631e2d3fdbbf40ca573f66fc3ca6eb01e8e",
+      "requirement": "g6-geo-result-atmosphere-elevation",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-junior2115-precipitation-distribution",
+      "sha256": "84df83c6257d4c7b40ca5ea0543aafc8be0464c997d6ed1fffc6c832d263df05",
+      "requirement": "g6-geo-result-precipitation-distribution",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-practice-junior2115-event-text-tectonic-analysis",
+      "sha256": "abe77b5b97f3a25c23d57321c77c855a234e934d61003c624cdd28b662529156",
+      "requirement": "g7-geo-content-event-text-tectonic-analysis",
+      "section": "152.5.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-practice-junior2115-compare-material-culture",
+      "sha256": "9c9490a58c9bce4b4ea1ddb13f3041836bdf04a031c803cf9e1535c39faa8840",
+      "requirement": "g7-geo-result-compare-material-culture",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-practice-junior2115-population-use-case",
+      "sha256": "eb342d985a902eea2e987c3a5fa1e4a1053982f7218c780afe3f8df34113b5d6",
+      "requirement": "g7-geo-result-population-use-case",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-practice-junior2115-sea-aquatic-complex",
+      "sha256": "06746f51c4e683f4c47a1826a62dc2524aad479d9eb29af7ddf9993c0d13ee1d",
+      "requirement": "g8-geo-content-sea-aquatic-complex",
+      "section": "152.6.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4871",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-practice-junior2115-natural-components-comparison",
+      "sha256": "768d7e6ea294eafd52ad535a98879f84f66e476e8dd5bcf5a221cbbec4a33098",
+      "requirement": "g8-geo-result-natural-components-comparison",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-practice-junior2115-economy-source-selection",
+      "sha256": "aabc117b1610cc829eb22567b4d459e64a31a1a1af9ce183f52a072a9f531a75",
+      "requirement": "g9-geo-result-economy-source-selection",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-practice-junior2115-extract-functional-structure",
+      "sha256": "bec132fac2437c2f4435918797ef122550f96eb031e15afb5cc4fa4446a99c54",
+      "requirement": "g9-geo-result-extract-functional-structure",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-practice-junior2115-global-energy-role",
+      "sha256": "1b37953c9badbb6c1c6cb9801a3429acccd1a505d6137e7d3cffba23445fef5e",
+      "requirement": "g9-geo-result-global-energy-role",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-practice-junior2115-industrial-environmental-comparison",
+      "sha256": "a14759bbbe41640a5b2ee05e345b145a2df373a577f629f76eec05e31acca229",
+      "requirement": "g9-geo-result-industrial-environmental-comparison",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    }
+  ]
+}
