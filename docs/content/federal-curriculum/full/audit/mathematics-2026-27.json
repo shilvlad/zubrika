@@ -68,8 +68,8 @@
       "content_section": "146.6.2",
       "result_section": "146.6.5.1",
       "baseline_csv_terms": 10,
-      "editorial_pack": null,
-      "remaining_work": "Параллельность, перпендикулярность, окружность, свойства и доказательства, построения циркулем и линейкой.",
+      "editorial_pack": "mathematics-grade7-triangles-lines.json",
+      "remaining_work": "Теоремы и признаки, окружность за пределами касательной и центра, полноценные доказательства и построения циркулем и линейкой.",
       "coverage_percent": null
     },
     {
@@ -78,8 +78,8 @@
       "content_section": "146.7.2",
       "result_section": "146.7.5.1",
       "baseline_csv_terms": 6,
-      "editorial_pack": null,
-      "remaining_work": "Графы и маршруты, круговые диаграммы и графики реальных процессов, статистическая устойчивость.",
+      "editorial_pack": "mathematics-grade7-graphs-data.json",
+      "remaining_work": "Полноформатное построение диаграмм и графиков реальных процессов, статистическая устойчивость, случайная изменчивость, обход графов.",
       "coverage_percent": null
     },
     {
@@ -264,7 +264,7 @@
   "validation": {
     "authoring_note": "All newly generated examples original; keys manually reasoned and calculations independently recomputed. Selected 10 self-contained MCQ per pack; chapter exams not run against product.",
     "validator": "repository validate_curriculum_editorial.py",
-    "local_result": "9 batches / 90 items structurally accepted",
+    "local_result": "11 batches / 110 items structurally accepted",
     "production": "no import or deployment",
     "database": null
   }

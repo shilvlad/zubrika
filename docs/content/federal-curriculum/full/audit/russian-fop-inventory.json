@@ -142,7 +142,7 @@
           "title": "Орфография",
           "existing_reference_ids": [],
           "new_example_ids": [
-            "g5-russian-fop-checking-vowel"
+            "g5-russian-fop-hard-sign-prefix"
           ],
           "status": "represented-partially-not-verified"
         },
@@ -169,7 +169,8 @@
             "g5-russian-t012"
           ],
           "new_example_ids": [
-            "g5-russian-fop-zero-ending"
+            "g5-russian-fop-zero-ending",
+            "g5-russian-fop-checking-vowel"
           ],
           "status": "represented-partially-not-verified"
         },
@@ -1314,7 +1315,7 @@
     "g5-russian-fop-narrative-sequence": "19.6.3",
     "g5-russian-fop-formal-request": "19.6.4",
     "g5-russian-fop-letter-sounds-yu": "19.6.5.1",
-    "g5-russian-fop-checking-vowel": "19.6.5.2",
+    "g5-russian-fop-checking-vowel": "19.6.5.4",
     "g5-russian-fop-figurative-quiet": "19.6.5.3",
     "g5-russian-fop-zero-ending": "19.6.5.4",
     "g5-russian-fop-independent-class": "19.6.5.5",
@@ -1400,7 +1401,8 @@
     "g11-russian-fop-scientific-abstract": "19.7.5.3",
     "g11-russian-fop-official-reference": "19.7.5.4",
     "g11-russian-fop-publicistic-report": "19.7.5.5",
-    "g11-russian-fop-literary-image": "19.7.5.6"
+    "g11-russian-fop-literary-image": "19.7.5.6",
+    "g5-russian-fop-hard-sign-prefix": "19.6.5.2"
   },
   "remaining": "Atomic skills and distinct individual rules require additional authoring and validation. All assignments requiring human assessment are excluded from automated coverage."
 }
