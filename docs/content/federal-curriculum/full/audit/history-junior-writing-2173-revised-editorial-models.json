@@ -1,0 +1,50 @@
+{
+  "scope": "Reviewed revised editorial models; not runtime learner responses.",
+  "items": [
+    {
+      "model": {
+        "artifact": "g5-history-practice-written2173-solon-textbook-judgement",
+        "requirement": "g5-hist-res-textbook-evaluation",
+        "artifact_sha256": "ee6d8afb830d288ca598ae47acf3b8b9ee6a6e8f71bf02a08a0a7cd4e637c11a",
+        "model_answer": "Учебник считает, что выбор Солона помог избежать немедленного столкновения. Отдельный факт: афиняне поручили ему изменить законы во время кризиса."
+      },
+      "editorial_model_sha256": "70f3f324edde214df768a2b3745a39d9229063ce906d4ba41cb4a13df161fb19"
+    },
+    {
+      "model": {
+        "artifact": "g6-history-practice-written2173-gutenberg-portrait",
+        "requirement": "g6-hist-res-medieval-person-portrait",
+        "artifact_sha256": "de4cff38ac083af26d2422be8f33e940fd8dc11163cd74ff8d6a54c657b99095",
+        "model_answer": "Гутенберг работал в Майнце в XV веке, привлёк средства Фуста для мастерской, а с мастерской связано крупное издание Библии. По тому, что он сам искал финансирование для печатного проекта, мне он представляется предприимчивым. Это моя интерпретация действия, а не запись о характере."
+      },
+      "editorial_model_sha256": "6b551aa7238040682d955c7542046e2ecd7c6458b160c05182d9587dde101149"
+    },
+    {
+      "model": {
+        "artifact": "g6-history-practice-written2173-gutenberg-compare-explanations",
+        "requirement": "g6-hist-res-medieval-explanations-compare",
+        "artifact_sha256": "2d188831a093d2468ec94854784a83ed30cf4defd28ab8ee9b388325e51fffef",
+        "model_answer": "А: подвижные литеры и сохранение набора → возможность повторять страницы и выпускать экземпляры. Б: ссуды Фуста → возможность оплатить материалы и работу большого выпуска. В первом случае объясняется техническая повторяемость, во втором — финансовая осуществимость одного и того же проекта; точная смета нам не дана."
+      },
+      "editorial_model_sha256": "1f5102683a755b3692610c93e26f9c72c0db89479582074f8740f0dd936ab2c4"
+    },
+    {
+      "model": {
+        "artifact": "g8-history-practice-written2173-encyclopedia-historiography-arguments",
+        "requirement": "g8-hist-res-historiography-arguments",
+        "artifact_sha256": "c71c797c2c049978d25ee54538bd26c56a0035582b8c545ec80d0911236dacfb",
+        "model_answer": "Тезис Дарнтона: масштабы распространения книги объясняются в том числе устройством её продажи. Первый довод: более компактное и дешёвое издание потенциально могли приобрести люди, для которых дорогое было недоступно. Второй: сведения о подписке и работе книготорговцев показывают, как читатели заказывали книгу и через какие каналы шёл сбыт."
+      },
+      "editorial_model_sha256": "1f225b407e5b63410829b19e38ac376898a87160b87a03d45a57646d5f2ae64a"
+    },
+    {
+      "model": {
+        "artifact": "g9-history-practice-written2173-duma-causes-effects-across-sources",
+        "requirement": "g9-hist-res-organise-causal-explanations",
+        "artifact_sha256": "27ae9dae8898851798c3c4d8bc7383a2bb4ebe2fb5e3b6b4bef946ce8cbbfc2c",
+        "model_answer": "А, архивные справки: массовая стачка → усилившееся давление на правительство → манифест как уступка; опора — расширение всероссийской стачки. Б, манифест и справка: закреплённое требование одобрять законы Думой → её участие в законодательстве; опора — норма и открытие I Думы в 1906 г. Это не доказывает, что только стачка объясняет уступку или что Дума получила единоличную власть."
+      },
+      "editorial_model_sha256": "a78920924969f66884b743e3d32516ed5cd4f0ddf27ec6dc48d4f87615a8d1d0"
+    }
+  ]
+}

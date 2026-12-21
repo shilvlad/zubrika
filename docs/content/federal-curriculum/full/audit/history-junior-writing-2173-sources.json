@@ -126,6 +126,60 @@
         "https://www.prlib.ru/collections/1313035",
         "https://www.prlib.ru/node/1001304"
       ]
+    },
+    {
+      "artifact": "g5-history-practice-written2173-solon-textbook-judgement",
+      "sha256": "ee6d8afb830d288ca598ae47acf3b8b9ee6a6e8f71bf02a08a0a7cd4e637c11a",
+      "requirement": "g5-hist-res-textbook-evaluation",
+      "section": "150.8.3.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written2173-gutenberg-portrait",
+      "sha256": "de4cff38ac083af26d2422be8f33e940fd8dc11163cd74ff8d6a54c657b99095",
+      "requirement": "g6-hist-res-medieval-person-portrait",
+      "section": "150.8.3.3.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://guides.loc.gov/gutenberg/the-printer",
+        "https://www.themorgan.org/exhibitions/online/imperial-splendor/gutenberg-bible"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written2173-gutenberg-compare-explanations",
+      "sha256": "2d188831a093d2468ec94854784a83ed30cf4defd28ab8ee9b388325e51fffef",
+      "requirement": "g6-hist-res-medieval-explanations-compare",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://guides.loc.gov/gutenberg/the-printer",
+        "https://www.themorgan.org/exhibitions/online/imperial-splendor/gutenberg-bible"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written2173-encyclopedia-historiography-arguments",
+      "sha256": "c71c797c2c049978d25ee54538bd26c56a0035582b8c545ec80d0911236dacfb",
+      "requirement": "g8-hist-res-historiography-arguments",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://culturahistorica.org/wp-content/uploads/2020/02/darnton-encyclopedie.pdf#page=9"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written2173-duma-causes-effects-across-sources",
+      "sha256": "27ae9dae8898851798c3c4d8bc7383a2bb4ebe2fb5e3b6b4bef946ce8cbbfc2c",
+      "requirement": "g9-hist-res-organise-causal-explanations",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.prlib.ru/node/619649",
+        "https://www.prlib.ru/node/619233",
+        "https://www.prlib.ru/node/1001304"
+      ]
     }
   ]
 }
