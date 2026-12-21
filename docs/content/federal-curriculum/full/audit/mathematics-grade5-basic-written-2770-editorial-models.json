@@ -1,0 +1,243 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-2770-archive-close-integers",
+      "artifact_sha256": "b94c3c0bb85c12220b1b0a880d0ccae3b0978fb8428e21d10d285a61a062e44c",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-compare-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "120506<120560: цифры 1,2,0,5 совпадают, первое различие в десятках 0<6.",
+      "editorial_model_sha256": "808988475e32bad08dbefe8d5b89122e8a5cb0b6b88d04ffd889f54a79cffd06",
+      "worked_solution": [
+        "Слева цифры 1, 2, 0 и 5 совпадают.",
+        "В десятках первого числа 0, второго — 6, поэтому 120 506<120 560, несмотря на 6 единиц у первого."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-order-library-counts",
+      "artifact_sha256": "446623ced10e5b41b3f802b72d0db5054d7a0e0fafcabf7e877454aef2d7724d",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-order-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "39 018 впереди по тысячам; у остальных сотни 9>1>0, поэтому 39 018>38 901>38 190>38 019.",
+      "editorial_model_sha256": "76a52c6ef6dd0d7e265be81625da225c9ae46029c862811e397333e70bcaee98",
+      "worked_solution": [
+        "Сначала все числа имеют 3 в десятках тысяч. Число 39 018 имеет 9 тысяч, остальные — 8 тысяч, поэтому оно наибольшее.",
+        "У оставшихся цифры сотен 9, 1, 0. Итог: 39 018>38 901>38 190>38 019."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-three-registration-totals",
+      "artifact_sha256": "b9aa5aca268c786394a62e6ecac8b1d10fdbafaed7d357a5f85b9ebb2519bfea",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-add-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "2786+1097=3883; 3883+438=4321. Непересечение списков задано; столбик и промежуточные суммы допустимы.",
+      "editorial_model_sha256": "abedf9e43c4551eb8497e8662e292ba3461717478c8478e57118275a0fd8c293",
+      "worked_solution": [
+        "2 786+1 097=3 883; затем 3 883+438=4 321.",
+        "Во всех трёх списках вместе 4 321 запись."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-stock-cross-zeros",
+      "artifact_sha256": "4aaa24fac2fd69b5abeebee30394da0f309d090b3e82a8cf3f8a4adac8beba99",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-subtract-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "12003−7584=4419; последовательное вычитание 7000, 500, 80, 4 даёт 5003→4503→4423→4419.",
+      "editorial_model_sha256": "d8e7d913cc966cc35655f16076ec629e263cd9584cfacd3cd7a6994f42be6dd5",
+      "worked_solution": [
+        "12 003−7 000=5 003; 5 003−500=4 503.",
+        "4 503−80=4 423; 4 423−4=4 419 этикеток."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-binders-pages-multiply",
+      "artifact_sha256": "0ebf1b8096e25d92bb578b8adedd7d63d6f4497ec3f64faafce105c37c11aec8",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-multiply-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "48·27=48·20+48·7=960+336=1296 листов; оба метода явно разрешены.",
+      "editorial_model_sha256": "b1586e66dd8ebe81d2ebdd2c4e504b2b1ee6fabddda122e041c06dc28ee5aa7b",
+      "worked_solution": [
+        "27·48=(20+7)·48=960+336=1 296.",
+        "Всего 1 296 листов."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-packs-integer-division",
+      "artifact_sha256": "9820c76a2cb6cde606a8aa0df1af4651325c5211bed73e53b963864936900881",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-divide-natural-numbers",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "16·17=272, остаток 14<16; дополнительно модель доказывает максимальность через 16·18=288>286. Полный эквивалент рубрики.",
+      "editorial_model_sha256": "0d4daa2b9d191531fee3a2e0bb148d4b787b7fbd456127b801ba7a11bf2521d1",
+      "worked_solution": [
+        "16·17=272, а 16·18=288>286.",
+        "286=16·17+14; ответ: 17 полных пакетов и 14 жетонов."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-inverse-disproves-stock",
+      "artifact_sha256": "68905212d042aade0401452bc6fc31de3b0882e0b91a3c5f8ac455fa4a70baa3",
+      "section": "146.4.4.1.1",
+      "requirement": "g5-math-result-check-computation",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "4265+2865=7130, поэтому исходный результат неверен; исправленная разность 4165 и 4165+2865=7030. Обе проверки реальны.",
+      "editorial_model_sha256": "01dd394a0203691db8965a2835331c069dc70b14b483efa4254667fec3abef31",
+      "worked_solution": [
+        "Если разность верна, то разность плюс вычитаемое должны дать уменьшаемое. Проверяем: 4 265+2 865=7 130≠7 030.",
+        "7 030−2 865=4 165; обратная проверка: 4 165+2 865=7 030."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-display-and-reserve",
+      "artifact_sha256": "7b62c68e3e45bf63ee33ee373aca2166c47bf2f352b9e9aff57d01bdfbcdd181",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-arithmetic-word-problem",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "В конверты 88, всего взяли 97, запас 29. Эквивалентное последовательное вычитание принимается.",
+      "editorial_model_sha256": "05ce199f0d6847d34e33a3170f65725a9b427175a80c5af035f5528e117e64ee",
+      "worked_solution": [
+        "В конверты положили 8·11=88 открыток. Всего из запаса взяли 88+9=97.",
+        "В запасе осталось 126−97=29 открыток."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-two-walking-times",
+      "artifact_sha256": "cb8e52e64a321986cd41ad7bf03913564adf6bb11177744b159d2d99dc1c740c",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-speed-time-distance",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "1600÷20=80 и 900÷15=60 м/мин; разность 20 м/мин. Пауза не смешивает время независимых участков.",
+      "editorial_model_sha256": "cb35512763480f4186e0df3db8acab8757aa51607ac259c19cc43db05a369adf",
+      "worked_solution": [
+        "1 600:20=80 м/мин на первом участке; 900:15=60 м/мин на втором.",
+        "80−60=20 м/мин; быстрее шли на первом участке."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-organize-paper-supplies",
+      "artifact_sha256": "33ab6846b278ed74d61e55938d32d08f8ae3bc10b27559096d0dc263f404b168",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-problem-table",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Ученик составляет настоящую таблицу, не просто два числа; модель содержит заголовки, 2 строки, единицы и оба итога. 18+12=30, 14+19=33, разность 3 во второй день. Транспонирование допустимо.",
+      "editorial_model_sha256": "44a447fd8d9280c15cafc886bed657622159319eb43bac1f0aa8140223d064dc",
+      "worked_solution": [
+        "День | Белая, листов | Цветная, листов | Всего, листов\n1 | 18 | 12 | 30\n2 | 14 | 19 | 33",
+        "30=18+12; 33=14+19. Во второй день выдали на 33−30=3 листа больше."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-choose-labels-for-craft-order",
+      "artifact_sha256": "c40902205214a5f899e365b26af6a360197cb2263943edf48707cac63e749c92",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-problem-notation",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Введены независимые обозначения для цены (руб./набор), количества (наборов) и стоимости (руб.), корректно использованы: 38×4=152. Буквы не фиксированы.",
+      "editorial_model_sha256": "c08bb176eb99f82a73e697692be5c020398c51046ff0fd2c9b4da4663a487a59",
+      "worked_solution": [
+        "Пусть c — цена одного набора (руб. за набор), n — число наборов (наборы), S — стоимость всех наборов (руб.).",
+        "S=c·n=38·4=152 рубля."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-coins-budget-at-kiosk",
+      "artifact_sha256": "82b08454e4c786bb05d6e74ee2148f3f9f7229d3f71c4cc6daa46247eccba253",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-price-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "1835 коп. за карандаш, 3700 коп. имеется; 3670 за два, сдача 30. Преобразования явно показаны.",
+      "editorial_model_sha256": "3a34e983b9dcee22bb70c7ac7f474c9fe2557dcc7cfd23d46662f01d54e38d52",
+      "worked_solution": [
+        "Цена 18·100+35=1 835 коп., бюджет 37·100=3 700 коп.",
+        "Стоимость 2·1 835=3 670 коп.; хватает, сдача 3 700−3 670=30 коп."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-studio-time-sequence",
+      "artifact_sha256": "7bef5052af5efb53b4f5ac362ad0b0bdb1eef364b17689baab315c08892d3d6e",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-time-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "1 ч 15 мин=75 мин; с паузой 45+10+75=130 мин=2 ч 10 мин. Конец и начало интервала определены.",
+      "editorial_model_sha256": "112da255df60e9fbf0da730404bb9669e3ffcd5304eeae9139376deecf8ffb43",
+      "worked_solution": [
+        "1 ч 15 мин = 60+15=75 мин.",
+        "Вместе с паузой прошло 45+10+75=130 мин, то есть 2 ч 10 мин."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-2770-weekdays-two-library-columns",
+      "artifact_sha256": "781eaf6a9f50d4033db7d3f242c79610ef28bc09c4d0e175d0afac38ca8098eb",
+      "section": "146.4.4.1.2",
+      "requirement": "g5-math-result-read-table",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Считывается строка четверга и правильно соотносятся оба столбца: взяли 21, вернули 23, разность 2. Ученик не обязан строить вторую таблицу.",
+      "editorial_model_sha256": "a78ba2a10818ad58692d8b3786c270ee97093489ded1edc85184129636f97ced",
+      "worked_solution": [
+        "Среда: 17<28, четверг: 23>21, пятница: 19<26. Условию соответствует только четверг.",
+        "В четверг вернули 23 книги, взяли 21 книгу; возврат больше на 2 книги."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли независимую проверку. Педагог наблюдает устную работу; фактическое проведение и публикация не подтверждались.",
+  "items": [
+    {
+      "artifact": "g5-history-practice-oral-2770-alexandria-foundation",
+      "requirement": "g5-hist-res-event-account",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.8.3.2.3",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "objective": "Устно рассказать о значительном древнем событии, указав его участников.",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.3",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "clause_search_phrase": "рассказывать о значительных событиях древней истории, их участниках",
+      "fact_sources": [
+        {
+          "title": "Арриан, «Анабасис Александра», III.1",
+          "url": "https://opengreek.org/read/ogc001344/3.1",
+          "locator": "античный рассказ о выборе места и плане, не свидетельство очевидца"
+        },
+        {
+          "title": "Oxford Classical Dictionary: Alexandria",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548061190",
+          "locator": "основание в 331 до н. э.; развитие при первых Птолемеях и превращение в столицу"
+        }
+      ],
+      "artifact_sha256": "fd8dd9f895727362d11d29394d60fe39aa50bc64d9f88e5cac583640550bf591",
+      "prompt_sha256": "3396628ab0eac2a840817a59d674b8a7d935c7523c640690ae8a7904dd1b615f",
+      "teacher_script": "history-g5-oral-2770-alexandria-foundation.md",
+      "teacher_script_sha256": "4ea6d86717f98834e7ac58b951b1e842ee6ea201be034c56cd67e750aa5b07a5",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Foundation attributed to Alexander, roughly 331 BCE on Egyptian Mediterranean coast; Arrian III.1 is a later account of choosing and laying out the site, correctly not eyewitness. Oxford identifies later development and capital under first Ptolemies. A two-stage oral account and follow-up are directly observable.",
+      "actual_assessment": false
+    },
+    {
+      "artifact": "g5-history-practice-oral-2770-hatshepsut-portrait",
+      "requirement": "g5-hist-res-biographical-portrait",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.8.3.2.3",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "objective": "Устно охарактеризовать деятеля Древнего мира через ключевые факты биографии и его роль в событиях.",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.3",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "clause_search_phrase": "рассказывать об исторических личностях Древнего мира",
+      "fact_sources": [
+        {
+          "title": "Met, Hatshepsut: From Queen to Pharaoh",
+          "url": "https://www.metmuseum.org/met-publications/hatshepsut-from-queen-to-pharaoh",
+          "locator": "регентство, титул фараона, старшее соправление и храм"
+        },
+        {
+          "title": "Met, скарабей с титулом Мааткара",
+          "url": "https://www.metmuseum.org/art/collection/search/559828",
+          "locator": "предмет из закладки храма; источник только для справки, внешний визуал не требуется"
+        }
+      ],
+      "artifact_sha256": "764aeba2df6b74803c03bfceb23d0cf5f058eb29524ff308dbf4b9419244c37e",
+      "prompt_sha256": "8eb91409766c32320cc46de78fb48689c5cc7e64b1a44e81d4f1c933af885a31",
+      "teacher_script": "history-g5-oral-2770-hatshepsut-portrait.md",
+      "teacher_script_sha256": "96fdede539ea1e91024293e0c23dfea252ee47e69bd7f31484f304221566e053",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Met text verifies regency during young Thutmose’s minority, adoption of kingly title, co-regency and temple. Stimulus and private model distinguish patronage from personal construction and do not require exact dates. Oral biographical links observable without scripted response.",
+      "actual_assessment": false
+    },
+    {
+      "artifact": "g5-history-practice-oral-2770-pliny-teacher-offer",
+      "requirement": "g5-hist-res-own-response-actions",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.8.3.2.5",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "objective": "Высказать личное отношение к поступку человека древней эпохи.",
+      "physical_pdf_pages": [
+        4736,
+        4736
+      ],
+      "locator": {
+        "reference": "150.8.3.2.5",
+        "pdf_pages": [
+          4736,
+          4736
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "clause_search_phrase": "отношение к поступкам людей прошлого",
+      "fact_sources": [
+        {
+          "title": "Плиний Младший, «Письма», IV.13, перевод в Fordham University",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/roman-education1.asp",
+          "locator": "в письме Тациту: пример учащегося, предложение одной трети общей суммы и поиск учителей; итог не установлен"
+        }
+      ],
+      "artifact_sha256": "f87bd0502a8e8007e832959260827619da7cc8593191ea0ef4257f86602bee01",
+      "prompt_sha256": "1c8baac179f7e8a680b84aeb750eca8d1ff482d678de0ed51e27064e5ce146b5",
+      "teacher_script": "history-g5-oral-2770-pliny-teacher-offer.md",
+      "teacher_script_sha256": "8898d4f0f1a50954f8aa4b713aae83487a3a56bad3254c2a3b3f986288d7ff39",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Epistles IV.13, Fordham, confirms Comum youth studying in Milan, offered third share and Tacitus initially to identify teachers without hiring promise; actual opening not asserted. Teacher accepts supported assent, dissent or other consideration, and does not require the example opinion.",
+      "actual_assessment": false
+    },
+    {
+      "artifact": "g5-history-practice-oral-2770-pont-du-gard-attitude",
+      "requirement": "g5-hist-res-own-response-monument",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.8.3.2.5",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "objective": "Пояснить своё отношение к памятнику древней культуры.",
+      "physical_pdf_pages": [
+        4736,
+        4736
+      ],
+      "locator": {
+        "reference": "150.8.3.2.5",
+        "pdf_pages": [
+          4736,
+          4736
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "clause_search_phrase": "памятникам культуры",
+      "fact_sources": [
+        {
+          "title": "UNESCO World Heritage Centre: Pont du Gard (Roman Aqueduct)",
+          "url": "https://whc.unesco.org/en/list/344/",
+          "locator": "три уровня, пересечение Гардона водопроводом Нима; не задаётся спорная точная дата строительства"
+        }
+      ],
+      "artifact_sha256": "c5996d5cabfbdd6f91c088a68f0ad00d656cbe110bb99f988f5595ec20bfc8ff",
+      "prompt_sha256": "0be344558b025a62a7f03680adace496d1fca0472c4ba6013dd5366d2afacc49",
+      "teacher_script": "history-g5-oral-2770-pont-du-gard-attitude.md",
+      "teacher_script_sha256": "db45c401d07ad4feaf70087588f57c80e10a89548d857897fa0b638472c9dece",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "UNESCO inscription confirms Nîmes aqueduct crossing Gardon and triple levels. Learner may respond positively, neutrally or negatively; evidence is reasoned connection to a feature, not agreeing with the private model. No picture-dependent claim or unquestioned date.",
+      "actual_assessment": false
+    }
+  ]
+}
