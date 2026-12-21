@@ -1,0 +1,120 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g10-history-advanced-practice-written2136-school-rights-summary",
+      "sha256": "e7ebe03380d0dd87dbeb3a075f12fdd73f4c20397fa8853586cf4d35a4581c39",
+      "requirement": "g10-hist-adv-res-summarise-historical-information",
+      "section": "122.9.6.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1936/red_1936/3958676/chapter/52c76309b24d2ceead577058fbc4378e/",
+        "https://www.legislation.gov.uk/ukpga/Geo6/7-8/31/section/8/enacted",
+        "https://www.legislation.gov.uk/ukpga/Geo6/7-8/31/section/61/made",
+        "https://www.prlib.ru/item/420918"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2136-soviet-school-inquiry-goal",
+      "sha256": "3fce53cc338ae7a4eabf8bbf75a129ae7a8ac259980299016fa53e48c562ecf8",
+      "requirement": "g10-hist-adv-res-inquiry-goal",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1936/red_1936/3958676/chapter/52c76309b24d2ceead577058fbc4378e/",
+        "https://www.prlib.ru/item/420918"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2136-school-inquiry-expected-result",
+      "sha256": "ae9d091de8127c4422558f241662de2df08410c2b72939e7ddcc4620677a7a71",
+      "requirement": "g10-hist-adv-res-inquiry-expected-result",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1936/red_1936/3958676/chapter/52c76309b24d2ceead577058fbc4378e/",
+        "https://www.legislation.gov.uk/ukpga/Geo6/7-8/31/section/61/made",
+        "https://www.prlib.ru/item/420918"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2136-school-rights-fact-selection",
+      "sha256": "ceb2b6c0f286da0f80b11e9fe19f13ff8fcc796203ee0c664d68a3996f4e4596",
+      "requirement": "g10-hist-adv-res-select-facts-for-assessment",
+      "section": "122.9.6.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1936/red_1936/3958676/chapter/52c76309b24d2ceead577058fbc4378e/",
+        "https://www.legislation.gov.uk/ukpga/Geo6/7-8/31/section/8/enacted",
+        "https://www.legislation.gov.uk/ukpga/Geo6/7-8/31/section/61/made",
+        "https://www.prlib.ru/item/420918"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-education-treaties-compare",
+      "sha256": "a8a3a001c54802f728c771500956d8d04a4895eb00232284394384a4432442d2",
+      "requirement": "g11-hist-adv-res-independent-comparison",
+      "section": "122.9.7.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1977/red_1977/5478732/",
+        "https://www.ohchr.org/sites/default/files/crc.pdf#page=8"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-education-treaties-analogy",
+      "sha256": "e4e891ef4f5e432f2111e3eb286b3ea001738f53cf5558a73f9e98d1ea76782f",
+      "requirement": "g11-hist-adv-res-bounded-historical-analogy",
+      "section": "122.9.7.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+        "https://www.ohchr.org/sites/default/files/crc.pdf#page=8"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-education-treaties-inquiry-problem",
+      "sha256": "1e690e6417fb22c2922dbc69d42a73046dd692a36118dd8eb24d26bf2d615d1a",
+      "requirement": "g11-hist-adv-res-inquiry-problem",
+      "section": "122.9.7.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+        "https://www.ohchr.org/sites/default/files/crc.pdf#page=8"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-education-treaties-method",
+      "sha256": "c29c171d788a6ba6b0d5441286a2a2b824f6f6597d3b361204d79c81bffeee18",
+      "requirement": "g11-hist-adv-res-inquiry-method-fit",
+      "section": "122.9.7.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+        "https://www.ohchr.org/sites/default/files/crc.pdf#page=8"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-zemstvo-legal-extract",
+      "sha256": "1a7ad1f7357bbf273aa1af13aa02a789ac6c08feb9ba2b006df26d848617f37c",
+      "requirement": "g11-hist-adv-res-review-authentic-source-information",
+      "section": "122.9.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2949",
+      "source_urls": [
+        "https://www.prlib.ru/item/713261",
+        "https://www.prlib.ru/history/618939"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written2136-zemstvo-source-context",
+      "sha256": "8da8b6018dcb6eacfda971ee649e4846e52368168809a549966c12143764532b",
+      "requirement": "g11-hist-adv-res-review-source-context-check",
+      "section": "122.9.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2950",
+      "source_urls": [
+        "https://www.prlib.ru/item/713261",
+        "https://www.prlib.ru/history/618939"
+      ]
+    }
+  ]
+}
