@@ -260,6 +260,70 @@
         "https://hdr.undp.org/data-center/human-development-index"
       ],
       "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-melnikov-house-layout-and-use",
+      "sha256": "7126adc14d45458122a5add178bd0db0aefbbf25a3fba081236a1a883bc1c5dc",
+      "requirement": "g10-hist-adv-res-russian-heritage-description",
+      "section": "122.9.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2940",
+      "source_urls": [
+        "https://muar.ru/about-6/istoriya/",
+        "https://www.mos.ru/upload/documents/files/3414/AktGIKEdomMelnikova15122025.pdf#page=8",
+        "https://www.mos.ru/upload/documents/files/3414/AktGIKEdomMelnikova15122025.pdf#page=13"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-wagner-act-evidence-argument",
+      "sha256": "9badd4c3fe6e4e263eddd40c65153ed67e0a330f049e0e418af682b0e0897148",
+      "requirement": "g10-hist-adv-res-build-evidence-argument",
+      "section": "122.9.6.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg449.pdf#page=4",
+        "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg449.pdf#page=5"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-ford-headline-vs-eligibility",
+      "sha256": "b315900f2bf92012e20dc40c72d8785abe05c99b4f6180a6b4e9cc70425c2f36",
+      "requirement": "g10-hist-adv-res-source-reliability",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://www.thehenryford.org/collections/explore/articles/fords-five-dollar-day",
+        "https://www.thehenryford.org/collections/explore/artifact/99336"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-next-reader-compare-water-areas",
+      "sha256": "6185ed9470f96c5230da43c2de0453e6c5ddbfc97d0781d64ee51b4930383231",
+      "requirement": "g10-geo-advanced-result-compare-water-areas",
+      "section": "126.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3112",
+      "source_urls": [
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=monthly_mean&application=zubrika_education&begin_date=19930101&end_date=20231231&station=8518750&datum=MSL&units=metric&time_zone=gmt&format=json",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=monthly_mean&application=zubrika_education&begin_date=19930101&end_date=20231231&station=9414290&datum=MSL&units=metric&time_zone=gmt&format=json",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/",
+        "https://www.tidesandcurrents.noaa.gov/trends-and-extremes/"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-next-reader-canada-resource-specialisation",
+      "sha256": "e2372a3305bfd9d9b8b01cee57c461ceb37bae7c7cffdcb80070ffe70b925909",
+      "requirement": "g11-geo-advanced-content-canada-resource-specialisation",
+      "section": "126.5.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3151",
+      "source_urls": [
+        "https://natural-resources.canada.ca/minerals-mining/mining-data-statistics-analysis/minerals-metals-facts/potash-facts",
+        "https://www.canpotex.com/how-we-move-potash/transportation-logistics/",
+        "https://www.canpotex.com/sites/default/files/2025-08/Canpotex_Stakeholder%20Report_2025.pdf#page=17"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
     }
   ]
 }
