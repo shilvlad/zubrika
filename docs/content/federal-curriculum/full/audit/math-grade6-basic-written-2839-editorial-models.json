@@ -1,0 +1,209 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g6-mathematics-practice-2839-different-mixed-and-improper",
+      "artifact_sha256": "2f8c7f33873d8462b7efab9816556753b6377cfa6c5ea7ddb87da96cef7c63ff",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-convert-mixed-improper",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Оба перехода проверены: 3·8+5=29 при неизменном знаменателе и 47=5·9+2; образец и критерии соответствуют требованию объяснить преобразования.",
+      "editorial_model_sha256": "bbd9bf7be03e9a45b2e3e40689818a75304a553e05411a9ca385ff6421a5e592",
+      "worked_solution": [
+        "3 5/8=3+5/8=(3·8+5)/8=29/8.",
+        "47 делится на 9 с частным 5 и остатком 2, поэтому 47/9=5 2/9."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-cold-room-integer-order",
+      "artifact_sha256": "b843d9bab6bbe5c6caaa7b9d8904df912ebcfbc9efdb0e33573075ac96289513",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-order-integers",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Все пять чисел в правильном порядке; больший модуль среди отрицательных помещает число левее, положительные идут после отрицательных.",
+      "editorial_model_sha256": "814a373ce09a8caa727719963d8ed2050a153c9115b0abfd57edf3abfd15701e",
+      "worked_solution": [
+        "Среди отрицательных 12>5>2 по модулям, поэтому −12<−5<−2.",
+        "Положительные 1<4, и любое из них больше отрицательных. Итог: −12<−5<−2<1<4."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-decimals-with-appended-zero",
+      "artifact_sha256": "2e14f090d11ad4e34741fbe8c65422b5335e728bc51faa9fe4f4efd25c61b8d4",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-compare-decimals",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Уравнивание до 0,408 и 0,410 сохраняет значения; первая разница в сотых, поэтому 0,408<0,41.",
+      "editorial_model_sha256": "5119e840acbbc22b0003c02787b1b9c61a72d10277d4904323308b5a05d7fe39",
+      "worked_solution": [
+        "0,41=0,410. В обеих записях целая часть 0, а в десятых цифра 4.",
+        "В сотых 0<1, поэтому 0,408<0,410=0,41."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-integer-two-products-and-difference",
+      "artifact_sha256": "1f0132649a8a19cd6f89fb20f4496e2215732db41bf7d07022e739009aba5732",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-compute-integers",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Проверены −42 и −9, затем −42−(−9)=−33; показана смена знака при вычитании отрицательного.",
+      "editorial_model_sha256": "a7f8a0d1a6f430c16e92b0dd9b238b4bd6d49b46f4912379d2ecfcb04d5ba6b8",
+      "worked_solution": [
+        "(−7)·6=−42, (−36):4=−9.",
+        "Тогда (−42)−(−9)=−42+9=−33."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-parentheses-and-division-order",
+      "artifact_sha256": "11e4b249fb040514bb4f0ea3434e7ec44226c37e70e20daf7debbf0de656810b",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-evaluate-numeric-expression",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Сначала 9 и 6 в скобках, затем 54:9=6 и 4·6=24, затем 30. Приоритеты явно объяснены.",
+      "editorial_model_sha256": "59639eb47ab395c5e0ed6fe3a264af3989dd73d6f93e57d720daf1ab12766019",
+      "worked_solution": [
+        "Сначала скобки: 9 и 6. Получаем 54:9+4·6.",
+        "Умножение и деление выполняются раньше сложения: 6+24=30."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-absolute-distance-compare",
+      "artifact_sha256": "ddb44ccac9ebe1aafc5e051805e5ec33ac5b164a2fd87ec66f36ec6662102951",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-number-absolute-value",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Модули 14, 9 и 0; разность расстояний до нуля 5 единичных отрезков. Знак числа не переносится на расстояние.",
+      "editorial_model_sha256": "901e7f2cd3c44b47606c9ca8656b0234893b1ed7d7ed6132229d007f4d4f2b5b",
+      "worked_solution": [
+        "Модуль — неотрицательное расстояние числа от нуля. Для −14, 9 и 0 это соответственно 14, 9 и 0.",
+        "Число −14 дальше: 14−9=5 единичных отрезков."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-decimal-precision-contrast",
+      "artifact_sha256": "f376e2a1ae3cdfb51f1a17db029a1f5e691a66c70c8594d6f536601b34cecb0e",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-round-decimal",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.1. Независимые округления исходного числа: по цифре 4 в сотых получаем 16,7, по цифре 8 в тысячных — 16,75.",
+      "editorial_model_sha256": "07814a0fbe3281b62b21498b3d982df21b20a5c64efa95fcdae737eb3fe0cd56",
+      "worked_solution": [
+        "Для десятых смотрим на сотые: 4<5, десятые не меняются, ответ 16,7.",
+        "Для сотых независимо смотрим на тысячные: 8≥5, увеличиваем сотые, ответ 16,75."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-plan-distance-two-directions",
+      "artifact_sha256": "264adb9aecae41c8149b373755424886f69cba22e82e2bfd890df854e1e72383",
+      "section": "146.4.4.2.2",
+      "requirement": "g6-math-result-apply-scale",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.2. Прямой перевод даёт 180 000 см = 1,8 км; обратный 300 000:25 000=12 см. Масштаб применяется в правильных направлениях.",
+      "editorial_model_sha256": "9fd24e6bd900372842d76b82cf543a6f8fc7b90b7416cc2a0e001d4de59c3cea",
+      "worked_solution": [
+        "Один сантиметр плана соответствует 25 000 см на местности. Следовательно, 7,2·25 000=180 000 см=1,8 км (100 000 см=1 км).",
+        "В обратном направлении делим 300 000 см действительного расстояния на 25 000: получаем 12 см на плане."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-short-and-long-ribbon-ratio",
+      "artifact_sha256": "ba2f72fb05cfe8aacda49bb2ed9ed2b9df49ce69e9f1acc9edfc53d6c609a4cd",
+      "section": "146.4.4.2.2",
+      "requirement": "g6-math-result-form-ratio",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.2. 84:140 сокращается на 28 в 3:5; обратное 5:3 меняет порядок сравниваемых длин. Рубрика явно поясняет смену первой величины.",
+      "editorial_model_sha256": "c927e41edfa0c936ca24db85ca123e72340b4bcbc0234c3a21ea81f05c0edbe8",
+      "worked_solution": [
+        "Согласуем единицы: 1,4 м=140 см. Записываем 84:140 и делим оба числа на 28, получаем 3:5.",
+        "При смене порядка 140:84=5:3."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-class-paper-two-groups",
+      "artifact_sha256": "bf5337ac535819785a53fe138fd7dd25168e113bfb41bb6b0b67186a2aede484",
+      "section": "146.4.4.2.2",
+      "requirement": "g6-math-result-form-algebraic-expression",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "ФОП ООО №370, физ. с. 4563, §146.4.4.2.2. 3(a+b)+2 или раскрытые скобки моделируют три набора и два дополнительных листа; подстановка даёт 20. Модель объясняет роль скобок.",
+      "editorial_model_sha256": "1b2af903862d2ada4e4f8196be31e1d44906fa970d5e85776c72b14841a6bba6",
+      "worked_solution": [
+        "В одном наборе a+b листов, в трёх 3(a+b). После добавления двух листов получается 3(a+b)+2.",
+        "При a=4, b=2: 3(4+2)+2=18+2=20 листов."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-class-retained-fraction",
+      "artifact_sha256": "aed333f890414771f6696ccf2ae877b40fa5a5cc77329a100f54049435a01d4e",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-fraction-part",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "ФОП ООО №370, физ. с. 4564, §146.4.4.2.3. 84:7=12 — размер одной равной доли; три доли дают 36, оставшиеся четыре — 48. Проверены и числа, и смысл деления.",
+      "editorial_model_sha256": "582155cbe2594f3e08ccc12256f26c46d9630ea20c99ed53b4096b50018610ff",
+      "worked_solution": [
+        "84:7=12 карточек приходится на одну из семи равных долей. Берём три: 12·3=36.",
+        "Остаётся 84−36=48 карточек, то есть четыре оставшиеся доли."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2839-club-percent-of-registered",
+      "artifact_sha256": "f4a0fd689bb5ec6fed7d0cf2df581e1722d1baa5939a8825287986ac83355fe0",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-percentage-ratio",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "ФОП ООО №370, физ. с. 4564, §146.4.4.2.3. 60 — база для 100%; 42/60=70%, доля не пришедших 30%. Рубрика принимает эквивалентное дополнение до 100%.",
+      "editorial_model_sha256": "f3bcb25f5d7e21a4bb35f62b1657a4a02b34f9a862134e6930950ec5dc27b1af",
+      "worked_solution": [
+        "Все 60 записавшихся — база сравнения. 42:60=7/10=0,7, то есть 70%.",
+        "Не пришли 60−42=18 человек. 18:60=0,3=30%, что также равно 100%−70%."
+      ]
+    }
+  ]
+}

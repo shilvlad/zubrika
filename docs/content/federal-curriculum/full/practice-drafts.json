@@ -35898,6 +35898,222 @@
       "candidate_requirements": [
         "g6-geo-result-weather-data-graph"
       ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-different-mixed-and-improper",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Запиши 3 5/8 в виде неправильной дроби, а 47/9 — в виде смешанного числа. Покажи, как получились числитель в первом примере и целая часть с остатком во втором.",
+      "rubric": [
+        "3 5/8=29/8: 3·8+5=29, знаменатель 8 сохраняется.",
+        "47/9=5 2/9: 47=5·9+2, остаток 2 меньше 9."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-convert-mixed-improper"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-cold-room-integer-order",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Упорядочи −12, 4, −2, −5 и 1 по возрастанию. Объясни, как расположил отрицательные числа и почему все положительные записал после них. Рисунок не требуется.",
+      "rubric": [
+        "Перечислены все пять: −12<−5<−2<1<4.",
+        "Пояснено: при сравнении отрицательных больший модуль даёт меньшее число; отрицательные меньше 0, положительные больше 0."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-order-integers"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-decimals-with-appended-zero",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Сравни десятичные дроби 0,408 и 0,41, поставив нужный знак. Покажи запись с одинаковым количеством цифр после запятой и назови первый различающийся разряд.",
+      "rubric": [
+        "Записано 0,408<0,41; уравнены записи до 0,408 и 0,410.",
+        "Первое отличие — сотые: 0 против 1; число тысячных уже не меняет порядок."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-compare-decimals"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-integer-two-products-and-difference",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Вычисли (−7)·6 − (−36):4. Покажи результат умножения и деления со знаками, затем вычитание.",
+      "rubric": [
+        "Частичные результаты −42 и −9, знаки получены корректно.",
+        "−42−(−9)=−42+9=−33; показана замена вычитания отрицательного числа сложением."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-compute-integers"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-parentheses-and-division-order",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Вычисли 54 : (12−3) + 4·(15−9). Запиши оба результата в скобках, затем покажи, почему не нужно складывать слагаемые до умножения и деления.",
+      "rubric": [
+        "Вычислены скобки: 12−3=9, 15−9=6.",
+        "Перед сложением выполнены деление 54:9=6 и умножение 4·6=24; сумма 30."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-evaluate-numeric-expression"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-absolute-distance-compare",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Найди |−14|, |9| и |0|. Какое из чисел −14 и 9 дальше от нуля и на сколько единичных отрезков? Объясни, что измеряет модуль.",
+      "rubric": [
+        "Записаны |−14|=14, |9|=9, |0|=0.",
+        "Модуль — расстояние от нуля; −14 дальше, разность расстояний 5 единичных отрезков."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-number-absolute-value"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-decimal-precision-contrast",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.1",
+      "kind": "written",
+      "prompt": "Округли 16,748 до десятых и отдельно до сотых, оба раза от исходного числа. Назови цифру, по которой принимается решение в каждом случае.",
+      "rubric": [
+        "До десятых получается 16,7: следующая цифра, в сотых, равна 4.",
+        "До сотых получается 16,75: следующая цифра, в тысячных, равна 8; исходная цифра сотых 4 повышается до 5."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-round-decimal"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-plan-distance-two-directions",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.2",
+      "kind": "written",
+      "prompt": "На плане с масштабом 1:25 000 отрезок равен 7,2 см. Каково соответствующее действительное расстояние в километрах? И наоборот: сколько сантиметров на этом плане займут 3 км действительного пути? Покажи переводы единиц.",
+      "rubric": [
+        "7,2·25 000=180 000 см=1 800 м=1,8 км.",
+        "Для обратного перехода 3 км=300 000 см; 300 000:25 000=12 см. Умножение и деление соответствуют направлениям перехода."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-apply-scale"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-short-and-long-ribbon-ratio",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.2",
+      "kind": "written",
+      "prompt": "Одна лента длиной 84 см, другая 1,4 м. Запиши отношение длины первой ко второй в виде отношения взаимно простых натуральных чисел. Дай также обратное отношение и объясни, почему числа меняются местами.",
+      "rubric": [
+        "1,4 м=140 см; первая ко второй 84:140=3:5.",
+        "Обратное отношение 5:3, потому что теперь первая величина в записи — длина второй ленты."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-form-ratio"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-class-paper-two-groups",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.2",
+      "kind": "written",
+      "prompt": "Для одного набора берут a белых и b цветных листов. На стол положили три таких набора и дополнительно два белых листа. Запиши буквенное выражение для общего числа листов, объясни скобки и проверь свою запись при a=4 и b=2.",
+      "rubric": [
+        "Составлено 3(a+b)+2 или равносильное 3a+3b+2; объяснены три набора и два дополнительных листа.",
+        "При a=4, b=2 выходит 20 листов, показана подстановка."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-form-algebraic-expression"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-class-retained-fraction",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.3",
+      "kind": "written",
+      "prompt": "В мастерской 84 карточки. Три седьмых от всех карточек оставили для первого занятия. Сколько карточек оставили и сколько осталось на другие занятия? Объясни, почему сначала можно разделить 84 на 7.",
+      "rubric": [
+        "Одна седьмая от 84 — 12 карточек; три седьмых — 36.",
+        "На другие занятия осталось 84−36=48 карточек. Смысл деления: разбиение целого на 7 равных долей."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-fraction-part"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-2839-club-percent-of-registered",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.3",
+      "kind": "written",
+      "prompt": "На школьную мастерскую записались 60 человек, а пришли 42. Какой процент записавшихся пришёл и какой не пришёл? Укажи, какое число взял за 100%, и покажи расчёт.",
+      "rubric": [
+        "За 100% взято 60 человек, доля пришедших 42/60=0,70=70%.",
+        "Не пришли 18 человек, что составляет 30%; допустимо получить 30% вычитанием из 100%."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-result-percentage-ratio"
+      ]
     }
   ]
 }
