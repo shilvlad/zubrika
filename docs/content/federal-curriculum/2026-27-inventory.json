@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "academic_year": "2026/27",
+  "state": "five-subject-scope-inventory-not-a-coverage-certification",
+  "baseline_git_commit": "d073e6ef5c581d25db3c539f992421a515456a7e",
+  "grade_bands": {
+    "ooo": {
+      "grades": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "order": 370,
+      "edition_date": "2026-08-19",
+      "source": "https://fgosreestr.edsoo.ru/educational-program/33",
+      "study_plan_section": "167"
+    },
+    "soo": {
+      "grades": [
+        10,
+        11
+      ],
+      "order": 371,
+      "edition_date": "2026-08-19",
+      "source": "https://fgosreestr.edsoo.ru/educational-program/34",
+      "study_plan_section": "131"
+    }
+  },
+  "core_subjects": [
+    {
+      "subject": "russian",
+      "title": "Русский язык",
+      "grade_bands": {
+        "ooo": {
+          "grades": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "section": "19"
+        },
+        "soo": {
+          "grades": [
+            10,
+            11
+          ],
+          "section": "19"
+        }
+      },
+      "baseline_catalog": {
+        "5": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/russian/grade5"
+        },
+        "6": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/russian/grade6"
+        },
+        "7": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/russian/grade7"
+        },
+        "8": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/russian/grade8"
+        },
+        "9": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/russian/grade9"
+        },
+        "10": {
+          "state": "package-absent"
+        },
+        "11": {
+          "state": "package-absent"
+        }
+      }
+    },
+    {
+      "subject": "mathematics",
+      "title": "Математика",
+      "grade_bands": {
+        "ooo": {
+          "grades": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "section": "146",
+          "advanced_grades": [
+            7,
+            8,
+            9
+          ],
+          "advanced_section": "147"
+        },
+        "soo": {
+          "grades": [
+            10,
+            11
+          ],
+          "section": "111",
+          "advanced_grades": [
+            10,
+            11
+          ],
+          "advanced_section": "112"
+        }
+      },
+      "notes": "5–6: единый курс; 7–9: алгебра, геометрия, вероятность и статистика; 10–11: алгебра и начала анализа, геометрия, вероятность и статистика",
+      "baseline_catalog": {
+        "5": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/mathematics/grade5"
+        },
+        "6": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/mathematics/grade6"
+        },
+        "7": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/mathematics/grade7"
+        },
+        "8": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/mathematics/grade8"
+        },
+        "9": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/mathematics/grade9"
+        },
+        "10": {
+          "state": "package-absent"
+        },
+        "11": {
+          "state": "package-absent"
+        }
+      }
+    },
+    {
+      "subject": "history",
+      "title": "История",
+      "grade_bands": {
+        "ooo": {
+          "grades": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "section": "150"
+        },
+        "soo": {
+          "grades": [
+            10,
+            11
+          ],
+          "section": "121",
+          "advanced_grades": [
+            10,
+            11
+          ],
+          "advanced_section": "122"
+        }
+      },
+      "notes": "История России и всеобщая история; региональная составляющая учитывается отдельно",
+      "baseline_catalog": {
+        "5": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/history/grade5"
+        },
+        "6": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/history/grade6"
+        },
+        "7": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/history/grade7"
+        },
+        "8": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/history/grade8"
+        },
+        "9": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/history/grade9"
+        },
+        "10": {
+          "state": "package-absent"
+        },
+        "11": {
+          "state": "package-absent"
+        }
+      }
+    },
+    {
+      "subject": "geography",
+      "title": "География",
+      "grade_bands": {
+        "ooo": {
+          "grades": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "section": "152"
+        },
+        "soo": {
+          "grades": [
+            10,
+            11
+          ],
+          "section": "125",
+          "advanced_grades": [
+            10,
+            11
+          ],
+          "advanced_section": "126"
+        }
+      },
+      "baseline_catalog": {
+        "5": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/geography/grade5"
+        },
+        "6": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/geography/grade6"
+        },
+        "7": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/geography/grade7"
+        },
+        "8": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/geography/grade8"
+        },
+        "9": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/geography/grade9"
+        },
+        "10": {
+          "state": "package-absent"
+        },
+        "11": {
+          "state": "package-absent"
+        }
+      }
+    },
+    {
+      "subject": "physics",
+      "title": "Физика",
+      "grade_bands": {
+        "ooo": {
+          "grades": [
+            7,
+            8,
+            9
+          ],
+          "section": "153",
+          "advanced_grades": [
+            7,
+            8,
+            9
+          ],
+          "advanced_section": "154"
+        },
+        "soo": {
+          "grades": [
+            10,
+            11
+          ],
+          "section": "115",
+          "advanced_grades": [
+            10,
+            11
+          ],
+          "advanced_section": "116"
+        }
+      },
+      "baseline_catalog": {
+        "7": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/physics/grade7"
+        },
+        "8": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/physics/grade8"
+        },
+        "9": {
+          "state": "package-present-not-equivalent-to-coverage",
+          "path": "data/physics/grade9"
+        },
+        "10": {
+          "state": "package-absent"
+        },
+        "11": {
+          "state": "package-absent"
+        }
+      }
+    }
+  ],
+  "conditional_tracks": [
+    {
+      "track": "regional-history",
+      "parent_subject": "history",
+      "grades": [
+        5,
+        6,
+        7
+      ],
+      "state": "requires-local-edition",
+      "source": "https://edsoo.ru/istoriya-nashego-kraya/"
+    }
+  ],
+  "effective_changes": [],
+  "grade7_baseline": {
+    "scope": "unique source IDs in items.csv, events.csv and terms.csv; not production visibility or coverage",
+    "history": {
+      "unique_items": 839,
+      "source_draft_rows": 836,
+      "source_archived_rows": 3
+    },
+    "geography": {
+      "unique_items": 293,
+      "source_draft_rows": 293
+    },
+    "russian": {
+      "unique_items": 21,
+      "source_draft_rows": 21
+    },
+    "mathematics": {
+      "unique_items": 29,
+      "source_draft_rows": 29
+    },
+    "physics": {
+      "unique_items": 27,
+      "source_draft_rows": 27
+    }
+  }
+}

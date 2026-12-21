@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 11,
+  "subject": "mathematics",
+  "strand": "calculus-derivatives",
+  "topic_title": "Производная и её применение",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "111.7.3.4"
+    ],
+    "supporting_pages": "https://edsoo.ru/wp-content/uploads/2025/06/21_frp_matematika_10_11-klassy_baza_04062025_itog-na-sajt.pdf#page=27"
+  },
+  "items": [
+    {
+      "external_id": "g11-mathematics-calculus-meaning",
+      "card": {
+        "title": "Производная как скорость изменения",
+        "definition": "Производная показывает мгновенную скорость изменения функции: для координаты по времени это проекция скорости."
+      },
+      "question": {
+        "prompt": "Координата точки x(t) = 2t² + t (м). Какова проекция скорости при t = 3 с?",
+        "options": [
+          "7 м/с",
+          "13 м/с",
+          "12 м/с",
+          "21 м/с"
+        ],
+        "correct_index": 1,
+        "explanation": "x′(t) = 4t + 1, откуда x′(3) = 13 м/с."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-power",
+      "card": {
+        "title": "Производная степени",
+        "definition": "Для положительного целого n производная xⁿ равна nxⁿ⁻¹."
+      },
+      "question": {
+        "prompt": "Вычислите f′(2), если f(x) = x⁴.",
+        "options": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "correct_index": 2,
+        "explanation": "f′(x) = 4x³, поэтому f′(2) = 32."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-sum",
+      "card": {
+        "title": "Производная суммы",
+        "definition": "Производная суммы равна сумме производных; производная постоянного слагаемого равна нулю."
+      },
+      "question": {
+        "prompt": "Найдите производную f(x) = 3x² − 5x + 7.",
+        "options": [
+          "3x − 5",
+          "6x + 2",
+          "6x − 5x",
+          "6x − 5"
+        ],
+        "correct_index": 3,
+        "explanation": "Три производные равны 6x, −5 и 0."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-product",
+      "card": {
+        "title": "Производная произведения",
+        "definition": "(uv)′ = u′v + uv′: по одному разу дифференцируют каждый множитель."
+      },
+      "question": {
+        "prompt": "Найдите f′(1) для f(x) = x²(x + 2).",
+        "options": [
+          "7",
+          "3",
+          "6",
+          "9"
+        ],
+        "correct_index": 0,
+        "explanation": "При x = 1: 2·1·3 + 1²·1 = 7."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-quotient",
+      "card": {
+        "title": "Производная частного",
+        "definition": "(u/v)′ = (u′v − uv′)/v² при v ≠ 0."
+      },
+      "question": {
+        "prompt": "Найдите f′(1) для f(x) = (x + 1)/(x + 3).",
+        "options": [
+          "1/4",
+          "1/8",
+          "3/8",
+          "−1/8"
+        ],
+        "correct_index": 1,
+        "explanation": "f′(x) = 2/(x + 3)²; при x = 1 получается 2/16."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-tangent",
+      "card": {
+        "title": "Наклон касательной",
+        "definition": "В точке дифференцируемости производная равна угловому коэффициенту касательной к графику."
+      },
+      "question": {
+        "prompt": "Касательная к графику проходит через (1; 4) и (3; 10). Чему равна производная в точке касания?",
+        "options": [
+          "6",
+          "2",
+          "3",
+          "1/3"
+        ],
+        "correct_index": 2,
+        "explanation": "Наклон касательной: (10 − 4)/(3 − 1) = 3."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-monotonicity",
+      "card": {
+        "title": "Знак производной и монотонность",
+        "definition": "На интервале, где производная всюду положительна, функция возрастает, а где отрицательна — убывает."
+      },
+      "question": {
+        "prompt": "f′(x) = 2x − 4 на всей прямой. На каком из интервалов f возрастает?",
+        "options": [
+          "(−∞; 0)",
+          "(0; 1)",
+          "(1; 2)",
+          "(2; +∞)"
+        ],
+        "correct_index": 3,
+        "explanation": "2x − 4 > 0 именно при x > 2."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-extremum",
+      "card": {
+        "title": "Экстремум и смена знака",
+        "definition": "Если производная меняет знак с плюса на минус, функция переходит от роста к убыванию: в этой точке локальный максимум."
+      },
+      "question": {
+        "prompt": "Функция непрерывна в x = 2, её производная положительна непосредственно слева и отрицательна непосредственно справа. Что в точке x = 2?",
+        "options": [
+          "Локальный максимум",
+          "Локальный минимум",
+          "Обязательно разрыв",
+          "Нет экстремума"
+        ],
+        "correct_index": 0,
+        "explanation": "До точки значения растут, после точки убывают."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-stationary",
+      "card": {
+        "title": "Стационарная точка",
+        "definition": "Нулевая производная — повод проверить экстремум, но не доказательство его наличия."
+      },
+      "question": {
+        "prompt": "У f(x) = x³ производная равна нулю при x = 0. Что происходит с функцией около нуля?",
+        "options": [
+          "Убывает на обеих сторонах",
+          "Продолжает возрастать, экстремума нет",
+          "Достигает локального максимума",
+          "Достигает локального минимума"
+        ],
+        "correct_index": 1,
+        "explanation": "Производная 3x² положительна по обе стороны от нуля, а сама кубическая функция строго возрастает."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-closed-interval",
+      "card": {
+        "title": "Экстремальные значения на отрезке",
+        "definition": "Сравнивают значения на концах отрезка и во внутренних кандидатах на экстремум; концы пропускать нельзя."
+      },
+      "question": {
+        "prompt": "Каково наибольшее значение f(x) = x² − 2x на [0; 4]?",
+        "options": [
+          "−1",
+          "0",
+          "8",
+          "16"
+        ],
+        "correct_index": 2,
+        "explanation": "Внутри f′(1) = 0 и f(1) = −1; на концах f(0) = 0, f(4) = 8. Максимум 8."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-optimization",
+      "card": {
+        "title": "Оптимизация с производной",
+        "definition": "В прикладной задаче сначала задают допустимые значения переменной, затем проверяют критические точки и границы."
+      },
+      "question": {
+        "prompt": "При 0 ≤ x ≤ 6 условный показатель равен R(x) = 12x − x². При каком x он максимален?",
+        "options": [
+          "x = 0",
+          "x = 2",
+          "x = 3",
+          "x = 6"
+        ],
+        "correct_index": 3,
+        "explanation": "R′(x) = 12 − 2x положительна при x < 6, поэтому максимум на правой границе."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-calculus-antiderivative",
+      "card": {
+        "title": "Первообразная",
+        "definition": "F — первообразная f на интервале, если F′ = f. Прибавление постоянной производную не меняет."
+      },
+      "question": {
+        "prompt": "Какая функция является первообразной f(x) = 6x + 4?",
+        "options": [
+          "3x² + 4x − 5",
+          "6x² + 4x",
+          "3x² + 4",
+          "6"
+        ],
+        "correct_index": 0,
+        "explanation": "Производная 3x² + 4x − 5 равна 6x + 4."
+      }
+    }
+  ]
+}

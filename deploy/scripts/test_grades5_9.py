@@ -14,7 +14,7 @@ names = {"history":"История","mathematics":"Математика","russia
 engine = make_engine()
 with Session(engine) as db:
     before = {r["external_id"]: (r["id"],r["revision"]) for r in db.execute(select(items)).mappings()}
-    active = db.scalar(select(Curriculum).where(Curriculum.status=="active"))
+    active = db.scalar(select(Curriculum).where(Curriculum.status=="active", Curriculum.code=="ru-ooo"))
     assert not active or (active.code,active.version)==("ru-ooo","2026-08-19")
     for key,count in expected.items():
         grade,subject = key.split("-",1)
