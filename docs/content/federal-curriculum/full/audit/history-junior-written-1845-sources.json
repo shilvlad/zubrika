@@ -201,6 +201,29 @@
         "https://periodic-table.rsc.org/element/31/",
         "https://www.chem.spbu.ru/inorg"
       ]
+    },
+    {
+      "artifact": "g7-history-practice-written1845-london-rebuilding-causes-effects-synthesis",
+      "sha256": "09c895b08ecace3c21d01abceb110a22fb52996a03bdbf03bfe06fcbbcffa1fc",
+      "requirement": "g7-hist-res-early-modern-explanations-synthesis",
+      "section": "150.8.3.4.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/towns/collections/collections-great-fire-1666/1666-act-to-rebuild-the-city-of-london/",
+        "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+        "https://www.londonmuseum.org.uk/collections/v/object-466275/a-plan-of-the-city-of-london-after-the-great-fire-in-the-year-of-our-lord-1666-according-to-the-design-and-proposal-of-sir-christopher-wren-kt-for-rebuilding-it/"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-mendeleev-judgement-gallium",
+      "sha256": "ecb1fb179209d5fecce58efae13a02455fee1b348136c174925bfa5395ba47a3",
+      "requirement": "g9-hist-res-person-activity-assessment",
+      "section": "150.8.3.6.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://edu.rsc.org/feature/mendeleev-the-man-and-his-legacy-/2020190.article",
+        "https://periodic-table.rsc.org/element/31/"
+      ]
     }
   ]
 }
