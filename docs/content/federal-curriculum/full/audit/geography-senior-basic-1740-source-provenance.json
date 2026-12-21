@@ -1,0 +1,555 @@
+{
+  "scope": "Exact independent source verification for source-backed, reviewed Geography basic grade 10–11 practice. Fictional method-only tasks are not represented. Values match their named reporting periods.",
+  "check_date_utc": "2026-12-21",
+  "items": [
+    {
+      "artifact": "g10-geography-practice-seniorbasic1740-world-land-fund-comparison",
+      "requirement": "g10-geo-content-world-land-fund-comparison",
+      "section": "125.3.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3068",
+      "artifact_sha256": "37c03d913c1824ba0ef3353700b28e92b3d99bd98849097cb800cab03ddc22c8",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/CAN;MEX/indicator/AG.LND.TOTL.K2?date=2022&format=json",
+        "https://api.worldbank.org/v2/country/CAN;MEX/indicator/AG.LND.AGRI.ZS?date=2022&format=json",
+        "https://api.worldbank.org/v2/country/CAN;MEX/indicator/SP.POP.TOTL?date=2022&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g10-geography-practice-seniorbasic1740-vital-rates-age-structure",
+      "requirement": "g10-geo-result-vital-rates-age-structure",
+      "section": "125.5.3",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "artifact_sha256": "1e7a9a9505dccac9be3829ca418421a587012e1e08eb159331eb65ee29b9313b",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.CBRT.IN?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.CDRT.IN?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.POP.65UP.TO.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.LE00.IN?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g10-geography-practice-seniorbasic1740-greenhouse-gas-series",
+      "requirement": "g10-geo-result-greenhouse-gas-series",
+      "section": "125.5.3",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3079",
+      "artifact_sha256": "1caa0b427eb3c1f059b631e61dc7a5c90db13624cc62c9b3421132c2e37541cd",
+      "primary_sources": [
+        "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt"
+      ],
+      "data_provenance": "NOAA GML annual Mauna Loa CO2 archive, accessed 2026-12-21; years in task, ppm as published"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-algeria-ethiopia-agriculture",
+      "requirement": "g11-geo-content-algeria-ethiopia-agriculture",
+      "section": "125.4.1.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3069",
+      "artifact_sha256": "214bb358d97559f766f4ac8f4c851793969c7e6ec46a2523cc414cdbb98da9d1",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/DZA;ETH/indicator/NV.AGR.TOTL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/DZA;ETH/indicator/SL.AGR.EMPL.ZS?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-us-mexico-country-profiles",
+      "requirement": "g11-geo-content-us-mexico-country-profiles",
+      "section": "125.4.1.3",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3069",
+      "artifact_sha256": "75855374612ef9fcd11b3e52eaae1454b2861c989dd197aa7ea6e49634d9d980",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.POP.TOTL?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/NV.IND.TOTL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/NV.SRV.TOTL.ZS?date=2023&format=json",
+        "https://www.census.gov/foreign-trade/balance/c2010.html#2023"
+      ],
+      "data_provenance": "World Bank WDI API and US Census Bureau merchandise external trade, accessed 2026-12-21; reference period in task, displayed values rounded"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-compare-region-development",
+      "requirement": "g11-geo-result-compare-region-development",
+      "section": "125.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "artifact_sha256": "35424a4d4c21b6133a4c185da169baf3f68f8f828eeb0490c728a1b566683b7f",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/FRA;DEU;ITA/indicator/NY.GDP.PCAP.PP.CD?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/FRA;DEU;ITA/indicator/SP.DYN.LE00.IN?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-european-age-forecast",
+      "requirement": "g11-geo-result-european-age-forecast",
+      "section": "125.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "artifact_sha256": "e50cb0d05ec25478a22a36c8ce5f10d467e91d32ac4b5abefe912f55903b74ae",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/ITA/indicator/SP.POP.65UP.TO.ZS?date=2013:2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-resource-availability",
+      "requirement": "g11-geo-result-resource-availability",
+      "section": "125.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "artifact_sha256": "f368aa59100b269e50b1f8192c98e93afe5d7bd37ab8526ba59a5d26b44447c7",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/DEU;FRA/indicator/AG.LND.ARBL.HA.PC?date=2022&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-present-comparison-table",
+      "requirement": "g11-geo-result-present-comparison-table",
+      "section": "125.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3081",
+      "artifact_sha256": "f33b3bdb92e5fa4d989fde11185b50d2882c2f0201896870bd8d074d6f9389ca",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.POP.65UP.TO.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.URB.TOTL.IN.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/USA;MEX/indicator/NY.GDP.MKTP.CD?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g11-geography-practice-seniorbasic1740-critical-regional-interpretation",
+      "requirement": "g11-geo-result-critical-regional-interpretation",
+      "section": "125.5.4",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3081",
+      "artifact_sha256": "e829d800150c145890461bb695b440c1ffc0e3650dfbc31dc0c4d3e99173daae",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/PAN;SGP/indicator/NE.TRD.GNFS.ZS?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    }
+  ],
+  "responses": {
+    "https://api.worldbank.org/v2/country/CAN;MEX/indicator/AG.LND.AGRI.ZS?date=2022&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "AG.LND.AGRI.ZS",
+          "indicator_name": "Agricultural land (% of land area)",
+          "iso3": "CAN",
+          "year": "2022",
+          "value": 6.49436207857817
+        },
+        {
+          "indicator": "AG.LND.AGRI.ZS",
+          "indicator_name": "Agricultural land (% of land area)",
+          "iso3": "MEX",
+          "year": "2022",
+          "value": 50.8701226883407
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/CAN;MEX/indicator/AG.LND.TOTL.K2?date=2022&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "AG.LND.TOTL.K2",
+          "indicator_name": "Land area (sq. km)",
+          "iso3": "CAN",
+          "year": "2022",
+          "value": 8788700
+        },
+        {
+          "indicator": "AG.LND.TOTL.K2",
+          "indicator_name": "Land area (sq. km)",
+          "iso3": "MEX",
+          "year": "2022",
+          "value": 1943950
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/CAN;MEX/indicator/SP.POP.TOTL?date=2022&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "CAN",
+          "year": "2022",
+          "value": 38950132
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "MEX",
+          "year": "2022",
+          "value": 128613117
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/DEU;FRA/indicator/AG.LND.ARBL.HA.PC?date=2022&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "AG.LND.ARBL.HA.PC",
+          "indicator_name": "Arable land (hectares per person)",
+          "iso3": "DEU",
+          "year": "2022",
+          "value": 0.140145545783946
+        },
+        {
+          "indicator": "AG.LND.ARBL.HA.PC",
+          "indicator_name": "Arable land (hectares per person)",
+          "iso3": "FRA",
+          "year": "2022",
+          "value": 0.248773139131189
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/DZA;ETH/indicator/NV.AGR.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NV.AGR.TOTL.ZS",
+          "indicator_name": "Agriculture, forestry, and fishing, value added (% of GDP)",
+          "iso3": "DZA",
+          "year": "2023",
+          "value": 13.3692450434856
+        },
+        {
+          "indicator": "NV.AGR.TOTL.ZS",
+          "indicator_name": "Agriculture, forestry, and fishing, value added (% of GDP)",
+          "iso3": "ETH",
+          "year": "2023",
+          "value": 35.7864807848152
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/DZA;ETH/indicator/SL.AGR.EMPL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SL.AGR.EMPL.ZS",
+          "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+          "iso3": "DZA",
+          "year": "2023",
+          "value": 9.8478645435881
+        },
+        {
+          "indicator": "SL.AGR.EMPL.ZS",
+          "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+          "iso3": "ETH",
+          "year": "2023",
+          "value": 62.1745084426461
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/FRA;DEU;ITA/indicator/NY.GDP.PCAP.PP.CD?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NY.GDP.PCAP.PP.CD",
+          "indicator_name": "GDP per capita, PPP (current international $)",
+          "iso3": "DEU",
+          "year": "2023",
+          "value": 72872.2712238242
+        },
+        {
+          "indicator": "NY.GDP.PCAP.PP.CD",
+          "indicator_name": "GDP per capita, PPP (current international $)",
+          "iso3": "FRA",
+          "year": "2023",
+          "value": 60923.3479764073
+        },
+        {
+          "indicator": "NY.GDP.PCAP.PP.CD",
+          "indicator_name": "GDP per capita, PPP (current international $)",
+          "iso3": "ITA",
+          "year": "2023",
+          "value": 60321.961753899
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/FRA;DEU;ITA/indicator/SP.DYN.LE00.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.DYN.LE00.IN",
+          "indicator_name": "Life expectancy at birth, total (years)",
+          "iso3": "DEU",
+          "year": "2023",
+          "value": 81.0414634146342
+        },
+        {
+          "indicator": "SP.DYN.LE00.IN",
+          "indicator_name": "Life expectancy at birth, total (years)",
+          "iso3": "FRA",
+          "year": "2023",
+          "value": 82.8317073170732
+        },
+        {
+          "indicator": "SP.DYN.LE00.IN",
+          "indicator_name": "Life expectancy at birth, total (years)",
+          "iso3": "ITA",
+          "year": "2023",
+          "value": 83.3512195121951
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/ITA/indicator/SP.POP.65UP.TO.ZS?date=2013:2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "ITA",
+          "year": "2023",
+          "value": 24.2187831541913
+        },
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "ITA",
+          "year": "2022",
+          "value": 23.929189689659
+        },
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "ITA",
+          "year": "2018",
+          "value": 22.8062143288843
+        },
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "ITA",
+          "year": "2013",
+          "value": 21.330672420342
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.CBRT.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.DYN.CBRT.IN",
+          "indicator_name": "Birth rate, crude (per 1,000 people)",
+          "iso3": "JPN",
+          "year": "2023",
+          "value": 6
+        },
+        {
+          "indicator": "SP.DYN.CBRT.IN",
+          "indicator_name": "Birth rate, crude (per 1,000 people)",
+          "iso3": "NGA",
+          "year": "2023",
+          "value": 32.954
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.CDRT.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.DYN.CDRT.IN",
+          "indicator_name": "Death rate, crude (per 1,000 people)",
+          "iso3": "JPN",
+          "year": "2023",
+          "value": 13
+        },
+        {
+          "indicator": "SP.DYN.CDRT.IN",
+          "indicator_name": "Death rate, crude (per 1,000 people)",
+          "iso3": "NGA",
+          "year": "2023",
+          "value": 11.74
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.DYN.LE00.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.DYN.LE00.IN",
+          "indicator_name": "Life expectancy at birth, total (years)",
+          "iso3": "JPN",
+          "year": "2023",
+          "value": 84.0412195121951
+        },
+        {
+          "indicator": "SP.DYN.LE00.IN",
+          "indicator_name": "Life expectancy at birth, total (years)",
+          "iso3": "NGA",
+          "year": "2023",
+          "value": 54.462
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/NGA;JPN/indicator/SP.POP.65UP.TO.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "JPN",
+          "year": "2023",
+          "value": 29.5618100807812
+        },
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "NGA",
+          "year": "2023",
+          "value": 3.02816298955589
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/PAN;SGP/indicator/NE.TRD.GNFS.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NE.TRD.GNFS.ZS",
+          "indicator_name": "Trade (% of GDP)",
+          "iso3": "PAN",
+          "year": "2023",
+          "value": 88.3441913667403
+        },
+        {
+          "indicator": "NE.TRD.GNFS.ZS",
+          "indicator_name": "Trade (% of GDP)",
+          "iso3": "SGP",
+          "year": "2023",
+          "value": 323.7012199919
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/NV.IND.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NV.IND.TOTL.ZS",
+          "indicator_name": "Industry (including construction), value added (% of GDP)",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 32.4895556795494
+        },
+        {
+          "indicator": "NV.IND.TOTL.ZS",
+          "indicator_name": "Industry (including construction), value added (% of GDP)",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 17.7450945951636
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/NV.SRV.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NV.SRV.TOTL.ZS",
+          "indicator_name": "Services, value added (% of GDP)",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 57.6590815040972
+        },
+        {
+          "indicator": "NV.SRV.TOTL.ZS",
+          "indicator_name": "Services, value added (% of GDP)",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 77.7468916923877
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/NY.GDP.MKTP.CD?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "NY.GDP.MKTP.CD",
+          "indicator_name": "GDP (current US$)",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 1794672926259.26
+        },
+        {
+          "indicator": "NY.GDP.MKTP.CD",
+          "indicator_name": "GDP (current US$)",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 27811517000000
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.POP.65UP.TO.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 7.98664578990007
+        },
+        {
+          "indicator": "SP.POP.65UP.TO.ZS",
+          "indicator_name": "Population ages 65 and above (% of total population)",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 17.4318194823539
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.POP.TOTL?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 129739759
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 336755052
+        }
+      ]
+    },
+    "https://api.worldbank.org/v2/country/USA;MEX/indicator/SP.URB.TOTL.IN.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.URB.TOTL.IN.ZS",
+          "indicator_name": "Urban population (% of total population)",
+          "iso3": "MEX",
+          "year": "2023",
+          "value": 79.4734935748046
+        },
+        {
+          "indicator": "SP.URB.TOTL.IN.ZS",
+          "indicator_name": "Urban population (% of total population)",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 80.071561119178
+        }
+      ]
+    },
+    "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt": {
+      "station": "Mauna Loa Observatory, MLO; none of these years falls in Maunakea substitution 12/2022–2023-07-04",
+      "basis": "annual mean dry-air mole fraction, micromol/mol (ppm)",
+      "series": {
+        "2011": 391.85,
+        "2016": 404.41,
+        "2021": 416.41
+      },
+      "uncertainty_each_annual_mean_ppm": 0.12
+    },
+    "https://www.census.gov/foreign-trade/balance/c2010.html#2023": {
+      "category": "U.S. nominal merchandise trade with Mexico; annual totals in USD millions, not seasonally adjusted; export/import from U.S. perspective",
+      "exports_usd_million": 324425.9,
+      "imports_usd_million": 472898.7,
+      "balance_usd_million": -148472.8,
+      "period": 2023
+    }
+  }
+}
