@@ -212,6 +212,177 @@
         "https://www.prlib.ru/history/619069",
         "https://www.prlib.ru/item/1753539?mode=rusmarc"
       ]
+    },
+    {
+      "artifact": "g5-history-practice-written1542-athens-council-and-assembly",
+      "sha256": "b9f0795bba386bc77f684331ce12da51b0c55d5915ce51277b014c2867ff20b7",
+      "requirement": "g5-hist-res-government-features",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://www.ime.gr/chronos/05/en/sources/main_pol.html"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1542-vindolanda-and-sumer-writing",
+      "sha256": "295ad877a17999e7d58a8e9669ea93ada8c5dbb3a6f0c340a423968f05bcb207",
+      "requirement": "g5-hist-res-common-features",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://csad.romaninscriptionsofbritain.org/inscriptions/TabVindol291",
+        "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf#page=6"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1542-ancient-object-fact-baskets",
+      "sha256": "cf1855c722601696c1a777d4c9e51381e8271e3292efcd6bfc8ad42bf41aac4e",
+      "requirement": "g5-hist-res-fact-grouping",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://csad.romaninscriptionsofbritain.org/inscriptions/TabVindol291",
+        "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf#page=6",
+        "https://www.ime.gr/chronos/05/en/sources/main_pol.html"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1542-ancient-documents-mini-inquiry",
+      "sha256": "7448828fef099499023addd2acca784a5037fb8bea7e0d2e5c9c923e28af6b7a",
+      "requirement": "g5-hist-res-project-inquiry",
+      "section": "150.8.3.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://csad.romaninscriptionsofbritain.org/inscriptions/TabVindol291",
+        "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf#page=6"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1542-onfim-and-oxford-time",
+      "sha256": "2021861f998db75f65b7b496fc2430202a9e5c934981662bf80d050a03c1b758",
+      "requirement": "g6-hist-res-medieval-synchrony",
+      "section": "150.8.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://gramoty.ru/birchbark/document/show/novgorod/199/",
+        "https://www.ox.ac.uk/about/the-university/history"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1542-einhard-description-versus-explanation",
+      "sha256": "d3b63d31671e5f7ab2445b904205724d11f6ba49f261dbea041404286907a639",
+      "requirement": "g6-hist-res-medieval-description-explanation",
+      "section": "150.8.3.3.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://sourcebooks.fordham.edu/basis/einhard.asp"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1542-oxford-institutional-effect",
+      "sha256": "894a6cf875f21caec2c13a6bc6f075976f79aa08814daec281ba9b37e95031df",
+      "requirement": "g6-hist-res-medieval-effects-text",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.ox.ac.uk/about/the-university/history"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1542-onfim-mini-inquiry",
+      "sha256": "2a4f8cfa40218d3fd036f921ac7403653bbb2e95d35dcf82781411eee1efd22e",
+      "requirement": "g6-hist-res-medieval-project",
+      "section": "150.8.3.3.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://gramoty.ru/birchbark/document/show/novgorod/199/",
+        "https://gramoty.ru/birchbark/document/show/novgorod/200/"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1542-moscow-printers-mini-inquiry",
+      "sha256": "e96682cfea8c8f96182c367e7379bb6397d43931659e1d19bb701ce2755db8e0",
+      "requirement": "g7-hist-res-early-modern-project",
+      "section": "150.8.3.4.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.prlib.ru/history/619064",
+        "https://www.prlib.ru/news/658475"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1542-schools-reform-stage",
+      "sha256": "0c5064e816b1d4e147df9226411aeec2de82e283a00cdce745c108f4790e8f17",
+      "requirement": "g8-hist-res-event-period",
+      "section": "150.8.3.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.prlib.ru/history/619061"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1542-educational-institutions-grouping",
+      "sha256": "480e664c79a9154fd12cb3b2e999c9931936ae7dcf6ea5592baf73804dd51606",
+      "requirement": "g8-hist-res-fact-grouping",
+      "section": "150.8.3.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.prlib.ru/history/618970",
+        "https://www.prlib.ru/history/619061"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1542-public-school-network-social-change",
+      "sha256": "69a468a60c187549e6d03e7fc88c35bc098cd4058db814aef400beeacf76bfe0",
+      "requirement": "g8-hist-res-russian-societal-change",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.prlib.ru/history/619061",
+        "https://www.prlib.ru/item/811375"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1542-school-statute-mechanism-example",
+      "sha256": "0b2dcd43028f8e48bf061cdcfabd814193f40e692a38ded8aad1a034ca98794d",
+      "requirement": "g8-hist-res-concept-example",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.prlib.ru/history/619061",
+        "https://www.prlib.ru/item/811375"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1542-rail-early-milestones-criterion",
+      "sha256": "15cde9804db1bc7677309ff06b28645ef30dfc89ea70a09dffa55421842f8d2f",
+      "requirement": "g9-hist-res-choose-grouping-criterion",
+      "section": "150.8.3.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.prlib.ru/history/619711",
+        "https://www.prlib.ru/history/619715"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1542-paxton-production-traces",
+      "sha256": "15cba31e4654bba35f0587f28f440126ae92df955e6203e083a2b37c67b40bc0",
+      "requirement": "g9-hist-res-heritage-production-traces",
+      "section": "150.8.3.6.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1542-exhibition-heritage-present",
+      "sha256": "eff4d47e164e1fe14d75a8a6b9ab77ad5a284e46ab6e875ceeaef3ceb632612b",
+      "requirement": "g9-hist-res-heritage-meaning-now",
+      "section": "150.8.3.6.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851"
+      ]
     }
   ]
 }
