@@ -13,6 +13,7 @@ MEDIA_TYPES = {
     "africa-m49-scaffold.svg": "image/svg+xml",
     "scaled-paper-spots.svg": "image/svg+xml",
     "physics-grade8-iv-curves.svg": "image/svg+xml",
+    "europe-cities-ne.geojson": "application/geo+json",
 }
 ASSET_DIR = Path(__file__).with_name("practice_assets")
 

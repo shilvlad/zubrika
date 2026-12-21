@@ -33,5 +33,14 @@
     "level": "basic",
     "section": "153.4.2",
     "prompt_sha256": "70b887203476e63a0461180a7fbe74db5025173fecf40c56ea4a37618af3eedd"
+  },
+  "europe-cities-ne.geojson": {
+    "id": "g10-geography-advanced-practice-overlay-area-and-category",
+    "editorial_asset_review_required": true,
+    "subject": "geography",
+    "grade": 10,
+    "level": "advanced",
+    "section": "126.4.1.2",
+    "prompt_sha256": "359a7c2efa04d1c3f29dc898732c7f101cb6726637d8374d412eef6356c24a96"
   }
 }

@@ -73,6 +73,7 @@ class OpenPracticeTests(unittest.TestCase):
                               source_url="https://fgosreestr.edsoo.ru/educational-program/34", status="active"))
             db.add(Subject(id=uuid4(), code="mathematics", name="Synthetic math", sort_order=20, status="published"))
             db.add(Subject(id=uuid4(), code="physics", name="Synthetic physics", sort_order=30, status="published"))
+            db.add(Subject(id=uuid4(), code="geography", name="Synthetic geography", sort_order=40, status="published"))
             db.execute(insert(definitions).values(code="import-only-test", name="Import only",
                                                    permissions=["content.import"], system=False))
             cls.tokens = {}
@@ -373,6 +374,34 @@ class OpenPracticeTests(unittest.TestCase):
         self.assertTrue(svg.content.startswith(b"<svg"))
         self.assertEqual(self.request("GET", CATALOG + "/assets/physics-grade8-iv-curves.svg",
                                       who="student").status_code, 404)
+
+
+    def test_08_approved_gis_data_is_exact_download(self):
+        rows = jsonlib.loads((Path(__file__).resolve().parents[2] /
+            "docs/content/federal-curriculum/full/practice-drafts.json").read_text())["items"]
+        row = next(item for item in rows if item["id"] == "g10-geography-advanced-practice-overlay-area-and-category")
+        path = CATALOG + "/assets/europe-cities-ne.geojson"
+        self.assertEqual(self.request("GET", path, who="student").status_code, 404)
+        payload = approval("city-data", grade=row["grade"], subject=row["subject"], kind=row["kind"],
+                           scope=row["level"], external_id=row["id"], prompt=row["prompt"],
+                           rubric=row["rubric"], source_section=row["section"],
+                           source_url="https://fgosreestr.edsoo.ru/educational-program/34")
+        response = self.publish(payload)
+        self.assertEqual(response.status_code, 200, response.text)
+        listed = self.catalog(subject="geography", grade=10, scope="advanced").json()
+        self.assertEqual(next(item for item in listed if item["id"] == row["id"])["attachments"], [path])
+        self.assertNotIn(row["id"], [item["id"] for item in self.catalog(subject="geography", grade=10).json()])
+        self.assertEqual(self.request("GET", path, who=None).status_code, 401)
+        asset = self.request("GET", path, who="student")
+        self.assertEqual(asset.status_code, 200, asset.text)
+        self.assertEqual(asset.headers["content-type"], "application/geo+json")
+        self.assertEqual(asset.headers["x-content-type-options"], "nosniff")
+        self.assertIn("attachment", asset.headers["content-disposition"])
+        feature_collection = asset.json()
+        self.assertEqual(feature_collection["type"], "FeatureCollection")
+        self.assertEqual(len(feature_collection["features"]), 6)
+        self.assertEqual({f["geometry"]["type"] for f in feature_collection["features"]}, {"Point"})
+        self.assertEqual(len({f["properties"]["city"] for f in feature_collection["features"]}), 6)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3730643,
+          43.2919249
+        ]
+      },
+      "properties": {
+        "city": "Marseille",
+        "country": "France",
+        "place_type": "Admin-1 region capital",
+        "latitude": 43.292,
+        "longitude": 5.373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8280846,
+          45.7719544
+        ]
+      },
+      "properties": {
+        "city": "Lyon",
+        "country": "France",
+        "place_type": "Admin-1 region capital",
+        "latitude": 45.772,
+        "longitude": 4.828
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2430655,
+          40.8419711
+        ]
+      },
+      "properties": {
+        "city": "Naples",
+        "country": "Italy",
+        "place_type": "Admin-1 region capital",
+        "latitude": 40.842,
+        "longitude": 14.243
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2030631,
+          45.4719211
+        ]
+      },
+      "properties": {
+        "city": "Milan",
+        "country": "Italy",
+        "place_type": "Admin-1 region capital",
+        "latitude": 45.472,
+        "longitude": 9.203
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4813126,
+          41.8979015
+        ]
+      },
+      "properties": {
+        "city": "Rome",
+        "country": "Italy",
+        "place_type": "Admin-0 capital",
+        "latitude": 41.898,
+        "longitude": 12.481
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3529924615392135,
+          48.85809231626911
+        ]
+      },
+      "properties": {
+        "city": "Paris",
+        "country": "France",
+        "place_type": "Admin-0 capital",
+        "latitude": 48.858,
+        "longitude": 2.353
+      }
+    }
+  ]
+}

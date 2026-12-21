@@ -5,6 +5,7 @@ const files=[
   ["africa-m49-scaffold.svg","g11-geography-practice-africa-un-statistical-subregions","Скачать карту субрегионов Африки (SVG)"],
   ["scaled-paper-spots.svg","g7-physics-advanced-practice-content-pixel-grain-repeats","Скачать масштабную схему пятен (SVG)"],
   ["physics-grade8-iv-curves.svg","g8-physics-practice-two-elements-iv-curves","Скачать график силы тока и напряжения (SVG)"],
+  ["europe-cities-ne.geojson","g10-geography-advanced-practice-overlay-area-and-category","Скачать данные городов для ГИС (GeoJSON)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
