@@ -1,0 +1,200 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "0f04a95d6f410300bdc998d122c0b2b454ff16f5",
+  "items": [
+    {
+      "requirement": "g8-russian-content-formal-style-sphere",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.4",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "artifact": "g8-russian-content-closed-key-log-work-sphere",
+      "candidate_hash": "72cba0685179b809f0c0d694d77a7f9f23e247d783f0dae3bdbfc9e97bc2edc2",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-science-style-function",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.4",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "artifact": "g8-russian-content-closed-glaze-bowl-science-function",
+      "candidate_hash": "03b507ea9a1c766de091d65b8cd8506a0ca0bc771ce5cb78c0c963eeb01b2412",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-i-simple-v-complex-punctuation",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.5.6.1",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        41,
+        41
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+      "artifact": "g8-russian-practice-river-fence-single-i-boundary",
+      "candidate_hash": "8fa0fdd583f2d41106f7d056fd971a8d352fdc7cb3e450190f4b3e17c4f313a2",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g9-russian-content-explanatory-chtoby",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.3",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "artifact": "g9-russian-practice-basement-request-explanatory-chtoby",
+      "candidate_hash": "16a2d36ddb90f5950411400093ecac74515f4bb9d2c8a88194f78c3b99f17f81",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g9-russian-content-repair-subordination",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.3",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "artifact": "g9-russian-practice-dome-clause-two-errors",
+      "candidate_hash": "e95a0fa54a16b1888c8732d159f6f5757831c2df62d7578144b0978797451d54",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g9-russian-content-asyndetic-dash-contrast",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.4",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        44,
+        44
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=44",
+      "artifact": "g9-russian-practice-workbench-opposition-dash",
+      "candidate_hash": "a2214c45dd71bdab1f450ddffe1fb591be850a3bc82a6d90e4fcb5b6e30031b2",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-language-system-level-interaction",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.2.2",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "artifact": "g10-russian-content-closed-postcard-case-and-sense-levels",
+      "candidate_hash": "18215454129351e046c593e666c5513526b7ec1dfe320b1483ceb9bceaf2bf1d",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g10-russian-content-speech-activity-four-types",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.8.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-content-closed-radio-note-four-activities",
+      "candidate_hash": "d497ad13d653088c11141c2019abb56871a880a7714dfadaab0a1ddad0b622b8",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g10-russian-content-pleonasm-revision",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.4.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "artifact": "g10-russian-practice-poster-semantic-redundancy-pairs",
+      "candidate_hash": "18afb50ba603633ecca863b0ea2afa2a1e6152cd20ee07a9e1ddbd3ac81a88af",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-reflexive-sebya",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.6",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-curator-reflexive-clear-referent",
+      "candidate_hash": "7762ca4dd86dcb856e763507865decc01f687cebcfa248cfa494cd9719545741",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-text-information-sufficiency",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.9",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g10-russian-practice-tech-fair-info-sufficiency",
+      "candidate_hash": "bc7c3201b5a6f9f880acad0b35e1ad4e146b942e55fc416a7c5117a6710ad984",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g11-russian-content-artistic-embedded-register-function",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.5.6",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        28,
+        28
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=28",
+      "artifact": "g11-russian-practice-station-novel-entrenched-official-register",
+      "candidate_hash": "50af8d2c45de57f602433e82324e2626483ab4fa0fa861dd42f5ecd93660877a",
+      "method": "rubric"
+    }
+  ]
+}
