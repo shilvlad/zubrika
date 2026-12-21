@@ -1,0 +1,263 @@
+{
+  "scope": "Independently worked solutions and provenance for editorial audit only. All tasks are hypothetical on paper; no experiments were run.",
+  "items": [
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-two-spheres-gravity-ratio",
+      "artifact_sha256": "0df70228c04ab12fcbc2cb8d785cc7f9f4620584c7016e54dde49d4a89bfa358",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-gravitation-law",
+      "physical_pdf_pages": [
+        2661,
+        2661
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2661"
+      ],
+      "independent_solution": "Сферы не пересекаются: 10 > 1,8 м; теорема о сферической оболочке сводит внешнее поле к точечной массе, для второй сферически симметричной массы интеграл даёт то же. F=6,67·10⁻¹¹·8·10¹⁰/100=0,05336 Н; при 20 м 0,01334 Н. Для близких несферических тел точность не гарантируется.",
+      "review_notes": "Масса/расстояние/предел модели проверены раздельно."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-carts-unknown-recoil-free",
+      "artifact_sha256": "657e6f2959b3f8088bd3137b7928bdd5a5e0db96fd61392e7e2d987d2fe85474",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-momentum-conservation",
+      "physical_pdf_pages": [
+        2661,
+        2661
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2661"
+      ],
+      "independent_solution": "Суммарный горизонтальный импульс сохраняется, поскольку силы контакта внутренние и внешний импульс мал. Суммарная масса 0,60 кг: 0,12/0,60=+0,20 м/с; при движении второй влево (0,12−0,03)/0,60=+0,15 м/с.",
+      "review_notes": "Ось и знак заданы; никаких практических действий."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-cart-ramp-energy-signs",
+      "artifact_sha256": "52f5d1c94195d513563219be63cdc45e1cb80c7a2af69f5649cb424b06b1d4ae",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-work-and-mechanical-energy",
+      "physical_pdf_pages": [
+        2661,
+        2661
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2661"
+      ],
+      "independent_solution": "ΔK=2 Дж, ΔU=2·10·0,50=10 Дж, ΔE=12 Дж. Aтяги=12−(−4)=16 Дж. Альтернативно 16−4−10=2 Дж; сила нормальной реакции перпендикулярна движению в модели и её работа 0.",
+      "review_notes": "Система тележка–Земля исключает двойной счёт силы тяжести."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-robot-direction-momentum-sum",
+      "artifact_sha256": "e35f5bc37ff6a3e263644913bbbc572fe0377a5b05b7db7fbdd6e30ecf30eed7",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-body-system-momentum",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "independent_solution": "Векторы (0,12;0) и (0;0,06) дают (0,12;0,06) кг·м/с; длина √0,018=0,13416, tg=1/2, севернее востока. 0,18 — сумма модулей, не модуль векторной суммы.",
+      "review_notes": "Роль направлений и координат оценивается явно."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-gas-changes-ratio",
+      "artifact_sha256": "28558e36c9b76b7fa263398d6c415192ab0482a84db2d4d185138895abde0fb3",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-pressure-density-temperature",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "independent_solution": "Из p=nkT: Б/A=1,20·250/300=1→80 кПа; В/A=0,80·450/300=1,20→96 кПа. При росте T падение n способно уменьшить либо сохранить произведение nT.",
+      "review_notes": "Все отношения рассчитаны по абсолютной шкале."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-two-constant-pressure-segments",
+      "artifact_sha256": "86275b62eb5214cb4e94645006bbd655ce584dd6fd1ce92832b8e3e25c07089b",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-thermodynamic-work",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "independent_solution": "A₁=120000·0,0015=180 Дж, изохорный переход 0, A₂=80000·(−0,0010)=−80 Дж, сумма 100 Дж. 10³ Па·10⁻³ м³=1 Дж.",
+      "review_notes": "В знаках работа газа, не теплота; переход объёма не изменяет."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-humidity-threshold-cooling",
+      "artifact_sha256": "72747a9eb2b2b61015b933f60d65f00212932a74293e3238afc9cadf5e882750",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-relative-humidity",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "independent_solution": "Относительная влажность 11/22=50%, 11/13≈84,6%; при 10 °C в равновесном паре 9 г/м³, истощение фазы на 2 г/м³, φ=100%.",
+      "review_notes": "Насыщение применяется отдельно при каждой T, объём фиксирован, условные табличные значения помечены."
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2380-paper-equal-temperature-unequal-energies",
+      "artifact_sha256": "d9af4f256aaab9f1e6789b0b9bd0904a0976e2f51a12327a0b5efb50b46d3be7",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-thermal-motion-equilibrium",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "independent_solution": "Средняя поступательная энергия на молекулу 3kT/2 одинакова. Полная 3νRT/2, поэтому Б/A=2. Нулевой результирующий поток теплоты в равновесии не запрещает микродвижение и обмен в обоих направлениях.",
+      "review_notes": "Тепловое равновесие не смешано с отсутствием движения."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-field-flux-angles",
+      "artifact_sha256": "2084f7b20e35e6b455e909738567d468a825a584ab283e23baa2ebeb83cc2274",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-magnetic-induction-and-flux",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "Площадь 0,003 м². Φ=BScosα: 0,0006, 0,0003 и 0 Вб. При 0,006 м² и 60° снова 0,0006. B в теслах характеризует поле, поток в веберах зависит и от ориентированной площади.",
+      "review_notes": "Нормаль явно задана, нет неопределённости знака."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-flux-same-value-different-trends",
+      "artifact_sha256": "1ad57833a70b70b5e4e0f27ec594aec3450d13d1bee71542c60c8b32c86a0a6a",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-induction-phenomenon",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "За 0,20 с приращения +0,004, 0 и −0,004 Вб; ε=−ΔΦ/Δt → −0,020, 0, +0,020 В. Равный мгновенный поток не определяет производную, а ненулевой постоянный поток сам ЭДС не даёт.",
+      "review_notes": "Знак связан с выбранной нормалью и направлением обхода."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-inductance-slope-signs",
+      "artifact_sha256": "df01b381b4feb4534dbb0655bedebe6f2b9200a3694e485efff834b7fcdef0cb",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-self-induction-emf",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "Производные +0,40/0,20=+2, затем 0, затем −2 А/с. L=0,025 Гн и ε=−L dI/dt → −0,050, 0, +0,050 В. На границах наклон не единствен; на плато ненулевой ток не даёт ЭДС.",
+      "review_notes": "Только расчёт по заданным данным, без экспериментального подключения."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-relativistic-momentum-near-and-far",
+      "artifact_sha256": "54d8bea0826e4b33c3670ee4b64cc5fd013fa3fed2e6b8d21f6b524d2f9eeae0",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-relativistic-momentum",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "p/mc=β/√(1−β²): 0,10050378 и 1,3333333, классические 0,100 и 0,800. При нормировке на классический результат около 0,504% и 66,7%; при нормировке на релятивистский 0,501% и 40%. Оба выбора дают большее расхождение при 0,80c.",
+      "review_notes": "Условие спрашивает только порядок, поэтому сравнение с верным порядком и любым явно указанным знаменателем следует принимать. Формулировку рубрики «относительно классического» разумно считать приведённым способом, не исключающим эквивалентное обоснование."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-photon-momentum-transfer",
+      "artifact_sha256": "c9aea8e3119257d9378acc6ccf2eb8d6c147c4ef01b0b95ac0856d0ca1e329fe",
+      "section": "116.7.4.1",
+      "requirement": "g11-phy-advanced-c-116-7-4-1-photon-light-pressure",
+      "physical_pdf_pages": [
+        2652,
+        2652
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2652"
+      ],
+      "independent_solution": "p=E/c=10⁻²⁷ кг·м/с; при поглощении тело получает p, при идеальном развороте — 2p. F=ṄΔp: 2·10⁻¹¹ и 4·10⁻¹¹ Н; P=F/S: 2·10⁻⁹ и 4·10⁻⁹ Па.",
+      "review_notes": "Перпендикулярность и отражение назад оговорены."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-four-galaxy-archive-profiles",
+      "artifact_sha256": "4992ad06da4ccb67064256f0b1f81e54f1f29cc1a931b6935a868110b00e114d",
+      "section": "116.7.5",
+      "requirement": "g11-phy-advanced-c-116-7-5-galaxies-and-active-nuclei",
+      "physical_pdf_pages": [
+        2655,
+        2655
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2655",
+        "https://science.nasa.gov/universe/galaxies/types/",
+        "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei/"
+      ],
+      "independent_solution": "(1) Млечный Путь, (2) морфологически спиральная, (3) морфологически эллиптическая, (4) возможный квазар: яркое ядро plus галактика-хозяин, свет из аккрецирующего вещества вне горизонта. Одно красное смещение не свидетельствует об активности.",
+      "review_notes": "Первичная кураторская NASA подтверждает типы, природу квазаров; ожидается возможная, не окончательная идентификация."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-star-colour-radius",
+      "artifact_sha256": "a99d86c6f6bae9e956953939b5aecb14f4ad75a1a4e28809bcc6b3bfe5d5dc10",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-astronomy-stars",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "L₂/L₁=(2/1)²=4 при общей эффективной T. Цвет характеризует T, но не площадь; при равных расстояниях и отсутствии значимой экстинкции отношение болометрических потоков F₂/F₁=4.",
+      "review_notes": "Учтён весь спектр или болометрическая поправка; не подменено одним видимым фильтром."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-eclipsing-binary-clock",
+      "artifact_sha256": "8063347ec4e63a46a66d58b0b338e1902de17ace768b3b993b0e5f498a519025",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-astronomy-star-systems",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "independent_solution": "Глубокие минимумы через 6 сут и мелкие через 6 сут; первичные и вторичные затмения чередуются через 3 сут. Повтор той же конфигурации 6 сут. Одной таблицы недостаточно для масс, абсолютного масштаба или расстояния.",
+      "review_notes": "Качественно объяснена геометрия без вывода об идентичности звёзд."
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-2380-paper-orbit-period-radius-ratio",
+      "artifact_sha256": "8e1f60d7e6269da3ed6f6d9057d751f1eede4fae9a0d742055c30f072be7e57b",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-celestial-motion",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664",
+        "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+      ],
+      "independent_solution": "TБ/TА=4^(3/2)=8, откуда 64 месяца; vБ/vА=(4/8)=1/2. Для круговых орбит T²/R³=4π²/(GM) при пренебрежимо малой массе планет; другая звезда вообще даёт другую константу.",
+      "review_notes": "Применимость приближения прямо задана и оценивается."
+    }
+  ]
+}
