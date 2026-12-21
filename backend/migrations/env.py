@@ -8,6 +8,7 @@ from app.modules.users import models as user_models
 from app.modules.content import models as content_models
 
 from app.modules.content import knowledge
+from app.modules.content import open_practice
 
 from app.modules.identity import roles
 from app.modules.management import import_web

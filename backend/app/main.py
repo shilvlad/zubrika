@@ -77,6 +77,9 @@ async def private_api_cache(request, call_next):
 
 from app.modules.content.api import router as catalog_router
 app.include_router(catalog_router)
+from app.modules.content.open_practice import catalog_router as open_practice_router, editor_router as practice_editor_router
+app.include_router(open_practice_router)
+app.include_router(practice_editor_router)
 from app.modules.management.import_web import router as admin_router
 app.include_router(admin_router)
 from app.modules.management.monitoring import router as monitoring_router

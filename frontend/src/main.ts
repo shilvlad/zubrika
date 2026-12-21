@@ -10,7 +10,9 @@ interface Profile { honor_exclusions:boolean;roles:string[];permissions:string[]
 interface Health { status: string; database: string; version: string; schema_revision: string }
 interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
-interface ProgramScope {code:string;name:string}
+interface ProgramScope {code:string;name:string;open_practice_only?:boolean}
+const practiceKinds={written:"Письменное задание",proof:"Доказательство",map:"Работа с картой",field:"Полевая работа",lab:"Лабораторная работа",oral:"Устное задание"};
+interface OpenPractice {id:string;version:number;subject:string;grade:number;scope:"basic"|"advanced";kind:keyof typeof practiceKinds;verification:"rubric"|"teacher-observation";prompt:string;rubric:string[];automatic_check:false;source:{url:string;section:string;curriculum_version:string}}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
 interface StudyCard {excluded:boolean;card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
@@ -142,7 +144,7 @@ createApp({
         subjects.value = list;
         if (!list.some(s=>s.code===selectedSubject.value)) selectedSubject.value = list[0]?.code ?? "";
         if(!selectedSubject.value)return;
-        const choices=await api<ProgramScope[]>("/catalog/scopes?"+gradeProgramFilter());
+        const choices=await api<ProgramScope[]>("/catalog/scopes?"+gradeProgramFilter()+(page.value==="training"?"&include_open_practice=true":""));
         if (request !== catalogRequest) return;
         programScopes.value=choices;
         if(!choices.some(x=>x.code===programScope.value))programScope.value="basic";
@@ -153,6 +155,7 @@ createApp({
     }
     watch(()=>profile.value?.email, (value)=>{ if(value){catalogGrade.value=profile.value?.current_grade??7;void loadCatalog();}else{++catalogRequest;subjects.value=[];catalog.value=null;programScope.value="basic";programScopes.value=[basicScope];} });
     watch([selectedSubject,catalogGrade,programScope],()=>{if(profile.value)void loadCatalog();});
+    watch(()=>page.value==="training",()=>{if(profile.value)void loadCatalog();});
     function topicRows(items: Topic[]) {
       const children = new Map<string|null,Topic[]>();
       for(const item of items){const siblings=children.get(item.parent_id)??[];siblings.push(item);children.set(item.parent_id,siblings);}
@@ -330,14 +333,59 @@ createApp({
       ]);
     }
     function feedbackView(q:Feedback){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation),reportView(q)]);}
+    const practiceRows=ref<OpenPractice[]>([]), practiceBusy=ref(false), practiceError=ref(false);
+    const practiceMore=ref(false);
+    let practiceGeneration=0, practiceOffset=0;
+    const practiceLimit=20;
+    async function loadPractice(){
+      if(practiceBusy.value||!profile.value||page.value!=="training"||!selectedSubject.value)return;
+      const generation=practiceGeneration;
+      practiceBusy.value=true;practiceError.value=false;
+      try{
+        const result=await api<OpenPractice[]>("/catalog/open-practice?"+programFilter()+"&limit="+practiceLimit+"&offset="+practiceOffset);
+        if(generation!==practiceGeneration)return;
+        const seen=new Set(practiceRows.value.map(task=>task.id));
+        practiceRows.value=[...practiceRows.value,...result.filter(task=>!seen.has(task.id))];
+        practiceOffset+=result.length;
+        practiceMore.value=result.length===practiceLimit&&practiceOffset<=10000;
+      }catch{if(generation===practiceGeneration)practiceError.value=true;}
+      finally{if(generation===practiceGeneration)practiceBusy.value=false;}
+    }
+    watch([page,selectedSubject,catalogGrade,programScope,()=>profile.value?.email],()=>{
+      ++practiceGeneration;
+      practiceRows.value=[];practiceBusy.value=false;practiceError.value=false;practiceMore.value=false;practiceOffset=0;
+      void loadPractice();
+    });
+    onUnmounted(()=>{++practiceGeneration;});
+    function openPracticePanel(){
+      return h("section",{class:"assessment open-practice","aria-labelledby":"open-practice-title","aria-busy":practiceBusy.value},[
+        h("h2",{id:"open-practice-title"},"Открытые задания"),
+        h("p",{class:"hint"},"Все темы выбранного предмета, класса и программы. Без автоматической оценки. Ответы и результаты не сохраняются."),
+        practiceBusy.value?h("p",{role:"status"},"Загрузка заданий…"):null,
+        practiceError.value?h("p",{role:"alert",class:"error"},"Не удалось загрузить открытые задания."):null,
+        !practiceRows.value.length&&!practiceBusy.value&&!practiceError.value?h("p","Пока нет утверждённых открытых заданий."):null,
+        ...practiceRows.value.map(task=>h("article",{class:"test-feedback",key:task.id+":"+task.version},[
+          h("h3",practiceKinds[task.kind]),
+          h("p",{class:"open-practice-prompt"},task.prompt),
+          h("p",{class:"hint"},task.verification==="teacher-observation"?"Проверяет учитель":"Можно свериться с критериями"),
+          h("details",[h("summary","Критерии проверки"),h("ul",task.rubric.map((criterion,i)=>h("li",{key:i},criterion)))]),
+          /^https:\/\/fgosreestr\.edsoo\.ru\/(?:educational-program|api\/files\/foop)\/(33|34)$/.test(task.source.url)
+            ?h("p",{class:"hint"},[h("a",{href:task.source.url,target:"_blank",rel:"noopener noreferrer"},"ФОП, п. "+task.source.section)])
+            :null
+        ])),
+        practiceError.value||practiceMore.value?h("button",{type:"button",class:"secondary",disabled:practiceBusy.value,onClick:()=>void loadPractice()},practiceError.value?"Повторить загрузку заданий":"Показать ещё задания"):null
+      ]);
+    }
     function testPanel(){
       const s=testSession.value;
+      const practiceOnly=page.value==="training"&&programScopes.value.some(x=>x.code===programScope.value&&x.open_practice_only);
       return h("section",{class:["assessment",activeTest()?"assessment-active":""]},[
         !activeTest()?h("div",{class:"assessment-setup"},[
         h("h2",page.value==="exam"?"Проверь себя":"Потренируйся"),
         h("p",{class:"hint"},"Активный раунд сохраняет исходные фильтры. Чтобы изменить их, завершите раунд."),
         page.value==="training"?h("label",{class:"check-label"},[h("input",{type:"checkbox",checked:errorsOnly.value,disabled:testBusy.value||s?.status==="active",onChange:(e:Event)=>errorsOnly.value=(e.target as HTMLInputElement).checked}),"Только работа над ошибками"]):null,
-        h("button",{type:"button",class:"primary",disabled:testBusy.value||catalogLoading.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
+        practiceOnly?h("p",{class:"hint"},"Для этой программы пока доступны только открытые задания."):null,
+        h("button",{type:"button",class:"primary",disabled:practiceOnly||testBusy.value||catalogLoading.value||s?.status==="active",onClick:startTest},testMode.value==="exam"?"Начать контрольную (10 вопросов)":"Начать тренировку"),
         h("button",{type:"button",class:"secondary",disabled:testBusy.value,onClick:resumeTest},"Возобновить раунд")]):null,
         testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
         activeTest()&&s?h("article",{class:"test-question"},[
@@ -831,7 +879,7 @@ createApp({
           !focused&&(p==="decks"||p==="community")?sectionSwitch([{page:"decks",label:"Мои наборы"},{page:"community",label:"Сообщество"}]):null,
           (p==="admin"||p==="rbac")&&profile.value.is_admin?h("div",{class:"mobile-admin-switch"},[sectionSwitch([{page:"admin",label:"Управление"},{page:"rbac",label:"Роли и права"}])]):null,
           ["home","study","training","exam","progress"].includes(p)&&!focused?filterPanel():null,
-          p==="home"?dashboard():p==="study"?studyPanel():p==="training"||p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),deletionPanel(),h("button",{type:"button",class:"secondary",onClick:()=>go("decks")},"Мои наборы"),h("button",{type:"button",class:"secondary",onClick:()=>go("community")},"Библиотека сообщества"),exclusionsPanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():p==="decks"?decksPanel():p==="community"?communityPanel():adminPanel()
+          p==="home"?dashboard():p==="study"?studyPanel():p==="training"?h("div",[testPanel(),activeTest()?null:openPracticePanel()]):p==="exam"?testPanel():p==="progress"?h("div",[knowledgePanel(),statsPanel()]):p==="profile"?h("section",{class:"settings-card"},[profilePanel(),deletionPanel(),h("button",{type:"button",class:"secondary",onClick:()=>go("decks")},"Мои наборы"),h("button",{type:"button",class:"secondary",onClick:()=>go("community")},"Библиотека сообщества"),exclusionsPanel(),canManage()?h("button",{type:"button",class:"secondary",onClick:()=>go("admin")},"Кабинет управления"):null,profile.value.is_admin?h("button",{type:"button",class:"secondary",onClick:()=>go("rbac")},"Роли и права доступа"):null]):p==="rbac"?rbacPanel():p==="decks"?decksPanel():p==="community"?communityPanel():adminPanel()
         ]),
         h("nav",{class:"mobile-nav","aria-label":"Мобильная навигация"},[mobileItem("home","Главная",["home"]),mobileItem("study","Учить",["study"]),mobileItem("training","Тесты",["training","exam"],"exam"),mobileItem("decks","Наборы",["decks","community"]),mobileItem("progress","Прогресс",["progress"])])
       ]);
