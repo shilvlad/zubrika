@@ -1,0 +1,299 @@
+{
+  "stage": "candidate-editorial-evidence",
+  "school_year": "2026/27",
+  "items": {
+    "g10-history-advanced-league-unanimity": {
+      "grade": 10,
+      "section": "122.6.1.3.1",
+      "foop_pdf_page": 2909,
+      "factual_sources": [
+        "https://www.ungeneva.org/en/about/league-of-nations/covenant"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-league-legal-norm-practice": {
+      "grade": 10,
+      "section": "122.6.1.3.1",
+      "foop_pdf_page": 2909,
+      "factual_sources": [
+        "https://www.ungeneva.org/en/about/league-of-nations/covenant"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-dawes-cross-border-finance": {
+      "grade": 10,
+      "section": "122.6.1.3.2",
+      "foop_pdf_page": 2909,
+      "factual_sources": [
+        "https://history.state.gov/milestones/1921-1936/dawes"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-new-deal-deposit-protection": {
+      "grade": 10,
+      "section": "122.6.1.3.2",
+      "foop_pdf_page": 2909,
+      "factual_sources": [
+        "https://www.fdic.gov/system/files/2024-06/managing-the-crisis.pdf#page=731"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-new-deal-poster-reach": {
+      "grade": 10,
+      "section": "122.6.1.3.2",
+      "foop_pdf_page": 2909,
+      "factual_sources": [
+        "https://www.loc.gov/item/2017659342/"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-india-salt-issue-scope": {
+      "grade": 10,
+      "section": "122.6.1.3.3",
+      "foop_pdf_page": 2910,
+      "factual_sources": [
+        "https://gandhiheritageportal.org/background-to-the-salt-satyagraha"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-mexico-constitution-property-labour": {
+      "grade": 10,
+      "section": "122.6.1.3.4",
+      "foop_pdf_page": 2910,
+      "factual_sources": [
+        "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/constitution-of-1917.html"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-bauhaus-vkhutemas-compare": {
+      "grade": 10,
+      "section": "122.6.1.3.6",
+      "foop_pdf_page": 2910,
+      "factual_sources": [
+        "https://www.bauhaus.de/en/discover/article/preliminary-course-workshops-and-bauhaus-diploma/",
+        "https://www.moma.org/calendar/exhibitions/5027"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-read-aloud-book-design": {
+      "grade": 10,
+      "section": "122.6.2.3.3",
+      "foop_pdf_page": 2915,
+      "factual_sources": [
+        "https://www.metmuseum.org/art/collection/search/901412"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-literacy-law-norm-outcomes": {
+      "grade": 10,
+      "section": "122.6.2.2.5",
+      "foop_pdf_page": 2914,
+      "factual_sources": [
+        "https://www.prlib.ru/history/619846"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-goelro-plan-vs-output": {
+      "grade": 10,
+      "section": "122.6.2.2.4",
+      "foop_pdf_page": 2913,
+      "factual_sources": [
+        "https://www.prlib.ru/item/1044234"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-nep-prodtax-economic-incentives": {
+      "grade": 10,
+      "section": "122.6.2.3.1",
+      "foop_pdf_page": 2914,
+      "factual_sources": [
+        "https://www.prlib.ru/history/1958149"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-nep-currency-reform-evidence": {
+      "grade": 10,
+      "section": "122.6.2.3.1",
+      "foop_pdf_page": 2914,
+      "factual_sources": [
+        "https://museum.cbr.ru/articles/put-chervontsa-listaem-stranitsy-istorii/"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-ussr-1924-constitution-competence": {
+      "grade": 10,
+      "section": "122.6.2.3.1",
+      "foop_pdf_page": 2914,
+      "factual_sources": [
+        "https://www.prlib.ru/section/1982526"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-industrialisation-foreign-equipment": {
+      "grade": 10,
+      "section": "122.6.2.3.2",
+      "foop_pdf_page": 2915,
+      "factual_sources": [
+        "https://www.prlib.ru/history/619618"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g10-history-advanced-workers-club-prototype": {
+      "grade": 10,
+      "section": "122.6.2.3.3",
+      "foop_pdf_page": 2915,
+      "factual_sources": [
+        "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/workers_club.html"
+      ],
+      "draft": "history-grade10-advanced-interwar-economy-and-cultural-evidence.json"
+    },
+    "g11-history-advanced-marshall-appropriation-implementation": {
+      "grade": 11,
+      "section": "122.7.2.2.1",
+      "foop_pdf_page": 2922,
+      "factual_sources": [
+        "https://www.archives.gov/milestone-documents/marshall-plan"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-eec-common-market-implementation": {
+      "grade": 11,
+      "section": "122.7.1.2",
+      "foop_pdf_page": 2919,
+      "factual_sources": [
+        "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex%3A11957E%2FTXT"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-voting-act-enforcement": {
+      "grade": 11,
+      "section": "122.7.1.2",
+      "foop_pdf_page": 2919,
+      "factual_sources": [
+        "https://www.archives.gov/milestone-documents/voting-rights-act"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-decolonisation-declaration-limits": {
+      "grade": 11,
+      "section": "122.7.1.3",
+      "foop_pdf_page": 2920,
+      "factual_sources": [
+        "https://mandates.un.org/mandate/A/RES/1514%28XV%29"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-south-africa-constitutional-claims": {
+      "grade": 11,
+      "section": "122.7.1.3",
+      "foop_pdf_page": 2920,
+      "factual_sources": [
+        "https://www.gov.za/constitution"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-unctad-trade-and-development": {
+      "grade": 11,
+      "section": "122.7.1.3",
+      "foop_pdf_page": 2920,
+      "factual_sources": [
+        "https://digitallibrary.un.org/record/519773?ln=en"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-mercosur-regional-integration": {
+      "grade": 11,
+      "section": "122.7.1.5",
+      "foop_pdf_page": 2921,
+      "factual_sources": [
+        "https://www.mercosur.int/en/documents/founding-texts",
+        "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex%3A11957E%2FTXT"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-helsinki-more-than-one-theme": {
+      "grade": 11,
+      "section": "122.7.1.5",
+      "foop_pdf_page": 2921,
+      "factual_sources": [
+        "https://rfom.osce.org/sites/default/files/f/documents/1/1/13881.pdf"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-web-history-access": {
+      "grade": 11,
+      "section": "122.7.1.6",
+      "foop_pdf_page": 2921,
+      "factual_sources": [
+        "https://home.cern/science/computing/the-birth-of-the-web"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-stockholm-environment-norms": {
+      "grade": 11,
+      "section": "122.7.1.7",
+      "foop_pdf_page": 2922,
+      "factual_sources": [
+        "https://www.un.org/en/conferences/environment/stockholm1972",
+        "https://digitallibrary.un.org/record/84660?ln=en"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-festival-1957-postcard-evidence": {
+      "grade": 11,
+      "section": "122.7.2.2.2",
+      "foop_pdf_page": 2923,
+      "factual_sources": [
+        "https://www.prlib.ru/node/1153236",
+        "https://www.prlib.ru/item/1778690"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-soviet-1977-legal-edition": {
+      "grade": 11,
+      "section": "122.7.2.2.3",
+      "foop_pdf_page": 2924,
+      "factual_sources": [
+        "https://www.prlib.ru/item/420912"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-olympic-poster-reception": {
+      "grade": 11,
+      "section": "122.7.2.2.3",
+      "foop_pdf_page": 2924,
+      "factual_sources": [
+        "https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=735245&parentDocumentId=161836&skipCopyright=true&skipWatermark=true#page=47"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-individual-labour-legal-limit": {
+      "grade": 11,
+      "section": "122.7.2.2.4",
+      "foop_pdf_page": 2925,
+      "factual_sources": [
+        "https://www.prlib.ru/history/619736"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-russian-constitution-editions": {
+      "grade": 11,
+      "section": "122.7.2.3.1",
+      "foop_pdf_page": 2927,
+      "factual_sources": [
+        "https://www.prlib.ru/item/1395513"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    },
+    "g11-history-advanced-late-empire-law-making": {
+      "grade": 11,
+      "section": "122.8",
+      "foop_pdf_page": 2930,
+      "factual_sources": [
+        "https://www.prlib.ru/history/619222",
+        "https://www.prlib.ru/history/618938"
+      ],
+      "draft": "history-grade11-advanced-postwar-society-and-comparative-sources.json"
+    }
+  }
+}
