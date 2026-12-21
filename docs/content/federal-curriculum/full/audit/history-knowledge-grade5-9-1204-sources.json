@@ -1,0 +1,213 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-history-fop-1204-narmer-two-crowns",
+      "sha256": "1d41dc97815bafe3c1df80740750deb5d4b5ce583cd8a68a9052887f4a7111a9",
+      "requirement": "g5-hist-content-egypt-unification",
+      "section": "150.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "source_urls": [
+        "https://egyptianmuseumcairo.eg/artefacts/narmer-palette-collection/",
+        "https://egymonuments.gov.eg/en/collections/narmer-palette-1/"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-1204-maurya-and-gupta-timeline",
+      "sha256": "c677c8e9a360f057ab7a3e9f080a6b3d84f4ef76985d71405e07246740062d81",
+      "requirement": "g5-hist-content-india-states",
+      "section": "150.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-history-fop-1204-source-inscription-vs-pottery",
+      "sha256": "9288f56598604ed0218207918331e5e4466010f594dc0095358fbdb52b223c4d",
+      "requirement": "g5-hist-res-source-examples",
+      "section": "150.8.3.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf#page=17"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-1204-athens-solon-cleisthenes",
+      "sha256": "ec65c8a687db4dc295fabf4d002cbba6cb5bf6e214f5c4ce36d3ea9b351e9003",
+      "requirement": "g5-hist-content-athens-democracy",
+      "section": "150.3.3.7.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "source_urls": [
+        "https://avalon.law.yale.edu/ancient/athe1.asp",
+        "https://avalon.law.yale.edu/ancient/athe3.asp"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-1204-ancient-games-location",
+      "sha256": "5222907b2932930a12edac559e3f6562643c19b599da25b3d8fbe9bd46f841d5",
+      "requirement": "g5-hist-res-event-location",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-history-fop-1204-gutenberg-bible-mainz-city",
+      "sha256": "3421297700ab78679adf992545fdd4bdc5b6acbabcadffa3474961d89fab64ef",
+      "requirement": "g6-hist-res-medieval-place",
+      "section": "150.8.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://mainz.de/en/angebote-entdecken/kultur/gutenberg-druckkunst/gutenberg/gutenberg-pfad"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-1204-lorsch-carolingian-site",
+      "sha256": "38690c4bc06c267b0e61ba1a356d170e2ac1608bfb3659320b234f1002520c0f",
+      "requirement": "g6-hist-content-carolingian-culture",
+      "section": "150.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "source_urls": [
+        "https://media.unesco.org/sites/default/files/webform/mow001/germany_lorsch_pharmacopoeia.pdf#page=2"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-1204-hanse-meaning-trade",
+      "sha256": "38ceaff831d65eb10eb0f0b5b37a2ac2f5df41f766c151314c249274de3b792d",
+      "requirement": "g6-hist-res-medieval-concept-meaning",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.hanse.org/en/the-medieval-hanseatic-league/die-kontore"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-1204-golden-bull-electors-result",
+      "sha256": "0c1c462e2f9b14aaadbea4b0e7c9e4a08bbec9bf55732eb639825bf1519f9e22",
+      "requirement": "g6-hist-res-medieval-outcome",
+      "section": "150.8.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-history-fop-1204-voc-charter-year",
+      "sha256": "d2060c476d3b2e91a9c412f5aa5420b4e05634ccbd284497badf561737593414",
+      "requirement": "g7-hist-res-early-modern-event-time",
+      "section": "150.8.3.4.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://www.nationaalarchief.nl/sites/default/files/afbeeldingen/toegangen/NL-HaNA_1.04.02_introduction-VOC.pdf#page=97"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-1204-newton-principia-author",
+      "sha256": "6a5bc2d12a5a49ea7f95ef0725775d50af47158fd54d8eb6a7cb59368f4ecc77",
+      "requirement": "g7-hist-res-early-modern-actors",
+      "section": "150.8.3.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://www.loc.gov/item/2021667054/",
+        "https://pictures.royalsociety.org/image-rs-17200"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-1204-tordesillas-agreement-function",
+      "sha256": "15011cf433a4163c3ba46ca4b7da6967ccf525762f964fbfcda2de5f1e7259ee",
+      "requirement": "g7-hist-content-tordesillas",
+      "section": "150.5.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-history-fop-1204-terem-and-fili-architecture",
+      "sha256": "0c3edada27dc5446e631fb850e0d3ba7a3520315861f95433103103371f692c1",
+      "requirement": "g7-hist-content-romanov-architecture",
+      "section": "150.5.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4714",
+      "source_urls": [
+        "https://kreml.ru/ru/education/educators/facts/pamiatniki-kremlia-1"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-1204-nantes-edict-place",
+      "sha256": "76c5e610d8a149f62dd30f076ccc7c3e9ea28d7229437c955c9db812406c705f",
+      "requirement": "g7-hist-res-early-modern-place",
+      "section": "150.8.3.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://museeprotestant.org/wp-content/uploads/2014/01/Edit-de-Nantes-Musee-protestant.pdf#page=22"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-1204-moscow-university-founders-roles",
+      "sha256": "e1d619e493572ba5eeac90506ede014734717d45c89fc22df99f5e4aa390f0fe",
+      "requirement": "g8-hist-res-event-participants",
+      "section": "150.8.3.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://letopis.msu.ru/letopis/1754",
+        "https://letopis.msu.ru/yeard/1755"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-1204-montesquieu-powers-meaning",
+      "sha256": "4ff607d95bdc2ed3b9fc67123a0d19dd476fa2504e9120c5fce1c0aa0b3fa35e",
+      "requirement": "g8-hist-res-concept-meaning",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-history-fop-1204-prefects-and-code-under-napoleon",
+      "sha256": "0c6c97579b9d287647540bbdbd5de36b4d9c542878fbd7c8d0ebc472a1e0318f",
+      "requirement": "g8-hist-content-napoleonic-law",
+      "section": "150.6.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "source_urls": [
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419279/1804-03-21/"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-1204-nakaz-enlightenment-and-monarch",
+      "sha256": "c5ae6cab228143740ea005cee3d5b17d6cc2470ecef83510e054f3ad0cf9f88c",
+      "requirement": "g8-hist-content-catherine-enlightenment",
+      "section": "150.6.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4719",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-history-fop-1204-reconstruction-bounds-conventional",
+      "sha256": "af9f60e7c7245994b31bcf923038fbd034412340f8ddc28b54f0344d7a5cd883",
+      "requirement": "g9-hist-res-process-time-bounds",
+      "section": "150.8.3.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-history-fop-1204-factory-act-1833-context",
+      "sha256": "6dc278f6ebacd6675058ce5b96b06a06e3f6f7c14d68fc3494d348eae073fa41",
+      "requirement": "g9-hist-res-event-circumstances",
+      "section": "150.8.3.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-history-fop-1204-abolitionism-definition",
+      "sha256": "b7a647e3858875dfb7d04d9e332296671daab374810f81d8b9697d680ce48e51",
+      "requirement": "g9-hist-res-concept-meaning",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.archives.gov/nhprc/projects/catalog/frederick-douglass"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-1204-france-third-republic-sequence",
+      "sha256": "f67f4bc31c9c6d4c6b424febf63dd3391e4d11818571dff122d4a29ea685cf92",
+      "requirement": "g9-hist-content-france-third-republic",
+      "section": "150.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "source_urls": [
+        "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1870-1918-de-la-iiie-republique-jusqu-a-la-grande-guerre/les-faits"
+      ]
+    }
+  ]
+}
