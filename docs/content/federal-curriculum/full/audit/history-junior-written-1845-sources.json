@@ -1,0 +1,206 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-history-practice-written1845-ur-first-building-millennium",
+      "sha256": "3396fd9098871263af0733dee6d4bb26849e897de3ee7559c43b8bd052c5d952",
+      "requirement": "g5-hist-res-date-millennium",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://collections.penn.museum/collections/videos/video/1090",
+        "https://collections.penn.museum/collections/object/446712"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1845-roman-dates-cross-era",
+      "sha256": "314d3692744085d31c977ea14cd3623b5c3808550e75b589d66615b8b3263c93",
+      "requirement": "g5-hist-res-era-year-count",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.metmuseum.org/en/essays/the-julio-claudian-dynasty-27-b-c-68-a-d"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1845-egypt-canopic-belief",
+      "sha256": "099fa2f7cacd4399aac7dd030f108e7fa1958958b446689e5ed1e237447e5e99",
+      "requirement": "g5-hist-res-religious-beliefs",
+      "section": "150.8.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2023-10/What_is_mummification_notes_for_teachers.pdf#page=2"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1845-ur-brick-study-album-entry",
+      "sha256": "7fd479d8450ba6700a7b0736722e4bf45ad12cc4cb4b1fb4d03bba300aefbaef",
+      "requirement": "g5-hist-res-project-output",
+      "section": "150.8.3.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://collections.penn.museum/collections/videos/video/1090",
+        "https://collections.penn.museum/collections/object/446712"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1845-birch-bark-money-and-trade",
+      "sha256": "fe5e55913df9ce506dd302c7f5f8441df8da744ff22f05406d0b9b88967eb845",
+      "requirement": "g6-hist-res-medieval-social-relations",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://gramoty.ru/birchbark/document/show/novgorod/1004/",
+        "https://gramoty.ru/birchbark/document/show/novgorod/1006/"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1845-carolingian-book-learning-values",
+      "sha256": "b11e2d252a3f6da63d3e124e477141688752c35ee8e41da7ec0e9a6917387d1d",
+      "requirement": "g6-hist-res-medieval-values",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://sourcebooks.web.fordham.edu/source/carol-baugulf.asp"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1845-cathedrals-timelines-and-functions",
+      "sha256": "380ec58d05f0aa5c3ffcb43a5918f4fd5b75b07126c5396ae7cac707320a4afb",
+      "requirement": "g6-hist-res-medieval-parallel-processes",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://novgorodmuseum.ru/muzei/sofijskij-sobor",
+        "https://www.durhamcathedral.co.uk/explore/caring-conservation/central-tower-restoration",
+        "https://whc.unesco.org/en/list/370"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1845-charlemagne-schooling-judgement",
+      "sha256": "d412d27837e99b6f50b9eeb762cde5774bf8aa767a3cf079f60025711328f750",
+      "requirement": "g6-hist-res-medieval-own-position",
+      "section": "150.8.3.3.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://sourcebooks.web.fordham.edu/source/carol-baugulf.asp",
+        "https://sourcebooks.fordham.edu/basis/einhard.asp"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1845-moscow-and-massachusetts-higher-learning",
+      "sha256": "7b3527a28ddb1afea52afb15dfef952cc4c4dffd7de0be317e399a9948ac38ec",
+      "requirement": "g7-hist-res-early-modern-parallel-comparison",
+      "section": "150.8.3.4.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://guides.library.harvard.edu/c.php?g=880222&p=6323072",
+        "https://www.prlib.ru/history/619576",
+        "https://www.prlib.ru/item/416828"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1845-smolny-catalog-material-annotation",
+      "sha256": "cf290cb3f5906ce31f17762b8c3aa79eb0e26548619ac52db46bce317fdd3531",
+      "requirement": "g8-hist-res-material-heritage-description",
+      "section": "150.8.3.5.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.culture.ru/objects/712/voskresenskii-smolnyi-sobor",
+        "https://m.pravenc.ru/text/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%20%D0%9B%D0%B0%D0%B4%D0%BE%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1845-smolny-baroque-with-five-domes",
+      "sha256": "39cec9284cba205beafc22da5dcc692b5646855f51ac12677550cbf786467bb8",
+      "requirement": "g8-hist-res-culture-tradition-influence",
+      "section": "150.8.3.5.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.culture.ru/objects/712/voskresenskii-smolnyi-sobor",
+        "https://m.pravenc.ru/text/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%20%D0%9B%D0%B0%D0%B4%D0%BE%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1845-two-arts-academies-shared-pattern",
+      "sha256": "072ab47edbccef4dc7b304bf0b38646f0c66fb55b53fe1b269ac7804ff99a55d",
+      "requirement": "g8-hist-res-domestic-world-patterns",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.royalacademy.org.uk/art-artists/archive/royal-academy-of-arts-official-archive",
+        "https://www.prlib.ru/history/619729"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1845-founders-purpose-in-royal-academy-text",
+      "sha256": "9fd29f629287185874930ed9f111d070e4b41947b662e88b5b5214c1ac80dcb6",
+      "requirement": "g8-hist-res-identify-cause",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.royalacademy.org.uk/art-artists/archive/royal-academy-of-arts-official-archive",
+        "https://www.royalacademy.org.uk/art-artists/archive/instrument-of-foundation"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-post-agreements-causal-order",
+      "sha256": "9aebbb105d6109fb38ed8186285df23792850dca10422bdc2503a0b38d2fb4db",
+      "requirement": "g9-hist-res-causal-event-order",
+      "section": "150.8.3.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.upu.int/en/Universal-Postal-Union/about-upu/history",
+        "https://www.upu.int/UPU/media/upu/files/UPU/aboutUpu/acts/manualsInThreeVolumes/actInThreeVolumesConstitutionAndGeneralRegulationsEn.pdf#page=9"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-berne-russia-multilateral-rules",
+      "sha256": "ba51df72a97976d1f6a52dd708ca136b0bc6d843ab26ed74982b4b62b3556a5d",
+      "requirement": "g9-hist-res-international-relations",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.upu.int/en/Universal-Postal-Union/about-upu/history",
+        "https://www.upu.int/en/news/2019/10/upu-celebrates-145-years-of-service-to-the-world",
+        "https://www.upu.int/UPU/media/upu/files/UPU/aboutUpu/acts/manualsInThreeVolumes/actInThreeVolumesConstitutionAndGeneralRegulationsEn.pdf#page=9"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-berne-legacy-without-overstatement",
+      "sha256": "c3dd759588af3c781e9076319dd2db03b0fd0f0b10c26ea5fe8317a2eb4859ce",
+      "requirement": "g9-hist-res-interpret-long-term-legacy",
+      "section": "150.8.3.6.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.upu.int/en/Universal-Postal-Union/about-upu/history",
+        "https://www.upu.int/en/news/2019/10/upu-celebrates-145-years-of-service-to-the-world",
+        "https://www.upu.int/UPU/media/upu/files/UPU/aboutUpu/acts/manualsInThreeVolumes/actInThreeVolumesConstitutionAndGeneralRegulationsEn.pdf#page=9"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-berne-mini-inquiry-membership-clock",
+      "sha256": "01f7414077e6d41666554c6b21abc05a0ec7aeb266e6d85260cc899d16124e58",
+      "requirement": "g9-hist-res-history-project",
+      "section": "150.8.3.6.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4744",
+      "source_urls": [
+        "https://www.upu.int/en/Universal-Postal-Union/about-upu/history",
+        "https://www.upu.int/en/news/2019/10/upu-celebrates-145-years-of-service-to-the-world",
+        "https://www.upu.int/en/universal-postal-union/about-upu/member-countries?cid=243&csid=-1"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1845-mendeleev-from-teaching-to-prediction",
+      "sha256": "fcc860dd42e18c23c6d6a3fa145573f5a42b46ee887117219fca3cec36178e21",
+      "requirement": "g9-hist-res-person-activity-description",
+      "section": "150.8.3.6.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://edu.rsc.org/feature/mendeleev-the-man-and-his-legacy-/2020190.article",
+        "https://periodic-table.rsc.org/element/31/",
+        "https://www.chem.spbu.ru/inorg"
+      ]
+    }
+  ]
+}
