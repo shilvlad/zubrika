@@ -1,0 +1,362 @@
+{
+  "stage": "candidate-editorial-evidence",
+  "school_year": "2026/27",
+  "items": {
+    "g8-history-fop-cook-voyage-chart": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-544091"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-laperouse-atlas": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www2.sl.nsw.gov.au/archive/discover_collections/society_art/french/perouse/route.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-edo-capital-city": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/toah/ht/09/eaj.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-edo-nagasaki-dejima": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/toah/ht/09/eaj.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-edo-urban-prints": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/toah/ht/09/eaj.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-qing-guangzhou-trade": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-asian-textile-networks": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-mughal-regional-power": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-bengal-diwani": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.loc.gov/resource/gdc.09026454/?sp=20&st=text"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-india-company-as-governor": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-ottoman-reform-continuity": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://82nd-and-fifth.metmuseum.org/toah/ht/10/waa.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-ottoman-egypt-status": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://82nd-and-fifth.metmuseum.org/toah/ht/10/waa.html"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-haiti-independent-state": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-kyakhta-boundary-trade": {
+      "section": "150.6.1.4",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619680"
+      ],
+      "draft": "history-grade8-basic-world-outside-europe.json"
+    },
+    "g8-history-fop-petersburg-academy-sciences": {
+      "section": "150.6.2.5",
+      "factual_sources": [
+        "https://www.prlib.ru/history/1942708"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-academy-fine-arts-education": {
+      "section": "150.6.2.5",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619729"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-rastrelli-winter-palace": {
+      "section": "150.6.2.5",
+      "factual_sources": [
+        "https://www.hermitagemuseum.org/explore/buildings/4?lng=ru"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-alexander-secret-committee": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619362"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-alexander-ministerial-responsibility": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619554"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-alexander-free-ploughmen": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619833"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-alexander-state-council": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/618938"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-speransky-plan-implementation": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/618938",
+        "https://www.prlib.ru/history/619833"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-tsarskoye-selo-lyceum": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619677"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-imperial-public-library": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/618944"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g8-history-fop-finland-treaty-1809": {
+      "section": "150.6.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/3d_tour/Finland"
+      ],
+      "draft": "history-grade8-basic-russia-institutions-and-culture.json"
+    },
+    "g9-history-fop-factory-steam-location": {
+      "section": "150.7.1.1",
+      "factual_sources": [
+        "https://www.thehenryford.org/collections/explore/popular-research-topics/what-if-the-world-ran-on-steam"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-britain-factory-act": {
+      "section": "150.7.1.1",
+      "factual_sources": [
+        "https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf#page=2"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-britain-reform-act-seats": {
+      "section": "150.7.1.2",
+      "factual_sources": [
+        "https://www.nationalarchives.gov.uk/education/teaching-resources/spotlight-on-the-great-reform-act/"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-britain-reform-act-suffrage": {
+      "section": "150.7.1.2",
+      "factual_sources": [
+        "https://www.nationalarchives.gov.uk/education/teaching-resources/spotlight-on-the-great-reform-act/"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-german-confederation-1815": {
+      "section": "150.7.1.2",
+      "factual_sources": [
+        "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/preussische-und-deutsche-streitkraefte-bis-1866/"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-germany-confederation-empire-comparison": {
+      "section": "150.7.1.3",
+      "factual_sources": [
+        "https://www.dhm.de/lemo/rueckblick/lemo-rueckblick-1871-reichsgruendung-im-krieg",
+        "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/preussische-und-deutsche-streitkraefte-bis-1866/"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-american-reconstruction-constitutional-rights": {
+      "section": "150.7.1.3",
+      "factual_sources": [
+        "https://www.archives.gov/milestone-documents/13th-amendment",
+        "https://www.archives.gov/milestone-documents/14th-amendment",
+        "https://guides.loc.gov/reconstruction"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-monroe-position-source": {
+      "section": "150.7.1.2",
+      "factual_sources": [
+        "https://history.state.gov/milestones/1801-1829/monroe"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-nanjing-treaty-ports": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://history.state.gov/milestones/1830-1860/china-1"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-kanagawa-vs-harris": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://history.state.gov/milestones/1830-1860/opening-to-japan"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-meiji-political-transition": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://history.state.gov/milestones/1830-1860/opening-to-japan"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-india-crown-rule": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-berlin-congo-trade-clause": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdclccn/a2/20/00/95/6/a22000956/a22000956.pdf#page=137",
+        "https://www.archives.africamuseum.be/repositories/5/archival_objects/15698"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-roosevelt-monroe-policy-comparison": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://history.state.gov/milestones/1801-1829/monroe",
+        "https://history.state.gov/milestones/1899-1913/roosevelt-and-monroe-doctrine"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-mexico-madero-election-documents": {
+      "section": "150.7.1.4",
+      "factual_sources": [
+        "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/rise-of-madero.html"
+      ],
+      "draft": "history-grade9-basic-world-industry-and-international-relations.json"
+    },
+    "g9-history-fop-tsarskoye-selo-rail-passengers": {
+      "section": "150.7.2.2",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619711"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-rgo-research-mission": {
+      "section": "150.7.2.3",
+      "factual_sources": [
+        "https://istoria.rgo.ru/history.html"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-gogol-edition-literary-evidence": {
+      "section": "150.7.2.3",
+      "factual_sources": [
+        "https://www.prlib.ru/section/1953451"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-city-reform-1870": {
+      "section": "150.7.2.4",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619344"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-peasant-land-bank": {
+      "section": "150.7.2.5",
+      "factual_sources": [
+        "https://www.prlib.ru/news/659318"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-periodic-system-1869": {
+      "section": "150.7.2.6",
+      "factual_sources": [
+        "https://new.ras.ru/upload/iblock/724/j1efvg78sh3pvq0quxsaeo89ttxmayty.pdf#page=106"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-peredvizhniki-public-culture": {
+      "section": "150.7.2.6",
+      "factual_sources": [
+        "https://www.tretyakovgallery.ru/exhibitions/o/peredvizhniki-/"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-tretyakov-public-collection": {
+      "section": "150.7.2.6",
+      "factual_sources": [
+        "https://www.tretyakovgallery.ru/about/history/peredacha-galerei-p-m-tretyakova-v-dar-moskve/"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-imperial-census-language": {
+      "section": "150.7.2.7",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619019"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    },
+    "g9-history-fop-imperial-census-literacy": {
+      "section": "150.7.2.6",
+      "factual_sources": [
+        "https://www.prlib.ru/history/619019"
+      ],
+      "draft": "history-grade9-basic-russia-society-and-cultural-sources.json"
+    }
+  }
+}
