@@ -214,6 +214,166 @@
         "g9-math-geometry-translations",
         "g9-math-geometry-rotations"
       ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-cube-cancellation",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.4.2.2",
+      "kind": "proof",
+      "prompt": "Докажите тождество (x+2)³+(x−2)³=2x³+24x для всех действительных x.",
+      "rubric": [
+        "Оба куба раскрыты с коэффициентами 1,3,3,1 и верными знаками.",
+        "Слагаемые второй степени и константы попарно сокращены; остаются 2x³ и 24x.",
+        "Объяснено, что преобразования справедливы при любом действительном x."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-two-moduli",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.4.2.3",
+      "kind": "written",
+      "prompt": "Решите │x−2│=2│x+1│. Объясните, почему других решений нет.",
+      "rubric": [
+        "Приведены случаи x−2=2(x+1) и x−2=−2(x+1), поскольку │a│=│b│ равносильно a=b или a=−b.",
+        "Получены x=−4 и x=0.",
+        "Оба значения подставлены в исходное равенство; полнота следует из равносильного разбиения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-parametric-root-count",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.3.3",
+      "kind": "written",
+      "prompt": "Для действительного p определите, сколько действительных решений имеет (p−1)x²+2x+1=0. Разберите отдельно p=1.",
+      "rubric": [
+        "При p=1 решено линейное уравнение и указан единственный корень x=−1/2.",
+        "При p≠1 вычислен дискриминант D=8−4p.",
+        "При p<2, p≠1 указаны два корня; при p=2 — один, при p>2 — ни одного. Случай p=1 не смешан с квадратным."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-inequality-squares",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.3.3",
+      "kind": "proof",
+      "prompt": "Докажите 5a²−12ab+8b²≥0 для всех действительных a,b. Установите случай равенства.",
+      "rubric": [
+        "Найдена, например, форма (a−2b)²+4(a−b)²; раскрытием скобок проверено равенство.",
+        "Каждое слагаемое неотрицательно, откуда следует неравенство.",
+        "Равенство обоих квадратов нулю даёт a=2b и a=b, то есть a=b=0."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-rational-sign-table",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.4.4.3",
+      "kind": "written",
+      "prompt": "Решите (x−4)(x+2)/(x−1)≥0 методом интервалов. Обоснуйте границы ответа.",
+      "rubric": [
+        "Отмечены −2, 1, 4; x=1 исключён как нуль знаменателя.",
+        "Определены знаки: минус на (−∞;−2), плюс на (−2;1), минус на (1;4), плюс на (4;+∞).",
+        "Выведено [−2;1)∪[4;+∞); объяснено включение нулей числителя и исключение точки 1."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-biquadratic-completeness",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.4.4.3",
+      "kind": "proof",
+      "prompt": "Решите x⁴−5x²+4=0. Докажите, что найден список всех действительных решений.",
+      "rubric": [
+        "Введено t=x² при t≥0, получено (t−1)(t−4)=0.",
+        "Оба значения t положительны, поэтому восстановлены пары ±1 и ±2.",
+        "Обоснована полнота равносильных переходов; все четыре решения удовлетворяют исходному уравнению."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-induction-pronic-sum",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.2.4",
+      "kind": "proof",
+      "prompt": "Методом индукции докажите, что 1·2+2·3+…+n(n+1)=n(n+1)(n+2)/3 для любого натурального n≥1.",
+      "rubric": [
+        "Для n=1 обе стороны равны 2.",
+        "В переходе от k к k+1 к k(k+1)(k+2)/3 добавлено (k+1)(k+2).",
+        "Вынесением множителя получено (k+1)(k+2)(k+3)/3, что завершает индукцию."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-tangent-with-chain",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.2.4",
+      "kind": "written",
+      "prompt": "Найдите касательную к y=(x²+1)³ при x₀=1. Письменно обоснуйте применение правила композиции.",
+      "rubric": [
+        "Внешняя функция t³, внутренняя x²+1; записано f′(x)=6x(x²+1)².",
+        "Подстановкой найдены f(1)=8 и f′(1)=24.",
+        "Касательная записана как y=8+24(x−1) или y=24x−16."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-complex-square-roots-general",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.3.1",
+      "kind": "written",
+      "prompt": "Найдите все комплексные решения z²=3+4i. Обоснуйте полноту, например через z=a+bi и сравнение компонент.",
+      "rubric": [
+        "Найдены 2+i и −2−i; прямым возведением в квадрат проверено 3+4i.",
+        "Раскрыто (a+bi)² и получены a²−b²=3, 2ab=4 или использовано разложение разности квадратов.",
+        "Показано отсутствие других решений: (z−(2+i))(z+(2+i))=0 над комплексными числами либо решена полученная действительная система без потери вариантов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-rotation-volume-sqrt",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.3.4",
+      "kind": "written",
+      "prompt": "Область 0≤x≤4, 0≤y≤√x вращают вокруг Ox. Найдите объём и объясните выбор площади сечения.",
+      "rubric": [
+        "Перпендикулярное оси сечение — диск радиуса √x, значит площадь πx.",
+        "Записан определённый интеграл π∫₀⁴ x dx.",
+        "Получено 8π из π·[x²/2]₀⁴, с пояснением кубических единиц."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false
     }
   ]
 }

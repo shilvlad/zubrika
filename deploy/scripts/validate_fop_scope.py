@@ -199,7 +199,8 @@ def validate_practice(index, numbered, bundle, inventory=None):
         subject, grade, level = row["subject"], row["grade"], row["level"]
         track = tracks.get((subject, grade, level))
         uid = row["id"]
-        require(track and re.fullmatch(rf"g{grade}-{subject}-practice-[a-z0-9-]+", uid)
+        level_suffix = "-advanced" if level == "advanced" else ""
+        require(track and re.fullmatch(rf"g{grade}-{subject}{level_suffix}-practice-[a-z0-9-]+", uid)
                 and uid not in ids, f"invalid practice ID or track: {uid}")
         ids.add(uid)
         kind, section = row["kind"], row["section"]

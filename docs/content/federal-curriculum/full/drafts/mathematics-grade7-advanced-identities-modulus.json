@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 7,
+  "subject": "mathematics",
+  "strand": "advanced-identities-modulus",
+  "topic_title": "Алгебра: кубы, деление многочленов и уравнения с модулем",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "147.4.2.2",
+      "147.4.2.3",
+      "147.4.2.4"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4623"
+  },
+  "items": [
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-cube-sum",
+      "card": {
+        "title": "Куб суммы",
+        "definition": "(a+b)³=a³+3a²b+3ab²+b³."
+      },
+      "question": {
+        "prompt": "Найдите коэффициент при x в (x+2)³.",
+        "options": [
+          "12",
+          "6",
+          "8",
+          "4"
+        ],
+        "correct_index": 0,
+        "explanation": "Единственное слагаемое первой степени — 3·x·2²=12x."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-cube-difference",
+      "card": {
+        "title": "Куб разности",
+        "definition": "(a−b)³=a³−3a²b+3ab²−b³."
+      },
+      "question": {
+        "prompt": "Чему равен коэффициент при x² в (2x−3)³?",
+        "options": [
+          "−54",
+          "−36",
+          "36",
+          "−18"
+        ],
+        "correct_index": 1,
+        "explanation": "Это член −3(2x)²·3=−36x²."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-cubes-sum",
+      "card": {
+        "title": "Сумма кубов",
+        "definition": "a³+b³=(a+b)(a²−ab+b²)."
+      },
+      "question": {
+        "prompt": "Выберите второй множитель в разложении x³+8=(x+2)·Q(x).",
+        "options": [
+          "x²−4",
+          "x²−2x+8",
+          "x²−2x+4",
+          "x²+2x+4"
+        ],
+        "correct_index": 2,
+        "explanation": "Подставляем b=2 в формулу; свободный член Q равен 2²."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-cubes-difference",
+      "card": {
+        "title": "Разность кубов",
+        "definition": "a³−b³=(a−b)(a²+ab+b²)."
+      },
+      "question": {
+        "prompt": "Упростите (27y³−1)/(3y−1) при y≠1/3.",
+        "options": [
+          "9y²−3y+1",
+          "3y²+3y+1",
+          "27y²+1",
+          "9y²+3y+1"
+        ],
+        "correct_index": 3,
+        "explanation": "Сокращается множитель 3y−1; a=3y и b=1."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-polynomial-division",
+      "card": {
+        "title": "Деление многочлена",
+        "definition": "Для точного деления проверьте, что частное, умноженное на делитель, даёт исходный многочлен."
+      },
+      "question": {
+        "prompt": "Найдите частное (2x³+7x²+7x+2)/(x+1) при x≠−1.",
+        "options": [
+          "2x²+5x+2",
+          "2x²+7x+2",
+          "2x²+5x−2",
+          "2x²−5x+2"
+        ],
+        "correct_index": 0,
+        "explanation": "После умножения (x+1)(2x²+5x+2) коэффициенты равны 2,7,7,2."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-root-polynomial",
+      "card": {
+        "title": "Корень многочлена",
+        "definition": "Число a — корень P, если P(a)=0."
+      },
+      "question": {
+        "prompt": "Какое из чисел является корнем P(x)=x³−7x+6?",
+        "options": [
+          "−1",
+          "2",
+          "0",
+          "−2"
+        ],
+        "correct_index": 1,
+        "explanation": "P(2)=8−14+6=0; значения для 0, −2, −1 равны 6, 12, 12."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-grouping",
+      "card": {
+        "title": "Группировка слагаемых",
+        "definition": "Сначала вынесите общие множители из отдельных групп, затем вынесите общую скобку."
+      },
+      "question": {
+        "prompt": "Как разложить x³+2x²−9x−18?",
+        "options": [
+          "(x+2)(x²+9)",
+          "(x+2)(x−9)",
+          "(x+2)(x−3)(x+3)",
+          "(x−2)(x−3)(x+3)"
+        ],
+        "correct_index": 2,
+        "explanation": "x²(x+2)−9(x+2)=(x+2)(x²−9)."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-modulus-equation",
+      "card": {
+        "title": "Линейное выражение под модулем",
+        "definition": "При r>0 равенство │u│=r равносильно двум случаям u=r и u=−r."
+      },
+      "question": {
+        "prompt": "Найдите все решения │2x−3│=5.",
+        "options": [
+          "1 и 4",
+          "−4 и 1",
+          "только 4",
+          "−1 и 4"
+        ],
+        "correct_index": 3,
+        "explanation": "Из 2x−3=5 получаем 4, из 2x−3=−5 получаем −1."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-modulus-zero",
+      "card": {
+        "title": "Модуль равен нулю",
+        "definition": "Модуль выражения равен нулю ровно тогда, когда равно нулю само выражение."
+      },
+      "question": {
+        "prompt": "Сколько решений уравнения │4x+8│=0?",
+        "options": [
+          "Ровно одно",
+          "Ровно два",
+          "Ни одного",
+          "Бесконечно много"
+        ],
+        "correct_index": 0,
+        "explanation": "Нужно решить 4x+8=0, получаем x=−2."
+      }
+    },
+    {
+      "external_id": "g7-mathematics-advanced-identities-modulus-piecewise-boundary",
+      "card": {
+        "title": "Граничное значение кусочной функции",
+        "definition": "В граничной точке нужно брать формулу той ветви, для которой в условии включено равенство."
+      },
+      "question": {
+        "prompt": "f(x)=2x+1 при x<2 и f(x)=x²−1 при x≥2. Найдите f(2).",
+        "options": [
+          "Не определено",
+          "3",
+          "5",
+          "4"
+        ],
+        "correct_index": 1,
+        "explanation": "При x=2 применима только вторая ветвь; 2²−1=3."
+      }
+    }
+  ]
+}

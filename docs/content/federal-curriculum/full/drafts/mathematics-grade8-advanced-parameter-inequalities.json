@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "advanced-parameter-inequalities",
+  "topic_title": "Алгебра: параметры, ограничения и доказательство неравенств",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "147.4.3.2",
+      "147.4.3.3",
+      "147.4.3.4"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4624"
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-single-root",
+      "card": {
+        "title": "Один корень приведённого квадратного уравнения",
+        "definition": "У настоящего квадратного уравнения ровно один действительный корень, когда дискриминант равен нулю."
+      },
+      "question": {
+        "prompt": "При каком p уравнение x²−6x+p=0 имеет ровно один действительный корень?",
+        "options": [
+          "9",
+          "3",
+          "0",
+          "−9"
+        ],
+        "correct_index": 0,
+        "explanation": "D=36−4p; равенство нулю даёт p=9."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-degenerate",
+      "card": {
+        "title": "Вырождение уравнения с параметром",
+        "definition": "Если коэффициент при x² может обнулиться, такой параметр разбирают отдельно."
+      },
+      "question": {
+        "prompt": "Какое уравнение получается из (p−1)x²+2x−8=0 при p=1?",
+        "options": [
+          "Тождество, любое x",
+          "Линейное, x=4",
+          "Квадратное с двойным корнем x=4",
+          "Противоречие, решений нет"
+        ],
+        "correct_index": 1,
+        "explanation": "Коэффициент x² равен нулю. Из 2x−8=0 получаем 4."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-two-roots",
+      "card": {
+        "title": "Два корня и знак параметра",
+        "definition": "Положительный дискриминант обеспечивает два различных действительных корня, если старший коэффициент не нулевой."
+      },
+      "question": {
+        "prompt": "При каких a уравнение x²+4x+a=0 имеет два различных действительных корня?",
+        "options": [
+          "a>4",
+          "a=4",
+          "a<4",
+          "a≤4"
+        ],
+        "correct_index": 2,
+        "explanation": "D=16−4a>0 равносильно a<4."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-radical-denominator",
+      "card": {
+        "title": "Корень в знаменателе",
+        "definition": "Для знаменателя √u необходимо строгое условие u>0."
+      },
+      "question": {
+        "prompt": "Найдите область определения 1/√(5−2x).",
+        "options": [
+          "x≤5/2",
+          "x>5/2",
+          "Все x, кроме 5/2",
+          "x<5/2"
+        ],
+        "correct_index": 3,
+        "explanation": "5−2x должно быть строго положительным; при нуле деление невозможно."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-absolute-root",
+      "card": {
+        "title": "Корень из квадрата",
+        "definition": "√(u²)=│u│ для любого действительного u."
+      },
+      "question": {
+        "prompt": "Упростите √((x−4)²), если x<4.",
+        "options": [
+          "4−x",
+          "x−4",
+          "x+4",
+          "4+x²"
+        ],
+        "correct_index": 0,
+        "explanation": "При x<4 выражение x−4 отрицательно, и модуль равен 4−x."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-mixed-domain",
+      "card": {
+        "title": "Пересечение ограничений",
+        "definition": "Все независимые ограничения на область определения выполняются одновременно."
+      },
+      "question": {
+        "prompt": "Найдите область определения √(x−1)/(x−3).",
+        "options": [
+          "x>3",
+          "x≥1, x≠3",
+          "x>1",
+          "x≠3"
+        ],
+        "correct_index": 1,
+        "explanation": "Корень требует x≥1, деление требует x≠3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-integer-part",
+      "card": {
+        "title": "Выделение целой части дроби",
+        "definition": "Числитель можно представить как кратное знаменателя плюс остаток."
+      },
+      "question": {
+        "prompt": "Как записать (5x+8)/(x+1) при x≠−1?",
+        "options": [
+          "5−3/(x+1)",
+          "8+5/(x+1)",
+          "5+3/(x+1)",
+          "5+8/(x+1)"
+        ],
+        "correct_index": 2,
+        "explanation": "5x+8=5(x+1)+3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-positive-square",
+      "card": {
+        "title": "Неотрицательность квадрата",
+        "definition": "Чтобы доказать A≥B, иногда достаточно представить A−B как квадрат."
+      },
+      "question": {
+        "prompt": "Какое выражение равно a²+6a+9?",
+        "options": [
+          "(a−3)²",
+          "a(a+6)",
+          "(a+9)²",
+          "(a+3)²"
+        ],
+        "correct_index": 3,
+        "explanation": "Квадрат суммы a и 3 раскрывается в a²+6a+9."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-equality-case",
+      "card": {
+        "title": "Случай равенства в неравенстве",
+        "definition": "Если разность сторон — квадрат, равенство возможно только при нуле его основания."
+      },
+      "question": {
+        "prompt": "При каком t выполняется равенство в t²−10t+26≥1?",
+        "options": [
+          "5",
+          "−5",
+          "0",
+          "1"
+        ],
+        "correct_index": 0,
+        "explanation": "Разность t²−10t+25=(t−5)², нуль при t=5."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-advanced-parameter-inequalities-piecewise-roots",
+      "card": {
+        "title": "Корни кусочной функции",
+        "definition": "Корень каждой формулы подходит только в области соответствующей ветви."
+      },
+      "question": {
+        "prompt": "f(x)=x+1 при x<0 и f(x)=x−2 при x≥0. Найдите все нули f.",
+        "options": [
+          "только 2",
+          "−1 и 2",
+          "1 и 2",
+          "−1 и −2"
+        ],
+        "correct_index": 1,
+        "explanation": "Нуль первой ветви −1 удовлетворяет x<0, нуль второй 2 удовлетворяет x≥0."
+      }
+    }
+  ]
+}

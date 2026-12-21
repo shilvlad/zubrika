@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 11,
+  "subject": "mathematics",
+  "strand": "advanced-complex-integrals",
+  "topic_title": "Комплексные числа и приложения определённого интеграла",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "112.7.3.1",
+      "112.7.3.4",
+      "112.7.4.2.4"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2513"
+  },
+  "items": [
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-complex-product",
+      "card": {
+        "title": "Произведение комплексных чисел",
+        "definition": "Раскройте скобки и замените каждое i² на −1."
+      },
+      "question": {
+        "prompt": "Вычислите (2+3i)(1−2i).",
+        "options": [
+          "8−i",
+          "−4−i",
+          "8+i",
+          "2−i"
+        ],
+        "correct_index": 0,
+        "explanation": "2−4i+3i−6i²=8−i."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-complex-quotient",
+      "card": {
+        "title": "Деление комплексных чисел",
+        "definition": "Умножьте числитель и знаменатель на число, сопряжённое знаменателю."
+      },
+      "question": {
+        "prompt": "Запишите (3+4i)/(1+2i) в виде a+bi.",
+        "options": [
+          "11−2i",
+          "(11−2i)/5",
+          "(11+2i)/5",
+          "(−5+10i)/5"
+        ],
+        "correct_index": 1,
+        "explanation": "Числитель после умножения на 1−2i равен 11−2i, знаменатель равен 5."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-complex-modulus",
+      "card": {
+        "title": "Модуль комплексного числа",
+        "definition": "Модуль a+bi равен расстоянию от точки (a;b) до начала координат."
+      },
+      "question": {
+        "prompt": "Найдите модуль −5+12i.",
+        "options": [
+          "17",
+          "169",
+          "13",
+          "7"
+        ],
+        "correct_index": 2,
+        "explanation": "√(25+144)=13."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-principal-argument",
+      "card": {
+        "title": "Аргумент комплексного числа",
+        "definition": "Аргумент — направленный угол от положительной вещественной полуоси к вектору ненулевого числа."
+      },
+      "question": {
+        "prompt": "Найдите аргумент −1+i в интервале (−π;π].",
+        "options": [
+          "π/4",
+          "−π/4",
+          "−3π/4",
+          "3π/4"
+        ],
+        "correct_index": 3,
+        "explanation": "Точка (−1;1) во второй четверти и отстоит от отрицательной полуоси на π/4."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-moivre",
+      "card": {
+        "title": "Степень числа в тригонометрической форме",
+        "definition": "Чтобы возвести r(cos φ+i sin φ) в степень n, возведите r в степень n и умножьте φ на n."
+      },
+      "question": {
+        "prompt": "Чему равно (1+i)⁴?",
+        "options": [
+          "−4",
+          "4",
+          "4i",
+          "−4i"
+        ],
+        "correct_index": 0,
+        "explanation": "Модуль √2 в четвёртой степени равен 4, аргумент π/4 увеличивается до π, значит результат −4."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-complex-square-roots",
+      "card": {
+        "title": "Два квадратных корня ненулевого комплексного числа",
+        "definition": "Если z≠0 и w²=z, то (−w)²=z, и это два разных корня."
+      },
+      "question": {
+        "prompt": "Найдите все комплексные решения уравнения z²=−9.",
+        "options": [
+          "9i и −9i",
+          "3i и −3i",
+          "3 и −3",
+          "только 3i"
+        ],
+        "correct_index": 1,
+        "explanation": "(±3i)²=9·(−1)=−9."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-crossing-area",
+      "card": {
+        "title": "Площадь между пересекающимися графиками",
+        "definition": "В точке смены верхней функции разбейте интеграл, чтобы получить площадь, а не знаковую сумму."
+      },
+      "question": {
+        "prompt": "Найдите площадь между y=x и y=x² на 0≤x≤1.",
+        "options": [
+          "1/3",
+          "5/6",
+          "1/6",
+          "1/2"
+        ],
+        "correct_index": 2,
+        "explanation": "На отрезке x≥x²; интеграл от x−x² равен 1/2−1/3=1/6."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-area-splitting",
+      "card": {
+        "title": "Интеграл модуля для площади",
+        "definition": "Если график пересекает ось, для площади берут интеграл от модуля функции."
+      },
+      "question": {
+        "prompt": "Найдите площадь между y=x−1, осью Ox и прямыми x=0, x=3.",
+        "options": [
+          "3/2",
+          "2",
+          "3",
+          "5/2"
+        ],
+        "correct_index": 3,
+        "explanation": "Два треугольника имеют площади 1/2 и 2. Знаковый интеграл 3/2 не является площадью."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-rotation-volume",
+      "card": {
+        "title": "Метод дисков",
+        "definition": "При вращении области под неотрицательной кривой y=f(x) вокруг Ox площадь сечения в точке x равна πf(x)²."
+      },
+      "question": {
+        "prompt": "Каков объём тела вращения области 0≤y≤x, 0≤x≤2 вокруг оси Ox?",
+        "options": [
+          "8π/3",
+          "4π",
+          "2π",
+          "8π"
+        ],
+        "correct_index": 0,
+        "explanation": "Интегрируем πx² на [0;2]: π·2³/3=8π/3."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-advanced-complex-integrals-simple-differential",
+      "card": {
+        "title": "Семейство решений y′=g(x)",
+        "definition": "Решения отличаются произвольной постоянной, которую можно определить по одному заданному значению."
+      },
+      "question": {
+        "prompt": "Если y′=6x и y(1)=5, найдите y(x).",
+        "options": [
+          "3x+2",
+          "3x²+2",
+          "6x²−1",
+          "3x²+5"
+        ],
+        "correct_index": 1,
+        "explanation": "Первообразная 6x равна 3x²+C; 3+C=5, то есть C=2."
+      }
+    }
+  ]
+}

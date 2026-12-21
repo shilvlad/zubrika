@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 10,
+  "subject": "mathematics",
+  "strand": "advanced-analysis-tools",
+  "topic_title": "Анализ: индукция, разрывы, вторая производная и композиции",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "112.7.2.4",
+      "112.7.4.1.4"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2513"
+  },
+  "items": [
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-induction-base",
+      "card": {
+        "title": "База индукции",
+        "definition": "Если утверждение доказывают для n≥n₀, базой служит проверка при n=n₀."
+      },
+      "question": {
+        "prompt": "Формулу доказывают для всех целых n≥3. Какую первую проверку нужно выполнить в обычной индукции с шагом +1?",
+        "options": [
+          "Подставить n=3",
+          "Подставить только n=2",
+          "Проверить только n=100",
+          "Проверить формулу только для чётных n"
+        ],
+        "correct_index": 0,
+        "explanation": "База должна совпадать с первым допустимым значением, иначе цепочка доказательства не начинается в нужной точке."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-induction-step",
+      "card": {
+        "title": "Переход индукции",
+        "definition": "Предположите утверждение для произвольного допустимого k и выведите его для k+1."
+      },
+      "question": {
+        "prompt": "Предположили 1+3+…+(2k−1)=k². Какое равенство завершает переход к k+1?",
+        "options": [
+          "k²+(2k−1)=(k+1)²",
+          "k²+(2k+1)=(k+1)²",
+          "k²+2k=(k+1)²",
+          "k²+1=(k+1)²"
+        ],
+        "correct_index": 1,
+        "explanation": "Следующий нечётный член 2(k+1)−1 равен 2k+1, а квадрат суммы раскрывается как k²+2k+1."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-bounded-sequence",
+      "card": {
+        "title": "Ограниченная возрастающая последовательность",
+        "definition": "Верхняя граница не обязана быть значением члена последовательности."
+      },
+      "question": {
+        "prompt": "Для n≥1 дана aₙ=1−1/(n+1). Какое утверждение верно?",
+        "options": [
+          "Она принимает значение 1 при n=1",
+          "Она не ограничена сверху",
+          "Она возрастает и ограничена сверху числом 1",
+          "Она убывает и ограничена сверху числом 1"
+        ],
+        "correct_index": 2,
+        "explanation": "Дробь 1/(n+1) уменьшается, оставаясь положительной. Поэтому aₙ растёт и всегда меньше 1."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-vertical-asymptote",
+      "card": {
+        "title": "Вертикальная асимптота",
+        "definition": "Если функция неограниченно возрастает по модулю с одной из сторон точки a, прямая x=a является вертикальной асимптотой."
+      },
+      "question": {
+        "prompt": "Найдите вертикальную асимптоту графика y=3/(x−2)+1.",
+        "options": [
+          "x=−2",
+          "y=1",
+          "y=3",
+          "x=2"
+        ],
+        "correct_index": 3,
+        "explanation": "При x→2 дробь неограниченна по модулю; y=1 — горизонтальная, а не вертикальная асимптота."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-continuous-hole",
+      "card": {
+        "title": "Устранимая особенность",
+        "definition": "Если предел в выколотой точке существует и конечен, совпадающее с пределом значение делает функцию непрерывной."
+      },
+      "question": {
+        "prompt": "Для x≠3 дана f(x)=(x²−9)/(x−3). Как определить f(3), чтобы получилось непрерывное продолжение?",
+        "options": [
+          "6",
+          "3",
+          "0",
+          "9"
+        ],
+        "correct_index": 0,
+        "explanation": "При x≠3 дробь равна x+3; её предел при x→3 равен 6."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-tangent",
+      "card": {
+        "title": "Уравнение касательной",
+        "definition": "Касательная в x₀ задаётся формулой y=f(x₀)+f′(x₀)(x−x₀)."
+      },
+      "question": {
+        "prompt": "Составьте уравнение касательной к y=x³ в точке с x₀=2.",
+        "options": [
+          "y=4x",
+          "y=12x−16",
+          "y=12x+8",
+          "y=8x−8"
+        ],
+        "correct_index": 1,
+        "explanation": "f(2)=8, f′(2)=12. Тогда y=8+12(x−2)."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-chain-rule",
+      "card": {
+        "title": "Производная композиции",
+        "definition": "Вычислите производную внешней функции в значении внутренней и умножьте на производную внутренней."
+      },
+      "question": {
+        "prompt": "Найдите производную y=(3x−1)⁴.",
+        "options": [
+          "12(3x−1)⁴",
+          "3(3x−1)³",
+          "12(3x−1)³",
+          "4(3x−1)³"
+        ],
+        "correct_index": 2,
+        "explanation": "Внешняя производная даёт 4(3x−1)³, внутренняя равна 3."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-product-derivative",
+      "card": {
+        "title": "Производная произведения",
+        "definition": "Правило произведения: (uv)′=u′v+uv′."
+      },
+      "question": {
+        "prompt": "Найдите производную x²(2x−3).",
+        "options": [
+          "2x²−6x",
+          "4x²−6x",
+          "4x−3",
+          "6x²−6x"
+        ],
+        "correct_index": 3,
+        "explanation": "2x(2x−3)+2x²=6x²−6x."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-quotient-derivative",
+      "card": {
+        "title": "Производная частного",
+        "definition": "(u/v)′=(u′v−uv′)/v² при v≠0."
+      },
+      "question": {
+        "prompt": "Найдите производную (x+1)/(x−1).",
+        "options": [
+          "−2/(x−1)²",
+          "2/(x−1)²",
+          "1/(x−1)²",
+          "−2/(x−1)"
+        ],
+        "correct_index": 0,
+        "explanation": "Числитель: (x−1)−(x+1)=−2; знаменатель возводим в квадрат."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-advanced-analysis-tools-second-derivative",
+      "card": {
+        "title": "Вторая производная",
+        "definition": "Вторая производная — производная первой."
+      },
+      "question": {
+        "prompt": "Найдите f″(2), если f(x)=x⁴−x².",
+        "options": [
+          "50",
+          "46",
+          "28",
+          "44"
+        ],
+        "correct_index": 1,
+        "explanation": "f″(x)=12x²−2; при x=2 получается 48−2=46."
+      }
+    }
+  ]
+}
