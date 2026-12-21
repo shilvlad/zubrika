@@ -20491,6 +20491,384 @@
       "candidate_requirements": [
         "g8-hist-res-person-portrait"
       ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-bracket-comparison",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.1",
+      "kind": "written",
+      "prompt": "Сравни A=(240−84):12+35 и Б=240−(84:12+35). Запиши шаги и объясни, почему нельзя переставить скобки, не меняя значения.",
+      "rubric": [
+        "В A скобки дают 156, далее 156:12=13, итог 48.",
+        "В Б сначала 84:12=7 и 7+35=42, далее 240−42=198. Скобки меняют, к какому результату применяется деление и что вычитается."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-brackets-order"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-fraction-two-routes",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.2",
+      "kind": "written",
+      "prompt": "К отношению 84/126 сначала примени сокращение на 6, затем доведи его до несократимой дроби. Вторым способом сократи исходную дробь сразу. Объясни, почему обе операции сохраняют значение.",
+      "rubric": [
+        "84/126=14/21=2/3: после деления на 6 обе части делят на 7.",
+        "Можно сразу разделить на 42 и получить 2/3. Деление числителя и знаменателя на один и тот же ненулевой множитель не меняет дробь; 2 и 3 взаимно просты."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-equivalent-fractions-reduction"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-same-thickness-paper",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.2",
+      "kind": "written",
+      "prompt": "В стопке из 24 одинаковых листов толщина 3,6 мм. В другой стопке из той же бумаги 80 листов. Составь пропорцию, найди толщину второй стопки, а затем проверкой через толщину одного листа покажи, что ответ согласуется с моделью.",
+      "rubric": [
+        "Пусть x — толщина 80 листов. При одинаковой толщине листов 3,6/24=x/80; x=12 мм.",
+        "Один лист 3,6:24=0,15 мм; 12:80=0,15 мм. Обе записи согласуются с прямой пропорциональностью."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-proportion-solving"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-interval-endpoint-audit",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.3",
+      "kind": "written",
+      "prompt": "На числовой прямой изобрази условие «не ниже −2, но строго меньше 3». Запиши промежуток, укажи, какие из значений −2, 0, 3 входят, и объясни знаки на концах.",
+      "rubric": [
+        "Промежуток [−2;3). Между концами выделен отрезок: у −2 закрашенная точка, у 3 пустая.",
+        "−2 и 0 входят, 3 не входит. «Не ниже» включает равенство, «строго меньше» его исключает."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-number-intervals"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-two-claims-with-letters",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.4",
+      "kind": "written",
+      "prompt": "Запиши буквами два утверждения о положительных целых числах: «утроить сумму — то же, что утроить каждое слагаемое и сложить» и «сумма двух чисел равна их произведению». Укажи, какое верно всегда, а для второго приведи подходящую пару и контрпример.",
+      "rubric": [
+        "3(a+b)=3a+3b для всех a,b по распределительному свойству.",
+        "a+b=ab выполняется, например, при a=b=2; при a=1,b=2 сумма 3, произведение 2, поэтому это не общая закономерность."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-letter-general-statement"
+      ]
+    },
+    {
+      "id": "g6-mathematics-practice-1638-frame-diagonal-half",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.3.6",
+      "kind": "written",
+      "prompt": "В прямоугольной рамке ABCD с AB=9 см и BC=6 см диагонали AC и BD пересекаются в O, причём AO=5,4 см по готовой приблизительной записи. Назови прямой угол и сравни AB с CD. Затем оцени длину BD и DO по свойствам диагоналей, не используя теорему Пифагора.",
+      "rubric": [
+        "Например, ∠ABC=90°, противоположная сторона CD=AB=9 см. Диагонали прямоугольника равны и делятся пополам в O.",
+        "AC≈2·5,4=10,8 см, значит BD≈10,8 см и DO≈5,4 см. Приблизительный характер исходной записи сохранён."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-math-content-rectangle-square-diagonals"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1638-three-percent-unknowns",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.5.2.1",
+      "kind": "written",
+      "prompt": "Реши три задачи про билеты: (I) сколько составляет 15% от 240; (II) 36 билетов составляют 15% партии, сколько в партии; (III) какой процент составляют 36 из 240? Для каждой выдели неизвестное и обоснуй действие.",
+      "rubric": [
+        "I: неизвестна часть, 240·0,15=36; II: неизвестно целое, 36:0,15=240.",
+        "III: неизвестна ставка, 36/240=0,15=15%. Показано, что неизвестное и действие меняются, хотя числа одни и те же."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-algebra-percent-three-structures"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1638-substitution-check-pair",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.5.2.3",
+      "kind": "written",
+      "prompt": "Реши подстановкой систему 3x+2y=17 и y=x−4. Запиши промежуточное уравнение и проверь пару в обоих исходных уравнениях.",
+      "rubric": [
+        "Подставлено y=x−4: 3x+2(x−4)=17, 5x=25, x=5 и y=1.",
+        "Проверка 3·5+2·1=17 и 1=5−4; пара (5;1)."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-algebra-substitution-system-trace"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1638-same-side-interiors",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.6.5.1",
+      "kind": "proof",
+      "prompt": "Прямые a и b пересечены секущей. Два внутренних односторонних угла равны 68° и 112°. Докажи, что a и b параллельны. Объясни ход через смежный угол и накрест лежащую пару, не ограничиваясь числом 180°.",
+      "rubric": [
+        "Из угла 112° и смежного с ним угла по другую сторону секущей внутри полосы получается угол 180°−112°=68°. Для этого заменяют противоположным луч лежащий на пересекаемой прямой, сохраняя луч секущей.",
+        "Построенный угол и исходный угол 68° внутренние накрест лежащие и равны; по соответствующему признаку прямые a и b параллельны."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-geometry-result-parallel-by-transversal"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-1638-two-square-gap-identity",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.4.5.1.2",
+      "kind": "proof",
+      "prompt": "Докажи для всех действительных x и y тождество (x+2y)²−(x−2y)²=8xy двумя способами: через разность квадратов и раскрытием квадратов.",
+      "rubric": [
+        "Разность квадратов равна [(x+2y)−(x−2y)]·[(x+2y)+(x−2y)]=4y·2x=8xy.",
+        "При раскрытии сокращаются x² и 4y², а смешанные члены дают 4xy−(−4xy)=8xy. Деления или ограничений на переменные нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-algebra-result-identity-proof"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-1638-chord-radius-perpendicular",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Обоснуй: если хорда AB не является диаметром, то отрезок из центра O к середине M хорды перпендикулярен AB. Укажи, какие треугольники равны и почему из этого следуют прямые углы.",
+      "rubric": [
+        "OA=OB как радиусы, AM=BM по условию, OM общая сторона. Треугольники AOM и BOM равны по трём сторонам.",
+        "Углы AMO и BMO равны и смежны, значит каждый равен 90°. Хорда не диаметр, поэтому M≠O и обе фигуры — невырожденные треугольники."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-circle-property-proof"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1638-polygon-reflect-centre",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.3",
+      "kind": "written",
+      "prompt": "Построй на координатной сетке образ треугольника A=(−1;1), B=(2;1), C=(2;4) при центральной симметрии относительно O=(1;2). Назови координаты всех образов, проверь середины и укажи одну пару равных длин.",
+      "rubric": [
+        "A′=(3;3), B′=(0;3), C′=(0;0); отмечены точки и соединены в соответствующем порядке.",
+        "Для всех трёх пар средняя координата (1;2). Например AB=A′B′=3; симметрия сохраняет длины."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-content-geometry-central-symmetry-grid"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-1638-cyclic-and-tangent-check",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.3",
+      "kind": "written",
+      "prompt": "У вписанного четырёхугольника ABCD ∠A=108°, ∠B=73°. Найди ∠C и ∠D и объясни свойство через дуги окружности. Далее известно только, что другой четырёхугольник описан около окружности. Можно ли автоматически использовать ту же сумму противоположных углов?",
+      "rubric": [
+        "∠C=72°, ∠D=107°. Пара противоположных вписанных углов опирается на две дополняющие дуги суммарной меры 360°, поэтому сумма углов 180°.",
+        "Вписанность требует, чтобы вершины лежали на окружности; описанность означает касание сторон. Второе само по себе не даёт 180° для противоположных углов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-content-geometry-cyclic-quad-opposite-angles"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-1638-two-tilings-pythagoras",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.5.3.4",
+      "kind": "proof",
+      "prompt": "Пусть a,b — положительные катеты прямоугольного треугольника, c — его гипотенуза. Нарисуй два разбиения квадрата со стороной a+b на четыре такие копии и остаток: в первом остаток — один квадрат, во втором — два. Укажи стороны остатков и докажи a²+b²=c² сравнением площадей.",
+      "rubric": [
+        "В I по углам большого квадрата расположены четыре треугольника; внутренние стороны — четыре гипотенузы c, внутренний угол 180° минус два острых угла треугольника, то есть 90°. Остаток — квадрат c².",
+        "В II сетка с отрезками a и b вдоль каждой оси даёт квадраты a²,b² и два прямоугольника a×b; при разрезе диагоналями последние дают четыре копии треугольника. Суммарная площадь копий одна и та же, значит остатки равны."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-content-pythagorean-two-area-decompositions"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-1638-prove-leg-projection",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.5.5.2",
+      "kind": "proof",
+      "prompt": "В прямоугольном ABC (∠A=90°) высота AH опущена на гипотенузу BC. Докажи AB²=BH·BC, укажи пары равных углов и порядок соответствия. Затем найди AB при BH=4 см и BC=25 см.",
+      "rubric": [
+        "Треугольники ABH и CBA подобны: ∠AHB=∠CAB=90°, ∠ABH=∠CBA. Соответствие A↔C, B↔B, H↔A.",
+        "Из AB/BC=BH/BA следует AB²=BH·BC; положительная длина AB=√100=10 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-geometry-result-right-triangle-proportion-proof"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-1638-rhombus-four-triangles",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.5.5.2",
+      "kind": "proof",
+      "prompt": "Докажи формулу площади ромба через длины его диагоналей d₁ и d₂ разбиением на четыре треугольника. Укажи, какие свойства диагоналей используются. Найди площадь при d₁=10 см и d₂=14 см.",
+      "rubric": [
+        "Диагонали перпендикулярны и делятся точкой пересечения пополам; четыре прямоугольных треугольника имеют катеты d₁/2 и d₂/2.",
+        "Сумма площадей 4·(1/2)·(d₁/2)·(d₂/2)=d₁d₂/2. При данных длинах получаем 70 см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-geometry-result-area-formula-rhombus"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1638-obtuse-from-acute",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Пусть α острый и sin α=5/13. Найди cos α, затем sin(180°−α), cos(180°−α) и tg(180°−α). Объясни происхождение знаков и выбор формул.",
+      "rubric": [
+        "Из основного тождества и остроты угла cos α=12/13; формулы приведения дают sin(180°−α)=5/13 и cos(180°−α)=−12/13.",
+        "Тангенс равен отношению синуса к ненулевому косинусу, результат −5/12. Знаки согласуются со II четвертью."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-trig-identity"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1638-inscribed-twelve-sides",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.6.4",
+      "kind": "written",
+      "prompt": "Правильный двенадцатиугольник вписан в окружность радиуса 6 см. Найди центральный угол между соседними вершинами, внутренний угол и площадь многоугольника. Объясни разбиение, использованное для площади.",
+      "rubric": [
+        "Центральный угол 360°/12=30°. Внутренний угол 180°−30°=150° (либо через сумму углов).",
+        "Фигура делится на 12 равнобедренных треугольников со сторонами 6,6 и углом 30° между ними; каждый имеет площадь 9 см², всего 108 см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-geometry-regular-polygons"
+      ]
+    },
+    {
+      "id": "g9-mathematics-practice-1638-passes-in-five-trials",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "section": "146.7.4",
+      "kind": "written",
+      "prompt": "В модели пять независимых попыток, вероятность успеха в каждой 0,4. Для числа успехов X найди математическое ожидание и дисперсию. Объясни, почему ожидание не гарантирует ровно два успеха, а дисперсия — не вероятность.",
+      "rubric": [
+        "Использована модель Бернулли n=5,p=0,4: E(X)=np=2; D(X)=np(1−p)=5·0,4·0,6=1,2.",
+        "Ожидание — среднее число успехов по многим сериям, не гарантия одной серии; дисперсия описывает разброс в квадратах отклонений, а не шанс события."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-content-probability-bernoulli-count-moments"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-1638-diagonal-area-derive",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.4.1",
+      "kind": "written",
+      "prompt": "Выпуклый четырёхугольник имеет диагонали AC=12 см и BD=10 см; острый угол между их прямыми 30°. Выведи формулу его площади, разбив на четыре треугольника точкой пересечения диагоналей, и найди площадь.",
+      "rubric": [
+        "В выпуклом случае O внутри обеих диагоналей. Каждый треугольник имеет площадь половина произведения двух прилежащих частей диагоналей на sin 30°, потому что соседний угол 150° имеет тот же синус.",
+        "После сложения получаем S=(1/2)(AO+OC)(BO+OD)sin 30°=(1/2)·12·10·(1/2)=30 см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-content-nine-quadrilateral-diagonal-area"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-1638-order-switch-parallelogram",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.4.3",
+      "kind": "written",
+      "prompt": "Из начала координат проведены стороны параллелограмма u=(4;1) и v=(2;5). Вычисли ориентированную площадь для порядка u,v и для порядка v,u, затем обычную площадь. Объясни, что меняется геометрически при перестановке.",
+      "rubric": [
+        "По формуле ориентированной площади: 4·5−1·2=18, 2·1−5·4=−18 кв. ед.",
+        "Обычная площадь — модуль, 18 кв. ед.; те же стороны дают ту же фигуру, меняется направление обхода и знак."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-content-nine-parallelogram-orientation-switch"
+      ]
     }
   ]
 }
