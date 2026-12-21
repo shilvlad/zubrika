@@ -1,0 +1,139 @@
+{
+  "stage": "exact-draft-candidates-not-reviewed",
+  "links": [
+    {
+      "artifact": "g7-russian-closure7-rustle-sound-pattern",
+      "requirement": "g7-russian-result-3-004",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.3",
+      "locator": {
+        "reference": "19.11.6.3",
+        "pdf_page_of_section": 61
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "59627bdb0e4216559f898787be71bb2a3bae91788476864d327bf601d9b2f51b"
+    },
+    {
+      "artifact": "g7-russian-closure7-greenhouse-microtopics",
+      "requirement": "g7-russian-result-3-007",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.3",
+      "locator": {
+        "reference": "19.11.6.3",
+        "pdf_page_of_section": 61
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "117e7c3a18bc5c223fc4829b4a40ddb50bbe4f8217e3e0ef3eefb5cace924a37"
+    },
+    {
+      "artifact": "g7-russian-closure7-boathouse-main-detail",
+      "requirement": "g7-russian-result-3-011",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.3",
+      "locator": {
+        "reference": "19.11.6.3",
+        "pdf_page_of_section": 61
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "150da0414f10004685da4e875bc097e86a0ca1819a2a8e3be2af6acba1f1f190"
+    },
+    {
+      "artifact": "g7-russian-closure7-restorer-interview-structure",
+      "requirement": "g7-russian-result-4-006",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.4",
+      "locator": {
+        "reference": "19.11.6.4",
+        "pdf_page_of_section": 62
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "759a335da4739c7a89e3fc37ddec37c828d04f42f98524a477b4a852c6b4a341"
+    },
+    {
+      "artifact": "g7-russian-closure7-leaf-moisture-scientific-features",
+      "requirement": "g7-russian-result-4-002",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.4",
+      "locator": {
+        "reference": "19.11.6.4",
+        "pdf_page_of_section": 62
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "d22d4654bca25dda26501014023c87c7c84c0b41c356968e345d53194f698fe9"
+    },
+    {
+      "artifact": "g7-russian-closure7-pavement-lexical-link",
+      "requirement": "g7-russian-result-3-009",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.3",
+      "locator": {
+        "reference": "19.11.6.3",
+        "pdf_page_of_section": 61
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "44f982b17d81b4248689d3afb2e73d6008c95c8ac7bcad610984d89d52fa1a5d"
+    },
+    {
+      "artifact": "g7-russian-closure7-fieldwork-coordinating-patterns",
+      "requirement": "g7-russian-content-coordinating-patterns",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "19.8.5.8",
+      "locator": {
+        "reference": "19.8.5.8",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "b6ef39196d0229af104dc38523389678fbd4da044257d18675e8064b074b4fe6"
+    },
+    {
+      "artifact": "g7-russian-closure7-ink-ne-morpheme-particle",
+      "requirement": "g7-russian-content-particle-ne-prefix",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "19.8.5.9",
+      "locator": {
+        "reference": "19.8.5.9",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "3b247f848e0e22a57d5d2eb18451bd2339efd09232ce5d4c184e609aaa474c99"
+    },
+    {
+      "artifact": "g7-russian-closure7-reading-room-derived-preposition",
+      "requirement": "g7-russian-result-12-002",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "19.11.6.12",
+      "locator": {
+        "reference": "19.11.6.12",
+        "pdf_page_of_section": 65
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "relationship": "exact-draft-candidate",
+      "artifact_sha256": "ef5e710d7c34b705198c5515d106685f7af4e88535e939ffb28cf54568dc1d1c"
+    }
+  ]
+}

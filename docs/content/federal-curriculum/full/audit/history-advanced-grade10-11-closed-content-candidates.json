@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "stage": "candidate-links-not-reviewed-evidence",
+  "links": [
+    {
+      "item": "g10-history-advanced-document-comparison-wilson-mandates-legal-contrast",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-wilson-peace-settlement",
+      "locator": {
+        "reference": "122.6.1.3.1",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2909,
+          2909
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2909",
+      "historical_sources": [
+        "https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points",
+        "https://www.un.org/unispal/en/document/auto-insert-199451"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "36a9dc2c4364c35155b0bf5be26c824aa2ac06bf5a8933d99eace128ef638f77",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g10-history-advanced-document-comparison-turkish-republic-stages",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-kemal-reforms",
+      "locator": {
+        "reference": "122.6.1.3.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2910,
+          2910
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2910",
+      "historical_sources": [
+        "https://www.ktb.gov.tr/EN-103908/biography-of-ataturk.html",
+        "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=1353&MevzuatTertip=3&MevzuatTur=1"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "7f580147395fcbaccc974aa6685f3ddadda6a93fe274dad74154df697bfc6148",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g10-history-advanced-document-comparison-constituent-assembly-competing-authority",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-constituent-assembly-closure",
+      "locator": {
+        "reference": "122.6.2.2.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2913,
+          2913
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2913",
+      "historical_sources": [
+        "https://www.prlib.ru/section/705006",
+        "https://www.prlib.ru/section/2107652"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "f237437e72b3a1c85287a6c1e4d8a975fd0c7d3fbcf8d89568c0e7ab9d454546",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g10-history-advanced-document-comparison-rsfsr-1918-power-and-vote",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-rsfsr-constitution",
+      "locator": {
+        "reference": "122.6.2.2.3",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          2913,
+          2913
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2913",
+      "historical_sources": [
+        "https://www.prlib.ru/item/420904",
+        "https://constitution.garant.ru/history/ussr-rsfsr/1918/chapter/3ad0dffb92dea1d49937ef9e4a924c5d/",
+        "https://constitution.garant.ru/history/ussr-rsfsr/1918/chapter/0257344edab1af5a18841e154a3312f4/"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "22537fa12c45f2e9141f977e8f5c21b17522cdfd5b9976b1a410f2a5610d2d40",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g10-history-advanced-document-comparison-two-tribunals-personal-liability",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-postwar-justice-comparison",
+      "locator": {
+        "reference": "122.6.1.4",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          2911,
+          2911
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2911",
+      "historical_sources": [
+        "https://www.archives.gov/research/guide-fed-records/groups/238.html",
+        "https://www.un.org/en/genocideprevention/documents/atrocity-crimes/Doc.3_1946%20Tokyo%20Charter.pdf#page=8",
+        "https://legal.un.org/ilc/documentation/english/reports/a_cn4_34.pdf#page=12"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "eb5cf136f6477c378236da96684960e70c3815b20c6019252556e497e98e0ce7",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g10-history-advanced-document-comparison-san-francisco-institutional-functions",
+      "grade": 10,
+      "requirement": "g10-hist-adv-content-san-francisco-un",
+      "locator": {
+        "reference": "122.6.2.4.4",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          2919,
+          2919
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2919",
+      "historical_sources": [
+        "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+        "https://www.un.org/en/about-us/un-charter/full-text"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "1a2ac3f2606f6861056a6730b658f69a083c7c25d52608c1bc13767472b3cca4",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-japan-reform-growth-evidence",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-japan-reconstruction-model",
+      "locator": {
+        "reference": "122.7.1.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2920,
+          2920
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2920",
+      "historical_sources": [
+        "https://www.ndl.go.jp/modern/e/cha5/",
+        "https://www.stat.go.jp/english/data/handbook/pdf/2022all.pdf#page=38"
+      ],
+      "relationship": "partial",
+      "candidate_digest": "55c948aac9502ff93f3a9cfe6cdc3efd2b2f9688f0c329f4f6dd84f8b2e72b97",
+      "limitation": "Подтверждается связь последовательности показателей и институциональных изменений; не измеряются вклад каждой реформы и все причины японского роста."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-soviet-reform-1947-market-mechanism",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-consumer-market-and-money",
+      "locator": {
+        "reference": "122.7.2.2.1",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          2922,
+          2922
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2922",
+      "historical_sources": [
+        "https://docs.historyrussia.org/ru/nodes/446243",
+        "https://library.cbr.ru/media/virtual_exhibitions/br/period-3/golev-detail/"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "111cd7668c7f8bae992712f63fb4aac0f8138ee58d6bcafe2482b297317c6d8f",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-sovnarkhoz-assignment-test",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-sovnarkhozy",
+      "locator": {
+        "reference": "122.7.2.2.2",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          2923,
+          2923
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2923",
+      "historical_sources": [
+        "https://docs.historyrussia.org/ru/nodes/355252",
+        "https://docs.historyrussia.org/ru/nodes/372514"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "1ee3ece67a6935d50dee798a4bb4c162a906aa27b7d6b6b4fcd593508bb5c94e",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-article-six-version-comparison",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-article-six-multiparty",
+      "locator": {
+        "reference": "122.7.2.2.4",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          2926,
+          2926
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2926",
+      "historical_sources": [
+        "https://constitution.garant.ru/history/ussr-rsfsr/1977/zakony/185465/"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "29378bbb77e301095ae402baff3b3f24ce1e32fcb90e07dac01e5f79fe972afd",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-cis-documents-status-change",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-dissolution-documents",
+      "locator": {
+        "reference": "122.7.2.2.4",
+        "paragraph_index": 13,
+        "pdf_pages": [
+          2926,
+          2926
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2926",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619792",
+        "https://www.prlib.ru/node/619829"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "8e6b8348c4723c9ca0d1e943836e25d7029cded6b1ef2b88bea549c983c14504",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    },
+    {
+      "item": "g11-history-advanced-document-comparison-foreign-policy-plan-vs-execution",
+      "grade": 11,
+      "requirement": "g11-hist-adv-content-foreign-policy-concepts",
+      "locator": {
+        "reference": "122.7.2.3.2",
+        "paragraph_index": 10,
+        "pdf_pages": [
+          2929,
+          2929
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2929",
+      "historical_sources": [
+        "https://base.garant.ru/2560651/"
+      ],
+      "relationship": "direct-candidate",
+      "candidate_digest": "9f7cb5da9f720c6646d19a713a3f16a3376b68dae07c39fd3f448725108d0ee1",
+      "limitation": "Закрытый кандидат к проверке атома, без независимого reviewed."
+    }
+  ]
+}
