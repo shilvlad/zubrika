@@ -1,6 +1,6 @@
 {
   "edition": "2026/27",
-  "scope": "Residual numbered references for Russian, History, Physics and Geography at 1420 verified requirement links. A structural or regional label is not evidence that the indexed material is complete or that an educational task exists. The audit does not recertify paragraphs inside already indexed numbers and does not include Mathematics.",
+  "scope": "Residual numbered references for Russian, History, Mathematics, Physics and Geography at 1420 verified requirement links. A structural or regional label is not evidence that the indexed material is complete or that an educational task exists. The audit does not recertify paragraphs inside already indexed numbers.",
   "new_federal_atoms_from_these_references": 0,
   "items": [
     {
@@ -4026,6 +4026,1139 @@
       "section": "19.8.6",
       "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=38",
       "disposition": "structural-heading"
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4558",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g5-math-content-commutative-associative-calculation",
+          "section": "146.4.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g5-math-content-decimal-add-subtract",
+          "section": "146.4.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g5-math-content-capacity-units-in-context",
+          "section": "146.4.2.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g5-math-content-compound-line-circle-construction",
+          "section": "146.4.2.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g5-math-result-add-natural-numbers",
+          "section": "146.4.4.1.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g5-math-result-analyze-represented-data",
+          "section": "146.4.4.1.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g5-math-result-angle-elements",
+          "section": "146.4.4.1.3",
+          "area": "results",
+          "kind": "knowledge"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "146.4.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4559",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g6-math-content-brackets-order",
+          "section": "146.4.3.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-content-decimal-metric-link",
+          "section": "146.4.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-content-construct-figure-from-coordinates",
+          "section": "146.4.3.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-content-box-cube-volume-formula-model",
+          "section": "146.4.3.4",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-content-applied-rounding-decision",
+          "section": "146.4.3.5",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-content-approximate-circle-length",
+          "section": "146.4.3.6",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g6-math-result-choose-mental-written",
+          "section": "146.4.4.2.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-result-apply-scale",
+          "section": "146.4.4.2.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-result-check-contextual-estimate",
+          "section": "146.4.4.2.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g6-math-result-applied-geometric-quantity",
+          "section": "146.4.4.2.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4622",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g7-math-advanced-content-nine-arithmetic-word-method",
+          "section": "147.4.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-content-polynomial-inverse-operation",
+          "section": "147.4.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-content-linear-modulus-split",
+          "section": "147.4.2.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-content-piecewise-boundary-points",
+          "section": "147.4.2.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4634",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g7-math-advanced-content-convex-concave-polygons",
+          "section": "147.5.2.1",
+          "area": "content",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g7-math-advanced-content-axis-invariant-triangle",
+          "section": "147.5.2.2",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g7-math-advanced-content-euclid-lobachevsky-context",
+          "section": "147.5.2.3",
+          "area": "content",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g7-math-advanced-content-thirty-degree-right-triangle-proof",
+          "section": "147.5.2.4",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g7-math-advanced-content-inscribed-angle-circle-center",
+          "section": "147.5.2.5",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g7-math-advanced-content-locus-intersection-construction",
+          "section": "147.5.2.6",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-content-construction-solution-stages",
+          "section": "147.5.2.7",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g7-math-advanced-algebra-result-applied-percentage",
+          "section": "147.4.5.1.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-add-subtract-polynomials",
+          "section": "147.4.5.1.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-interpret-model-solution",
+          "section": "147.4.5.1.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-evaluate-function",
+          "section": "147.4.5.1.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "146.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4566",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g7-math-content-algebra-percent-three-structures",
+          "section": "146.5.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-content-algebra-admissible-variable-values",
+          "section": "146.5.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-content-algebra-linear-equation-degenerate",
+          "section": "146.5.2.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-content-algebra-function-unique-output",
+          "section": "146.5.2.4",
+          "area": "content",
+          "kind": "knowledge"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "146.5.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4569",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g7-math-algebra-result-applied-percentage",
+          "section": "146.5.5.1.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-algebra-result-algebra-notation",
+          "section": "146.5.5.1.2",
+          "area": "results",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g7-math-algebra-result-graphical-linear-equation",
+          "section": "146.5.5.1.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g7-math-algebra-result-evaluate-function",
+          "section": "146.5.5.1.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4624",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g8-math-advanced-content-nine-arithmetic-root-meaning",
+          "section": "147.4.3.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-content-fraction-polynomial-part",
+          "section": "147.4.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-content-inequality-sum-product-comparison",
+          "section": "147.4.3.3",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g8-math-advanced-content-piecewise-range-union",
+          "section": "147.4.3.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4635",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g8-math-advanced-content-varignon-theorem",
+          "section": "147.5.3.1",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g8-math-advanced-content-nine-similar-correspondence-proportion",
+          "section": "147.5.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-content-area-additivity-overlap",
+          "section": "147.5.3.3",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g8-math-advanced-content-pythagorean-two-area-decompositions",
+          "section": "147.5.3.4",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g8-math-advanced-content-cotangent-reciprocal-tangent",
+          "section": "147.5.3.5",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-content-common-tangent-case-count",
+          "section": "147.5.3.6",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4629",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g8-math-advanced-algebra-result-compute-estimate-square-root",
+          "section": "147.4.5.2.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-algebraic-fractions-add",
+          "section": "147.4.5.2.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-build-equation-model",
+          "section": "147.4.5.2.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-evaluate-function",
+          "section": "147.4.5.2.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "146.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4567",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g8-math-content-algebra-decimal-bounds-irrational",
+          "section": "146.5.3.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-content-algebra-fraction-domain-after-cancel",
+          "section": "146.5.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-content-algebra-inequality-equivalence-test",
+          "section": "146.5.3.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-content-algebra-domain-vs-range",
+          "section": "146.5.3.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "146.5.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g8-math-algebra-result-calculate-reals",
+          "section": "146.5.5.2.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-algebra-result-algebraic-fraction-transform",
+          "section": "146.5.5.2.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-algebra-result-build-equation-model",
+          "section": "146.5.5.2.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g8-math-algebra-result-evaluate-function",
+          "section": "146.5.5.2.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4625",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-rational-exponent-root-switch",
+          "section": "147.4.4.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-radical-identity-domain",
+          "section": "147.4.4.2",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g9-math-advanced-content-linear-inequality-parameter-threshold",
+          "section": "147.4.4.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-integer-power-parity-comparison",
+          "section": "147.4.4.4",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-progression-neighbor-properties",
+          "section": "147.4.4.5",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4636",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-extended-trig-signs",
+          "section": "147.5.4.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-nine-ceva-menelaus-condition",
+          "section": "147.5.4.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-nine-circle-line-intersection-count",
+          "section": "147.5.4.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-dot-product-distributivity",
+          "section": "147.5.4.4",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g9-math-advanced-content-nine-arc-degree-to-radian",
+          "section": "147.5.4.5",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-content-nine-motion-invariants",
+          "section": "147.5.4.6",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4631",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-apply-rational-exponent-properties",
+          "section": "147.4.5.3.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-factor-quadratic-trinomial",
+          "section": "147.4.5.3.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-analyze-real-model",
+          "section": "147.4.5.3.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-apply-quadratic-properties",
+          "section": "147.4.5.3.4",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-applied-sequences",
+          "section": "147.4.5.3.5",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "146.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4568",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g9-math-content-algebra-accuracy-absolute-bound",
+          "section": "146.5.4.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-content-algebra-biquadratic-substitution",
+          "section": "146.5.4.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-content-algebra-quadratic-axis-completion",
+          "section": "146.5.4.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-content-algebra-compound-percent-model",
+          "section": "146.5.4.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "146.5.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4572",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g9-math-algebra-result-bound-numeric-expression",
+          "section": "146.5.5.3.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-algebra-result-apply-inequality-in-problem",
+          "section": "146.5.5.3.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-algebra-result-construct-quadratic-graph",
+          "section": "146.5.5.3.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g9-math-algebra-result-applied-progression-tools",
+          "section": "146.5.5.3.4",
+          "area": "results",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2511",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-advanced-content-real-exponent-graph-estimate",
+          "section": "112.7.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-content-determinant-singular-geometry",
+          "section": "112.7.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-content-fractional-linear-shifted-hyperbola",
+          "section": "112.7.2.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-content-induction-start-and-step",
+          "section": "112.7.2.4",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g10-math-advanced-content-set-distributivity-region",
+          "section": "112.7.2.5",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2520",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-advanced-content-skew-lines-noncoplanarity",
+          "section": "112.8.2.1",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g10-math-advanced-content-euler-convex-polyhedron",
+          "section": "112.8.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-content-vector-triple-coplanarity-proof",
+          "section": "112.8.2.3",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "results",
+      "section": "112.7.4.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2515",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-advanced-algebra-result-arithmetic-nth-root",
+          "section": "112.7.4.1.1",
+          "area": "results",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g10-math-advanced-algebra-result-applied-algebra-model",
+          "section": "112.7.4.1.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-algebra-result-domain-range",
+          "section": "112.7.4.1.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-algebra-result-applied-progressions",
+          "section": "112.7.4.1.4",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-advanced-algebra-result-implication-and-equivalence",
+          "section": "112.7.4.1.5",
+          "area": "results",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "111.7.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2467",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-content-algebra-periodic-decimal-to-rational",
+          "section": "111.7.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-content-algebra-interval-sign-chart",
+          "section": "111.7.2.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-content-algebra-nth-root-graphs-parity",
+          "section": "111.7.2.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-content-analysis-compound-percent-change-base",
+          "section": "111.7.2.4",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-content-logic-venn-region-translation",
+          "section": "111.7.2.5",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "111.8.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2474",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-content-geometry-orthogonal-projection-segment",
+          "section": "111.8.2.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-content-geometry-frustum-surface-slant",
+          "section": "111.8.2.2",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "area": "results",
+      "section": "111.7.4.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2469",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g10-math-algebra-result-approximation-rounding",
+          "section": "111.7.4.1.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-algebra-result-analyze-model",
+          "section": "111.7.4.1.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-algebra-result-build-read-integer-power-graph",
+          "section": "111.7.4.1.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-algebra-result-apply-sequence-progression",
+          "section": "111.7.4.1.4",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g10-math-algebra-result-corollary-proof",
+          "section": "111.7.4.1.5",
+          "area": "results",
+          "kind": "knowledge"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2513",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-advanced-content-complex-de-moivre",
+          "section": "112.7.3.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-content-trig-root-selection-symmetry",
+          "section": "112.7.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-content-trig-graphs-phase-comparison",
+          "section": "112.7.3.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-content-differential-equation-check",
+          "section": "112.7.3.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2522",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-advanced-content-stereometric-planar-problem",
+          "section": "112.8.3.1",
+          "area": "content",
+          "kind": "proof"
+        },
+        {
+          "id": "g11-math-advanced-content-cross-product-oriented-normal",
+          "section": "112.8.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-content-spatial-motion-preserves-distance",
+          "section": "112.8.3.3",
+          "area": "content",
+          "kind": "proof"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "results",
+      "section": "112.7.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2517",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-advanced-algebra-result-algebraic-form-complex",
+          "section": "112.7.4.2.1",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-algebra-result-analyze-applied-model",
+          "section": "112.7.4.2.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-algebra-result-geometric-equation-locus",
+          "section": "112.7.4.2.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-advanced-algebra-result-antiderivative-definite-integral",
+          "section": "112.7.4.2.4",
+          "area": "results",
+          "kind": "knowledge"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "111.7.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2468",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-content-algebra-log-base-domain",
+          "section": "111.7.3.1",
+          "area": "content",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g11-math-content-algebra-system-vs-alternatives-same-conditions",
+          "section": "111.7.3.2",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-content-algebra-exp-log-reflected-graphs",
+          "section": "111.7.3.3",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-content-analysis-closed-interval-endpoints",
+          "section": "111.7.3.4",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "111.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2475",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-content-geometry-box-volume-unit-layers",
+          "section": "111.8.3.1",
+          "area": "content",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-content-geometry-line-plane-normal-complement",
+          "section": "111.8.3.2",
+          "area": "content",
+          "kind": "written"
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "area": "results",
+      "section": "111.7.4.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2471",
+      "disposition": "structural-heading-no-separate-content",
+      "representative_child_requirements": [
+        {
+          "id": "g11-math-algebra-result-decimal-natural-logs",
+          "section": "111.7.4.2.1",
+          "area": "results",
+          "kind": "knowledge"
+        },
+        {
+          "id": "g11-math-algebra-result-analyze-algebraic-model",
+          "section": "111.7.4.2.2",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-algebra-result-plot-exponential-graph",
+          "section": "111.7.4.2.3",
+          "area": "results",
+          "kind": "written"
+        },
+        {
+          "id": "g11-math-algebra-result-antiderivative-concept",
+          "section": "111.7.4.2.4",
+          "area": "results",
+          "kind": "knowledge"
+        }
+      ]
     }
   ]
 }

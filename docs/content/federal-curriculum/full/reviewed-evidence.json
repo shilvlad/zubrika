@@ -20499,5 +20499,61 @@
     "artifact_sha256": "a9fbb46f13f9e1f707d1ae72027b9f8b26390dc71412d88ed34ee18f729fb764",
     "review_notes": "Марина сообщила, что кружок начнётся в пять. Саша спросил, начнётся ли кружок в пять. Две границы частей, снятие кавычек, косвенный вопрос с ли завершён точкой, так как предложение повествовательное.",
     "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.2.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g5-mathematics-practice-1420-ribbon-boxes",
+    "requirement": "g5-math-content-logic-elimination",
+    "artifact_sha256": "123364745fcd9e55bc2effe7fd9a92f717a5f1c0457c091f79f1b452833f3692",
+    "review_notes": "Условие «ровно одна в каждой» теперь исключает все размещения лент в одной коробке. Независимый перебор шести перестановок даёт единственную (А синяя, Б зелёная, В красная); рубрика проверяет вывод через оба последовательных исключения. ФОП33 №370 §146.4.2.3, физ. с.4559.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.5.2.4",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-mathematics-practice-1420-distance-two-negatives",
+    "requirement": "g7-math-content-algebra-line-distance-modulus",
+    "artifact_sha256": "c8d386a0b885f5553c63fa7706b2ce867247dbff8184b627beea9de3790e27bf",
+    "review_notes": "Два критерия теперь являются целыми строками, знаки модуля сохранены. Независимо: AB=|−12−(−4)|=8; BC=|−4−3|=7; при перестановке A и B меняется только знак разности, ответ 8. Рубрика принимает обратный порядок вычитания. ФОП33 №370 §146.5.2.4, физ. с.4567.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 5,
+    "level": "basic",
+    "section": "19.11.4.11",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-russian-practice-1420-seedlings",
+    "requirement": "g5-russian-result-11-016",
+    "artifact_sha256": "33a04c0681fa249f3340bd8b52d089124f779c626b9f4dc6e8633ba4c7521784",
+    "review_notes": "«Растения», «выращивание», «заросли»: все три слова являются существительными в однозначном контексте («густые заросли»). В корнях перед ст/щ — а, перед с — о; проверяются самостоятельная запись, выделение всех трёх корней и объяснение. Точный §19.11.4.11, физ. с. 55.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 7,
+    "level": "basic",
+    "section": "19.11.6.9",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-russian-practice-1420-rain-path",
+    "requirement": "g7-russian-result-9-012",
+    "artifact_sha256": "8b4c32dc1ad4915d4eb86047be55c1c3dca8814f562e7e5e0a21dabad2052ee4",
+    "review_notes": "«Настежь», «навзничь», «замуж»: независимые фразы снимают неоднозначность прежнего местоимения. Второй, самостоятельный критерий теперь требует общего правила (на конце наречий после шипящей пишется ь) и прямо проверяет исключение замуж. Точный §19.11.6.9, физ. с. 64.",
+    "revision": 1
   }
 ]

@@ -17107,6 +17107,78 @@
       "candidate_requirements": [
         "g9-russian-result-10-011"
       ]
+    },
+    {
+      "id": "g5-mathematics-practice-1420-ribbon-boxes",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.3",
+      "kind": "written",
+      "prompt": "В каждой из коробок А, Б и В лежит ровно одна лента. Ленты красная, зелёная и синяя, по одной каждого цвета. В А не красная и не зелёная, в Б не синяя, зелёная не в В. Определи цвет ленты в каждой коробке и объясни, какие варианты ты исключил.",
+      "rubric": [
+        "В А исключаются красная и зелёная, значит там синяя.",
+        "Зелёная не в В и не в занятой А, значит она в Б; в В остаётся красная. Проверены условия."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-math-content-logic-elimination"
+      ]
+    },
+    {
+      "id": "g7-mathematics-practice-1420-distance-two-negatives",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "section": "146.5.2.4",
+      "kind": "written",
+      "prompt": "На числовой прямой координаты A=−12, B=−4, C=3. Найди AB и BC через модули разностей. Объясни, изменится ли AB при перестановке A и B.",
+      "rubric": [
+        "Получено AB = |−12 − (−4)| = 8 и BC = |−4 − 3| = 7. Можно вычитать и в обратном порядке.",
+        "При перестановке A и B разность меняет знак, но её модуль остаётся равным 8."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-content-algebra-line-distance-modulus"
+      ]
+    },
+    {
+      "id": "g5-russian-practice-1420-seedlings",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.11",
+      "kind": "written",
+      "prompt": "Заполни пропуски в подписи «Молодые р...стения, выр...щивание зелени, густые зар...сли». Выпиши три существительных полностью, выдели чередующиеся корни и объясни выбор каждой буквы.",
+      "rubric": [
+        "Записаны существительные «растения», «выращивание», «заросли».",
+        "Выделены -раст-, -ращ-, -рос-: а перед ст и щ, о перед с в этих словах."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-11-016"
+      ]
+    },
+    {
+      "id": "g7-russian-practice-1420-rain-path",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.9",
+      "kind": "written",
+      "prompt": "Исправь три независимые фразы: «Окно распахнули настеж. Лыжник упал навзнич. Сестра вышла замуж». Выпиши наречия с конечной шипящей, сформулируй общее школьное правило и назови исключение из этого ряда.",
+      "rubric": [
+        "Записаны «настежь», «навзничь», «замуж».",
+        "Сформулировано общее школьное правило: после шипящей на конце наречия пишется ь; указанное исключение «замуж» пишется без ь."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-9-012"
+      ]
     }
   ]
 }
