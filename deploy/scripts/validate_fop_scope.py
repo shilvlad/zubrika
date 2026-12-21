@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import sys
 
-from validate_curriculum_editorial import ValidationError, read_batch, validate_batch
+from validate_curriculum_editorial import ValidationError, https_url, read_batch, validate_batch
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = ROOT / "docs/content/federal-curriculum/full"
@@ -188,7 +188,36 @@ def validate_atomic(numbered, inventory, reviews):
             "requirements_with_reviewed_links": len(reviewed)}
 
 
-def validate_practice(index, numbered, bundle, inventory=None):
+def validate_regional_sources(numbered, inventory):
+    require(inventory["schema_version"] == 1 and inventory["school_year"] == numbered["school_year"]
+            and inventory["stage"] == "regional-reference-inventory-not-publication",
+            "incorrect regional reference inventory edition")
+    tracks = {r["grade"]: r["regional"] for r in numbered["tracks"]
+              if r["subject"] == "history" and r["level"] == "basic"}
+    entries = {}
+    locations = set()
+    for row in inventory["entries"]:
+        uid, scope, grade, section = (row[k] for k in ("id", "scope", "grade", "section"))
+        require(isinstance(uid, str) and ARTIFACT.fullmatch(uid) and uid not in entries
+                and isinstance(scope, str) and len(scope) <= 64
+                and re.fullmatch(r"region-[a-z0-9]+(?:-[a-z0-9]+)*", scope)
+                and type(grade) is int and section in tracks.get(grade, {}),
+                f"invalid official regional scope: {uid}")
+        require(type(row["edition_year"]) is int and 1900 <= row["edition_year"] <= 2026
+                and row["source_type"] in {"local-teacher-guide", "official-local-program", "approved-textbook"}
+                and row["status"] in {"listed-only", "editorial-reference"}
+                and all(isinstance(row[k], str) and row[k].strip() for k in ("name", "authority")),
+                f"incomplete regional provenance: {uid}")
+        https_url(row["index_url"], uid)
+        https_url(row["edition_url"], uid)
+        location = (scope, grade, section, row["edition_url"])
+        require(location not in locations, f"duplicate regional reference: {uid}")
+        locations.add(location)
+        entries[uid] = row
+    return entries
+
+
+def validate_practice(index, numbered, bundle, inventory=None, regional_sources=None):
     require(bundle["schema_version"] == 1 and bundle["school_year"] == index["school_year"]
             and bundle["stage"] == "draft-practice-not-a-completion-record", "incorrect practice stage")
     tracks = {(r["subject"], r["grade"], r["level"]): r for r in numbered["tracks"]}
@@ -215,6 +244,12 @@ def validate_practice(index, numbered, bundle, inventory=None):
                 f"incorrect practice verification: {uid}")
         require(row["requires_regional_edition"] is (kind == "local-study")
                 and (kind != "local-study" or section in track["regional"]), f"incorrect regional practice: {uid}")
+        if "regional_reference" in row:
+            reference = (regional_sources or {}).get(row["regional_reference"])
+            require(kind == "local-study" and reference is not None
+                    and reference["status"] == "editorial-reference"
+                    and (reference["grade"], reference["section"]) == (grade, section),
+                    f"invalid regional practice reference: {uid}")
         require(isinstance(row["prompt"], str) and row["prompt"].strip()
                 and isinstance(row["rubric"], list) and len(row["rubric"]) >= 2
                 and all(isinstance(item, str) and item.strip() for item in row["rubric"])
@@ -284,11 +319,14 @@ def main(argv=None):
         inventory = json.loads((args.scope / "atomic-requirements.json").read_text(encoding="utf-8"))
         stats.update(validate_atomic(numbered, inventory, reviews))
         stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
+        regional = json.loads((args.scope / "regional-sources.json").read_text(encoding="utf-8"))
+        regional_sources = validate_regional_sources(numbered, regional)
+        stats["regional_source_references"] = len(regional_sources)
         practice = None
         practice_path = args.scope / "practice-drafts.json"
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
-            stats["draft_practice"] = validate_practice(index, numbered, practice, inventory)
+            stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
         output = gap_report(numbered, inventory, reviews, practice) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:

@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice
+from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, validate_regional_sources
 
 
 class ScopeTests(unittest.TestCase):
@@ -52,11 +52,27 @@ class ScopeTests(unittest.TestCase):
     def test_practice_candidate_must_match_its_scope_and_skill(self):
         numbered, inventory = self.atomic_example()
         practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
-        self.assertGreater(validate_practice(self.scope, numbered, practice, inventory), 7)
+        references = json.loads((SCOPE / "regional-sources.json").read_text(encoding="utf-8"))
+        regional = validate_regional_sources(numbered, references)
+        self.assertGreater(validate_practice(self.scope, numbered, practice, inventory, regional), 7)
         row = next(item for item in practice["items"] if item.get("candidate_requirements"))
         row["candidate_requirements"] = ["g9-math-geometry-trig-extended"]
         with self.assertRaisesRegex(InvalidScope, "invalid practice candidate"):
-            validate_practice(self.scope, numbered, practice, inventory)
+            validate_practice(self.scope, numbered, practice, inventory, regional)
+
+    def test_local_practice_cannot_use_another_grade_or_unchecked_reference(self):
+        numbered, inventory = self.atomic_example()
+        sources = json.loads((SCOPE / "regional-sources.json").read_text(encoding="utf-8"))
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        regional = validate_regional_sources(numbered, sources)
+        item = next(row for row in practice["items"] if row.get("regional_reference"))
+        regional[item["regional_reference"]]["status"] = "listed-only"
+        with self.assertRaisesRegex(InvalidScope, "invalid regional practice reference"):
+            validate_practice(self.scope, numbered, practice, inventory, regional)
+        regional[item["regional_reference"]]["status"] = "editorial-reference"
+        regional[item["regional_reference"]]["grade"] = 10
+        with self.assertRaisesRegex(InvalidScope, "invalid regional practice reference"):
+            validate_practice(self.scope, numbered, practice, inventory, regional)
 
     def test_gap_report_keeps_drafts_and_reviews_distinct(self):
         numbered, inventory = self.atomic_example()
