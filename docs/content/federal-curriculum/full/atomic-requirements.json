@@ -55601,6 +55601,116 @@
           }
         }
       ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.4",
+      "requirements": [
+        {
+          "id": "g10-russian-content-national-and-state-language-distinction",
+          "kind": "knowledge",
+          "objective": "Различить на примере русский как национальный язык русского народа и русский как государственный язык Российской Федерации.",
+          "locator": {
+            "reference": "19.6.1.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              23,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2.2",
+      "requirements": [
+        {
+          "id": "g10-russian-content-language-system-level-interaction",
+          "kind": "knowledge",
+          "objective": "Объяснить на одном речевом примере, как единицы разных уровней языковой системы совместно участвуют в передаче смысла.",
+          "locator": {
+            "reference": "19.6.2.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              23,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.4.4",
+      "requirements": [
+        {
+          "id": "g10-russian-content-lexical-register-vs-emotional-appraisal",
+          "kind": "knowledge",
+          "objective": "Разграничить на примере стилистический регистр слова (нейтральный, высокий, сниженный) и эмоциональную оценку, которую выражает слово в данном употреблении.",
+          "locator": {
+            "reference": "19.6.4.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.9",
+      "requirements": [
+        {
+          "id": "g10-russian-content-text-information-sufficiency",
+          "kind": "written",
+          "objective": "Оценить информативность текста для заданной цели: указать, какие сведения достаточны и каких сведений для решения задачи не хватает.",
+          "locator": {
+            "reference": "19.6.9",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              26,
+              26
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.6",
+      "requirements": [
+        {
+          "id": "g11-russian-content-artistic-embedded-register-function",
+          "kind": "written",
+          "objective": "Объяснить в конкретном художественном фрагменте функцию средства другой функциональной разновидности языка, опираясь на отличительные признаки этого средства и контекст.",
+          "locator": {
+            "reference": "19.7.5.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              28,
+              28
+            ]
+          }
+        }
+      ]
     }
   ]
 }

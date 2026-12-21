@@ -1,0 +1,953 @@
+{
+  "snapshot": "c88a738a8b7afbe3c789bf3f2cd9397eb4e75b97",
+  "primary_document": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "edition": "19.08.2026",
+  "school_year": "2026/27",
+  "scope": "12 of 21 senior substantive references, not reviewed",
+  "selected_pointers": [
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.1",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Знаковая природа языка",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-001",
+              "section": "19.8.5.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Основные функции языка",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-002",
+              "section": "19.8.5.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.2",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Лингвистика как наука",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-003",
+              "section": "19.8.5.1"
+            }
+          ],
+          "reason": "В этом листе единственная рубрика целиком выражает общую тему; отдельных исторических школ или методов не названо."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.3",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Связь языка с культурой",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-004",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-005",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-010",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-011",
+              "section": "19.8.5.1"
+            }
+          ],
+          "reason": "Общее название темы конкретизируется культурным смыслом слов и историко-культурным комментированием устойчивых выражений; нет самостоятельного требования запоминать теории связи языка и культуры."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.4",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Государственная роль, межнациональное общение и использование русского в мире",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-012",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-013",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-014",
+              "section": "19.8.5.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Русский как национальный язык русского народа",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-006",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-007",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-008",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-009",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-012",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-013",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-014",
+              "section": "19.8.5.1"
+            }
+          ],
+          "reason": "Лист различает культурно-национальную характеристику и функции государственного и межнационального общения. Установление государственной функции с правовым источником не проверяет это различие.",
+          "new_atom": "g10-russian-content-national-and-state-language-distinction"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.1.5",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Литературный язык, просторечие и народные говоры",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-006",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-008",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-015",
+              "section": "19.8.5.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Профессиональные разновидности, жаргон и арго",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-007",
+              "section": "19.8.5.1"
+            },
+            {
+              "id": "g10-russian-result-1-015",
+              "section": "19.8.5.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Роль литературного языка в обществе",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-1-009",
+              "section": "19.8.5.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2.2",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Устройство языковой системы: уровни и единицы",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-001",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-006",
+              "section": "19.8.5.2"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Функционирование языковой системы",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-001",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-006",
+              "section": "19.8.5.2"
+            }
+          ],
+          "reason": "Соотнести единицу с уровнем или разобрать единицу внутри уровня не значит показать их взаимодействие в высказывании. Предложенная цель без новых специальных терминов.",
+          "new_atom": "g10-russian-content-language-system-level-interaction"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2.5",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Орфоэпические (произносительные и акцентологические), лексические, словообразовательные и грамматические (морфологические и синтаксические) нормы",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-005",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-3-008",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-009",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-4-005",
+              "section": "19.8.5.4"
+            },
+            {
+              "id": "g10-russian-result-4-006",
+              "section": "19.8.5.4"
+            },
+            {
+              "id": "g10-russian-result-5-002",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-5-004",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-6-003",
+              "section": "19.8.5.6"
+            }
+          ],
+          "reason": "Результат 2-005 прямо охватывает различение видов нормы; остальные цели уточняют отдельные приложения, не повод дублировать классификацию."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Обзор орфографических и пунктуационных правил",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-005",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-7-001",
+              "section": "19.8.5.7"
+            },
+            {
+              "id": "g10-russian-result-7-002",
+              "section": "19.8.5.7"
+            },
+            {
+              "id": "g10-russian-result-7-003",
+              "section": "19.8.5.7"
+            }
+          ],
+          "reason": "Лист не вводит отдельного правила; конкретные письменные нормы остаются в собственной области. 2-005 — ближайшая цель классификации, а не утверждение о покрытии всех правил."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Общее представление о стилистических нормах",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-005",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-007",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-008",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-4-007",
+              "section": "19.8.5.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.4.3",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Функционально-стилистическая окраска: общеупотребительная, разговорная и книжная лексика",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-002",
+              "section": "19.8.5.4"
+            }
+          ],
+          "reason": "Перечисление типов конкретизирует границы результата «определить стилистическую окраску»."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Уместность такой лексики в контексте",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-007",
+              "section": "19.8.5.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.4.4",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Нейтральная, высокая и сниженная экспрессивно-стилистическая лексика",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-002",
+              "section": "19.8.5.4"
+            },
+            {
+              "id": "g10-russian-result-4-003",
+              "section": "19.8.5.4"
+            }
+          ],
+          "reason": "Входит в область общего определения стилистической и эмоционально-экспрессивной окраски."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Эмоциональная оценка: неодобрительная, ласкательная, шутливая и другие окраски",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-003",
+              "section": "19.8.5.4"
+            }
+          ],
+          "reason": "Перечисление не задаёт закрытого перечня и не образует самостоятельного требования на каждую помету."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Отличие экспрессивно-стилистического регистра слова от оценки в данном употреблении",
+          "relation": "joint-discrimination",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-002",
+              "section": "19.8.5.4"
+            },
+            {
+              "id": "g10-russian-result-4-003",
+              "section": "19.8.5.4"
+            }
+          ],
+          "reason": "Соседние §19.6.4.3–.4 выделяют разные параметры, а результаты по отдельности называют две операции. Здесь только отделение высокого/сниженного регистра от отношения говорящего (один не следует из другого), не второй атом на подбор пометы.",
+          "new_atom": "g10-russian-content-lexical-register-vs-emotional-appraisal"
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Уместность экспрессивной и эмоционально-оценочной лексики",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-4-007",
+              "section": "19.8.5.4"
+            },
+            {
+              "id": "g10-russian-result-4-008",
+              "section": "19.8.5.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.9",
+      "pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Признаки текста (повторение)",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-9-001",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-002",
+              "section": "19.8.5.9"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Логико-смысловые отношения между предложениями",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-9-005",
+              "section": "19.8.5.9"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Информативность текста",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-9-003",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-004",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-009",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-010",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-011",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-012",
+              "section": "19.8.5.9"
+            }
+          ],
+          "reason": "Разграничение главного, дополнительного и подтекста классифицирует сведения; оценка информативности требует установить, хватает ли читателю нужных сведений для конкретной задачи.",
+          "new_atom": "g10-russian-content-text-information-sufficiency"
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Виды информации в тексте",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-9-003",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-004",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-009",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-011",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-012",
+              "section": "19.8.5.9"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Переработка прочитанного, в том числе гипертекста, графики и инфографики, и прослушанного",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-8-019",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-020",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-021",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-022",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-9-018",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-019",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-020",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-021",
+              "section": "19.8.5.9"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "План, тезисы, конспект, реферат, аннотация, отзыв, рецензия",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-9-022",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-023",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-024",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-025",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-026",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-027",
+              "section": "19.8.5.9"
+            },
+            {
+              "id": "g10-russian-result-9-028",
+              "section": "19.8.5.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.1",
+      "pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Культура речи в экологическом аспекте, экология языка (общее представление)",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-1-001",
+              "section": "19.8.6.1"
+            }
+          ],
+          "reason": "Упоминание экологии как науки вводит контекст, но не требует отдельной проверки естественнонаучной темы."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Проблемы речевой культуры: стилистические изменения в лексике и огрубление обиходно-разговорной речи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-1-002",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-003",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-004",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-005",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-006",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-008",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-009",
+              "section": "19.8.6.1"
+            }
+          ],
+          "reason": "Это открытый обзор: критическая оценка существующих примеров уже отражена в атомах, без новых нормативных правил."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            26,
+            26
+          ],
+          "topic": "Неоправданность заимствований в конкретной речевой ситуации",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-1-002",
+              "section": "19.8.6.1"
+            },
+            {
+              "id": "g11-russian-result-1-007",
+              "section": "19.8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.6",
+      "pdf_pages": [
+        28,
+        28
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=28",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            28,
+            28
+          ],
+          "topic": "Язык художественной литературы и его отличие от других разновидностей, образность и выразительность",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-4-006",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-011",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-017",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-2-001",
+              "section": "19.8.6.2"
+            }
+          ],
+          "reason": "Сопоставление/распознавание разновидности, анализ образного эффекта и конкретные фигуры уже предусмотрены; не добавляем ещё один перечень средств."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            28,
+            28
+          ],
+          "topic": "Средства других речевых разновидностей внутри художественного текста",
+          "relation": "explicit-scope-within-broader-result",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-4-002",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-003",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-004",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-005",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-006",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-011",
+              "section": "19.8.6.4"
+            }
+          ],
+          "reason": "Годовой результат требует общего функционального анализа, но не закрепляет полистилистическое включение как конкретную операцию. g9-russian-result-4-007 уже требует заметить сочетание; цель 11 класса добавляет письменное объяснение его художественной функции, а не повторное распознавание.",
+          "new_atom": "g11-russian-content-artistic-embedded-register-function"
+        }
+      ]
+    }
+  ],
+  "out_of_selected_scope": [
+    "19.6.2.3",
+    "19.6.2.6",
+    "19.6.3.1",
+    "19.6.3.2",
+    "19.6.5",
+    "19.6.6.1",
+    "19.6.6.2",
+    "19.6.8.1",
+    "19.7.5.1"
+  ]
+}
