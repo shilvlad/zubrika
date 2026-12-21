@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="370" viewBox="0 0 640 370">
+<rect width="640" height="370" fill="white"/>
+<g font-family="DejaVu Sans, Arial" fill="#17344a">
+<text x="50" y="33" font-size="21">Учебные температуры в 15:00</text>
+<text x="49" y="58" font-size="13">Вымышленный ряд. Редакторский образец.</text>
+<text x="49" y="87" font-size="13">Температура, °C</text>
+<line x1="85" x2="526" y1="280" y2="280" stroke="#bccbd3"/>
+<text x="72" y="284" font-size="13" text-anchor="end">10</text>
+<line x1="85" x2="526" y1="251" y2="251" stroke="#bccbd3"/>
+<text x="72" y="255" font-size="13" text-anchor="end">11</text>
+<line x1="85" x2="526" y1="222" y2="222" stroke="#bccbd3"/>
+<text x="72" y="226" font-size="13" text-anchor="end">12</text>
+<line x1="85" x2="526" y1="193" y2="193" stroke="#bccbd3"/>
+<text x="72" y="197" font-size="13" text-anchor="end">13</text>
+<line x1="85" x2="526" y1="164" y2="164" stroke="#bccbd3"/>
+<text x="72" y="168" font-size="13" text-anchor="end">14</text>
+<line x1="85" x2="526" y1="135" y2="135" stroke="#bccbd3"/>
+<text x="72" y="139" font-size="13" text-anchor="end">15</text>
+<line x1="85" x2="526" y1="106" y2="106" stroke="#bccbd3"/>
+<text x="72" y="110" font-size="13" text-anchor="end">16</text>
+<path d="M 85 105 V 280 H 526" fill="none" stroke="#254b66" stroke-width="1.5"/>
+<polyline points="105,222 205,106 305,135 405,251 505,193" stroke="#24658a" stroke-width="3" fill="none"/>
+<circle cx="105" cy="222" r="5" fill="#20556f"/>
+<text x="105" y="304" font-size="13" text-anchor="middle">4 июня</text>
+<circle cx="205" cy="106" r="5" fill="#20556f"/>
+<text x="205" y="304" font-size="13" text-anchor="middle">5 июня</text>
+<circle cx="305" cy="135" r="5" fill="#20556f"/>
+<text x="305" y="304" font-size="13" text-anchor="middle">6 июня</text>
+<circle cx="405" cy="251" r="5" fill="#20556f"/>
+<text x="405" y="304" font-size="13" text-anchor="middle">7 июня</text>
+<circle cx="505" cy="193" r="5" fill="#20556f"/>
+<text x="505" y="304" font-size="13" text-anchor="middle">8 июня</text>
+<text x="532" y="305" font-size="13">Дата</text>
+<text x="205" y="96" font-size="12" text-anchor="middle">максимум</text>
+</g></svg>

@@ -174,6 +174,50 @@
       "evidence_kind": "practice",
       "review_notes": "UNESCO inscription confirms Nîmes aqueduct crossing Gardon and triple levels. Learner may respond positively, neutrally or negatively; evidence is reasoned connection to a feature, not agreeing with the private model. No picture-dependent claim or unquestioned date.",
       "actual_assessment": false
+    },
+    {
+      "artifact": "g5-history-practice-oral-2770-artisans-village",
+      "requirement": "g5-hist-res-living-conditions",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.8.3.2.3",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "objective": "Устно охарактеризовать условия жизни людей в древнем обществе.",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.3",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "clause_search_phrase": "характеризовать условия жизни людей в древности",
+      "fact_sources": [
+        {
+          "title": "Museo Egizio, Mission to Deir el-Medina",
+          "url": "https://www.museoegizio.it/en/collections-and-research/missions/mission-to-deir-el-medina/",
+          "locator": "расположение деревни и работа мастеров рядом с погребальными памятниками"
+        },
+        {
+          "title": "Museo Egizio, журнал некрополя",
+          "url": "https://collezionepapiri.museoegizio.it/en-GB/document/4/",
+          "locator": "лицевая сторона — задержка выдачи зерна; оборот — отдельно поставки рыбы, задержка рыбы не утверждается"
+        }
+      ],
+      "artifact_sha256": "81b8fdb8d7348a9eb053fef55340cc1defc7f9bbcbe6dd230ebfd6f5046833d0",
+      "prompt_sha256": "5a6fea0c166d30d3aab67975fecf37a9d43265ff1df6e843e1b9ebde2e642158",
+      "teacher_script": "history-g5-oral-2770-artisans-village.md",
+      "teacher_script_sha256": "e66c5eff2faf7205b9fabe7121459f9be1bb6176374862a1c9fffae857956328",
+      "verdict": "PASS",
+      "review_notes": "ФОП33, физ. с. 4735 §150.8.3.2.3. Музейный каталог Cat.2107/421, Cat.2106/403 различает задержку зернового довольствия на лицевой стороне и записи о поставках рыбы на обороте. Теперь ни ученический текст, ни закрытая опора не приписывают рыбе задержку; не допускается неоправданное обобщение об Египте. Ученик устно характеризует жилище/труд/обеспечение, объясняет связь и отвечает на живой уточняющий вопрос. Данные и образец не подменяют наблюдение.",
+      "actual_observations_performed": false
     }
   ]
 }
