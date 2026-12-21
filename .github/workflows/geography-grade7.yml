@@ -1,7 +1,13 @@
-name: Grade 7 geography import
+name: Grade 7 subject import
 on:
   workflow_dispatch:
     inputs:
+      subject:
+        description: Reviewed grade 7 subject to publish
+        type: choice
+        options: [geography, physics]
+        default: geography
+        required: true
       target:
         description: Target environment
         type: choice
@@ -12,7 +18,7 @@ on:
         required: true
         type: string
       confirmation:
-        description: IMPORT-GEOGRAPHY-DEV or IMPORT-GEOGRAPHY-PROD
+        description: IMPORT-GEOGRAPHY-DEV / IMPORT-GEOGRAPHY-PROD / IMPORT-PHYSICS-DEV / IMPORT-PHYSICS-PROD
         required: true
         type: string
 permissions:
@@ -23,7 +29,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   import:
-    if: github.ref == 'refs/heads/main' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-GEOGRAPHY-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-GEOGRAPHY-PROD'))
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      ((inputs.subject == 'geography' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-GEOGRAPHY-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-GEOGRAPHY-PROD'))) ||
+       (inputs.subject == 'physics' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-PHYSICS-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-PHYSICS-PROD'))))
     environment: ${{ inputs.target == 'prod' && 'production' || 'development' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -31,6 +40,7 @@ jobs:
       GH_TOKEN: "${{ github.token }}"
       RELEASE_RUN: "${{ inputs.release_run }}"
       TARGET: "${{ inputs.target }}"
+      SUBJECT: "${{ inputs.subject }}"
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
@@ -75,13 +85,15 @@ jobs:
           [[ "$TARGET_DOMAIN" =~ ^[a-z0-9][a-z0-9.-]+[a-z0-9]$ ]]
           python3 deploy/scripts/prepare_ssh.py
           printf 'DEV_HOST=%s\nDEV_PORT=%s\nTARGET_DOMAIN=%s\n' "$DEV_HOST" "$DEV_PORT" "$TARGET_DOMAIN" >> "$GITHUB_ENV"
-      - name: Backup and transactionally import geography only
+      - name: Backup and transactionally import selected subject only
         run: |
           set -euo pipefail
           [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
+          [[ "$SUBJECT" == geography || "$SUBJECT" == physics ]]
           mkdir -p "$RUNNER_TEMP/publish/history"
-          cp -r data/geography/grade7/. "$RUNNER_TEMP/publish/history/"
-          cp deploy/scripts/publish_geography_grade7.py "$RUNNER_TEMP/publish/publish.py"
+          cp -r "data/$SUBJECT/grade7/." "$RUNNER_TEMP/publish/history/"
+          python3 -c 'import json,os,sys; assert json.load(open(sys.argv[1]))["subject"]==os.environ["SUBJECT"]' "$RUNNER_TEMP/publish/history/manifest.json"
+          cp deploy/scripts/publish_grade7_subject.py "$RUNNER_TEMP/publish/publish.py"
           remote=$(python3 -c 'import shlex,sys; print("bash -c "+shlex.quote(open(sys.argv[1]).read())+" -- "+shlex.quote(sys.argv[2])+" "+shlex.quote(sys.argv[3]))' deploy/scripts/import-prod-content.sh "$GITHUB_SHA" "$TARGET")
           tar -C "$RUNNER_TEMP/publish" -cf - history publish.py |
             ssh -T -p "$DEV_PORT" -i "$SSH_WORKDIR/deploy_key" -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$SSH_WORKDIR/known_hosts" -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=10 "zubrika-deploy@$DEV_HOST" "$remote"
