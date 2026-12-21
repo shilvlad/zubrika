@@ -1,0 +1,291 @@
+{
+  "stage": "independent-candidate-review-not-reviewed-evidence",
+  "items": [
+    {
+      "status": "PASS",
+      "artifact": "g8-history-fop-compare-founding-purpose",
+      "requirement": "g8-hist-content-us-founding",
+      "section": "150.6.1.3",
+      "grade": 8,
+      "kind": "knowledge",
+      "artifact_sha256": "2a32ce71fb3e731f210d9936a4eed15d9791ca78b14728e7e56aebd45935ac58",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "historical_sources": [
+        "https://www.archives.gov/founding-docs/declaration-transcript",
+        "https://www.archives.gov/founding-docs/constitution-transcript"
+      ],
+      "key": "Декларация, затем Конституция",
+      "review_notes": "Ключ различает провозглашение и обоснование отделения и конституционную организацию федеральной власти. Конституция составлена в 1787 году; вступление в силу этим годом не датируется."
+    },
+    {
+      "status": "PASS",
+      "artifact": "g8-history-fop-compare-rank-and-status",
+      "requirement": "g8-hist-content-table-of-ranks",
+      "section": "150.6.2.2",
+      "grade": 8,
+      "kind": "knowledge",
+      "artifact_sha256": "d8d12192fb94794f36dfa7941d346606466faf55a3e771a6d8e36d9720225405",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "historical_sources": [
+        "https://www.prlib.ru/node/454265",
+        "https://www.prlib.ru/node/619004"
+      ],
+      "key": "Служебное продвижение могло открыть путь в дворянство, не отменяя самого сословия",
+      "review_notes": "Вопрос связывает служебный чин с условной возможностью дворянства и опровергает автоматический чин по происхождению. Не обобщает правила получения дворянства на все чины."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g8-history-fop-compare-rights-vs-royal-reform",
+      "requirement": "g8-hist-content-european-monarchies",
+      "section": "150.6.1.2",
+      "grade": 8,
+      "kind": "knowledge",
+      "artifact_sha256": "0625834c86f31f708642d8795f2cc21f246f84445a4e46b91538baf0faf42571",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+        "https://www.habsburger.net/en/chapter/joseph-ii-reformist-emperor-or-enlightened-despot"
+      ],
+      "key": "Первая ограничила монарха отдельным институтом; вторая изменила политику без такой передачи полномочий",
+      "review_notes": "Ключ верно различает институциональное ограничение Биллем и императорскую реформу сверху. Для полного атома добавить самостоятельный пример обычного абсолютизма, например роль советников при сохранении решающего слова Людовика XIV, и потребовать сравнить все три случая."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g9-history-fop-compare-petition-and-law",
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "section": "150.7.1.2",
+      "grade": 9,
+      "kind": "knowledge",
+      "artifact_sha256": "b4f6d0a611c1a2ffb17fd2c766b784a2ab03688e7f2d3cec9c47b44635b6fce0",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/chartistmovement/"
+      ],
+      "key": "Текст даёт пример требования чартистов, а не доказательство его принятия",
+      "review_notes": "Ключ для Хартии правильный; вопрос фактически узнаёт политическое требование по одному документу, но не требует правильно определить, что именно изменила реформа 1832 года. Добавить второй архивный фрагмент и выбрать верное соответствие принятого закона и требований движения."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g9-history-fop-compare-freedom-and-land-terms",
+      "requirement": "g9-hist-content-emancipation",
+      "section": "150.7.2.4",
+      "grade": 9,
+      "kind": "knowledge",
+      "artifact_sha256": "71c25204dcb70587fb10b719906b93ea3302972903f909c4f98a46cf9d361e13",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "historical_sources": [
+        "https://www.prlib.ru/item/725894",
+        "https://www.prlib.ru/node/619069"
+      ],
+      "key": "Как временнообязанное: свобода уже получена, а отношения по выкупу земли ещё сохраняются",
+      "review_notes": "Ключ корректно объясняет временнообязанное положение и личную свободу. Из четырёх вариантов можно ответить без правильного понимания роли общины. Добавить в верный ответ, что община распределяла пользование наделами, что не равнозначно индивидуальной собственности."
+    },
+    {
+      "status": "PASS",
+      "artifact": "g9-history-fop-compare-witte-state-finance-industry",
+      "requirement": "g9-hist-content-witte-industrial-policy",
+      "section": "150.7.2.9",
+      "grade": 9,
+      "kind": "knowledge",
+      "artifact_sha256": "0f02a5ee0bd8a0ff38efc4c1b74a83dad0488e12ca1e352bf24ec30e928a2637",
+      "locator": {
+        "reference": "150.7.2.9",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4727,
+          4727
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619345",
+        "https://www.prlib.ru/history/619325"
+      ],
+      "key": "Железные дороги улучшают доступ к рынкам и создают спрос на продукцию, а устойчивая валюта облегчает инвестиционные расчёты",
+      "review_notes": "Показаны два механизма государственной политики, железнодорожный и денежный, и разные каналы влияния на промышленность. Президентская библиотека связывает Витте с реформой, строительством и привлечением капитала. «Укрепила конвертируемость» можно уточнить до «обеспечила золотую конвертируемость», не меняя верный ключ."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g10-history-fop-compare-league-institutional-limits",
+      "requirement": "g10-hist-content-league-of-nations",
+      "section": "121.3.1.2.2",
+      "grade": 10,
+      "kind": "knowledge",
+      "artifact_sha256": "547b64923d41b7c9e7ec220ba2eaaff6ee006f393c203dd29b49ed102f863545",
+      "locator": {
+        "reference": "121.3.1.2.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://digitallibrary.un.org/record/4022558/files/1384517_EN.pdf?ln=ru#page=10"
+      ],
+      "key": "Коллективная безопасность зависела от согласованности действий государств",
+      "review_notes": "Механизм коллективных мер и ограничение участия верны. Вариант не требует назвать цель Лиги как сохранение мира и урегулирование споров; расширить выбор до сочетания «задача предотвращения конфликтов / зависимость выполнения от государств»."
+    },
+    {
+      "status": "PASS",
+      "artifact": "g10-history-fop-compare-new-deal-agencies",
+      "requirement": "g10-hist-content-new-deal",
+      "section": "121.3.1.2.3",
+      "grade": 10,
+      "kind": "knowledge",
+      "artifact_sha256": "0e5afd468636cba59e9dbeebf75b594711b6a07abb594ce6a2d27a4991891810",
+      "locator": {
+        "reference": "121.3.1.2.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://www.nps.gov/features/shen/2019/ccc/lesson-1/timeline/index.html",
+        "https://www.fdic.gov/resources/publications/brief-history-of-deposit-insurance/book/brief-history-deposit-insurance.pdf#page=31",
+        "https://www.ssa.gov/history/35act.html"
+      ],
+      "key": "Общественные работы → страхование вкладов → пенсионные выплаты",
+      "review_notes": "Три инструмента правильно связаны с занятостью, банковским регулированием и социальной защитой. «Страхование вкладов» понимается в рамках системы, а не как гарантия любого депозита в любом банке."
+    },
+    {
+      "status": "PASS",
+      "artifact": "g10-history-fop-compare-conference-document-matching",
+      "requirement": "g10-hist-content-yalta-potsdam",
+      "section": "121.3.1.3.2",
+      "grade": 10,
+      "kind": "knowledge",
+      "artifact_sha256": "b45e15e2f4d7b1b3c5d90f453b0231fc1fccf3c52eb42d6640651ea7bef97869",
+      "locator": {
+        "reference": "121.3.1.3.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2836,
+          2836
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "historical_sources": [
+        "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+        "https://history.state.gov/milestones/1937-1945/potsdam-conf"
+      ],
+      "key": "Ялта → Потсдам → Сан-Франциско",
+      "review_notes": "Вопрос различает все три роли: подготовка конференции, устройство послевоенной Германии, согласование Устава. В объяснении нет утверждения, что Устав вступил в силу в Сан-Франциско."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g11-history-fop-compare-recovery-different-responses",
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "section": "121.4.1.2",
+      "grade": 11,
+      "kind": "knowledge",
+      "artifact_sha256": "63523e61359335c8300ee3878d69803b26956b90137cbb1fcf7dc6732d8123d5",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "historical_sources": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+        "https://history.state.gov/milestones/1945-1952/marshall-plan"
+      ],
+      "key": "Доктрина и план решали разные непосредственные задачи; неодинаковое участие в восстановлении укрепило уже наметившееся разделение",
+      "review_notes": "Ключ корректен, но «разная реакция» не требует знать, как именно утверждение просоветских правительств влияло на формирование блоков. Сделать этот фактор явной частью правильного ответа и дать параллельный правдоподобный отвлекатель об одной экономике без институциональной политической ориентации."
+    },
+    {
+      "status": "PARTIAL",
+      "artifact": "g11-history-fop-compare-party-report-and-legal-review",
+      "requirement": "g11-hist-content-destalinization",
+      "section": "121.4.2.1.2",
+      "grade": 11,
+      "kind": "knowledge",
+      "artifact_sha256": "3fda559b8478d0ff4bddcb42d865fa28737c0ce7f5f2964aed19748075443be3",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619027"
+      ],
+      "key": "Стенограмма отражает изменение политической оценки; решение свидетельствует о юридическом действии в конкретном деле",
+      "review_notes": "Ключ правильно различает жанр источника и юридическое действие. Он не требует назвать содержание политического поворота — критику культа личности — или значение реабилитации как восстановления прав. Добавить обе характеристики в сравнение; не считать любое решение о пересмотре доказательством уже состоявшейся реабилитации."
+    },
+    {
+      "status": "PASS",
+      "artifact": "g11-history-fop-compare-apartheid-two-institutions",
+      "requirement": "g11-hist-content-apartheid-end",
+      "section": "121.4.1.4.3",
+      "grade": 11,
+      "kind": "knowledge",
+      "artifact_sha256": "277da9f829fb08da756b43256464622b6f05de58235de4595358e2513c30f868",
+      "locator": {
+        "reference": "121.4.1.4.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "historical_sources": [
+        "https://www.gov.za/sites/default/files/gcis_document/201409/a108-1991ocr.pdf#page=13",
+        "https://www.gov.za/issues/milestones-20-years-freedom"
+      ],
+      "key": "Отмена закона о групповых районах и выборы без прежнего расового исключения",
+      "review_notes": "Ключ требует распознать два институциональных изменения: юридическую отмену расового деления районов и выборы 1994 г. без прежнего расового исключения; карточка ясно отделяет это от исчезновения неравенства."
+    }
+  ]
+}

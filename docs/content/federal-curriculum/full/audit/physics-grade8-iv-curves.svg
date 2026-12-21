@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="420" viewBox="0 0 580 420" role="img" aria-labelledby="title desc">
+<title id="title">Ток через элементы А и Б от приложенного напряжения</title>
+<desc id="desc">График на равномерном масштабе, по горизонтали от нуля до четырёх вольт, по вертикали от нуля до 0,40 ампера. На графике точки обозначены кругами для А и ромбами для Б.</desc>
+<rect width="580" height="420" fill="white"/>
+<path d="M 65 60 V 355" stroke="#ddd"/>
+<text x="65" y="377" text-anchor="middle" font-size="15">0</text>
+<path d="M 175 60 V 355" stroke="#ddd"/>
+<text x="175" y="377" text-anchor="middle" font-size="15">1</text>
+<path d="M 285 60 V 355" stroke="#ddd"/>
+<text x="285" y="377" text-anchor="middle" font-size="15">2</text>
+<path d="M 395 60 V 355" stroke="#ddd"/>
+<text x="395" y="377" text-anchor="middle" font-size="15">3</text>
+<path d="M 505 60 V 355" stroke="#ddd"/>
+<text x="505" y="377" text-anchor="middle" font-size="15">4</text>
+<path d="M 65 355.00 H 505" stroke="#ddd"/>
+<text x="54" y="359.00" text-anchor="end" font-size="14">0,00</text>
+<path d="M 65 320.00 H 505" stroke="#ddd"/>
+<text x="54" y="324.00" text-anchor="end" font-size="14">0,05</text>
+<path d="M 65 285.00 H 505" stroke="#ddd"/>
+<text x="54" y="289.00" text-anchor="end" font-size="14">0,10</text>
+<path d="M 65 250.00 H 505" stroke="#ddd"/>
+<text x="54" y="254.00" text-anchor="end" font-size="14">0,15</text>
+<path d="M 65 215.00 H 505" stroke="#ddd"/>
+<text x="54" y="219.00" text-anchor="end" font-size="14">0,20</text>
+<path d="M 65 180.00 H 505" stroke="#ddd"/>
+<text x="54" y="184.00" text-anchor="end" font-size="14">0,25</text>
+<path d="M 65 145.00 H 505" stroke="#ddd"/>
+<text x="54" y="149.00" text-anchor="end" font-size="14">0,30</text>
+<path d="M 65 110.00 H 505" stroke="#ddd"/>
+<text x="54" y="114.00" text-anchor="end" font-size="14">0,35</text>
+<path d="M 65 75.00 H 505" stroke="#ddd"/>
+<text x="54" y="79.00" text-anchor="end" font-size="14">0,40</text>
+<path d="M 65 60 V 355 H 515" fill="none" stroke="#222" stroke-width="2"/><text x="530" y="376" font-size="17">U, В</text><text x="32" y="47" font-size="17">I, А</text>
+<polyline points="65.00,355.00 175.00,285.00 285.00,215.00 395.00,145.00 505.00,75.00" fill="none" stroke="#1b477a" stroke-width="3"/>
+<circle cx="65" cy="355.00" r="5" fill="#1b477a"/>
+<circle cx="175" cy="285.00" r="5" fill="#1b477a"/>
+<circle cx="285" cy="215.00" r="5" fill="#1b477a"/>
+<circle cx="395" cy="145.00" r="5" fill="#1b477a"/>
+<circle cx="505" cy="75.00" r="5" fill="#1b477a"/>
+<polyline points="65.00,355.00 175.00,250.00 285.00,187.00 395.00,145.00 505.00,117.00" fill="none" stroke="#a54327" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M 65 347.00 l 8 8 -8 8 -8 -8 Z" fill="none" stroke="#a54327" stroke-width="2"/>
+<path d="M 175 242.00 l 8 8 -8 8 -8 -8 Z" fill="none" stroke="#a54327" stroke-width="2"/>
+<path d="M 285 179.00 l 8 8 -8 8 -8 -8 Z" fill="none" stroke="#a54327" stroke-width="2"/>
+<path d="M 395 137.00 l 8 8 -8 8 -8 -8 Z" fill="none" stroke="#a54327" stroke-width="2"/>
+<path d="M 505 109.00 l 8 8 -8 8 -8 -8 Z" fill="none" stroke="#a54327" stroke-width="2"/>
+<text x="83" y="25" font-size="15" fill="#1b477a">● Элемент А</text><text x="240" y="25" font-size="15" fill="#a54327">◇ Элемент Б</text></svg>
