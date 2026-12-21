@@ -1,0 +1,65 @@
+{
+  "stage": "candidate-links-not-independently-reviewed",
+  "items": {
+    "g5-history-fop-foundations-material-written": {
+      "section": "150.3.1",
+      "candidate_requirement": "g5-hist-content-sources",
+      "reference": "https://www.metmuseum.org/art/collection/search/327384"
+    },
+    "g5-history-fop-foundations-archaeological-observation": {
+      "section": "150.3.1",
+      "candidate_requirement": "g5-hist-content-disciplines",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-century-bce": {
+      "section": "150.3.1",
+      "candidate_requirement": "g5-hist-content-chronology",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-gather-or-grow": {
+      "section": "150.3.2",
+      "candidate_requirement": "g5-hist-content-food-production",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-rock-art-inference": {
+      "section": "150.3.2",
+      "candidate_requirement": "g5-hist-content-beliefs-art",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-scribes-records": {
+      "section": "150.3.3.2",
+      "candidate_requirement": "g5-hist-content-egypt-learning",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-rosetta-writing-material": {
+      "section": "150.3.3.2",
+      "candidate_requirement": "g5-hist-content-egypt-writing",
+      "reference": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+    },
+    "g5-history-fop-foundations-grain-tablet": {
+      "section": "150.3.3.3",
+      "candidate_requirement": "g5-hist-content-sumer-writing",
+      "reference": "https://www.metmuseum.org/art/collection/search/327384"
+    },
+    "g5-history-fop-foundations-ham-stele-source": {
+      "section": "150.3.3.3",
+      "candidate_requirement": "g5-hist-content-hammurabi",
+      "reference": "https://www.louvre.fr/en/the-code-of-hammurabi"
+    },
+    "g5-history-fop-foundations-evidence-vs-myth": {
+      "section": "150.3.3.3",
+      "candidate_requirement": "g5-hist-content-sumer-tales",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-great-olympia": {
+      "section": "150.3.3.7.3",
+      "candidate_requirement": "g5-hist-content-greek-leisure",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    },
+    "g5-history-fop-foundations-ancient-art-continuity": {
+      "section": "150.3.3.8.4",
+      "candidate_requirement": "g5-hist-content-antiquity-inheritance",
+      "reference": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+    }
+  }
+}
