@@ -30048,5 +30048,47 @@
     "artifact_sha256": "69817270c060be6d84432725d3953c994dbdf29ea0e67bba01bc59a91c4f9bb9",
     "review_notes": "ПБ №619069 подтверждает личную свободу бывших помещичьих крепостных и обязанность за пользование наделом во временнообязанном состоянии, отдельно от личной зависимости. Оба последствия названы.",
     "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 5,
+    "level": "basic",
+    "section": "150.3.3.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g5-history-fop-2039-phoenician-trade",
+    "requirement": "g5-hist-content-phoenician-exchange",
+    "artifact_sha256": "53358f561b76f5bd2fc2a33f0cddeafe3af53d84ad645f9589e91b42bc88c943",
+    "review_notes": "Toula, «Trade», lines 44–48, describes transit routes from inland to the Mediterranean and Arabian caravan goods; Met Phoenicians and Assyria to Iberia support manufacture, maritime networks and trade colonies. The item now checks the three distinct, complementary steps explicitly; no claim that all raw materials arrived overland.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 5,
+    "level": "basic",
+    "section": "150.8.3.2",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g5-history-fop-2039-rosetta-actors",
+    "requirement": "g5-hist-res-event-actors",
+    "artifact_sha256": "4de313179e59e074dca581c4f4747b3aecdbf0d1bbcb2054b2c639e367e89a98",
+    "review_notes": "British Museum EA24 and the guide’s Memphis Decree section establish the priestly assembly and Ptolemy V; alternate guide part 2 physical page 43 fixes 196 BCE and priests in Memphis. Stem and correct pair now distinguish actual issuer from honoured king.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 6,
+    "level": "basic",
+    "section": "150.4.1.2",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g6-history-fop-2039-byzantine-media",
+    "requirement": "g6-hist-content-byzantine-culture",
+    "artifact_sha256": "2d0884584d768b8a69edf977a050fe0d0bb18dd5c0b9b979c70a39a0c8141b95",
+    "review_notes": "Met collection 473633 confirms Byzantine illumination, and the Met technical explanation defines pigment on wet intonaco. Card now uses fresh/wet plaster, matching the test and distinguishing mosaic, miniature, architectural monument and icon without falsely limiting icons to a single medium.",
+    "revision": 1
   }
 ]

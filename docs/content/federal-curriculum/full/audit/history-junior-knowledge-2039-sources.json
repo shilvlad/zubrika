@@ -190,6 +190,40 @@
       "source_urls": [
         "https://www.prlib.ru/history/619069"
       ]
+    },
+    {
+      "artifact": "g5-history-fop-2039-phoenician-trade",
+      "sha256": "53358f561b76f5bd2fc2a33f0cddeafe3af53d84ad645f9589e91b42bc88c943",
+      "requirement": "g5-hist-content-phoenician-exchange",
+      "section": "150.3.3.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "source_urls": [
+        "https://www.metmuseum.org/en/essays/the-phoenicians-1500-300-b-c",
+        "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia",
+        "https://www.toulamuseum.com/permanent-exhibitions/greater-phoenicia/5-trade.html"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2039-rosetta-actors",
+      "sha256": "4de313179e59e074dca581c4f4747b3aecdbf0d1bbcb2054b2c639e367e89a98",
+      "requirement": "g5-hist-res-event-actors",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=23"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-2039-byzantine-media",
+      "sha256": "2d0884584d768b8a69edf977a050fe0d0bb18dd5c0b9b979c70a39a0c8141b95",
+      "requirement": "g6-hist-content-byzantine-culture",
+      "section": "150.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "source_urls": [
+        "https://www.metmuseum.org/en/essays/byzantium-ca-330-1453",
+        "https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium",
+        "https://www.metmuseum.org/art/collection/search/473633"
+      ]
     }
   ]
 }
