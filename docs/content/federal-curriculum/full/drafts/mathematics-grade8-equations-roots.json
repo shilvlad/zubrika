@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "algebra",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.5.3",
+      "146.5.5.2"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-equations-roots-domain",
+      "card": {
+        "title": "Допустимые значения дроби",
+        "definition": "Знаменатель алгебраической дроби не может быть нулём."
+      },
+      "question": {
+        "prompt": "Какое значение x недопустимо для дроби (x+2)/(x−3)?",
+        "options": [
+          "3",
+          "−3",
+          "−2",
+          "2"
+        ],
+        "correct_index": 0,
+        "explanation": "При x=3 знаменатель x−3 равен нулю."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-reduce",
+      "card": {
+        "title": "Сокращение дроби",
+        "definition": "Можно сокращать общий ненулевой множитель числителя и знаменателя; запреты исходной дроби остаются."
+      },
+      "question": {
+        "prompt": "Чему равно (x²−9)/(x−3) при x≠3?",
+        "options": [
+          "1",
+          "x+3",
+          "x−3",
+          "x²+3"
+        ],
+        "correct_index": 1,
+        "explanation": "Разложите числитель: (x−3)(x+3). После сокращения получаем x+3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-rational-sum",
+      "card": {
+        "title": "Сложение простых алгебраических дробей",
+        "definition": "При одинаковом ненулевом знаменателе сложите числители."
+      },
+      "question": {
+        "prompt": "Упростите 2/x + 5/x при x≠0.",
+        "options": [
+          "10/x",
+          "3/x",
+          "7/x",
+          "7/(2x)"
+        ],
+        "correct_index": 2,
+        "explanation": "Сумма числителей равна 7, знаменатель остаётся x."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-root",
+      "card": {
+        "title": "Арифметический квадратный корень",
+        "definition": "Это неотрицательное число, квадрат которого равен исходному неотрицательному числу."
+      },
+      "question": {
+        "prompt": "Вычислите √144.",
+        "options": [
+          "−12",
+          "72",
+          "±12",
+          "12"
+        ],
+        "correct_index": 3,
+        "explanation": "12²=144, а арифметический корень неотрицателен."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-root-product",
+      "card": {
+        "title": "Вынесение квадрата из-под корня",
+        "definition": "При a,b≥0 верно √(ab)=√a·√b."
+      },
+      "question": {
+        "prompt": "Упростите √72.",
+        "options": [
+          "6√2",
+          "3√2",
+          "12√2",
+          "8√3"
+        ],
+        "correct_index": 0,
+        "explanation": "72=36·2, поэтому √72=6√2."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-quadratic-roots",
+      "card": {
+        "title": "Два корня квадратного уравнения",
+        "definition": "При положительном дискриминанте квадратное уравнение имеет два различных действительных корня."
+      },
+      "question": {
+        "prompt": "Выберите корни x²−7x+12=0.",
+        "options": [
+          "1 и 12",
+          "3 и 4",
+          "2 и 6",
+          "−3 и −4"
+        ],
+        "correct_index": 1,
+        "explanation": "Разложение (x−3)(x−4)=0 даёт 3 и 4."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-vieta",
+      "card": {
+        "title": "Произведение корней по Виету",
+        "definition": "Для приведённого квадратного уравнения x²+px+q=0 произведение корней равно q."
+      },
+      "question": {
+        "prompt": "Один корень x²−9x+20=0 равен 4. Чему равен второй?",
+        "options": [
+          "4",
+          "9",
+          "5",
+          "−5"
+        ],
+        "correct_index": 2,
+        "explanation": "4·x₂=20, значит x₂=5."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-double-root",
+      "card": {
+        "title": "Нулевой дискриминант",
+        "definition": "При D=0 квадратное уравнение имеет один действительный корень, который называют двукратным."
+      },
+      "question": {
+        "prompt": "Найдите все действительные корни x²−6x+9=0.",
+        "options": [
+          "только −3",
+          "3 и −3",
+          "0 и 3",
+          "только 3"
+        ],
+        "correct_index": 3,
+        "explanation": "Левая часть равна (x−3)²; нуль достигается только при x=3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-inequality-direction",
+      "card": {
+        "title": "Умножение неравенства на отрицательное",
+        "definition": "Если обе части неравенства умножить или разделить на отрицательное число, знак меняется на противоположный."
+      },
+      "question": {
+        "prompt": "Решите −2x>8.",
+        "options": [
+          "x<−4",
+          "x>−4",
+          "x<4",
+          "x>4"
+        ],
+        "correct_index": 0,
+        "explanation": "Деление на −2 даёт x<−4."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-equations-roots-rational-equation-verify",
+      "card": {
+        "title": "Проверка корня дробного уравнения",
+        "definition": "После преобразований проверьте, что корень принадлежит области допустимых значений исходного уравнения."
+      },
+      "question": {
+        "prompt": "Решите (x−1)/(x−3)=2.",
+        "options": [
+          "x=7",
+          "x=5",
+          "x=3",
+          "x=−5"
+        ],
+        "correct_index": 1,
+        "explanation": "При x≠3 получаем x−1=2x−6, значит x=5."
+      }
+    }
+  ]
+}

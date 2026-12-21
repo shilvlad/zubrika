@@ -88,7 +88,7 @@
       "content_section": "146.5.3",
       "result_section": "146.5.5.2",
       "baseline_csv_terms": 8,
-      "editorial_pack": null,
+      "editorial_pack": "mathematics-grade8-equations-roots.json",
       "remaining_work": "Рациональные дроби и ОДЗ, корни и действительные числа, уравнения и неравенства, функции и чтение графиков.",
       "coverage_percent": null
     },
@@ -98,7 +98,7 @@
       "content_section": "146.6.3",
       "result_section": "146.6.5.2",
       "baseline_csv_terms": 8,
-      "editorial_pack": null,
+      "editorial_pack": "mathematics-grade8-plane-measurement.json",
       "remaining_work": "Признаки фигур, площади, подобие, окружность и практические построения, доказательства.",
       "coverage_percent": null
     },
@@ -118,7 +118,7 @@
       "content_section": "146.5.4",
       "result_section": "146.5.5.3",
       "baseline_csv_terms": 9,
-      "editorial_pack": null,
+      "editorial_pack": "mathematics-grade9-functions-sequences.json",
       "remaining_work": "Числовые выражения, уравнения и системы, неравенства, функции, суммы прогрессий и прикладные модели.",
       "coverage_percent": null
     },
@@ -128,7 +128,7 @@
       "content_section": "146.6.4",
       "result_section": "146.6.5.3",
       "baseline_csv_terms": 6,
-      "editorial_pack": null,
+      "editorial_pack": "mathematics-grade9-coordinates-circles.json",
       "remaining_work": "Координаты, векторы, преобразования, углы и соотношения, многоугольники, измерения, доказательства и чертежи.",
       "coverage_percent": null
     },
@@ -264,7 +264,7 @@
   "validation": {
     "authoring_note": "All newly generated examples original; keys manually reasoned and calculations independently recomputed. Selected 10 self-contained MCQ per pack; chapter exams not run against product.",
     "validator": "repository validate_curriculum_editorial.py",
-    "local_result": "11 batches / 110 items structurally accepted",
+    "local_result": "15 batches / 150 items structurally accepted",
     "production": "no import or deployment",
     "database": null
   }

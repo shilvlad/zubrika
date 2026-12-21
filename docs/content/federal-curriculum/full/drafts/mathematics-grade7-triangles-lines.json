@@ -7,11 +7,12 @@
   "level": "basic",
   "school_year": "2026/27",
   "source": {
-    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
     "sections": [
       "146.6.2",
       "146.6.5.1"
-    ]
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
   },
   "items": [
     {
