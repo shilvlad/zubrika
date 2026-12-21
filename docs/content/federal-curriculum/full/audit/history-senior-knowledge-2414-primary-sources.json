@@ -1,0 +1,149 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g10-history-fop-2414-paris-washington-diplomatic-agendas",
+      "sha256": "caa6695dc2c46b1c6b5af422d043a85a7fb577cd3d787379d61714f574c75fba",
+      "requirement": "g10-hist-content-paris-washington",
+      "section": "121.3.1.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch1",
+        "https://history.state.gov/milestones/1921-1936/naval-conference",
+        "https://history.state.gov/historicaldocuments/frus1922v01/ch1"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-depression-causes-effects",
+      "sha256": "62d464f254828aa1a0a973f3c1109fda4b3e15f9ec70d39b057d382132a079b2",
+      "requirement": "g10-hist-content-depression",
+      "section": "121.3.1.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "source_urls": [
+        "https://www.federalreservehistory.org/essays/great-depression",
+        "https://www.federalreservehistory.org/essays/banking-panics-1931-33"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-radio-film-public-culture",
+      "sha256": "fdb31f90756b7cc08b70dbfb335d9af8fb885845080d0d5472a2aed4f95899a6",
+      "requirement": "g10-hist-content-interwar-mass-culture",
+      "section": "121.3.1.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "source_urls": [
+        "https://loc.gov/exhibits/bobhope/radio.html",
+        "https://www.loc.gov/static/programs/national-film-preservation-board/documents/jazz_singer.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-bauhaus-surrealism-examples",
+      "sha256": "710e6c674d39023e01856977815c2635f21e6c4d1d21838718d08c538d1d5eca",
+      "requirement": "g10-hist-content-interwar-arts",
+      "section": "121.3.1.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "source_urls": [
+        "https://www.moma.org/collection/terms/bauhaus",
+        "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/salvador-dali-the-persistence-of-memory-1931/"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-goelro-versus-emergency",
+      "sha256": "684e6d2889b84cdb224733c58b597db26ea52ce42685f6f6bdec943b17114f95",
+      "requirement": "g10-hist-content-goelro",
+      "section": "121.3.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2837",
+      "source_urls": [
+        "https://www.prlib.ru/item/1044234",
+        "https://www.prlib.ru/history/618934",
+        "https://rusneb.ru/catalog/000199_000009_009170462/",
+        "https://docs.historyrussia.org/ru/nodes/106874",
+        "https://docs.historyrussia.org/ru/nodes/10237"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-yakut-oral-heritage",
+      "sha256": "154e7db56e9220a45117e1b48ec0e80fd3d917445aa91ce2da5e03dd5394e350",
+      "requirement": "g10-hist-res-heritage-traditions-knowledge",
+      "section": "121.5.5.9",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2857",
+      "source_urls": [
+        "https://ich.unesco.org/en/RL/olonkho-yakut-heroic-epos-00145",
+        "https://ich.unesco.org/doc/src/00010-EN.pdf#page=42"
+      ]
+    },
+    {
+      "artifact": "g10-history-fop-2414-archive-safe-use",
+      "sha256": "c033cdfbcc3e06be6b4730bdd7d73b81c4a97e350abebd4f0a3cb448618e5c41",
+      "requirement": "g10-hist-res-information-safety-rules",
+      "section": "121.5.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf#page=1",
+        "https://www.loc.gov/collections/chronicling-america/about-this-collection/"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-pop-art-and-video-art",
+      "sha256": "f48859a71755fc61a30d6ffcc4a562206953aee016e267a1302b0de9c04f8c57",
+      "requirement": "g11-hist-content-postwar-cultural-trends",
+      "section": "121.4.1.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2842",
+      "source_urls": [
+        "https://www.moma.org/collection/works/79809",
+        "https://www.moma.org/collection/works/107679"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-market-transition-instruments",
+      "sha256": "c72fe9c31ebd205c616a8a4e27b19944c9a2e1d4ea0520cce21ea67a0a56765d",
+      "requirement": "g11-hist-content-market-transition",
+      "section": "121.4.2.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2844",
+      "source_urls": [
+        "https://base.garant.ru/4002491/",
+        "https://base.garant.ru/10104910/",
+        "https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml",
+        "https://i-sng.ru/img/2022/09/3_1992.pdf#page=81"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-constitution-1993-branches",
+      "sha256": "d58efce506864bd9e58ba7500610f3e7f29c807705b531be65b3d8189ac535cc",
+      "requirement": "g11-hist-content-constitutional-transition",
+      "section": "121.4.2.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2845",
+      "source_urls": [
+        "https://www.prlib.ru/item/1300251",
+        "https://www.prlib.ru/history/619802",
+        "https://xn--h1aaemethbj4a4h.xn--p1acf/1993/1/",
+        "https://minjust.gov.ru/ru/documents/8011/"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-postwar-written-genres",
+      "sha256": "5444c79726ca09729fd678aef4879dad5b2fd3b4cf32084c18d810e8167efe64",
+      "requirement": "g11-hist-res-written-types",
+      "section": "121.5.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A11957E%2FTXT",
+        "https://www.prlib.ru/item/1300251",
+        "https://rusneb.ru/catalog/000199_000009_006172230/",
+        "https://xn--h1aaemethbj4a4h.xn--p1acf/1993/1/"
+      ]
+    },
+    {
+      "artifact": "g11-history-fop-2414-semeiskie-oral-traditions",
+      "sha256": "976c29d52e3d204fc197683ae83e20744b33850232c543d92f64bfc8d1dfaefd",
+      "requirement": "g11-hist-res-heritage-traditions-knowledge",
+      "section": "121.5.6.9",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2864",
+      "source_urls": [
+        "https://ich.unesco.org/en/RL/cultural-space-and-oral-culture-of-the-semeiskie-00017",
+        "https://ich.unesco.org/doc/src/00010-EN.pdf#page=42",
+        "https://unesco.ru/en/news/51-semeiskie/",
+        "https://ich.unesco.org/fr/RL/l-espace-culturel-et-la-culture-orale-des-semeiskie-00017"
+      ]
+    }
+  ]
+}
