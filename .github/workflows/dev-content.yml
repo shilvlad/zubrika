@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       content_run:
-        description: Successful main Content CI run ID
+        description: Successful main push CI run ID with editorial-acceptance artifact
         required: true
         type: string
       content_sha:
@@ -17,9 +17,6 @@ on:
 permissions:
   contents: read
   actions: read
-concurrency:
-  group: zubrika-dev-content-import
-  cancel-in-progress: false
 jobs:
   gate:
     if: >-
@@ -45,7 +42,9 @@ jobs:
           [[ "$CONTENT_RUN" =~ ^[0-9]+$ && "$CONTENT_SHA" =~ ^[0-9a-f]{40}$ ]]
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CONTENT_RUN" | python3 -c 'import json,os,sys; r=json.load(sys.stdin); assert r["head_sha"]==os.environ["CONTENT_SHA"] and r["head_branch"]=="main" and r["event"]=="push" and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml"'
           jobs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CONTENT_RUN/jobs?filter=latest&per_page=100")
-          if ! printf '%s' "$jobs" | python3 -c 'import json,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert j.get("content / editorial")=="success" and j.get("CI gate")=="success"'; then
+          # Automatic imports are reserved for the editorial-only path; a manual
+          # import may also use the verified package from a full main push CI.
+          if ! printf '%s' "$jobs" | python3 -c 'import json,os,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert j.get("CI gate")=="success" and (j.get("content / editorial")=="success" or (os.environ["GITHUB_EVENT_NAME"]=="workflow_dispatch" and j.get("publish / editorial")=="success" and j.get("publish / build")=="success"))'; then
             echo "Not a successful editorial run"
             echo "eligible=false" >> "$GITHUB_OUTPUT"
             if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then exit 1; fi
@@ -63,6 +62,9 @@ jobs:
   import:
     needs: gate
     if: needs.gate.outputs.eligible == 'true'
+    concurrency:
+      group: zubrika-dev-release
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
@@ -82,7 +84,7 @@ jobs:
         run: |
           set -euo pipefail
           git merge-base --is-ancestor "$CONTENT_SHA" HEAD
-          git diff --quiet "$CONTENT_SHA" HEAD -- data/history/grade7 backend deploy/scripts/assemble_grade7.py
+          git diff --quiet "$CONTENT_SHA" HEAD -- data/history/grade7 backend deploy/scripts/assemble_grade7.py deploy/scripts/publish_grade7_dev.py deploy/scripts/import-prod-content.sh
           git rev-parse HEAD > "$RUNNER_TEMP/checked-main"
           mkdir -p "$RUNNER_TEMP/publish"
           gh run download "$CONTENT_RUN" -n editorial-acceptance -D "$RUNNER_TEMP/publish/history"

@@ -1,8 +1,5 @@
 name: DEV SMTP diagnostics
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/dev-smtp.yml','deploy/scripts/smtp_diagnostics.py']
   workflow_dispatch:
     inputs:
       recipient:
