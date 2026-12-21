@@ -1,0 +1,1339 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "editorial-content-gap-rationale-not-review-evidence",
+  "source": {
+    "order": 371,
+    "revision": "2026-08-19",
+    "source": "34",
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/34"
+  },
+  "items": [
+    {
+      "requirement": "g10-geo-advanced-content-news-geographic-scale-coding",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.1.1",
+        "official_pdf_start_page": 3122
+      },
+      "gap_rationale": "Общие итоги о поиске источников и географическом вопросе не задают контент-анализ масштаба публикаций."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-team-research-source-product",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.1.1",
+        "official_pdf_start_page": 3122
+      },
+      "gap_rationale": "Групповой согласованный продукт отличается от индивидуального плана исследования."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-gis-quantitative-qualitative-measures",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.1.2",
+        "official_pdf_start_page": 3123
+      },
+      "gap_rationale": "Итоговое применение ГИС не требует этих двух видов извлечения в одной конкретной работе."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-regionalisation-by-explicit-purpose",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.1.3",
+        "official_pdf_start_page": 3123
+      },
+      "gap_rationale": "Практикум требует построить собственную карту группировки, а не лишь назвать или прочитать районы."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-project-impact-viewpoints",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.1.4",
+        "official_pdf_start_page": 3123
+      },
+      "gap_rationale": "Названный практикум связывает географическую экспертизу с проверкой расхождения по одному проекту."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-global-problem-discussion",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "oral",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.2.1",
+        "official_pdf_start_page": 3124
+      },
+      "gap_rationale": "Групповая дискуссия и наблюдаемая реакция на аргументы не заменяются письменным описанием проблемы."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-sustainable-development-document-coding",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.2.2",
+        "official_pdf_start_page": 3124
+      },
+      "gap_rationale": "Указаны конкретные типы программных первоисточников, которых нет в общем применении критериев устойчивости."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-political-map-after-1990",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.1",
+        "official_pdf_start_page": 3124
+      },
+      "gap_rationale": "Практикум требует сравнения политической карты во времени по двум видам изменения."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-monarchies-federations-two-layers",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.2",
+        "official_pdf_start_page": 3125
+      },
+      "gap_rationale": "Результат различает признаки, но не требует тематической карты с двумя независимыми слоями."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-arms-governance-public-categories",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.3",
+        "official_pdf_start_page": 3125
+      },
+      "gap_rationale": "Отдельный предметный практикум о международных категориях, не общий вывод о геополитике."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-maritime-delimitation-sources",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.4",
+        "official_pdf_start_page": 3125
+      },
+      "gap_rationale": "Условная идентификация морских зон не проверяет анализ двух линий разграничения."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-territorial-conflict-geography-evidence",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.5",
+        "official_pdf_start_page": 3125
+      },
+      "gap_rationale": "Конкретный практикум требует работу с политической картой выбранного конфликта."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-terrorism-risk-source-evaluation",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.6",
+        "official_pdf_start_page": 3126
+      },
+      "gap_rationale": "Тематика конкретного риска не покрывается общей геополитической классификацией; технические детали, тактика и профилирование людей исключены."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-russia-international-relations-network",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.3.7",
+        "official_pdf_start_page": 3126
+      },
+      "gap_rationale": "Общий вывод о политико-географическом положении не включает построение заданной схемы отношений."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-regional-geosystem-scenario-contrast",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.1",
+        "official_pdf_start_page": 3126
+      },
+      "gap_rationale": "Общий прогноз по одной системе не гарантирует сопоставление разных регионов и факторов."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-resource-availability-dynamics-sources",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.2",
+        "official_pdf_start_page": 3127
+      },
+      "gap_rationale": "Названный практикум требует динамики и согласования исходных источников, не одного расчёта."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-russia-resource-and-condition-evaluation",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.2",
+        "official_pdf_start_page": 3127
+      },
+      "gap_rationale": "Выход за общий расчёт ресурса: конкретная российская хозяйственная оценка сочетания условий и ресурса."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-mineral-zones-outline",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.3",
+        "official_pdf_start_page": 3127
+      },
+      "gap_rationale": "Названная карта минеральных ресурсов — самостоятельный продукт, не только общий анализ рельефа."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-mineral-fuel-provision-dynamics",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.3",
+        "official_pdf_start_page": 3127
+      },
+      "gap_rationale": "Практикум фиксирует минеральные или топливные ряды и механизм различия, сверх общего расчёта."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-tropical-cyclone-track-reading",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.4",
+        "official_pdf_start_page": 3128
+      },
+      "gap_rationale": "Теоретическое объяснение циклонов не заменяет отдельный практикум с траекториями."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-russian-heating-lighting-costs",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.4",
+        "official_pdf_start_page": 3128
+      },
+      "gap_rationale": "Конкретно названный российский сравнительный продукт, а не общий результат о климате."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-renewable-water-cross-country-atlas",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.5",
+        "official_pdf_start_page": 3129
+      },
+      "gap_rationale": "Объединяет конкретно указанные географические источники и сопоставление стран."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-water-quality-public-message",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.5",
+        "official_pdf_start_page": 3129
+      },
+      "gap_rationale": "Содержанием назван самостоятельный коммуникационный продукт, не общий анализ опасности."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-el-nino-environment-economy",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.6",
+        "official_pdf_start_page": 3129
+      },
+      "gap_rationale": "Названо конкретное явление и два класса последствий, которых нет в общем сравнении океанических свойств."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-land-fund-change-across-regions",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.7",
+        "official_pdf_start_page": 3130
+      },
+      "gap_rationale": "Содержание выделяет динамику земельного фонда как самостоятельный статистический продукт."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-desertification-causal-diagram",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.7",
+        "official_pdf_start_page": 3130
+      },
+      "gap_rationale": "Общая оценка почв не проверяет конкретную схему деградации."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-biodiversity-same-zone-contrast",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.8",
+        "official_pdf_start_page": 3130
+      },
+      "gap_rationale": "Задан контроль общей зоны, отсутствующий в общем объяснении биоразнообразия."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-brazil-forest-loss-causal-overlay",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.8",
+        "official_pdf_start_page": 3130
+      },
+      "gap_rationale": "Указаны конкретная территория, два типа источников и графический продукт."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-risk-two-countries-news-comparison",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.9",
+        "official_pdf_start_page": 3131
+      },
+      "gap_rationale": "Конкретный сравнительный практикум с источниками не выводится из общего определения риска."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-environmental-problems-network",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.10",
+        "official_pdf_start_page": 3131
+      },
+      "gap_rationale": "Названа схема на основе СМИ вместо отдельной оценки одного процесса."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-environment-security-strategy-historical",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.4.10",
+        "official_pdf_start_page": 3131
+      },
+      "gap_rationale": "Точное содержательное задание на историческую редакцию не заменяется описанием действующей политики."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-population-2050-multiregion-graph",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.1",
+        "official_pdf_start_page": 3132
+      },
+      "gap_rationale": "Назван горизонт и способ представления, не заданные общим прогнозом."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-rosstat-region-demography-gis",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.1",
+        "official_pdf_start_page": 3132
+      },
+      "gap_rationale": "ФОП задаёт конкретный российский источник и региональный пространственный практикум."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-health-life-expectancy-interregional",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.2",
+        "official_pdf_start_page": 3133
+      },
+      "gap_rationale": "Итог о продолжительности жизни и возрасте не требует отдельной сравнительной категории здоровья."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-immigration-share-versus-count",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.3",
+        "official_pdf_start_page": 3133
+      },
+      "gap_rationale": "Курс конкретизирует список по относительному показателю, не просто сальдо."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-ethnic-linguistic-data-mapping",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.4",
+        "official_pdf_start_page": 3133
+      },
+      "gap_rationale": "Группы и язык упоминаются в результатах, но конкретный пространственный продукт с оговоркой об источнике отдельный."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-world-religion-outline-legend",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.5",
+        "official_pdf_start_page": 3134
+      },
+      "gap_rationale": "Описание готовой карты ареалов не равно созданию собственной тематической карты."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-unesco-cultural-object-presentation",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.6",
+        "official_pdf_start_page": 3134
+      },
+      "gap_rationale": "Названный презентационный продукт, без вымышленного требования устной защиты."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-hdi-dimensions-two-regions",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.7",
+        "official_pdf_start_page": 3134
+      },
+      "gap_rationale": "Конкретное межрегиональное сравнение декомпозированного показателя не заменяется его общим применением."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-agglomeration-growth-series",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.8",
+        "official_pdf_start_page": 3135
+      },
+      "gap_rationale": "Назван отдельный практикум динамики агломераций, а не только различение форм урбанизации."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-global-cities-index-contrast",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.5.9",
+        "official_pdf_start_page": 3135
+      },
+      "gap_rationale": "Конкретный набор центров и сравнение разных рейтингов не следуют из определения глобального города."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-tnc-ranking-one-metric",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.1",
+        "official_pdf_start_page": 3135
+      },
+      "gap_rationale": "Итог о роли ТНК в цепочке не проверяет построение рейтинга."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-created-production-factors-assessment",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.2",
+        "official_pdf_start_page": 3136
+      },
+      "gap_rationale": "Предметный фокус на целенаправленно созданных факторах отличается от общего списка ресурсов."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-gdp-versus-employment-structures",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.3",
+        "official_pdf_start_page": 3136
+      },
+      "gap_rationale": "Названа конкретная двухпоказательная сравнительная практика."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-global-north-south-indicator-map",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.4",
+        "official_pdf_start_page": 3137
+      },
+      "gap_rationale": "Терминологическая и пространственная оговорка не следует из общего сравнения стран."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-agriculture-gdp-workers-export",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.5",
+        "official_pdf_start_page": 3137
+      },
+      "gap_rationale": "ФОП фиксирует конкретный набор трёх сопоставимых показателей."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-food-production-consumption-trade",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.5",
+        "official_pdf_start_page": 3137
+      },
+      "gap_rationale": "Названный продукт проверяет совместно производство, потребление и фактическую торговлю."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-renewables-energy-economic-efficiency",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.6",
+        "official_pdf_start_page": 3138
+      },
+      "gap_rationale": "Специфический двухкритериальный практикум не сводится к общему энергопереходу."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-global-services-tourism-poster",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.7",
+        "official_pdf_start_page": 3139
+      },
+      "gap_rationale": "ФОП отдельно задаёт коммуникационный продукт сферы услуг."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-russia-european-deepwater-route",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.8",
+        "official_pdf_start_page": 3140
+      },
+      "gap_rationale": "Назван конкретный российский маршрут и законченная картосхема."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-transport-mode-trend-statistics",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.8",
+        "official_pdf_start_page": 3140
+      },
+      "gap_rationale": "Направленная статистическая работа конкретизирует общий результат о магистралях."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-international-debt-discussion",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "oral",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.9",
+        "official_pdf_start_page": 3140
+      },
+      "gap_rationale": "Названная дискуссия об образовательной модели, не финансовый совет или общее сравнение стран."
+    },
+    {
+      "requirement": "g10-geo-advanced-content-integration-groups-statistical-comparison",
+      "grade": 10,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.1",
+      "content_locator": {
+        "section": "126.4.6.10",
+        "official_pdf_start_page": 3141
+      },
+      "gap_rationale": "Конкретный сравнительный продукт не заменяется определением международной интеграции."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-european-organisations-roles",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.1",
+        "official_pdf_start_page": 3141
+      },
+      "gap_rationale": "ФОП называет четыре организации, которые не подменяются произвольным интеграционным объединением."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-european-resource-potential-case",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.2",
+        "official_pdf_start_page": 3142
+      },
+      "gap_rationale": "Это конкретная европейская рамка с двумя пространственными уровнями сверх общего описания ресурса."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-europe-settlement-physical-overlay",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.3",
+        "official_pdf_start_page": 3142
+      },
+      "gap_rationale": "Явно задана европейская многоисточниковая картографическая работа."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-europe-economic-sector-specialisation",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.4",
+        "official_pdf_start_page": 3142
+      },
+      "gap_rationale": "ФОП требует предметно европейскую отрасль и ТНК, не произвольный мировой пример."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-german-federal-states-profile",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.5",
+        "official_pdf_start_page": 3143
+      },
+      "gap_rationale": "Указанный продукт по федеральным землям не эквивалентен общему профилю Германии."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-german-tnc-world-rank",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.5",
+        "official_pdf_start_page": 3143
+      },
+      "gap_rationale": "Названа самостоятельная предметная работа с мировым рейтингом."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-france-world-share-series",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.6",
+        "official_pdf_start_page": 3144
+      },
+      "gap_rationale": "Практикум указывает конкретную страну и расчёт доли мирового знаменателя."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-britain-industrial-nodes-specialisation",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.7",
+        "official_pdf_start_page": 3144
+      },
+      "gap_rationale": "Названы узлы конкретной страны, не только её общая отраслевая структура."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-southern-europe-and-italy-tnc",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.8",
+        "official_pdf_start_page": 3145
+      },
+      "gap_rationale": "Конкретная пара субрегиона и предметный итальянский пример не гарантируются общим итогом."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-northern-europe-development-foci",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.9",
+        "official_pdf_start_page": 3146
+      },
+      "gap_rationale": "Назван специальный картографический поиск фокусов развития."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-northern-europe-country-comparison",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.9",
+        "official_pdf_start_page": 3146
+      },
+      "gap_rationale": "Отдельный субрегиональный сравнительный продукт."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-east-europe-capital-periphery-gap",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.1.10",
+        "official_pdf_start_page": 3146
+      },
+      "gap_rationale": "ФОП требует конкретный внутристрановой расчёт, не только межстрановое сравнение."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-us-states-egp-ranking-canada-context",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.1",
+        "official_pdf_start_page": 3147
+      },
+      "gap_rationale": "Задано конкретное сопоставление уровня штата и соседней страны."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-united-states-resource-combinations",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.2",
+        "official_pdf_start_page": 3148
+      },
+      "gap_rationale": "Привязка оптимального сочетания к районам США отдельно названа."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-us-agglomerations-spatial-pattern",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.3",
+        "official_pdf_start_page": 3148
+      },
+      "gap_rationale": "Конкретная карта агломераций США не следует из общего объяснения их размещения."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-us-state-manufacturing-world-share",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.4",
+        "official_pdf_start_page": 3148
+      },
+      "gap_rationale": "В курсе названы штатная характеристика, обрабатывающая промышленность и мировой знаменатель."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-us-economic-regions-share",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.5",
+        "official_pdf_start_page": 3150
+      },
+      "gap_rationale": "Отдельный расчёт по внутренним экономическим районам, не сравнение стран."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-canada-resource-specialisation",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.2.6",
+        "official_pdf_start_page": 3150
+      },
+      "gap_rationale": "Предметно канадская оценка прямо задана практикумом."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-latin-america-border-graph",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.1",
+        "official_pdf_start_page": 3151
+      },
+      "gap_rationale": "Назван граф как отдельный продукт, а не словесная характеристика политической карты."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-latin-america-world-mineral-share",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.2",
+        "official_pdf_start_page": 3151
+      },
+      "gap_rationale": "Расчёт конкретного регионального мирового удельного веса не следует из общего капитала."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-latin-america-hdi-border-gradients",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.3",
+        "official_pdf_start_page": 3152
+      },
+      "gap_rationale": "Назван вычисляемый пространственный градиент, не общий рейтинг ИЧР."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-latin-america-agglomeration-growth",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.3",
+        "official_pdf_start_page": 3152
+      },
+      "gap_rationale": "Регион и динамика конкретно названы, общего знания урбанизации недостаточно."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-latin-america-export-quota-and-uneven-development",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.4",
+        "official_pdf_start_page": 3152
+      },
+      "gap_rationale": "Содержание прямо включает расчёт экспортной квоты, не обычную долю товара в экспорте."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-brazil-export-import-diagrams",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.5",
+        "official_pdf_start_page": 3153
+      },
+      "gap_rationale": "Назван отдельный продукт для Бразилии, без подмены общей географией порта."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-mexico-export-import-diagrams",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.3.6",
+        "official_pdf_start_page": 3153
+      },
+      "gap_rationale": "Практическая работа требует двух конкретных мексиканских структур."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-australia-mineral-world-share",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.4.1",
+        "official_pdf_start_page": 3154
+      },
+      "gap_rationale": "Сверх базового сравнения экспортных структур отдельно назван мировой расчёт добычи."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-australia-new-zealand-export-potential",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.4.2",
+        "official_pdf_start_page": 3155
+      },
+      "gap_rationale": "Названа конкретная пара стран и многоисточниковый практикум."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-foreign-asia-border-graph",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.1",
+        "official_pdf_start_page": 3155
+      },
+      "gap_rationale": "Названо графовое представление соседства, не обычная карта региона."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-asia-world-fuel-reserve-shares",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.2",
+        "official_pdf_start_page": 3155
+      },
+      "gap_rationale": "Явно заданы региональный знаменатель и три конкретных ресурса."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-asia-agglomerations-population-dynamics",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.3",
+        "official_pdf_start_page": 3156
+      },
+      "gap_rationale": "Конкретный динамический региональный набор назван отдельно."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-asia-trade-balance-specialisation",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.4",
+        "official_pdf_start_page": 3156
+      },
+      "gap_rationale": "В листе заданы два взаимосвязанных вида продукта и конкретная пара стран."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-china-agricultural-cartogram",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.5",
+        "official_pdf_start_page": 3156
+      },
+      "gap_rationale": "Конкретная страновая картограмма прямо предусмотрена."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-china-development-turn-of-century",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.5",
+        "official_pdf_start_page": 3156
+      },
+      "gap_rationale": "Отдельно задан исторический период и причинный анализ, а не общий страновой профиль."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-india-ethnic-areas-boundaries",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.6",
+        "official_pdf_start_page": 3158
+      },
+      "gap_rationale": "Названы конкретные слои и страна для их наложения."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-india-population-since-1901",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.6",
+        "official_pdf_start_page": 3158
+      },
+      "gap_rationale": "Очень конкретный диапазон и методологическая сопоставимость не следуют из общего сравнения динамики."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-japan-industrial-share-regional-contrast",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.7",
+        "official_pdf_start_page": 3159
+      },
+      "gap_rationale": "Требуется Япония и пространственный контраст двух масштабов."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-korea-automotive-world-position",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.8",
+        "official_pdf_start_page": 3159
+      },
+      "gap_rationale": "Отдельная отраслевая работа прямо указана для Республики Корея."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-southeast-asia-agglomerations-and-economies",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.9",
+        "official_pdf_start_page": 3160
+      },
+      "gap_rationale": "Критерии привязаны к конкретному субрегиону, а не общей урбанизации."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-southwest-asia-turkey-world-economy",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.5.10",
+        "official_pdf_start_page": 3161
+      },
+      "gap_rationale": "В названном практикуме требуется предметная связка выбранного субрегиона и Турции."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-africa-political-map-after-1950",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.6.1",
+        "official_pdf_start_page": 3162
+      },
+      "gap_rationale": "Конкретная территория, начальная дата и картографический продукт не следуют из общего знания политической карты."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-african-mineral-share-and-land-fund",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.6.2",
+        "official_pdf_start_page": 3162
+      },
+      "gap_rationale": "ФОП задаёт оба этих расчёта для конкретного региона."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-africa-population-since-1950-pyramids",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.6.3",
+        "official_pdf_start_page": 3163
+      },
+      "gap_rationale": "Конкретная начальная дата и страновой демографический стимул выходят за общий результат."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-africa-hdi-subregion-classification",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.6.4",
+        "official_pdf_start_page": 3163
+      },
+      "gap_rationale": "Точная региональная классификация по заданному показателю не заменяется её общим определением."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-russia-long-demographic-series-graphs",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.7.1",
+        "official_pdf_start_page": 3164
+      },
+      "gap_rationale": "ФОП конкретизирует показатели, страну, длительность и графический продукт."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-russia-external-trade-chart-map",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.7.2",
+        "official_pdf_start_page": 3164
+      },
+      "gap_rationale": "Содержание задаёт два продукта для разных сторон торговли, сверх общего вывода о её сдвигах."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-russia-regional-policy-document-scheme",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.7.3",
+        "official_pdf_start_page": 3165
+      },
+      "gap_rationale": "Назван точный вид рабочего документа и структурный продукт."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-eastern-macroregion-spatial-drivers",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.7.3",
+        "official_pdf_start_page": 3165
+      },
+      "gap_rationale": "Требуется пространственная карта и конкретный российский макрорегион."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-global-problem-four-level-framework",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.8.1",
+        "official_pdf_start_page": 3166
+      },
+      "gap_rationale": "Назван полный четырёхуровневый аналитический продукт, не общий пример регионального проявления."
+    },
+    {
+      "requirement": "g11-geo-advanced-content-human-future-scenario-assumptions",
+      "grade": 11,
+      "level": "advanced",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "126.3.3.2",
+      "content_locator": {
+        "section": "126.5.8.1",
+        "official_pdf_start_page": 3166
+      },
+      "gap_rationale": "Отдельный содержательный практикум о чтении научного сценария, не новый прогноз с нуля."
+    }
+  ]
+}

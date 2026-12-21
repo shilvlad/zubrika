@@ -1,0 +1,11 @@
+{
+  "stage": "contextual-exclusions-not-an-import-package",
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "school_year": "2026/27",
+  "entries": [
+    {"grade":10,"level":"basic","section":"121.3.3","pdf_pages":[2838,2838],"scope":"entire-section","period":"1914–1922","readiness":"requires-region-specific-sources","covered":false},
+    {"grade":10,"level":"basic","section":"121.3.4.3","pdf_pages":[2839,2839],"scope":"entire-section","period":"1920–1930-е гг.","readiness":"requires-region-specific-sources","covered":false},
+    {"grade":10,"level":"basic","section":"121.3.5.5","pdf_pages":[2840,2840],"scope":"entire-section","period":"1941–1945","readiness":"requires-region-specific-sources","covered":false},
+    {"grade":11,"level":"basic","section":"121.4.2.2.2","paragraph_index":9,"pdf_pages":[2846,2846],"scope":"local-tail-only","period":"1992 — настоящее время","readiness":"requires-region-specific-sources","covered":false}
+  ]
+}
