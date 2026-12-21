@@ -12,6 +12,7 @@ from validate_curriculum_editorial import ValidationError, https_url, read_batch
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = ROOT / "docs/content/federal-curriculum/full"
+PRACTICE_RUNTIME = ROOT / "backend/app/modules/content"
 SUBJECTS = ("geography", "history", "mathematics", "physics", "russian")
 SECTION = re.compile(r"[0-9]{2,3}(?:\.[0-9]{1,3}){1,6}")
 ARTIFACT = re.compile(r"[a-z0-9][a-z0-9._:/-]{1,159}")
@@ -401,6 +402,46 @@ def validate_review_artifacts(reviews, artifacts, practice, audit_directory=None
                 f"missing review rationale: {artifact}")
 
 
+def validate_reviewed_practice_assets(reviews, practice, runtime_directory=PRACTICE_RUNTIME):
+    """Bind independently reviewed assets to the exact runtime attachment and practice revision."""
+    index_path = runtime_directory / "practice_attachments.json"
+    delivery = json.loads(index_path.read_text(encoding="utf-8"))
+    require(isinstance(delivery, dict), "invalid practice attachment manifest")
+    by_id = {}
+    for name, pin in delivery.items():
+        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*[.](?:pdf|svg)", name)
+                and isinstance(pin, dict) and isinstance(pin.get("id"), str)
+                and type(pin.get("editorial_asset_review_required", False)) is bool,
+                f"invalid practice attachment filename or metadata: {name}")
+        if pin.get("editorial_asset_review_required"):
+            by_id.setdefault(pin["id"], {})[name] = pin
+    items = {item["id"]: item for item in (practice or {}).get("items", [])}
+    asset_root = runtime_directory / "practice_assets"
+    hashes = {}
+    for row in reviews:
+        artifact = row["artifact"]
+        required = by_id.get(artifact, {})
+        reviewed = row.get("asset_sha256", {})
+        require(isinstance(reviewed, dict) and set(reviewed) == set(required),
+                f"practice asset review missing or not allowlisted: {artifact}")
+        for name, pin in required.items():
+            item = items.get(artifact)
+            require(item is not None
+                    and all(item[field] == pin.get(field) for field in ("subject", "grade", "level", "section"))
+                    and hashlib.sha256(item["prompt"].strip().encode("utf-8")).hexdigest() == pin.get("prompt_sha256"),
+                    f"practice attachment no longer matches reviewed task: {artifact}: {name}")
+            expected = reviewed[name]
+            require(isinstance(expected, str) and re.fullmatch(r"[a-f0-9]{64}", expected),
+                    f"invalid practice asset review digest: {artifact}: {name}")
+            asset = asset_root / name
+            if name not in hashes:
+                require(not asset_root.is_symlink() and not asset.is_symlink()
+                        and asset.resolve().parent == asset_root.resolve() and asset.is_file(),
+                        f"reviewed practice asset missing or outside packaged allowlist: {name}")
+                hashes[name] = hashlib.sha256(asset.read_bytes()).hexdigest()
+            require(hashes[name] == expected, f"reviewed practice asset revision changed: {artifact}: {name}")
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--scope", type=Path, default=SCOPE)
@@ -429,6 +470,7 @@ def main(argv=None):
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
         validate_review_artifacts(reviews, artifacts, practice, args.scope / "audit")
+        validate_reviewed_practice_assets(reviews, practice)
         output = gap_report(numbered, inventory, reviews, practice, regional_slots) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:

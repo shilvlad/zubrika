@@ -8,6 +8,8 @@ on:
       - 'deploy/scripts/*curriculum_editorial.py'
       - 'deploy/scripts/sync_open_practice_sections.py'
       - 'backend/app/modules/content/approved_practice_sections.json'
+      - 'backend/app/modules/content/practice_attachments.json'
+      - 'backend/app/modules/content/practice_assets/**'
       - '.github/workflows/fop-editorial.yml'
   workflow_dispatch:
 

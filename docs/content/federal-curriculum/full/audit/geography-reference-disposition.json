@@ -1,0 +1,2565 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-source-audit-not-review-evidence",
+  "snapshot": "213264b",
+  "school_year": "2026/27",
+  "paragraph_index_convention": "0 = numbered heading only; no direct body paragraph",
+  "items": [
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4862,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862"
+      },
+      "first_child_in_pdf": "152.3.1",
+      "direct_children": [
+        "152.3.1",
+        "152.3.2",
+        "152.3.3",
+        "152.3.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.3.1.1",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 1
+        },
+        {
+          "section": "152.3.1.2",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 8
+        },
+        {
+          "section": "152.3.2.1",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.3.2.2",
+          "physical_pdf_page": 4863,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.3.3",
+          "physical_pdf_page": 4863,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.3.4.1",
+          "physical_pdf_page": 4863,
+          "content_atom_count": 6
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4862,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862"
+      },
+      "first_child_in_pdf": "152.3.1.1",
+      "direct_children": [
+        "152.3.1.1",
+        "152.3.1.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.3.1.1",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 1
+        },
+        {
+          "section": "152.3.1.2",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 8
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4862,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862"
+      },
+      "first_child_in_pdf": "152.3.2.1",
+      "direct_children": [
+        "152.3.2.1",
+        "152.3.2.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.3.2.1",
+          "physical_pdf_page": 4862,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.3.2.2",
+          "physical_pdf_page": 4863,
+          "content_atom_count": 5
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4863,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863"
+      },
+      "first_child_in_pdf": "152.3.4.1",
+      "direct_children": [
+        "152.3.4.1"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.3.4.1",
+          "physical_pdf_page": 4863,
+          "content_atom_count": 6
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4864,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4864"
+      },
+      "first_child_in_pdf": "152.4.1",
+      "direct_children": [
+        "152.4.1"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.4.1.1",
+          "physical_pdf_page": 4864,
+          "content_atom_count": 10
+        },
+        {
+          "section": "152.4.1.2",
+          "physical_pdf_page": 4865,
+          "content_atom_count": 6
+        },
+        {
+          "section": "152.4.1.3",
+          "physical_pdf_page": 4865,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.4.1.4",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 4
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.4.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4864,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4864"
+      },
+      "first_child_in_pdf": "152.4.1.1",
+      "direct_children": [
+        "152.4.1.1",
+        "152.4.1.2",
+        "152.4.1.3",
+        "152.4.1.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.4.1.1",
+          "physical_pdf_page": 4864,
+          "content_atom_count": 10
+        },
+        {
+          "section": "152.4.1.2",
+          "physical_pdf_page": 4865,
+          "content_atom_count": 6
+        },
+        {
+          "section": "152.4.1.3",
+          "physical_pdf_page": 4865,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.4.1.4",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 4
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4866,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866"
+      },
+      "first_child_in_pdf": "152.5.1",
+      "direct_children": [
+        "152.5.1",
+        "152.5.2",
+        "152.5.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.5.1.1",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.1.2",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.1.3",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.5.1.4",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 6
+        },
+        {
+          "section": "152.5.2.1",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.2.2",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.3.1",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.5.3.2",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.5.3.3",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4866,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866"
+      },
+      "first_child_in_pdf": "152.5.1.1",
+      "direct_children": [
+        "152.5.1.1",
+        "152.5.1.2",
+        "152.5.1.3",
+        "152.5.1.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.5.1.1",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.1.2",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.1.3",
+          "physical_pdf_page": 4866,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.5.1.4",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 6
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4867,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867"
+      },
+      "first_child_in_pdf": "152.5.2.1",
+      "direct_children": [
+        "152.5.2.1",
+        "152.5.2.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.5.2.1",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.5.2.2",
+          "physical_pdf_page": 4867,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4868,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868"
+      },
+      "first_child_in_pdf": "152.5.3.1",
+      "direct_children": [
+        "152.5.3.1",
+        "152.5.3.2",
+        "152.5.3.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.5.3.1",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.5.3.2",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.5.3.3",
+          "physical_pdf_page": 4868,
+          "content_atom_count": 4
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.6",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4869,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4869"
+      },
+      "first_child_in_pdf": "152.6.1",
+      "direct_children": [
+        "152.6.1",
+        "152.6.2",
+        "152.6.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.6.1.1",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.6.1.2",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.1.3",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 1
+        },
+        {
+          "section": "152.6.1.4",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.2.1",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.2.2",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.6.2.3",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.6.2.4",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.6.2.5",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.6.3.1",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.2",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.6.3.3",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.4",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.5",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.6.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4869,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4869"
+      },
+      "first_child_in_pdf": "152.6.1.1",
+      "direct_children": [
+        "152.6.1.1",
+        "152.6.1.2",
+        "152.6.1.3",
+        "152.6.1.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.6.1.1",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.6.1.2",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.1.3",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 1
+        },
+        {
+          "section": "152.6.1.4",
+          "physical_pdf_page": 4869,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.6.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4869,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4869"
+      },
+      "first_child_in_pdf": "152.6.2.1",
+      "direct_children": [
+        "152.6.2.1",
+        "152.6.2.2",
+        "152.6.2.3",
+        "152.6.2.4",
+        "152.6.2.5"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.6.2.1",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.2.2",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.6.2.3",
+          "physical_pdf_page": 4870,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.6.2.4",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.6.2.5",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 4
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.6.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4871,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4871"
+      },
+      "first_child_in_pdf": "152.6.3.1",
+      "direct_children": [
+        "152.6.3.1",
+        "152.6.3.2",
+        "152.6.3.3",
+        "152.6.3.4",
+        "152.6.3.5"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.6.3.1",
+          "physical_pdf_page": 4871,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.2",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.6.3.3",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.4",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.6.3.5",
+          "physical_pdf_page": 4872,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.7",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4873,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4873"
+      },
+      "first_child_in_pdf": "152.7.1",
+      "direct_children": [
+        "152.7.1",
+        "152.7.2",
+        "152.7.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.7.1.1",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.1.2",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.7.1.3",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.4",
+          "physical_pdf_page": 4874,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.1.5",
+          "physical_pdf_page": 4874,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.6",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.7.1.7",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.8",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.2.1",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.2.2",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.2.3",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 2
+        },
+        {
+          "section": "152.7.3",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.7.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4873,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4873"
+      },
+      "first_child_in_pdf": "152.7.1.1",
+      "direct_children": [
+        "152.7.1.1",
+        "152.7.1.2",
+        "152.7.1.3",
+        "152.7.1.4",
+        "152.7.1.5",
+        "152.7.1.6",
+        "152.7.1.7",
+        "152.7.1.8"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.7.1.1",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.1.2",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.7.1.3",
+          "physical_pdf_page": 4873,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.4",
+          "physical_pdf_page": 4874,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.1.5",
+          "physical_pdf_page": 4874,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.6",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 5
+        },
+        {
+          "section": "152.7.1.7",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 4
+        },
+        {
+          "section": "152.7.1.8",
+          "physical_pdf_page": 4875,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.7.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 33,
+        "order": 370,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 4876,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876"
+      },
+      "first_child_in_pdf": "152.7.2.1",
+      "direct_children": [
+        "152.7.2.1",
+        "152.7.2.2",
+        "152.7.2.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "152.7.2.1",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.2.2",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 3
+        },
+        {
+          "section": "152.7.2.3",
+          "physical_pdf_page": 4876,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3064,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3064"
+      },
+      "first_child_in_pdf": "125.3.1",
+      "direct_children": [
+        "125.3.1",
+        "125.3.2",
+        "125.3.3",
+        "125.3.4",
+        "125.3.5"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.1.1",
+          "physical_pdf_page": 3064,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.1.2",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.2.1",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.2.2",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.2.3",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.2.4",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 6
+        },
+        {
+          "section": "125.3.3.1",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.3.3.2",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 1
+        },
+        {
+          "section": "125.3.4.1",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.4.2",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 6
+        },
+        {
+          "section": "125.3.4.3",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.4.4",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.5.1",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.5.2",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.5.3",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 7
+        },
+        {
+          "section": "125.3.5.4",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 5
+        },
+        {
+          "section": "125.3.5.5",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3064,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3064"
+      },
+      "first_child_in_pdf": "125.3.1.1",
+      "direct_children": [
+        "125.3.1.1",
+        "125.3.1.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.1.1",
+          "physical_pdf_page": 3064,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.1.2",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3065,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3065"
+      },
+      "first_child_in_pdf": "125.3.2.1",
+      "direct_children": [
+        "125.3.2.1",
+        "125.3.2.2",
+        "125.3.2.3",
+        "125.3.2.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.2.1",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.2.2",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.2.3",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.2.4",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 6
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3065,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3065"
+      },
+      "first_child_in_pdf": "125.3.3.1",
+      "direct_children": [
+        "125.3.3.1",
+        "125.3.3.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.3.1",
+          "physical_pdf_page": 3065,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.3.3.2",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3066,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3066"
+      },
+      "first_child_in_pdf": "125.3.4.1",
+      "direct_children": [
+        "125.3.4.1",
+        "125.3.4.2",
+        "125.3.4.3",
+        "125.3.4.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.4.1",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.4.2",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 6
+        },
+        {
+          "section": "125.3.4.3",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.4.4",
+          "physical_pdf_page": 3066,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "section": "125.3.5",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3067,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3067"
+      },
+      "first_child_in_pdf": "125.3.5.1",
+      "direct_children": [
+        "125.3.5.1",
+        "125.3.5.2",
+        "125.3.5.3",
+        "125.3.5.4",
+        "125.3.5.5"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.3.5.1",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.3.5.2",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.3.5.3",
+          "physical_pdf_page": 3067,
+          "content_atom_count": 7
+        },
+        {
+          "section": "125.3.5.4",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 5
+        },
+        {
+          "section": "125.3.5.5",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3122,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3122"
+      },
+      "first_child_in_pdf": "126.4.1",
+      "direct_children": [
+        "126.4.1",
+        "126.4.2",
+        "126.4.3",
+        "126.4.4",
+        "126.4.5",
+        "126.4.6"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.1.1",
+          "physical_pdf_page": 3122,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.1.2",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.1.3",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.1.4",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.2.1",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.2.2",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.1",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.2",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.3",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.4",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.5",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.6",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.7",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.1",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.2",
+          "physical_pdf_page": 3127,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.3",
+          "physical_pdf_page": 3127,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.4",
+          "physical_pdf_page": 3128,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.5",
+          "physical_pdf_page": 3129,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.6",
+          "physical_pdf_page": 3129,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.7",
+          "physical_pdf_page": 3130,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.8",
+          "physical_pdf_page": 3130,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.9",
+          "physical_pdf_page": 3131,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.10",
+          "physical_pdf_page": 3131,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.5.1",
+          "physical_pdf_page": 3132,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.5.2",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.3",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.4",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.5",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.6",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.7",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.8",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.9",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.1",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.2",
+          "physical_pdf_page": 3136,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.3",
+          "physical_pdf_page": 3136,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.4",
+          "physical_pdf_page": 3137,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.5",
+          "physical_pdf_page": 3137,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.6.6",
+          "physical_pdf_page": 3138,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.7",
+          "physical_pdf_page": 3139,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.8",
+          "physical_pdf_page": 3140,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.6.9",
+          "physical_pdf_page": 3140,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.10",
+          "physical_pdf_page": 3141,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3122,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3122"
+      },
+      "first_child_in_pdf": "126.4.1.1",
+      "direct_children": [
+        "126.4.1.1",
+        "126.4.1.2",
+        "126.4.1.3",
+        "126.4.1.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.1.1",
+          "physical_pdf_page": 3122,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.1.2",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.1.3",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.1.4",
+          "physical_pdf_page": 3123,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3124,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3124"
+      },
+      "first_child_in_pdf": "126.4.2.1",
+      "direct_children": [
+        "126.4.2.1",
+        "126.4.2.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.2.1",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.2.2",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3124,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3124"
+      },
+      "first_child_in_pdf": "126.4.3.1",
+      "direct_children": [
+        "126.4.3.1",
+        "126.4.3.2",
+        "126.4.3.3",
+        "126.4.3.4",
+        "126.4.3.5",
+        "126.4.3.6",
+        "126.4.3.7"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.3.1",
+          "physical_pdf_page": 3124,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.2",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.3",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.4",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.5",
+          "physical_pdf_page": 3125,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.6",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.3.7",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3126,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3126"
+      },
+      "first_child_in_pdf": "126.4.4.1",
+      "direct_children": [
+        "126.4.4.1",
+        "126.4.4.2",
+        "126.4.4.3",
+        "126.4.4.4",
+        "126.4.4.5",
+        "126.4.4.6",
+        "126.4.4.7",
+        "126.4.4.8",
+        "126.4.4.9",
+        "126.4.4.10"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.4.1",
+          "physical_pdf_page": 3126,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.2",
+          "physical_pdf_page": 3127,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.3",
+          "physical_pdf_page": 3127,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.4",
+          "physical_pdf_page": 3128,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.5",
+          "physical_pdf_page": 3129,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.6",
+          "physical_pdf_page": 3129,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.7",
+          "physical_pdf_page": 3130,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.8",
+          "physical_pdf_page": 3130,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.4.9",
+          "physical_pdf_page": 3131,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.4.10",
+          "physical_pdf_page": 3131,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.5",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3132,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3132"
+      },
+      "first_child_in_pdf": "126.4.5.1",
+      "direct_children": [
+        "126.4.5.1",
+        "126.4.5.2",
+        "126.4.5.3",
+        "126.4.5.4",
+        "126.4.5.5",
+        "126.4.5.6",
+        "126.4.5.7",
+        "126.4.5.8",
+        "126.4.5.9"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.5.1",
+          "physical_pdf_page": 3132,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.5.2",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.3",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.4",
+          "physical_pdf_page": 3133,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.5",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.6",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.7",
+          "physical_pdf_page": 3134,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.8",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.5.9",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "section": "126.4.6",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3135,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3135"
+      },
+      "first_child_in_pdf": "126.4.6.1",
+      "direct_children": [
+        "126.4.6.1",
+        "126.4.6.2",
+        "126.4.6.3",
+        "126.4.6.4",
+        "126.4.6.5",
+        "126.4.6.6",
+        "126.4.6.7",
+        "126.4.6.8",
+        "126.4.6.9",
+        "126.4.6.10"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.4.6.1",
+          "physical_pdf_page": 3135,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.2",
+          "physical_pdf_page": 3136,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.3",
+          "physical_pdf_page": 3136,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.4",
+          "physical_pdf_page": 3137,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.5",
+          "physical_pdf_page": 3137,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.6.6",
+          "physical_pdf_page": 3138,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.7",
+          "physical_pdf_page": 3139,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.8",
+          "physical_pdf_page": 3140,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.4.6.9",
+          "physical_pdf_page": 3140,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.4.6.10",
+          "physical_pdf_page": 3141,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "basic",
+      "section": "125.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3068,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3068"
+      },
+      "first_child_in_pdf": "125.4.1",
+      "direct_children": [
+        "125.4.1",
+        "125.4.2",
+        "125.4.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.4.1.1",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.2",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.3",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.4.1.4",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.5",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.4.2",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 2
+        },
+        {
+          "section": "125.4.3",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 8
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "basic",
+      "section": "125.4.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3068,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3068"
+      },
+      "first_child_in_pdf": "125.4.1.1",
+      "direct_children": [
+        "125.4.1.1",
+        "125.4.1.2",
+        "125.4.1.3",
+        "125.4.1.4",
+        "125.4.1.5"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "125.4.1.1",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.2",
+          "physical_pdf_page": 3068,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.3",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 3
+        },
+        {
+          "section": "125.4.1.4",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 4
+        },
+        {
+          "section": "125.4.1.5",
+          "physical_pdf_page": 3069,
+          "content_atom_count": 3
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3141,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3141"
+      },
+      "first_child_in_pdf": "126.5.1",
+      "direct_children": [
+        "126.5.1",
+        "126.5.2",
+        "126.5.3",
+        "126.5.4",
+        "126.5.5",
+        "126.5.6",
+        "126.5.7",
+        "126.5.8"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.1.1",
+          "physical_pdf_page": 3141,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.2",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.3",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.4",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.5",
+          "physical_pdf_page": 3143,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.1.6",
+          "physical_pdf_page": 3144,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.7",
+          "physical_pdf_page": 3144,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.8",
+          "physical_pdf_page": 3145,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.9",
+          "physical_pdf_page": 3146,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.1.10",
+          "physical_pdf_page": 3146,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.1",
+          "physical_pdf_page": 3147,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.2",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.3",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.4",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.5",
+          "physical_pdf_page": 3150,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.6",
+          "physical_pdf_page": 3150,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.1",
+          "physical_pdf_page": 3151,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.2",
+          "physical_pdf_page": 3151,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.3",
+          "physical_pdf_page": 3152,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.3.4",
+          "physical_pdf_page": 3152,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.5",
+          "physical_pdf_page": 3153,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.6",
+          "physical_pdf_page": 3153,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.4.1",
+          "physical_pdf_page": 3154,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.4.2",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.1",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.2",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.3",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.4",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.5",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.5.6",
+          "physical_pdf_page": 3158,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.5.7",
+          "physical_pdf_page": 3159,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.8",
+          "physical_pdf_page": 3159,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.9",
+          "physical_pdf_page": 3160,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.10",
+          "physical_pdf_page": 3161,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.1",
+          "physical_pdf_page": 3162,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.2",
+          "physical_pdf_page": 3162,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.3",
+          "physical_pdf_page": 3163,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.4",
+          "physical_pdf_page": 3163,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.7.1",
+          "physical_pdf_page": 3164,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.7.2",
+          "physical_pdf_page": 3164,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.7.3",
+          "physical_pdf_page": 3165,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.8.1",
+          "physical_pdf_page": 3166,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.1",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3141,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3141"
+      },
+      "first_child_in_pdf": "126.5.1.1",
+      "direct_children": [
+        "126.5.1.1",
+        "126.5.1.2",
+        "126.5.1.3",
+        "126.5.1.4",
+        "126.5.1.5",
+        "126.5.1.6",
+        "126.5.1.7",
+        "126.5.1.8",
+        "126.5.1.9",
+        "126.5.1.10"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.1.1",
+          "physical_pdf_page": 3141,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.2",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.3",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.4",
+          "physical_pdf_page": 3142,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.5",
+          "physical_pdf_page": 3143,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.1.6",
+          "physical_pdf_page": 3144,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.7",
+          "physical_pdf_page": 3144,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.8",
+          "physical_pdf_page": 3145,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.1.9",
+          "physical_pdf_page": 3146,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.1.10",
+          "physical_pdf_page": 3146,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.2",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3147,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3147"
+      },
+      "first_child_in_pdf": "126.5.2.1",
+      "direct_children": [
+        "126.5.2.1",
+        "126.5.2.2",
+        "126.5.2.3",
+        "126.5.2.4",
+        "126.5.2.5",
+        "126.5.2.6"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.2.1",
+          "physical_pdf_page": 3147,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.2",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.3",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.4",
+          "physical_pdf_page": 3148,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.5",
+          "physical_pdf_page": 3150,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.2.6",
+          "physical_pdf_page": 3150,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.3",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3151,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3151"
+      },
+      "first_child_in_pdf": "126.5.3.1",
+      "direct_children": [
+        "126.5.3.1",
+        "126.5.3.2",
+        "126.5.3.3",
+        "126.5.3.4",
+        "126.5.3.5",
+        "126.5.3.6"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.3.1",
+          "physical_pdf_page": 3151,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.2",
+          "physical_pdf_page": 3151,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.3",
+          "physical_pdf_page": 3152,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.3.4",
+          "physical_pdf_page": 3152,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.5",
+          "physical_pdf_page": 3153,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.3.6",
+          "physical_pdf_page": 3153,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.4",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3154,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3154"
+      },
+      "first_child_in_pdf": "126.5.4.1",
+      "direct_children": [
+        "126.5.4.1",
+        "126.5.4.2"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.4.1",
+          "physical_pdf_page": 3154,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.4.2",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.5",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3155,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3155"
+      },
+      "first_child_in_pdf": "126.5.5.1",
+      "direct_children": [
+        "126.5.5.1",
+        "126.5.5.2",
+        "126.5.5.3",
+        "126.5.5.4",
+        "126.5.5.5",
+        "126.5.5.6",
+        "126.5.5.7",
+        "126.5.5.8",
+        "126.5.5.9",
+        "126.5.5.10"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.5.1",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.2",
+          "physical_pdf_page": 3155,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.3",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.4",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.5",
+          "physical_pdf_page": 3156,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.5.6",
+          "physical_pdf_page": 3158,
+          "content_atom_count": 2
+        },
+        {
+          "section": "126.5.5.7",
+          "physical_pdf_page": 3159,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.8",
+          "physical_pdf_page": 3159,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.9",
+          "physical_pdf_page": 3160,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.5.10",
+          "physical_pdf_page": 3161,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.6",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3162,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3162"
+      },
+      "first_child_in_pdf": "126.5.6.1",
+      "direct_children": [
+        "126.5.6.1",
+        "126.5.6.2",
+        "126.5.6.3",
+        "126.5.6.4"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.6.1",
+          "physical_pdf_page": 3162,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.2",
+          "physical_pdf_page": 3162,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.3",
+          "physical_pdf_page": 3163,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.6.4",
+          "physical_pdf_page": 3163,
+          "content_atom_count": 1
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.7",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3164,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3164"
+      },
+      "first_child_in_pdf": "126.5.7.1",
+      "direct_children": [
+        "126.5.7.1",
+        "126.5.7.2",
+        "126.5.7.3"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.7.1",
+          "physical_pdf_page": 3164,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.7.2",
+          "physical_pdf_page": 3164,
+          "content_atom_count": 1
+        },
+        {
+          "section": "126.5.7.3",
+          "physical_pdf_page": 3165,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "section": "126.5.8",
+      "disposition": "structural-parent-only",
+      "locator": {
+        "pdf": 34,
+        "order": 371,
+        "revision": "2026-08-19",
+        "physical_pdf_page": 3166,
+        "paragraph_index": 0,
+        "url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3166"
+      },
+      "first_child_in_pdf": "126.5.8.1",
+      "direct_children": [
+        "126.5.8.1"
+      ],
+      "descendant_leaves": [
+        {
+          "section": "126.5.8.1",
+          "physical_pdf_page": 3166,
+          "content_atom_count": 2
+        }
+      ],
+      "overlap": "Parent title only; creating an objective here would restate content anchored at descendant leaves. Descendant bundles already exist; task-level and atomic breadth are unassessed."
+    }
+  ]
+}

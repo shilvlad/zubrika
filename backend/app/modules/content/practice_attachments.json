@@ -1,6 +1,7 @@
 {
   "worksheet-1914-1923.pdf": {
     "id": "g10-history-practice-post-imperial-continental-map",
+    "editorial_asset_review_required": true,
     "subject": "history",
     "grade": 10,
     "level": "basic",
@@ -9,6 +10,7 @@
   },
   "africa-m49-scaffold.svg": {
     "id": "g11-geography-practice-africa-un-statistical-subregions",
+    "editorial_asset_review_required": true,
     "subject": "geography",
     "grade": 11,
     "level": "basic",
@@ -25,6 +27,7 @@
   },
   "physics-grade8-iv-curves.svg": {
     "id": "g8-physics-practice-two-elements-iv-curves",
+    "editorial_asset_review_required": true,
     "subject": "physics",
     "grade": 8,
     "level": "basic",

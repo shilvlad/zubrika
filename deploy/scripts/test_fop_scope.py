@@ -7,6 +7,7 @@ from pathlib import Path
 
 from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, review_digest, validate_review_artifacts, validate_regional_sources, validate_regional_text_slots
 
+from validate_fop_scope import validate_reviewed_practice_assets
 
 class ScopeTests(unittest.TestCase):
     def setUp(self):
@@ -145,6 +146,73 @@ class ScopeTests(unittest.TestCase):
             item["teacher_script"] = "../listening.md"
             with self.assertRaisesRegex(InvalidScope, "invalid teacher script reference"):
                 validate_review_artifacts([row], {}, bundle, root)
+
+    def test_packaged_practice_asset_matches_reviewed_bytes_and_task(self):
+        id_ = "g10-history-practice-post-imperial-continental-map"
+        name = "worksheet-1914-1923.pdf"
+        item = dict(id=id_, subject="history", grade=10, level="basic", section="121.3.1.2.1",
+                    prompt="Используй проверенный лист.")
+        asset_bytes = b"%PDF-1.7 reviewed test fixture"
+        row = dict(artifact=id_, asset_sha256={name: hashlib.sha256(asset_bytes).hexdigest()})
+        pin = dict(item)
+        pin["prompt_sha256"] = hashlib.sha256(pin.pop("prompt").encode("utf-8")).hexdigest()
+        pin["editorial_asset_review_required"] = True
+        with tempfile.TemporaryDirectory() as dirname:
+            root = Path(dirname)
+            manifest = root / "practice_attachments.json"
+            assets = root / "practice_assets"
+            assets.mkdir()
+            asset = assets / name
+            manifest.write_text(json.dumps({name: pin}))
+            asset.write_bytes(asset_bytes)
+
+            def validate(reviews=None, bundle=None):
+                validate_reviewed_practice_assets([row] if reviews is None else reviews,
+                                                  {"items": [item]} if bundle is None else bundle, root)
+
+            validate()
+            with self.assertRaisesRegex(InvalidScope, "missing or not allowlisted"):
+                validate([{"artifact": id_}])
+            with self.assertRaisesRegex(InvalidScope, "missing or not allowlisted"):
+                validate([dict(row, asset_sha256={"teacher-key.pdf": row["asset_sha256"][name]})])
+            with self.assertRaisesRegex(InvalidScope, "no longer matches reviewed task"):
+                validate(bundle={"items": [dict(item, prompt="Новая редакция.")]})
+            with self.assertRaisesRegex(InvalidScope, "no longer matches reviewed task"):
+                validate(bundle={"items": [dict(item, section="121.3.4.2")]})
+
+            asset.write_bytes(asset_bytes + b" altered")
+            with self.assertRaisesRegex(InvalidScope, "asset revision changed"):
+                validate()
+            asset.unlink()
+            with self.assertRaisesRegex(InvalidScope, "asset missing"):
+                validate()
+            external = root / "same-bytes.pdf"
+            external.write_bytes(asset_bytes)
+            asset.symlink_to(external)
+            with self.assertRaisesRegex(InvalidScope, "outside packaged allowlist"):
+                validate()
+            asset.unlink()
+            asset.write_bytes(asset_bytes)
+            for unsafe in ("../worksheet-1914-1923.pdf", "/absolute.pdf", "https://example.test/x.pdf", "x.pdf?rev=1"):
+                manifest.write_text(json.dumps({unsafe: pin}))
+                with self.assertRaisesRegex(InvalidScope, "attachment filename"):
+                    validate()
+
+            # An independently reviewed binding cannot simply lose the requirement flag.
+            manifest.write_text(json.dumps({name: dict(pin, editorial_asset_review_required=False)}))
+            with self.assertRaisesRegex(InvalidScope, "missing or not allowlisted"):
+                validate()
+            # Independently reviewed text may still rely only on its inline fallback.
+            validate([{"artifact": id_}])
+
+    def test_real_reviewed_assets_pass_and_spots_do_not_claim_svg_review(self):
+        reviews = json.loads((SCOPE / "reviewed-evidence.json").read_text(encoding="utf-8"))
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        attached = {name for row in reviews for name in row.get("asset_sha256", {})}
+        self.assertTrue({"worksheet-1914-1923.pdf", "africa-m49-scaffold.svg",
+                         "physics-grade8-iv-curves.svg"}.issubset(attached))
+        self.assertNotIn("scaled-paper-spots.svg", attached)
+        validate_reviewed_practice_assets(reviews, practice)
 
     def test_knowledge_artifact_review_can_reference_a_narrower_locator(self):
         item = {"external_id": "original-one", "card": {"title": "test"}}
