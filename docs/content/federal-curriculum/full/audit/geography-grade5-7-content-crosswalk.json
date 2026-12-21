@@ -1,0 +1,1622 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "editorial-content-crosswalk-not-review-evidence",
+  "source": {
+    "order": 370,
+    "revision": "2026-08-19",
+    "source": "33",
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "relationship_definitions": {
+    "matching-focus": "Common specific skill or theme; no coverage claim.",
+    "related-only": "Only a transferable skill or partial overlap; cannot stand in for the named content."
+  },
+  "tags": [
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "discipline-and-methods",
+      "content_locator": {
+        "section": "152.3.1.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-objects",
+        "g5-geo-result-processes",
+        "g5-geo-result-phenomena",
+        "g5-geo-result-methods"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Предмет и методы географии; не включает участие в полевых наблюдениях."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "phenology-recording",
+      "content_locator": {
+        "section": "152.3.1.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-phenology-table",
+        "g5-geo-result-phenology-graph",
+        "g5-geo-result-phenology-description"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Проверяют оформление наблюдений, не планирование и не участие группы."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "exploration-and-historical-geography",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-discovery-source-select",
+        "g5-geo-result-modern-source-select",
+        "g5-geo-result-research-synthesis",
+        "g5-geo-result-research-interpretation",
+        "g5-geo-result-explorer-contribution",
+        "g5-geo-result-route-describe",
+        "g5-geo-result-route-compare",
+        "g5-geo-result-russian-explorer-evidence"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Общие навыки по исследователям и маршрутам; отдельные исторические сюжеты и заданное сравнение карт не подставляются автоматически."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "local-plans-and-orientation",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-plan-directions",
+        "g5-geo-result-plan-distance",
+        "g5-geo-result-plan-symbols",
+        "g5-geo-result-aerial-photo",
+        "g5-geo-result-cardinal-points",
+        "g5-geo-result-azimuth",
+        "g5-geo-result-contours"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Чтение и ориентирование по плану; не замеры на участке и не выполнение съёмки."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "cartographic-reading",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-map-directions",
+        "g5-geo-result-map-distance",
+        "g5-geo-result-latitude",
+        "g5-geo-result-longitude",
+        "g5-geo-result-map-symbols",
+        "g5-geo-result-plan-map-distinction",
+        "g5-geo-result-parallel-meridian"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Координаты и чтение карты; не проекции, выбор атласа или поиск объекта по паре координат."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "sun-and-earth-motion",
+      "content_locator": {
+        "section": "152.3.3",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-sun-living",
+        "g5-geo-result-sun-nonliving",
+        "g5-geo-result-day-night-cause",
+        "g5-geo-result-seasons-cause",
+        "g5-geo-result-daylength-latitude",
+        "g5-geo-result-solar-altitude-latitude"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Движения, освещение, влияние Солнца; специальные наблюдения за разными сезонами и пояса освещённости не выводятся автоматически."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "lithosphere-composition-and-processes",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-earth-structure",
+        "g5-geo-result-mineral-rock",
+        "g5-geo-result-continental-oceanic-crust",
+        "g5-geo-result-identify-rocks-minerals",
+        "g5-geo-result-earthquake-cause",
+        "g5-geo-result-eruption-cause",
+        "g5-geo-result-lithosphere-plate-application",
+        "g5-geo-result-quake-focus-epicentre",
+        "g5-geo-result-internal-relief-sign",
+        "g5-geo-result-weathering-types",
+        "g5-geo-result-lithosphere-hazards",
+        "g5-geo-result-human-lithosphere-scales",
+        "g5-geo-result-local-lithosphere-professions",
+        "g5-geo-result-local-external-relief",
+        "g5-geo-result-local-mineral-resources"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Строение, материалы, процессы, местность; не покрывает методы глубинных исследований или шкалы сейсмичности."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "landforms-ocean-floor",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-locate-continents",
+        "g5-geo-result-locate-oceans",
+        "g5-geo-result-locate-major-relief",
+        "g5-geo-result-outline-continents-oceans",
+        "g5-geo-result-outline-major-relief",
+        "g5-geo-result-mountain-plain",
+        "g5-geo-result-landform-height-class",
+        "g5-geo-result-landform-shape-class",
+        "g5-geo-result-island-origin"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Общее чтение рельефа и острова; не гарантирует различение элементов океанического дна или полноценное описание горной системы."
+    },
+    {
+      "grade": 5,
+      "level": "basic",
+      "tag": "local-seasonal-workshop",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "result_locator": {
+        "section": "152.8.3",
+        "official_pdf_start_page": 4881
+      },
+      "result_requirement_ids": [
+        "g5-geo-result-phenology-table",
+        "g5-geo-result-phenology-graph",
+        "g5-geo-result-phenology-description",
+        "g5-geo-result-weather-table",
+        "g5-geo-result-weather-graph",
+        "g5-geo-result-weather-description"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Заключительный практикум расположен внутри последнего точного номера. Представление данных не равно анализу их совместных изменений."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "water-body-location-and-sources",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-hemisphere-location",
+        "g6-geo-result-russia-location",
+        "g6-geo-result-ocean-location",
+        "g6-geo-result-globe-location",
+        "g6-geo-result-nature-source-extract",
+        "g6-geo-result-local-nature-source",
+        "g6-geo-result-research-tools-time"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Общие методы можно проверить на водных объектах; нет обязательной формы местного перечня или презентации озера."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "hydrosphere-processes-and-rivers",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-ocean-water-properties",
+        "g6-geo-result-hydrosphere",
+        "g6-geo-result-water-cycle",
+        "g6-geo-result-tsunami",
+        "g6-geo-result-tide-ebb",
+        "g6-geo-result-hydrosphere-objects",
+        "g6-geo-result-river-feeding",
+        "g6-geo-result-river-regime",
+        "g6-geo-result-rivers-comparison",
+        "g6-geo-result-groundwater-types",
+        "g6-geo-result-groundwater-application",
+        "g6-geo-result-river-climate-chains",
+        "g6-geo-result-permafrost-regions",
+        "g6-geo-result-tsunami-cause",
+        "g6-geo-result-tides-cause",
+        "g6-geo-result-geosphere-hazards"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Воды, речные режимы, подземные воды и опасности; отдельных данных по озёрным котловинам или мониторингу загрязнения нет."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "atmospheric-processes-and-climate",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-atmospheric-composition",
+        "g6-geo-result-atmospheric-structure",
+        "g6-geo-result-temperature-location-trend",
+        "g6-geo-result-precipitation-location-trend",
+        "g6-geo-result-pressure-location-trend",
+        "g6-geo-result-temperature-amplitude",
+        "g6-geo-result-precipitation-formation",
+        "g6-geo-result-breeze-day-night",
+        "g6-geo-result-monsoon-directions",
+        "g6-geo-result-annual-temperature-cycle",
+        "g6-geo-result-precipitation-distribution",
+        "g6-geo-result-air-properties",
+        "g6-geo-result-climate-types",
+        "g6-geo-result-climate-factors",
+        "g6-geo-result-sun-angle-heating",
+        "g6-geo-result-temperature-relative-humidity",
+        "g6-geo-result-atmosphere-elevation",
+        "g6-geo-result-received-solar-heat",
+        "g6-geo-result-precipitation-types",
+        "g6-geo-result-breeze-monsoon",
+        "g6-geo-result-weather-climate",
+        "g6-geo-result-atmospheric-pressure",
+        "g6-geo-result-wind-application",
+        "g6-geo-result-precipitation-application",
+        "g6-geo-result-air-mass-application",
+        "g6-geo-result-climate-change-source-select",
+        "g6-geo-result-climate-change-source-analysis",
+        "g6-geo-result-geosphere-hazards"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Процессы атмосферы и климат; не прямое чтение розы ветров, тумана, облачности или разновременных средних."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "weather-fieldwork-and-evidence",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-measure-temperature",
+        "g6-geo-result-measure-pressure",
+        "g6-geo-result-measure-wind-speed",
+        "g6-geo-result-measure-wind-direction",
+        "g6-geo-result-weather-data-table",
+        "g6-geo-result-weather-data-graph"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Инструментальные действия и представление результатов; не подменять полевые замеры текстовым вопросом."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "biosphere-and-adaptation",
+      "content_locator": {
+        "section": "152.4.1.3",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4866
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-biosphere-boundaries",
+        "g6-geo-result-organism-adaptation",
+        "g6-geo-result-regional-flora-fauna",
+        "g6-geo-result-compare-biota-zones",
+        "g6-geo-result-human-local-global-geospheres"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Границы, адаптация и разнообразие; не определяет обязательную самостоятельную характеристику растительности участка или профили океана."
+    },
+    {
+      "grade": 6,
+      "level": "basic",
+      "tag": "complexes-cycles-and-soils",
+      "content_locator": {
+        "section": "152.4.1.4",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "result_locator": {
+        "section": "152.8.4",
+        "official_pdf_start_page": 4883
+      },
+      "result_requirement_ids": [
+        "g6-geo-result-natural-complex-links",
+        "g6-geo-result-soil-fertility-concepts",
+        "g6-geo-result-natural-complex-application",
+        "g6-geo-result-matter-cycle",
+        "g6-geo-result-soil-fertility-zones",
+        "g6-geo-result-environmental-solutions",
+        "g6-geo-result-human-local-global-geospheres"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Комплексы, почвы и решение экологических задач; не полевое обследование комплекса или критерии охранных объектов."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "envelope-and-zonality",
+      "content_locator": {
+        "section": "152.5.1.1",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-geographical-envelope-structure",
+        "g7-geo-result-geographical-envelope-properties",
+        "g7-geo-result-recognise-zonality",
+        "g7-geo-result-recognise-rhythmicity",
+        "g7-geo-result-recognise-integrity",
+        "g7-geo-result-diagnose-natural-zones",
+        "g7-geo-result-envelope-processes",
+        "g7-geo-result-nature-components-sources"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Географическая оболочка и закономерности; не требуется конкретная карта природных зон или высотный профиль."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "tectonics-and-spatial-relief",
+      "content_locator": {
+        "section": "152.5.1.2",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-plate-boundary-processes",
+        "g7-geo-result-plates-relief-overlay",
+        "g7-geo-result-spatial-relief-patterns"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Тектоника и картографическая связь с рельефом; не реконструкция конкретного события из текста."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "circulation-and-climate-diagram",
+      "content_locator": {
+        "section": "152.5.1.3",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4867
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-classify-air-masses",
+        "g7-geo-result-classify-climate",
+        "g7-geo-result-tropical-monsoon-origin",
+        "g7-geo-result-trade-wind-origin",
+        "g7-geo-result-westerly-wind-origin",
+        "g7-geo-result-circulation-terms-use",
+        "g7-geo-result-climate-diagram-description",
+        "g7-geo-result-climate-factors-explain",
+        "g7-geo-result-spatial-climate-patterns"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Воздушные массы, погода и климат; климатограмма сама не подтверждает совместный анализ карты и климатограммы."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "ocean-processes",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-ocean-current-types",
+        "g7-geo-result-surface-water-temperature-latitude",
+        "g7-geo-result-surface-salinity-latitude",
+        "g7-geo-result-ocean-temperature-profile",
+        "g7-geo-result-ocean-salinity-profile",
+        "g7-geo-result-ocean-biota-profile"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Течения и профили океана; не объяснение морского льда и уровня, системное сравнение океанов или классификация границ."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "settlement-and-population-indicators",
+      "content_locator": {
+        "section": "152.5.2.1",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-settlement-stages",
+        "g7-geo-result-compare-country-population",
+        "g7-geo-result-compare-density",
+        "g7-geo-result-calculate-density",
+        "g7-geo-result-population-use-case"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Численность и расселение; не отдельные методы учёта и расчёт темпа изменений населения региона."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "cultures-countries-economic-activities",
+      "content_locator": {
+        "section": "152.5.2.2",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4868
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-urban-rural-settlements",
+        "g7-geo-result-major-world-cities",
+        "g7-geo-result-world-religions",
+        "g7-geo-result-national-religions",
+        "g7-geo-result-language-classification",
+        "g7-geo-result-economic-activity-types",
+        "g7-geo-result-country-identification",
+        "g7-geo-result-compare-material-culture",
+        "g7-geo-result-compare-spiritual-culture"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Народы и деятельность; не конкретное сравнение занятости по комплексным картам."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "southern-continents-comparative-profile",
+      "content_locator": {
+        "section": "152.5.3.1",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-objects-card-location",
+        "g7-geo-result-objects-globe-location",
+        "g7-geo-result-spatial-relief-patterns",
+        "g7-geo-result-spatial-climate-patterns",
+        "g7-geo-result-spatial-inland-water-patterns",
+        "g7-geo-result-spatial-biota-patterns",
+        "g7-geo-result-nature-components-sources",
+        "g7-geo-result-compare-nature-population",
+        "g7-geo-result-compare-human-adaptation",
+        "g7-geo-result-explain-territory-nature",
+        "g7-geo-result-explain-territory-population",
+        "g7-geo-result-explain-territory-economy",
+        "g7-geo-result-territorial-source-selection",
+        "g7-geo-result-territorial-source-integration"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Общие действия можно проверять на южных материках; их перечисление не доказывает конкретные сравнения или Антарктиду."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "northern-continents-comparative-profile",
+      "content_locator": {
+        "section": "152.5.3.2",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-objects-card-location",
+        "g7-geo-result-objects-globe-location",
+        "g7-geo-result-spatial-relief-patterns",
+        "g7-geo-result-spatial-climate-patterns",
+        "g7-geo-result-spatial-inland-water-patterns",
+        "g7-geo-result-spatial-biota-patterns",
+        "g7-geo-result-nature-components-sources",
+        "g7-geo-result-compare-nature-population",
+        "g7-geo-result-compare-human-adaptation",
+        "g7-geo-result-explain-territory-nature",
+        "g7-geo-result-explain-territory-population",
+        "g7-geo-result-explain-territory-economy",
+        "g7-geo-result-territorial-source-selection",
+        "g7-geo-result-territorial-source-integration",
+        "g7-geo-result-represent-map",
+        "g7-geo-result-represent-table",
+        "g7-geo-result-represent-graph",
+        "g7-geo-result-represent-description"
+      ],
+      "relationship": "related-only",
+      "editorial_rationale": "Общие действия применимы к северным материкам; не гарантируют заданное сравнение на одной широте или презентацию страны."
+    },
+    {
+      "grade": 7,
+      "level": "basic",
+      "tag": "human-environment-and-global-problems",
+      "content_locator": {
+        "section": "152.5.3.3",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4869
+      },
+      "result_locator": {
+        "section": "152.8.5",
+        "official_pdf_start_page": 4885
+      },
+      "result_requirement_ids": [
+        "g7-geo-result-anthropogenic-geosphere-change",
+        "g7-geo-result-environmental-impact-evaluation",
+        "g7-geo-result-nature-society-local",
+        "g7-geo-result-global-problems-local-regional",
+        "g7-geo-result-international-cooperation"
+      ],
+      "relationship": "matching-focus",
+      "editorial_rationale": "Взаимодействие и международные решения; конкретная организация, цель ООН или объект наследия требуют самостоятельного задания."
+    }
+  ],
+  "new_content_gap_rationales": [
+    {
+      "requirement": "g5-geo-content-phenology-group-planning",
+      "kind": "field",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Результат о фенологической таблице не требует коллективной организации и выполнения наблюдения."
+    },
+    {
+      "requirement": "g5-geo-content-ancient-geographical-worldviews",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "В результатах задан общий анализ путешествий, но не древние представления."
+    },
+    {
+      "requirement": "g5-geo-content-ancient-voyage-evidence",
+      "kind": "written",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Именованные сюжеты и различие статуса свидетельств не следуют из общего умения анализировать источники."
+    },
+    {
+      "requirement": "g5-geo-content-ancient-and-modern-map-comparison",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Прямо названный картографический практикум."
+    },
+    {
+      "requirement": "g5-geo-content-medieval-route-specificity",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Общее описание маршрута не фиксирует обозначенные средневековые корпуса."
+    },
+    {
+      "requirement": "g5-geo-content-routes-to-india",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Тематически заданное сравнение маршрутов и результата не следует из общего locate."
+    },
+    {
+      "requirement": "g5-geo-content-voyage-history-evidence",
+      "kind": "written",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Общий вклад исследователя не различает названные события."
+    },
+    {
+      "requirement": "g5-geo-content-historical-discoveries-outline",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Названный практикум требует пространственных отметок и временной классификации."
+    },
+    {
+      "requirement": "g5-geo-content-twentieth-century-ocean-polar",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.1.2",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4862
+      },
+      "gap_rationale": "Название периода и области исследований выходит за общий итог о вкладе путешественников."
+    },
+    {
+      "requirement": "g5-geo-content-scale-form-conversion",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Расчёт расстояния по готовому масштабу не проверяет формы его записи."
+    },
+    {
+      "requirement": "g5-geo-content-survey-method-choice",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Методы названы в содержании; практическое чтение плана не доказывает выбор способа съёмки."
+    },
+    {
+      "requirement": "g5-geo-content-distance-measure-on-site",
+      "kind": "written",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Способы определения расстояний на местности не совпадают с вычислением по масштабу готового плана; обязательное выполнение отдельной полевой работы из этой строки не выводится."
+    },
+    {
+      "requirement": "g5-geo-content-route-plan-description",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Названный практикум требует связного маршрута, а не одного направления или расстояния."
+    },
+    {
+      "requirement": "g5-geo-content-purpose-specific-plans",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.1",
+        "official_pdf_start_page": 4862,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Отдельная классификация и профессиональная роль."
+    },
+    {
+      "requirement": "g5-geo-content-globe-distance",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Результаты требуют расстояния на плане или карте, а не работу с объёмной моделью."
+    },
+    {
+      "requirement": "g5-geo-content-target-by-coordinate-pair",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Обратная задача отдельно названа в практической работе."
+    },
+    {
+      "requirement": "g5-geo-content-projection-distortion",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Картографическая проекция и искажения отдельны от чтения условных знаков."
+    },
+    {
+      "requirement": "g5-geo-content-elevation-depth-legend",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Распознавание горизонталей на плане не заменяет шкалу физических карт."
+    },
+    {
+      "requirement": "g5-geo-content-atlas-navigation-gis",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.2.2",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Цифровые средства прямо перечислены; распознавание пары координат их не заменяет."
+    },
+    {
+      "requirement": "g5-geo-content-earth-origin-models",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.3",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Образование и геометрия Земли не следуют из смены сезонов."
+    },
+    {
+      "requirement": "g5-geo-content-earth-scale-consequence",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.3",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Динамика суточного освещения не исчерпывает последствия размеров и формы."
+    },
+    {
+      "requirement": "g5-geo-content-illumination-belts",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.3",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Объяснение сезонов не проверяет работу с конкретными границами на модели."
+    },
+    {
+      "requirement": "g5-geo-content-season-latitude-joint-analysis",
+      "kind": "written",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.3",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4863
+      },
+      "gap_rationale": "Конкретная практическая работа требует двух факторов и двух наблюдаемых показателей, а не раздельных зависимостей при фиксированной дате."
+    },
+    {
+      "requirement": "g5-geo-content-earth-depth-probes",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Знать последовательность слоёв недостаточно для различения методов их изучения."
+    },
+    {
+      "requirement": "g5-geo-content-rock-genesis-types",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Генезис пород назван отдельно, существующий атом описывает распознавание."
+    },
+    {
+      "requirement": "g5-geo-content-magnitude-intensity",
+      "kind": "knowledge",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Различение очага и эпицентра не покрывает свойства шкал."
+    },
+    {
+      "requirement": "g5-geo-content-ocean-floor-profile",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Показ материков или крупных форм суши не проверяет структуру дна."
+    },
+    {
+      "requirement": "g5-geo-content-mountain-or-plain-profile",
+      "kind": "map",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Названный практикум требует законченной характеристики, а не указания объекта."
+    },
+    {
+      "requirement": "g5-geo-content-seasonal-combined-observations",
+      "kind": "written",
+      "grade": 5,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.3.4.1",
+        "official_pdf_start_page": 4863,
+        "official_pdf_end_page": 4864
+      },
+      "gap_rationale": "Итоговые таблицы и описания не означают анализ связей в местном практикуме."
+    },
+    {
+      "requirement": "g6-geo-content-ocean-water-thematic-mapping",
+      "kind": "map",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Сопоставление свойств вод не предполагает способы картографического представления."
+    },
+    {
+      "requirement": "g6-geo-content-ocean-pollution-monitoring",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Общие экологические решения не раскрывают методы наблюдения за загрязнением."
+    },
+    {
+      "requirement": "g6-geo-content-ocean-wave-motion",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Результаты проверяют частности, но не сравнение всех названных движений."
+    },
+    {
+      "requirement": "g6-geo-content-lake-basin-genesis",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Классификация объектов гидросферы не гарантирует генетическую классификацию котловин."
+    },
+    {
+      "requirement": "g6-geo-content-lake-outflow-and-feeding",
+      "kind": "map",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Речное питание и общий объект гидросферы не означают режим озера."
+    },
+    {
+      "requirement": "g6-geo-content-major-russian-lake-presentation",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Отдельный результат в форме презентации прямо назван."
+    },
+    {
+      "requirement": "g6-geo-content-local-surface-water-register",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Задаёт конкретный местный продукт сверх общего извлечения сведений о природе."
+    },
+    {
+      "requirement": "g6-geo-content-glacier-types-and-water-professions",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "В результатах гляциология, гидрология и океанология не выделены по специфике работы."
+    },
+    {
+      "requirement": "g6-geo-content-mineral-springs-and-wetlands",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Подземные воды и классы гидросферы не охватывают эти механизмы в явном виде."
+    },
+    {
+      "requirement": "g6-geo-content-water-energy-use",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.1",
+        "official_pdf_start_page": 4864,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Тематическая связь энергии воды с хозяйством отдельно указана в содержании."
+    },
+    {
+      "requirement": "g6-geo-content-average-temperature-by-period",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Вычисление амплитуды не показывает владение средними значениями."
+    },
+    {
+      "requirement": "g6-geo-content-wind-rose",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Наблюдение направления в одну дату не заменяет обобщение многократных наблюдений."
+    },
+    {
+      "requirement": "g6-geo-content-cloud-types-and-fog",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Распознавание осадков не покрывает облачные формы и туман."
+    },
+    {
+      "requirement": "g6-geo-content-weather-chart-symbols",
+      "kind": "map",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Итоговые показатели и полевые замеры сами по себе не проверяют чтение карты погоды."
+    },
+    {
+      "requirement": "g6-geo-content-meteorologist-climatologist",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Профессии и методы длительного мониторинга названы в содержании."
+    },
+    {
+      "requirement": "g6-geo-content-paired-weather-graphs",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.2",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4865
+      },
+      "gap_rationale": "Результат допускает любой эмпирический набор; содержание явно требует два суточных графика."
+    },
+    {
+      "requirement": "g6-geo-content-marine-life-depth-latitude",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.3",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Результаты шестого класса о разных территориях и природных зонах не задают морской вертикальный профиль."
+    },
+    {
+      "requirement": "g6-geo-content-local-vegetation-profile",
+      "kind": "written",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.3",
+        "official_pdf_start_page": 4865,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Назван отдельный практический продукт, не общий пример адаптации."
+    },
+    {
+      "requirement": "g6-geo-content-complex-scale-levels",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.4",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Понятие комплекса без пространственной иерархии не покрывает задачу."
+    },
+    {
+      "requirement": "g6-geo-content-soil-profile-and-protection",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.4",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Понятия почвы и плодородия не проверяют строение профиля и охрану."
+    },
+    {
+      "requirement": "g6-geo-content-protected-areas-unesco",
+      "kind": "knowledge",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.4",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Итоги шестого класса не фиксируют названное различение охранных форм."
+    },
+    {
+      "requirement": "g6-geo-content-local-complex-site-survey",
+      "kind": "field",
+      "grade": 6,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.4.1.4",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Содержание прямо указывает выполнение на местности; письменное объяснение связей этого не доказывает."
+    },
+    {
+      "requirement": "g7-geo-content-zonation-and-altitude-maps",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.1",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Результат о распознавании зональности не требует этих пространственных стимулов."
+    },
+    {
+      "requirement": "g7-geo-content-biotope-conservation-study",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.1",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Сохранение важных биотопов прямо задано как тематическое содержание."
+    },
+    {
+      "requirement": "g7-geo-content-event-text-tectonic-analysis",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.2",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Итоговое определение процессов на границах плит не подразумевает анализ повествовательного источника о событии."
+    },
+    {
+      "requirement": "g7-geo-content-continents-parts-world",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.2",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4866
+      },
+      "gap_rationale": "Положение объектов на карте не гарантирует явную работу с двумя классификациями."
+    },
+    {
+      "requirement": "g7-geo-content-pressure-and-climate-belts",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.3",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Классификация воздушных масс не проверяет картографическое соотнесение поясов."
+    },
+    {
+      "requirement": "g7-geo-content-climate-map-diagram-synthesis",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.3",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Обязательный практикум требует двух типов источников одновременно."
+    },
+    {
+      "requirement": "g7-geo-content-climate-attribution-source-evaluation",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.3",
+        "official_pdf_start_page": 4866,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Общий вывод о последствиях деятельности человека не включает проверку аргументов о причинах."
+    },
+    {
+      "requirement": "g7-geo-content-south-ocean-delineation",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Общие профили океана не требуют различать системы деления акватории."
+    },
+    {
+      "requirement": "g7-geo-content-salinity-water-balance",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Сравнение профиля солёности не требует разделить эти механизмы."
+    },
+    {
+      "requirement": "g7-geo-content-ocean-ice-and-sea-level",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "В итогах о температуре, солёности и жизни эти два процесса отдельно не выделены."
+    },
+    {
+      "requirement": "g7-geo-content-west-east-coast-current-analysis",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Названная работа требует специального пространственного сравнения, а не только типа течения."
+    },
+    {
+      "requirement": "g7-geo-content-compare-two-oceans-multiple-sources",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Ученику нужно составить цельную характеристику акваторий, а не сравнить один океанический показатель."
+    },
+    {
+      "requirement": "g7-geo-content-marine-fisheries-distribution",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.1.4",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Результат об органическом мире океана не рассматривает отдельную хозяйственную деятельность."
+    },
+    {
+      "requirement": "g7-geo-content-population-census-methods",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.2.1",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Сравнение численности не проверяет методы её определения."
+    },
+    {
+      "requirement": "g7-geo-content-population-growth-regions",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.2.1",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4867
+      },
+      "gap_rationale": "Темп изменения — отдельная практическая работа, не статическая численность или плотность."
+    },
+    {
+      "requirement": "g7-geo-content-employment-complex-map",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.2.2",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Опознание вида хозяйства не проверяет именно картографическое сравнение занятости."
+    },
+    {
+      "requirement": "g7-geo-content-historical-cultural-region",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.2.2",
+        "official_pdf_start_page": 4867,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Типы стран и их культурно-историческое районирование не выводятся из религиозной и языковой классификаций."
+    },
+    {
+      "requirement": "g7-geo-content-southern-continents-position-comparison",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.1",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Содержание требует континентальный сравнительный продукт, а не положение одиночного объекта."
+    },
+    {
+      "requirement": "g7-geo-content-southern-continents-climate-comparison",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.1",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Общий климатический результат не предписывает сравнение всех трёх указанных материков."
+    },
+    {
+      "requirement": "g7-geo-content-antarctic-research-role",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.1",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Тематически заданные история и исследовательские задачи Антарктиды отсутствуют как явные результаты."
+    },
+    {
+      "requirement": "g7-geo-content-southern-country-multimap-profile",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.1",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Конкретный страноведческий практикум выступает проверяемым продуктом, которого не задаёт общий результат."
+    },
+    {
+      "requirement": "g7-geo-content-north-america-eurasia-seismic-zones",
+      "kind": "map",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.2",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Общая связь плит и рельефа не гарантирует это сравнительное упражнение."
+    },
+    {
+      "requirement": "g7-geo-content-temperate-same-latitude-case",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.2",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Содержание явно выделяет контролируемое сравнение в умеренном поясе."
+    },
+    {
+      "requirement": "g7-geo-content-natural-zone-components-table",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.2",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Представление данных таблицей в общем виде не фиксирует конкретный набор компонентов и несколько источников."
+    },
+    {
+      "requirement": "g7-geo-content-northern-country-presentation",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.2",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4868
+      },
+      "gap_rationale": "Названа презентационная, а не справочная или тестовая форма работы."
+    },
+    {
+      "requirement": "g7-geo-content-international-environmental-organisations",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.3",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4869
+      },
+      "gap_rationale": "Пример международного сотрудничества сам по себе не проверяет функции названных организаций."
+    },
+    {
+      "requirement": "g7-geo-content-sdg-and-global-problem",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.3",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4869
+      },
+      "gap_rationale": "Цели устойчивого развития отдельно названы в содержании."
+    },
+    {
+      "requirement": "g7-geo-content-unesco-natural-cultural",
+      "kind": "knowledge",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.3",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4869
+      },
+      "gap_rationale": "Общая оценка взаимодействия природы и общества не проверяет это различение."
+    },
+    {
+      "requirement": "g7-geo-content-country-environment-before-after",
+      "kind": "written",
+      "grade": 7,
+      "level": "basic",
+      "content_locator": {
+        "section": "152.5.3.3",
+        "official_pdf_start_page": 4868,
+        "official_pdf_end_page": 4869
+      },
+      "gap_rationale": "Названный практикум требует законченной характеристики конкретной страны, а не общего примера."
+    }
+  ]
+}

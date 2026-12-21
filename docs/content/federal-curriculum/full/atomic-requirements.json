@@ -28456,6 +28456,2638 @@
           "scope_limitation": "Подготовленный текст не заменяет наблюдение выступления и ответа на уточняющий вопрос."
         }
       ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.1.1",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-algebra-result-decimal-to-fraction",
+          "kind": "written",
+          "objective": "Переводить конечную десятичную дробь в обыкновенную запись."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-fraction-to-decimal",
+          "kind": "written",
+          "objective": "Переводить обыкновенную дробь в десятичную и обозначать период, если запись бесконечна."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-natural-integer-rational-sets",
+          "kind": "proof",
+          "objective": "Указывать принадлежность чисел множествам натуральных, целых и рациональных в школьном рассуждении, обосновывая используемые включения."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-positional-notation",
+          "kind": "written",
+          "objective": "Объяснять, как место цифры изменяет её вклад в запись натурального числа."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-compare-and-order-rationals",
+          "kind": "written",
+          "objective": "Сравнивать и упорядочивать рациональные числа, представленные разными способами."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-rational-arithmetic-strategies",
+          "kind": "written",
+          "objective": "Выполнять действия с рациональными числами, выбирая рациональные устные и письменные приёмы."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-positive-integer-powers",
+          "kind": "written",
+          "objective": "Выполнять действия со степенями с натуральными показателями."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-evaluate-fraction-power-expressions",
+          "kind": "written",
+          "objective": "Вычислять числовые выражения с рациональными числами и натуральными степенями, обосновывая выбранный приём."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-compose-applied-numeric-expression",
+          "kind": "written",
+          "objective": "Составлять и оценивать числовое выражение для прикладной или межпредметной задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-round-for-context",
+          "kind": "written",
+          "objective": "Округлять число с заданной точностью или с точностью, уместной по смыслу задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-estimation",
+          "kind": "written",
+          "objective": "Давать прикидку и проверять правдоподобность вычисленного результата."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-arithmetic-word-problems",
+          "kind": "written",
+          "objective": "Решать текстовую задачу арифметически, используя уместные таблицу, схему или чертёж."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-applied-ratio",
+          "kind": "written",
+          "objective": "Решать практическую задачу на отношение величин."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-applied-proportion",
+          "kind": "written",
+          "objective": "Решать практическую задачу на пропорциональность величин."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-applied-percentage",
+          "kind": "written",
+          "objective": "Решать практическую задачу на проценты с указанием исходной величины."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-interpret-applied-result",
+          "kind": "written",
+          "objective": "Проверять решение на соответствие единицам и реальным ограничениям ситуации."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-divisibility-proof",
+          "kind": "proof",
+          "objective": "Обосновывать изученный школьный признак делимости для натурального числа."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-divisibility-use",
+          "kind": "written",
+          "objective": "Выбирать и применять подходящий школьный признак делимости в числовой задаче."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-sum-product-divisibility",
+          "kind": "proof",
+          "objective": "Доказывать или применять простые свойства делимости суммы и произведения учебных целых чисел."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-factor-natural-number",
+          "kind": "written",
+          "objective": "Разлагать небольшое школьное натуральное число на множители для обычной арифметической задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-parity-coprimality",
+          "kind": "knowledge",
+          "objective": "Различать чётные, нечётные числа и взаимно простые пары в школьных примерах."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-gcd-lcm",
+          "kind": "written",
+          "objective": "Находить НОД и НОК небольших учебных чисел и выбирать нужное из них в задаче."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-euclidean-algorithm",
+          "kind": "written",
+          "objective": "Находить НОД небольших учебных целых чисел последовательным делением с остатком."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-remainders",
+          "kind": "written",
+          "objective": "Сопоставлять небольшие учебные целые числа по остатку при делении на заданное число и объяснять использованное свойство."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.1.2",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-algebra-result-algebra-notation",
+          "kind": "knowledge",
+          "objective": "Корректно употреблять алгебраическую терминологию и символику при записи преобразований."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-evaluate-variable-expression",
+          "kind": "written",
+          "objective": "Найти значение буквенного выражения подстановкой."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-identity-recognition",
+          "kind": "knowledge",
+          "objective": "Различать тождество и равенство, верное только для отдельных значений переменных."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-identity-proof",
+          "kind": "proof",
+          "objective": "Доказывать тождество цепочкой равносильных алгебраических преобразований."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-convert-to-polynomial",
+          "kind": "written",
+          "objective": "Преобразовывать целое выражение в многочлен раскрытием скобок и приведением подобных слагаемых."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-add-subtract-polynomials",
+          "kind": "written",
+          "objective": "Складывать и вычитать одночлены и многочлены, корректно применяя правила знаков."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-multiply-polynomials",
+          "kind": "written",
+          "objective": "Перемножать одночлены и многочлены и приводить подобные слагаемые результата."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-binomial-squares",
+          "kind": "written",
+          "objective": "Использовать квадрат суммы или разности при преобразовании или упрощении вычисления."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-binomial-cubes",
+          "kind": "written",
+          "objective": "Использовать куб суммы или разности при преобразовании или упрощении вычисления."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-difference-of-squares",
+          "kind": "written",
+          "objective": "Применять формулу разности квадратов для упрощения выражения."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-sum-or-difference-cubes",
+          "kind": "written",
+          "objective": "Применять формулу суммы или разности кубов для преобразования выражения."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-extract-common-factor",
+          "kind": "written",
+          "objective": "Разлагать многочлен с помощью вынесения общего множителя."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-factor-grouping",
+          "kind": "written",
+          "objective": "Разлагать многочлен группировкой слагаемых."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-factor-by-identity",
+          "kind": "written",
+          "objective": "Разлагать многочлен с помощью подходящей формулы сокращённого умножения."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-polynomial-model-application",
+          "kind": "written",
+          "objective": "Применять преобразование многочлена в математической, межпредметной или прикладной задаче."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-natural-exponent-laws",
+          "kind": "written",
+          "objective": "Преобразовывать буквенные выражения с помощью свойств степеней с натуральным показателем."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.1.3",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-algebra-result-linear-equation-equivalence",
+          "kind": "written",
+          "objective": "Решить линейное уравнение с одной переменной, сохраняя равносильность шагов."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-verify-equation-root",
+          "kind": "written",
+          "objective": "Проверить подстановкой, является ли предложенное число корнем уравнения."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-solution-pairs",
+          "kind": "written",
+          "objective": "Подобрать и подстановкой проверить пары чисел, удовлетворяющие линейному уравнению с двумя переменными."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-two-variable-equation",
+          "kind": "written",
+          "objective": "Построить график линейного уравнения с двумя переменными."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-read-equation-solutions",
+          "kind": "written",
+          "objective": "Получить с графика примеры пар чисел, удовлетворяющих уравнению."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-solve-linear-system-algebra",
+          "kind": "written",
+          "objective": "Решить систему двух линейных уравнений с двумя переменными алгебраическим способом."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-solve-linear-system-graph",
+          "kind": "written",
+          "objective": "Решить систему двух линейных уравнений графически, обосновав выбор общих точек."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-model-with-equation",
+          "kind": "written",
+          "objective": "Составить и решить одно линейное уравнение по тексту задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-model-with-system",
+          "kind": "written",
+          "objective": "Составить и решить систему линейных уравнений по тексту задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-interpret-model-solution",
+          "kind": "written",
+          "objective": "Объяснить смысл найденной переменной или пары значений и проверить соответствие условиям сюжета."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.1.4",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-algebra-result-plot-number-line-points",
+          "kind": "written",
+          "objective": "Отметить точки с заданными координатами на числовой прямой."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-number-line-rays",
+          "kind": "written",
+          "objective": "Изобразить числовой луч с нужным направлением и типом границы."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-number-line-segments",
+          "kind": "written",
+          "objective": "Изобразить отрезок с заданными концами."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-number-line-intervals",
+          "kind": "written",
+          "objective": "Изобразить интервал и правильно показать принадлежность или непринадлежность граничных точек."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-write-number-sets",
+          "kind": "written",
+          "objective": "Задать изображённый числовой промежуток алгебраической записью или неравенством."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-coordinate-plane-points",
+          "kind": "written",
+          "objective": "Отметить на координатной плоскости точки по их заданным координатам."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-plot-linear-function",
+          "kind": "written",
+          "objective": "Построить график линейной функции с правильно выбранными осями и масштабом."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-model-motion-function",
+          "kind": "written",
+          "objective": "Описать функциональную связь между скоростью, временем и расстоянием при указанных условиях."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-model-cost-function",
+          "kind": "written",
+          "objective": "Задать функцию, связывающую цену, количество и стоимость в условиях задачи."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-model-work-function",
+          "kind": "written",
+          "objective": "Описать функциональную связь между производительностью, временем и объёмом работы."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-evaluate-function",
+          "kind": "written",
+          "objective": "Найти значение функции при заданном аргументе."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-read-real-process-graph",
+          "kind": "written",
+          "objective": "Извлечь нужные данные из графика реального процесса с учётом масштаба."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-interpret-real-process-graph",
+          "kind": "written",
+          "objective": "Проинтерпретировать участок, изменение или пересечение на графике в исходном контексте."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-real-graph-zeroes",
+          "kind": "written",
+          "objective": "Интерпретировать нули функции по графику реального процесса."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-real-graph-sign",
+          "kind": "written",
+          "objective": "Выделять промежутки знакопостоянства и объяснять их смысл в задаче."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-real-graph-monotonicity",
+          "kind": "written",
+          "objective": "Определять по реальному графику участки увеличения и уменьшения показателя."
+        },
+        {
+          "id": "g7-math-advanced-algebra-result-real-graph-extreme-values",
+          "kind": "written",
+          "objective": "Определять и истолковывать наибольшее и наименьшее значения показателя на указанном промежутке."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.5.5.1",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-geometry-result-recognize-figures",
+          "kind": "knowledge",
+          "objective": "Распознать изученную геометрическую фигуру на рисунке или по заданным свойствам."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-relative-position",
+          "kind": "knowledge",
+          "objective": "Определить взаимное расположение изученных фигур по чертежу или условию."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-represent-geometry",
+          "kind": "written",
+          "objective": "Выполнить чертёж к геометрической задаче, обозначив данные элементы и их отношения."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-measure-length",
+          "kind": "written",
+          "objective": "Измерить линейную величину подходящим инструментом."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-measure-angle",
+          "kind": "written",
+          "objective": "Измерить угол чертёжным инструментом и записать результат в градусах."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-calculate-segment",
+          "kind": "written",
+          "objective": "Вычислить длину отрезка, опираясь на условия и геометрические отношения."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-calculate-angle",
+          "kind": "written",
+          "objective": "Вычислить величину угла из геометрических условий."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-estimate-linear-size",
+          "kind": "written",
+          "objective": "Приблизительно оценить длину или размеры реального предмета, в том числе природного объекта."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-estimate-angle-size",
+          "kind": "written",
+          "objective": "Дать грубую оценку угла в практической ситуации."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-compare-orders",
+          "kind": "written",
+          "objective": "Сравнить реальные размеры природных или бытовых объектов по порядку величины."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-congruence-triangles",
+          "kind": "proof",
+          "objective": "Установить равенство треугольников по подходящему признаку, явно указав соответствующие элементы."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-isosceles-properties",
+          "kind": "written",
+          "objective": "Применить свойства равнобедренного треугольника, сопоставив равные стороны, углы или связанные элементы."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-isosceles-criteria",
+          "kind": "proof",
+          "objective": "Обосновать, что треугольник равнобедренный, применив уместный признак."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-theorem-reasoning",
+          "kind": "proof",
+          "objective": "Построить связное рассуждение, выводя нужный геометрический факт по условиям и теоремам."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-right-triangle-congruence",
+          "kind": "proof",
+          "objective": "Применить признак равенства прямоугольных треугольников и обосновать, что условия признака выполнены."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-median-to-hypotenuse",
+          "kind": "written",
+          "objective": "Использовать свойство медианы к гипотенузе прямоугольного треугольника в решении задачи."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-parallel-by-transversal",
+          "kind": "proof",
+          "objective": "Доказать параллельность прямых по подходящему отношению углов при секущей."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-parallel-by-equal-distances",
+          "kind": "proof",
+          "objective": "Обосновать параллельность прямых, используя указанное в условии равенство расстояний."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-grid-geometry",
+          "kind": "written",
+          "objective": "Решить геометрическую задачу на клетчатой бумаге с учётом масштаба или координат сетки."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-triangle-angle-sum",
+          "kind": "written",
+          "objective": "Найти числовую или буквенную меру угла с помощью суммы углов треугольника."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-polygon-angle-sum",
+          "kind": "written",
+          "objective": "Найти числовую или буквенную меру угла с помощью суммы углов многоугольника."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-parallel-angle-calculations",
+          "kind": "written",
+          "objective": "Вычислить неизвестные углы, используя свойства углов при двух параллельных прямых и секущей."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-practical-angle",
+          "kind": "written",
+          "objective": "Моделировать практический вопрос об угле подходящей геометрической схемой и найти угол."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-locus-concept",
+          "kind": "knowledge",
+          "objective": "Распознать геометрическое место точек по общему условию для всех его точек."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-bisector-locus",
+          "kind": "knowledge",
+          "objective": "Сформулировать, какое геометрическое место точек образует биссектриса внутри угла."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-perpendicular-bisector-locus",
+          "kind": "knowledge",
+          "objective": "Сформулировать условие равноудалённости, задающее серединный перпендикуляр к отрезку."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-circle-disk-definitions",
+          "kind": "knowledge",
+          "objective": "Сформулировать определения окружности и круга, не смешивая границу с областью."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-chord-diameter-definitions",
+          "kind": "knowledge",
+          "objective": "Сформулировать определения хорды и диаметра и различить их по рисунку."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-apply-circle-properties",
+          "kind": "written",
+          "objective": "Применить свойства круга, окружности, хорды или диаметра в задаче."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-circumcircle-definition",
+          "kind": "knowledge",
+          "objective": "Определить окружность, описанную около треугольника, по прохождению через его вершины."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-find-circumcenter",
+          "kind": "written",
+          "objective": "Найти или построить центр описанной окружности, указав подходящие серединные перпендикуляры."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-bisector-concurrence",
+          "kind": "written",
+          "objective": "Применить факт пересечения биссектрис треугольника в одной точке."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-perpendicular-bisector-concurrence",
+          "kind": "written",
+          "objective": "Применить факт пересечения серединных перпендикуляров треугольника в одной точке."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-tangent-concept",
+          "kind": "knowledge",
+          "objective": "Распознать касательную к окружности и точку касания."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-tangent-radius-perpendicular",
+          "kind": "written",
+          "objective": "Применить перпендикулярность касательной и радиуса в точке касания."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-geometry-inequalities",
+          "kind": "written",
+          "objective": "Применить простое геометрическое неравенство и объяснить, что оно означает в рассматриваемой ситуации."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-compass-straightedge",
+          "kind": "written",
+          "objective": "Выполнить базовое построение циркулем и линейкой и обосновать его корректность."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-locus-reasoning",
+          "kind": "proof",
+          "objective": "Применять условие геометрического места точек в доказательстве, в том числе проверяя нужное направление следования."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-circle-property-proof",
+          "kind": "proof",
+          "objective": "Доказывать изученное свойство окружности, хорды или диаметра."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-bisector-concurrence-proof",
+          "kind": "proof",
+          "objective": "Доказывать, что биссектрисы углов треугольника пересекаются в одной точке."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-perpendicular-bisector-concurrence-proof",
+          "kind": "proof",
+          "objective": "Доказывать, что серединные перпендикуляры к сторонам треугольника пересекаются в одной точке."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-same-point-tangent-proof",
+          "kind": "proof",
+          "objective": "Доказывать равенство отрезков касательных к окружности, проведённых из одной внешней точки."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-same-point-tangent-application",
+          "kind": "written",
+          "objective": "Применять равенство отрезков касательных из одной внешней точки."
+        },
+        {
+          "id": "g7-math-advanced-geometry-result-geometry-inequality-proof",
+          "kind": "proof",
+          "objective": "Доказывать простейшее геометрическое неравенство, объясняя, где выполняются его предпосылки."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.6.5.1",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-statistics-result-read-tables",
+          "kind": "written",
+          "objective": "Прочитать нужные данные в таблице с учётом названий столбцов, строк и единиц."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-read-diagrams",
+          "kind": "written",
+          "objective": "Прочитать значение или сравнить категории по диаграмме с учётом её легенды и шкалы."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-present-table",
+          "kind": "written",
+          "objective": "Представить массив значений в таблице с корректными заголовками и единицами."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-construct-bar-chart",
+          "kind": "written",
+          "objective": "Построить столбчатую диаграмму для данных, выбрав общий масштаб."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-construct-pie-chart",
+          "kind": "written",
+          "objective": "Построить круговую диаграмму по данным и объяснить связь долей с секторами."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-describe-real-data",
+          "kind": "written",
+          "objective": "Описать реальные числовые данные из таблицы, диаграммы или графика, назвав наблюдаемую структуру."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-interpret-real-data",
+          "kind": "written",
+          "objective": "Интерпретировать таблицу, диаграмму или график в контексте исходного сюжета."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-mean",
+          "kind": "written",
+          "objective": "Вычислить среднее арифметическое набора и использовать его для описания данных."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-median",
+          "kind": "written",
+          "objective": "Найти медиану по упорядоченным данным и использовать её для описания набора."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-data-maximum",
+          "kind": "written",
+          "objective": "Найти наибольшее значение и объяснить, что оно означает для рассматриваемых данных."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-data-minimum",
+          "kind": "written",
+          "objective": "Найти наименьшее значение и объяснить, что оно означает для рассматриваемых данных."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-range",
+          "kind": "written",
+          "objective": "Найти размах данных и объяснить его значение как меры различия между крайними наблюдениями."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-random-variability",
+          "kind": "knowledge",
+          "objective": "Распознать случайную изменчивость в школьных примерах с ценами, измерениями или антропометрическими данными."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-statistical-stability",
+          "kind": "knowledge",
+          "objective": "Распознать проявление статистической устойчивости в серии повторных наблюдений, не требуя совпадения отдельных результатов."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-quartiles",
+          "kind": "written",
+          "objective": "Находить квартили массива по согласованному школьному правилу и использовать их для описания данных."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-logical-statements",
+          "kind": "knowledge",
+          "objective": "Отличать высказывание с истинностным значением от вопроса или команды и интерпретировать условное утверждение."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-negate-statement",
+          "kind": "written",
+          "objective": "Формулировать отрицание заданного школьного высказывания, не подменяя его обратным."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-form-conditional",
+          "kind": "written",
+          "objective": "Составлять условное высказывание из данных предпосылок и вывода в школьной или межпредметной задаче."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-properties-versus-criteria",
+          "kind": "knowledge",
+          "objective": "Различать теорему-свойство и теорему-признак по направлению импликации."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-necessary-sufficient",
+          "kind": "written",
+          "objective": "Выделять необходимое либо достаточное условие и объяснять направление следования."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-contradiction-method",
+          "kind": "knowledge",
+          "objective": "Распознавать ход доказательства от противного и объяснять, какая исходная гипотеза приводит к противоречию."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-frequency-data",
+          "kind": "written",
+          "objective": "Вычислять частоты значений и использовать их для описания набора."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-group-data",
+          "kind": "written",
+          "objective": "Группировать числовые данные в интервалы и корректно считать частоты групп."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-construct-histogram",
+          "kind": "written",
+          "objective": "Строить гистограмму сгруппированных данных с правильными границами и выбранной шкалой."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-graph-terms",
+          "kind": "knowledge",
+          "objective": "Различать вершину, ребро, цепь, цикл и путь в графе."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-solve-with-graphs",
+          "kind": "written",
+          "objective": "Представлять отношения задачи школьным графом и находить ответ по нему."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-graph-traversal",
+          "kind": "written",
+          "objective": "Распознавать допустимый обход простого графа и проверять соблюдение правил задачи."
+        },
+        {
+          "id": "g7-math-advanced-statistics-result-directed-graph",
+          "kind": "knowledge",
+          "objective": "Различать направленные и ненаправленные рёбра на рисунке графа."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.2.1",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-algebra-result-number-set-expansion",
+          "kind": "knowledge",
+          "objective": "Объяснять, зачем расширяют знакомые числовые множества, на примерах школьных операций."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-root-concepts",
+          "kind": "knowledge",
+          "objective": "Различать квадратные корни и арифметический квадратный корень."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-irrational-number",
+          "kind": "knowledge",
+          "objective": "Распознавать иррациональное число по подходящему свойству или виду записи."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-compute-estimate-square-root",
+          "kind": "written",
+          "objective": "Находить или оценивать квадратный корень, используя калькулятор там, где он нужен."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-square-root-transform",
+          "kind": "written",
+          "objective": "Преобразовывать выражения со школьными квадратными корнями по их свойствам."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-real-compare",
+          "kind": "written",
+          "objective": "Сравнивать действительные числа, в том числе заданные в разных формах."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-real-rounding",
+          "kind": "written",
+          "objective": "Округлять действительные числа с учётом требуемой точности."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-real-computation",
+          "kind": "written",
+          "objective": "Выполнять вычисления с простыми действительными числами, обозначая допустимые преобразования."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-real-number-line",
+          "kind": "written",
+          "objective": "Изображать действительное число точкой на числовой прямой в заданном масштабе."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-powers-of-ten",
+          "kind": "written",
+          "objective": "Представлять большое или малое число с помощью десятичного множителя и степени десяти."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-measurements-and-rounding",
+          "kind": "written",
+          "objective": "Записывать и округлять реальную величину при переходе между указанными системами измерения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-remainder-class",
+          "kind": "knowledge",
+          "objective": "Интерпретировать два небольших учебных числа с одинаковыми остатками относительно заданного делителя."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-remainders-add-multiply",
+          "kind": "written",
+          "objective": "Находить остатки суммы и произведения небольших учебных чисел по их остаткам."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.2.2",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-algebra-result-rational-domain",
+          "kind": "written",
+          "objective": "Найти область допустимых значений дробно-рационального выражения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-rational-fraction-property",
+          "kind": "written",
+          "objective": "Применить основное свойство рациональной дроби при ненулевом множителе."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-fractions-common-denominator",
+          "kind": "written",
+          "objective": "Привести алгебраические дроби к общему знаменателю, сохраняя исходные ограничения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-algebraic-fractions-add",
+          "kind": "written",
+          "objective": "Сложить алгебраические дроби в допустимой области."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-algebraic-fractions-multiply",
+          "kind": "written",
+          "objective": "Перемножить алгебраические дроби в допустимой области."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-algebraic-fractions-divide",
+          "kind": "written",
+          "objective": "Разделить алгебраические дроби и учесть ненулевое значение делителя."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-rational-identities",
+          "kind": "written",
+          "objective": "Выполнить тождественное преобразование рационального выражения без расширения области определения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-applied-expression-transform",
+          "kind": "written",
+          "objective": "Применить преобразование выражения в математической, межпредметной или прикладной задаче."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-integer-exponent",
+          "kind": "knowledge",
+          "objective": "Интерпретировать степень с целым показателем, включая нулевой и отрицательный случаи на допустимом основании."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-integer-exponent-transform",
+          "kind": "written",
+          "objective": "Преобразовать выражение со степенями с целым показателем."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-radical-domain",
+          "kind": "written",
+          "objective": "Найти допустимые значения переменной в выражении с арифметическими квадратными корнями."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-irrational-expression-transform",
+          "kind": "written",
+          "objective": "Преобразовать иррациональное выражение по свойствам корней и проконтролировать область допустимых значений."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.2.3",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-algebra-result-solve-quadratic-equation",
+          "kind": "written",
+          "objective": "Решить квадратное уравнение и указать все его действительные корни или их отсутствие."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-solve-fractional-rational-equation",
+          "kind": "written",
+          "objective": "Решить изученное дробно-рациональное уравнение и проверить допустимость корней исходного уравнения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-research-equation-roots",
+          "kind": "written",
+          "objective": "Установить, имеются ли решения у уравнения и сколько их, по подходящему аналитическому или графическому признаку."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-research-system-solutions",
+          "kind": "written",
+          "objective": "Установить наличие и количество решений системы, используя в том числе взаимное расположение её графиков."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-build-equation-model",
+          "kind": "written",
+          "objective": "По словесному условию составить уравнение, описывающее нужную связь величин."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-build-system-model",
+          "kind": "written",
+          "objective": "По словесному условию составить систему уравнений, объяснив смысл неизвестных и связей."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-interpret-algebraic-solution",
+          "kind": "written",
+          "objective": "Перевести найденное алгебраическое решение обратно в язык исходной задачи и отсеять недопустимые ответы."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-numeric-inequality-comparison",
+          "kind": "written",
+          "objective": "Использовать свойства числовых неравенств при сравнении величин."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-numeric-inequality-estimate",
+          "kind": "written",
+          "objective": "Оценить величину или выражение с помощью числовых неравенств."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-solve-linear-inequality",
+          "kind": "written",
+          "objective": "Решить линейное неравенство с одной переменной и корректно записать границы."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-solve-linear-inequality-system",
+          "kind": "written",
+          "objective": "Решить систему линейных неравенств как пересечение множеств решений."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-draw-inequality-solutions",
+          "kind": "written",
+          "objective": "Графически показать множество решений одного неравенства с верным типом граничных точек."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-draw-system-of-inequalities",
+          "kind": "written",
+          "objective": "Графически показать множество решений системы неравенств, выделив пересечение."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-linear-equation-parameters",
+          "kind": "written",
+          "objective": "Решить линейное уравнение с параметром с разбором исключительных значений."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-linear-system-parameters",
+          "kind": "written",
+          "objective": "Решить несложную систему линейных уравнений с параметром, раздельно рассматривая случаи разного числа решений."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.2.4",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-algebra-result-function-language",
+          "kind": "knowledge",
+          "objective": "Корректно использовать функциональные обозначения и термины: функция, её аргумент и значение."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-evaluate-function",
+          "kind": "written",
+          "objective": "Найти значение функции при заданном аргументе."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-read-function-properties",
+          "kind": "written",
+          "objective": "Определить заданные свойства функции по готовому графику и объяснить их графические признаки."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-plot-inverse-proportionality",
+          "kind": "written",
+          "objective": "Построить график y=k/x для заданного ненулевого k с учётом разрыва при x=0."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-plot-square",
+          "kind": "written",
+          "objective": "Построить график y=x²."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-plot-cube",
+          "kind": "written",
+          "objective": "Построить график y=x³."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-plot-square-root",
+          "kind": "written",
+          "objective": "Построить график y=√x с учётом области определения."
+        },
+        {
+          "id": "g8-math-advanced-algebra-result-plot-absolute-value",
+          "kind": "written",
+          "objective": "Построить график y=│x│ и согласовать обе ветви с формулой."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.5.5.2",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-geometry-result-quadrilateral-types-elements",
+          "kind": "knowledge",
+          "objective": "Распознавать основной вид четырёхугольника и называть его элементы."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-quadrilateral-property-use",
+          "kind": "written",
+          "objective": "Выбирать и применять свойство четырёхугольника в школьной геометрической задаче."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-parallelogram-properties-and-criteria",
+          "kind": "proof",
+          "objective": "Отличать и доказывать свойства и признаки параллелограмма, применяя их в нужном направлении."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-rhombus-properties-and-criteria",
+          "kind": "proof",
+          "objective": "Отличать и доказывать свойства и признаки ромба в подходящей конфигурации."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-rectangle-properties-and-criteria",
+          "kind": "proof",
+          "objective": "Отличать и доказывать свойства и признаки прямоугольника, обосновывая переходы."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-centroid",
+          "kind": "written",
+          "objective": "Использовать свойства точки пересечения медиан, в том числе отношения частей медианы."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-triangle-midline",
+          "kind": "written",
+          "objective": "Распознать и применить свойства средней линии треугольника."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-trapezoid-midline",
+          "kind": "written",
+          "objective": "Распознать и применить свойства средней линии трапеции."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-thales",
+          "kind": "written",
+          "objective": "Применить теорему Фалеса о равных отрезках на секущей."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-proportional-segments",
+          "kind": "written",
+          "objective": "Применить теорему о пропорциональных отрезках и правильно установить соответствие отрезков."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-practical-segments",
+          "kind": "written",
+          "objective": "Решить практическую задачу с помощью теоремы Фалеса или пропорциональных отрезков."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-central-symmetry",
+          "kind": "written",
+          "objective": "Распознавать центрально-симметричные фигуры и применять их свойства."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-similarity-language",
+          "kind": "knowledge",
+          "objective": "Объяснять подобие треугольников, соответствие элементов и коэффициент подобия."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-similarity-transformation",
+          "kind": "knowledge",
+          "objective": "Распознавать преобразование подобия и отличать его от произвольной деформации фигуры."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-triangle-similarity-criterion",
+          "kind": "proof",
+          "objective": "Установить подобие треугольников по подходящему признаку и обосновать соответствие элементов."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-right-triangle-proportion-proof",
+          "kind": "proof",
+          "objective": "Доказывать пропорциональные отношения в прямоугольном треугольнике."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-right-triangle-proportion-use",
+          "kind": "written",
+          "objective": "Применять пропорциональные отношения для вычисления длин в прямоугольном треугольнике."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-practical-similarity",
+          "kind": "written",
+          "objective": "Строить и использовать модель подобия для решения практической задачи."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-area-formula-triangle",
+          "kind": "proof",
+          "objective": "Выводить простейшие формулы площади треугольника из геометрических построений или свойств."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-area-formula-parallelogram",
+          "kind": "proof",
+          "objective": "Выводить формулу площади параллелограмма."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-area-formula-rhombus",
+          "kind": "proof",
+          "objective": "Выводить простейшую формулу площади ромба с пояснением используемых отношений."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-area-formula-trapezoid",
+          "kind": "proof",
+          "objective": "Выводить формулу площади трапеции."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-triangle-area-methods",
+          "kind": "written",
+          "objective": "Выбирать способ вычисления площади треугольника по имеющимся данным."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-polygonal-area-methods",
+          "kind": "written",
+          "objective": "Вычислять площади многоугольных фигур, используя разбиение или другие подходящие способы."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-similar-figure-areas",
+          "kind": "written",
+          "objective": "Применять отношение площадей подобных фигур, связывая его с линейным коэффициентом."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-practical-area",
+          "kind": "written",
+          "objective": "Решить прикладную задачу на площадь, при необходимости используя калькулятор."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-pythagorean-task",
+          "kind": "written",
+          "objective": "Применить теорему Пифагора для нахождения неизвестной длины."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-pythagorean-practical-model",
+          "kind": "written",
+          "objective": "Смоделировать практический сюжет, построить самостоятельный чертёж и вычислить длины по теореме Пифагора."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-inscribed-central-angle",
+          "kind": "written",
+          "objective": "Распознавать центральный и вписанный углы и применять отношения между ними и дугами."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-tangent-chord-angle",
+          "kind": "written",
+          "objective": "Применять свойство угла между касательной и хордой."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-triangle-inscribed-circumscribed-circle",
+          "kind": "written",
+          "objective": "Распознавать вписанную и описанную окружности треугольника и применять их свойства."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-quadrilateral-inscribed-circumscribed-circle",
+          "kind": "written",
+          "objective": "Распознавать вписанную и описанную окружности четырёхугольника и проверять их геометрические свойства."
+        },
+        {
+          "id": "g8-math-advanced-geometry-result-practical-trigonometry-model",
+          "kind": "written",
+          "objective": "Построить прикладную геометрическую модель и выполнить вычисление с применением тригонометрии."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.6.5.2",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-statistics-result-set-subset",
+          "kind": "knowledge",
+          "objective": "Различать множество, его элемент и подмножество."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-set-union",
+          "kind": "written",
+          "objective": "Найти объединение заданных конечных множеств."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-set-intersection",
+          "kind": "written",
+          "objective": "Найти пересечение заданных конечных множеств."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-organized-enumeration",
+          "kind": "written",
+          "objective": "Перечислять элементы множества перебором без пропусков и повторов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-counting-multiplication",
+          "kind": "written",
+          "objective": "Применять комбинаторное правило умножения для перечисления и подсчёта вариантов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-probability-elementary-outcomes",
+          "kind": "written",
+          "objective": "Найти вероятность события по вероятностям составляющих элементарных исходов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-uniform-probability",
+          "kind": "written",
+          "objective": "Найти вероятность события при равновозможности элементарных исходов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-random-choice",
+          "kind": "knowledge",
+          "objective": "Интерпретировать школьную модель случайного выбора и её явно заданные предпосылки."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-summary-mean",
+          "kind": "written",
+          "objective": "Использовать среднее значение для описания числового массива."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-variance",
+          "kind": "written",
+          "objective": "Вычислять и интерпретировать дисперсию школьного набора."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-standard-deviation",
+          "kind": "written",
+          "objective": "Вычислять и интерпретировать стандартное отклонение в исходных единицах."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-build-scatter-plot",
+          "kind": "written",
+          "objective": "Строить диаграмму рассеивания по парным наблюдениям с корректными осями и масштабом."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-read-scatter-plot",
+          "kind": "written",
+          "objective": "Интерпретировать наблюдаемую связь по диаграмме рассеивания, отличая её от доказанной причинности."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-tree-concept",
+          "kind": "knowledge",
+          "objective": "Распознавать дерево и указывать его вершины и рёбра."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-tree-cross-subject",
+          "kind": "written",
+          "objective": "Использовать структуру дерева для организации решения задачи, в том числе межпредметной."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-event-as-set",
+          "kind": "knowledge",
+          "objective": "Представлять событие как множество элементарных исходов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-event-operations",
+          "kind": "written",
+          "objective": "Выполнять операции над заданными событиями с объяснением состава исходов."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-euler-number-line",
+          "kind": "written",
+          "objective": "Использовать диаграмму Эйлера или числовую прямую в задаче о множествах и событиях."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-probability-addition",
+          "kind": "written",
+          "objective": "Применять формулу сложения вероятностей, корректно учитывая пересечение."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-probability-multiplication",
+          "kind": "written",
+          "objective": "Использовать правило умножения вероятностей в учебной последовательной ситуации."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-probability-tree",
+          "kind": "written",
+          "objective": "Строить дерево случайного опыта и рассчитывать нужную вероятность по его ветвям."
+        },
+        {
+          "id": "g8-math-advanced-statistics-result-event-independence",
+          "kind": "written",
+          "objective": "Распознавать независимые события или обосновывать их независимость по условиям опыта."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3.1",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-root-nth-concept",
+          "kind": "knowledge",
+          "objective": "Интерпретировать корень n-й степени и область допустимости действительного корня в зависимости от чётности n."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-rational-exponent-concept",
+          "kind": "knowledge",
+          "objective": "Интерпретировать степень с рациональным показателем и учитывать ограничения основания."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-calculate-root-nth",
+          "kind": "written",
+          "objective": "Находить значение корня n-й степени, при необходимости используя калькулятор."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-calculate-rational-exponent",
+          "kind": "written",
+          "objective": "Находить значение степени с рациональным показателем и объяснять выбранный способ."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-apply-root-properties",
+          "kind": "written",
+          "objective": "Применять свойства корней n-й степени, контролируя допустимость преобразования."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-apply-rational-exponent-properties",
+          "kind": "written",
+          "objective": "Преобразовывать выражения со степенями с рациональными показателями, сохраняя исходные ограничения."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-use-real-number-system",
+          "kind": "proof",
+          "objective": "Обосновывать шаг школьного рассуждения, используя область действительных чисел и свойства соответствующих подмножеств."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-compare-order-reals",
+          "kind": "written",
+          "objective": "Сравнивать и упорядочивать действительные числа, даже если они записаны в разных формах."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-round-real-number",
+          "kind": "written",
+          "objective": "Округлять действительное число до требуемой точности."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-estimate-calculation",
+          "kind": "written",
+          "objective": "Прикидывать результат вычислений и обосновывать оценку числового выражения."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3.2",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-trinomial-concept",
+          "kind": "knowledge",
+          "objective": "Распознавать квадратный трёхчлен по записи и его коэффициентам."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-trinomial-roots",
+          "kind": "written",
+          "objective": "Находить корни квадратного трёхчлена либо обосновывать их отсутствие."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-factor-quadratic-trinomial",
+          "kind": "written",
+          "objective": "Разлагать квадратный трёхчлен на линейные множители, когда это возможно над действительными числами."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3.3",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-solve-linear-equation",
+          "kind": "written",
+          "objective": "Найти все действительные решения линейного уравнения, включая случай отсутствия решения или тождества, если он предусмотрен условием."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-quadratic-equation",
+          "kind": "written",
+          "objective": "Решить квадратное уравнение и указать все его действительные корни или их отсутствие."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-reducible-equation",
+          "kind": "written",
+          "objective": "Свести уравнение изученного вида к линейному или квадратному и проверить, какие найденные значения отвечают исходному уравнению."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-basic-rational-equation",
+          "kind": "written",
+          "objective": "Решить простейшее дробно-рациональное уравнение, предварительно исключив нули знаменателей."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-linear-system-two-vars",
+          "kind": "written",
+          "objective": "Найти полное множество решений системы двух линейных уравнений с двумя переменными."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-system-one-nonlinear",
+          "kind": "written",
+          "objective": "Решить систему двух уравнений с двумя переменными, где одно уравнение нелинейное, и проверить пары в обоих уравнениях."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-word-problem-equation",
+          "kind": "written",
+          "objective": "Составить и решить уравнение по текстовой задаче, пояснив смысл ответа."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-word-problem-system",
+          "kind": "written",
+          "objective": "Составить и решить систему двух уравнений по текстовой задаче, сопоставив решения с допустимыми значениями величин."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-investigate-equation",
+          "kind": "written",
+          "objective": "Установить по доступным аналитическим или графическим признакам, имеются ли решения у уравнения и сколько их."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-investigate-system",
+          "kind": "written",
+          "objective": "Установить наличие и количество решений системы, в том числе по общим точкам её графиков."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-linear-inequality",
+          "kind": "written",
+          "objective": "Решить линейное неравенство, сохранять или изменять знак в соответствии с преобразованиями."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-quadratic-inequality",
+          "kind": "written",
+          "objective": "Решить квадратное неравенство, правильно учитывая знак трёхчлена и включение его нулей."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-draw-inequality-solution",
+          "kind": "written",
+          "objective": "Изобразить множество решений неравенства на числовой прямой с правильными обозначениями границ."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-write-inequality-solution",
+          "kind": "written",
+          "objective": "Записать множество решений неравенства символами, в том числе промежутками при необходимости."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-linear-inequality-system",
+          "kind": "written",
+          "objective": "Найти пересечение решений в системе линейных неравенств."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-solve-system-with-quadratic",
+          "kind": "written",
+          "objective": "Решить систему неравенств, содержащую квадратное неравенство, учитывая одновременно все ограничения."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-draw-system-inequality-solution",
+          "kind": "written",
+          "objective": "Графически показать множество решений системы неравенств на числовой прямой."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-write-system-inequality-solution",
+          "kind": "written",
+          "objective": "Записать множество решений системы неравенств с помощью математических символов."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-apply-inequality-in-problem",
+          "kind": "written",
+          "objective": "Выбрать или составить неравенство, решающее вопрос задачи, и истолковать полученное множество допустимых значений."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-equation-parameter",
+          "kind": "written",
+          "objective": "Решать несложное квадратное уравнение с параметром, учитывая вырожденные случаи."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-nonlinear-system-parameter",
+          "kind": "written",
+          "objective": "Решать несложную систему нелинейных уравнений с параметром, разграничивая случаи."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-interval-method",
+          "kind": "written",
+          "objective": "Решать школьное неравенство методом интервалов с корректными нулями и исключениями."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-equivalent-transformations-higher-equation",
+          "kind": "proof",
+          "objective": "Обосновывать равносильность преобразований уравнения третьей или четвёртой степени."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-substitution-higher-equation",
+          "kind": "written",
+          "objective": "Использовать замену переменной в уравнении третьей или четвёртой степени и восстанавливать исходные корни."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-higher-equation",
+          "kind": "written",
+          "objective": "Применять графический способ к уравнению третьей или четвёртой степени и обосновывать отбор решений."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-restrict-integer-solutions",
+          "kind": "written",
+          "objective": "Отбирать из найденного множества решения, отвечающие дополнительному условию задачи, например целочисленности."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-word-problem-inequality-system",
+          "kind": "written",
+          "objective": "Составлять и решать неравенство или систему неравенств по текстовому условию."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-analyze-real-model",
+          "kind": "written",
+          "objective": "Проверять применимость уравнения, неравенства или системы к реальной ситуации и интерпретировать ответ."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3.4",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-function-dependence-concepts",
+          "kind": "knowledge",
+          "objective": "Различать зависимость, функцию, аргумент, значение и графическое представление."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-recognize-linear-and-direct",
+          "kind": "knowledge",
+          "objective": "Распознавать линейную функцию и частный случай прямой пропорциональности."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-recognize-inverse-hyperbola",
+          "kind": "knowledge",
+          "objective": "Распознавать обратную пропорциональность и характерный вид гиперболы."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-recognize-quadratic-parabola",
+          "kind": "knowledge",
+          "objective": "Связывать квадратичную функцию с параболой и распознавать её по формуле."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-recognize-piecewise",
+          "kind": "knowledge",
+          "objective": "Распознавать кусочно-заданную функцию и определять применимую ветвь на выбранном промежутке."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-domain-and-range",
+          "kind": "written",
+          "objective": "Определять по графику область определения и множество значений функции."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-zeros-and-sign",
+          "kind": "written",
+          "objective": "Определять по графику нули и интервалы знакопостоянства."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-monotonicity-and-extreme-values",
+          "kind": "written",
+          "objective": "Находить на графике промежутки роста и убывания, а также наибольшее или наименьшее значение на заданном промежутке."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-parity",
+          "kind": "written",
+          "objective": "Устанавливать чётность или нечётность по симметрии графика с учётом области определения."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-asymptotes",
+          "kind": "written",
+          "objective": "Распознавать асимптоту графика в изученной ситуации и обосновывать вывод."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-examples",
+          "kind": "written",
+          "objective": "Приводить пример квадратичной зависимости из быта, физики или геометрии и объяснять переменные."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-coefficients-graph",
+          "kind": "written",
+          "objective": "Определять расположение графика квадратичной функции по её коэффициентам."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-construct-quadratic-graph",
+          "kind": "written",
+          "objective": "Строить график квадратичной функции по опорным точкам и описывать свойства по построению."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-apply-quadratic-properties",
+          "kind": "written",
+          "objective": "Применять свойства квадратичной функции при решении задачи."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-quadratic-graph-transform",
+          "kind": "written",
+          "objective": "На примере квадратичной функции получать график y=a·f(kx+b)+c через преобразования графика y=f(x)."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-graph-real-dependence",
+          "kind": "written",
+          "objective": "Изображать заданную реальную зависимость или процесс по их характеристикам."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.4.5.3.5",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-algebra-result-sequence-progression-concepts",
+          "kind": "knowledge",
+          "objective": "Различать последовательность, арифметическую и геометрическую прогрессии по способу перехода между членами."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-sequence-verbal-table",
+          "kind": "written",
+          "objective": "Задавать последовательность описанием или таблицей с согласованной нумерацией."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-sequence-formula-recursion",
+          "kind": "written",
+          "objective": "Задавать последовательность через формулу n-го члена или рекуррентное правило с начальным значением."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-arithmetic-nth-term",
+          "kind": "written",
+          "objective": "Использовать формулу n-го члена арифметической прогрессии."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-geometric-nth-term",
+          "kind": "written",
+          "objective": "Использовать формулу n-го члена геометрической прогрессии."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-arithmetic-first-n-sum",
+          "kind": "written",
+          "objective": "Находить сумму первых n членов арифметической прогрессии."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-geometric-first-n-sum",
+          "kind": "written",
+          "objective": "Находить сумму первых n членов геометрической прогрессии при подходящих условиях."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-sequence-coordinate-points",
+          "kind": "written",
+          "objective": "Изображать члены последовательности на координатной плоскости набором точек."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-applied-sequences",
+          "kind": "written",
+          "objective": "Решать практическую задачу о последовательности, при необходимости применяя цифровой инструмент."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-finite-infinite-sequences",
+          "kind": "knowledge",
+          "objective": "Распознавать и приводить примеры конечных и бесконечных последовательностей."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-bounded-sequences",
+          "kind": "knowledge",
+          "objective": "Распознавать и приводить пример ограниченной последовательности."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-monotone-sequences",
+          "kind": "knowledge",
+          "objective": "Распознавать и приводить примеры монотонно растущих и убывающих последовательностей."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-convergence-intuition",
+          "kind": "knowledge",
+          "objective": "Объяснять на простом школьном примере, что означает приближение членов последовательности к предельному числу."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-infinite-geometric-sum",
+          "kind": "written",
+          "objective": "Находить сумму бесконечно убывающей геометрической прогрессии при выполнении условий."
+        },
+        {
+          "id": "g9-math-advanced-algebra-result-mathematical-induction",
+          "kind": "proof",
+          "objective": "Применять метод математической индукции, обосновав базу и переход."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.5.5.3",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-geometry-result-acute-trig-functions",
+          "kind": "knowledge",
+          "objective": "Распознавать тригонометрические функции острых углов прямоугольного треугольника."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-solve-right-triangle",
+          "kind": "written",
+          "objective": "Находить элементы прямоугольного треугольника по тригонометрическим соотношениям, для нетабличных углов используя калькулятор."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-reduction-formulas",
+          "kind": "written",
+          "objective": "Применять формулы приведения для получения тригонометрического отношения."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-basic-trig-identity",
+          "kind": "written",
+          "objective": "Использовать основное тригонометрическое тождество, контролируя знак искомого значения."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-sine-theorem-proof",
+          "kind": "proof",
+          "objective": "Доказывать теорему синусов по изученной школьной схеме."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-cosine-theorem-proof",
+          "kind": "proof",
+          "objective": "Доказывать теорему косинусов по изученной школьной схеме."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-apply-sine-theorem",
+          "kind": "written",
+          "objective": "Находить элементы треугольника по теореме синусов, проверяя допустимые конфигурации."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-apply-cosine-theorem",
+          "kind": "written",
+          "objective": "Находить элементы треугольника по теореме косинусов."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-practical-triangle-solution",
+          "kind": "written",
+          "objective": "Применять решение треугольников к практическому сюжету с обоснованием модели."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-triangle-trig-area",
+          "kind": "proof",
+          "objective": "Выводить тригонометрическую формулу площади треугольника и применять её по данным задачи."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-other-trig-areas",
+          "kind": "proof",
+          "objective": "Выводить школьные тригонометрические формулы площади параллелограмма, ромба или трапеции и проверять их применимость."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-heron-formula",
+          "kind": "proof",
+          "objective": "Выводить или обосновывать формулу Герона изученным методом и применять её в расчёте площади."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-convex-quadrilateral-area",
+          "kind": "proof",
+          "objective": "Выводить и применять изученную формулу площади выпуклого четырёхугольника с проверкой условий."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-homothety",
+          "kind": "written",
+          "objective": "Интерпретировать и применять гомотетию в учебной или практической геометрической задаче."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-ceva-theorem",
+          "kind": "written",
+          "objective": "Применять теорему Чевы к задаче о пересечении отрезков в треугольнике."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-menelaus-theorem",
+          "kind": "written",
+          "objective": "Применять теорему Менелая к задаче о коллинеарности точек."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-circle-angle-theorems",
+          "kind": "written",
+          "objective": "Решать задачи на вписанные углы, углы между хордами или секущими, угол между касательной и хордой."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-products-of-chords-proof",
+          "kind": "proof",
+          "objective": "Доказывать и применять теорему о произведении частей пересекающихся хорд."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-products-of-secants-proof",
+          "kind": "proof",
+          "objective": "Доказывать и применять теорему о произведениях отрезков секущих."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-tangent-square-proof",
+          "kind": "proof",
+          "objective": "Доказывать и применять соотношение между квадратом касательной и произведением отрезков секущей."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-plane-coordinates-line",
+          "kind": "written",
+          "objective": "Задавать и читать уравнение прямой в координатной плоскости."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-slope-intercept-meaning",
+          "kind": "written",
+          "objective": "Истолковывать угловой коэффициент и свободный член, связывая наклон с ростом или убыванием."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-parallel-perpendicular-coordinate",
+          "kind": "written",
+          "objective": "Определять параллельность или перпендикулярность прямых методом координат."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-line-intersections",
+          "kind": "written",
+          "objective": "Находить точки пересечения прямых по их уравнениям."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-circle-equation-proof",
+          "kind": "proof",
+          "objective": "Выводить уравнение окружности из условия о постоянном расстоянии до центра."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-circle-line-intersections",
+          "kind": "written",
+          "objective": "Находить точки пересечения окружностей и прямых методом координат."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-point-line-distance",
+          "kind": "written",
+          "objective": "Применять формулу расстояния от точки до прямой, интерпретируя полученную длину."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-parallelogram-coordinate-area",
+          "kind": "written",
+          "objective": "Выражать площадь параллелограмма через координаты и различать её с ориентированной площадью."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-practical-coordinate-method",
+          "kind": "written",
+          "objective": "Строить координатную модель практической геометрической задачи и проверять найденную величину."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-vector-concept-and-interpretation",
+          "kind": "knowledge",
+          "objective": "Интерпретировать плоский вектор и его практический смысл."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-vector-geometric-operations",
+          "kind": "written",
+          "objective": "Выполнять сложение, вычитание и умножение на число геометрически, применяя правила треугольника и параллелограмма."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-vector-coordinate-operations",
+          "kind": "written",
+          "objective": "Выполнять сложение, вычитание и умножение вектора на число по соответствующим координатам."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-plane-basis",
+          "kind": "written",
+          "objective": "Раскладывать плоский вектор по заданному базису и объяснять коэффициенты."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-force-vector-projections",
+          "kind": "written",
+          "objective": "Разложить вектор силы по выбранным направлениям в простейшей безопасной физической задаче."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-dot-product-meaning",
+          "kind": "knowledge",
+          "objective": "Объяснять геометрический смысл скалярного произведения, его связь с проецированием и дистрибутивность."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-dot-product-coordinates",
+          "kind": "written",
+          "objective": "Вычислять скалярное произведение плоских векторов по координатам."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-dot-product-lengths-angles",
+          "kind": "written",
+          "objective": "Применять скалярное произведение для поиска длин и углов в школьной задаче."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-dot-product-applications",
+          "kind": "written",
+          "objective": "Применять скалярное произведение к геометрической, алгебраической или безопасной физической задаче."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-regular-polygon-circle-language",
+          "kind": "knowledge",
+          "objective": "Распознавать правильный многоугольник и интерпретировать длину окружности, дуги, радианную меру и число π."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-circumference-and-arc",
+          "kind": "written",
+          "objective": "Вычислять длину окружности или дуги, согласуя меру центрального угла."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-disk-and-components",
+          "kind": "written",
+          "objective": "Вычислять площадь круга и его изученных частей, в том числе в прикладном сюжете."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-circle-measurement-history",
+          "kind": "knowledge",
+          "objective": "Распознавать исторический пример определения длины окружности или площади круга и объяснять его смысл."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-plane-transformations",
+          "kind": "knowledge",
+          "objective": "Различать преобразование плоскости вообще и движение, сохраняющее расстояния."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-symmetry-rotation-centers",
+          "kind": "written",
+          "objective": "Определять оси или центры симметрии фигуры и центр поворота в заданной конфигурации."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-transform-compositions",
+          "kind": "written",
+          "objective": "Находить результат композиции простейших преобразований плоскости."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-apply-plane-motions",
+          "kind": "written",
+          "objective": "Применять движение плоскости для решения геометрической задачи."
+        },
+        {
+          "id": "g9-math-advanced-geometry-result-applications-similarity-trig",
+          "kind": "written",
+          "objective": "Строить модель реальной ситуации и вычислять нужные величины с помощью подобия или тригонометрии."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "results",
+      "section": "147.6.5.3",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-statistics-result-combinatorial-product",
+          "kind": "written",
+          "objective": "Применять комбинаторное правило умножения для подсчёта вариантов в школьном опыте."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-permutations",
+          "kind": "written",
+          "objective": "Вычислять число перестановок различных элементов в заданной задаче."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-combinations",
+          "kind": "written",
+          "objective": "Вычислять число сочетаний при выборе без учёта порядка."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-pascal-triangle",
+          "kind": "written",
+          "objective": "Применять треугольник Паскаля в комбинаторной задаче или расчёте вероятности."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-geometric-probability-plane",
+          "kind": "written",
+          "objective": "Найти вероятность события при равномерном выборе точки из плоской фигуры через отношение площадей."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-geometric-probability-segment",
+          "kind": "written",
+          "objective": "Найти вероятность события при равномерном выборе точки из отрезка через отношение длин."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-geometric-probability-circle",
+          "kind": "written",
+          "objective": "Найти вероятность события при равномерном выборе точки окружности через отношение длин дуг."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-first-success",
+          "kind": "written",
+          "objective": "Найти вероятность события в серии испытаний до первого успеха."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-bernoulli-probability",
+          "kind": "written",
+          "objective": "Найти вероятность события в серии испытаний Бернулли, учитывая нужные порядки результатов."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-identify-random-variable",
+          "kind": "knowledge",
+          "objective": "Распознавать случайную величину в наблюдаемом явлении и указывать её возможные значения."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-distribution-meaning",
+          "kind": "knowledge",
+          "objective": "Интерпретировать распределение вероятностей значений случайной величины."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-construct-distribution",
+          "kind": "written",
+          "objective": "Строить распределение значений случайной величины в изученном опыте и проверять сумму вероятностей."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-expectation",
+          "kind": "written",
+          "objective": "Находить математическое ожидание случайной величины по её распределению."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-variance",
+          "kind": "written",
+          "objective": "Находить дисперсию случайной величины по её распределению."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-apply-distribution-statistics",
+          "kind": "written",
+          "objective": "Использовать числовые характеристики изученного распределения для ответа на вопрос школьной задачи."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-large-numbers-frequency",
+          "kind": "knowledge",
+          "objective": "Объяснять, как закон больших чисел связывает частоту и вероятность в повторных опытах, не смешивая закономерность с точной гарантией."
+        },
+        {
+          "id": "g9-math-advanced-statistics-result-large-numbers-context",
+          "kind": "written",
+          "objective": "Приводить и объяснять пример роли закона больших чисел в природе или обществе."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.1.1",
+      "requirements": [
+        {
+          "id": "g5-geo-content-phenology-group-planning",
+          "kind": "field",
+          "objective": "Согласовать в группе объект, сроки и распределение ролей для сезонного наблюдения, а затем провести назначенную часть работы."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.1.2",
+      "requirements": [
+        {
+          "id": "g5-geo-content-ancient-geographical-worldviews",
+          "kind": "knowledge",
+          "objective": "Различить по одному конкретному признаку географические представления древних китайских, египетских, греческих или римских авторов."
+        },
+        {
+          "id": "g5-geo-content-ancient-voyage-evidence",
+          "kind": "written",
+          "objective": "Сопоставить путешествие Пифея, сведения о финикийском плавании и современную реконструкцию Хейердала, различив источник и экспериментальную модель."
+        },
+        {
+          "id": "g5-geo-content-ancient-and-modern-map-comparison",
+          "kind": "map",
+          "objective": "По материалам с легендой сравнить карту Эратосфена, карту Птолемея и современную карту по одинаковым признакам."
+        },
+        {
+          "id": "g5-geo-content-medieval-route-specificity",
+          "kind": "map",
+          "objective": "Проследить на карте заданные маршруты викингов, арабских или русских исследователей и развести азиатские маршруты Марко Поло и Афанасия Никитина."
+        },
+        {
+          "id": "g5-geo-content-routes-to-india",
+          "kind": "map",
+          "objective": "На карте различить изученные пути в Индию, включая западную попытку, приведшую экспедицию Колумба к Америке."
+        },
+        {
+          "id": "g5-geo-content-voyage-history-evidence",
+          "kind": "written",
+          "objective": "Сопоставить поиск Южной Земли, первое российское кругосветное плавание и экспедицию Беллинсгаузена и Лазарева как отдельные сюжеты с разными маршрутами и результатами."
+        },
+        {
+          "id": "g5-geo-content-historical-discoveries-outline",
+          "kind": "map",
+          "objective": "Нанести на контурную карту объекты заданных периодов открытий и закодировать периоды в легенде."
+        },
+        {
+          "id": "g5-geo-content-twentieth-century-ocean-polar",
+          "kind": "knowledge",
+          "objective": "Различить цели изученных полярных и океанографических исследований XX века и привести один пример современного направления."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.2.1",
+      "requirements": [
+        {
+          "id": "g5-geo-content-scale-form-conversion",
+          "kind": "knowledge",
+          "objective": "Соотнести численный, именованный и линейный масштабы и перевести значение между формами."
+        },
+        {
+          "id": "g5-geo-content-survey-method-choice",
+          "kind": "knowledge",
+          "objective": "Различить глазомерную, полярную и маршрутную съёмку и подобрать способ к заданной обстановке."
+        },
+        {
+          "id": "g5-geo-content-distance-measure-on-site",
+          "kind": "written",
+          "objective": "Выбрать способ измерения расстояния на местности и по исходным замерам рассчитать длину выбранного отрезка."
+        },
+        {
+          "id": "g5-geo-content-route-plan-description",
+          "kind": "map",
+          "objective": "По плану составить инструкцию маршрута с поворотами, ориентирами и длинами участков."
+        },
+        {
+          "id": "g5-geo-content-purpose-specific-plans",
+          "kind": "knowledge",
+          "objective": "Выбрать городской, туристический, исторический или транспортный план либо цифровой слой под заданную цель; назвать, какую информацию ищет топограф."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.2.2",
+      "requirements": [
+        {
+          "id": "g5-geo-content-globe-distance",
+          "kind": "map",
+          "objective": "Определить длину пути на глобусе с использованием его масштаба или явно размеченной линии."
+        },
+        {
+          "id": "g5-geo-content-target-by-coordinate-pair",
+          "kind": "map",
+          "objective": "Найти объект по заданной паре широты и долготы, а не только считывать координаты известного объекта."
+        },
+        {
+          "id": "g5-geo-content-projection-distortion",
+          "kind": "knowledge",
+          "objective": "Сравнить глобус с плоской картой и на простом примере показать, почему проекция неизбежно искажает часть свойств."
+        },
+        {
+          "id": "g5-geo-content-elevation-depth-legend",
+          "kind": "map",
+          "objective": "По шкале высот и глубин физической карты определить диапазон значений для суши и дна океана."
+        },
+        {
+          "id": "g5-geo-content-atlas-navigation-gis",
+          "kind": "knowledge",
+          "objective": "Различить назначение атласа, спутниковой навигации и ГИС и выбрать инструмент под бытовую географическую задачу."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.3",
+      "requirements": [
+        {
+          "id": "g5-geo-content-earth-origin-models",
+          "kind": "knowledge",
+          "objective": "Назвать изученную гипотезу образования Земли и отличить объяснительную гипотезу от наблюдаемой формы планеты."
+        },
+        {
+          "id": "g5-geo-content-earth-scale-consequence",
+          "kind": "knowledge",
+          "objective": "Объяснить одно географическое следствие формы или размеров Земли на простой модели."
+        },
+        {
+          "id": "g5-geo-content-illumination-belts",
+          "kind": "map",
+          "objective": "Показать тропики и полярные круги и соотнести их с поясами освещённости."
+        },
+        {
+          "id": "g5-geo-content-season-latitude-joint-analysis",
+          "kind": "written",
+          "objective": "По таблице городов России для нескольких дат различить сезонный эффект и эффект широты одновременно для высоты Солнца и длины дня."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "152.3.4.1",
+      "requirements": [
+        {
+          "id": "g5-geo-content-earth-depth-probes",
+          "kind": "knowledge",
+          "objective": "Объяснить, как косвенные данные, например прохождение сейсмических волн, помогают судить о внутренних слоях Земли."
+        },
+        {
+          "id": "g5-geo-content-rock-genesis-types",
+          "kind": "knowledge",
+          "objective": "Различить три группы пород по процессу образования, а не только распознать знакомый образец."
+        },
+        {
+          "id": "g5-geo-content-magnitude-intensity",
+          "kind": "knowledge",
+          "objective": "Различить оценку источника землетрясения и его местных проявлений по примеру двух пунктов наблюдения."
+        },
+        {
+          "id": "g5-geo-content-ocean-floor-profile",
+          "kind": "map",
+          "objective": "Распознать на профиле подводную окраину материка, ложе океана и срединный хребет."
+        },
+        {
+          "id": "g5-geo-content-mountain-or-plain-profile",
+          "kind": "map",
+          "objective": "По физической карте описать положение, протяжённость и диапазон высот заданной горной системы или равнины."
+        },
+        {
+          "id": "g5-geo-content-seasonal-combined-observations",
+          "kind": "written",
+          "objective": "По местному журналу сопоставить сезонные изменения освещения, температуры, вод или организмов и разделить наблюдение и объяснение."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "152.4.1.1",
+      "requirements": [
+        {
+          "id": "g6-geo-content-ocean-water-thematic-mapping",
+          "kind": "map",
+          "objective": "Различить способы показа температуры, солёности и течений на картах океана и извлечь сведения из условных обозначений."
+        },
+        {
+          "id": "g6-geo-content-ocean-pollution-monitoring",
+          "kind": "written",
+          "objective": "Выбрать способ наблюдения загрязнения океана и указать, какие замеры или космические данные позволяют проверить изменение."
+        },
+        {
+          "id": "g6-geo-content-ocean-wave-motion",
+          "kind": "knowledge",
+          "objective": "Различить поверхностное волнение, течение и прилив по характеру движения воды."
+        },
+        {
+          "id": "g6-geo-content-lake-basin-genesis",
+          "kind": "knowledge",
+          "objective": "Определить происхождение условной озёрной котловины по наблюдаемым признакам."
+        },
+        {
+          "id": "g6-geo-content-lake-outflow-and-feeding",
+          "kind": "map",
+          "objective": "По схеме бассейна различить сточное и бессточное озеро и назвать показанные источники питания."
+        },
+        {
+          "id": "g6-geo-content-major-russian-lake-presentation",
+          "kind": "written",
+          "objective": "Представить крупное озеро России по плану: положение и бассейн, происхождение, питание и значение; сослаться на карту."
+        },
+        {
+          "id": "g6-geo-content-local-surface-water-register",
+          "kind": "written",
+          "objective": "Составить перечень поверхностных вод своего края и систематизировать его в таблице с источником каждого примера."
+        },
+        {
+          "id": "g6-geo-content-glacier-types-and-water-professions",
+          "kind": "knowledge",
+          "objective": "Различить горный и покровный ледник и соотнести обследование льда, рек и океана с соответствующими профессиями."
+        },
+        {
+          "id": "g6-geo-content-mineral-springs-and-wetlands",
+          "kind": "knowledge",
+          "objective": "Распознать условия появления минерального источника и заболачивания на разных типовых примерах."
+        },
+        {
+          "id": "g6-geo-content-water-energy-use",
+          "kind": "knowledge",
+          "objective": "Привести пример использования человеком энергии водного потока и назвать необходимое местное условие."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "152.4.1.2",
+      "requirements": [
+        {
+          "id": "g6-geo-content-average-temperature-by-period",
+          "kind": "written",
+          "objective": "Рассчитать среднесуточную, среднемесячную или среднегодовую температуру по сопоставимому ряду, указав период."
+        },
+        {
+          "id": "g6-geo-content-wind-rose",
+          "kind": "written",
+          "objective": "Построить или прочитать розу ветров по повторяемости направлений и назвать господствующее направление за заданный период."
+        },
+        {
+          "id": "g6-geo-content-cloud-types-and-fog",
+          "kind": "knowledge",
+          "objective": "Различить изученные формы облачности и приземный туман в описанных условиях."
+        },
+        {
+          "id": "g6-geo-content-weather-chart-symbols",
+          "kind": "map",
+          "objective": "Расшифровать основные знаки метеорологической карты и восстановить наблюдаемые условия указанного пункта."
+        },
+        {
+          "id": "g6-geo-content-meteorologist-climatologist",
+          "kind": "knowledge",
+          "objective": "Различить профессиональные задачи метеоролога и климатолога по горизонту времени и характеру данных."
+        },
+        {
+          "id": "g6-geo-content-paired-weather-graphs",
+          "kind": "written",
+          "objective": "Сопоставить графики температуры и относительной влажности за одни сутки, указав интервалы и предел обнаруженной связи."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "152.4.1.3",
+      "requirements": [
+        {
+          "id": "g6-geo-content-marine-life-depth-latitude",
+          "kind": "written",
+          "objective": "Объяснить изменение состава жизни в океане при различной широте и глубине по профильным данным."
+        },
+        {
+          "id": "g6-geo-content-local-vegetation-profile",
+          "kind": "written",
+          "objective": "Охарактеризовать растительность конкретного участка своего края, приложив зафиксированные наблюдения или проверяемый местный источник."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "152.4.1.4",
+      "requirements": [
+        {
+          "id": "g6-geo-content-complex-scale-levels",
+          "kind": "knowledge",
+          "objective": "Распределить примеры природных комплексов по глобальному, региональному и локальному масштабам."
+        },
+        {
+          "id": "g6-geo-content-soil-profile-and-protection",
+          "kind": "knowledge",
+          "objective": "Распознать изученные части почвенного профиля и сопоставить угрозу для почвы со способом охраны."
+        },
+        {
+          "id": "g6-geo-content-protected-areas-unesco",
+          "kind": "knowledge",
+          "objective": "Различить природную охраняемую территорию и объект Всемирного наследия по основаниям статуса."
+        },
+        {
+          "id": "g6-geo-content-local-complex-site-survey",
+          "kind": "field",
+          "objective": "На местности охарактеризовать локальный природный комплекс по заранее установленному плану с документированием компонентов и их связей."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.1.1",
+      "requirements": [
+        {
+          "id": "g7-geo-content-zonation-and-altitude-maps",
+          "kind": "map",
+          "objective": "Выявить широтную зональность на карте природных зон и отличить её от высотной поясности по профилю."
+        },
+        {
+          "id": "g7-geo-content-biotope-conservation-study",
+          "kind": "written",
+          "objective": "По материалу современного исследования определить охраняемый биотоп, угрозу и способ проверки меры охраны."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.1.2",
+      "requirements": [
+        {
+          "id": "g7-geo-content-event-text-tectonic-analysis",
+          "kind": "written",
+          "objective": "Из текста о конкретном вулканическом или сейсмическом событии извлечь признаки и объяснить их тектоническим механизмом."
+        },
+        {
+          "id": "g7-geo-content-continents-parts-world",
+          "kind": "map",
+          "objective": "Различить на карте материки и части света, обозначив случай несовпадения этих делений."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.1.3",
+      "requirements": [
+        {
+          "id": "g7-geo-content-pressure-and-climate-belts",
+          "kind": "map",
+          "objective": "Сопоставить широтные пояса атмосферного давления и основные или переходные климатические пояса по тематическим картам."
+        },
+        {
+          "id": "g7-geo-content-climate-map-diagram-synthesis",
+          "kind": "map",
+          "objective": "Согласовать вывод из климатограммы с климатической картой той же территории и объяснить расхождение, если оно возникает."
+        },
+        {
+          "id": "g7-geo-content-climate-attribution-source-evaluation",
+          "kind": "written",
+          "objective": "Сопоставить доказательства о природных и антропогенных причинах климатических изменений, отличая гипотезу от подтверждённого вывода."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.1.4",
+      "requirements": [
+        {
+          "id": "g7-geo-content-south-ocean-delineation",
+          "kind": "knowledge",
+          "objective": "Объяснить, почему в источниках могут различаться выделение и границы Южного океана."
+        },
+        {
+          "id": "g7-geo-content-salinity-water-balance",
+          "kind": "written",
+          "objective": "Объяснить пространственное различие измеренной солёности через испарение, осадки и приток пресной воды."
+        },
+        {
+          "id": "g7-geo-content-ocean-ice-and-sea-level",
+          "kind": "knowledge",
+          "objective": "Различить причины и следствия изменения морской ледовитости и изменения уровня океана."
+        },
+        {
+          "id": "g7-geo-content-west-east-coast-current-analysis",
+          "kind": "map",
+          "objective": "На карте выявить характер течений у западных и восточных побережий и сопоставить его с картой солёности."
+        },
+        {
+          "id": "g7-geo-content-compare-two-oceans-multiple-sources",
+          "kind": "written",
+          "objective": "Сравнить два океана по общему плану на нескольких источниках, не смешивая условия наблюдений."
+        },
+        {
+          "id": "g7-geo-content-marine-fisheries-distribution",
+          "kind": "map",
+          "objective": "По карте основных районов рыболовства и природным слоям выдвинуть проверяемое объяснение их размещения."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.2.1",
+      "requirements": [
+        {
+          "id": "g7-geo-content-population-census-methods",
+          "kind": "knowledge",
+          "objective": "Различить перепись и статистическую оценку численности по происхождению и периоду данных."
+        },
+        {
+          "id": "g7-geo-content-population-growth-regions",
+          "kind": "written",
+          "objective": "Вычислить сопоставимые темпы изменения населения двух регионов и отделить темп от абсолютной прибавки."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.2.2",
+      "requirements": [
+        {
+          "id": "g7-geo-content-employment-complex-map",
+          "kind": "map",
+          "objective": "По комплексным картам сравнить структуру занятости двух стран, используя обозначения отраслей и общий показатель."
+        },
+        {
+          "id": "g7-geo-content-historical-cultural-region",
+          "kind": "knowledge",
+          "objective": "Определить основания группировки стран в культурно-исторический регион, не сводя их к одному языку или религии."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.3.1",
+      "requirements": [
+        {
+          "id": "g7-geo-content-southern-continents-position-comparison",
+          "kind": "map",
+          "objective": "Сопоставить положение двух южных материков по экватору, тропикам, океанам и широтному охвату."
+        },
+        {
+          "id": "g7-geo-content-southern-continents-climate-comparison",
+          "kind": "written",
+          "objective": "Сравнить климат Африки, Южной Америки и Австралии по одному плану и объяснить годовой ход температуры и осадков в выбранном экваториальном примере."
+        },
+        {
+          "id": "g7-geo-content-antarctic-research-role",
+          "kind": "written",
+          "objective": "Хронологически и по целям различить открытие, международные исследования XX–XXI веков и современные работы в Антарктиде, указав российский вклад."
+        },
+        {
+          "id": "g7-geo-content-southern-country-multimap-profile",
+          "kind": "map",
+          "objective": "Описать Австралию или страну Африки либо Южной Америки по нескольким картам и объяснить факторы расселения."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.3.2",
+      "requirements": [
+        {
+          "id": "g7-geo-content-north-america-eurasia-seismic-zones",
+          "kind": "map",
+          "objective": "Сопоставить конкретные зоны современного вулканизма и землетрясений Северной Америки и Евразии по тектоническим источникам."
+        },
+        {
+          "id": "g7-geo-content-temperate-same-latitude-case",
+          "kind": "written",
+          "objective": "По климатическим материалам двух территорий одной широты объяснить различие климатов при фиксированной широте."
+        },
+        {
+          "id": "g7-geo-content-natural-zone-components-table",
+          "kind": "written",
+          "objective": "По нескольким источникам составить сравнительно читаемую таблицу компонентов одной природной зоны."
+        },
+        {
+          "id": "g7-geo-content-northern-country-presentation",
+          "kind": "written",
+          "objective": "Представить страну Северной Америки или Евразии для заданной аудитории, обосновав географический профиль картами и источниками."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "152.5.3.3",
+      "requirements": [
+        {
+          "id": "g7-geo-content-international-environmental-organisations",
+          "kind": "knowledge",
+          "objective": "Соотнести Международный союз охраны природы, Международную гидрографическую организацию и ЮНЕСКО с характерными задачами."
+        },
+        {
+          "id": "g7-geo-content-sdg-and-global-problem",
+          "kind": "written",
+          "objective": "Соотнести географическое проявление глобальной проблемы с подходящей целью ООН и предложить показатель прогресса."
+        },
+        {
+          "id": "g7-geo-content-unesco-natural-cultural",
+          "kind": "knowledge",
+          "objective": "Различить природный и культурный объект Всемирного наследия по основаниям включения в перечень."
+        },
+        {
+          "id": "g7-geo-content-country-environment-before-after",
+          "kind": "written",
+          "objective": "На материалах по одной стране сопоставить состояние природных компонентов до и после деятельности человека и отделить запись изменения от гипотезы о причине."
+        }
+      ]
     }
   ]
 }

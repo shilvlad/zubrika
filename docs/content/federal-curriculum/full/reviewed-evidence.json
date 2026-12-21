@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "subject": "mathematics",
+    "grade": 10,
+    "level": "basic",
+    "section": "111.8.4.1",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g10-mathematics-practice-plane-common-line",
+    "requirement": "g10-math-geometry-result-stereometry-axioms",
+    "revision": 1,
+    "artifact_sha256": "150febe496dd69e1e7ec00c9d1a53f33a1c6beeb26dd515a57720189a9549ae3",
+    "review_notes": "Независимо проверены оба включения и применимость аксиом для двух различных плоскостей."
+  },
+  {
+    "subject": "mathematics",
+    "grade": 10,
+    "level": "basic",
+    "section": "111.8.4.1",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g10-mathematics-practice-cube-section-traces",
+    "requirement": "g10-math-geometry-result-trace-method-reasoning",
+    "revision": 1,
+    "artifact_sha256": "1166242a49278aad24cb42816d6a1ec3e2bb9dbc69694e63622f404851e8d416",
+    "review_notes": "Проверены три следа, границы сечения и обоснование методом координат; не засчитывается отдельный навык выполнения чертежей."
+  },
+  {
+    "subject": "mathematics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "112.7.4.1.2",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g10-mathematics-advanced-practice-radical-equivalence",
+    "requirement": "g10-math-advanced-algebra-result-equivalent-equations",
+    "revision": 1,
+    "artifact_sha256": "412573973909c45a3757d600ff783fa2c9a1bfcbac5a745f238227f246c21e2a",
+    "review_notes": "Проверены обратимость перехода на допустимой области, корни квадратного уравнения и исключение −1."
+  },
+  {
+    "subject": "mathematics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "112.8.4",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g10-mathematics-advanced-practice-parallel-lines-planes",
+    "requirement": "g10-math-advanced-geometry-result-advanced-geometry-proof",
+    "revision": 1,
+    "artifact_sha256": "b468e8837cecd8456b54484a6bc02c4931cc5a8d810e3373c49df6a47c981380",
+    "review_notes": "Проверены построение общей плоскости без кругового аргумента и отсутствие общей точки."
+  },
+  {
+    "subject": "mathematics",
+    "grade": 11,
+    "level": "basic",
+    "section": "111.8.4.2",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-mathematics-practice-sphere-parallel-section",
+    "requirement": "g11-math-geometry-result-standard-geometric-proof",
+    "revision": 1,
+    "artifact_sha256": "5fea8fef584ba11c0bfa459925eb85be110e7774dd4250c189c83f55736bd763",
+    "review_notes": "Проверены круговое сечение, обратное включение, радиус 12 см и площадь 144π см²."
+  },
+  {
+    "subject": "mathematics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "112.7.4.2.2",
+    "kind": "proof",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-mathematics-advanced-practice-system-square-consequence",
+    "requirement": "g11-math-advanced-algebra-result-equivalence-versus-consequence-system",
+    "revision": 1,
+    "artifact_sha256": "1428b2e1f2ec93298ab765ea8c9d1961c86f41934d6e9a71e4dc3d88667f2064",
+    "review_notes": "Проверены оба множества упорядоченных пар и причина появления решений со знаком суммы −1."
+  }
+]
