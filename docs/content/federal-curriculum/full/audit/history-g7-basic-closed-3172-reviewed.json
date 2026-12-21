@@ -1,0 +1,667 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Действующий исходный материал 7 класса не изменён; публикация не выполнена.",
+  "independent_review": [
+    {
+      "artifact": "g7-history-fop-3172-crown-and-consent",
+      "requirement": "g7-hist-content-absolute-estates",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "монархии",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "Château de Versailles, Louis XIV",
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+          "locator": "Centralized monarchical state, regency and personal rule"
+        },
+        {
+          "title": "UK Parliament, Bill of Rights (1689)",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/",
+          "locator": "Official Act and parliamentary consent to taxation"
+        }
+      ],
+      "candidate_hash": "3b7a9cd0f4ce3a17283c711c48e77b9e0d7e6d4f3c0fac5c74b05fdc4e3eff7d",
+      "artifact_sha256": "3b7a9cd0f4ce3a17283c711c48e77b9e0d7e6d4f3c0fac5c74b05fdc4e3eff7d",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать абсолютизм и сословное представительство как формы политической организации.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4710, §150.5.1.3. Версаль подтверждает личное правление и сосредоточенность власти; парламентский акт 1689 ограничивает сбор средств без согласия парламента. Вывод касается распределения власти, не отмены института монархии.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Во Франции Людовик XIV сосредоточивал управление при короне; в Англии после Билля сбор средств по королевской прерогативе без согласия парламента был незаконным.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-indulgences-and-princes",
+      "requirement": "g7-hist-content-reformation-luther",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "Реформация",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "The Met, Central Europe 1400–1600",
+          "url": "https://www.metmuseum.org/ko/toah/ht/08/euwc",
+          "locator": "Luther’s protest; development of princely support and confessional politics"
+        },
+        {
+          "title": "The Met, The Reformation",
+          "url": "https://www.metmuseum.org/it/essays/the-reformation",
+          "locator": "Indulgences, print dissemination, Calvin and Protestant/Catholic division"
+        }
+      ],
+      "candidate_hash": "145d8ac3fc996b0d6dbc59ec512062a56b5057cf7e0313e4eb5e2a48fb9941ee",
+      "artifact_sha256": "145d8ac3fc996b0d6dbc59ec512062a56b5057cf7e0313e4eb5e2a48fb9941ee",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Объяснять причины Реформации и связывать выступление Лютера с религиозными и социальными изменениями в Германии.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4710, §150.5.1.3. Музейные страницы подтверждают религиозное начало и политические последствия. Ключ требует связать печатное расширение аудитории с поддержкой лишь части князей и с вопросом власти, не с созданием единого государства.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Критика церковной практики получила широкое печатное распространение и поддержку части князей, для которых устройство церкви было связано с политической властью.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-three-church-currents",
+      "requirement": "g7-hist-content-reformation-branches",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "Контрреформация",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "The Met, Central Europe 1400–1600",
+          "url": "https://www.metmuseum.org/ko/toah/ht/08/euwc",
+          "locator": "Luther’s protest; development of princely support and confessional politics"
+        },
+        {
+          "title": "The Met, The Reformation",
+          "url": "https://www.metmuseum.org/it/essays/the-reformation",
+          "locator": "Indulgences, print dissemination, Calvin and Protestant/Catholic division"
+        },
+        {
+          "title": "The Met, Venice and Northern Italy 1400–1600",
+          "url": "https://www.metmuseum.org/fr/toah/ht/08/eustn",
+          "locator": "Council of Trent and Catholic reform"
+        }
+      ],
+      "candidate_hash": "7158ba21875331dec4b1a5d6cce6b09442d12364e4dea7930f5d433296d8276d",
+      "artifact_sha256": "7158ba21875331dec4b1a5d6cce6b09442d12364e4dea7930f5d433296d8276d",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать течения Реформации и меры католического ответа на неё.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4710, §150.5.1.3. Лютеранская и реформатская традиции отличены, как и католический ответ; уточнение, что Тридент и реформировал внутренние порядки, и подтвердил католическую доктрину, точно.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Лютер — лютеранство; Кальвин — реформатская традиция; Тридентский собор — католическая реформа и подтверждение католического вероучения.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-nantes-conditional-guarantees",
+      "requirement": "g7-hist-content-huguenots",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "Нантский эдикт",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "Archives nationales, Édit de Nantes historical authority",
+          "url": "https://rdf.archives-nationales.culture.gouv.fr/garance/entities/place/FRAN_RI_025-d3nza8wi03-1do2qvdqoo0gk/",
+          "locator": "1598 settlement by Henri IV and guarantees for Protestants"
+        }
+      ],
+      "candidate_hash": "55e464964ca4dadbc280ed318f4e49f7557e129d6b731f7a77b486f64b5d1b8f",
+      "artifact_sha256": "55e464964ca4dadbc280ed318f4e49f7557e129d6b731f7a77b486f64b5d1b8f",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать конфессиональные противоречия и политическое урегулирование религиозных войн во Франции.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4710, §150.5.1.3. Архив Национальных архивов Франции подтверждает цель религиозного примирения и правовые гарантии протестантам. Верный ключ не отождествляет гарантии с единым вероисповеданием или отменой регулирования.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Король установил ограниченные гарантии гугенотам, пытаясь прекратить конфликт и сохранить единство королевства при различии вероисповеданий.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-commons-to-enclosed-plots",
+      "requirement": "g7-hist-content-english-enclosures",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 6,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "Огораживания",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "UK Parliament, Enclosing the land",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland/",
+          "locator": "Conversion of commons and open land to enclosed production, Tudor practices"
+        }
+      ],
+      "candidate_hash": "0ab54dbb187be68a9412a735205eb811288dd3b8464dae690825f69393e7d9d6",
+      "artifact_sha256": "0ab54dbb187be68a9412a735205eb811288dd3b8464dae690825f69393e7d9d6",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Объяснять связь огораживаний с хозяйственными изменениями в английской деревне.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4710, §150.5.1.3. Британский парламент подтверждает обособление земли и изменение землепользования. Утрата прежнего доступа части жителей не сведена к эффекту для всех и не отождествляется с одинаковыми условиями по всей Англии.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Землю обособляли → владельцы меняли её хозяйственное использование → часть сельских жителей утрачивала доступ к общим угодьям.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-sultan-and-kanun",
+      "requirement": "g7-hist-content-ottoman-suleiman",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.4",
+      "locator": {
+        "reference": "150.5.1.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4711,
+          4711
+        ]
+      },
+      "physical_pdf_pages": [
+        4711,
+        4711
+      ],
+      "clause_search_phrase": "Сулейман",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "fact_sources": [
+        {
+          "title": "The Met, The Ottoman Empire educational dossier",
+          "url": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire",
+          "locator": "Süleyman Kanuni and legal reforms"
+        },
+        {
+          "title": "The Met, Balkan Peninsula 1400–1600",
+          "url": "https://artistproject.metmuseum.org/toah/ht/08/eusb.html",
+          "locator": "Composite state and diverse communities/sultan’s civilian administration"
+        }
+      ],
+      "candidate_hash": "1b0d7fecb489a50b17d51c10c22317eacb48372a50c503f4f04f8ce515be2146",
+      "artifact_sha256": "1b0d7fecb489a50b17d51c10c22317eacb48372a50c503f4f04f8ce515be2146",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Объяснять политическую и законодательную роль Сулеймана I и особенности управления многонациональной империей.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4711, §150.5.1.4. Музейный материал подтверждает прозвище Законодатель и административно-правовую роль. Изменение общих норм не утверждает исчезновения языковой или конфессиональной неоднородности.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Он укреплял султанское управление, упорядочивая законы для обширной державы с разными народами и религиозными общинами.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-mughal-authority-and-trading-posts",
+      "requirement": "g7-hist-content-mughal-india",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.4",
+      "locator": {
+        "reference": "150.5.1.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4711,
+          4711
+        ]
+      },
+      "physical_pdf_pages": [
+        4711,
+        4711
+      ],
+      "clause_search_phrase": "Индия при Великих Моголах.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "fact_sources": [
+        {
+          "title": "The Met, The Art of the Mughals before 1600",
+          "url": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600",
+          "locator": "Akbar’s realm and imperial seats"
+        },
+        {
+          "title": "UK Parliament, Parliament and the East India Company",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/",
+          "locator": "17th-century trading posts, including Surat"
+        }
+      ],
+      "candidate_hash": "9cf132cb809a3daf22ad10bc0647cff8f30f86bce9dacc0ab2059444950218b2",
+      "artifact_sha256": "9cf132cb809a3daf22ad10bc0647cff8f30f86bce9dacc0ab2059444950218b2",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Характеризовать Индию Великих Моголов и отличать торговую деятельность Ост-Индских компаний от местной государственной власти.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4711, §150.5.1.4. Каталог British Library подтверждает отдельный торговый пункт компании в Сурате по разрешению могольского правителя уже после Акбара. Ключ не приписывает компании правительство империи на раннем этапе.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Могольский двор осуществлял государственное управление, а компания организовывала торговый обмен через свои пункты; это разные статусы.",
+      "independent_supplemental_sources": [
+        "https://searcharchives.bl.uk/catalog/036-000178141"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-3172-royal-title-and-counsellors",
+      "requirement": "g7-hist-content-iv-tsar",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.1",
+      "locator": {
+        "reference": "150.5.2.1",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4711,
+          4712
+        ]
+      },
+      "physical_pdf_pages": [
+        4711,
+        4711
+      ],
+      "clause_search_phrase": "Избранная рада",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Иван IV: архивная коллекция",
+          "url": "https://www.prlib.ru/collections/1933387",
+          "locator": "Титул, близкое окружение и реформы"
+        },
+        {
+          "title": "Президентская библиотека, лекция В. В. Шапошника",
+          "url": "https://www.prlib.ru/node/657362",
+          "locator": "1547, царский титул и Избранная рада"
+        }
+      ],
+      "candidate_hash": "0d1d9881e508f332ff9ea5c9c7bb671bcc9739a98be555396f5f3152d5937cda",
+      "artifact_sha256": "0d1d9881e508f332ff9ea5c9c7bb671bcc9739a98be555396f5f3152d5937cda",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Объяснять политический смысл принятия царского титула и роль Избранной рады.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4711, §150.5.2.1. Материалы Президентской библиотеки отдельно подтверждают царский титул после венчания и реформы с неформальным кругом приближённых. Ключ не превращает советников в избираемую верховную власть.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Венчание утвердило новый статус монарха, а ближайшие советники помогали разрабатывать реформы, не получив верховной власти.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/history/618950",
+        "https://www.prlib.ru/history/1902481"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-3172-feeding-to-elected-offices",
+      "requirement": "g7-hist-content-iv-local-reforms",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.1",
+      "locator": {
+        "reference": "150.5.2.1",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4711,
+          4712
+        ]
+      },
+      "physical_pdf_pages": [
+        4712,
+        4712
+      ],
+      "clause_search_phrase": "отмена кормлений",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4712",
+      "fact_sources": [
+        {
+          "title": "Большая российская энциклопедия, Иоанн IV",
+          "url": "https://m.bigenc.ru/vault/365dc32d8bf34ec778b312c0d0eea9aa.pdf#page=2",
+          "locator": "Кормления, выборные старосты, кормленый окуп"
+        },
+        {
+          "title": "Президентская библиотека, Иван IV: архивная коллекция",
+          "url": "https://www.prlib.ru/collections/1933387",
+          "locator": "Титул, близкое окружение и реформы"
+        }
+      ],
+      "candidate_hash": "d62e84afbe9f745ab431c876296d0059697338ec6c4dc26da68d6964007f7da3",
+      "artifact_sha256": "d62e84afbe9f745ab431c876296d0059697338ec6c4dc26da68d6964007f7da3",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Объяснять переход от кормлений к выборным должностям и связь местных преобразований с налоговой реформой.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4712, §150.5.2.1. Выборные должности и переход от кормлений к денежному сбору описаны как разные, связанные стороны преобразования. Карточка осторожно говорит о части местных дел, не обо всех регионах одновременно.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Часть дел передали выборным должностным лицам, а прежнее содержание наместников заменили денежным сбором.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-fyodor-godunov-job",
+      "requirement": "g7-hist-content-fyodor-godunov",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.1",
+      "locator": {
+        "reference": "150.5.2.1",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4712,
+          4712
+        ]
+      },
+      "physical_pdf_pages": [
+        4712,
+        4712
+      ],
+      "clause_search_phrase": "Учреждение патриаршества",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4712",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, венчание Фёдора Иоанновича",
+          "url": "https://www.prlib.ru/history/619301",
+          "locator": "Фёдор, патриархия, Иов и династический переход"
+        }
+      ],
+      "candidate_hash": "7e64dd1a72c58b7af76999f298f6c870c4c46ab933a7d4cf70caf6a7c6f05fde",
+      "artifact_sha256": "7e64dd1a72c58b7af76999f298f6c870c4c46ab933a7d4cf70caf6a7c6f05fde",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Характеризовать власть при Фёдоре Ивановиче, роль Бориса Годунова, учреждение патриаршества и прекращение правящей линии Рюриковичей.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4712, §150.5.2.1. Президентская библиотека подтверждает царствование Фёдора, ведущую роль Годунова, учреждение патриаршества с Иовом и прекращение правящей московской линии, а не всего рода Рюриковичей.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Фёдор царствовал, Годунов играл ведущую политическую роль, Иов стал патриархом, а московская правящая линия Рюриковичей завершилась после смерти Фёдора.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/history/619001"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-3172-election-to-recovery",
+      "requirement": "g7-hist-content-mikhail-romanov",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.2",
+      "locator": {
+        "reference": "150.5.2.2",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4713,
+          4713
+        ]
+      },
+      "physical_pdf_pages": [
+        4713,
+        4713
+      ],
+      "clause_search_phrase": "Избрание на царство Михаила Федоровича Романова.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Династия Романовых и Земский собор",
+          "url": "https://www.prlib.ru/collection_romanovy",
+          "locator": "Избрание 1613; первичные документы и исследования"
+        },
+        {
+          "title": "Президентская библиотека, Михаил Фёдорович",
+          "url": "https://www.prlib.ru/history/619404",
+          "locator": "Восстановление приказов и воеводская система"
+        }
+      ],
+      "candidate_hash": "cb2ad94a3cd6be33db20c888ed964b491c818025344870dfa1c74e9d21e9f0b5",
+      "artifact_sha256": "cb2ad94a3cd6be33db20c888ed964b491c818025344870dfa1c74e9d21e9f0b5",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Связывать избрание Михаила Романова с завершением политической фазы Смуты и восстановлением управления.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4713, §150.5.2.2. Публикация Президентской библиотеки прямо подтверждает поэтапное восстановление приказной и воеводской систем после избрания. Ключ не предполагает мгновенного прекращения всех трудностей.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Оно дало признанного царя и основу для восстановления центрального и местного управления, но не решило сразу все оставшиеся проблемы.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-common-law-and-serfdom",
+      "requirement": "g7-hist-content-council-code",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.3",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4713,
+          4714
+        ]
+      },
+      "physical_pdf_pages": [
+        4713,
+        4713
+      ],
+      "clause_search_phrase": "Соборное уложение",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, принятие Уложения",
+          "url": "https://www.prlib.ru/history/619014",
+          "locator": "Бессрочный сыск и общий свод 1649"
+        },
+        {
+          "title": "Президентская библиотека, Соборное уложение 1649 года",
+          "url": "https://www.prlib.ru/collections/1176241",
+          "locator": "Цифровые издания и выписки норм"
+        }
+      ],
+      "candidate_hash": "e23625e40c5ed333b8f33de878e2d3259a02a9efab06ea96acce0dbf66b517fb",
+      "artifact_sha256": "e23625e40c5ed333b8f33de878e2d3259a02a9efab06ea96acce0dbf66b517fb",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Связывать Соборное уложение с оформлением крепостного права и укреплением самодержавия.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4713, §150.5.2.3. Отличены правовая интеграция по общему своду и социальный эффект бессрочного сыска. Обе нормы относятся к одному актовому контексту, не переносятся на более поздние мероприятия.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "В обществе закрепили зависимость крестьян бессрочным сыском; в государстве общий свод усилил единое правовое управление.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-reform-can-outlast-patriarch",
+      "requirement": "g7-hist-content-nikon-schism",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.3",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4713,
+          4714
+        ]
+      },
+      "physical_pdf_pages": [
+        4714,
+        4714
+      ],
+      "clause_search_phrase": "Патриарх Никон, его конфликт с царской властью.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4714",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Аввакум Петров",
+          "url": "https://www.prlib.ru/Great_Russia/cultural_XVII/Avvakum_Petrov",
+          "locator": "Реформа, церковный собор, спор с царём, житие"
+        },
+        {
+          "title": "Президентская библиотека, принятие Уложения",
+          "url": "https://www.prlib.ru/history/619014",
+          "locator": "Бессрочный сыск и общий свод 1649"
+        }
+      ],
+      "candidate_hash": "1cf571a31d487f07a5112f6d488f3ad35113823e23f938c1d0c5357388c6ec2d",
+      "artifact_sha256": "1cf571a31d487f07a5112f6d488f3ad35113823e23f938c1d0c5357388c6ec2d",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать церковную реформу, спор Никона с царской властью и становление старообрядчества при Аввакуме.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4714, §150.5.2.3. Президентская библиотека прямо подтверждает: Никон низложен, но реформа одобрена собором; Аввакум выступал против новых обрядов. Ключ разделяет спор о власти и конфессиональную судьбу реформы.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Никона лишили патриаршего сана, но обрядовые перемены сохранили; Аввакум и другие их противники продолжали защищать старый обряд.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/Great_Russia/cultural_XVII/Avvakum_Petrov"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-3172-satire-life-court-verse",
+      "requirement": "g7-hist-content-romanov-literature",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.2.3",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 15,
+        "pdf_pages": [
+          4714,
+          4714
+        ]
+      },
+      "physical_pdf_pages": [
+        4714,
+        4714
+      ],
+      "clause_search_phrase": "Симеон Полоцкий",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4714",
+      "fact_sources": [
+        {
+          "title": "Национальная электронная библиотека, Повесть о Шемякином суде",
+          "url": "https://svetapp.rusneb.ru/catalog/skazka-o-shemyakinoi-sude-i-o-voevodstve-i-o-prochem",
+          "locator": "Контекст: народная сатира XVII века; представленное там издание Даля — поздняя переработка"
+        },
+        {
+          "title": "Президентская библиотека, Аввакум Петров",
+          "url": "https://www.prlib.ru/Great_Russia/cultural_XVII/Avvakum_Petrov",
+          "locator": "Реформа, церковный собор, спор с царём, житие"
+        },
+        {
+          "title": "Президентская библиотека, Симеон Полоцкий",
+          "url": "https://www.prlib.ru/section/2117156",
+          "locator": "Придворный наставник и названные сочинения"
+        }
+      ],
+      "candidate_hash": "ab26e7c3bbd79cb919538d35397f6ea871e1fb6fe7c16a07a1a7afb4d43e09cd",
+      "artifact_sha256": "ab26e7c3bbd79cb919538d35397f6ea871e1fb6fe7c16a07a1a7afb4d43e09cd",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать сатиру, житие и придворную литературу и связывать русскую культуру с деятельностью Симеона Полоцкого.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4714, §150.5.2.3. Три жанра различены: сатирическая повесть о суде, собственноручное житие, наставительный стихотворный сборник. Президентская библиотека подтверждает придворную педагогическую роль Полоцкого и «Вертоград многоцветный».",
+      "checked_correct_index": 1,
+      "checked_correct_text": "«Шемякин суд» — сатира на суд; «Житие» Аввакума — автобиографическое житие; «Вертоград» Полоцкого — придворная и наставительная поэзия.",
+      "independent_supplemental_sources": []
+    }
+  ]
+}
