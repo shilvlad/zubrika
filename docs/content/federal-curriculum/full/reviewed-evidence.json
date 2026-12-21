@@ -19837,5 +19837,163 @@
     "artifact_sha256": "33010565b636d0046a5b88cde361535600ba3d6cfed73720612d4777d5bb93fe",
     "review_notes": "Выпуск по типу продукции и стране выпуска различает отраслевую и территориальную структуры. Компания контролирует собственные производственные подразделения именно в двух государствах; это достаточный признак ТНК в учебном примере, не просто факт перевозки. PDF34 §125.5.4, физ. 3080.",
     "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.3.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g6-mathematics-basic-content-1179-line-pairs",
+    "requirement": "g6-math-content-position-of-lines",
+    "artifact_sha256": "540c5671beaa87bc9c39dad6b68e121bd1d1add9c7934407ec8125f23b38b053",
+    "review_notes": "I — разные горизонтали, II пересечение под непрямым углом, III горизонталь/вертикаль и удостоверяющий квадрат угла. Единственный ключ 0. Схема обязательна. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "line-pairs.svg": "e3dc50e2a2988545a28e723a52347944c136d78e52c33da60f33775df6db35e7"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.3.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g6-mathematics-basic-content-1179-triangle-side-marks",
+    "requirement": "g6-math-content-triangle-by-sides",
+    "artifact_sha256": "51712ed54721b1653f39e3648031200f160caac7d980b51fdf515c80a33ba778",
+    "review_notes": "На I подписи 5,5,6, на II 4,4,4; в первом только две равные стороны, во втором все три. Карточка верно использует включающее определение равнобедренного. Ключ 1. Числа в одном варианте не заменяют исходные данные схемы. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "triangle-side-marks.svg": "898fd203bb6b46f2a04af4c4a28d9ad53dbb52d24be80cf3ff9181a20abf8a08"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.3.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g6-mathematics-basic-content-1179-quadrilateral-specials",
+    "requirement": "g6-math-content-classify-quadrilateral-examples",
+    "artifact_sha256": "1cb5f98941abc24f1ef83b6ceffb3572291e53c785e68a71e695ffaecca94a33",
+    "review_notes": "I показаны четыре прямых угла, II отмечена единственная пара параллельных противоположных сторон. Условное определение трапеции согласовано с вариантами; ключ 3. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "quadrilateral-specials.svg": "9f659ecc33ac3975ee9af4f1a81d274e30501c6f9db66b7d43b0019274e0fc0a"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.3.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g6-mathematics-basic-content-1179-models-prism-pyramid-cylinder",
+    "requirement": "g6-math-content-recognize-prism",
+    "artifact_sha256": "a9f606e28ed6c3d4d12f55f24aa66cf52661536f23bdb1a97cb3eff62ebe02b6",
+    "review_notes": "I две равные параллельные треугольные грани, II основание и вершина, III круглые основания. Единственный ключ 2; надо видеть нумерацию моделей и их признаки. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "models-prism-pyramid-cylinder.svg": "1108557d61fb4f355b2b9480ff014d22afefcca07d4dc9cf00d13391346d733a"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.7.2",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g7-mathematics-basic-content-1179-routes-open-cycle",
+    "requirement": "g7-math-content-probability-chain-vs-cycle",
+    "artifact_sha256": "b295f509c513943ea3527a1148913f0873b3260eec929e163bdb8c02ea6f9e28",
+    "review_notes": "A–B, B–C, C–A и C–D реально присутствуют на схеме. I открыта, II простой цикл. Ключ 1. Без схемы нельзя исключить дистрактор отсутствия CA. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "routes-open-cycle.svg": "5d3b29826365d6d2eb0174889729159e04044eec28fd955a92cc9b9c364c7da3"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 8,
+    "level": "basic",
+    "section": "146.6.3",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g8-mathematics-basic-content-1179-right-trapezoid-leg",
+    "requirement": "g8-math-content-geometry-right-trapezoid-altitude",
+    "artifact_sha256": "bf7085cc12f497249ac30cf7e7440763aeea979edf66671bfa012655591573b8",
+    "review_notes": "AB/DC — основания, AD перпендикулярна им, квадраты у A и D, BC наклонна; ключ 3. Из письменного задания одного нельзя определить, какая боковая сторона высота. Точное математическое содержание со вложением подтверждено; HOLD: отсутствует привязка картинки к закрытому вопросу в продукте. Точные байты и доступность проверены на изолированной PostgreSQL, встроенное отображение подтверждено на десктопном и мобильном Chromium. Не опубликовано.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "right-trapezoid-leg.svg": "c1c2a1bb01d4b371b50b8da4105bca8b1a54d1628bc9043d9cf320b0be152434"
+    }
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "section": "121.5.5.5",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g10-history-fop-1257-same-era-1929-culture-science",
+    "requirement": "g10-hist-res-recognise-contemporaries",
+    "artifact_sha256": "98ee85ff11a5e28c501c527b83ba956a457d7b1c51bbd6ddddd12bbca89fc507",
+    "review_notes": "Павлов 1849–1936 и Флеминг 1881–1955 по держателям источников; оба жили в 1929, один отечественный, другой британский. Современничество не стало утверждением об участии в финансовом кризисе. Единственна комбинация «и Павлов, и Флеминг».",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "advanced",
+    "section": "122.9.7.1",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g11-history-fop-1257-helsinki-ussr-political-process",
+    "requirement": "g11-hist-adv-res-world-political-process-identification",
+    "artifact_sha256": "4f94c086267d7cdded9c41d102f34b306854f2a4ac66f2ebd984da5fa785555a",
+    "review_notes": "Дипломатическая запись FRUS d253 (1972) фиксирует советское предложение провести подготовительное совещание в Хельсинки и начать там саму конференцию. Заключительный акт 1975 действительно содержит нерушимость границ (III) и права человека (VII); это СБСЕ. Роль СССР показана конкретной инициативой, а не только подписью одного из участников.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "advanced",
+    "section": "122.7.1.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g11-history-fop-1257-neorealism-and-pop-art",
+    "requirement": "g11-hist-adv-content-late-modern-culture-styles",
+    "artifact_sha256": "0248a58e0a894e722de611d5abeee572030fca1ef4df118bbf4f63880a0a92f3",
+    "review_notes": "BFI — фильм Де Сики 1948 и неореализм, MoMA — серия Уорхола 1962 и поп-арт, LOC — телевизионный дебют ситкома в октябре 1951. Теперь оба направления отличены от отдельной формы массовой культуры — сериал для широкой телеаудитории, а массовый товар в картине не заменяет форму. Любая замена одного из трёх сопоставлений делает вариант ложным.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "section": "121.5.6.5",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g11-history-fop-1257-parks-roosevelt-contemporaries",
+    "requirement": "g11-hist-res-recognise-contemporaries",
+    "artifact_sha256": "52936664907df8d7cca431b6d5dd5217eb8bc6084da32e968e13e45560268c44",
+    "review_notes": "Фонд Паркс в LOC датирует 1913–2005 и события Монтгомери 1955; фондовая открытка Президентской библиотеки каталогизирована на Утёсова 1895–1982; Джордж Гершвин умер в 1937, до бойкота. В ключе Паркс — американская, Утёсов — советский, совпадение по времени не делает его участником.",
+    "revision": 1
   }
 ]

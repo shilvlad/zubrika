@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 7,
+  "subject": "mathematics",
+  "strand": "mathematics",
+  "topic_title": "Понятия и распознавание",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "146.7.2"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g7-mathematics-basic-content-1179-routes-open-cycle",
+      "card": {
+        "title": "Незамкнутая цепь и цикл",
+        "definition": "В незамкнутой цепи начало и конец различны. В простом цикле они совпадают, а промежуточные вершины не повторяются; каждый шаг должен идти по ребру графа."
+      },
+      "question": {
+        "prompt": "На схеме маршрутов сравни I: A–B–C–D и II: A–B–C–A. Что верно?",
+        "options": [
+          "I — цикл, II — незамкнутая цепь.",
+          "I — незамкнутая цепь, II — цикл.",
+          "Оба — циклы, потому что проходят через B и C.",
+          "I возможен, а II не является маршрутом, потому что ребра CA нет."
+        ],
+        "correct_index": 1,
+        "explanation": "Все шаги показаны рёбрами. В I последняя вершина D не совпадает с A, а II возвращается по ребру CA к A без повторения промежуточных вершин."
+      }
+    }
+  ]
+}

@@ -13,6 +13,7 @@ from validate_curriculum_editorial import ValidationError, https_url, read_batch
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = ROOT / "docs/content/federal-curriculum/full"
 PRACTICE_RUNTIME = ROOT / "backend/app/modules/content"
+ASSESSMENT_FIGURES = ROOT / "backend/app/modules/assessment/closed_figures"
 SUBJECTS = ("geography", "history", "mathematics", "physics", "russian")
 SECTION = re.compile(r"[0-9]{2,3}(?:\.[0-9]{1,3}){1,6}")
 ARTIFACT = re.compile(r"[a-z0-9][a-z0-9._:/-]{1,159}")
@@ -131,7 +132,7 @@ def validate_numbered(index, numbered):
     return count
 
 
-def validate_drafts(index, numbered, directory, baseline=(), review_artifacts=None):
+def validate_drafts(index, numbered, directory, baseline=(), review_artifacts=None, draft_questions=None):
     seen = {key: "existing content" for key in baseline}
     scopes = {(t["subject"], t["grade"], t["level"]): t for t in index["tracks"]}
     exact = {(t["subject"], t["grade"], t["level"]): set(t["content"]) | set(t["results"])
@@ -151,6 +152,8 @@ def validate_drafts(index, numbered, directory, baseline=(), review_artifacts=No
         for section in batch["source"]["sections"]:
             require(section in exact[key],
                     f"{path}: section outside subject/grade/level: {section}")
+        if draft_questions is not None:
+            draft_questions.update((item["external_id"], item["question"]) for item in batch["items"])
         if review_artifacts is not None:
             for item in batch["items"]:
                 review_artifacts[item["external_id"]] = (key, "knowledge", "independent-check",
@@ -472,6 +475,42 @@ def validate_reviewed_practice_assets(reviews, practice, runtime_directory=PRACT
             require(hashes[name] == expected, f"reviewed practice asset revision changed: {artifact}: {name}")
 
 
+def validate_reviewed_assessment_assets(reviews, draft_questions, runtime=ASSESSMENT_FIGURES):
+    """Emit coverage only while the exact independently checked MCQ and bundled figure match."""
+    manifest = json.loads((runtime / "manifest.json").read_text(encoding="utf-8"))
+    require(isinstance(manifest, list), "invalid assessment figure manifest")
+    by_id, names = {}, set()
+    for pin in manifest:
+        name, artifact = pin["file"], pin["external_id"]
+        require(isinstance(artifact, str) and artifact not in by_id and name not in names
+                and re.fullmatch(r"[a-z0-9][a-z0-9-]*\.svg", name),
+                f"duplicate or invalid assessment figure: {artifact}")
+        by_id[artifact] = pin
+        names.add(name)
+    for row in reviews:
+        artifact = row["artifact"]
+        pin = by_id.get(artifact)
+        expected = row.get("assessment_asset_sha256", {})
+        require(isinstance(expected, dict) and set(expected) == ({pin["file"]} if pin else set()),
+                f"assessment figure review missing or not allowlisted: {artifact}")
+        if pin is None:
+            continue
+        name = pin["file"]
+        question = draft_questions.get(artifact)
+        require(row["kind"] == "knowledge" and question is not None
+                and all(row[field] == pin.get(field) for field in ("subject", "grade", "level"))
+                and review_digest(question) == pin.get("manual_sha256")
+                and hashlib.sha256(question["prompt"].encode()).hexdigest() == pin.get("prompt_sha256")
+                and isinstance(pin.get("alt"), str) and pin["alt"].strip(),
+                f"assessment figure pin does not match the reviewed question: {artifact}")
+        asset = runtime / name
+        require(not runtime.is_symlink() and not asset.is_symlink() and asset.is_file()
+                and asset.resolve().parent == runtime.resolve(),
+                f"reviewed assessment figure is absent or not bundled: {artifact}")
+        require(pin.get("asset_sha256") == expected[name] == hashlib.sha256(asset.read_bytes()).hexdigest(),
+                f"reviewed assessment figure revision changed: {artifact}")
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--scope", type=Path, default=SCOPE)
@@ -486,8 +525,8 @@ def main(argv=None):
         stats["numbered_sections"] = validate_numbered(index, numbered)
         inventory = json.loads((args.scope / "atomic-requirements.json").read_text(encoding="utf-8"))
         stats.update(validate_atomic(numbered, inventory, reviews))
-        artifacts = {}
-        stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids(), artifacts))
+        artifacts, draft_questions = {}, {}
+        stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids(), artifacts, draft_questions))
         regional = json.loads((args.scope / "regional-sources.json").read_text(encoding="utf-8"))
         regional_sources = validate_regional_sources(numbered, regional)
         stats["regional_source_references"] = len(regional_sources)
@@ -501,6 +540,7 @@ def main(argv=None):
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
         validate_review_artifacts(reviews, artifacts, practice, args.scope / "audit")
         validate_reviewed_practice_assets(reviews, practice)
+        validate_reviewed_assessment_assets(reviews, draft_questions)
         output = gap_report(numbered, inventory, reviews, practice, regional_slots) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:

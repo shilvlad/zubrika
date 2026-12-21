@@ -1,0 +1,68 @@
+[
+  {
+    "file": "line-pairs.svg",
+    "external_id": "g6-mathematics-basic-content-1179-line-pairs",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "prompt_sha256": "ad60581589a62078c5a6a14b05290a98aa9158a7151fe119853ee1aa1a2484a6",
+    "asset_sha256": "e3dc50e2a2988545a28e723a52347944c136d78e52c33da60f33775df6db35e7",
+    "manual_sha256": "07922f1f76090b1d7a55d3c7fb6b9ca7dbc3b9f7ff3c2a405c2295756604f448",
+    "alt": "Три пары: I — две горизонтальные линии; II — две наклонные линии, пересекающиеся без значка угла; III — горизонтальная и вертикальная линии со значком прямого угла."
+  },
+  {
+    "file": "triangle-side-marks.svg",
+    "external_id": "g6-mathematics-basic-content-1179-triangle-side-marks",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "prompt_sha256": "f963533f150313575f8f0db64bb6c77fd51799dd2421e90a73d3072170361221",
+    "asset_sha256": "898fd203bb6b46f2a04af4c4a28d9ad53dbb52d24be80cf3ff9181a20abf8a08",
+    "manual_sha256": "266f241301e22f51d9985ae0a320d0994f41ca703fc2bb477a94608c17cf8931",
+    "alt": "У треугольника I подписаны длины 5, 5 и 6. У треугольника II — 4, 4 и 4."
+  },
+  {
+    "file": "quadrilateral-specials.svg",
+    "external_id": "g6-mathematics-basic-content-1179-quadrilateral-specials",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "prompt_sha256": "10bf14e7eb620fdcf5681ee5aa4263997d8ae4574f8f78ceb8f20bfa5744c75e",
+    "asset_sha256": "9f659ecc33ac3975ee9af4f1a81d274e30501c6f9db66b7d43b0019274e0fc0a",
+    "manual_sha256": "027e25107625482c98933420f106cc00beac472baa298f084004465daf952914",
+    "alt": "I: четырёхугольник с четырьмя значками прямого угла. II: четырёхугольник со стрелками на двух горизонтальных сторонах."
+  },
+  {
+    "file": "models-prism-pyramid-cylinder.svg",
+    "external_id": "g6-mathematics-basic-content-1179-models-prism-pyramid-cylinder",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "prompt_sha256": "f8a5b2772688c81e19ebbaacc05f987974079115e8310ed2d80571715202fa15",
+    "asset_sha256": "1108557d61fb4f355b2b9480ff014d22afefcca07d4dc9cf00d13391346d733a",
+    "manual_sha256": "9920ea829e56e07d9aa61d3a7db22c53ab7e079bb3f6674032317a6faa1b2326",
+    "alt": "I: две параллельные треугольные грани, соединённые боковыми гранями. II: четырёхугольное основание, от его углов идут рёбра к одной вершине. III: два круглых основания и боковая поверхность."
+  },
+  {
+    "file": "routes-open-cycle.svg",
+    "external_id": "g7-mathematics-basic-content-1179-routes-open-cycle",
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "prompt_sha256": "ad1e1c2a90fb2721a6b05fa5768c58abc772f282c372cef1c5fe153a15884d89",
+    "asset_sha256": "5d3b29826365d6d2eb0174889729159e04044eec28fd955a92cc9b9c364c7da3",
+    "manual_sha256": "e3b5c8ca869217314a3b079834b2f0122784ebf3890d63e244d5a7103f194d29",
+    "alt": "На схеме соединены A с B, B с C, C с A и C с D."
+  },
+  {
+    "file": "right-trapezoid-leg.svg",
+    "external_id": "g8-mathematics-basic-content-1179-right-trapezoid-leg",
+    "subject": "mathematics",
+    "grade": 8,
+    "level": "basic",
+    "prompt_sha256": "b6df761ec62f1cb15950649652d79111fbde73a9b3b9121e4b50e11a66955702",
+    "asset_sha256": "c1c2a1bb01d4b371b50b8da4105bca8b1a54d1628bc9043d9cf320b0be152434",
+    "manual_sha256": "f56600ef0abd764dc63076fc23102d25a2b2e2b0f5f824a48e28af817f94e2bc",
+    "alt": "Внизу стороны трапеции отмечены вершины A и B, вверху D и C. Прямые углы помечены значками у A и D."
+  }
+]

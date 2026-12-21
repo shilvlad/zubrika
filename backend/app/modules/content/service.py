@@ -69,7 +69,7 @@ def catalog_topics(db: Session, subject_code: str, grade: int, *, scope=BASIC_SC
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
 
 
-def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False, *, scope=BASIC_SCOPE, require_scope=False):
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False, *, scope=BASIC_SCOPE, require_scope=False, item_id=None):
     from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources, manual
     if catalog is None:
         catalog = catalog_topics(db, subject_code, grade, scope=scope)
@@ -110,6 +110,8 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                           Curriculum.code == catalog["curriculum"]["code"],
                           Curriculum.version == catalog["curriculum"]["version"]).exists())
         .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
+    if item_id is not None:
+        query=query.where(items.c.id == item_id)
     if ids_only:
         return list(db.scalars(query.with_only_columns(items.c.id).order_by(None)))
     if internal:

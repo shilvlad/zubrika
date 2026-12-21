@@ -7,7 +7,7 @@ from pathlib import Path
 
 from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, review_digest, validate_review_artifacts, validate_regional_sources, validate_regional_text_slots
 
-from validate_fop_scope import validate_reviewed_practice_assets
+from validate_fop_scope import validate_reviewed_practice_assets, validate_reviewed_assessment_assets
 
 class ScopeTests(unittest.TestCase):
     def setUp(self):
@@ -17,6 +17,33 @@ class ScopeTests(unittest.TestCase):
         return dict(subject="history", grade=7, level="basic", area="content", section="150.5.2",
                     kind="knowledge", verification="independent-check", artifact="history-g7:one", revision=1,
                     **kwargs)
+
+    def test_reviewed_assessment_figure_tracks_exact_question_and_bytes(self):
+        item = "g6-mathematics-fixture"
+        question = {"prompt": "Прочитай рисунок", "options": ["А", "Б", "В", "Г"],
+                    "correct_index": 0, "explanation": "Пример."}
+        raw = b'<svg xmlns="http://www.w3.org/2000/svg"/>'
+        digest = hashlib.sha256(raw).hexdigest()
+        pin = dict(file="fixture.svg", external_id=item, subject="mathematics",
+                   grade=6, level="basic", alt="Описание рисунка",
+                   prompt_sha256=hashlib.sha256(question["prompt"].encode()).hexdigest(),
+                   manual_sha256=review_digest(question), asset_sha256=digest)
+        review = dict(kind="knowledge", artifact=item, subject="mathematics",
+                      grade=6, level="basic", assessment_asset_sha256={"fixture.svg": digest})
+        with tempfile.TemporaryDirectory() as temporary:
+            runtime = Path(temporary)
+            (runtime / "manifest.json").write_text(json.dumps([pin]), encoding="utf-8")
+            (runtime / "fixture.svg").write_bytes(raw)
+            validate_reviewed_assessment_assets([review], {item: question}, runtime)
+            with self.assertRaisesRegex(InvalidScope, "review missing or not allowlisted"):
+                validate_reviewed_assessment_assets(
+                    [{**review, "assessment_asset_sha256": {}}], {item: question}, runtime)
+            with self.assertRaisesRegex(InvalidScope, "does not match"):
+                validate_reviewed_assessment_assets(
+                    [review], {item: {**question, "explanation": "Другой текст."}}, runtime)
+            (runtime / "fixture.svg").write_bytes(raw + b" ")
+            with self.assertRaisesRegex(InvalidScope, "revision changed"):
+                validate_reviewed_assessment_assets([review], {item: question}, runtime)
 
     def test_denominator_is_not_coverage(self):
         result = report(self.scope, [])

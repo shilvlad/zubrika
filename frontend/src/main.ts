@@ -25,7 +25,7 @@ interface KnowledgeTopic {id:string;parent_id:string|null;code:string;name:strin
 interface KnowledgeMap {topics:KnowledgeTopic[];errors:number}
 interface DailyQueue {overdue:number;error:number;changed:number;due:number;new:number;later_today:number;future:number;favorites:number;reviewed_today:number;daily_limit:number;available_now:number;date:string;timezone:string}
 type TestMode="training"|"exam";
-interface Question {id:string;prompt:string;options:string[];direction:string}
+interface Question {id:string;prompt:string;options:string[];direction:string;figure?:{src:string;alt:string}}
 interface ReportRow {attempt_id:string;reason:string;comment:string;status:string;created_at:string;resolution:string|null;subject:string;grade:number;topic:string|null;mode:string;external_id:string;semantic_revision:number;current_revision:number;question:Question&{correct_index:number;explanation:string};selected_index:number}
 interface ReportDraft {open:boolean;reason:string;comment:string;busy:boolean;sent:boolean;error:string}
 interface Feedback extends Question {selected_index:number;correct_index:number;correct:boolean;explanation:string;knowledge_item_id:string}
@@ -333,7 +333,16 @@ createApp({
         ])
       ]);
     }
-    function feedbackView(q:Feedback){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation),reportView(q)]);}
+    function assessmentFigure(q:Question,sid?:string){
+      const f=q.figure;
+      const uuid="[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}";
+      const id=new RegExp("^"+uuid+"$");
+      const src=sid&&id.test(sid)&&id.test(q.id)?"/api/v1/assessment/sessions/"+sid+"/questions/"+q.id+"/figure":null;
+      return f&&src&&f.src===src&&typeof f.alt==="string"
+        ?h("img",{key:src,class:"assessment-figure",src,alt:f.alt,decoding:"async",referrerpolicy:"no-referrer"})
+        :null;
+    }
+    function feedbackView(q:Feedback,sid?:string){return h("article",{class:"test-feedback"},[h("strong",{class:q.correct?"ok":"error"},q.correct?"Верно":"Неверно"),h("p",q.prompt),assessmentFigure(q,sid),h("p","Ваш ответ: "+q.options[q.selected_index]),h("p","Правильный ответ: "+q.options[q.correct_index]),h("p",q.explanation),reportView(q)]);}
     const practiceRows=ref<OpenPractice[]>([]), practiceBusy=ref(false), practiceError=ref(false);
     const practiceMore=ref(false);
     let practiceGeneration=0, practiceOffset=0;
@@ -395,10 +404,10 @@ createApp({
         testError.value?h("p",{class:"error",role:"alert"},testError.value):null,
         activeTest()&&s?h("article",{class:"test-question"},[
           h("div",{class:"assessment-round-meta"},[h("span",{class:"hint"},s.grade+" класс · "+programLabel(s.scope??"basic")+" · "+(kinds.find(k=>k[0]===(s.kind??"event"))?.[1]??"")),h("strong",s.mode==="exam"?(s.answered+1)+" / 10":s.errors_only?"Ошибки":"Тренировка")]),s.mode==="exam"?h("progress",{max:10,value:s.answered,"aria-label":"Выполнено вопросов"}):null,
-          s.feedback?h("div",{id:"round-question",tabindex:-1},[h("strong",{class:s.feedback.correct?"ok":"error"},s.feedback.correct?"Верно":"Неверно"),h("p",s.feedback.prompt),h("p","Ваш ответ: "+s.feedback.options[s.feedback.selected_index]),h("p","Правильный ответ: "+s.feedback.options[s.feedback.correct_index]),reportView(s.feedback),h("button",{type:"button",class:"next-question",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос →"),h("p",{class:"hint"},s.feedback.explanation)]):s.question?[h("h3",{id:"round-question",tabindex:-1},s.question.prompt),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
+          s.feedback?h("div",{id:"round-question",tabindex:-1},[h("strong",{class:s.feedback.correct?"ok":"error"},s.feedback.correct?"Верно":"Неверно"),h("p",s.feedback.prompt),assessmentFigure(s.feedback,s.id),h("p","Ваш ответ: "+s.feedback.options[s.feedback.selected_index]),h("p","Правильный ответ: "+s.feedback.options[s.feedback.correct_index]),reportView(s.feedback),h("button",{type:"button",class:"next-question",disabled:testBusy.value,onClick:nextTest},"Следующий вопрос →"),h("p",{class:"hint"},s.feedback.explanation)]):s.question?[h("h3",{id:"round-question",tabindex:-1},s.question.prompt),assessmentFigure(s.question,s.id),...s.question.options.map((option,i)=>h("button",{type:"button",class:"test-option",disabled:testBusy.value,onClick:()=>answerTest(i)},[h("span",{class:"option-letter"},["А","Б","В","Г"][i]),h("span",option)]))]:null,
           h("details",{class:"round-context"},[h("summary","Параметры раунда"),h("p",{class:"hint"},(subjects.value.find(x=>x.code===s.subject)?.name??s.subject)+" · "+(s.topic?(catalog.value?.topics.find(t=>t.code===s.topic)?.name??s.topic):"Все темы"))]),
           h("button",{type:"button",class:"secondary round-finish",disabled:testBusy.value,onClick:abandonTest},s.mode==="exam"?"Отменить контрольную":"Завершить тренировку")
-        ]):s?.status==="completed"&&s.mode==="training"?h("p",{class:"ok",role:"status"},"Работа над ошибками завершена: все доступные ошибки исправлены."):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(feedbackView)]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
+        ]):s?.status==="completed"&&s.mode==="training"?h("p",{class:"ok",role:"status"},"Работа над ошибками завершена: все доступные ошибки исправлены."):s?.status==="completed"?h("article",{class:"test-question"},[h("h3","Оценка: "+s.score),h("p","Правильных ответов: "+s.correct+" из 10"),...(s.result??[]).map(q=>feedbackView(q,s.id))]):s?.status==="abandoned"?h("p","Раунд завершён без оценки."):null
       ]);
     }
     const historicalResult=ref<TestSession|null>(null), historyError=ref("");
@@ -414,8 +423,8 @@ createApp({
           h("h3","Темы с ошибками"),s.weak_topics.length?h("ul",s.weak_topics.map(t=>h("li",t.topic+": "+t.errors+" ошибок из "+t.total+" ответов"))):h("p",{class:"hint"},"Ошибок пока нет."),
           h("h3","Последние контрольные"),...s.exams.map(e=>h("p",[new Date(e.finished_at).toLocaleString("ru-RU")+" · оценка "+e.score+" ",h("button",{type:"button",disabled:testBusy.value,onClick:()=>void showResult(e.id)},"Результат")])),
           historyError.value?h("p",{class:"error"},historyError.value):null,
-          historicalResult.value?h("article",{class:"test-question"},[h("h3","Результат: "+historicalResult.value.score),h("button",{type:"button",class:"secondary",onClick:()=>historicalResult.value=null},"Закрыть результат"),...(historicalResult.value.result??[]).map(feedbackView)]):null,
-          h("details",[h("summary","Последние ошибки"),...s.mistakes.map(feedbackView)])
+          historicalResult.value?h("article",{class:"test-question"},[h("h3","Результат: "+historicalResult.value.score),h("button",{type:"button",class:"secondary",onClick:()=>historicalResult.value=null},"Закрыть результат"),...(historicalResult.value.result??[]).map(q=>feedbackView(q,historicalResult.value?.id))]):null,
+          h("details",[h("summary","Последние ошибки"),...s.mistakes.map(q=>feedbackView(q))])
         ]:null]);
     }
     watch(testMode,()=>{resetTest();if(profile.value)resumeTest();});

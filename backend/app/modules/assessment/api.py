@@ -12,6 +12,7 @@ from app.modules.content.scope import BASIC_SCOPE,SCOPE_LENGTH
 from app.modules.content.knowledge import item_topics
 from app.modules.learning.models import progress,history
 from app.modules.assessment.models import sessions,attempts
+from app.modules.assessment.figures import ASSET_HEADERS,bind_figures,figure_view,figure_response
 from app.modules.assessment.generator import generate,grade,public_question,matches_type,GRADE_VERSION
 from app.modules.learning.api import queue_data
 from app.modules.users.exclusions import filter_excluded
@@ -89,15 +90,15 @@ def view(row):
     if row["status"]=="active":
         if row["mode"]=="training":
             q=qs[-1]
-            result["question"]=public_question(q)
+            result["question"]={**public_question(q),**figure_view(row,q)}
             if q["id"] in answers:
-                result["feedback"]=feedback(q,answers[q["id"]])
+                result["feedback"]={**feedback(q,answers[q["id"]]),**figure_view(row,q)}
         else:
             q=next((q for q in qs if q["id"] not in answers),None)
             if q:
-                result["question"]=public_question(q)
+                result["question"]={**public_question(q),**figure_view(row,q)}
     elif completed and row["mode"]=="exam":
-        result["result"]=[feedback(q,answers[q["id"]]) for q in qs]
+        result["result"]=[{**feedback(q,answers[q["id"]]),**figure_view(row,q)} for q in qs]
         result["correct"]=sum(x["correct"] for x in result["result"])
     return result
 
@@ -116,6 +117,26 @@ def get_session(sid:UUID,request:Request,response:Response,db=Depends(database))
     uid=require_account(request,db).id
     no_cache(response)
     return view(owner_row(db,uid,sid))
+
+@router.get("/sessions/{sid}/questions/{qid}/figure", include_in_schema=False)
+def assessment_figure(sid:UUID,qid:UUID,request:Request,db=Depends(database)):
+    # SameSite=Strict cookie plus browser fetch metadata and CORP. Stateless GET.
+    if request.headers.get("Sec-Fetch-Site") not in {None,"same-origin","none"}:
+        return Response(status_code=404,headers=ASSET_HEADERS)
+    try:
+        uid=require_account(request,db).id
+        # Same lock order as start/advance: stabilize question eligibility and
+        # current catalog publication through the bounded read transaction.
+        db.execute(text("SET LOCAL lock_timeout='2s'"))
+        db.execute(text("SELECT pg_advisory_xact_lock_shared(hashtextextended(:key,0))"),{"key":f"assessment:{uid}"})
+        db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
+        row=owner_row(db,uid,sid)
+    except HTTPException as error:
+        if error.status_code not in {401,404}:
+            raise
+        return Response(status_code=404,headers=ASSET_HEADERS)
+    return figure_response(db,row,str(qid))
+
 
 @router.post("/start")
 def start(data:Start,request:Request,response:Response,db=Depends(database)):
@@ -140,6 +161,7 @@ def start(data:Start,request:Request,response:Response,db=Depends(database)):
         q.update(filter_kind=data.kind,errors_only=data.errors_only,topics=data.topics,grade_version=GRADE_VERSION,curriculum_scope=data.scope)
     if not questions or data.mode=="exam" and len(questions)!=10:
         raise HTTPException(409,detail={"code":"insufficient_questions","available":len(questions),"required":10 if data.mode=="exam" else 1})
+    bind_figures(db,questions,targets,data.subject,data.grade,data.scope)
     sid=uuid4()
     db.execute(insert(sessions).values(id=sid,user_id=uid,mode=data.mode,status="active",subject=data.subject,
         grade=data.grade,topic=data.topic,questions=questions,answers={},version=0))
@@ -228,6 +250,7 @@ def advance(sid:UUID,data:Advance,request:Request,response:Response,db=Depends(d
         raise HTTPException(409,detail={"code":"insufficient_questions","available":0,"required":1})
     for q in candidates:
         q.update(filter_kind=kind,errors_only=errors_only,topics=topics,grade_version=GRADE_VERSION,curriculum_scope=scope)
+    bind_figures(db,candidates,targets,row["subject"],row["grade"],scope)
     db.execute(update(sessions).where(sessions.c.id==sid).values(questions=candidates,answers={},version=row["version"]+1))
     new=owner_row(db,uid,sid)
     db.commit()

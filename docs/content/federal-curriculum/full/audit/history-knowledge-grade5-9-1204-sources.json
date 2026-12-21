@@ -208,6 +208,52 @@
       "source_urls": [
         "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1870-1918-de-la-iiie-republique-jusqu-a-la-grande-guerre/les-faits"
       ]
+    },
+    {
+      "artifact": "g5-history-fop-1204-sumer-accounting-on-clay",
+      "sha256": "7fdb83ab419e21f42f01224b7dea4482b2b04d0757efd9e71747b2a8da4a5232",
+      "requirement": "g5-hist-content-sumer-writing",
+      "section": "150.3.3.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/327384",
+        "https://collections.penn.museum/collections/object.php?irn=521858",
+        "https://cdli.earth/artifacts/118281"
+      ]
+    },
+    {
+      "artifact": "g6-history-fop-1204-magna-carta-issue-first-year",
+      "sha256": "39811062b11ae61b140287e4701ce3018a026656ad9558406b32a4a31d26b35e",
+      "requirement": "g6-hist-res-name-medieval-dates",
+      "section": "150.8.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://searcharchives.bl.uk/catalog/040-001102110",
+        "https://www.prlib.ru/history/1955256"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-1204-first-fleet-colony-circumstances",
+      "sha256": "541ef885992a0a1d29e1d700eb17e9c7d41fef592d5ad5830bf00054bdfd4d28",
+      "requirement": "g8-hist-res-event-circumstances",
+      "section": "150.8.3.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://digital-classroom.nma.gov.au/defining-moments/first-fleet-arrives-sydney-cove"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-1204-telegraph-phonograph-civil-uses",
+      "sha256": "5c6116aa21db2bd22bd4ffb6350018f309f50922813b80023725077601445ab4",
+      "requirement": "g9-hist-content-industrial-age-science",
+      "section": "150.7.1.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "source_urls": [
+        "https://collection.sciencemuseumgroup.org.uk/objects/co6663/faradays-coil-and-magnet-apparatus-1831-replica",
+        "https://collection.sciencemuseumgroup.org.uk/objects/co51069/generating-set-with-willans-compound-engine-1887",
+        "https://americanhistory.si.edu/lighting/history/patents/ed_inc.htm",
+        "https://americanhistory.si.edu/lighting/scripts/s19a.htm"
+      ]
     }
   ]
 }
