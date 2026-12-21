@@ -5655,5 +5655,61 @@
     "revision": 1,
     "artifact_sha256": "58735c1650545100bb334ac7b42b5253f22ff91c97e5b40c1f39cdd87afd0b4a",
     "review_notes": "Печатный острожский шрифт и пометы теперь относятся к одному каталожному экземпляру ПБ №957495, каталог прямо отмечает пометы именно в его тексте. Не добавлены автор, владельческий характер или спорная пагинация. Проверяется извлечение двух свидетельств из описания."
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.8.3",
+    "area": "results",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g5-geography-fop-day-and-night",
+    "requirement": "g5-geo-result-day-night-cause",
+    "revision": 1,
+    "artifact_sha256": "bf4d5ee45c1cbe6e835dca1700a4e046dd5824449279b9f42c95b876178c78df",
+    "review_notes": "Осевое вращение переносит точку с ночной стороны на освещённую; три ответа описывают не тот механизм. Смена дня и ночи прямо по атому; PDF 4882."
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "area": "results",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g6-geography-fop-water-cycle-overland",
+    "requirement": "g6-geo-result-water-cycle",
+    "revision": 1,
+    "artifact_sha256": "ef51290f61736448957c2cce56a51414ec85a53221da6f825225dd6d2103047a",
+    "review_notes": "Выбирает недостающую последовательность между океаном и горной рекой: испарение, перенос влаги, снег, таяние и сток. Дистракторы физически несовместимы; PDF 4883."
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "area": "results",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g6-geography-fop-stream-regime",
+    "requirement": "g6-geo-result-river-feeding",
+    "revision": 1,
+    "artifact_sha256": "5a5a570e1cfe587c6621b9e47c1517cfe333c968c78fc1359a0aa14a509bed26",
+    "review_notes": "Нужно связать весенний рост уровня с массовым снеготаянием и отличить снеговое поступление от ледостава/прекращения стока; выбранное объяснение оценивает источник питания в сценарии, не требуя классифицировать весь годовой режим; PDF 4883."
+  },
+  {
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.8.5",
+    "area": "results",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g7-geography-fop-ocean-current-reading",
+    "requirement": "g7-geo-result-ocean-current-types",
+    "revision": 1,
+    "artifact_sha256": "ccd6809b21fa634788ea7999dae53c0a0455ac88d75907595df5f9c00f1df69b",
+    "review_notes": "Течение 17 °C тёплое относительно соседней воды 13 °C. Абсолютный порог 20 °C, кипение и отказ сравнить ошибочны, дополнительных данных о течении условие не требует; PDF 4886."
   }
 ]

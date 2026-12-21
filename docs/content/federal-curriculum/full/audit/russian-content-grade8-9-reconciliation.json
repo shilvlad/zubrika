@@ -1,0 +1,1245 @@
+{
+  "snapshot": "0578fe1f0ea06eedb7fecb71ac8c64636439b714",
+  "primary_document": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "edition": "19.08.2026",
+  "school_year": "2026/27",
+  "scope": "not reviewed; explicit content pointers and their relation to indexed results",
+  "selected_pointers": [
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.1",
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Русский язык в кругу других славянских языков",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-1-001",
+              "section": "19.11.7.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.3",
+      "pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Основные признаки текста: тема, основная мысль, связь, цельность и завершённость",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-3-001",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-002",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-003",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-004",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-005",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-006",
+              "section": "19.11.7.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Признаки повествования, описания и рассуждения, объясняющие их различие",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-3-007",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-014",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-015",
+              "section": "19.11.7.3"
+            }
+          ],
+          "reason": "Распознать или создать текст заданного типа не то же самое, что объяснить особенности каждого типа.",
+          "new_atom": "g8-russian-content-functional-text-type-features"
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Извлечение информации из разных источников и использование лингвистических словарей",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-3-021",
+              "section": "19.11.7.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Тезисы и конспект",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-3-019",
+              "section": "19.11.7.3"
+            },
+            {
+              "id": "g8-russian-result-3-020",
+              "section": "19.11.7.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.1",
+      "pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Синтаксис как раздел лингвистики",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-6-001",
+              "section": "19.11.7.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Словосочетание и предложение как единицы синтаксиса",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-6-002",
+              "section": "19.11.7.6"
+            },
+            {
+              "id": "g8-russian-result-6-003",
+              "section": "19.11.7.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Пунктуация и функции знаков препинания",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-6-004",
+              "section": "19.11.7.6"
+            },
+            {
+              "id": "g8-russian-result-8-004",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Содержание о пунктуации конкретизировано функциями знаков; самостоятельное запоминание термина не выделяется."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.2",
+      "pdf_pages": [
+        38,
+        39
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Основные признаки словосочетания",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-6-002",
+              "section": "19.11.7.6"
+            },
+            {
+              "id": "g8-russian-result-7-001",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-002",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-003",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-004",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-005",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-006",
+              "section": "19.11.7.7"
+            }
+          ],
+          "reason": "Распознавание единицы и классификация её разновидностей не требуют охарактеризовать её общие признаки.",
+          "new_atom": "g8-russian-content-word-combination-essential-features"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Виды словосочетаний по морфологическим свойствам главного слова",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-7-001",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-002",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-003",
+              "section": "19.11.7.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Согласование, управление и примыкание как типы подчинительной связи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-7-004",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-005",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-006",
+              "section": "19.11.7.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Синтаксический анализ словосочетаний",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-081",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Грамматическая синонимия словосочетаний и нормы их построения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-7-007",
+              "section": "19.11.7.7"
+            },
+            {
+              "id": "g8-russian-result-7-008",
+              "section": "19.11.7.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.4.1",
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=39",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Распознавание подлежащего и сказуемого как главных членов",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-009",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-010",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-011",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-012",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Считать основы или определять способ выражения заданного члена недостаточно, чтобы выделить саму пару в двусоставном предложении.",
+          "new_atom": "g8-russian-content-subject-predicate-main-members"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Способы выражения подлежащего",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-010",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Простое глагольное, составное глагольное, составное именное сказуемое; способы выражения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-011",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-012",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Три перечисленных вида входят в область существующего атома классификации."
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "topic": "Тире между подлежащим и сказуемым",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-061",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "topic": "Согласование сказуемого с подлежащим: словосочетания, сложносокращённые слова, большинство/меньшинство, количественные сочетания",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-057",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-058",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-059",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-060",
+              "section": "19.11.7.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.4.2",
+      "pdf_pages": [
+        40,
+        40
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=40",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            40,
+            40
+          ],
+          "topic": "Виды второстепенных членов предложения",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-013",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-016",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-017",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-018",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-019",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Атомы по конкретным подтипам не требуют разграничить три синтаксические роли; классификация предложения по составу не равна классификации конкретного члена.",
+          "new_atom": "g8-russian-content-secondary-members-core-types"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            40,
+            40
+          ],
+          "topic": "Согласованные и несогласованные определения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-016",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            40,
+            40
+          ],
+          "topic": "Приложение как вид определения; прямое и косвенное дополнение",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-017",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-018",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            40,
+            40
+          ],
+          "topic": "Обстоятельства места, времени, причины, цели, образа действия, меры и степени, условия, уступки",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-019",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Перечисленные виды задают диапазон существующего атома, а не восемь независимых навыков."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.6.2",
+      "pdf_pages": [
+        41,
+        41
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Обособление и виды обособленных членов: определения, приложения, обстоятельства, дополнения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-039",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-040",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Распознавание и разграничение уточнения, пояснения и присоединения",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-039",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-040",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-073",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-074",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-075",
+              "section": "19.11.7.8"
+            }
+          ],
+          "reason": "Атомы 039–040 называют общую категорию, 073–075 проверяют пунктуацию; не требовать как отдельный навык повторной расстановки знаков.",
+          "new_atom": "g8-russian-content-clarification-explanation-addition-identification"
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Знаки препинания при сравнительном обороте",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-076",
+              "section": "19.11.7.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Обособление согласованных и несогласованных определений, приложений, дополнений, обстоятельств, уточняющих членов, пояснительных и присоединительных конструкций",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-8-068",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-069",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-070",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-071",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-072",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-073",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-074",
+              "section": "19.11.7.8"
+            },
+            {
+              "id": "g8-russian-result-8-075",
+              "section": "19.11.7.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.1",
+      "pdf_pages": [
+        41,
+        41
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Роль русского языка в Российской Федерации",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-1-001",
+              "section": "19.11.8.1"
+            },
+            {
+              "id": "g9-russian-result-1-002",
+              "section": "19.11.8.1"
+            },
+            {
+              "id": "g9-russian-result-1-003",
+              "section": "19.11.8.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            41,
+            41
+          ],
+          "topic": "Русский язык в современном мире",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-1-004",
+              "section": "19.11.8.1"
+            },
+            {
+              "id": "g9-russian-result-1-005",
+              "section": "19.11.8.1"
+            }
+          ],
+          "reason": "Внешние функции соприкасаются с темой, но не фиксируют современное международное употребление. Не требуются статистика, рейтинги и заучивание перечней.",
+          "new_atom": "g9-russian-content-russian-in-contemporary-world"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.3",
+      "pdf_pages": [
+        42,
+        42
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=42",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            42,
+            42
+          ],
+          "topic": "Сочетание функционально-смысловых типов речи; сочетание разных разновидностей языка в художественном произведении",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-3-004",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-005",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-006",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-007",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-4-006",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-007",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-009",
+              "section": "19.11.8.4"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            42,
+            42
+          ],
+          "topic": "Особенности средств выразительности в текстах разных функционально-смысловых типов",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-4-010",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-011",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-012",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-013",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-014",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-015",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-016",
+              "section": "19.11.8.4"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            42,
+            42
+          ],
+          "topic": "Информационная переработка текста без уточнения форм в листе",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-3-013",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-019",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-020",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-021",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-022",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-023",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-024",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-025",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-3-026",
+              "section": "19.11.8.3"
+            },
+            {
+              "id": "g9-russian-result-4-019",
+              "section": "19.11.8.4"
+            },
+            {
+              "id": "g9-russian-result-4-020",
+              "section": "19.11.8.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.5.1",
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=42",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            42,
+            42
+          ],
+          "topic": "Понятие о сложном предложении (повторение)",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-001",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-002",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-003",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-004",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-7-001",
+              "section": "19.11.8.7"
+            },
+            {
+              "id": "g9-russian-result-9-001",
+              "section": "19.11.8.9"
+            }
+          ],
+          "reason": "Повторение не вводит дополнительной учебной цели."
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            42,
+            42
+          ],
+          "topic": "Классификация сложных предложений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-002",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-003",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-9-001",
+              "section": "19.11.8.9"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Смысловое единство частей сложного предложения разных классов",
+          "relation": "scope-extension",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-005",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-7-006",
+              "section": "19.11.8.7"
+            },
+            {
+              "id": "g9-russian-result-8-001",
+              "section": "19.11.8.8"
+            }
+          ],
+          "reason": "Существующий атом 6-005 прямо говорит лишь о ССП; тип отношений не равен объяснению, как части образуют единое высказывание.",
+          "new_atom": "g9-russian-content-complex-sentence-semantic-unity"
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Структурное единство частей сложного предложения разных классов",
+          "relation": "scope-extension",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-005",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-7-007",
+              "section": "19.11.8.7"
+            },
+            {
+              "id": "g9-russian-result-9-001",
+              "section": "19.11.8.9"
+            }
+          ],
+          "reason": "Классификация средства связи и распознавание сочетания связей не проверяют объяснение структурного единства за пределами ССП.",
+          "new_atom": "g9-russian-content-complex-sentence-structural-unity"
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Интонационное единство частей сложного предложения разных классов",
+          "relation": "scope-extension",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-006",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-008",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-8-002",
+              "section": "19.11.8.8"
+            }
+          ],
+          "reason": "К уже существующему ССП применяется тот же аспект; новая цель ограничена остальными основными классами.",
+          "new_atom": "g9-russian-content-complex-sentence-intonation-unity"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.5.2",
+      "pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Понятие и строение сложносочинённого предложения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-003",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-004",
+              "section": "19.11.8.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Виды ССП и средства связи его частей",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-001",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-007",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-008",
+              "section": "19.11.8.6"
+            }
+          ],
+          "reason": "Определить вид по смысловым отношениям и средствам связи — их совместная область; отдельной классификации по прямо не названной системе не добавлено."
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Интонация ССП при разных смысловых отношениях",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-006",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-007",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-008",
+              "section": "19.11.8.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Употребление ССП и его синонимия с простым предложением с однородными членами",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-009",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-010",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-012",
+              "section": "19.11.8.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Нормы построения и знаки препинания в ССП",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-011",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-015",
+              "section": "19.11.8.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 6,
+          "pdf_pages": [
+            43,
+            43
+          ],
+          "topic": "Синтаксический и пунктуационный разбор ССП",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-6-013",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-014",
+              "section": "19.11.8.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.5.5",
+      "pdf_pages": [
+        44,
+        44
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=44",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Типы сложного предложения с сочетанием видов связи",
+          "relation": "existing-atom-refinement",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-9-001",
+              "section": "19.11.8.9"
+            },
+            {
+              "id": "g9-russian-result-6-002",
+              "section": "19.11.8.6"
+            },
+            {
+              "id": "g9-russian-result-6-003",
+              "section": "19.11.8.6"
+            }
+          ],
+          "reason": "§19.11.8.9 прямо требует распознавать типы. 9-001 следует уточнить: «Определить тип сложного предложения по сочетанию союзной (сочинительной и/или подчинительной) и бессоюзной связи». Не добавлять параллельный атом содержания."
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Синтаксический и пунктуационный анализ смешанных конструкций",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-9-004",
+              "section": "19.11.8.9"
+            },
+            {
+              "id": "g9-russian-result-9-005",
+              "section": "19.11.8.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "out_of_selected_scope": [
+    "19.9.2",
+    "19.10.5.6"
+  ]
+}

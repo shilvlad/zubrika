@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "advanced-short-knowledge",
+  "topic_title": "Короткие проверки математических понятий",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "147.4.3.1"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-fop-adv-short-nine-number-set-inclusion",
+      "card": {
+        "title": "Вложение числовых множеств",
+        "definition": "Целые числа рациональны, а рациональные и иррациональные числа вместе образуют действительные. Нуль — целое число."
+      },
+      "question": {
+        "prompt": "Выбери правильную классификацию чисел 0, −4, 2/5, √2.",
+        "options": [
+          "0 и −4 целые; 2/5 рациональное нецелое; √2 иррациональное действительное",
+          "0 не рационально, остальные три рациональны",
+          "Только 2/5 и √2 действительные",
+          "−4 иррационально, а √2 рационально"
+        ],
+        "correct_index": 0,
+        "explanation": "Целые представимы дробью со знаменателем 1; √2 не является отношением целых."
+      }
+    }
+  ]
+}

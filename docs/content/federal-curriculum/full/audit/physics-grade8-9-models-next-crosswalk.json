@@ -1,0 +1,150 @@
+{
+  "stage": "author-drafts-not-reviewed",
+  "baseline": "0578fe1",
+  "items": [
+    {
+      "id": "g8-physics-practice-next-short-field-arrow-sum",
+      "requirement": "g8-physics-results-apply-field-superposition",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "5528d270d8b0bc5e86f89bef18ddd0630c4b0deece1c0c5b8eeeddad9cb29004"
+    },
+    {
+      "id": "g8-physics-practice-next-short-charge-boundary-account",
+      "requirement": "g8-physics-results-apply-charge-conservation",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "80a8db3da49887532321f5a25c6598c1ca3cc066582762b42c65a8b666b8bcf2"
+    },
+    {
+      "id": "g8-physics-practice-next-short-ohm-resistor-table-test",
+      "requirement": "g8-physics-results-apply-ohm-law",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "1fd39050c5f27187ecc6883c47b8833cb74745d63c5d59814e3cf9eb67354182"
+    },
+    {
+      "id": "g8-physics-practice-next-short-joule-two-current-intervals",
+      "requirement": "g8-physics-results-apply-joule-lenz",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "4a5e4484bb86c28b178eb6f14b72f0d53c030b5c87c04d11e417a6069b280bac"
+    },
+    {
+      "id": "g8-physics-practice-next-short-energy-closed-balance-low-power",
+      "requirement": "g8-physics-results-apply-energy-conservation",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "27d14420a8578c10035a2afd56e65989eb23eff5aac5b65738b6b40bd71edef9"
+    },
+    {
+      "id": "g8-physics-practice-next-short-meter-readings-three",
+      "requirement": "g8-physics-results-device-electric-measurement",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "04057e57cc9e72d8eaad46296477bc5b8bddbacc47d9704f78e1da60299419f8"
+    },
+    {
+      "id": "g8-physics-practice-next-short-model-evaporation-bias",
+      "requirement": "g8-physics-results-research-procedure-critique",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "db8666ed01011d99492eda161ae28234334837196c8dcc612b472d2b43365e1b"
+    },
+    {
+      "id": "g8-physics-practice-next-short-missing-time-for-work",
+      "requirement": "g8-physics-results-calculation-extract-data",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "e50a8c84c1ebc5120cad9a8cd7efab1bd2390308ad05175a50e5e3101633dfa4"
+    },
+    {
+      "id": "g8-physics-practice-next-short-pick-relations-virtual-series",
+      "requirement": "g8-physics-results-calculation-select-relations",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "draft_sha256": "37848598fae20eed676c3dcc406ea2fc3314369218de01120ac370933af4c53f"
+    },
+    {
+      "id": "g9-physics-practice-next-short-energy-cart-system-boundary",
+      "requirement": "g9-physics-results-law-energy-conservation",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "34209df8f9afc0c0f7ba6a190fd750311425f8beab066afb9f3115144c7c0e40"
+    },
+    {
+      "id": "g9-physics-practice-next-short-gravitation-distance-scale",
+      "requirement": "g9-physics-results-law-gravitation",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "76f5060a888c15ed9d07256bb7d7c28ff0af2dd2cd1e516d9c46cc11fce77458"
+    },
+    {
+      "id": "g9-physics-practice-next-short-force-vector-perpendicular",
+      "requirement": "g9-physics-results-law-force-superposition",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "824c0037df6ae29b678348e86bdaeb2fa12a547d8745a1dcab50dc507fb6e4df"
+    },
+    {
+      "id": "g9-physics-practice-next-short-galilean-two-observers",
+      "requirement": "g9-physics-results-law-galilean-relativity",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "fe4fbec9bd71cfced65cdf36390998802b0220c2ac7bc9a3e23405e18dc734d7"
+    },
+    {
+      "id": "g9-physics-practice-next-short-newton-first-two-platforms",
+      "requirement": "g9-physics-results-law-newton-first",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "c294c68a3def83264bc26fefd3a620b1537cb366fdbb495847de1095d9c1ba08"
+    },
+    {
+      "id": "g9-physics-practice-next-short-newton-second-signed-cart",
+      "requirement": "g9-physics-results-law-newton-second",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "539e416cfdf99a4ffb5ae6e41827191171dc61cea6892ccd615bd846250eb06e"
+    },
+    {
+      "id": "g9-physics-practice-next-short-newton-third-book-table",
+      "requirement": "g9-physics-results-law-newton-third",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "f6b22d34dec0a6dd17c9a2adfdfc0e34ba81b61e3d206017d0b39960cfb39cd4"
+    },
+    {
+      "id": "g9-physics-practice-next-short-momentum-external-impulse-check",
+      "requirement": "g9-physics-results-law-momentum-conservation",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "6b018871d2d566f583692ea7985d3f0ed07461ebf32ccdded07b6be8b83a0dbd"
+    },
+    {
+      "id": "g9-physics-practice-next-short-echo-two-way-distance",
+      "requirement": "g9-physics-results-device-echo",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "draft_sha256": "70c3e34bc8e932cfb2a787d6a044c49116416d0572075f73abdc9bdc525f0464"
+    }
+  ]
+}

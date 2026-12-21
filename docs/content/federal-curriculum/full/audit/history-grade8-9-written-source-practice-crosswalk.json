@@ -1,0 +1,238 @@
+[
+  {
+    "artifact": "g8-history-practice-dictionary-synchrony",
+    "requirement": "g8-hist-res-domestic-world-synchrony",
+    "objective": "Установить одновременность событий отечественной и всеобщей истории XVIII века по шкале времени.",
+    "section": "150.8.3.5.1",
+    "paragraph": 2,
+    "physical_pdf_page": 4740,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+    "historical_sources": [
+      {
+        "title": "Президентская библиотека: экземпляр первой части Словаря Академии Российской, выходные данные 1789",
+        "url": "https://www.prlib.ru/item/1903367"
+      },
+      {
+        "title": "Légifrance: Декларация 26 августа 1789, статьи 1 и 6",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/2026-06-22"
+      },
+      {
+        "title": "National Archives: Декларация 1776, первый и заключительный абзацы, архивный экземпляр и транскрипция",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      }
+    ],
+    "candidate_digest": "a5301adcc584ff53c2912c325e819b6a0b172950470222ae8c1b5e088d38e04b",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g8-history-practice-independence-declaration-purpose",
+    "requirement": "g8-hist-res-source-purpose",
+    "objective": "Определить назначение данного источника по его содержанию и обстоятельствам создания.",
+    "section": "150.8.3.5.4",
+    "paragraph": 2,
+    "physical_pdf_page": 4740,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+    "historical_sources": [
+      {
+        "title": "National Archives: Декларация 1776, первый и заключительный абзацы, архивный экземпляр и транскрипция",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      }
+    ],
+    "candidate_digest": "3c3dc5cd03d5dfb94511ef651d9de21a6496260e664a7e2bda931d334a388af9",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g8-history-practice-natural-rights-and-law",
+    "requirement": "g8-hist-res-enlightenment-ideas",
+    "objective": "Раскрыть существенную черту идеологии Просвещения на примере текста, идеи или общественной дискуссии.",
+    "section": "150.8.3.5.6",
+    "paragraph": 1,
+    "physical_pdf_page": 4741,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+    "historical_sources": [
+      {
+        "title": "Légifrance: Декларация 26 августа 1789, статьи 1 и 6",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/2026-06-22"
+      }
+    ],
+    "candidate_digest": "77f6a48d88603222ca8926a34c04a8046c41ed7e0ed43dda77e1ebb4a2e01bd6",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g8-history-practice-qing-porcelain-material-evidence",
+    "requirement": "g8-hist-res-extract-object-evidence",
+    "objective": "Извлечь относящиеся к вопросу сведения из вещественного источника или его музейного описания.",
+    "section": "150.8.3.5.4",
+    "paragraph": 3,
+    "physical_pdf_page": 4740,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+    "historical_sources": [
+      {
+        "title": "Aberdeen Archives, Gallery and Museums: экземпляр Chinese Armorial Punch Bowl, запись 30938",
+        "url": "https://emuseum.aberdeencity.gov.uk/objects/30938/chinese-armorial-punch-bowl"
+      }
+    ],
+    "candidate_digest": "c33b244a84a72feee5f06a6d85600ad1af733f9866cc81a6b6da4bf297191d25",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g8-history-practice-watt-industry-fuel",
+    "requirement": "g8-hist-res-european-industrial-revolution",
+    "objective": "Объяснить существенную черту промышленного переворота в европейской стране на историческом примере.",
+    "section": "150.8.3.5.6",
+    "paragraph": 1,
+    "physical_pdf_page": 4741,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+    "historical_sources": [
+      {
+        "title": "Science Museum Group: раздельный конденсатор, объяснение технического принципа и музейные модели",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      },
+      {
+        "title": "Powerhouse: рукопись патентной спецификации Уатта, 1769",
+        "url": "https://collection.powerhouse.com.au/object/119115"
+      }
+    ],
+    "candidate_digest": "6a670482277158420ef03a2dc0279f9ccfbc8bc0e3837a11b8fd277f1ba5bafe",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g8-history-practice-charter-and-rights-difference",
+    "requirement": "g8-hist-res-domestic-world-distinction",
+    "objective": "При сопоставлении однотипных процессов XVIII века выявить существенное различие между случаями в России и другой стране.",
+    "section": "150.8.3.5.6",
+    "paragraph": 4,
+    "physical_pdf_page": 4741,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+    "historical_sources": [
+      {
+        "title": "ГИМ: подлинник Жалованной грамоты 1785 для черниговского дворянства, описание привилегий",
+        "url": "https://nav.shm.ru/en/exhibits/1754/"
+      },
+      {
+        "title": "Légifrance: Декларация 26 августа 1789, статьи 1 и 6",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/2026-06-22"
+      }
+    ],
+    "candidate_digest": "21a50897bb0b678fabfb91c22d4c9fd63db105b7421450567a5c7daf61821f4f",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-brazil-abolition-stages",
+    "requirement": "g9-hist-res-periodise-process",
+    "objective": "Выделить этапы ключевого исторического процесса XIX — начала XX века и обосновать выбранные рубежи.",
+    "section": "150.8.3.6.1",
+    "paragraph": 1,
+    "physical_pdf_page": 4742,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+    "historical_sources": [
+      {
+        "title": "Палата депутатов Бразилии: закон 2040 от 28.09.1871, ст. 1 и §1",
+        "url": "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-2040-28-setembro-1871-538828-publicacaooriginal-35591-pl.html"
+      },
+      {
+        "title": "Палата депутатов Бразилии: закон 3270 от 28.09.1885, ст. 3 §§10–12",
+        "url": "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-3270-28-setembro-1885-543466-publicacaooriginal-53780-pl.html"
+      },
+      {
+        "title": "Палата депутатов Бразилии: закон 3353 от 13.05.1888, ст. 1",
+        "url": "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-3353-13-maio-1888-533138-publicacaooriginal-16269-pl.html"
+      }
+    ],
+    "candidate_digest": "8ddd76c503e20ee5252a21bc69e8b20afa87b339b96d91813b0c238fc9069d07",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-meiji-imperial-constitutional-order",
+    "requirement": "g9-hist-res-political-development",
+    "objective": "Объяснить существенную черту политического развития России или другой страны XIX — начала XX века.",
+    "section": "150.8.3.6.6",
+    "paragraph": 1,
+    "physical_pdf_page": 4743,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+    "historical_sources": [
+      {
+        "title": "National Diet Library: Конституция Японской империи, ст. 4, 5, 33",
+        "url": "https://www.ndl.go.jp/constitution/e/etc/c02.html"
+      }
+    ],
+    "candidate_digest": "f3fd5fdec450b820e45bc23211910d6995ca65106e59676c31d0505fab9466b7",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-nz-suffrage-petitions-as-movement",
+    "requirement": "g9-hist-res-mass-social-movements",
+    "objective": "Объяснить существенную черту крупного общественного движения XIX — начала XX века.",
+    "section": "150.8.3.6.6",
+    "paragraph": 1,
+    "physical_pdf_page": 4743,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+    "historical_sources": [
+      {
+        "title": "Electoral Commission New Zealand: карточка с текстом петиции из Archives New Zealand, с. 12",
+        "url": "https://elections.nz/assets/pagecomponent-file-files/Your-Voice-Your-Choice-Inquiry-cards-2023.pdf#page=12"
+      },
+      {
+        "title": "Archives New Zealand: оригинал петиции, организация и контекст Акта 1893",
+        "url": "https://www.archives.govt.nz/discover-our-stories/womens-suffrage-petition"
+      }
+    ],
+    "candidate_digest": "9b2382e5af893335c968fb4e1bcd845b4f803bbe2fda57c5511c90a7c32e19b2",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-seneca-falls-source-attribution",
+    "requirement": "g9-hist-res-source-attribution",
+    "objective": "Установить принадлежность источника человеку, социальной группе или общественному течению по доступным данным об авторстве и содержании.",
+    "section": "150.8.3.6.4",
+    "paragraph": 3,
+    "physical_pdf_page": 4742,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+    "historical_sources": [
+      {
+        "title": "Library of Congress: текст Декларации и подписи Сенека-Фолс, 1848",
+        "url": "https://www.loc.gov/classroom-materials/womens-suffrage-their-rights-and-nothing-less/"
+      }
+    ],
+    "candidate_digest": "e54ea016af271040d4701983c35617b63cd4a05a9305f1024dd198f093b188e5",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-eiffel-exposition-historical-meaning",
+    "requirement": "g9-hist-res-heritage-meaning-then",
+    "objective": "Объяснить значение конкретного памятника XIX — начала XX века для общества, которое его создало.",
+    "section": "150.8.3.6.8",
+    "paragraph": 1,
+    "physical_pdf_page": 4743,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+    "historical_sources": [
+      {
+        "title": "Оператор и хранитель Эйфелевой башни: конкурс, материал, высота и число посетителей 1889",
+        "url": "https://www.toureiffel.paris/en/the-monument/history"
+      },
+      {
+        "title": "Bureau International des Expositions: выставка 1889, высота и функция для публики",
+        "url": "https://info.bie-paris.org/site/en/1889-paris?layout=bieparis%3Aexpo&view=bieexpo"
+      }
+    ],
+    "candidate_digest": "f2d9a511b3d31fc98971e8dee73381e4d97a762e982604ffecf776d3a53fb2bd",
+    "ref": "6232780"
+  },
+  {
+    "artifact": "g9-history-practice-rocket-museum-object-evidence",
+    "requirement": "g9-hist-res-extract-object-evidence",
+    "objective": "Извлечь относящиеся к вопросу сведения из вещественного памятника XIX — начала XX века.",
+    "section": "150.8.3.6.4",
+    "paragraph": 4,
+    "physical_pdf_page": 4742,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+    "historical_sources": [
+      {
+        "title": "Science Museum Group: сохранившийся локомотив Rocket, изготовление, испытания, поступление",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive"
+      }
+    ],
+    "candidate_digest": "cc593d6427122b8c0593d11df06620205488187c6f0fbd3e33df69c8083c96e9",
+    "ref": "6232780"
+  }
+]

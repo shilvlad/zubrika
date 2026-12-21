@@ -6454,7 +6454,7 @@
         {
           "id": "g9-russian-result-9-001",
           "kind": "knowledge",
-          "objective": "Распознать сочетание разных видов синтаксической связи в сложном предложении."
+          "objective": "Определить тип сложного предложения по сочетанию союзной (сочинительной и/или подчинительной) и бессоюзной связи."
         },
         {
           "id": "g9-russian-result-9-002",
@@ -55338,6 +55338,186 @@
             ]
           },
           "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.3",
+      "requirements": [
+        {
+          "id": "g8-russian-content-functional-text-type-features",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки повествования, описания и рассуждения, различая эти три функционально-смысловых типа речи.",
+          "locator": {
+            "reference": "19.9.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              38,
+              38
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.2",
+      "requirements": [
+        {
+          "id": "g8-russian-content-word-combination-essential-features",
+          "kind": "knowledge",
+          "objective": "По основным признакам отличить словосочетание от грамматической основы и от сочетания однородных членов.",
+          "locator": {
+            "reference": "19.9.5.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              38,
+              38
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.4.1",
+      "requirements": [
+        {
+          "id": "g8-russian-content-subject-predicate-main-members",
+          "kind": "knowledge",
+          "objective": "Выделить в двусоставном предложении подлежащее и сказуемое как главные члены, отличив их от второстепенных.",
+          "locator": {
+            "reference": "19.9.5.4.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              39,
+              39
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.4.2",
+      "requirements": [
+        {
+          "id": "g8-russian-content-secondary-members-core-types",
+          "kind": "knowledge",
+          "objective": "Разграничить определение, дополнение и обстоятельство по их синтаксической роли в предложении.",
+          "locator": {
+            "reference": "19.9.5.4.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              40,
+              40
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.5.6.2",
+      "requirements": [
+        {
+          "id": "g8-russian-content-clarification-explanation-addition-identification",
+          "kind": "knowledge",
+          "objective": "По отношению к основной части предложения различить уточняющий член, пояснительную и присоединительную конструкции.",
+          "locator": {
+            "reference": "19.9.5.6.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              41,
+              41
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.1",
+      "requirements": [
+        {
+          "id": "g9-russian-content-russian-in-contemporary-world",
+          "kind": "knowledge",
+          "objective": "Объяснить роль русского языка в современном мире на примере его употребления за пределами Российской Федерации.",
+          "locator": {
+            "reference": "19.10.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              41,
+              41
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.5.1",
+      "requirements": [
+        {
+          "id": "g9-russian-content-complex-sentence-semantic-unity",
+          "kind": "knowledge",
+          "objective": "Объяснить смысловое единство частей сложного предложения на примерах подчинения и бессоюзной связи.",
+          "locator": {
+            "reference": "19.10.5.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              43,
+              43
+            ]
+          }
+        },
+        {
+          "id": "g9-russian-content-complex-sentence-structural-unity",
+          "kind": "knowledge",
+          "objective": "По строению и средствам связи объяснить, что объединяет части сложного предложения с подчинительной или бессоюзной связью.",
+          "locator": {
+            "reference": "19.10.5.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              43,
+              43
+            ]
+          }
+        },
+        {
+          "id": "g9-russian-content-complex-sentence-intonation-unity",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать интонационное единство частей сложного предложения при подчинении и при бессоюзной связи.",
+          "locator": {
+            "reference": "19.10.5.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              43,
+              43
+            ]
+          }
         }
       ]
     }
