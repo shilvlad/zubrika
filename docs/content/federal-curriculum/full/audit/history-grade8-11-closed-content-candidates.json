@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "stage": "candidate-links-not-reviewed-evidence",
+  "links": [
+    {
+      "item": "g8-history-fop-compare-founding-purpose",
+      "grade": 8,
+      "requirement": "g8-hist-content-us-founding",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "historical_sources": [
+        "https://www.archives.gov/founding-docs/declaration-transcript",
+        "https://www.archives.gov/founding-docs/constitution-transcript"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g8-history-fop-compare-rank-and-status",
+      "grade": 8,
+      "requirement": "g8-hist-content-table-of-ranks",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "historical_sources": [
+        "https://www.prlib.ru/node/454265",
+        "https://www.prlib.ru/node/619004"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g8-history-fop-compare-rights-vs-royal-reform",
+      "grade": 8,
+      "requirement": "g8-hist-content-european-monarchies",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+        "https://www.habsburger.net/en/chapter/joseph-ii-reformist-emperor-or-enlightened-despot"
+      ],
+      "relationship": "partial",
+      "limitation": "Напрямую сопоставляет парламентскую и просвещённо-абсолютистскую модели, не проверяет на третьем самостоятельном примере обычный абсолютизм."
+    },
+    {
+      "item": "g9-history-fop-compare-petition-and-law",
+      "grade": 9,
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/chartistmovement/"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g9-history-fop-compare-freedom-and-land-terms",
+      "grade": 9,
+      "requirement": "g9-hist-content-emancipation",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "historical_sources": [
+        "https://www.prlib.ru/item/725894",
+        "https://www.prlib.ru/node/619069"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g9-history-fop-compare-witte-state-finance-industry",
+      "grade": 9,
+      "requirement": "g9-hist-content-witte-industrial-policy",
+      "locator": {
+        "reference": "150.7.2.9",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4727,
+          4727
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619345",
+        "https://www.prlib.ru/history/619325"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g10-history-fop-compare-league-institutional-limits",
+      "grade": 10,
+      "requirement": "g10-hist-content-league-of-nations",
+      "locator": {
+        "reference": "121.3.1.2.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://digitallibrary.un.org/record/4022558/files/1384517_EN.pdf?ln=ru#page=10"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g10-history-fop-compare-new-deal-agencies",
+      "grade": 10,
+      "requirement": "g10-hist-content-new-deal",
+      "locator": {
+        "reference": "121.3.1.2.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://www.nps.gov/features/shen/2019/ccc/lesson-1/timeline/index.html",
+        "https://www.fdic.gov/resources/publications/brief-history-of-deposit-insurance/book/brief-history-deposit-insurance.pdf#page=31",
+        "https://www.ssa.gov/history/35act.html"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g10-history-fop-compare-conference-document-matching",
+      "grade": 10,
+      "requirement": "g10-hist-content-yalta-potsdam",
+      "locator": {
+        "reference": "121.3.1.3.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2836,
+          2836
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "historical_sources": [
+        "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+        "https://history.state.gov/milestones/1937-1945/potsdam-conf"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g11-history-fop-compare-recovery-different-responses",
+      "grade": 11,
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "historical_sources": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+        "https://history.state.gov/milestones/1945-1952/marshall-plan"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g11-history-fop-compare-party-report-and-legal-review",
+      "grade": 11,
+      "requirement": "g11-hist-content-destalinization",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619027"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    },
+    {
+      "item": "g11-history-fop-compare-apartheid-two-institutions",
+      "grade": 11,
+      "requirement": "g11-hist-content-apartheid-end",
+      "locator": {
+        "reference": "121.4.1.4.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "historical_sources": [
+        "https://www.gov.za/sites/default/files/gcis_document/201409/a108-1991ocr.pdf#page=13",
+        "https://www.gov.za/issues/milestones-20-years-freedom"
+      ],
+      "relationship": "direct-candidate",
+      "limitation": "Образец закрытой проверки знания; независимая рецензия и освоение не заявлены."
+    }
+  ]
+}
