@@ -1,0 +1,109 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g5-geography-knowledge-next1932-content-scale-form-conversion",
+      "sha256": "b07321e91915cf2605b59c91a03170a89404578c0922cc1795e4e845ff6a946e",
+      "requirement": "g5-geo-content-scale-form-conversion",
+      "section": "152.3.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1932-content-projection-distortion",
+      "sha256": "88e7c9f9cc8ba4bc974cdc7df7d12474d744ab9385405a98b3edad5d7ab51e18",
+      "requirement": "g5-geo-content-projection-distortion",
+      "section": "152.3.2.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1932-content-earth-depth-probes",
+      "sha256": "74bfc92c390f716e383ad163d1aabb12cdc8b62c2caa26df13ba458936801b6f",
+      "requirement": "g5-geo-content-earth-depth-probes",
+      "section": "152.3.4.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1932-result-sun-living",
+      "sha256": "54738c67a8af3f3f9fc424b3fa5f5f11dfb9e6757bcbc397fb186b50595d8fe3",
+      "requirement": "g5-geo-result-sun-living",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1932-result-tsunami",
+      "sha256": "11f23fe55e063271f2aa94f1d2db71f797ac1d0cb54169f4af5eab6a142356df",
+      "requirement": "g6-geo-result-tsunami",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1932-result-monsoon-directions",
+      "sha256": "21e8b0d0a9cafd51728e0eff3449d9984f3f34df4f5678deaba2d4e7638855b9",
+      "requirement": "g6-geo-result-monsoon-directions",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1932-result-matter-cycle",
+      "sha256": "d6f35b319aec97ce943ffaab973652a2eb95979d76ee2c3a19b426a2f667f221",
+      "requirement": "g6-geo-result-matter-cycle",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1932-content-south-ocean-delineation",
+      "sha256": "cf93869bd35aed7192e6fa270999349b7ee2c2882893193a50b6571986ca2e94",
+      "requirement": "g7-geo-content-south-ocean-delineation",
+      "section": "152.5.1.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1932-result-westerly-wind-origin",
+      "sha256": "6aa6469273d16e36b192276fd943184d0ab606a655cde53dcb3d393596982604",
+      "requirement": "g7-geo-result-westerly-wind-origin",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1932-content-position-types",
+      "sha256": "8ce761e28c6c1aa00bde6a3937dd41b4f1d624b862a1aacfbf92b4a7ded8d96b",
+      "requirement": "g8-geo-content-position-types",
+      "section": "152.6.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4869",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1932-result-aeolian-landforms",
+      "sha256": "da8a0ad9aa4e7d7b5b43d2e359794cfc3c999c31bd9d23d42e69c51094ff7b1b",
+      "requirement": "g8-geo-result-aeolian-landforms",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1932-content-food-light-industry-factors",
+      "sha256": "db82e3996321705d1c1f99c8ef637d201217b14d382f659e968d485e390ee01d",
+      "requirement": "g9-geo-content-food-light-industry-factors",
+      "section": "152.7.1.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4875",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1932-content-ferrous-nonferrous-location",
+      "sha256": "484ad52f5779451a29b3cd516c2126e2fa6c418387b39708c7f6e31f9716e31d",
+      "requirement": "g9-geo-content-ferrous-nonferrous-location",
+      "section": "152.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4874",
+      "source_urls": []
+    }
+  ]
+}

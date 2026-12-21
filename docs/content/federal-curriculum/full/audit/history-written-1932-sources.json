@@ -166,6 +166,65 @@
         "https://www.bipm.org/en/metre-convention",
         "https://www.bipm.org/en/committees/cg/cgpm/1-1889/resolution-"
       ]
+    },
+    {
+      "artifact": "g9-history-practice-written1932-exhibition-grouping",
+      "sha256": "56dec626eed0f567d97ea6b3d04ba2c2b33d5bcb6eea968c143259c1c6b92814",
+      "requirement": "g9-hist-res-group-facts",
+      "section": "150.8.3.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/",
+        "https://www.vam.ac.uk/articles/building-the-museum"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1932-exhibition-visit-count",
+      "sha256": "36aff50bf73d2a2d875f06acad3b814224fb277131fa9d7b09fb7379b3c59de5",
+      "requirement": "g9-hist-res-organise-source-evidence",
+      "section": "150.8.3.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/",
+        "https://www.vam.ac.uk/articles/building-the-museum"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1932-exhibition-collection-cause",
+      "sha256": "4212d0bcd10ec350c80bfc69df413ba1f3f94815c8a25b2d2e93568116493738",
+      "requirement": "g9-hist-res-identify-cause",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/building-the-museum",
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written1932-bretton-sequence-linked",
+      "sha256": "0fe97d50d0fc7ab436729e06ecc0975871710a787381d9ab030f0e2d3fd856ad",
+      "requirement": "g10-hist-adv-res-causal-connections",
+      "section": "122.9.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2941",
+      "source_urls": [
+        "https://www.elibrary.imf.org/display/book/9781475507249/front-1.xml",
+        "https://www.imf.org/en/publications/ft/aa/index",
+        "https://www.govinfo.gov/content/pkg/STATUTE-60/pdf/STATUTE-60-Pg1401.pdf#page=25",
+        "https://2021-2025.state.gov/international-monetary-fund"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written1932-bretton-dates-places",
+      "sha256": "165977d1680d43d81c0aef9b49e856e5c6ada6bd22cd9fb3e43981a9db3098bb",
+      "requirement": "g10-hist-adv-res-synthesise-spatiotemporal-causality",
+      "section": "122.9.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2941",
+      "source_urls": [
+        "https://www.elibrary.imf.org/view/journals/022/0021/001/article-A008-en.xml",
+        "https://www.imf.org/en/publications/ft/aa/index",
+        "https://www.govinfo.gov/content/pkg/STATUTE-60/pdf/STATUTE-60-Pg1401.pdf#page=25",
+        "https://2021-2025.state.gov/international-monetary-fund"
+      ]
     }
   ]
 }
