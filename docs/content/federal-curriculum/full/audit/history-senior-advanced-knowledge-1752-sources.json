@@ -183,6 +183,56 @@
         "https://sdgs.un.org/goals/goal11",
         "https://www.un.org/en/desa/2018-revision-world-urbanization-prospects"
       ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-union-reform-and-parliament",
+      "sha256": "1932e40195e88e88bdabd64dc4d1225bbede424beb96c691edf593258a2360d8",
+      "requirement": "g10-hist-adv-content-socialist-and-labor-rise",
+      "section": "122.6.1.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2910",
+      "source_urls": [
+        "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C001",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/towns/collections/labhousing1/labgov1/",
+        "https://hansard.parliament.uk/commons/1911-05-30/debates/8b96c522-a531-46bb-8662-6945c81ab704/CommonsChamber"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-russia-world-chronology-rubrics",
+      "sha256": "a1bb77d44ac4b59eab07fb5547aeb4510c40564fa11d0788d8521e7e50f9cb48",
+      "requirement": "g10-hist-adv-content-russian-periodization-1914-45",
+      "section": "122.6.2.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2912",
+      "source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2909",
+        "https://www.prlib.ru/node/1417130",
+        "https://www.un.org/unispal/en/document/auto-insert-199451"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-academia-reorganization-and-government",
+      "sha256": "bfd9f3c98bf9a6da1bd4b93679ff44aa32e450dda4c341b0c1589ee8b8e0e1ca",
+      "requirement": "g10-hist-adv-content-research-institutions-thirties",
+      "section": "122.6.2.3.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2916",
+      "source_urls": [
+        "https://www.ras.ru/about/history/revolution.aspx",
+        "https://www.prlib.ru/collections/1320214"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-south-and-southeast-asia-paths",
+      "sha256": "17c6121963ec135a178cefd8a38fd33fa4b1bb35d869f9721a3d1b5ab325acbb",
+      "requirement": "g11-hist-adv-content-asian-independence-pathways",
+      "section": "122.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2920",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1943China/d136",
+        "https://digitallibrary.un.org/record/670974?ln=en",
+        "https://tile.loc.gov/storage-services/service/ll/llglrd/2021699892/2021699892.pdf#page=3",
+        "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted",
+        "https://www.naa.gov.au/help-your-research/fact-sheets/indonesian-independence",
+        "https://www.nationaalarchief.nl/onderzoeken/archief/2.09.94/beschrijving/context"
+      ]
     }
   ]
 }
