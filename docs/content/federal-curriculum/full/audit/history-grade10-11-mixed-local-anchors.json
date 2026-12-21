@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "editorial-supplement-not-verified",
+  "source_url": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "slots": [
+    {
+      "grade": 10,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1914–1945",
+      "section": "122.9.6.4",
+      "foop_pdf_page": 2941,
+      "local_part": "Соотнести события родного края с российской и зарубежной хронологией.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 10,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1914–1945",
+      "section": "122.9.6.5",
+      "foop_pdf_page": 2941,
+      "local_part": "Подготовить развёрнутый рассказ о событии своего края по локальным свидетельствам.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 10,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1914–1945",
+      "section": "122.9.6.6",
+      "foop_pdf_page": 2942,
+      "local_part": "Выполнить проект по истории конкретного родного края с проверяемыми источниками.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1945–2022",
+      "section": "122.9.7.4",
+      "foop_pdf_page": 2944,
+      "local_part": "Соотнести события родного края с российской и зарубежной хронологией.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1945–2022",
+      "section": "122.9.7.5",
+      "foop_pdf_page": 2945,
+      "local_part": "Подготовить развёрнутый рассказ о событии своего края по локальным свидетельствам.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "1945–2022",
+      "section": "122.9.7.6",
+      "foop_pdf_page": 2946,
+      "local_part": "Выполнить проект по истории конкретного родного края с проверяемыми источниками.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "до 1914",
+      "section": "122.9.8.4",
+      "foop_pdf_page": 2948,
+      "local_part": "Соотнести события родного края с российской и зарубежной хронологией.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "до 1914",
+      "section": "122.9.8.5",
+      "foop_pdf_page": 2949,
+      "local_part": "Подготовить развёрнутый рассказ о событии своего края по локальным свидетельствам.",
+      "readiness": "requires-local-source",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "subject": "history",
+      "level": "advanced",
+      "area": "results",
+      "scope_note": "до 1914",
+      "section": "122.9.8.6",
+      "foop_pdf_page": 2949,
+      "local_part": "Выполнить проект по истории конкретного родного края с проверяемыми источниками.",
+      "readiness": "requires-local-source",
+      "covered": false
+    }
+  ]
+}

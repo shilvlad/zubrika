@@ -1,0 +1,34 @@
+name: FOP editorial validation
+
+on:
+  pull_request:
+    paths:
+      - 'docs/content/federal-curriculum/full/**'
+      - 'deploy/scripts/*fop_scope.py'
+      - 'deploy/scripts/*curriculum_editorial.py'
+      - 'deploy/scripts/sync_open_practice_sections.py'
+      - 'backend/app/modules/content/approved_practice_sections.json'
+      - '.github/workflows/fop-editorial.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zubrika-fop-editorial-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Validate federal scope, editorial data and runtime section map
+        run: |
+          python3 deploy/scripts/validate_fop_scope.py
+          python3 -m unittest discover -s deploy/scripts -p test_fop_scope.py
+          python3 -m unittest discover -s deploy/scripts -p test_curriculum_editorial.py
+          python3 deploy/scripts/sync_open_practice_sections.py --check

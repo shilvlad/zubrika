@@ -1071,6 +1071,158 @@
         "g6-math-result-word-problem-proportionality",
         "g6-math-result-multistep-arithmetic"
       ]
+    },
+    {
+      "id": "g10-mathematics-practice-plane-common-line",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "proof",
+      "prompt": "Плоскости α и β различны. Обе содержат точки P и Q, причём P ≠ Q. Докажи, что их пересечение состоит ровно из прямой PQ.",
+      "rubric": [
+        "Если две точки прямой лежат в плоскости, вся прямая лежит в плоскости: PQ лежит и в α, и в β.",
+        "Любая точка R вне PQ, общая для обеих плоскостей, образовала бы с P и Q тройку неколлинеарных точек.",
+        "Через такую тройку проходит единственная плоскость, что противоречит α ≠ β. Значит, других общих точек нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-stereometry-axioms"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-cube-section-traces",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "proof",
+      "prompt": "В кубе ABCDA₁B₁C₁D₁ точки M, N и P — середины рёбер AB, AD и AA₁ соответственно. Построй сечение плоскостью MNP и объясни роль плоскостей граней.",
+      "rubric": [
+        "В гранях ABCD, ABB₁A₁ и ADD₁A₁ следами служат прямые MN, MP и NP.",
+        "Каждый отрезок ограничен названными рёбрами; на каждой из трёх граней продолжение выходит из грани.",
+        "Обосновано, что сечение не достигает противоположных граней: при координатах от A и ребре a его плоскость задаётся x+y+z=a/2, так что каждая координата не превышает a/2. Равносильное геометрическое обоснование допустимо. Назван треугольник MNP."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-trace-method-reasoning"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-radical-equivalence",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.4.1.2",
+      "kind": "proof",
+      "prompt": "Реши √(x+2)=x и докажи, при каком условии возведение обеих частей в квадрат равносильно исходному уравнению.",
+      "rubric": [
+        "Область подкоренного выражения x ≥ −2, а равенство с неотрицательным корнем дополнительно требует x ≥ 0.",
+        "Только на x ≥ 0 сравниваются неотрицательные величины, а возведение в квадрат обратимо для такого сравнения.",
+        "Кандидаты −1 и 2 получены из x²−x−2=0; −1 исключается, 2 удовлетворяет исходному равенству."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-algebra-result-equivalent-equations"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-radical-inequality-sign",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.4.1.2",
+      "kind": "proof",
+      "prompt": "Реши √(x+3) > x и объясни, почему нельзя начинать с возведения обеих частей в квадрат на всей области определения.",
+      "rubric": [
+        "Область определения x ≥ −3; на −3 ≤ x < 0 неравенство истинно, поскольку левая часть неотрицательна.",
+        "При x ≥ 0 переход к x+3 > x² равносилен. Границы корней квадратного трёхчлена: (1−√13)/2 и (1+√13)/2.",
+        "После пересечения с x ≥ 0 и объединения ответ [−3; (1+√13)/2), верхняя граница не включена."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-algebra-result-equivalent-inequalities"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-parallel-lines-planes",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.4",
+      "kind": "proof",
+      "prompt": "Плоскости α и β пересекаются по l. Прямая a лежит в α и параллельна l, но не совпадает с ней. Аналогично прямая b лежит в β и параллельна l. Докажи, что a и b лежат в одной плоскости и не пересекаются.",
+      "rubric": [
+        "Направления a и b совпадают с направлением l. Через точку B на b и прямую a существует плоскость, поскольку B не лежит на a: общая точка α и β могла бы лежать только на l.",
+        "В этой плоскости через B проходит прямая с направлением a. По единственности параллельной она совпадает с b.",
+        "Пересечение a и b могло бы лежать только на l, тогда как a ∩ l пусто. Прямые компланарны и не пересекаются."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-geometry-result-advanced-geometry-proof"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-sphere-parallel-section",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "proof",
+      "prompt": "У шара радиус 13 см. Плоскость проходит на расстоянии 5 см от центра. Обоснуй, почему граница сечения — окружность, и найди площадь сечения.",
+      "rubric": [
+        "Из центра O опущен перпендикуляр OH на плоскость, OH=5 см. Для каждой точки P границы OP²=OH²+HP².",
+        "Граница — все точки плоскости на расстоянии √(169−25)=12 см от H; обосновано и обратное включение.",
+        "Сечение — круг, его площадь 144π см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-standard-geometric-proof"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-system-square-consequence",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "proof",
+      "prompt": "Проверь равносильность замены системы {x+y=1; xy=−2} системой {(x+y)²=1; xy=−2}. Найди упорядоченные пары, которые добавились.",
+      "rubric": [
+        "Возведение в квадрат сохраняет каждое решение, но новое первое уравнение допускает сумму −1.",
+        "При сумме 1 пары (2; −1) и (−1; 2); при сумме −1 пары (1; −2) и (−2; 1), что можно получить по Виету.",
+        "Разность множеств решений состоит ровно из двух пар с суммой −1. Равносильность восстановилась бы при условии x+y ≥ 0."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-equivalence-versus-consequence-system"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-diagonal-perpendicular-plane",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.8.5",
+      "kind": "proof",
+      "prompt": "Куб ABCDA₁B₁C₁D₁ имеет ненулевое ребро. Докажи, что пространственная диагональ AC₁ перпендикулярна плоскости A₁BD.",
+      "rubric": [
+        "Выбраны координаты A=(0,0,0), B=(a,0,0), D=(0,a,0), A₁=(0,0,a), C₁=(a,a,a) при a>0, либо применён эквивалентный геометрический метод.",
+        "Скалярные произведения вектора AC₁ с векторами A₁B и A₁D равны нулю: a²−a²=0 в каждом случае.",
+        "A₁B и A₁D пересекаются и неколлинеарны, поэтому задают плоскость; перпендикулярность обоим направлениям даёт перпендикулярность плоскости."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-geometry-result-prove-geometric-relations"
+      ]
     }
   ]
 }
