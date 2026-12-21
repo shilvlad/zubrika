@@ -13,6 +13,7 @@ from app.modules.users.exclusions import filter_excluded,excluded_ids
 from app.modules.learning.queue import day_window,classify,daily_selection,DEFAULT_LIMIT
 from app.modules.identity.api import database,local_enabled,require_account
 from app.modules.content.service import catalog_items
+from app.modules.content.scope import BASIC_SCOPE,SCOPE_LENGTH
 from app.modules.learning.models import progress,history,favorites
 from app.modules.assessment.models import attempts
 from app.modules.learning.scheduler import review,configuration,VERSION
@@ -41,15 +42,15 @@ def card_for(item,direction):
         "knowledge_item_id":str(item["id"]),"direction":direction,"front":front,"back":back,
         "explanation":(item.get("manual_card") or {}).get("explanation",item["description"]),"semantic_revision":item["semantic_revision"]}
 
-def available(db,subject,grade,topic):
-    rows=catalog_items(db,subject,grade,topic,None,0,internal=True,learning_only=True)
+def available(db,subject,grade,topic,*,scope=BASIC_SCOPE):
+    rows=catalog_items(db,subject,grade,topic,None,0,internal=True,learning_only=True,scope=scope)
     if rows is None:
         raise HTTPException(404,"Subject not found")
     return rows
 
 Kind=Literal["all","event","term","person","phenomenon","period","document","organization","cause_consequence","geography"]
 
-def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
+def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True,*,scope=BASIC_SCOPE):
     with stage("profile"):
         _,settings=get_profile(db,uid)
     start,end,day=day_window(now,settings.timezone)
@@ -66,7 +67,7 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
     priorities={"overdue":0,"changed":1,"error":2,"due":3,"new":4,"later_today":5,"future":6}
     hidden=excluded_ids(db,uid)
     with stage("catalog"):
-        rows=available(db,subject,grade,topic)
+        rows=available(db,subject,grade,topic,scope=scope)
     for item in rows:
         if settings.honor_exclusions and item["id"] in hidden:
             continue
@@ -91,10 +92,11 @@ def queue_data(db,uid,subject,grade,topic,now,kind="all",include_reviewed=True):
 @router.get("/cards")
 def cards(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
           grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
-          mode:Literal["all","due","today","favorites","difficult"]="all",kind:Kind="all",order:Literal["priority","sequential","random"]="priority",offset:Annotated[int,Query(ge=0,le=100000)]=0,skip:Annotated[str,Query(max_length=18500)]="",collection:UUID|None=None,db=Depends(database)):
+          mode:Literal["all","due","today","favorites","difficult"]="all",kind:Kind="all",order:Literal["priority","sequential","random"]="priority",offset:Annotated[int,Query(ge=0,le=100000)]=0,skip:Annotated[str,Query(max_length=18500)]="",collection:UUID|None=None,
+          scope:Annotated[str,Query(max_length=SCOPE_LENGTH)]=BASIC_SCOPE,db=Depends(database)):
     account=require_account(request,db)
     with stage("queue"):
-        result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,include_reviewed=mode=="today")
+        result,reviewed,limit,_,_=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,include_reviewed=mode=="today",scope=scope)
     if collection:
         from app.modules.users.study_tools import collection_ids
         selected=collection_ids(db,account.id,collection)
@@ -124,9 +126,10 @@ def cards(request:Request,response:Response,subject:Annotated[str,Query(min_leng
 
 @router.get("/today")
 def today(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
-          grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,kind:Kind="all",db=Depends(database)):
+          grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,kind:Kind="all",
+          scope:Annotated[str,Query(max_length=SCOPE_LENGTH)]=BASIC_SCOPE,db=Depends(database)):
     account=require_account(request,db)
-    rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind)
+    rows,reviewed,limit,day,timezone=queue_data(db,account.id,subject,grade,topic,datetime.now(UTC),kind,scope=scope)
     counts={k:sum(c["category"]==k for c in rows) for k in ("changed","error","overdue","due","new","later_today","future")}
     response.headers["Cache-Control"]="no-store"
     return {**counts,"favorites":sum(c["favorite"] for c in rows),"reviewed_today":len(reviewed),
@@ -137,6 +140,7 @@ class FavoriteInput(BaseModel):
     favorite:bool
     subject:Annotated[str,Field(min_length=1,max_length=64)]
     grade:Annotated[int,Field(ge=5,le=11,strict=True)]
+    scope:Annotated[str,Field(max_length=SCOPE_LENGTH)]=BASIC_SCOPE
 
 @router.put("/favorites/{item_id}")
 def favorite(item_id:UUID,data:FavoriteInput,request:Request,response:Response,db=Depends(database)):
@@ -144,7 +148,7 @@ def favorite(item_id:UUID,data:FavoriteInput,request:Request,response:Response,d
     keys={"user_id":account.id,"knowledge_item_id":item_id}
     if data.favorite:
         db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
-        if not any(r["id"]==item_id for r in available(db,data.subject,data.grade,None)):
+        if not any(r["id"]==item_id for r in available(db,data.subject,data.grade,None,scope=data.scope)):
             raise HTTPException(404,"Material unavailable")
         db.execute(pg_insert(favorites).values(**keys).on_conflict_do_nothing())
     else:
@@ -163,6 +167,7 @@ class ReviewInput(BaseModel):
     rating:Annotated[int,Field(ge=1,le=4,strict=True)]
     subject:Annotated[str,Field(min_length=1,max_length=64)]
     grade:Annotated[int,Field(ge=5,le=11,strict=True)]
+    scope:Annotated[str,Field(max_length=SCOPE_LENGTH)]=BASIC_SCOPE
     topic:Annotated[str|None,Field(max_length=96)]=None
 
 @router.post("/review")
@@ -179,7 +184,7 @@ def submit(data:ReviewInput,request:Request,response:Response,db=Depends(databas
         return prior["result"]
     # Serialize against CSV writes to prevent rating a stale semantic revision.
     db.execute(text("SELECT pg_advisory_xact_lock(73501, 2)"))
-    item=next((r for r in filter_excluded(db,uid,available(db,data.subject,data.grade,data.topic)) if r["id"]==data.knowledge_item_id),None)
+    item=next((r for r in filter_excluded(db,uid,available(db,data.subject,data.grade,data.topic,scope=data.scope)) if r["id"]==data.knowledge_item_id),None)
     if not item:
         raise HTTPException(404,"Material unavailable")
     card=card_for(item,data.direction)

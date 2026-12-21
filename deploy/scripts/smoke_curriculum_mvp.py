@@ -7,17 +7,18 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import time
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import build_opener, HTTPCookieProcessor, Request
 from uuid import uuid4
 
-from sqlalchemy import select, update
+from sqlalchemy import insert, select, update
 from sqlalchemy.orm import Session
 
 from app.db import make_engine
 from app.modules.content.import_csv import apply, load_bundle
-from app.modules.content.knowledge import items, item_grades
-from app.modules.content.models import Curriculum
+from app.modules.content.knowledge import items, item_grades, item_sources, item_topics, sources, types
+from app.modules.content.models import Curriculum, Subject, Topic, TopicCurriculum
 from app.modules.content.service import catalog_items
 from app.modules.learning.models import progress
 from import_curriculum_editorial import assert_disposable
@@ -144,12 +145,99 @@ def exercise():
                 assert exam["status"] == "completed" and (grade < 10 or exam["correct"] == 10), params
                 coverage[grade] += 1
         assert sum(coverage.values()) == 33 and dict(memory()) == before
+        exercise_scopes(engine, call)
+        assert dict(memory()) == before
         print("HTTP acceptance passed: 33 subject/grade pairs; grade 7 progress retained.")
     finally:
         server.terminate()
         server.wait(timeout=15)
         engine.dispose()
 
+
+
+def exercise_scopes(engine, call):
+    """Add synthetic rows only after legacy acceptance, in the disposable test DB."""
+    grade = 10
+    scopes = {"advanced": 10, "shared": 2, "region-test-east": 4, "region-test-west": 4}
+    known = {}
+    with Session(engine) as db, db.begin():
+        assert_disposable(db)
+        subject = db.scalar(select(Subject.id).where(Subject.code == "history"))
+        curriculum = db.scalar(select(Curriculum.id).where(Curriculum.code == "ru-soo"))
+        term = db.scalar(select(types.c.id).where(types.c.code == "term"))
+        ref = uuid4()
+        db.execute(insert(sources).values(id=ref, external_id="scope-smoke-ref", title="Fixture",
+                                         source_type="reference"))
+        for scope, count in scopes.items():
+            tid = uuid4()
+            code = "scope-smoke-" + scope
+            db.add(Topic(id=tid, subject_id=subject, code=code, name=code, status="published"))
+            db.flush()
+            db.add(TopicCurriculum(topic_id=tid, curriculum_id=curriculum, grade_id=grade, scope_code=scope))
+            known[scope] = set()
+            for n in range(count):
+                iid = uuid4()
+                title = f"{code} {n}"
+                known[scope].add(title)
+                db.execute(insert(items).values(id=iid, external_id=f"{code}-{n}", subject_id=subject,
+                           type_id=term, title=title, description=f"Fixture definition {title}", attributes={},
+                           difficulty=1, language_code="ru", status="published", revision=1, semantic_revision=1))
+                db.execute(insert(item_topics).values(knowledge_item_id=iid, topic_id=tid, subject_id=subject))
+                db.execute(insert(item_sources).values(knowledge_item_id=iid, source_id=ref, locator="fixture"))
+                db.execute(insert(item_grades).values(knowledge_item_id=iid, curriculum_id=curriculum,
+                                                    grade_id=grade, scope_code=scope))
+            if scope == "advanced":
+                # A misplaced basic child must not disclose an explicitly advanced-only parent.
+                child_id = uuid4()
+                db.add(Topic(id=child_id, subject_id=subject, parent_id=tid, code="scope-smoke-misplaced",
+                             name="Fixture", status="published"))
+                db.flush()
+                db.add(TopicCurriculum(topic_id=child_id, curriculum_id=curriculum, grade_id=grade))
+    params = {"subject": "history", "grade": grade}
+
+    def query(path, scope=None):
+        return call(path + "?" + urlencode({**params, **({"scope": scope} if scope else {})}))
+
+    def error(code, path, body=None):
+        try:
+            call(path, body)
+        except HTTPError as exc:
+            assert exc.code == code, (path, exc.code, exc.read())
+        else:
+            raise AssertionError(f"Expected HTTP {code} at {path}")
+
+    basic = query("/catalog/topics")
+    assert {t["code"] for t in basic["topics"] if t["code"].startswith("scope-smoke-")} == {"scope-smoke-shared"}
+    assert {x["title"] for x in query("/catalog/items", "advanced")} == known["advanced"] | known["shared"]
+    assert {x["title"] for x in query("/catalog/items", "region-test-east")} == known["region-test-east"]
+    assert {x["title"] for x in query("/catalog/items", "region-test-west")} == known["region-test-west"]
+    assert {x["front"] for x in query("/learning/cards", "advanced")} == known["advanced"] | known["shared"]
+    assert {x["front"] for x in query("/learning/cards", "region-test-east")} == known["region-test-east"]
+    error(422, "/catalog/topics?subject=russian&grade=10&scope=advanced")
+    error(422, "/catalog/topics?subject=history&grade=10&scope=shared")
+    state = call("/assessment/start", {**params, "mode": "training", "kind": "term", "scope": "advanced",
+                                     "topic": "scope-smoke-advanced"})
+    assert state["scope"] == "advanced"
+    assert set(state["question"]["options"]) <= known["advanced"] | known["shared"]
+    error(409, "/assessment/start", {**params, "mode": "training", "kind": "term"})
+    sid = state["id"]
+    state = call(f"/assessment/sessions/{sid}/answer", {"question_id": state["question"]["id"],
+                                                        "selected_index": 0, "version": state["version"]})
+    state = call(f"/assessment/sessions/{sid}/next", {"version": state["version"]})
+    assert state["scope"] == "advanced" and set(state["question"]["options"]) <= known["advanced"] | known["shared"]
+    call(f"/assessment/sessions/{sid}/abandon", {})
+    assert query("/assessment/statistics", "advanced")["modes"]["training"]["total"] == 1
+    assert query("/assessment/statistics", "region-test-east")["modes"]["training"]["total"] == 0
+    state = call("/assessment/start", {**params, "mode": "exam", "kind": "term", "scope": "advanced",
+                                      "topic": "scope-smoke-advanced"})
+    for _ in range(10):
+        assert state["scope"] == "advanced" and set(state["question"]["options"]) <= known["advanced"] | known["shared"]
+        state = call(f"/assessment/sessions/{state['id']}/answer", {"question_id": state["question"]["id"],
+                     "selected_index": 0, "version": state["version"]})
+    assert state["status"] == "completed"
+    assert len(query("/assessment/statistics", "advanced")["exams"]) == 1
+    assert len(query("/assessment/statistics", "region-test-east")["exams"]) == 0
+    print("Scoped HTTP acceptance passed: separate catalog, cards, training, distractors, exam and history.")
 
 def catalog_items_for(engine, subject, grade):
     with Session(engine) as db:

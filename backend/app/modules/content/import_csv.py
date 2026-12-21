@@ -14,6 +14,7 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.models import Subject, Curriculum, Topic, TopicCurriculum, Grade
+from app.modules.content.scope import BASIC_SCOPE
 from app.modules.content.knowledge import types, items, sources, item_topics, item_grades, item_sources, revisions, manual, TYPE_NAMES
 
 HEADERS = {
@@ -195,7 +196,7 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False, *, dra
         if not progress:
             fail(next(iter(pending.values())),"parent_code","cycle in bundle")
     for row in data["topic_grades.csv"]:
-        upsert(db,TopicCurriculum.__table__,{"topic_id":topic(row)["id"],"curriculum_id":curriculum(row)["id"],"grade_id":grade(row)},{},counts)
+        upsert(db,TopicCurriculum.__table__,{"topic_id":topic(row)["id"],"curriculum_id":curriculum(row)["id"],"grade_id":grade(row),"scope_code":BASIC_SCOPE},{},counts)
     for row in data["sources.csv"]:
         upsert(db,sources,{"external_id":code(row,"external_id")},{"title":required(row,"title",300),
             "author":row["author"] or None,"publisher":row["publisher"] or None,"url":url(row,"url",True),
@@ -247,7 +248,7 @@ def apply(db, manifest, data, allow_publish=False, restrict_drafts=False, *, dra
             affected[key]={"row":row,"id":found["id"],"old":found,"values":{},"changed":False,"semantic":False}
         return affected[key]
     for file,table,build in (
-        ("item_grades.csv",item_grades,lambda r:({"curriculum_id":curriculum(r)["id"],"grade_id":grade(r)},{})),
+        ("item_grades.csv",item_grades,lambda r:({"curriculum_id":curriculum(r)["id"],"grade_id":grade(r),"scope_code":BASIC_SCOPE},{})),
         ("item_topics.csv",item_topics,lambda r:({"topic_id":topic(r)["id"]},{"subject_id":sid})),
         ("item_sources.csv",item_sources,lambda r:({"source_id":lookup(db,sources,r,external_id=code(r,"source_external_id"))["id"]},{"locator":required(r,"locator")}))):
         for row in data[file]:

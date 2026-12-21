@@ -1,6 +1,15 @@
 from sqlalchemy import and_, or_, select
+from fastapi import HTTPException
 from sqlalchemy.orm import Session
 from app.modules.content.models import Subject, Grade, Curriculum, Topic, TopicCurriculum
+from app.modules.content.scope import BASIC_SCOPE, audience_codes
+
+
+def selected_audiences(subject, grade, scope):
+    try:
+        return audience_codes(subject, grade, scope)
+    except ValueError as error:
+        raise HTTPException(422, str(error)) from error
 
 
 def list_subjects(db: Session):
@@ -27,23 +36,27 @@ def active_grade_link(grade_column):
                     and_(grade_column.between(10, 11), Curriculum.code == "ru-soo")))
 
 
-def catalog_topics(db: Session, subject_code: str, grade: int):
+def catalog_topics(db: Session, subject_code: str, grade: int, *, scope=BASIC_SCOPE):
     subject = db.scalar(select(Subject).where(Subject.code == subject_code, Subject.status == "published"))
     if not subject:
         return None
+    allowed = selected_audiences(subject_code, grade, scope)
     curriculum = active_curriculum(db, grade)
     if not curriculum:
         return {"curriculum": None, "topics": []}
     rows = list(db.scalars(select(Topic).where(Topic.subject_id == subject.id).order_by(Topic.sort_order, Topic.code)))
     by_id = {t.id: t for t in rows}
-    linked = set(db.scalars(select(TopicCurriculum.topic_id).where(
+    links = list(db.execute(select(TopicCurriculum.topic_id, TopicCurriculum.scope_code).where(
         TopicCurriculum.curriculum_id == curriculum.id, TopicCurriculum.grade_id == grade)))
+    with_explicit_links = {topic_id for topic_id, _ in links}
+    linked = {topic_id for topic_id, code in links if code in allowed}
     visible = set()
     for topic_id in linked.intersection(by_id):
         chain = set()
         current = by_id[topic_id]
         while current:
-            if current.status != "published" or current.id in chain:
+            if (current.status != "published" or current.id in chain
+                    or (current.id in with_explicit_links and current.id not in linked)):
                 break
             chain.add(current.id)
             if current.parent_id is None:
@@ -56,14 +69,15 @@ def catalog_topics(db: Session, subject_code: str, grade: int):
                         "directly_linked": t.id in linked} for t in rows if t.id in visible]}
 
 
-def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False):
+def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | None, limit: int | None, offset: int, internal=False, ids_only=False, catalog=None, learning_only=False, *, scope=BASIC_SCOPE):
     from app.modules.content.knowledge import items, types, item_grades, item_topics, item_sources, manual
     if catalog is None:
-        catalog = catalog_topics(db, subject_code, grade)
+        catalog = catalog_topics(db, subject_code, grade, scope=scope)
     if catalog is None:
         return None
     if not catalog["curriculum"]:
         return []
+    allowed = selected_audiences(subject_code, grade, scope)
     visible = catalog["topics"]
     if topic_code:
         root = next((t for t in visible if t["code"] == topic_code), None)
@@ -90,7 +104,8 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                    item_topics.c.topic_id.in_([UUID(i) for i in ids])).exists(),
                select(item_grades.c.grade_id).join(Curriculum, item_grades.c.curriculum_id == Curriculum.id)
                    .where(item_grades.c.knowledge_item_id == items.c.id, item_grades.c.grade_id == grade,
-                          Curriculum.status == "active", Curriculum.code == catalog["curriculum"]["code"],
+                          item_grades.c.scope_code.in_(allowed), Curriculum.status == "active",
+                          Curriculum.code == catalog["curriculum"]["code"],
                           Curriculum.version == catalog["curriculum"]["version"]).exists())
         .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
     if ids_only:

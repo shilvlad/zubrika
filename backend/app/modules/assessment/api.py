@@ -7,7 +7,8 @@ from fastapi import APIRouter,Depends,HTTPException,Query,Request,Response
 from pydantic import BaseModel,Field
 from sqlalchemy import select,insert,update,text,func,case
 from app.modules.identity.api import database,local_enabled,require_account
-from app.modules.content.service import catalog_items,catalog_topics
+from app.modules.content.service import catalog_items,catalog_topics,selected_audiences
+from app.modules.content.scope import BASIC_SCOPE,SCOPE_LENGTH
 from app.modules.content.knowledge import item_topics
 from app.modules.learning.models import progress,history
 from app.modules.assessment.models import sessions,attempts
@@ -27,6 +28,7 @@ class Start(BaseModel):
     kind:Kind="event"
     errors_only:bool=False
     require_matching:bool=False
+    scope:Annotated[str,Field(max_length=SCOPE_LENGTH)]=BASIC_SCOPE
 
 class Answer(BaseModel):
     question_id:UUID
@@ -46,21 +48,21 @@ def owner_row(db,uid,sid):
         raise HTTPException(404,"Session not found")
     return row
 
-def pool(db,subject,level,topic,uid=None):
-    targets=catalog_items(db,subject,level,topic,None,0,internal=True)
+def pool(db,subject,level,topic,uid=None,*,scope=BASIC_SCOPE):
+    targets=catalog_items(db,subject,level,topic,None,0,internal=True,scope=scope)
     if targets is None:
         raise HTTPException(404,"Subject not found")
-    whole=targets if not topic else catalog_items(db,subject,level,None,None,0,internal=True)
+    whole=targets if not topic else catalog_items(db,subject,level,None,None,0,internal=True,scope=scope)
     return filter_excluded(db,uid,targets),filter_excluded(db,uid,whole)
 
-def multi_pool(db,uid,subject,level,topic,topics):
-    if not topics:return pool(db,subject,level,topic,uid)
+def multi_pool(db,uid,subject,level,topic,topics,*,scope=BASIC_SCOPE):
+    if not topics:return pool(db,subject,level,topic,uid,scope=scope)
     if topic:raise HTTPException(422,"Choose single or multiple topics")
-    catalog=catalog_topics(db,subject,level)
+    catalog=catalog_topics(db,subject,level,scope=scope)
     if not catalog or set(topics)-{t["code"] for t in catalog["topics"]}:raise HTTPException(422,"Unknown topic")
     targets={}
     for code in set(topics):
-        rows,whole=pool(db,subject,level,code,uid)
+        rows,whole=pool(db,subject,level,code,uid,scope=scope)
         targets.update((r["id"],r) for r in rows)
     return list(targets.values()),whole
 
@@ -81,7 +83,7 @@ def view(row):
     answers=row["answers"]
     completed=row["status"]=="completed"
     result={"id":str(row["id"]),"mode":row["mode"],"status":row["status"],"subject":row["subject"],
-        "grade":row["grade"],"topic":row["topic"],"topics":qs[0].get("topics",[]),"grade_version":qs[0].get("grade_version",GRADE_VERSION),"kind":qs[0].get("filter_kind","event"),"errors_only":qs[0].get("errors_only",False),"version":row["version"],"answered":len(answers),
+        "grade":row["grade"],"topic":row["topic"],"scope":qs[0].get("curriculum_scope",BASIC_SCOPE),"topics":qs[0].get("topics",[]),"grade_version":qs[0].get("grade_version",GRADE_VERSION),"kind":qs[0].get("filter_kind","event"),"errors_only":qs[0].get("errors_only",False),"version":row["version"],"answered":len(answers),
         "total":10 if row["mode"]=="exam" else None,"question":None,"feedback":None,
         "score":row["score"] if completed and row["mode"]=="exam" else None,"result":None}
     if row["status"]=="active":
@@ -118,23 +120,24 @@ def get_session(sid:UUID,request:Request,response:Response,db=Depends(database))
 @router.post("/start")
 def start(data:Start,request:Request,response:Response,db=Depends(database)):
     uid=require_account(request,db).id
+    selected_audiences(data.subject,data.grade,data.scope)
     lock(db,uid)
     no_cache(response)
     row=db.execute(select(sessions).where(sessions.c.user_id==uid,sessions.c.mode==data.mode,sessions.c.status=="active")).mappings().one_or_none()
     if row:
         # Never silently discard an active session or substitute an unrelated plan.
-        if data.require_matching and (row["subject"]!=data.subject or row["grade"]!=data.grade or row["topic"]!=data.topic or set(row["questions"][0].get("topics",[]))!=set(data.topics) or row["questions"][0].get("filter_kind","event")!=data.kind):
+        if row["questions"][0].get("curriculum_scope",BASIC_SCOPE)!=data.scope or (data.require_matching and (row["subject"]!=data.subject or row["grade"]!=data.grade or row["topic"]!=data.topic or set(row["questions"][0].get("topics",[]))!=set(data.topics) or row["questions"][0].get("filter_kind","event")!=data.kind)):
             raise HTTPException(409,"Finish or abandon the active round first")
         return view(row)
     db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
-    targets,whole=multi_pool(db,uid,data.subject,data.grade,data.topic,data.topics)
+    targets,whole=multi_pool(db,uid,data.subject,data.grade,data.topic,data.topics,scope=data.scope)
     if data.errors_only and data.mode!="training":
         raise HTTPException(422,"Error practice is training only")
     if data.errors_only:
         targets=unresolved(db,uid,targets)
     questions=generate(targets,whole,limit=10 if data.mode=="exam" else 1,kind=data.kind)
     for q in questions:
-        q.update(filter_kind=data.kind,errors_only=data.errors_only,topics=data.topics,grade_version=GRADE_VERSION)
+        q.update(filter_kind=data.kind,errors_only=data.errors_only,topics=data.topics,grade_version=GRADE_VERSION,curriculum_scope=data.scope)
     if not questions or data.mode=="exam" and len(questions)!=10:
         raise HTTPException(409,detail={"code":"insufficient_questions","available":len(questions),"required":10 if data.mode=="exam" else 1})
     sid=uuid4()
@@ -202,7 +205,8 @@ def advance(sid:UUID,data:Advance,request:Request,response:Response,db=Depends(d
         return view(row)
     db.execute(text("SELECT pg_advisory_xact_lock_shared(73501,2)"))
     topics=row["questions"][-1].get("topics",[])
-    targets,whole=multi_pool(db,uid,row["subject"],row["grade"],row["topic"],topics)
+    scope=row["questions"][-1].get("curriculum_scope",BASIC_SCOPE)
+    targets,whole=multi_pool(db,uid,row["subject"],row["grade"],row["topic"],topics,scope=scope)
     # Keep only the current question in the training session; history is normalized.
     recent=list(db.scalars(select(attempts.c.knowledge_item_id).where(attempts.c.session_id==sid)
         .order_by(attempts.c.answered_at.desc(),attempts.c.id).limit(20)))
@@ -223,7 +227,7 @@ def advance(sid:UUID,data:Advance,request:Request,response:Response,db=Depends(d
     if not candidates:
         raise HTTPException(409,detail={"code":"insufficient_questions","available":0,"required":1})
     for q in candidates:
-        q.update(filter_kind=kind,errors_only=errors_only,topics=topics,grade_version=GRADE_VERSION)
+        q.update(filter_kind=kind,errors_only=errors_only,topics=topics,grade_version=GRADE_VERSION,curriculum_scope=scope)
     db.execute(update(sessions).where(sessions.c.id==sid).values(questions=candidates,answers={},version=row["version"]+1))
     new=owner_row(db,uid,sid)
     db.commit()
@@ -243,15 +247,17 @@ def abandon(sid:UUID,request:Request,response:Response,db=Depends(database)):
 
 @router.get("/statistics")
 def statistics(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
-               grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,db=Depends(database)):
+               grade:Annotated[int,Query(ge=5,le=11)],topic:Annotated[str|None,Query(max_length=96)]=None,
+               scope:Annotated[str,Query(max_length=SCOPE_LENGTH)]=BASIC_SCOPE,db=Depends(database)):
     uid=require_account(request,db).id
     no_cache(response)
-    catalog=catalog_topics(db,subject,grade)
+    catalog=catalog_topics(db,subject,grade,scope=scope)
     if catalog is None:
         raise HTTPException(404,"Subject not found")
     with stage("catalog_ids"):
-        ids=catalog_items(db,subject,grade,topic,None,0,ids_only=True,catalog=catalog)
-    base=(attempts.c.user_id==uid,attempts.c.subject==subject,attempts.c.grade==grade)
+        ids=catalog_items(db,subject,grade,topic,None,0,ids_only=True,catalog=catalog,scope=scope)
+    base=(attempts.c.user_id==uid,attempts.c.subject==subject,attempts.c.grade==grade,
+          func.coalesce(attempts.c.question["curriculum_scope"].as_string(),BASIC_SCOPE)==scope)
     if topic:base=(*base,attempts.c.knowledge_item_id.in_(ids))
     aggregate=db.execute(select(attempts.c.mode,func.count().label("total"),
         func.sum(case((attempts.c.correct,1),else_=0)).label("correct")).where(*base).group_by(attempts.c.mode)).mappings()
@@ -272,7 +278,8 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
                     key=lambda r:(-r["errors"]/r["total"],-r["errors"],r["topic"]))[:10]
     recent=list(db.execute(select(sessions.c.id,sessions.c.score,sessions.c.finished_at)
         .where(sessions.c.user_id==uid,sessions.c.subject==subject,sessions.c.grade==grade,
-               sessions.c.mode=="exam",sessions.c.status=="completed",*( [select(attempts.c.id).where(attempts.c.session_id==sessions.c.id,attempts.c.knowledge_item_id.in_(ids)).exists()] if topic else []))
+               sessions.c.mode=="exam",sessions.c.status=="completed",
+               func.coalesce(sessions.c.questions[0]["curriculum_scope"].as_string(),BASIC_SCOPE)==scope,*( [select(attempts.c.id).where(attempts.c.session_id==sessions.c.id,attempts.c.knowledge_item_id.in_(ids)).exists()] if topic else []))
         .order_by(sessions.c.finished_at.desc()).limit(20)).mappings())
     mistakes=list(db.execute(select(attempts.c.question,attempts.c.selected_index,attempts.c.answered_at)
         .where(*base,attempts.c.correct.is_(False)).order_by(attempts.c.answered_at.desc()).limit(20)).mappings())
@@ -282,13 +289,14 @@ def statistics(request:Request,response:Response,subject:Annotated[str,Query(min
 
 @router.get("/knowledge-map")
 def knowledge_map(request:Request,response:Response,subject:Annotated[str,Query(min_length=1,max_length=64)],
-                  grade:Annotated[int,Query(ge=5,le=11)],kind:Kind="all",db=Depends(database)):
+                  grade:Annotated[int,Query(ge=5,le=11)],kind:Kind="all",
+                  scope:Annotated[str,Query(max_length=SCOPE_LENGTH)]=BASIC_SCOPE,db=Depends(database)):
     uid=require_account(request,db).id
     no_cache(response)
-    rows,_=pool(db,subject,grade,None,uid)
+    rows,_=pool(db,subject,grade,None,uid,scope=scope)
     rows=[r for r in rows if matches_type(r,kind)]
     ids={r["id"]:r["semantic_revision"] for r in rows}
-    queue,*_=queue_data(db,uid,subject,grade,None,datetime.now(UTC),kind)
+    queue,*_=queue_data(db,uid,subject,grade,None,datetime.now(UTC),kind,scope=scope)
     due={UUID(c["knowledge_item_id"]) for c in queue if c["category"] in {"changed","error","overdue","due"}}
     learned={r["knowledge_item_id"] for r in db.execute(select(progress).where(progress.c.user_id==uid,
         progress.c.knowledge_item_id.in_(list(ids)))).mappings() if ids.get(r["knowledge_item_id"])==r["semantic_revision"]}
@@ -296,7 +304,7 @@ def knowledge_map(request:Request,response:Response,subject:Annotated[str,Query(
         .where(attempts.c.user_id==uid,attempts.c.knowledge_item_id.in_(list(ids))).distinct(attempts.c.knowledge_item_id)
         .order_by(attempts.c.knowledge_item_id,attempts.c.answered_at.desc(),attempts.c.id.desc())).mappings()
     answers={r["knowledge_item_id"]:r["correct"] for r in last if ids.get(r["knowledge_item_id"])==r["semantic_revision"]}
-    catalog=catalog_topics(db,subject,grade)
+    catalog=catalog_topics(db,subject,grade,scope=scope)
     topics=catalog["topics"] if catalog else []
     members={t["id"]:set() for t in topics}
     for r in db.execute(select(item_topics.c.topic_id,item_topics.c.knowledge_item_id)
