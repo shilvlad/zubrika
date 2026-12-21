@@ -22473,6 +22473,349 @@
         "g10-russian-result-9-008"
       ],
       "teacher_script": "russian-senior-oral-1740-presentations-and-listening.md"
+    },
+    {
+      "id": "g10-mathematics-practice-1740-distance-from-far-vertex",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "written",
+      "prompt": "В прямоугольном параллелепипеде ABCDA₁B₁C₁D₁ вершины нижнего основания перечислены по порядку, верхние лежат над одноимёнными. AB=6 см, AD=8 см, AA₁=15 см. Найди расстояние от C₁ до прямой AB. Укажи основание перпендикуляра и обоснуй выбор.",
+      "rubric": [
+        "Отрезок BС₁ лежит в плоскости грани BCC₁B₁. AB перпендикулярна пересекающимся в B прямым BC и BB₁ этой грани, значит AB⊥BC₁ и основание перпендикуляра — B.",
+        "По Пифагору BC₁=√(8²+15²)=17 см. Ребро AB=6 см не входит в этот расчёт."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-distance-point-line"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1740-cube-face-edge-angle",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "written",
+      "prompt": "В кубе ABCDA₁B₁C₁D₁ нижние вершины перечислены по порядку, верхние лежат над одноимёнными. Объясни, почему прямая AB и диагональ A₁C₁ верхней грани скрещиваются, затем найди угол между ними, перенеся одну из прямых параллельно.",
+      "rubric": [
+        "Прямые находятся в разных параллельных плоскостях, поэтому не пересекаются; их направления различны. Следовательно, они скрещиваются.",
+        "AB параллельна A₁B₁. Угол между A₁B₁ и A₁C₁ равен 45°, поскольку диагональ квадрата делит прямой угол пополам."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-angle-skew-lines"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1740-square-pyramid-hidden-slant",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "written",
+      "prompt": "У правильной четырёхугольной пирамиды сторона квадратного основания 10 см, высота 12 см. Найди боковую и полную площади. Объясни, почему 12 см нельзя сразу подставить как высоту боковой грани.",
+      "rubric": [
+        "Расстояние от центра основания до середины его стороны 5 см. Высота боковой грани √(12²+5²)=13 см, поскольку высота пирамиды перпендикулярна основанию.",
+        "Боковая площадь 4·(10·13/2)=260 см²; полная 260+100=360 см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-pyramid-surface"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1740-warehouse-median-two-shifts",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.9.4.1",
+      "kind": "written",
+      "prompt": "Число обработанных коробок за шесть смен A: 9, 14, 11, 12, 44, 13; за шесть смен Б: 10, 11, 12, 13, 14, 15. Найди обе медианы и объясни, что сравнение говорит и чего не говорит о сменах.",
+      "rubric": [
+        "Упорядочены ряды 9,11,12,13,14,44 и 10,11,12,13,14,15. В обоих рядах медиана (12+13)/2=12,5 коробки.",
+        "Упорядоченный центр одинаков, но крайние значения и разброс отличаются. Медиана не обязана быть фактически наблюдавшимся целым числом."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-statistics-result-data-median"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1740-three-box-face-nets",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.2.2",
+      "kind": "written",
+      "prompt": "У прямоугольного короба рёбра 4, 6 и 9 см. Для пути между противоположными вершинами разрешены три маршрута: каждый идёт по двум смежным граням. На развёртках пары образуют прямоугольники размеров (4+6)×9, (4+9)×6 и (6+9)×4 см; начальная и конечная вершины — противоположные углы каждого прямоугольника. Сравни диагональные пути и проверь, что пересечение шва находится внутри общего ребра каждой пары.",
+      "rubric": [
+        "В прямоугольнике (a+b)×h линия между (0;0) и (a+b;h) пересекает шов x=a на высоте ah/(a+b), строго между 0 и h при положительных a,b,h. Все три маршрута допустимы.",
+        "Квадраты длин 10²+9²=181, 13²+6²=205 и 15²+4²=241. Самый короткий из заданных — √181 см на первой развёртке; глобальный минимум по неразрешённым маршрутам не требуется."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-polyhedron-surface-shortest-path"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1740-same-plane-three-arrows",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.2.3",
+      "kind": "proof",
+      "prompt": "Докажи компланарность векторов u=(1;2;0), v=(0;1;2), w=(3;5;−2). Сначала проверь неколлинеарность первых двух, затем представь третий их линейной комбинацией и объясни, почему это устанавливает компланарность.",
+      "rubric": [
+        "u и v неколлинеарны, например, их первые координаты 1 и 0 при ненулевом v. w=3u−v, проверка: (3;6;0)−(0;1;2)=(3;5;−2).",
+        "При общем начале u и v задают плоскость. Любая их линейная комбинация лежит в этой плоскости, значит w компланарен с ними."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-vector-triple-coplanarity-proof"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1740-standing-rectangle-project",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.4",
+      "kind": "written",
+      "prompt": "В координатах дан прямоугольник A=(1;2;0), B=(7;2;0), C=(7;2;4), D=(1;2;4). На плоскости xy построй его ортогональную проекцию, подпиши образы вершин и объясни, что произошло с горизонтальным и вертикальным рёбрами.",
+      "rubric": [
+        "Проекция вдоль оси z оставляет x и y. A′=D′=(1;2), B′=C′=(7;2); построен весь отрезок между этими точками, не просто два конца.",
+        "AB сохраняет длину 6, а AD и BC длины 4 проецируются в точки; верхнее CD накладывается на AB. Контур в проекции не остаётся прямоугольником."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-geometry-result-orthogonal-projection"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1740-box-planes-three-cases",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.4",
+      "kind": "written",
+      "prompt": "В кубе ABCDA₁B₁C₁D₁ нижние вершины перечислены по порядку, верхние лежат над одноимёнными. Сравни плоскость ABC с плоскостями A₁B₁C₁, ABB₁ и DAC: для каждой пары укажи взаимное расположение и обоснуй его. Если есть линия пересечения, назови её.",
+      "rubric": [
+        "ABC и A₁B₁C₁ — плоскости разных параллельных граней. ABC и ABB₁ пересекаются по AB: имеют две общие точки и не совпадают, так как B₁ вне нижнего основания.",
+        "ABC и DAC совпадают: точки D,A,C лежат в нижней плоскости и неколлинеарны, поэтому задают ту же единственную плоскость."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-geometry-result-classify-planes-space"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1740-triangular-display-case",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.4",
+      "kind": "written",
+      "prompt": "Прямая призма имеет основание в виде прямоугольного треугольника с катетами 9 и 12 см. Высота призмы 7 см. Найди полную площадь поверхности; отдельно проверь её сложением площадей всех пяти граней.",
+      "rubric": [
+        "Гипотенуза 15 см, периметр основания 36 см. Боковая поверхность 36·7=252 см², два основания дают 2·(9·12/2)=108 см², итого 360 см².",
+        "Проверка по отдельным граням: 9·7+12·7+15·7+54+54=360 см²; боковые грани прямоугольники, поскольку призма прямая."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-geometry-result-prism-surface"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1740-three-sphere-plane-distances",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "written",
+      "prompt": "Сфера имеет радиус 10 см. Расстояния от её центра до трёх плоскостей составляют 6, 10 и 12 см. Классифицируй взаимное положение каждой плоскости и сферы; в случае окружности пересечения найди её радиус и объясни, почему получен не круг.",
+      "rubric": [
+        "При расстоянии 6<10 см пересечение — окружность с радиусом √(10²−6²)=8 см. Кратчайший отрезок к плоскости перпендикулярен радиусу окружности сечения; рассматривается сфера, а не весь шар.",
+        "На расстоянии 10 см плоскость касается сферы в одной точке, на расстоянии 12 см общих точек нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-sphere-plane-position"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1740-cylindrical-void-volume",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "written",
+      "prompt": "Цилиндрическая болванка высотой 11 см и радиусом 6 см содержит сквозное соосное цилиндрическое отверстие радиусом 2 см. Найди объём материала. Объясни, почему надо вычитать площади сечений, а не сначала вычитать радиусы.",
+      "rubric": [
+        "Поперечное сечение — кольцо площадью π·6²−π·2²=32π см²; вычитание радиусов до возведения в квадрат потеряло бы часть площади.",
+        "Высота постоянна 11 см, поэтому V=32π·11=352π см³. Допустимо вычесть объём отверстия из полного объёма цилиндра."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-solid-rotation-volume"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1740-stack-two-box-views",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "written",
+      "prompt": "В координатах нижний ярус занимает 0≤x≤6, 0≤y≤4, 0≤z≤2. Сверху стоит второй ярус: 0≤x≤3, 0≤y≤4, 2≤z≤5. Построй внешние контуры вида сверху (на xy) и вида спереди (на xz со стороны y<0). Подпиши размеры и укажи на виде сверху видимую линию ступеньки; невидимые линии не нужны.",
+      "rubric": [
+        "Сверху внешний контур — прямоугольник 6 на 4; линия ступеньки x=3 при 0≤y≤4 видима и должна быть отмечена.",
+        "Спереди ступенчатый контур: (0;0),(6;0),(6;2),(3;2),(3;5),(0;5), замкнутый. Подписаны общая ширина 6, высоты 2 и 5 или эквивалентные размеры."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-draw-orthographic-views"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1740-three-dimensional-perpendicular",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "written",
+      "prompt": "Для u=(2;−1;3) и v=(1;5;1) вычисли скалярное произведение и определи их взаимное положение. Затем замени последнюю координату v на 2 и скажи, острым или тупым станет угол, объяснив ответ.",
+      "rubric": [
+        "u·v=2−5+3=0, оба вектора ненулевые, поэтому они перпендикулярны.",
+        "Для v′=(1;5;2) имеем u·v′=2−5+6=3>0; косинус угла положителен, угол острый."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-spatial-dot-product"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1740-book-fair-average-cost",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.4.2",
+      "kind": "written",
+      "prompt": "Предложи решение для школьной ярмарки: один из двух вариантов одинаковой выручки за поездку даёт фиксированные расходы 190 руб., другой — расходы 100 руб. с вероятностью 3/4 и 500 руб. с вероятностью 1/4. Используй математическое ожидание, чтобы выбрать вариант при множестве сходных поездок; объясни, почему это не обещание расходов одной поездки. Затем придумай ещё один короткий пример, где ожидание полезно для сравнения решений, и укажи, что именно в нём усредняется.",
+      "rubric": [
+        "Ожидаемые расходы случайного варианта 100·3/4+500·1/4=200 руб.; для фиксированного варианта 190 руб. При критерии долгосрочных средних первый экономит в среднем 10 руб. на поездку.",
+        "Ожидание является взвешенным средним, а не отдельным исходом: в случайном варианте возможны 100 и 500 руб., а не обязательно 200. Вывод ограничен данным критерием.",
+        "Предложен новый согласованный сюжет с повторяемой случайной величиной, например стоимость доставки с вероятностной доплатой против фиксированной цены. Указано, что усредняются расходы/время или другая измеримая величина; уже заданные числа ярмарки не просто повторены."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-statistics-result-expectation-applications"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1740-variable-square-sections",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.4",
+      "kind": "written",
+      "prompt": "Тело занимает участок 0≤x≤2 см. Все сечения, перпендикулярные оси x, — квадраты; если x подставлять в сантиметрах, длина стороны в сантиметрах равна x(2−x). Вырази площадь сечения, найди объём интегрированием и объясни границы и единицы.",
+      "rubric": [
+        "На заданном интервале сторона неотрицательна и площадь S(x)=x²(2−x)²=4x²−4x³+x⁴ в см². Объём равен интегралу S по x от 0 до 2.",
+        "Первообразная 4x³/3−x⁴+x⁵/5; разность значений 32/3−16+32/5=16/15 см³. Единица dx — см, поэтому результат кубический."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-integral-solid-volume"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1740-plane-three-intercepts",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.8.5",
+      "kind": "written",
+      "prompt": "Напиши уравнение плоскости через A=(4;0;0), B=(0;6;0), C=(0;0;3). Докажи, что она определена однозначно, проверь все три подстановки и выясни, лежит ли P=(2;3;1) в плоскости.",
+      "rubric": [
+        "A и B задают прямую в z=0, C вне этой плоскости, значит точки неколлинеарны. Уравнение x/4+y/6+z/3=1, или 3x+2y+4z=12.",
+        "Каждая из A,B,C даёт 12 слева. Для P получается 6+6+4=16≠12, поэтому P не принадлежит плоскости."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-geometry-result-cartesian-plane-equation"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1740-direction-and-normal-angle",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.8.5",
+      "kind": "written",
+      "prompt": "Прямая имеет направляющий вектор (2;−1;2), плоскость задаётся уравнением x+2y+2z=7. Найди точный угол прямой к плоскости через обратную тригонометрическую функцию. Объясни выбор синуса или косинуса и проверь, что угол не равен 0° или 90°.",
+      "rubric": [
+        "Нормаль (1;2;2); скалярное произведение равно 2−2+4=4, длины обоих векторов 3. Для острого угла между направлением и нормалью cos β=4/9.",
+        "Угол прямой к плоскости дополняет β до 90°, поэтому α=arcsin(4/9). Так как 0<4/9<1, обе граничные возможности исключены."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-geometry-result-vector-line-plane-angles"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1740-ball-cut-locus",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.8.5",
+      "kind": "written",
+      "prompt": "Шар радиуса 13 см пересечён плоскостью на расстоянии 5 см от центра O. Внутри секущей плоскости построй форму сечения и подпиши его центр H. Обоснуй, почему поверхность сферы задаёт именно границу, и найди площадь сечения.",
+      "rubric": [
+        "H — проекция O на секущую плоскость, OH=5 см. Для точки P секущей OP²=OH²+HP²; условия OP≤13 эквивалентны HP≤12. Поэтому сечение шара — круг радиуса 12 см, а равенство задаёт окружность поверхности сферы.",
+        "Нарисован круг с центром H и радиусом 12 см; площадь 144π см², не длина границы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-geometry-result-sphere-section"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1740-correlation-with-unit-scaling",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.9.5",
+      "kind": "written",
+      "prompt": "У парных данных ковариация X,Y равна −6 см·с, стандартные отклонения 4 см и 3 с; все три величины вычислены одинаковой нормировкой. Найди коэффициент корреляции, истолкуй знак, затем объясни, изменится ли коэффициент, если X записать в миллиметрах.",
+      "rubric": [
+        "r=cov(X,Y)/(σ_Xσ_Y)=−6/(4·3)=−0,5. Единицы сокращаются, знак означает отрицательную линейную связь, не доказывает причинность.",
+        "При переводе сантиметров в миллиметры и ковариация, и σ_X умножатся на 10, σ_Y не меняется. Отношение остаётся −0,5."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-statistics-result-linear-correlation"
+      ]
     }
   ]
 }
