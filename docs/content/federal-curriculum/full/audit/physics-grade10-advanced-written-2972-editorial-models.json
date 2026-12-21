@@ -1,0 +1,181 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-physics-advanced-practice-2972-same-marker-three-frames",
+      "artifact_sha256": "c013b23bf26ffb02261dbfad93bcc5b556a95876d3c767131f906df48f8046fc",
+      "section": "116.6.2.2",
+      "requirement": "g10-phy-advanced-c-116-6-2-2-inertial-noninertial",
+      "physical_pdf_pages": [
+        2633,
+        2633
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2633",
+      "review_notes": "Разность координат t и 2t−t²/2; S/U инерциальны в модели, B ускоряется, наблюдаемое относительное ускорение −1 м/с². Рубрика явно связывает Галилеев принцип с инерциальными системами, модель показывает условия его применимости.",
+      "editorial_model_sha256": "5a8087831cee89fe88d8627188bc4bbd8677be3100b940dfd329bb6c119fdfbe",
+      "worked_solution": [
+        "Вычитаем координаты начал. Для U v=1 м/с и a=0, для B v=2−t и a=−1 м/с². Начало U движется относительно S равномерно, начало B имеет ускорение +1 м/с²; свободный маркер в B не подчиняется обычному инерциальному описанию."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-three-paper-force-tokens",
+      "artifact_sha256": "74cffd72831b2991f099f3fca558e17a4b5470a53fe7cb6e9624df34f10e451b",
+      "section": "116.6.2.3",
+      "requirement": "g10-phy-advanced-c-116-6-2-3-rigid-body-resultants",
+      "physical_pdf_pages": [
+        2634,
+        2634
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2634",
+      "review_notes": "Все направления и единицы верны: равнодействующая ноль, Mz=−0,60−0,20=−0,80 Н·м. Угловое ускорение по часовой стрелке, что не задаёт первоначального вращения; нулевое ускорение центра не означает покой. Бумажная схема самодостаточна по координатам.",
+      "editorial_model_sha256": "fe6654b6641222bc782d7b2632b6e603469298a0102afd9e1b2c77da3b1a4e2f",
+      "worked_solution": [
+        "Для горизонтальной силы M_z=−yF_x: верхняя сила даёт −0,60, нижняя с F_x=−2 даёт −0,20 Н·м, центральная 0. Нулевая сумма сил не меняет движение центра; отрицательный суммарный момент даёт угловое ускорение по часовой стрелке."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-constant-motion-versus-rest",
+      "artifact_sha256": "926818ade0e0998196adefbe1216912e23099d656513259326fdfa1f4a575548",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-newton-first-law",
+      "physical_pdf_pages": [
+        2661,
+        2661
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2661",
+      "review_notes": "При нулевой равнодействующей сохраняется начальная скорость: у A 0/0, у Б 0,30 м/с влево и 1,50 м влево. Урок проверяет закон в заданной инерциальной системе.",
+      "editorial_model_sha256": "5eacb79d0ae4da48e154d071b7eb300a60d4d8f594081282750732edda54b95f",
+      "worked_solution": [
+        "По первому закону скорость постоянна, поэтому А остаётся на месте, а Б продолжает двигаться влево и проходит 0,30·5=1,50 м."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-book-on-display-pair",
+      "artifact_sha256": "3f0423852cc38c4b75cabe04841c174527cabf117c4fd0ab32ef208e7f1618b1",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-newton-third-law",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Вес не подменяет силу тяжести: Земля→книга 8 Н вниз, реакция подставки 8 Н вверх. Для них отдельно книга→Земля и книга→подставка обратных направлений; модель корректно отличает пары на разных телах.",
+      "editorial_model_sha256": "274b2f4ad0f6efd0c61b1c0a23093c74749e0f599f1234fdfb67cf3f53ff58fa",
+      "worked_solution": [
+        "mg=N=8 Н. Земля тянет книгу вниз, книга тянет Землю вверх по общей вертикали; подставка поддерживает книгу вверх, книга давит на подставку вниз. Силы на книге не являются парой, поскольку приложены к одному телу и принадлежат разным взаимодействиям."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-clockwise-gallery-cursor",
+      "artifact_sha256": "ee39943871c6383bc2cda936fd28c88159d4776e21ab6fac251fe89bded6b904",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-centripetal-acceleration",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "a=1,8 м/с²; справа v вниз/a влево, вверху v вправо/a вниз. Все другие компоненты ноль; изменение направления вектора объясняет ускорение.",
+      "editorial_model_sha256": "bfddffc206a6efc01032b0cc8d9df902196b9b93a2f85237b2d4bbab9c127b8b",
+      "worked_solution": [
+        "1,2²/0,80=1,8 м/с². Справа a=(−1,8;0), v=(0;−1,2), сверху a=(0;−1,8), v=(1,2;0) в СИ. Причина ускорения — изменение направления скорости."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-gallery-sculpture-two-zero-levels",
+      "artifact_sha256": "944893d86d9bb39ad78e1eb6af3e0d33eb54e073a73eeee0cbed397a53f2b278",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-near-earth-energy",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "При g=9,8 все четыре энергии и обе разности верны; отрицательное значение связано с отметкой ниже выбранного нуля, а вывод согласуется с указанными высотами, нулём и рубрикой.",
+      "editorial_model_sha256": "1fe0a3ffeddb4359c4b6241e72bce4f06d8dc50c2e5dc8577638154cf6659473",
+      "worked_solution": [
+        "mg=3,92 Н. Относительные высоты для пола 0,30 и 0,85 м; для полки −0,20 и +0,35 м. Умножение даёт 1,176 / 3,332 Дж и −0,784 / +1,372 Дж. Разность 3,92·0,55=2,156 Дж не зависит от высоты нулевой отметки."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-mean-motion-three-temperatures",
+      "artifact_sha256": "d42a618619edebaa71f41fb34e45b970dfb3672fe5ee86d8270a87024c7852c6",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-temperature-particle-energy",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Средняя поступательная энергия частицы пропорциональна абсолютной температуре: 1:2:3. При одинаковой T равны средние, не отдельные значения и не обязательно полные энергии.",
+      "editorial_model_sha256": "3005ecf335c3ad413cb2bcc54efa0f9058bccf3ab7e4f1d92de05cb2b9b16706",
+      "worked_solution": [
+        "Средняя энергия ε пропорциональна T в кельвинах. Делим 150:300:450 на 150. При 300 K значение средней на частицу одинаково. Полная поступательная энергия при той же T пропорциональна числу частиц; среднее не задаёт энергию каждой частицы."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-warmth-same-change-different-energy",
+      "artifact_sha256": "faafd85665c06315cf469b8be8d998192fc3266c90b2bcd790c38820044a608d",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-heat-and-temperature",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "640/1600 Дж, общий ΔT=4 K и конечные 294 K. Теплота — энергия, переданная при теплообмене, а не температура или хранимая величина.",
+      "editorial_model_sha256": "9565fdc2863684d6b8fbe0c57da6281c0e72c6dea46300b218d09a87b59722f7",
+      "worked_solution": [
+        "0,20·800·4=640 Дж и 0,50·800·4=1600 Дж. Температуры и их приращения одинаковы, энергия передачи различается из-за масс. В телах меняется внутренняя энергия; «теплоту в K» не хранят."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-food-colour-paper-log",
+      "artifact_sha256": "bdc46a021203fa3e3071329cff38f87af86a6d8e50381dbe252e8916681ce1aa",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-diffusion",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Указаны двустороннее случайное движение и результирующий поток по градиенту, объяснён возможный отличительный признак переноса всей области. Только словесные данные, детектирование течения не обещано.",
+      "editorial_model_sha256": "e1b7b921836ad64cc285fe0921946a789480c42cdcf43a9c85f95a3af5d7a744",
+      "worked_solution": [
+        "Из области большей концентрации через условную границу стартует больше частиц, чем обратно; чистый перенос сглаживает градиент. При течении виден направленный снос окрашенной области, а не только её размывание."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-phase-change-two-signed-records",
+      "artifact_sha256": "6e8c78555c304b9dc00b904af13ce0c0d20ecc7e8da9cf9332c3a2f23325a214",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-melting-crystallization",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Направления теплопередачи и изменения доли жидкости верны для частичного плавления/кристаллизации на фазовом плато; объяснено изменение фазового энергетического состояния при неизменной температуре.",
+      "editorial_model_sha256": "350b1604fde7d1e1e3528f3feddcd94a6f212107a5e3456f9bbf986301a49c9a",
+      "worked_solution": [
+        "A: твёрдая доля уменьшается, Q для образца положительно; Б: она растёт, Q отрицательно. При сосуществовании фаз температура в модели постоянна, но доля фаз и их энергетическое состояние меняются. 20% и 70% не обозначают полного превращения."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-insulated-pairs-choose-record",
+      "artifact_sha256": "734b97bec150ad03422452ca5f71bbf887f925235988429ac6f5e1c886b82ffa",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-heat-transfer-direction",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "При равных постоянных теплоёмкостях и теплоизоляции равновесие 293 K. Пара 300/286 сохраняет энергию модели, но требует самопроизвольного переноса в неверную сторону; условия внешнего отсутствия работы даны.",
+      "editorial_model_sha256": "70ce42ec5d749ca770e5c3eb7b7807fc586a1a6edabeadacd366dd0f8ca91c46",
+      "worked_solution": [
+        "C(298−T)=C(T−288) даёт T=293 K. При 300 и 286 K горячее тело получило бы 2C, холодное отдало бы 2C; сумма та же, но направленность самопроизвольного теплопереноса нарушена."
+      ]
+    }
+  ]
+}

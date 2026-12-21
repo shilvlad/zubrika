@@ -1,0 +1,110 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g8-mathematics-advanced-practice-2945-two-side-scale-and-exact-equality",
+      "artifact_sha256": "a861d5697fa41258be7ec5449ba640b12c96df098bf67e05486401183bfcfbc8",
+      "section": "147.5.3.2",
+      "requirement": "g8-math-advanced-content-nine-similarity-not-congruence",
+      "physical_pdf_pages": [
+        4636,
+        4636
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4636",
+      "review_notes": "ФОП, физ. с. 4636, §147.5.3.2. Отношения 8/6=12/9=4/3 в заданном направлении, углы включённые, соответствие ABC↔KML. Для k=1 три стороны совпадают, давая равенство; здесь k≠1.",
+      "editorial_model_sha256": "55822f3a0b2e8cb5230bfc7892437a6fdc99f5da6b0f2bde72c57e931e8aca69",
+      "worked_solution": [
+        "8/6=12/9=4/3. Углы A и K лежат между названными сторонами, поэтому по двум пропорциональным сторонам и углу между ними △ABC∼△KML с коэффициентом 4/3 от первого ко второму.",
+        "При коэффициенте 4/3 соответствующие стороны отличаются, поэтому треугольники не равны. При коэффициенте 1 совпадают все три пары соответствующих сторон, что даёт равенство по трём сторонам."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2945-inside-region-counted-twice",
+      "artifact_sha256": "409b9f8a08fa9e6e3f6c5761ad8cf999780c73d9ac31be6ce801be6cec549343",
+      "section": "147.5.3.3",
+      "requirement": "g8-math-advanced-content-area-additivity-overlap",
+      "physical_pdf_pages": [
+        4636,
+        4636
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4636",
+      "review_notes": "ФОП, физ. с. 4636, §147.5.3.3. Общие внутренние области отсутствуют при обычном суммировании (граница может совпадать). В данном случае 24+16−8=32 см², независимо 8·4=32; модель SVG показывает корректные границы и наложение 2×4, только в частном ответе.",
+      "editorial_model_sha256": "3d436d384d8ea18a418943ccfd81fbabbe6774a39b3a01f862859cfc93a89c92",
+      "worked_solution": [
+        "На чертеже А занимает горизонталь 0–6, Б — 4–8, их перекрытие — полоса 4–6 при одинаковой высоте 4. Его площадь 2·4=8 см².",
+        "При сложении площадей фигур без перекрывающихся внутренних областей каждая часть учитывается единожды. Здесь сумму 6·4+4·4=40 см² уменьшаем на 8 см², поскольку только общая полоса вошла дважды. Получаем 32 см².",
+        "Проверка: целое объединение — прямоугольник шириной 8 и высотой 4, значит 8·4=32 см²."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g8-advanced-2945-overlap-worked-model.svg",
+        "sha256": "87c0c02f8be4716868a35a6b2da489ee9cc4f97d23bb8b684c26f3f59b7b71f6"
+      },
+      "private_answer_figure": {
+        "file": "editorial-answers/overlap-worked-model.svg",
+        "sha256": "87c0c02f8be4716868a35a6b2da489ee9cc4f97d23bb8b684c26f3f59b7b71f6",
+        "visibility": "private-editorial-answer-not-learner-attachment"
+      }
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2945-diagonal-midpoints-both-directions",
+      "artifact_sha256": "30f02017d60e02ecde94eb458c2acc47ed370c9c9fba22c5a00d36de965478c0",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-parallelogram-properties-and-criteria",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "review_notes": "ФОП, физ. с. 4639, §147.5.5.2. Прямой довод использует равенство сторон и прилежащих накрест лежащих углов, не само деление диагоналей пополам. Обратный использует две пары равных треугольников по двум сторонам и вертикальному углу; равенство накрест лежащих углов восстанавливает обе пары параллельных сторон. Условие выпуклости обеспечивает пересечение диагоналей внутри.",
+      "editorial_model_sha256": "f1925a46d7287295cf682c0d97a8cd5db9633565cea7d4a1de3313363844ac44",
+      "worked_solution": [
+        "Если ABCD — параллелограмм, то AB∥CD. Равенство AB=CD можно получить из △ABD≅△CDB по стороне BD и двум прилежащим накрест лежащим углам (AB∥CD, AD∥BC). Тогда △AOB≅△COD по равным сторонам AB и CD и прилежащим к ним накрест лежащим углам; следовательно, AO=OC и BO=OD.",
+        "Наоборот, пусть AO=OC и BO=OD. Вертикальные ∠AOB и ∠COD равны, значит △AOB≅△COD по двум сторонам и углу между ними. Равенство ∠ABO и ∠CDO даёт AB∥CD по признаку с секущей BD. Аналогично △AOD≅△COB по двум сторонам и вертикальным углам; ∠ADO=∠CBO, поэтому AD∥BC. Обе пары противоположных сторон параллельны, то есть ABCD — параллелограмм."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2945-crossed-angle-order-aa",
+      "artifact_sha256": "566d8deb4f6f0590f4a3101de46489cd99f86e1ac2686ceb9228243393d221e1",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-triangle-similarity-criterion",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "review_notes": "ФОП, физ. с. 4639, §147.5.5.2. Два равных угла дают P↔Z, Q↔X и R↔Y (70°). QR↔XY, коэффициент 15/10=3/2; PR↔ZY, следовательно YZ=3PR/2.",
+      "editorial_model_sha256": "d6100a9945d3376a88bf62f43e4e2d85e46880c2c265877888a1c9b25077e4d4",
+      "worked_solution": [
+        "По равенству двух углов P↔Z, Q↔X, а R↔Y (оставшийся угол у обоих 180−38−72=70°). Поэтому △PQR∼△ZXY.",
+        "QR соединяет Q и R, им отвечают X и Y; значит коэффициент от первого ко второму k=XY/QR=15/10=3/2. PR соответствует ZY, так что YZ=(3/2)·PR."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2945-derive-area-with-external-altitude",
+      "artifact_sha256": "66c76e36f47368fc539a5f12a72e18cd449ce48360b72d4de3b44ae6ad6b4dd8",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-area-formula-triangle",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "review_notes": "ФОП, физ. с. 4639, §147.5.5.2. Точки дают параллелограмм A–B–D–C, диагональ BC, две равные по трём сторонам части. Высота — расстояние между прямыми AB и CD; внешний H не меняет h. В приватном SVG A(180,215), B(400,215), C(100,65), D(320,65), H(100,215): равные основания 220 ед., H левее A, высота вертикальна, диагональ соединяет B с C. Рисунок ученику не нужен.",
+      "editorial_model_sha256": "f8abe809c3ab63a5d99b73f435d6a16b37ef81dc92cac61b072cb19c524121a3",
+      "worked_solution": [
+        "Через B проведём прямую, параллельную AC, а через C — прямую, параллельную AB; пусть они пересекутся в D. Тогда ABDC — параллелограмм. Его диагональ BC разделяет его на треугольники ABC и DCB.",
+        "AB=DC и AC=DB как противоположные стороны параллелограмма, BC общая, поэтому △ABC≅△DCB по трём сторонам и площади равны.",
+        "Основание параллелограмма AB=a, а высота — расстояние между прямыми AB и CD, то есть CH=h. Оно остаётся h даже если H вне AB. Вся площадь ah, её половина S(ABC)=ah/2."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g8-advanced-2945-triangle-area-parallelogram-proof.svg",
+        "sha256": "5d2494a61158a3b386be4e4c2655312461af03cec54956f872f78a053c67e957"
+      },
+      "private_answer_figure": {
+        "file": "editorial-answers/triangle-area-parallelogram-proof.svg",
+        "sha256": "5d2494a61158a3b386be4e4c2655312461af03cec54956f872f78a053c67e957",
+        "visibility": "private-editorial-answer-not-learner-attachment"
+      }
+    }
+  ]
+}
