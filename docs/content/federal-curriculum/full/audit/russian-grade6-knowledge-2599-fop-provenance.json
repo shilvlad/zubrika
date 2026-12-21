@@ -1,0 +1,604 @@
+{
+  "scope": "Independently reviewed exact items, physical FOP source pins, and checked factual support; not publication.",
+  "items": [
+    {
+      "requirement": "g6-russian-result-1-001",
+      "artifact": "g6-russian-result-closed-2599-official-language-scope",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.1",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "Характеризовать функции русского языка как государственного языка",
+      "objective": "Охарактеризовать функцию русского языка как государственного языка РФ.",
+      "artifact_sha256": "11d5ea2576fa86548dc9dbcebfe4fe36057c7a8032086924c000e4f088f83103",
+      "candidate_hash": "11d5ea2576fa86548dc9dbcebfe4fe36057c7a8032086924c000e4f088f83103",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [
+        "https://www.minjust.gov.ru/ru/documents/8011/",
+        "https://www.consultant.ru/document/cons_doc_LAW_53749/4f8f696dc43e2fb3765d8c428d6a13139b5e2d62/"
+      ],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Статус относится к официальной деятельности федеральных органов и другим установленным сферам; не устанавливает язык семьи и не прекращается при наличии государственного языка республики. Право на сохранение родного языка подтверждает ст. 68(3) Конституции; единственный ключ 2.",
+      "locator": {
+        "reference": "19.11.5.1",
+        "pdf_pages": [
+          56,
+          56
+        ]
+      },
+      "verified_fact_sources": [
+        "https://www.minjust.gov.ru/ru/documents/8011/",
+        "https://www.consultant.ru/document/cons_doc_LAW_53749/4f8f696dc43e2fb3765d8c428d6a13139b5e2d62/"
+      ],
+      "key_index": 2,
+      "key_text": "Русский используется в деятельности федеральных органов и в других установленных законом официальных сферах; это не отменяет права сохранять родной язык."
+    },
+    {
+      "requirement": "g6-russian-result-1-003",
+      "artifact": "g6-russian-result-closed-2599-shared-language-role",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.1",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "Федерации и языка межнационального общения",
+      "objective": "Охарактеризовать роль русского как средства общения между народами.",
+      "artifact_sha256": "42088a78ed24904094ab47f1c0fdd499b261d6b40b155e682bbf2e3db9fef902",
+      "candidate_hash": "42088a78ed24904094ab47f1c0fdd499b261d6b40b155e682bbf2e3db9fef902",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "В ситуации русский обеспечивает прямое взаимопонимание людей с разными родными языками; наличие маршрута не создаёт делопроизводства, понимание не означает смену родного языка, перевод не задан. Проверена именно роль, не самостоятельное говорение.",
+      "locator": {
+        "reference": "19.11.5.1",
+        "pdf_pages": [
+          56,
+          56
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 0,
+      "key_text": "Русский служит общим средством обмена мыслями для людей с разными родными языками."
+    },
+    {
+      "requirement": "g6-russian-result-1-004",
+      "artifact": "g6-russian-result-closed-2599-workshop-cross-language-example",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.1",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "языка как государственного языка Российской Федерации и как языка межнационального",
+      "objective": "Показать пример общения на русском между носителями разных родных языков.",
+      "artifact_sha256": "36de7ad8474f0a5b5e3b35c08c496f4b11d19b038ae3d171426e115122e89562",
+      "candidate_hash": "36de7ad8474f0a5b5e3b35c08c496f4b11d19b038ae3d171426e115122e89562",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Только проектная сцена удовлетворяет одновременно обоим условиям: различаются родные языки и участники обмениваются сообщениями на русском. Остальные проверяют типичные подмены одного из двух признаков.",
+      "locator": {
+        "reference": "19.11.5.1",
+        "pdf_pages": [
+          56,
+          56
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 3,
+      "key_text": "Участники проекта, для которых родные языки татарский и русский, обсуждают на русском, как показать модель."
+    },
+    {
+      "requirement": "g6-russian-result-3-001",
+      "artifact": "g6-russian-result-closed-2599-seedling-coherent-text",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "clause_search_phrase": "его соответствия основным признакам",
+      "objective": "Проверить наличие основных признаков текста.",
+      "artifact_sha256": "2e8bf4b36d2dadf2da576fb1e12216b6c27cf1aa2c511adde06fd8962d5f6d67",
+      "candidate_hash": "2e8bf4b36d2dadf2da576fb1e12216b6c27cf1aa2c511adde06fd8962d5f6d67",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Одно завершённое наблюдение; семена, корешки и пересадка образуют смысловую цепь, «через два дня» и «тогда» явно её связывают. Одинаковая пунктуация, различие функций предложений и ботанический словарь сами по себе не отвечают на вопрос.",
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          57,
+          57
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 1,
+      "key_text": "Одна тема, последовательность событий от семян к проросткам и слова-связки «через два дня», «тогда» образуют законченную запись наблюдения."
+    },
+    {
+      "requirement": "g6-russian-result-3-002",
+      "artifact": "g6-russian-result-closed-2599-hall-moment-narrative",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "clause_search_phrase": "его принадлежности к функционально-смысловому типу речи",
+      "objective": "Определить функционально-смысловой тип текста и опорные признаки.",
+      "artifact_sha256": "722ec589c9b3b0ab58df2d563b3ec6fa870f58f1bee29d606dbe8cc210fdb96a",
+      "candidate_hash": "722ec589c9b3b0ab58df2d563b3ec6fa870f58f1bee29d606dbe8cc210fdb96a",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Описание пространства не ведущее: текст развивает один случай во времени. Ни обобщённый порядок действий, ни доказательство тезиса, ни статическая картина не объясняют последовательность находки и её передачи.",
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          57,
+          57
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 3,
+      "key_text": "Повествование: находка, чтение, обращение к Лере и передача записки составляют цепочку событий."
+    },
+    {
+      "requirement": "g6-russian-result-3-003",
+      "artifact": "g6-russian-result-closed-2599-old-workroom-interior",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "clause_search_phrase": "описание внешности человека, помещения, природы, местности, действий",
+      "objective": "Распознать описание внешности, помещения, природы, местности или действий по объекту описания.",
+      "artifact_sha256": "da4de7bf055f580622e2cdab8dc4398c2020499989e5700a52b047a642aa193f",
+      "candidate_hash": "da4de7bf055f580622e2cdab8dc4398c2020499989e5700a52b047a642aa193f",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Верстак, полки и лампа относятся к внутреннему пространству, берёзы — к виду из окна. Маршрута и развёрнутого действия нет; правильный ответ подтверждён преобладающими признаками.",
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          57,
+          57
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 0,
+      "key_text": "Помещение: названы расположение мебели и освещение, а вид из окна лишь дополняет интерьер."
+    },
+    {
+      "requirement": "g6-russian-result-3-007",
+      "artifact": "g6-russian-result-closed-2599-two-smaller-topics-river",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "количество микротем и абзацев",
+      "objective": "Определить число микротем.",
+      "artifact_sha256": "76e0d86e78a3f4bfe2f9c4281d353960cbbb39c713c063987fbef9c1705e41fd",
+      "candidate_hash": "76e0d86e78a3f4bfe2f9c4281d353960cbbb39c713c063987fbef9c1705e41fd",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Две связанные микротемы: весенний подъём и его последствия (разлив, вода на дороге) и поведение ласточек летом. Ловля насекомых не возвращает текст к новой самостоятельной теме, один абзац не определяет автоматически число микротем.",
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 2,
+      "key_text": "Две: весенний подъём воды и его последствия; летние ласточки и их поведение у реки."
+    },
+    {
+      "requirement": "g6-russian-result-3-009",
+      "artifact": "g6-russian-result-closed-2599-library-return-notice",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "выделять главную и второстепенную информацию",
+      "objective": "Отделить главную информацию от второстепенной в прочитанном тексте.",
+      "artifact_sha256": "a66f5caab0982bd2805dad95e7cf119a11114bac382644ffee8ec67c6470d5ca",
+      "candidate_hash": "a66f5caab0982bd2805dad95e7cf119a11114bac382644ffee8ec67c6470d5ca",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Цель прямо задана: предупредить об изменении режима, поэтому новое время закрытия первично. Причина, способ возврата и примета ящика служат подробностями.",
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 1,
+      "key_text": "Что в четверг библиотека закроется в 15:00; способ вернуть книги и знак на ящике уточняют, что делать дальше."
+    },
+    {
+      "requirement": "g6-russian-result-4-001",
+      "artifact": "g6-russian-result-closed-2599-notice-neutral-features",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "Характеризовать особенности официально-делового стиля речи",
+      "objective": "Установить характерные признаки официально-деловой речи.",
+      "artifact_sha256": "e9349dffdf42674d3486b6cfa1a59d44cba8579059c67da41faaec4fce94287e",
+      "candidate_hash": "e9349dffdf42674d3486b6cfa1a59d44cba8579059c67da41faaec4fce94287e",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Деловой признак установлен по сочетанию точного срока, места, требования и нейтральной формулы, не по одному наличию чисел или настоящего времени.",
+      "locator": {
+        "reference": "19.11.5.4",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 2,
+      "key_text": "Точно названы место подачи, срок и требование; формулы «заявки принимаются» и «необходимо приложить» нейтральны и деловы."
+    },
+    {
+      "requirement": "g6-russian-result-4-003",
+      "artifact": "g6-russian-result-closed-2599-short-dictionary-entry-pier",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "перечислять требования к составлению словарной статьи",
+      "objective": "Назвать обязательные элементы словарной статьи изученного типа.",
+      "artifact_sha256": "e2fde3739aef07ef9616a97ae7691edc0e1b355d8a3f51b52c047dd75a1426ca",
+      "candidate_hash": "e2fde3739aef07ef9616a97ae7691edc0e1b355d8a3f51b52c047dd75a1426ca",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "В узкой постановке заголовок уже есть; толкование — необходимый оставшийся компонент. Смысл слова, род и ударение подтверждаются словарной статьёй «причал»; список слов явно дан без формулировки значения, употребление в примере тоже не заменяет толкование.",
+      "locator": {
+        "reference": "19.11.5.4",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [
+        "https://gramota.ru/meta/prichal"
+      ],
+      "key_index": 0,
+      "key_text": "Толкование: «Место у берега, к которому подходят суда для стоянки, посадки или выгрузки»."
+    },
+    {
+      "requirement": "g6-russian-result-4-004",
+      "artifact": "g6-russian-result-closed-2599-report-conclusion-evidence",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "перечислять требования к составлению словарной статьи и научного сообщения",
+      "objective": "Назвать требования к учебному научному сообщению.",
+      "artifact_sha256": "0c3f8c2a2c2f83bf03935f06d248d5c05ca974b4f93c7e2659c79928cedf2abb",
+      "candidate_hash": "0c3f8c2a2c2f83bf03935f06d248d5c05ca974b4f93c7e2659c79928cedf2abb",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Один план отвечает всем четырём проверяемым признакам: вопрос, сопоставимые условия, данные с единицами, вывод в пределах выборки. Опыт не требуется проводить; проверяется знание требований к жанру.",
+      "locator": {
+        "reference": "19.11.5.4",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 3,
+      "key_text": "Сформулировать вопрос, назвать одинаковые условия, привести измерения с единицами и сделать вывод только о двух испытанных салфетках."
+    },
+    {
+      "requirement": "g6-russian-result-4-005",
+      "artifact": "g6-russian-result-closed-2599-five-school-genre-signals",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "рассказ; заявление, расписка",
+      "objective": "Отличить по признакам рассказ, заявление, расписку, словарную статью и научное сообщение.",
+      "artifact_sha256": "dd073ceb10c36732e61c6a7fdac0738787eb2906ae7cd11f1c3da544769df1f1",
+      "candidate_hash": "dd073ceb10c36732e61c6a7fdac0738787eb2906ae7cd11f1c3da544769df1f1",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Только ключ 1 различает все пять жанров по характерным функциям микрофрагментов. Формула «сумерки» передаёт обычный вечерний смысл, не претендует на полный перечень значений; желательно уточнить «вечерние сумерки» при редакционной правке, ключ от этого не зависит.",
+      "locator": {
+        "reference": "19.11.5.4",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [
+        "https://philolog.petrsu.ru/vdahl/projects/slovar/index.php?last_frag=12730&mode=findfrags&word_text=%D0%B8"
+      ],
+      "key_index": 1,
+      "key_text": "А — заявление; Б — расписка; В — словарная статья; Г — научное сообщение; Д — рассказ."
+    },
+    {
+      "requirement": "g6-russian-result-6-005",
+      "artifact": "g6-russian-result-closed-2599-reading-geometry-radius",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "диалектизмы, термины, профессионализмы, жаргонизмы",
+      "objective": "Отличить термин от общеупотребительного слова.",
+      "artifact_sha256": "996f03037aaada30c52d9512d6b823b8f3806e8c1a5d86183fd7dd57ab754660",
+      "candidate_hash": "996f03037aaada30c52d9512d6b823b8f3806e8c1a5d86183fd7dd57ab754660",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "«Радиус» точно называет понятие геометрии, «бумага» в этом контексте — общеупотребительное имя материала. Знакомство с термином не отменяет специальное значение.",
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      },
+      "verified_fact_sources": [],
+      "key_index": 2,
+      "key_text": "«Радиус» имеет точное значение в геометрии, а «бумага» общеупотребительна и называет материал."
+    },
+    {
+      "requirement": "g6-russian-result-7-001",
+      "artifact": "g6-russian-result-closed-2599-white-and-whiteness-morphemes",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "clause_search_phrase": "Распознавать формообразующие и словообразующие морфемы",
+      "objective": "Отличить формообразующую морфему от словообразующей.",
+      "artifact_sha256": "39e2a506f49269b4e04118fe63d6e85444c4c1dfd477fd3c7117b8c74e958a47",
+      "candidate_hash": "39e2a506f49269b4e04118fe63d6e85444c4c1dfd477fd3c7117b8c74e958a47",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "В явной производящей цепочке «белее» — форма прилагательного, не омонимичная форма наречия вне контекста; «белизна» — самостоятельное существительное с -изн-. Грамота подтверждает парадигму и школьную функцию -ее.",
+      "locator": {
+        "reference": "19.11.5.7",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      },
+      "verified_fact_sources": [
+        "https://gramota.ru/meta/belyy",
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/okonchanie"
+      ],
+      "key_index": 0,
+      "key_text": "-ее образует сравнительную форму того же прилагательного, а -изн- образует новое существительное."
+    },
+    {
+      "requirement": "g6-russian-result-7-007",
+      "artifact": "g6-russian-result-closed-2599-icebreaker-two-stems",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "clause_search_phrase": "приставочно-суффиксальный, бессуффиксный, сложение",
+      "objective": "Распознать сложение как способ образования слова.",
+      "artifact_sha256": "90d7fa5d6a27340947b57eb0beb3f33d669b172a5011afe96de286a154d68306",
+      "candidate_hash": "90d7fa5d6a27340947b57eb0beb3f33d669b172a5011afe96de286a154d68306",
+      "verification": "independent-check",
+      "file": "drafts/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [],
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "В обычном школьном разборе сложены основы, соотнесённые с «лёд» и «колоть», с интерфиксом -о-. Ни приставка, ни одиночный суффикс, ни переход без сложения не описывают данные примера. Определение предмета подтверждается толковым словарём.",
+      "locator": {
+        "reference": "19.11.5.7",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      },
+      "verified_fact_sources": [
+        "https://gramota.ru/poisk?dicts%5B0%5D=71&dicts%5B1%5D=42&dicts%5B2%5D=26&dicts%5B3%5D=24&dicts%5B4%5D=27&dicts%5B5%5D=25&dicts%5B6%5D=29&dicts%5B7%5D=28&mode=slovari&query=%D0%BB%D0%B5%D0%B4%D0%BE%D0%BA%D0%BE%D0%BB&simple=0"
+      ],
+      "key_index": 3,
+      "key_text": "Сложением: соединены -лед- и -кол- с гласной -о-, что видно и по значению."
+    },
+    {
+      "requirement": "g6-russian-result-1-002",
+      "artifact": "g6-russian-result-closed-2599-official-bulletin-example",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.1",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "приводить примеры использования русского",
+      "objective": "Показать пример употребления русского языка в его государственной функции.",
+      "artifact_sha256": "b7c3b140982929b673cfb9e33557da6a1f1950b2570f8afbe1804d203ba77ade",
+      "candidate_hash": "b7c3b140982929b673cfb9e33557da6a1f1950b2570f8afbe1804d203ba77ade",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-knowledge-next-2599.json",
+      "fact_sources": [
+        "https://www.minjust.gov.ru/ru/documents/8011/",
+        "https://www.consultant.ru/document/cons_doc_LAW_53749/4f8f696dc43e2fb3765d8c428d6a13139b5e2d62/"
+      ],
+      "prior_artifact_sha256": "9043a610917fdb2299d8a70cc72007919293024128fe14fe6f5bb4901600f383",
+      "method": "independent-check",
+      "status": "PASS",
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "key_index": 1,
+      "key_text": "Федеральное министерство публикует на русском утверждённый ведомственный приказ.",
+      "locator": {
+        "reference": "19.11.5.1",
+        "pdf_pages": [
+          56,
+          56
+        ]
+      },
+      "verified_fact_sources": [
+        "https://www.minjust.gov.ru/ru/documents/8011/",
+        "https://www.consultant.ru/document/cons_doc_LAW_53749/4f8f696dc43e2fb3765d8c428d6a13139b5e2d62/"
+      ],
+      "review_notes": "ФОП №370, §19.11.5.1, физ. с.56: привести пример использования русского языка в его государственной функции. Уточнённая формулировка проверяет официальный характер деятельности федерального органа, не сужая всё понятие до единственной функции. Конституция, ст. 68 ч. 1, устанавливает статус языка; 53-ФЗ, ст. 3 ч. 1 п. 1, подтверждает его применение в деятельности федеральных органов. Приказ может относиться к п. 5, если это нормативный правовой акт, но для ключа достаточно п. 1; утверждения о нормативности нет. Альтернативы — личная переписка, закрытый семейный чат и устный пересказ за ужином, не официальный выпуск СМИ. Ключ один, объяснение независимо от порядка опций. Старая неоднозначность снята; цель, ID и ключ сохранены. Validator: 1 пакет, 1 материал."
+    }
+  ]
+}

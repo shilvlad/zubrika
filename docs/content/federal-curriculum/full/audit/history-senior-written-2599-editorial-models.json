@@ -1,0 +1,465 @@
+{
+  "scope": "Independent exact text task and model review. Runtime approval and actual student use are separate.",
+  "items": [
+    {
+      "artifact": "g10-history-practice-written2599-literacy-significance",
+      "artifact_sha256": "b7f12b335679fd721c2aa96af0e53681f787de14ba536c9b0944ad39588b2707",
+      "section": "121.5.5.1",
+      "requirement": "g10-hist-res-event-domestic-significance",
+      "physical_pdf_pages": [
+        2852,
+        2852
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "review_notes": "PDF34 физ. 2852, §121.5.5.1. Подлинные пп.1–2: 8–50, не умеет читать или писать, родной либо русский язык; сроки устанавливаются губернскими и городскими Советами по принадлежности. Модель связывает язык и охват с доступом, а сроки с организационной ролью; правовая норма не выдана за результат.",
+      "editorial_model_sha256": "b633b42aae9367fbb3b3cee8e513d4fc178700453f2d8ea6c205b129c0b8881c",
+      "model_answer": "Зачем понадобилась организованная подготовка, видно из охвата: обязанность относилась к неграмотным жителям 8–50 лет, а не только к школьникам. Местные советы назначали сроки, поэтому выполнение не сводилось к индивидуальной инициативе семьи. Выбор языка позволял учиться не только на русском. Это изменение правовой и организационной модели, не доказательство всеобщей грамотности.",
+      "fact_sources": [
+        {
+          "title": "Декрет СНК РСФСР о ликвидации безграмотности, 26.12.1919",
+          "url": "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+          "locator": "пп. 1–2, цифровая копия архивной публикации",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Президентская библиотека: декрет о ликвидации безграмотности",
+          "url": "https://www.prlib.ru/history/619846",
+          "locator": "дата, цели и контекст",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+        "https://www.prlib.ru/history/619846"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-literacy-argument",
+      "artifact_sha256": "a447ad27509130757cac424ee1d3245b226cd1e3785029cb8186d75fed1b158e",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-argue-for-or-against",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "PDF34 физ. 2853, §121.5.5.3. Тезис отрицён на двух разных основаниях: возраст включает взрослых, выбор языка означает, что декрет регулирует способ учёбы, а не просто посещение. Оба вывода ограничены указанными пунктами; модель не должна утверждать факт создания новых школ без обращения к полному п.1.",
+      "editorial_model_sha256": "ec600f4d8dc1b60b64f6e3036a47a8a7a88e5742ec67db2d733753b990db8c34",
+      "model_answer": "Тезис неверен: в число обязанных учиться входили неграмотные люди до 50 лет, то есть и взрослые. Декрет также давал выбор языка обучения, а не только возлагал обязанность посещать занятия. Декрет задавал более широкую организацию работы.",
+      "fact_sources": [
+        {
+          "title": "Декрет СНК РСФСР о ликвидации безграмотности, 26.12.1919",
+          "url": "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+          "locator": "пп. 1–2, цифровая копия архивной публикации",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Президентская библиотека: декрет о ликвидации безграмотности",
+          "url": "https://www.prlib.ru/history/619846",
+          "locator": "дата, цели и контекст",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+        "https://www.prlib.ru/history/619846"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-literacy-grouping",
+      "artifact_sha256": "77d3e4b02bc962707d7c33a0008d282b6f896b737c6869b4e02d79594b184c9e",
+      "section": "121.5.5.4",
+      "requirement": "g10-hist-res-self-selected-fact-criterion",
+      "physical_pdf_pages": [
+        2854,
+        2854
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "review_notes": "PDF34 физ. 2854, §121.5.5.4. Модель формулирует самостоятельный критерий «кто обязан / как исполняется»; четыре элемента распределены, язык обоснован как пограничный. Рубрика допускает иную последовательную классификацию.",
+      "editorial_model_sha256": "a14e652896b70f2abb4e30f0c579f6348ad444239cf998f77a98a1f696820701",
+      "model_answer": "Критерий: кого касается обязанность или как организовано обучение. Возраст и отсутствие навыков определяют круг людей. Язык и местные сроки определяют организацию. Язык связан с участником, но не исключает его из круга обязанных: это способ исполнения, поэтому он во второй группе.",
+      "fact_sources": [
+        {
+          "title": "Декрет СНК РСФСР о ликвидации безграмотности, 26.12.1919",
+          "url": "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+          "locator": "пп. 1–2, цифровая копия архивной публикации",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Президентская библиотека: декрет о ликвидации безграмотности",
+          "url": "https://www.prlib.ru/history/619846",
+          "locator": "дата, цели и контекст",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+        "https://www.prlib.ru/history/619846"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-literacy-reading",
+      "artifact_sha256": "cf85b8506dfbf6eb20af44fe326d9c32700e8b05a52725bac1008ee8ab0383ad",
+      "section": "121.5.5.8",
+      "requirement": "g10-hist-res-text-content-questions",
+      "physical_pdf_pages": [
+        2856,
+        2856
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2856",
+      "review_notes": "PDF34 физ. 2856, §121.5.5.8. Даны все три проверяемых ответа со ссылками на пп.1–2: круг обязанных, орган, добровольный выбор языка (не самой учёбы). Учащийся работает с явно названным пересказом, а не с невидимым оригиналом.",
+      "editorial_model_sha256": "8296087fe2ec4dee592ea9c6bd1e42e77103feabf06eb0445c23d63775a9697b",
+      "model_answer": "Обязанность касалась людей 8–50 лет, не умеющих читать или писать (п. 1). Срок на своей территории определяли губернские и городские советы (п. 2). Выбор родного или русского языка оставался за обучающимся (п. 1); обучение само по себе не было добровольным.",
+      "fact_sources": [
+        {
+          "title": "Декрет СНК РСФСР о ликвидации безграмотности, 26.12.1919",
+          "url": "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+          "locator": "пп. 1–2, цифровая копия архивной публикации",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Президентская библиотека: декрет о ликвидации безграмотности",
+          "url": "https://www.prlib.ru/history/619846",
+          "locator": "дата, цели и контекст",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.docs.historyrussia.org/ru/nodes/158330-dekret-soveta-narodnyh-komissarov-o-likvidatsii-bezgramotnosti-sredi-naseleniya-rsfsr-26-dekabrya-1919-g",
+        "https://www.prlib.ru/history/619846"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-metro-reconstruction",
+      "artifact_sha256": "d82c8da8911ce32030f1c807e82d1622ef8a3f47b2c87ef55b5e3b18435eee96",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-account-written",
+      "physical_pdf_pages": [
+        2852,
+        2852
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "review_notes": "PDF34 физ. 2852, §121.5.5.3. №118/ц работает как предписывающий источник, официальный портал подтверждает фактическое открытие и трассу; собственный план отделён от реконструкции. НКПС и пленум обозначены как разные участники решения и запуска. Направление и ветвь не подменены современными названиями.",
+      "editorial_model_sha256": "a116076639cce0a4ebaeedff5739f4f9af1d20cee940cfa3f875dbe7f77cb097",
+      "model_answer": "План: транспортная задача; решение и запуск. На части трамвайных маршрутов Москвы потоки были особенно напряжёнными. В 1931 году пленум принял решение строить метро. В 1935 году наркомат распорядился открыть движение на первой очереди. Справка показывает маршрут: от Сокольников к Парку культуры с ответвлением к Смоленской. Приказ фиксирует управленческое действие, справка даёт контекст.",
+      "fact_sources": [
+        {
+          "title": "Приказ об открытии движения по линиям первой очереди",
+          "url": "https://www.metro.ru/library/docs/53/",
+          "locator": "приказ НКПС, опубликованный в материалах 1935 года",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Московский метрополитен: история",
+          "url": "https://www.mosmetro.ru/about/history",
+          "locator": "1931 и 15 мая 1935: решение, открытие, направления",
+          "source_kind": "operator-archive"
+        },
+        {
+          "title": "Единый транспортный портал Москвы: история первых проектов",
+          "url": "https://transport.mos.ru/mostrans/all_news/3871",
+          "locator": "выбор маршрута на основе изучения пассажиропотоков трамвая",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.metro.ru/library/docs/53/",
+        "https://www.mosmetro.ru/about/history",
+        "https://transport.mos.ru/mostrans/all_news/3871",
+        "https://www.metro.ru/information/facts/timeline/"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-metro-description-explanation",
+      "artifact_sha256": "64826eda2183ad16ec9d657c34b2c69ece8118a7eaf81e15b443bb81f0a428c3",
+      "section": "121.5.5.4",
+      "requirement": "g10-hist-res-description-vs-explanation",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "PDF34 физ. 2853, §121.5.5.4. Первая фраза фиксирует, что и когда открыли; вторая объясняет мотив. Официальный транспортный портал прямо говорит об исследовании трамвайных потоков; приказ сообщает об открытии, но не о мотиве трассировки. По корпусу этот мотив поддержан, исключительность причины не требуется.",
+      "editorial_model_sha256": "0a371d5f5acc94fc99534f6f452913f8951af6acb1e8c3bc116bdf7dee0624d6",
+      "model_answer": "Первая описывает, что открылось, когда и в каком направлении. Вторая объясняет выбор маршрута: город учитывал пассажиропотоки на трамвае. Про этот мотив сообщает транспортная справка; само распоряжение об открытии мотива трассировки не устанавливает.",
+      "fact_sources": [
+        {
+          "title": "Приказ об открытии движения по линиям первой очереди",
+          "url": "https://www.metro.ru/library/docs/53/",
+          "locator": "приказ НКПС, опубликованный в материалах 1935 года",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Московский метрополитен: история",
+          "url": "https://www.mosmetro.ru/about/history",
+          "locator": "1931 и 15 мая 1935: решение, открытие, направления",
+          "source_kind": "operator-archive"
+        },
+        {
+          "title": "Единый транспортный портал Москвы: история первых проектов",
+          "url": "https://transport.mos.ru/mostrans/all_news/3871",
+          "locator": "выбор маршрута на основе изучения пассажиропотоков трамвая",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.metro.ru/library/docs/53/",
+        "https://www.mosmetro.ru/about/history",
+        "https://transport.mos.ru/mostrans/all_news/3871"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2599-metro-spatiotemporal",
+      "artifact_sha256": "62af7884ee84cee8557dc2686622480768a4e54e00101c96efa76ea35568cd49",
+      "section": "121.5.5.5",
+      "requirement": "g10-hist-res-causal-context-narrative",
+      "physical_pdf_pages": [
+        2854,
+        2854
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "review_notes": "PDF34 физ. 2854, §121.5.5.5. Четыре предложения связывают трамвайную нагрузку, решение 1931 года и два направления 1935 года; разгрузка не объявлена измеренной. В отличие от реконструкции №5, здесь проверяются причинный/пространственно-временной рассказ, а не выбор плана и классификация источников.",
+      "editorial_model_sha256": "0f168c269534f417274887e9bb2d34c8c85ed7d882a3b85e442fee82429dcbd9",
+      "model_answer": "Москва выбирала маршрут метро с учётом напряжённых потоков наземного транспорта. После решения о строительстве в 1931 году была создана первая очередь. В 1935 году движение открыли от Сокольников к Парку культуры и по ветви к Смоленской. Так решение о новом транспорте реализовалось на конкретных направлениях; масштабы последующей разгрузки из этих материалов не видны.",
+      "fact_sources": [
+        {
+          "title": "Приказ об открытии движения по линиям первой очереди",
+          "url": "https://www.metro.ru/library/docs/53/",
+          "locator": "приказ НКПС, опубликованный в материалах 1935 года",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Московский метрополитен: история",
+          "url": "https://www.mosmetro.ru/about/history",
+          "locator": "1931 и 15 мая 1935: решение, открытие, направления",
+          "source_kind": "operator-archive"
+        },
+        {
+          "title": "Единый транспортный портал Москвы: история первых проектов",
+          "url": "https://transport.mos.ru/mostrans/all_news/3871",
+          "locator": "выбор маршрута на основе изучения пассажиропотоков трамвая",
+          "source_kind": "official-context"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.metro.ru/library/docs/53/",
+        "https://www.mosmetro.ru/about/history",
+        "https://transport.mos.ru/mostrans/all_news/3871",
+        "https://transport.mos.ru/mostrans/all_news/112183"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-education-author",
+      "artifact_sha256": "6b50b6fbd146e6196a13d642a58fc0a09596a0ee372363ac7e0c06083f1e1ce2",
+      "section": "121.5.6.6",
+      "requirement": "g11-hist-res-written-author",
+      "physical_pdf_pages": [
+        2861,
+        2861
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "review_notes": "PDF34 физ. 2861, §121.5.6.6. Преамбула подтверждает Генеральную конференцию (Париж, 14.12.1960) и образовательную дискриминацию; государства-участники адресаты ст.4, не коллективный орган принятия. В модели автором не ошибочно названы отдельные чиновники или все будущие страны.",
+      "editorial_model_sha256": "543711357326a727e8941be1f6dad1dec89dd85d7a9d10e10ad0a37e43495c9c",
+      "model_answer": "Преамбула указывает на Генеральную конференцию ЮНЕСКО — коллективный орган, принявший документ в Париже 14 декабря 1960 года. Государства-участники указаны как носители обязательств, а не как индивидуальные авторы текста. Документ посвящён дискриминации в образовании.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция о борьбе с дискриминацией в области образования",
+          "url": "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+          "locator": "преамбула и принятие; ст. 1(1)(a)–(b), 2(a), 4(a)",
+          "source_kind": "primary"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-education-public-check",
+      "artifact_sha256": "34c920283ed6dc72e449cf4064241132db12212e8ea37d14954077df803d9929",
+      "section": "121.5.6.10",
+      "requirement": "g11-hist-res-public-misinformation-response",
+      "physical_pdf_pages": [
+        2864,
+        2864
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2864",
+      "review_notes": "PDF34 физ. 2864, §121.5.6.10. Ст.1(1)(b) прямо касается ограничения уровнем образования ниже требуемого по защищённому основанию, а не только отказа в доступе. Ответ указывает норму и предел выводов, не приписывает намерения.",
+      "editorial_model_sha256": "49ed46523d22e5bf7d633a6506671fcac16b64041da8138a1b2b09bd12bce1ef",
+      "model_answer": "Ошибка — слово «только». В статье 1(1)(b) конвенции 1960 года среди проявлений дискриминации названо ограничение учащихся образованием более низкого уровня, если оно нарушает равенство по одному из указанных оснований. Поэтому правила относятся не только к приёму, но и к уровню предоставляемого образования. Для сверки подойдёт официальный текст ЮНЕСКО, статья 1(1)(b).",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция о борьбе с дискриминацией в области образования",
+          "url": "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education",
+          "locator": "преамбула и принятие; ст. 1(1)(a)–(b), 2(a), 4(a)",
+          "source_kind": "primary"
+        }
+      ],
+      "supporting_sources": [
+        "https://www.unesco.org/en/legal-affairs/convention-against-discrimination-education"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-heritage-reconstruction",
+      "artifact_sha256": "2546be8254d0ce66e138c747605577fc0daf19d07790a21c492f235048a42078",
+      "section": "121.5.6.3",
+      "requirement": "g11-hist-res-account-written",
+      "physical_pdf_pages": [
+        2859,
+        2859
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2859",
+      "review_notes": "PDF34 физ. 2859, §121.5.6.3. Собственный двухчастный план, конвенционный механизм, депонирование СССР 1988, отдельное решение Комитета 14 COM VII.A о Кижском погосте (Карелия) 1990. Запись означает признание, не дату строительства/переход собственности.",
+      "editorial_model_sha256": "3ad4f91aa7a8aab3fdcdcf79aaff2adc32d92822dab37887f9e634689517ede3",
+      "model_answer": "План: правовая основа; советский объект. Конвенция 1972 года ввела систему, в которой государства представляют объекты, а Комитет ведёт список. СССР передал ратификационную грамоту в 1988 году. В 1990 году Комитет внёс Кижский погост в Карелии в список. Международная запись датирует признание, а не создание памятника.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция об охране всемирного культурного и природного наследия, 1972",
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "locator": "ст. 11(1)–(3): перечни, решение Комитета, согласие государства",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Комитет всемирного наследия: вторая сессия",
+          "url": "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+          "locator": "1978: внесение Кито, Эквадор",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Государства-участники: Российская Федерация",
+          "url": "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+          "locator": "депонирование ратификационной грамоты СССР 12.10.1988",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (СССР)",
+          "url": "https://whc.unesco.org/en/decisions/3564",
+          "locator": "решение 1990 года, номер 544",
+          "source_kind": "primary-decision"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (544)",
+          "url": "https://whc.unesco.org/en/list/544/",
+          "locator": "местоположение, Республика Карелия",
+          "source_kind": "primary-register"
+        }
+      ],
+      "supporting_sources": [
+        "https://whc.unesco.org/en/conventiontext/",
+        "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+        "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/",
+        "https://whc.unesco.org/en/statesparties/ru"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-heritage-causal-chain",
+      "artifact_sha256": "3b1558882d4e36da6664f3ba09ec34192e2046a3beee19baf54b36888bcc55bd",
+      "section": "121.5.6.5",
+      "requirement": "g11-hist-res-cause-effect-chain",
+      "physical_pdf_pages": [
+        2861,
+        2861
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "review_notes": "PDF34 физ. 2861, §121.5.6.5. Ст.11(1)–(3) различает представление/согласие государства и решение Комитета. Правило применено к датам 1988/1990 без признания ратификации достаточной причиной. Это институциональная цепочка, не история исполнения конкретных работ.",
+      "editorial_model_sha256": "34aad158967f8b55f9d04afce147db30b2ab338fabca90458c2a969ac7519251",
+      "model_answer": "Конвенция создала порядок: государство представляет подходящие объекты; Комитет решает, какие из представленных включить в список по критериям. Ратификация СССР в 1988 году — участие в общей договорной системе; запись по Кижам последовала в 1990-м. Для конкретного включения требовалось отдельное решение; одной ратификации недостаточно.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция об охране всемирного культурного и природного наследия, 1972",
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "locator": "ст. 11(1)–(3): перечни, решение Комитета, согласие государства",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Комитет всемирного наследия: вторая сессия",
+          "url": "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+          "locator": "1978: внесение Кито, Эквадор",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Государства-участники: Российская Федерация",
+          "url": "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+          "locator": "депонирование ратификационной грамоты СССР 12.10.1988",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (СССР)",
+          "url": "https://whc.unesco.org/en/decisions/3564",
+          "locator": "решение 1990 года, номер 544",
+          "source_kind": "primary-decision"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (544)",
+          "url": "https://whc.unesco.org/en/list/544/",
+          "locator": "местоположение, Республика Карелия",
+          "source_kind": "primary-register"
+        }
+      ],
+      "supporting_sources": [
+        "https://whc.unesco.org/en/conventiontext/",
+        "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+        "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/",
+        "https://whc.unesco.org/en/statesparties/ru"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2599-heritage-context-space",
+      "artifact_sha256": "86581c27cddc6e8b9d8fc942a80eb3746e54d21b5bf95b1fe100e2c6abe02926",
+      "section": "121.5.6.5",
+      "requirement": "g11-hist-res-causal-context-narrative",
+      "physical_pdf_pages": [
+        2861,
+        2861
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "review_notes": "PDF34 физ. 2861, §121.5.6.5. Названы конвенционный порядок, Кито/Эквадор 1978, участие СССР 1988 и Кижи/Карелия 1990. Объяснены общая процедура и отдельные решения как основание разновременности; места не оценены и не сопоставлены искусственно.",
+      "editorial_model_sha256": "04bcb4e8eef235fb7d083bf3de3468c3ddab5ac949bae434855fbc4b6e509ae3",
+      "model_answer": "Конвенция 1972 года дала общий порядок включения ценностей, выдвинутых государствами. В 1978 году в список внесли Кито в Эквадоре. СССР ратифицировал конвенцию в 1988 году, а в 1990 году Комитет внёс Кижский погост в Карелии. Разновременные записи в двух странах стали возможны благодаря общей процедуре и отдельным решениям, не из-за сравнения объектов между собой.",
+      "fact_sources": [
+        {
+          "title": "ЮНЕСКО: Конвенция об охране всемирного культурного и природного наследия, 1972",
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "locator": "ст. 11(1)–(3): перечни, решение Комитета, согласие государства",
+          "source_kind": "primary"
+        },
+        {
+          "title": "Комитет всемирного наследия: вторая сессия",
+          "url": "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+          "locator": "1978: внесение Кито, Эквадор",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Государства-участники: Российская Федерация",
+          "url": "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+          "locator": "депонирование ратификационной грамоты СССР 12.10.1988",
+          "source_kind": "primary-register"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (СССР)",
+          "url": "https://whc.unesco.org/en/decisions/3564",
+          "locator": "решение 1990 года, номер 544",
+          "source_kind": "primary-decision"
+        },
+        {
+          "title": "Комитет всемирного наследия: Кижский погост (544)",
+          "url": "https://whc.unesco.org/en/list/544/",
+          "locator": "местоположение, Республика Карелия",
+          "source_kind": "primary-register"
+        }
+      ],
+      "supporting_sources": [
+        "https://whc.unesco.org/en/conventiontext/",
+        "https://whc.unesco.org/en/newproperties/meeting%3D02COM%26mode%3Dtable",
+        "https://whc.unesco.org/en/statesparties/?searchStates=Russie",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/",
+        "https://whc.unesco.org/en/list/2/",
+        "https://whc.unesco.org/en/statesparties/ru"
+      ]
+    }
+  ]
+}
