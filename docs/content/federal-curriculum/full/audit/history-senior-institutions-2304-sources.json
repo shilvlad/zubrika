@@ -1,0 +1,143 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g10-history-practice-written2304-working-time-terms-in-notes",
+      "sha256": "a5a8b00380254d151df02ebc8782ac8be6df3c229819ec0d56d744cc62d0778c",
+      "requirement": "g10-hist-res-historical-terms-notes",
+      "section": "121.5.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-select-facts",
+      "sha256": "0e492ced14d51cf9b9ea8a98a2991ca3ec1f4ab121558f751a7eefd5fe805209",
+      "requirement": "g10-hist-res-fact-selection-for-dispute",
+      "section": "121.5.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-own-criteria",
+      "sha256": "7f14a477b55adb3b2e6ab1276feec81149de89ebd7198087f9d3b049565109c6",
+      "requirement": "g10-hist-res-compare-with-own-criteria",
+      "section": "121.5.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-bounded-analogy",
+      "sha256": "3381a233774ad51825aedc7b58692820e3536573552d86d5b3d157738753ee58",
+      "requirement": "g10-hist-res-historical-analogy-limits",
+      "section": "121.5.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-sequence",
+      "sha256": "54d17a200d3606b23e59afa6dcc87b24eae665b52e7f631ba2f52b568abf5ec7",
+      "requirement": "g10-hist-res-time-links",
+      "section": "121.5.5.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1",
+        "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-quarante-heures-hebdomadaires"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-two-primary-sources",
+      "sha256": "ec28762c7ac356e69378b586deec4a2f6b7c92572c1ac68b16a2fe71927e80ab",
+      "requirement": "g10-hist-res-compare-two-written-sources",
+      "section": "121.5.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-accession-domestic-significance",
+      "sha256": "9d6f052e2c35d7c0c90a1072731c0b897cf7eb2a084f7a47e51ecb1b744597d9",
+      "requirement": "g11-hist-res-event-domestic-significance",
+      "section": "121.5.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2858",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-formalities-concept",
+      "sha256": "606149fa022473b0e66013d7f9b00b1c60f3c5639f2e907c6b5d7b166db64882",
+      "requirement": "g11-hist-res-historical-concept-source",
+      "section": "121.5.6.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2859",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-conclude-comparison",
+      "sha256": "dd59f11f9486a96b09bfdffb10577bfd20599a74e6115429e826f180e74e6a23",
+      "requirement": "g11-hist-res-conclude-from-comparison",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-written-event",
+      "sha256": "467644541b8d2909d855eff00d5bdb655b92504355d78c339825a594cacffbb8",
+      "requirement": "g11-hist-res-written-event-identify",
+      "section": "121.5.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-answer-from-text",
+      "sha256": "07ddfb39493638968caa9dd1b70a58a688d9836d0264b61ccf3fb3c0a85aba8d",
+      "requirement": "g11-hist-res-text-content-questions",
+      "section": "121.5.6.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2863",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    }
+  ]
+}
