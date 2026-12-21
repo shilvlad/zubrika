@@ -1,0 +1,280 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "8f3faf5a8480e9778e14a904c9caa8241e99a2a2",
+  "items": [
+    {
+      "requirement": "g5-russian-content-sound-contrast",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.6.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=25",
+      "artifact": "g5-russian-content-closed-hot-sphere-contrast",
+      "candidate_hash": "aa0b83945bf74061dbd2644f040b4914d0d40829976bc0a5baf936f3f7a6f3ed",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-content-j-notation",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.6.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=25",
+      "artifact": "g5-russian-content-closed-may-open-edge-j-dot",
+      "candidate_hash": "787dccb55ed8b2bd3f9b521002bfe4e772144675891084bd9fdd6c4b3ffd3ec4",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-content-recognize-common-gender-noun",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.6.5.6",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=27",
+      "artifact": "g5-russian-content-closed-waiting-room-toropyga-agreement",
+      "candidate_hash": "0f9d230f6e1b51d25a0880d0ac5f07f83c6674b165dd47d3c4f772e234ada7f3",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-result-6-001",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.6",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "artifact": "g5-russian-content-closed-reed-pond-final-letter-sound",
+      "candidate_hash": "3ead96b979ebc4db5d67cc9ed1a72634d5b499a4154ede165358c919b85add24",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-result-7-002",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "artifact": "g5-russian-content-closed-yard-letter-and-space-orthogram",
+      "candidate_hash": "09f18bb9233821a088639826e5fcced9eee3701febcaaa95537cbb8ad1f515fc",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-result-9-007",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "artifact": "g5-russian-content-closed-boat-fleeting-vowel",
+      "candidate_hash": "f8add62ca3d77295a3edc5c8c20fb84143f31b3dffb537d366eeeea7de728165",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-result-14-014",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.14",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "artifact": "g5-russian-content-closed-seals-shared-subject-with",
+      "candidate_hash": "8653cfc8257a28d94e82cabe61a386e3d572e3405407badfdb5677c47d3d5ab3",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g5-russian-result-6-004",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.6",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "artifact": "g5-russian-practice-pond-goose-full-phonetic-analysis",
+      "candidate_hash": "32289f7383921911a047cbb73501042e0058d16f601837ea16c11b5ecadb7f53",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-6-005",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.6",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "artifact": "g5-russian-practice-stairwell-soft-sign-sound-reason",
+      "candidate_hash": "fb152ccf0bd107086daac105e9af385ebad1a97e4a8cfef325efab03935fc2fb",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-9-018",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "artifact": "g5-russian-practice-lookout-silent-consonant-proof",
+      "candidate_hash": "38ae57b8a4210f68ed1fbb27bc977309e12455b72ed91abcc61742f0b60a37e3",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-11-011",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.11",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "artifact": "g5-russian-practice-museum-route-noun-endings",
+      "candidate_hash": "4bd6dffe09a6de2eae888c3bf38de731e27d5aaac93d3bf7dd5f124d037e6b0f",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-11-013",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.11",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "artifact": "g5-russian-practice-warehouse-job-suffix-choice",
+      "candidate_hash": "1a1b84c4c4c1c11a0fca8be143792c5d47dae8888e928aae41f274245d292691",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-11-021",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.11",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "artifact": "g5-russian-practice-ridge-noun-husher-soft-sign",
+      "candidate_hash": "e5180e42b12332f23600b01092464ee391be47f7983fd9663d98d73f49fa59d1",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-12-010",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.12",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "artifact": "g5-russian-practice-painting-ne-adjective-context",
+      "candidate_hash": "8a51db47297908bf29353178811fc9509e32fcb58eb329fbcad69e16681f4618",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-13-019",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "artifact": "g5-russian-practice-bird-log-ne-verb-usage",
+      "candidate_hash": "3ebb6998c601f61837f7aacfcb40373c3bda031fef00e03df88bb21efae771da",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-2-027",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.2",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "artifact": "g5-russian-practice-coach-message-polite-address",
+      "candidate_hash": "b8b77e9df184859d47605f0a392f3ae94281ad08c16083da57dd579fa67c1ea4",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g5-russian-result-9-021",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "artifact": "g5-russian-practice-bird-quiet-evaluative-suffix",
+      "candidate_hash": "d4225cdc920870d80a06cc83648862d7491d57aded788bce6ba2e166b3bb02f1",
+      "method": "rubric"
+    }
+  ]
+}

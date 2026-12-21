@@ -1,0 +1,134 @@
+{
+  "stage": "author-drafts-not-reviewed",
+  "baseline": "8f3faf5",
+  "items": [
+    {
+      "id": "g8-physics-advanced-practice-next-short-three-phases-carbon-networks",
+      "requirement": "g8-phy-adv-c-154-4-1-mkt-states",
+      "section": "154.4.1",
+      "pdf_page_numbered_index": 5011,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+      "draft_sha256": "7ef1685897196e1cc4793a507082d5b986778c0ee77e649f1a9b726a99ca8a2b"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-capillary-and-gas-models",
+      "requirement": "g8-phy-adv-c-154-4-1-capillary-and-gas",
+      "section": "154.4.1",
+      "pdf_page_numbered_index": 5011,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+      "draft_sha256": "ef95f16056fee945fffe61d07bc22a9f598f6e952e8b3c7baefe92f043e2d723"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-insulated-material-energy",
+      "requirement": "g8-phy-adv-c-154-4-1-heat-transfer-balance",
+      "section": "154.4.1",
+      "pdf_page_numbered_index": 5011,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+      "draft_sha256": "f00a8c023375073d18aa9242216f620cb30ed02a61beeb60ec6ba3eba8084e45"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-humidity-condensation-table",
+      "requirement": "g8-phy-adv-c-154-4-1-phase-change-humidity",
+      "section": "154.4.1",
+      "pdf_page_numbered_index": 5011,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+      "draft_sha256": "804433af2efe7c065992b50512adb545e7fa8da803802216a49c3c3c2883fb85"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-district-heat-loss-options",
+      "requirement": "g8-phy-adv-c-154-4-1-heat-machines-efficiency",
+      "section": "154.4.1",
+      "pdf_page_numbered_index": 5011,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+      "draft_sha256": "ef2e933fd4c372da775365b543a1d5d35f7a26b9096566aea12b7e4d989c30b9"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-surface-and-phase-record",
+      "requirement": "g8-phy-adv-c-154-4-1-1-demo-thermal-properties",
+      "section": "154.4.1.1",
+      "pdf_page_numbered_index": 5012,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5012",
+      "draft_sha256": "7425736e8f55ff93ccfcb8e99bb699305fd164e1b3f1cd1a6cca3a3fe7147da5"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-mixed-network-node-balance",
+      "requirement": "g8-phy-adv-c-154-4-2-dc-circuit",
+      "section": "154.4.2",
+      "pdf_page_numbered_index": 5013,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5013",
+      "draft_sha256": "23b10f51d47349e722d168cc00b51524d2438e667235cfd25038d38610463d3a"
+    },
+    {
+      "id": "g8-physics-advanced-practice-next-short-two-records-current-versus-motion",
+      "requirement": "g8-phy-adv-c-154-4-2-1-demo-induction",
+      "section": "154.4.2.1",
+      "pdf_page_numbered_index": 5014,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5014",
+      "draft_sha256": "80c1653c9af81ba6affec62eb2a3b42b7a16b75d886d8275bde1817c1b0d9554"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-frame-table-two-projections",
+      "requirement": "g9-phy-adv-c-154-5-1-reference-vectors",
+      "section": "154.5.1",
+      "pdf_page_numbered_index": 5016,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5016",
+      "draft_sha256": "1c8a9c323c3d1819af69e515a88d179154a8d2577965486d3cc44a397424503b"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-velocity-area-versus-endpoint",
+      "requirement": "g9-phy-adv-c-154-5-1-accelerated-motion",
+      "section": "154.5.1",
+      "pdf_page_numbered_index": 5016,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5016",
+      "draft_sha256": "18b4627a6f33e089d2f2d93730eb77dda2ea3bfd5bfd9c6e012e6557a6a51960"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-rotating-display-tangent",
+      "requirement": "g9-phy-adv-c-154-5-1-motion-plane-circle",
+      "section": "154.5.1",
+      "pdf_page_numbered_index": 5016,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5016",
+      "draft_sha256": "76a498031a5f0f4645d49ae8a1774ab03cc29d0d05255068839f844bc2a10194"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-horizontal-friction-force-diagram",
+      "requirement": "g9-phy-adv-c-154-5-1-newton-friction",
+      "section": "154.5.1",
+      "pdf_page_numbered_index": 5016,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5016",
+      "draft_sha256": "67b87d4278092fbe887246b3ab23059d9e1bbe0289b5baf213eb9e4de8929f4c"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-spring-rough-surface-budget",
+      "requirement": "g9-phy-adv-c-154-5-1-momentum-energy",
+      "section": "154.5.1",
+      "pdf_page_numbered_index": 5016,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5016",
+      "draft_sha256": "6f407943af370ab3a5ef48bf22213f3a279797fe8b09551506ccb6e36500bbae"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-damping-driven-response",
+      "requirement": "g9-phy-adv-c-154-5-2-oscillations",
+      "section": "154.5.2",
+      "pdf_page_numbered_index": 5018,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5018",
+      "draft_sha256": "70011150c087a03a1b3c3e4df05532e1a83f7d766ba39ce06ad9b1b8bf90c61d"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-guided-refraction-fibre",
+      "requirement": "g9-phy-adv-c-154-5-4-refraction",
+      "section": "154.5.4",
+      "pdf_page_numbered_index": 5020,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5020",
+      "draft_sha256": "85a70e24291fb77d3feb54c278a650b4276d463da4e16c38d088a98869543898"
+    },
+    {
+      "id": "g9-physics-advanced-practice-next-short-colour-three-distinct-cases",
+      "requirement": "g9-phy-adv-c-154-5-4-color-dispersion",
+      "section": "154.5.4",
+      "pdf_page_numbered_index": 5020,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5020",
+      "draft_sha256": "a1b602bcb9e9f2e9b486326426cd108c7838f7122ec80d19448820238693623e"
+    }
+  ]
+}
