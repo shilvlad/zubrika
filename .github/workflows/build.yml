@@ -142,6 +142,8 @@ jobs:
             -e POSTGRES_PASSWORD -e PYTHONPATH=/app -e MVP_RUNTIME_DIR=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
               alembic upgrade head
               python /repo/deploy/scripts/validate_curriculum_editorial.py
+              python /repo/deploy/scripts/validate_fop_scope.py
+              python -m unittest discover -s /repo/deploy/scripts -p test_fop_scope.py
               python -m unittest discover -s /repo/deploy/scripts -p test_curriculum_editorial.py
               python /repo/deploy/scripts/smoke_curriculum_editorial_db.py
               python /repo/deploy/scripts/smoke_curriculum_mvp.py
