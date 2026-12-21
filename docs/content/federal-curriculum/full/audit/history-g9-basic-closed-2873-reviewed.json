@@ -1,0 +1,707 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g9-history-fop-2873-english-american-mill-systems",
+      "requirement": "g9-hist-content-industrial-societies",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.1",
+      "locator": {
+        "reference": "150.7.1.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4722,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "Промышленный переворот.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "US National Park Service, The Industrial Revolution in England",
+          "url": "https://home.nps.gov/articles/lowell-handbook-industrial-revolution-in-england.htm",
+          "locator": "Cotton, mechanization, factory production"
+        },
+        {
+          "title": "US National Park Service, Early American Manufacturing",
+          "url": "https://home.nps.gov/articles/lowell-handbook-early-american-manufacturing.htm",
+          "locator": "Adoption of British textile methods and the integrated factory"
+        },
+        {
+          "title": "Smithsonian, A Market Revolution",
+          "url": "https://www.americanhistory.si.edu/explore/exhibitions/american-revolution-world-war/online/market-revolution",
+          "locator": "Capitalism and factory production/market links"
+        }
+      ],
+      "candidate_hash": "23134785684df365e6ce6cb1abe97986969ded3e524fce64bc8b3e5030d062ad",
+      "artifact_sha256": "23134785684df365e6ce6cb1abe97986969ded3e524fce64bc8b3e5030d062ad",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Связывать промышленный переворот, капиталистическое производство и модернизацию стран Европы и США.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Парковые материалы NPS связывают британскую механизацию с организацией фабрик Новой Англии; верная строка отличает технику, наём, вложения и широкую продажу от одного технологического или торгового изменения.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Машины и наёмный труд соединились на предприятиях, в которые предприниматели вкладывали средства ради производства на рынок.",
+      "independently_consulted_reference": "https://home.nps.gov/articles/lowell-handbook-early-american-manufacturing.htm",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-lowell-labor-and-migration",
+      "requirement": "g9-hist-content-social-transformation",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.1",
+      "locator": {
+        "reference": "150.7.1.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4722,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "Миграция из Старого в Новый Свет.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "US National Park Service, Lowell Mill Girls",
+          "url": "https://www.nps.gov/lowe/learn/historyculture/the-mill-girls-of-lowell.htm",
+          "locator": "Rural New England women and life regulated by work and bells"
+        },
+        {
+          "title": "US National Park Service, Boott Cotton Mills of Lowell",
+          "url": "https://www.nps.gov/articles/building-america-s-industrial-revolution-the-boott-cotton-mills-of-lowell-massachusetts-teaching-with-historic-places.htm",
+          "locator": "Immigrant recruitment, city and workplace"
+        }
+      ],
+      "candidate_hash": "cca0089ba654e92b050a2817c825b5e96dc9c44541fb6f2c64d6ae709bb34e86",
+      "artifact_sha256": "cca0089ba654e92b050a2817c825b5e96dc9c44541fb6f2c64d6ae709bb34e86",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Сопоставлять урбанизацию, миграцию и изменения в составе и условиях жизни социальных групп.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "NPS документирует раннюю значимость сельских работниц Новой Англии, позднейшие волны, в том числе дополнительных ирландских и франкоканадских мигрантов, и зарплатные правила. Текст не говорит, что ирландцы появились только позднее.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Работа на фабриках привлекала сначала многих сельских девушек, позднее иммигрантов; рос город, а жизнь работников зависела от зарплаты и фабричного расписания.",
+      "independently_consulted_reference": "https://www.nps.gov/lowe/learn/historyculture/the-acre.htm",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-vote-seats-factory-rules",
+      "requirement": "g9-hist-content-democratization",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.1",
+      "locator": {
+        "reference": "150.7.1.1",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4722,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "Демократизация.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "UK Parliament, The Great Reform Act 1832",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/paula-stevens-hoare/the-great-reform-act-1832-gallery/",
+          "locator": "Representation and 1832/1867/1884 franchise expansion"
+        },
+        {
+          "title": "UK Parliament, The 1833 Factory Act",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/",
+          "locator": "Scope and factory inspectors"
+        }
+      ],
+      "candidate_hash": "26ab95ff705001f13159b8a2c2d3189a0601322996a9de96dd0b592a52db7a07",
+      "artifact_sha256": "26ab95ff705001f13159b8a2c2d3189a0601322996a9de96dd0b592a52db7a07",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Связывать развитие парламентов, расширение политического участия и социальный реформизм.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Парламентские исторические документы разделяют расширение представительства и Фабричный акт 1833: ограничения и инспекторы на подпадавших предприятиях, а не всеобщее избирательное право или общий запрет труда.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Реформы расширяли участие поэтапно; через парламент также меняли условия труда, вводя ограничения и надзор на фабриках.",
+      "independently_consulted_reference": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-three-french-charter-regimes",
+      "requirement": "g9-hist-content-french-regimes",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.2",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "Франция: Реставрация, Июльская монархия, Вторая республика.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "Assemblée nationale, La Charte constitutionnelle",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/restauration/la-charte-constitutionnelle",
+          "locator": "1814 charter granted by Louis XVIII"
+        },
+        {
+          "title": "Assemblée nationale, Monarchie de Juillet",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/monarchie-de-juillet",
+          "locator": "1830 charter and restricted suffrage"
+        },
+        {
+          "title": "Vie publique, La IIe République",
+          "url": "https://www.vie-publique.fr/fiches/268973-la-iie-republique-1848-1851-un-regime-ephemere",
+          "locator": "Decree of 5 March 1848 and male suffrage"
+        }
+      ],
+      "candidate_hash": "f07893c8261964c3631168c50140678e93e8335793fefb575e76a363b28a8927",
+      "artifact_sha256": "f07893c8261964c3631168c50140678e93e8335793fefb575e76a363b28a8927",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Различать признаки Реставрации, Июльской монархии и Второй республики во Франции.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Материалы Assemblée nationale и Vie publique подтверждают дарованную хартию 1814, пересмотр и сохранение имущественного ценза при Луи-Филиппе, всеобщее мужское голосование в 1848. Не намекает на всеобщее голосование женщин.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Дарованная Бурбоном хартия → её пересмотр при Луи-Филиппе с сохранением ценза → республиканские выборы 1848 года на основе всеобщего мужского голосования.",
+      "independently_consulted_reference": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1788-1848-les-premieres-reflexions-autour-du-suffrage/de-1815-a-1848-la-monarchie-censitaire-triomphe-des-notables",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-labor-geographies-us",
+      "requirement": "g9-hist-content-us-north-south",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.2",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "Север и Юг: экономика, социальные отношения",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "Library of Congress, The Civil War in America: Prologue",
+          "url": "https://www.loc.gov/exhibits/civil-war-in-america/prologue.html",
+          "locator": "Industrial North, slave-dependent South and secession"
+        },
+        {
+          "title": "Library of Congress, The Civil Rights Act: Prologue",
+          "url": "https://www.loc.gov/exhibits/civil-rights-act/prologue.html",
+          "locator": "Abolition, conflict and emancipation"
+        }
+      ],
+      "candidate_hash": "ad5a0dfcc508418f5c2a7b482d4e7fc712ef13eb8814739b3faf47e38cda82b4",
+      "artifact_sha256": "ad5a0dfcc508418f5c2a7b482d4e7fc712ef13eb8814739b3faf47e38cda82b4",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Сравнивать хозяйство и социальное устройство Севера и Юга США и объяснять роль рабства и аболиционизма в конфликте.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Сопоставление индустриального Севера и зависимости плантаций Юга от рабства не заявляет однородность районов. Аболиционисты точно определены, а рабство названо существенным предметом конфликта без сведения истории к одной непроверенной частной причине.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Север был более промышленным, а южные плантации зависели от рабства; аболиционисты требовали его отмены, тогда как рабовладельческие интересы противостояли ей.",
+      "independently_consulted_reference": "https://www.loc.gov/exhibits/civil-war-in-america/prologue.html",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-north-confederation-to-empire",
+      "requirement": "g9-hist-content-germany-unification",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.3",
+      "locator": {
+        "reference": "150.7.1.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "Северогерманский союз. Провозглашение Германской империи.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "German Bundestag, Preußen und der Norddeutsche Bund",
+          "url": "https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel12/tafel12-199736",
+          "locator": "1867 and 1871 constitutions, institutional continuity"
+        },
+        {
+          "title": "Versailles, Proclamation of the German Empire",
+          "url": "https://en.chateauversailles.fr/discover/history/key-dates/proclamation-german-empire-1871",
+          "locator": "Wilhelm I and Bismarck"
+        }
+      ],
+      "candidate_hash": "95ad70b09bbc0019454f9eb5b89e74bb684069ba1a1a8d62cb4341034e332411",
+      "artifact_sha256": "95ad70b09bbc0019454f9eb5b89e74bb684069ba1a1a8d62cb4341034e332411",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Связывать роль Бисмарка и Северогерманского союза с образованием Германской империи.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Бундестаг подтверждает парламент Северогерманского союза и преемственность имперской конституции. Вильгельм император, Бисмарк канцлер; не смешивают императорскую и канцлерскую роли или участие Австрии.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Бисмарк добивался объединения вокруг Пруссии; союз дал институциональную основу расширению, а Вильгельм I возглавил империю.",
+      "independently_consulted_reference": "https://webarchiv.bundestag.de/archive/2009/0109/interakt/infomat/fremdsprachiges_material/downloads/reichstaggebEn_download.pdf#page=33",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-reichstag-industry-insurance",
+      "requirement": "g9-hist-content-german-empire",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.3",
+      "locator": {
+        "reference": "150.7.1.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "Социальная политика.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "German Bundestag, Kaiserreich",
+          "url": "https://www.bundestag.de/parlament/geschichte/parlamentarismus/kaiserreich/kaiserreich-199616",
+          "locator": "Reichstag, Bundesrat, emperor and chancellor"
+        },
+        {
+          "title": "German Historical Museum, 1866–1918 presentation",
+          "url": "https://www.dhm.de/en/offer/online-presentation-from-the-foundation-of-the-german-empire-to-the-end-of-the-first-world-war-1866-1918/",
+          "locator": "Expanding industrial cities"
+        },
+        {
+          "title": "German Historical Museum, Sozialgesetzgebung",
+          "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetze",
+          "locator": "Insurance and industrial labor"
+        }
+      ],
+      "candidate_hash": "f31585d536cb4524a1b65814004f1787764f98d9b0165de5dc76b646a4835ec7",
+      "artifact_sha256": "f31585d536cb4524a1b65814004f1787764f98d9b0165de5dc76b646a4835ec7",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Объяснять особенности общественно-политического и экономического развития объединённой Германии.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Поддержаны промышленный рост, страховые законы и совместное законодательство рейхстага и союзного совета; канцлер назначался императором, не парламентским большинством. Экономическое и институциональное содержание разделено.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Индустриальный рост расширил рабочий класс, государство развивало страхование, а избранный рейхстаг не назначал канцлера.",
+      "independently_consulted_reference": "https://www.bundestag.de/parlament/geschichte/parlamentarismus/kaiserreich/kaiserreich-199616",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-three-ottoman-reform-phases",
+      "requirement": "g9-hist-content-ottoman-constitutionalism",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.4",
+      "locator": {
+        "reference": "150.7.1.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4724,
+          4724
+        ]
+      },
+      "physical_pdf_pages": [
+        4724,
+        4724
+      ],
+      "clause_search_phrase": "Политика Танзимата. Принятие конституции.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4724",
+      "fact_sources": [
+        {
+          "title": "Joel Beinin, Cambridge University Press, Ottoman reform",
+          "url": "https://www.cambridge.org/core/books/abs/workers-and-peasants-in-the-modern-middle-east/ottoman-reform-and-european-imperialism-18391907/CB0C0938A39820F7BA88C52FC2950B45",
+          "locator": "Tanzimat legal and administrative reforms"
+        },
+        {
+          "title": "Cambridge University Press, Elections and the Electoral Process in the Ottoman Empire",
+          "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/elections-and-the-electoral-process-in-the-ottoman-empire-18761919/CFDDEE1982ADEBA53BE1A48253990E9E",
+          "locator": "1876 constitution and 1908 reinstatement"
+        }
+      ],
+      "candidate_hash": "675545011cab896ae6a6d46ae56bbd672122f75b74675e448265de78a98cc0a0",
+      "artifact_sha256": "675545011cab896ae6a6d46ae56bbd672122f75b74675e448265de78a98cc0a0",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Различать задачи Танзимата, значение османской конституции и последствия младотурецкой революции.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Реформы Танзимата, конституция 1876, приостановка парламентаризма в 1878 и восстановление в 1908 разведены. Нет приписывания 1908 создания республики.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Реформы управления и права → учреждение конституционной системы с парламентом → восстановление её после перерыва.",
+      "independently_consulted_reference": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/elections-and-the-electoral-process-in-the-ottoman-empire-18761919/CFDDEE1982ADEBA53BE1A48253990E9E",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-iran-majles-and-shah",
+      "requirement": "g9-hist-content-iran-constitutionalism",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.4",
+      "locator": {
+        "reference": "150.7.1.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4724,
+          4724
+        ]
+      },
+      "physical_pdf_pages": [
+        4724,
+        4724
+      ],
+      "clause_search_phrase": "Революция 1905 - 1911 гг. в Иране.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4724",
+      "fact_sources": [
+        {
+          "title": "Encyclopaedia Iranica, Constitutional Revolution I",
+          "url": "https://www.iranicaonline.org/articles/constitutional-revolution-i/",
+          "locator": "Movement aims and emergence of Majles"
+        },
+        {
+          "title": "Encyclopaedia Iranica, Constitutional Revolution III",
+          "url": "https://www.iranicaonline.org/articles/constitutional-revolution-iii/",
+          "locator": "1906 law and 1907 supplement and continuing monarchy"
+        }
+      ],
+      "candidate_hash": "df8ee564e80e6a8cb5550c79cabb0019de508e4496f9d60ea3c9deae4f9101d8",
+      "artifact_sha256": "df8ee564e80e6a8cb5550c79cabb0019de508e4496f9d60ea3c9deae4f9101d8",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Объяснять цели и политические последствия конституционного движения в Иране.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Конституционный закон 1906 и дополнения 1907, открытие первого меджлиса и сохранение монархии верны. Не сводит противоречивый процесс к немедленному учреждению республики.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Меджлис получил законодательную роль, конституция определила порядок власти; шах остался главой монархии.",
+      "independently_consulted_reference": "https://www.iranicaonline.org/articles/constitutional-revolution-iii/",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-raj-and-indian-congress",
+      "requirement": "g9-hist-content-india-crown-rule",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.4",
+      "locator": {
+        "reference": "150.7.1.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4724,
+          4724
+        ]
+      },
+      "physical_pdf_pages": [
+        4724,
+        4724
+      ],
+      "clause_search_phrase": "Колониальный режим. Индийское национальное движение.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4724",
+      "fact_sources": [
+        {
+          "title": "UK Parliament, East India Company and Raj",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/",
+          "locator": "Transfer under 1858 act"
+        },
+        {
+          "title": "UK Parliament, Government of the Raj",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/",
+          "locator": "National Congress, criticism of limited Indian representation"
+        },
+        {
+          "title": "University of Calicut, Indian History III",
+          "url": "https://sde.uoc.ac.in/sites/default/files/sde_videos/SLM-19311-His-Indian%20History%20-%20III.pdf#page=85",
+          "locator": "First Congress, petitioning and the early moderate programme"
+        }
+      ],
+      "candidate_hash": "b7fa6ff4d7ce88c12ffa197dd4656df67f06d4833f6fba23010f94bd75acec15",
+      "artifact_sha256": "b7fa6ff4d7ce88c12ffa197dd4656df67f06d4833f6fba23010f94bd75acec15",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Различать признаки колониального управления и формы индийского национального движения.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Парламент подтверждает передачу административной власти британской Короне в 1858. Индийский конгресс с 1885 и ранние публичные требования представительства отделены от колониальной администрации.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Передача власти короне усилила прямое колониальное управление; Конгресс организовывал публичные обращения и требования представительства.",
+      "independently_consulted_reference": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-state-peasant-local-offices",
+      "requirement": "g9-hist-content-peasant-policy-nicholas",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.2",
+      "locator": {
+        "reference": "150.7.2.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4724,
+          4725
+        ]
+      },
+      "physical_pdf_pages": [
+        4724,
+        4724
+      ],
+      "clause_search_phrase": "Реформа государственных крестьян П.Д. Киселева",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4724",
+      "fact_sources": [
+        {
+          "title": "Presidential Library, Count P. D. Kiselev and his time, Vol. 2",
+          "url": "https://www.prlib.ru/item/407098",
+          "locator": "Ministry and state peasants"
+        },
+        {
+          "title": "Institute of Russian History RAS, Russian conservatism in the nineteenth century",
+          "url": "https://iriran.ru/sites/default/files/2024-06/RusskiyKonservatizmXIXStoletia_2000.pdf#page=119",
+          "locator": "State peasants, 1837–1841 reform and tutelage"
+        },
+        {
+          "title": "Komi Republican Academy, Gagaieva and Kondratova",
+          "url": "https://www.krags.ru/wp-content/uploads/2016/04/Gagieva_Kondratova_uch._pos.pdf#page=101",
+          "locator": "Choice of local officials and state supervision"
+        }
+      ],
+      "candidate_hash": "04d7aca3817beee476118d21d3437986757b25e24744bdda1b6e4030a4bbfc4c",
+      "artifact_sha256": "04d7aca3817beee476118d21d3437986757b25e24744bdda1b6e4030a4bbfc4c",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Характеризовать преобразования управления государственными крестьянами и их пределы.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Адресованы казённые крестьяне, выборные сельские и волостные органы под надзором; реформа не освобождала помещичьих крепостных. Верный ряд охватывает адресата, изменение и предел.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Государственные крестьяне → новое управление под надзором ведомства и выборные местные органы → крепостное право для помещичьих крестьян не отменено.",
+      "independently_consulted_reference": "https://www.krags.ru/wp-content/uploads/2016/04/Gagieva_Kondratova_uch._pos.pdf#page=101",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-local-elected-bodies-under-supervision",
+      "requirement": "g9-hist-content-alexander-iii-counterreforms",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.5",
+      "locator": {
+        "reference": "150.7.2.5",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "physical_pdf_pages": [
+        4725,
+        4725
+      ],
+      "clause_search_phrase": "Реформы и контрреформы. Политика консервативной стабилизации.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "fact_sources": [
+        {
+          "title": "Presidential Library, Alexander III reign",
+          "url": "https://www.prlib.ru/history/619083",
+          "locator": "Restriction and administrative control in 1890 and 1892"
+        },
+        {
+          "title": "Presidential Library, New municipal statute",
+          "url": "https://www.prlib.ru/history/619334",
+          "locator": "1892 statute, continued municipal self-government"
+        }
+      ],
+      "candidate_hash": "dbecc03a6415983c19a42ce97c0a435f05f399177aa59571a355e416322dda6a",
+      "artifact_sha256": "dbecc03a6415983c19a42ce97c0a435f05f399177aa59571a355e416322dda6a",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Отличать консервативный курс и контрреформы Александра III от отмены всех предыдущих изменений.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Положения 1890 и 1892 усилили местный надзор и изменили доступ к выборам, сохранив учреждения там, где они вводились. Не утверждается повсеместная отмена или расширение круга избирателей.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Земства и городские думы сохранились, но власть усилила надзор, а участие части прежних избирателей сузилось.",
+      "independently_consulted_reference": "https://www.prlib.ru/history/619334",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-communal-land-and-credit",
+      "requirement": "g9-hist-content-alexander-iii-agriculture",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.5",
+      "locator": {
+        "reference": "150.7.2.5",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4725,
+          4726
+        ]
+      },
+      "physical_pdf_pages": [
+        4726,
+        4726
+      ],
+      "clause_search_phrase": "Общинное землевладение и крестьянское хозяйство.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4726",
+      "fact_sources": [
+        {
+          "title": "NIIGN Bulletin, historical section",
+          "url": "https://www.niign.ru/nauchnie-jurnaly/vestnik-niign-4%2C2020.pdf#page=21",
+          "locator": "1893 law on redistribution rules under continued communal tenure"
+        },
+        {
+          "title": "Presidential Library, Alexander III sources",
+          "url": "https://www.prlib.ru/news/659318",
+          "locator": "1882 Peasant Land Bank, long-term loans for private land"
+        }
+      ],
+      "candidate_hash": "8dda4978dcc771a5a4dcbb2944982dbd256d567197972bc5f4d50ca05ec0a311",
+      "artifact_sha256": "8dda4978dcc771a5a4dcbb2944982dbd256d567197972bc5f4d50ca05ec0a311",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Объяснять сочетание общинного землевладения и новаций аграрной политики.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Правила банка и документы о ссудах показывают, что кредит предназначался для покупки земли и мог оформляться сельским обществом; этот механизм не отменял общинное землепользование.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Общинное землепользование продолжалось, но кредит создавал отдельный путь покупки земли у частных собственников.",
+      "independently_consulted_reference": "https://www.prlib.ru/item/1650159",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-first-duma-election-and-law",
+      "requirement": "g9-hist-content-duma-laws",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.9",
+      "locator": {
+        "reference": "150.7.2.9",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4727,
+          4727
+        ]
+      },
+      "physical_pdf_pages": [
+        4727,
+        4727
+      ],
+      "clause_search_phrase": "Деятельность I и II Государственной",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "fact_sources": [
+        {
+          "title": "Presidential Library, 1905–1906 legislation",
+          "url": "https://www.prlib.ru/section/1313039",
+          "locator": "Primary electoral acts"
+        },
+        {
+          "title": "Presidential Library, Basic State Laws of 1906",
+          "url": "https://www.prlib.ru/section/2205855",
+          "locator": "Primary revised law, ordinary legislative authority of emperor and both houses"
+        },
+        {
+          "title": "Presidential Library, The First State Duma begins its work",
+          "url": "https://www.prlib.ru/history/619233",
+          "locator": "Curial and multistage election, difference in representation"
+        }
+      ],
+      "candidate_hash": "7cd63d661e5b91be47d29d02195910eed0f82f6a0f1d4a8057ed4fd52a9f7aab",
+      "artifact_sha256": "7cd63d661e5b91be47d29d02195910eed0f82f6a0f1d4a8057ed4fd52a9f7aab",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Различать избирательные правила, порядок выборов и ограничения полномочий первых Дум.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Непрямые неравные куриальные выборы первых двух Дум отделены от обычного законодательного процесса, требующего одобрения Думы и Госсовета и императорского утверждения. Обычная процедура не выдаётся за отсутствие исключений.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Выборы преимущественно косвенные и по неравным куриям; в обычном законодательном порядке требовались согласие второй палаты и утверждение императора.",
+      "independently_consulted_reference": "https://www.prlib.ru/history/619222",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    }
+  ]
+}

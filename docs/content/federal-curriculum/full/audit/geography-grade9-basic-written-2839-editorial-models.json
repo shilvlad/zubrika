@@ -200,6 +200,63 @@
       ],
       "editorial_model_sha256": "7645785cc185499f9bffa860b34eec242b469e329d9979ee79c6ca0e707d2e06",
       "model_answer": "Россия участвует в международном энергетическом хозяйстве как поставщик газа: трубопровод связывает её с покупателем в Китае, а СПГ с Сахалина можно доставлять к различным терминалам, когда есть суда, контракты и оборудование. Эти связи не устанавливают мировой ранг: нужны сопоставимые объёмы экспорта газа всех крупных поставщиков за один год."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-extract-spatial-structure",
+      "artifact_sha256": "fa7d6d222cc16310f9cf398a475484507a520b1944bba274c8e6b7660cdff6e9",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-extract-spatial-structure",
+      "physical_pdf_pages": [
+        4889,
+        4889
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "review_notes": "Теперь сопоставлены самостоятельные источники: EIA июль 2025, PDF физ.8, о концентрации газодобычи ЯНАО, и CNPC 2019, физ.14 официальной английской копии, о восточной проектной ресурсной базе и российском участке «Сила Сибири». Ковыктинское и Чаяндинское месторождения названы верно. Модель не превращает сведения о проекте в сведения о потоках 2024 г. и называет правильный числитель и знаменатель за один год и согласованный территориальный охват. Прямая китайская копия вернула ошибку; проверена альтернативная официальная копия того же отчёта. Ученический стимул самодостаточен.",
+      "independent_source_urls": [
+        "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf#page=8",
+        "https://www.cnpc.com.cn/cnpc/ndbg/202006/34da252ef26144df9aeb09aa1d0fa9f4/files/fd611d69099141138ab73afbcba5bb1e.pdf#page=14",
+        "https://www.cnpc.com.cn/en/2014enbvfgrme/202307/386f646980774630b9791cb1b8dee686/files/3ff345113ec64ff4b025dfaead6f9218.pdf#page=14",
+        "https://www.eia.gov/international/content/analysis/countries_long/russia/"
+      ],
+      "editorial_model_sha256": "01a3d3fa20d6ad9ea439256533775581b485696204b6251cfe8f8b0234623313",
+      "model_answer": "А показывает, где сосредоточена добыча газа в стране: в Ямало-Ненецком округе. Б показывает, какими восточными месторождениями обеспечен отдельный экспортный маршрут по проекту: Иркутская область и Якутия. Это разные пространственные части хозяйства. Чтобы проверить вывод, нужно разделить фактический объём газа Ямала, отправленного в Китай «Силой Сибири» в 2024 году, на всю добычу газа Ямала за этот год."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-content-russia-external-economic-organisations",
+      "artifact_sha256": "3f67c180116ac167598b74153a9cc1b8a33b504203d2e90a9c48d47283bb11fe",
+      "section": "152.7.3",
+      "requirement": "g9-geo-content-russia-external-economic-organisations",
+      "physical_pdf_pages": [
+        4877,
+        4877
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4877",
+      "review_notes": "ЕЭК физ.45 и 110 подтверждает +4,7% в объединении и правило разрешений. Модель прямо говорит, что два источника не доказывают причинного эффекта договора для занятости или торговли; отдельно указаны два российских показателя. Learner prompt был корректен и не изменён.",
+      "independent_source_urls": [
+        "https://eec.eaeunion.org/upload/medialibrary/ff5/0130q0rsakw0fgm49ktkca65ldh47iti/Annual_report_2023.pdf#page=45",
+        "https://eec.eaeunion.org/upload/iblock/188/Biznes-i-grazhdane.pdf#page=110"
+      ],
+      "editorial_model_sha256": "e3b1d532286ca77368aae3c3184048d68a21fe82e5b84d7951a63f8097beca83",
+      "model_answer": "Товары: сравнил бы стоимость поставок из России в другие страны ЕАЭС за 2022 и 2023 годы. Труд: взял бы число граждан других стран ЕАЭС, реально работавших в России по договорам в 2023 году. Статистика всего союза не даёт российских темпов, а право работать без разрешения не показывает число работников. Эти источники не доказывают, что именно договор вызвал рост торговли или занятости."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-region-position-and-people",
+      "artifact_sha256": "2bad7040ce91876400c36fe923eae033c9d494d13d042f23206fa8d536446b2e",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-region-position-and-people",
+      "physical_pdf_pages": [
+        4891,
+        4891
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "review_notes": "Исправлено: теперь модель называет конкретное следствие для обычной дороги (иногда требуется искусственный свет даже около полудня) и практический вывод (проверить освещение пеших участков). Сохранилась оговорка о широте, датах и условиях освещения. Учебная ситуация, не фактический маршрут.",
+      "independent_source_urls": [
+        "https://openregion.gov-murman.ru/upload/iblock/745/Lesnoy-plan-Murmanskoy-oblasti-tom-I.pdf#page=8",
+        "https://base.garant.ru/44684148/",
+        "https://51.rosstat.gov.ru/storage/mediabank/01031_2024.pdf#page=6"
+      ],
+      "editorial_model_sha256": "51997fea98777b818e6a93d84726c1f78db01e488482d8d56bf440c77fb314cd",
+      "model_answer": "План Б: на высокой широте зимой Солнце может не подняться над горизонтом даже в полдень, поэтому расписание по часам не гарантирует дневного света. Пешеходам иногда приходится идти при искусственном освещении даже около полудня, поэтому стоит заранее проверить, освещены ли пешеходные участки. Для другого пункта нужны его широта, даты и продолжительность светлого периода, а также сведения об освещении улиц."
     }
   ]
 }
