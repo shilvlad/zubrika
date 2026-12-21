@@ -5,6 +5,11 @@ on:
     paths:
       - 'docs/content/federal-curriculum/full/**'
       - 'deploy/scripts/*fop_scope.py'
+      - 'deploy/scripts/*history7_baseline_review.py'
+      - 'deploy/scripts/assemble_grade7.py'
+      - 'data/history/grade7/**/*.csv'
+      - 'data/history/grade7/**/manifest.json'
+      - 'data/history/grade7/retired_duplicates.json'
       - 'deploy/scripts/*curriculum_editorial.py'
       - 'deploy/scripts/sync_open_practice_sections.py'
       - 'backend/app/modules/content/approved_practice_sections.json'
@@ -32,5 +37,6 @@ jobs:
         run: |
           python3 deploy/scripts/validate_fop_scope.py
           python3 -m unittest discover -s deploy/scripts -p test_fop_scope.py
+          python3 -m unittest discover -s deploy/scripts -p test_history7_baseline_review.py
           python3 -m unittest discover -s deploy/scripts -p test_curriculum_editorial.py
           python3 deploy/scripts/sync_open_practice_sections.py --check

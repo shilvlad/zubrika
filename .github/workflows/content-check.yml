@@ -23,6 +23,7 @@ jobs:
       - name: Validate editorial catalogue and assemble acceptance bundle
         run: |
           python3 deploy/scripts/assemble_grade7.py --acceptance --output "$RUNNER_TEMP/grade7"
+          python3 deploy/scripts/validate_fop_scope.py
       - name: Restore backend build cache
         uses: actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb
         with:

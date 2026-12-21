@@ -359,9 +359,31 @@ def review_digest(item):
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
 
 
+def baseline_history_review_artifacts(reviews, artifacts):
+    from history7_baseline_review import CANDIDATES, ORIGIN, snapshots
+    rows = [r for r in reviews if r.get("provenance") == ORIGIN or r["artifact"] in CANDIDATES]
+    if not rows:
+        return
+    try:
+        candidates = snapshots(ids=[r["artifact"] for r in rows])
+    except ValueError as error:
+        raise InvalidScope(str(error)) from error
+    for row in rows:
+        iid = row["artifact"]
+        candidate = candidates.get(iid)
+        require(candidate is not None and row.get("provenance") == ORIGIN
+                and row.get("requirement") == candidate["requirement"]
+                and row["section"] == candidate["section"] and row["area"] == "content"
+                and iid not in artifacts,
+                f"invalid exact history baseline review: {iid}")
+        artifacts[iid] = (("history", 7, "basic"), "knowledge", "independent-check",
+                          {candidate["section"]}, {candidate["requirement"]}, review_digest(candidate))
+
+
 def validate_review_artifacts(reviews, artifacts, practice, audit_directory=None):
     """Require a repo artifact and the exact independently reviewed snapshot before counting a link."""
     available = dict(artifacts)
+    baseline_history_review_artifacts(reviews, available)
     supporting = {}
     file_cache = {}
     for item in (practice or {}).get("items", []):
