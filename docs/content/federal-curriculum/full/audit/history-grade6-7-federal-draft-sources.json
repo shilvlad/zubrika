@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "stage": "candidate-links-not-reviewed-evidence",
+  "links": [
+    {
+      "item": "g6-history-fop-archives-byzantine-medium",
+      "grade": 6,
+      "requirement": "g6-hist-content-byzantine-culture",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "historical_source": "https://www.metmuseum.org/de/essays/icons-and-iconoclasm-in-byzantium",
+      "relationship": "partial",
+      "limitation": "Распознаёт одну технику, не весь набор форм византийского искусства."
+    },
+    {
+      "item": "g6-history-fop-archives-islamic-inscription",
+      "grade": 6,
+      "requirement": "g6-hist-content-islamic-culture",
+      "locator": {
+        "reference": "150.4.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "historical_source": "https://www.metmuseum.org/essays/calligraphy-in-islamic-art",
+      "relationship": "partial",
+      "limitation": "Только письмо как форма искусства; не проверяет науку, образование или литературу."
+    },
+    {
+      "item": "g6-history-fop-archives-hanse-record",
+      "grade": 6,
+      "requirement": "g6-hist-content-hanse-map",
+      "locator": {
+        "reference": "150.4.1.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "historical_source": "https://www.hansemuseum.eu/en/records/memory-of-the-world/",
+      "relationship": "partial",
+      "limitation": "Выявляет роль Ганзы через документ; не проверяет чтение карты или торговые маршруты."
+    },
+    {
+      "item": "g6-history-fop-archives-timbuktu-evidence",
+      "grade": 6,
+      "requirement": "g6-hist-content-medieval-africa",
+      "locator": {
+        "reference": "150.4.1.6",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "historical_source": "https://whc.unesco.org/en/list/119",
+      "relationship": "partial",
+      "limitation": "Один город и конкретный вывод; не охватывает несколько государств и всё наследие региона."
+    },
+    {
+      "item": "g6-history-fop-archives-gutenberg-copies",
+      "grade": 6,
+      "requirement": "g6-hist-content-gutenberg",
+      "locator": {
+        "reference": "150.4.1.7",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "historical_source": "https://guides.loc.gov/gutenberg",
+      "relationship": "direct-candidate",
+      "limitation": "Вариант для проверки основной причинной связи; независимая рецензия ещё не проведена."
+    },
+    {
+      "item": "g6-history-fop-archives-birch-script",
+      "grade": 6,
+      "requirement": "g6-hist-content-russia-sources",
+      "locator": {
+        "reference": "150.4.2.1",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "historical_source": "https://gramoty.ru/thumbs/bibliography_document_ngb-10.pdf#page=124",
+      "relationship": "partial",
+      "limitation": "Применение различения в одном случае, не полный перечень типов источников."
+    },
+    {
+      "item": "g6-history-fop-archives-russkaya-pravda-type",
+      "grade": 6,
+      "requirement": "g6-hist-content-rus-law",
+      "locator": {
+        "reference": "150.4.2.2",
+        "paragraph_index": 15,
+        "pdf_pages": [
+          4707,
+          4707
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4707",
+      "historical_source": "https://www.prlib.ru/node/675756",
+      "relationship": "partial",
+      "limitation": "Правовой жанр и один тип нормы; нет системного сравнения с церковными уставами или правовых статусов."
+    },
+    {
+      "item": "g6-history-fop-archives-moscow-law-scope",
+      "grade": 6,
+      "requirement": "g6-hist-content-ivan-iii-court-symbols",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "historical_source": "https://www.prlib.ru/section/675762",
+      "relationship": "partial",
+      "limitation": "Проверяется Судебник, но не символика или строительство Кремля."
+    },
+    {
+      "item": "g7-history-fop-archives-world-map-reading",
+      "grade": 7,
+      "requirement": "g7-hist-content-voyages-map",
+      "locator": {
+        "reference": "150.5.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "historical_source": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/worldmap1507/index.html",
+      "relationship": "partial",
+      "limitation": "Работа с описанием карты; нет изображения и непосредственной проверки маршрутов."
+    },
+    {
+      "item": "g7-history-fop-archives-parliament-tax-consent",
+      "grade": 7,
+      "requirement": "g7-hist-content-restoration",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "historical_source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+      "relationship": "partial",
+      "limitation": "Проверяется одно последствие, не сравнение республики, Реставрации и парламентской монархии."
+    },
+    {
+      "item": "g7-history-fop-archives-tokugawa-limited-trade",
+      "grade": 7,
+      "requirement": "g7-hist-content-tokugawa",
+      "locator": {
+        "reference": "150.5.1.4",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4711,
+          4711
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+      "historical_source": "https://www.metmuseum.org/it/essays/art-of-the-edo-period-1615-1868",
+      "relationship": "partial",
+      "limitation": "Ограничения торговли, но не причины образования сёгуната."
+    },
+    {
+      "item": "g7-history-fop-archives-apostol-edition-evidence",
+      "grade": 7,
+      "requirement": "g7-hist-content-ivan-literacy",
+      "locator": {
+        "reference": "150.5.2.1",
+        "paragraph_index": 10,
+        "pdf_pages": [
+          4712,
+          4712
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4712",
+      "historical_source": "https://www.prlib.ru/news/658475",
+      "relationship": "partial",
+      "limitation": "Различается рукописная традиция и печатное издание, но не все жанры письменности."
+    },
+    {
+      "item": "g7-history-fop-archives-zemsky-election",
+      "grade": 7,
+      "requirement": "g7-hist-content-zemsky-1613",
+      "locator": {
+        "reference": "150.5.2.2",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          4713,
+          4713
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "historical_source": "https://static.prlib.ru/site_zemskiy_sobor/Zemskii_Sobor.html",
+      "relationship": "direct-candidate",
+      "limitation": "Самостоятельный кандидат для проверки роли Собора; без независимой рецензии."
+    },
+    {
+      "item": "g7-history-fop-archives-two-trade-statutes",
+      "grade": 7,
+      "requirement": "g7-hist-content-trade-statutes",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4713,
+          4713
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "historical_source": "https://www.prlib.ru/history/619689",
+      "relationship": "direct-candidate",
+      "limitation": "Кандидат к самостоятельной проверке различения двух актов."
+    },
+    {
+      "item": "g7-history-fop-archives-code-peasants",
+      "grade": 7,
+      "requirement": "g7-hist-content-council-code",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4713,
+          4714
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4713",
+      "historical_source": "https://www.prlib.ru/section/1176242",
+      "relationship": "partial",
+      "limitation": "Юридическая сторона закрепощения, но не связь Уложения с самодержавием в целом."
+    },
+    {
+      "item": "g7-history-fop-archives-copper-silver",
+      "grade": 7,
+      "requirement": "g7-hist-content-monetary-reform",
+      "locator": {
+        "reference": "150.5.2.3",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4714,
+          4714
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4714",
+      "historical_source": "https://www.prlib.ru/history/619127",
+      "relationship": "direct-candidate",
+      "limitation": "Кандидат к прямой проверке экономического механизма; не отдельное покрытие других восстаний."
+    }
+  ]
+}
