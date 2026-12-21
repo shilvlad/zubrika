@@ -51181,6 +51181,683 @@
           "objective": "Разобрать один опубликованный научный сценарий развития человечества: базовые допущения, критерий сравнения и то, что сценарий не предсказывает."
         }
       ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.2.2",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-polynomial-inverse-operation",
+          "kind": "written",
+          "objective": "Выполнить простое точное деление многочлена на одночлен или линейный множитель и проверить частное обратным умножением."
+        },
+        {
+          "id": "g7-math-advanced-content-polynomial-root-from-expression",
+          "kind": "written",
+          "objective": "Найти корни простого разложенного многочлена по нулевому произведению и проверить, какие множители дают одинаковый корень."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.2.3",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-linear-modulus-split",
+          "kind": "written",
+          "objective": "Решить элементарное линейное уравнение с модулем разбором допустимых случаев, включая случай без решений."
+        },
+        {
+          "id": "g7-math-advanced-content-system-elimination-vs-substitution",
+          "kind": "written",
+          "objective": "Для одной системы линейных уравнений выбрать между сложением и подстановкой по виду коэффициентов и показать шаг устранения неизвестной."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.2.4",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-piecewise-boundary-points",
+          "kind": "written",
+          "objective": "Построить простую кусочно заданную функцию и отдельно показать, какой формулой определяется значение в точке смены ветви."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.1",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-convex-concave-polygons",
+          "kind": "knowledge",
+          "objective": "Различить выпуклый и невыпуклый многоугольники, предъявив у невыпуклого отрезок между двумя внутренними точками, который выходит за границу."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.2",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-axis-invariant-triangle",
+          "kind": "proof",
+          "objective": "Обосновать, что отражение равнобедренного треугольника относительно биссектрисы при вершине меняет местами концы основания и сохраняет всю фигуру."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.3",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-euclid-lobachevsky-context",
+          "kind": "knowledge",
+          "objective": "Связать постулат о параллельных с историей геометрии Евклида и объяснить на ознакомительном уровне роль иной аксиомы параллельности у Лобачевского."
+        },
+        {
+          "id": "g7-math-advanced-content-exterior-polygon-angle-sum",
+          "kind": "proof",
+          "objective": "Обосновать сумму внешних углов выпуклого многоугольника, выбрав по одному углу на каждой вершине при обходе в одном направлении."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.4",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-thirty-degree-right-triangle-proof",
+          "kind": "proof",
+          "objective": "Обосновать, что катет напротив угла 30° равен половине гипотенузы, достроив схему до равностороннего треугольника."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.5",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-inscribed-angle-circle-center",
+          "kind": "proof",
+          "objective": "Обосновать построение центра окружности заданного радиуса, касающейся обоих лучей данного угла."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.6",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-locus-intersection-construction",
+          "kind": "written",
+          "objective": "Решить задачу о точке как пересечении двух геометрических мест и объяснить, когда задача имеет несколько решений."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.2.7",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-construction-solution-stages",
+          "kind": "proof",
+          "objective": "Для задачи циркулем и линейкой отдельно изложить анализ, построение, доказательство правильности и исследование числа решений."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.6.2",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-practical-certainty-and-rare-event",
+          "kind": "written",
+          "objective": "Сопоставить на модельном опыте маловероятное событие с практически достоверным противоположным и объяснить, почему оно не гарантировано."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.3.2",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-fraction-polynomial-part",
+          "kind": "written",
+          "objective": "Выделить многочленную часть алгебраической дроби и проверить разложение обратным приведением к общему знаменателю."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.3.3",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-quadratic-vieta-inverse",
+          "kind": "written",
+          "objective": "По сумме и произведению корней составить приведённое квадратное уравнение; проверить, допускает ли оно действительные корни."
+        },
+        {
+          "id": "g8-math-advanced-content-inequality-sum-product-comparison",
+          "kind": "proof",
+          "objective": "Обосновать или опровергнуть перенос числового порядка на сумму и произведение заданных неравенств, отдельно проверяя ограничения на знаки множителей."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.3.4",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-piecewise-range-union",
+          "kind": "written",
+          "objective": "Определить множество значений кусочно заданной функции объединением множеств значений ветвей с учётом исключённых концов."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.1",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-varignon-theorem",
+          "kind": "proof",
+          "objective": "Доказать, что середины сторон простого выпуклого четырёхугольника образуют параллелограмм, проведя его диагонали и использовав средние линии."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.3",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-area-additivity-overlap",
+          "kind": "proof",
+          "objective": "Объяснить, когда сумма площадей частей равна площади фигуры, и показать на чертеже, как исправить двойной учёт общей области."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.4",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-pythagorean-two-area-decompositions",
+          "kind": "proof",
+          "objective": "Вывести теорему Пифагора сравнением двух разбиений одного квадрата на четыре равных прямоугольных треугольника и оставшуюся область."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.5",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-cotangent-reciprocal-tangent",
+          "kind": "written",
+          "objective": "Проверить для острого угла прямоугольного треугольника, как связаны тангенс и котангенс, и найти один по другому."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.6",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-common-tangent-case-count",
+          "kind": "written",
+          "objective": "Различить возможное число общих касательных к двум различным окружностям по их взаимному расположению; обосновать случаи внешнего и внутреннего касания."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.6.3",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-set-inclusion-exclusion-count",
+          "kind": "written",
+          "objective": "Подсчитать число объектов, попадающих хотя бы в одну из двух пересекающихся категорий, объяснив вычитание двойного учёта."
+        },
+        {
+          "id": "g8-math-advanced-content-logic-connectives-set-diagram",
+          "kind": "written",
+          "objective": "Перевести условие с «и», не исключающим «или» и «не» в операции над множествами и проверить выбранные области диаграммы."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4.2",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-radical-identity-domain",
+          "kind": "proof",
+          "objective": "Преобразовать выражение с корнями разных степеней, указав, на каком множестве переменных полученное равенство является тождеством."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4.3",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-linear-inequality-parameter-threshold",
+          "kind": "written",
+          "objective": "Разделить значения параметра линейного неравенства по знаку коэффициента переменной и отдельно проверить нулевой коэффициент."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4.4",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-integer-power-parity-comparison",
+          "kind": "written",
+          "objective": "Сопоставить графики степенных функций с чётным и нечётным натуральным показателем по симметрии, нулю и знаку."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4.5",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-progression-neighbor-properties",
+          "kind": "proof",
+          "objective": "Доказать свойство среднего члена трёх последовательных членов арифметической прогрессии и аналогичное равенство с квадратом для геометрической."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.4",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-dot-product-distributivity",
+          "kind": "proof",
+          "objective": "Доказать дистрибутивность скалярного произведения по координатам и объяснить применение к сумме векторов."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.6.4",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-first-success-vs-bernoulli-count",
+          "kind": "written",
+          "objective": "Сопоставить две модели одной серии испытаний: номер первого успеха и количество успехов за заранее заданное число испытаний; указать, какие исходы учитывает каждая модель."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2.1",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-real-exponent-graph-estimate",
+          "kind": "written",
+          "objective": "Для положительного основания больше единицы оценить степень с иррациональным показателем между степенями с близкими рациональными показателями, объяснив порядок."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2.2",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-polynomial-rational-root-integer-coefficients",
+          "kind": "proof",
+          "objective": "Для простого многочлена с целыми коэффициентами обосновать, почему целый корень делит свободный член, и проверить небольшой перечень кандидатов."
+        },
+        {
+          "id": "g10-math-advanced-content-determinant-singular-geometry",
+          "kind": "written",
+          "objective": "Для вырожденной системы двух линейных уравнений с нулевым определителем различить совпадающие и параллельные прямые; пояснить, почему делить на определитель нельзя."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2.3",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-fractional-linear-shifted-hyperbola",
+          "kind": "written",
+          "objective": "Преобразовать дробно-линейную функцию к сдвинутой обратной пропорциональности и вывести по формуле положение обеих асимптот."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2.4",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-induction-start-and-step",
+          "kind": "proof",
+          "objective": "Доказать формулу о последовательности методом математической индукции, выделив базу, предположение и переход."
+        },
+        {
+          "id": "g10-math-advanced-content-tangent-equation-point-slope",
+          "kind": "written",
+          "objective": "Составить уравнение касательной по абсциссе точки касания, используя и значение функции, и значение производной."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.2.5",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-set-distributivity-region",
+          "kind": "proof",
+          "objective": "Обосновать дистрибутивность пересечения по объединению, описав одинаковое условие принадлежности элемента обеим частям равенства."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.2.1",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-skew-lines-noncoplanarity",
+          "kind": "proof",
+          "objective": "Доказать скрещивание прямой, пересекающей плоскость, с прямой в этой плоскости, не проходящей через их точку пересечения."
+        },
+        {
+          "id": "g10-math-advanced-content-trihedral-cosine-law",
+          "kind": "written",
+          "objective": "По трём плоским углам невырожденного трёхгранного угла вычислить соответствующий двугранный угол теоремой косинусов для трёхгранного угла."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.2.2",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-polyhedron-surface-shortest-path",
+          "kind": "written",
+          "objective": "Сравнить развёртки нескольких допустимых маршрутов по граням прямоугольного параллелепипеда и выбрать кратчайший, проверив допустимость пересечений рёбер."
+        },
+        {
+          "id": "g10-math-advanced-content-euler-convex-polyhedron",
+          "kind": "written",
+          "objective": "Проверить соотношение Эйлера на выпуклом многограннике по вершинам, рёбрам и граням и найти неизвестное число элементов."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.2.3",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-vector-triple-coplanarity-proof",
+          "kind": "proof",
+          "objective": "Обосновать компланарность тройки векторов, выразив один через два неколлинеарных и связав линейную комбинацию с общей плоскостью."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.9.2",
+      "requirements": [
+        {
+          "id": "g10-math-advanced-content-random-variable-transform-collapse",
+          "kind": "written",
+          "objective": "По таблице распределения случайной величины построить распределение преобразованной величины, суммируя вероятности исходных значений, переходящих в одно новое."
+        },
+        {
+          "id": "g10-math-advanced-content-independent-product-expectation",
+          "kind": "written",
+          "objective": "По двум малым независимым распределениям вычислить ожидание произведения двумя способами: через произведение ожиданий и через совместные вероятности."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.3.1",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-complex-de-moivre",
+          "kind": "written",
+          "objective": "Возвести ненулевое комплексное число в небольшую натуральную степень по формуле Муавра и проверить результат в алгебраической форме."
+        },
+        {
+          "id": "g11-math-advanced-content-complex-roots-polygon",
+          "kind": "written",
+          "objective": "Найти все корни заданной степени из простого ненулевого комплексного числа и объяснить их равномерное расположение на окружности."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.3.2",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-trig-root-selection-symmetry",
+          "kind": "written",
+          "objective": "Для простого тригонометрического уравнения отметить на окружности две ветви корней, сопоставить граничные точки заданного промежутка и исключить повтор при совпадении ветвей."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.3.3",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-trig-graphs-phase-comparison",
+          "kind": "written",
+          "objective": "По графикам синуса и косинуса указать горизонтальный сдвиг, переводящий один в другой, и обосновать его по совпадению одноимённых характерных точек."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.7.3.4",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-differential-equation-check",
+          "kind": "written",
+          "objective": "Проверить подстановкой производной, какая из предложенных функций решает простое дифференциальное уравнение и одновременно удовлетворяет указанному начальному условию."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.3.1",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-stereometric-planar-problem",
+          "kind": "proof",
+          "objective": "Решить планиметрическую задачу, включив исходную фигуру в простую пространственную модель, и доказать, что построенное пространственное отношение переносится на исходную фигуру."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.3.2",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-cross-product-oriented-normal",
+          "kind": "written",
+          "objective": "Найти векторное произведение двух неколлинеарных пространственных векторов; проверить перпендикулярность и изменение направления при перестановке множителей."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.8.3.3",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-spatial-motion-preserves-distance",
+          "kind": "proof",
+          "objective": "Обосновать сохранение расстояний при композиции двух заданных пространственных движений и отличить её от подобия с коэффициентом, не равным единице."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "112.9.3",
+      "requirements": [
+        {
+          "id": "g11-math-advanced-content-chebyshev-probability-bound",
+          "kind": "written",
+          "objective": "По известным ожиданию и дисперсии получить верхнюю оценку вероятности отклонения не меньше заданного порога по неравенству Чебышёва и отличить оценку от точной вероятности."
+        },
+        {
+          "id": "g11-math-advanced-content-uniform-continuous-density",
+          "kind": "written",
+          "objective": "Для равномерного распределения на отрезке вычислить вероятность подынтервала как площадь прямоугольника под постоянной плотностью."
+        },
+        {
+          "id": "g11-math-advanced-content-poisson-count-context",
+          "kind": "knowledge",
+          "objective": "Распознать счёт одиночных независимых событий за фиксированный интервал как типичный контекст распределения Пуассона и отличить его от ожидания времени до события."
+        },
+        {
+          "id": "g11-math-advanced-content-covariance-sign",
+          "kind": "written",
+          "objective": "По небольшому совместному распределению вычислить ковариацию и связать её знак с направлением линейной связи, не утверждая причинность."
+        },
+        {
+          "id": "g11-math-advanced-content-least-squares-candidate-line",
+          "kind": "written",
+          "objective": "Сравнить две кандидатные прямые регрессии по сумме квадратов вертикальных остатков над одними и теми же данными."
+        }
+      ]
     }
   ]
 }

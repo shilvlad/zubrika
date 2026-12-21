@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-content-audit-not-completion",
+  "school_year": "2026/27",
+  "baseline_commit": "fda844d9c78ce4dbad8a15c10462bee60eabbd6b",
+  "baseline_already_indexed_content": [],
+  "edition": "Приказ Минпросвещения России от 18.05.2023 №370 в ред. 19.08.2026",
+  "official_consolidated": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "text_locator_mirrors": [
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.4/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.5/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/147/147.6/"
+  ],
+  "scope": "Дополнительные цели, не пересказ полных результатов. Страницы — физические номера официального PDF из numbered-sections.json; формулировки сверены с текстом воспроизведения действующей редакции; PDF в этом прогоне непосредственно не открывался. Существующие content/results и reviewed не изменены.",
+  "omitted_headings": [
+    {
+      "grade": 7,
+      "section": "147.4.2",
+      "pdf_page_numbered_index": 4622
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2",
+      "pdf_page_numbered_index": 4634
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3",
+      "pdf_page_numbered_index": 4624
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3",
+      "pdf_page_numbered_index": 4635
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4",
+      "pdf_page_numbered_index": 4625
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4",
+      "pdf_page_numbered_index": 4636
+    }
+  ],
+  "omitted_exact_leaves": [
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "pdf_page_numbered_index": 4622,
+      "reason": "Рациональные вычисления, делимость и арифметические приложения уже отражены в результатах."
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.1",
+      "pdf_page_numbered_index": 4624,
+      "reason": "Корни, числовые множества, приближения и измерения уже отражены в результатах; отдельная цель не добавлена."
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.2",
+      "pdf_page_numbered_index": 4636,
+      "reason": "Понятия подобия, признаки и практические модели уже отражены в результатах."
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.1",
+      "pdf_page_numbered_index": 4625,
+      "reason": "Корни n-й степени и степени с рациональным показателем уже индексированы отдельными результатами."
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "pdf_page_numbered_index": 4636,
+      "reason": "Тригонометрические формулы и решение треугольников уже в результатах; прикладные способы не дублировались."
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.2",
+      "pdf_page_numbered_index": 4637,
+      "reason": "Произведения отрезков, Чева, Менелай и гомотетия уже в результатах."
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "pdf_page_numbered_index": 4637,
+      "reason": "Координатные уравнения, расстояния и ориентированная площадь уже в результатах."
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.5",
+      "pdf_page_numbered_index": 4637,
+      "reason": "Правильные многоугольники, длины и площади частей круга уже в результатах."
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.6",
+      "pdf_page_numbered_index": 4637,
+      "reason": "Движения, центры, композиции и задачи на движения уже в результатах."
+    }
+  ],
+  "sections": [
+    {
+      "grade": 7,
+      "section": "147.4.2.2",
+      "pdf_page_numbered_index": 4623,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.3",
+      "pdf_page_numbered_index": 4623,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.4",
+      "pdf_page_numbered_index": 4624,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.1",
+      "pdf_page_numbered_index": 4634,
+      "count": 1,
+      "evidence": [
+        "Короткое пояснение или распознавание по схеме."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.2",
+      "pdf_page_numbered_index": 4634,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.3",
+      "pdf_page_numbered_index": 4635,
+      "count": 2,
+      "evidence": [
+        "Короткое пояснение или распознавание по схеме.",
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.4",
+      "pdf_page_numbered_index": 4635,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.5",
+      "pdf_page_numbered_index": 4635,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.6",
+      "pdf_page_numbered_index": 4635,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.5.2.7",
+      "pdf_page_numbered_index": 4635,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "147.6.2",
+      "pdf_page_numbered_index": 4642,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.2",
+      "pdf_page_numbered_index": 4624,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.3",
+      "pdf_page_numbered_index": 4625,
+      "count": 2,
+      "evidence": [
+        "Письменное обоснование с проверкой условий.",
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.4",
+      "pdf_page_numbered_index": 4625,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.1",
+      "pdf_page_numbered_index": 4635,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.3",
+      "pdf_page_numbered_index": 4636,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.4",
+      "pdf_page_numbered_index": 4636,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.5",
+      "pdf_page_numbered_index": 4636,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.6",
+      "pdf_page_numbered_index": 4636,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "147.6.3",
+      "pdf_page_numbered_index": 4643,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.2",
+      "pdf_page_numbered_index": 4625,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.3",
+      "pdf_page_numbered_index": 4626,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.4",
+      "pdf_page_numbered_index": 4626,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.5",
+      "pdf_page_numbered_index": 4626,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.4",
+      "pdf_page_numbered_index": 4637,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "147.6.4",
+      "pdf_page_numbered_index": 4643,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    }
+  ],
+  "validation": {
+    "by_grade": {
+      "7": 14,
+      "8": 11,
+      "9": 6
+    },
+    "baseline": {
+      "atomized_sections": 694,
+      "indexed_requirements": 6559,
+      "requirements_with_reviewed_links": 50
+    },
+    "standalone": {
+      "atomized_sections": 26,
+      "indexed_requirements": 31,
+      "requirements_with_reviewed_links": 0
+    },
+    "merged": {
+      "atomized_sections": 720,
+      "indexed_requirements": 6590,
+      "requirements_with_reviewed_links": 50
+    }
+  }
+}

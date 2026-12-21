@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-content-audit-not-completion",
+  "school_year": "2026/27",
+  "baseline_commit": "fda844d9c78ce4dbad8a15c10462bee60eabbd6b",
+  "baseline_already_indexed_content": [],
+  "edition": "Приказ Минпросвещения России от 18.05.2023 №371 в ред. 19.08.2026",
+  "official_consolidated": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "text_locator_mirrors": [
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.7/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.8/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-371/federalnaia-obrazovatelnaia-programma-srednego-obshchego/iii/112/112.9/"
+  ],
+  "scope": "Дополнительные цели, не пересказ полных результатов. Страницы — физические номера официального PDF из numbered-sections.json; формулировки сверены с текстом воспроизведения действующей редакции; PDF в этом прогоне непосредственно не открывался. Существующие content/results и reviewed не изменены.",
+  "omitted_headings": [
+    {
+      "grade": 10,
+      "section": "112.7.2",
+      "pdf_page_numbered_index": 2511
+    },
+    {
+      "grade": 10,
+      "section": "112.8.2",
+      "pdf_page_numbered_index": 2520
+    },
+    {
+      "grade": 11,
+      "section": "112.7.3",
+      "pdf_page_numbered_index": 2513
+    },
+    {
+      "grade": 11,
+      "section": "112.8.3",
+      "pdf_page_numbered_index": 2522
+    }
+  ],
+  "omitted_exact_leaves": [],
+  "sections": [
+    {
+      "grade": 10,
+      "section": "112.7.2.1",
+      "pdf_page_numbered_index": 2511,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.7.2.2",
+      "pdf_page_numbered_index": 2511,
+      "count": 2,
+      "evidence": [
+        "Письменное обоснование с проверкой условий.",
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.7.2.3",
+      "pdf_page_numbered_index": 2512,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.7.2.4",
+      "pdf_page_numbered_index": 2513,
+      "count": 2,
+      "evidence": [
+        "Письменное обоснование с проверкой условий.",
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.7.2.5",
+      "pdf_page_numbered_index": 2513,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.8.2.1",
+      "pdf_page_numbered_index": 2520,
+      "count": 2,
+      "evidence": [
+        "Письменное обоснование с проверкой условий.",
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.8.2.2",
+      "pdf_page_numbered_index": 2521,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.8.2.3",
+      "pdf_page_numbered_index": 2521,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 10,
+      "section": "112.9.2",
+      "pdf_page_numbered_index": 2526,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.7.3.1",
+      "pdf_page_numbered_index": 2513,
+      "count": 2,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.7.3.2",
+      "pdf_page_numbered_index": 2513,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.7.3.3",
+      "pdf_page_numbered_index": 2514,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.7.3.4",
+      "pdf_page_numbered_index": 2514,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.8.3.1",
+      "pdf_page_numbered_index": 2522,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.8.3.2",
+      "pdf_page_numbered_index": 2522,
+      "count": 1,
+      "evidence": [
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.8.3.3",
+      "pdf_page_numbered_index": 2522,
+      "count": 1,
+      "evidence": [
+        "Письменное обоснование с проверкой условий."
+      ]
+    },
+    {
+      "grade": 11,
+      "section": "112.9.3",
+      "pdf_page_numbered_index": 2527,
+      "count": 5,
+      "evidence": [
+        "Короткое пояснение или распознавание по схеме.",
+        "Расчёт, построение или интерпретация по рубрике."
+      ]
+    }
+  ],
+  "validation": {
+    "by_grade": {
+      "10": 14,
+      "11": 13
+    },
+    "baseline": {
+      "atomized_sections": 694,
+      "indexed_requirements": 6559,
+      "requirements_with_reviewed_links": 50
+    },
+    "standalone": {
+      "atomized_sections": 17,
+      "indexed_requirements": 27,
+      "requirements_with_reviewed_links": 0
+    },
+    "merged": {
+      "atomized_sections": 711,
+      "indexed_requirements": 6586,
+      "requirements_with_reviewed_links": 50
+    }
+  }
+}
