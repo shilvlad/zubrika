@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 7,
+  "subject": "russian",
+  "level": "basic",
+  "school_year": "2026/27",
+  "strand": "knowledge-junior-next-1891",
+  "topic_title": "Языковой анализ: 7 класс",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "19.11.6.9"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63"
+  },
+  "items": [
+    {
+      "external_id": "g7-russian-result-closed-1891-speed-adverb-meaning",
+      "card": {
+        "title": "Смысловые разряды наречий",
+        "definition": "Смысловая группа наречия зависит от того, какой вопрос оно задаёт в контексте: где, когда, почему, как, зачем, в какой степени."
+      },
+      "question": {
+        "prompt": "К какому смысловому разряду относится наречие «вдали» в предложении «Вдали мелькнул огонёк»?",
+        "options": [
+          "Времени: когда мелькнул огонёк?",
+          "Места: где мелькнул огонёк?",
+          "Меры и степени: насколько ярко мелькнул огонёк?",
+          "Причины: почему мелькнул огонёк?"
+        ],
+        "correct_index": 1,
+        "explanation": "«Вдали» сообщает, где мелькнул огонёк: далеко от наблюдателя. Наречие описывает место, а не время, яркость или причину."
+      }
+    }
+  ]
+}

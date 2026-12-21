@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 5,
+  "subject": "russian",
+  "level": "basic",
+  "school_year": "2026/27",
+  "strand": "knowledge-junior-next-1891",
+  "topic_title": "Языковой анализ: 5 класс",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "19.11.4.8"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54"
+  },
+  "items": [
+    {
+      "external_id": "g5-russian-result-closed-1891-stamp-seal-and-animal",
+      "card": {
+        "title": "Омонимы и значения одного слова",
+        "definition": "Омонимы совпадают по форме, но их значения не связаны. У многозначного слова значения соотносятся, например через общее сходство."
+      },
+      "question": {
+        "prompt": "В какой паре одно и то же написание обозначает два слова-омонима?",
+        "options": [
+          "«Ласка спряталась в норе» и «Ласка хозяйки успокоила щенка».",
+          "«Хвост лисы» и «хвост очереди».",
+          "«Рука человека» и «подать руку другу».",
+          "«Высокая башня» и «высокое дерево»."
+        ],
+        "correct_index": 0,
+        "explanation": "В обоих предложениях «ласка» имеет одну и ту же форму именительного падежа единственного числа. В одном это название животного, в другом — проявление нежности. Значения не связаны, поэтому перед нами омонимы."
+      }
+    }
+  ]
+}
