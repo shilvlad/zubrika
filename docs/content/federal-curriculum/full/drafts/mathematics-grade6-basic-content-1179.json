@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 6,
+  "subject": "mathematics",
+  "strand": "mathematics",
+  "topic_title": "Понятия и распознавание",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "146.4.3.6"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g6-mathematics-basic-content-1179-triangle-angle-classes",
+      "card": {
+        "title": "Виды треугольников по углам",
+        "definition": "Треугольник остроугольный, если все углы острые; прямоугольный при угле 90°; тупоугольный при одном угле больше 90°."
+      },
+      "question": {
+        "prompt": "В I углы 46°, 62°, 72°; во II — 27°, 63°, 90°; в III — 31°, 35°, 114°. Назови виды I, II и III по порядку.",
+        "options": [
+          "Тупоугольный, прямоугольный, остроугольный.",
+          "Остроугольный, тупоугольный, прямоугольный.",
+          "Остроугольный, прямоугольный, тупоугольный.",
+          "Прямоугольный, остроугольный, тупоугольный."
+        ],
+        "correct_index": 2,
+        "explanation": "В I каждый угол меньше 90°, во II один равен 90°, в III угол 114° больше 90°."
+      }
+    }
+  ]
+}
