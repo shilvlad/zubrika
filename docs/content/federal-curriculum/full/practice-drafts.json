@@ -41915,6 +41915,276 @@
       "candidate_requirements": [
         "g8-physics-results-communication-written-synthesis"
       ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-parabola-level-two-solutions",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.3.4",
+      "kind": "written",
+      "prompt": "Построй на одной координатной плоскости графики y=x² и y=3. Используй одинаковый шаг 1 по осям и отметь на параболе вершину и точки при x=−2, −1, 1, 2. Отметь оба пересечения. Оцени их абсциссы по чертежу до десятых, затем найди точные решения системы и объясни, почему оценку и точный результат записывают по-разному.",
+      "rubric": [
+        "На одной плоскости фактически построены обе кривые, правильно отмечены опорные точки, пересечения и их приближённые абсциссы; при ручном чертеже допустима разумная погрешность.",
+        "Записаны обе точные пары координат с обоснованием и явно различены графическая оценка и точные значения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-content-algebra-graph-nonlinear-intersection"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-negative-inverse-two-branches",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.5.2.4",
+      "kind": "written",
+      "prompt": "Построй эскиз графика y=−4/x на клетчатой бумаге. Подпиши оси, укажи одинаковый шаг 1 и отметь вычисленные точки при x=−4, −2, −1, 1, 2, 4. Покажи, как ведут себя ветви около x=0 и при удалении по горизонтали от нуля. Объясни, почему на графике нет точек ни с x=0, ни с y=0.",
+      "rubric": [
+        "Фактически изображены обе гладкие ветви в верных четвертях, отмечены шесть опорных точек с корректным масштабом.",
+        "Объяснены ненулевые x и y, правильно показано приближение ветвей к осям без их пересечения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-algebra-result-plot-inverse-proportionality"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-inequality-two-marks-one-intersection",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.5.2.3",
+      "kind": "written",
+      "prompt": "Реши систему 3x+2>−4 и 2−x≥−1. На числовой прямой или на двух выровненных числовых прямых покажи решения обоих неравенств и отдельно выдели их общую часть. Отметь открытые и закрашенные граничные точки, ответ дай также интервалом.",
+      "rubric": [
+        "Каждое неравенство решено верно; на чертеже действительно изображены оба луча с верным типом конца.",
+        "Графически выделена общая часть, а запись интервала соответствует ей и типам границ."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-algebra-result-draw-system-of-inequalities"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-negative-radical-versus-fractions",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.5.2.1",
+      "kind": "written",
+      "prompt": "Расположи −√7, −2,7 и −8/3 по возрастанию. Обоснуй сравнение точно: можно сравнить модули попарно или дать проверенные границы. Не используй необоснованное округление до десятых.",
+      "rubric": [
+        "Сравнение разных записей обосновано точными преобразованиями или строгими границами.",
+        "При переходе к отрицательным числам порядок учтён правильно и итоговая цепочка записана."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-algebra-result-compare-reals"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-difference-rational-initial-domain",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.5.2.2",
+      "kind": "written",
+      "prompt": "Упрости (x²−1)/(x²+x) − 2/x. Сначала выпиши ограничения из исходных дробей. Сравни, где определена упрощённая формула как самостоятельная запись и где она равна исходному выражению.",
+      "rubric": [
+        "Разложение и действия с дробями выполнены тождественно на верно установленной исходной области.",
+        "Полученная формула сравнена с исходной по областям: отмечено, какие значения исходное выражение по-прежнему не допускает."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-algebra-result-algebraic-fraction-transform"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-quadratic-root-filter-rational-equation",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.5.5.2.3",
+      "kind": "written",
+      "prompt": "Реши (x²−1)/(x−1)=2x+3. Сначала запиши область допустимых значений. Избавься от знаменателя, получи квадратное уравнение и проверь каждый его корень в исходной задаче.",
+      "rubric": [
+        "Исходный знаменатель учтён, обе части корректно умножены на него, квадратное уравнение решено.",
+        "Каждый кандидат проверен по области и исходному равенству, если допустим; итог содержит только допустимые решения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-algebra-result-solve-reducible-rational-equation"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-similar-murals-length-vs-area",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.3",
+      "kind": "written",
+      "prompt": "Две вырезанные из бумаги подобные фигуры имеют соответствующие стороны 8 см у меньшей и 14 см у большей. Площадь меньшей 32 см². Найди коэффициент перехода от меньшей к большей, отношение площадей в том же порядке «большая к меньшей» и площадь большей. Объясни, почему отношение длин нельзя прямо использовать как отношение площадей.",
+      "rubric": [
+        "Коэффициент выбран в правильном направлении и объяснено, почему отношение площадей — его квадрат.",
+        "Отношение площадей и площадь вычислены в согласованном направлении, единицы площади указаны."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-content-geometry-similarity-area-scale"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-derive-three-trig-angle-columns",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.3",
+      "kind": "written",
+      "prompt": "Получить значения, не сверяясь с таблицей: используй равнобедренный прямоугольный треугольник с катетами 1 и половину равностороннего треугольника со стороной 2. Найди недостающую сторону в каждой модели, затем запиши девять значений: sin, cos и tg для 30°, 45° и 60°. Для каждой модели объясни, какие стороны образуют нужные отношения. Рисунок можно сделать для себя, сдавать не нужно.",
+      "rubric": [
+        "В обеих моделях обоснованы нужные длины и углы, правильно различены противолежащий и прилежащий катеты.",
+        "Для каждого из трёх углов записаны синус, косинус и тангенс; значения получены из отношений сторон, а не со ссылкой на таблицу."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-content-geometry-trig-special-angles"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-centroid-recover-median-parts",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "Медианы AM и BN треугольника ABC пересекаются в G; M — середина BC, N — середина CA. Известно GM=4 см и BN=15 см. Найди AM, AG, BG и GN, объяснив, от какого конца откладываются большая и меньшая части каждой медианы.",
+      "rubric": [
+        "Свойство точки пересечения медиан правильно применено к обеим медианам, большая часть отсчитана от вершины.",
+        "Все четыре длины вычислены согласованно, каждая пара частей в сумме даёт полную медиану."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-triangle-centroid"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-triangle-midline-perimeter-pair",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "В треугольнике ABC точки M и N — середины AB и AC соответственно. Известно AM=4 см, AN=5 см, MN=6 см. Найди периметр ABC и отношение периметра AMN к периметру ABC. Поясни, почему можно восстановить BC именно по MN.",
+      "rubric": [
+        "Свойство средней линии применено к правильной стороне и обосновано положением M и N.",
+        "Оба периметра найдены или сравнение равноценно обосновано, отношение записано в указанном направлении."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-apply-triangle-midline"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-trapezoid-bases-from-two-conditions",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "Средняя линия трапеции равна 13 см, а одно основание длиннее другого на 8 см. Найди длины обоих оснований и проверь их по двум условиям. Поясни, какую связь между средним отрезком и основаниями ты используешь.",
+      "rubric": [
+        "Записана формула средней линии и отдельно учтена заданная разность оснований.",
+        "Обе положительные длины вычислены и проверены по сумме либо среднему и по разности."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-apply-trapezoid-midline"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-parallel-terraces-equal-intervals",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "Четыре разные параллельные прямые пересекают две секущие. На первой секущей точки идут подряд A, B, C, D и AB=BC=CD=3 см. Параллельные прямые через A, B, C и D пересекают вторую секущую соответственно в A₁, B₁, C₁, D₁. Известно A₁D₁=15 см. Найди B₁C₁ и A₁C₁. Объясни, почему одного общего отрезка на второй секущей хватает.",
+      "rubric": [
+        "Корректно указано, почему отрезки на второй секущей равны по теореме Фалеса и как соотносятся точки.",
+        "По общей длине найдены оба требуемых отрезка; учтено, сколько равных частей содержит каждый."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-apply-thales"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-chord-angle-opposite-arcs-average",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "Хорды AC и BD пересекаются внутри окружности в точке P. Точки расположены на окружности в порядке A, B, C, D. Дуги AB и CD между соседними точками имеют меры 74° и 38°. Найди ∠APB и смежный с ним ∠BPC. Укажи, какие дуги относятся к первому углу и его вертикальному углу.",
+      "rubric": [
+        "По расположению хорд правильно выбраны дуги для угла и вертикального к нему; применена полусумма, а не полуразность.",
+        "Найдены оба угла, второй результат обоснован смежностью."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-intersecting-chord-angle"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-external-secants-near-far-arcs",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "Из точки P вне окружности проведены две секущие: на первой порядок P, A, B, на второй P, C, D. По окружности точки идут A, B, D, C. Меньшая дуга AC между ближайшими к P точками имеет меру 42°, дуга BD между дальними точками, не проходящая через A и C, — 126°. Найди ∠APC. Объясни, почему дуги берутся в этом порядке и почему не нужна их полусумма.",
+      "rubric": [
+        "Выбраны дальняя и ближняя дуги согласно порядку точек; применено правило для пересечения секущих вне окружности.",
+        "Вычислена правильная величина и объяснено различие с формулой для угла при пересечении хорд внутри."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-secant-angle"
+      ]
+    },
+    {
+      "id": "g8-mathematics-practice-3260-tangent-chord-two-rays",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "section": "146.6.5.2",
+      "kind": "written",
+      "prompt": "К окружности в A проведена касательная. Хорда AB отсекает меньшую дугу AB величиной 112°. Касательная даёт два противоположных луча из A; найди угол между хордой и каждым из них, указав, какой острый, а какой тупой. Объясни связь с дугами или со смежными углами.",
+      "rubric": [
+        "Использовано верное соотношение между углом касательной с хордой и дугой; указан острый угол.",
+        "Найден второй угол и строго объяснено, почему он смежный с первым либо соответствует большей дуге."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-geometry-result-tangent-chord-angle"
+      ]
     }
   ]
 }

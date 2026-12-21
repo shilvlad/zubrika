@@ -195,6 +195,60 @@
       "independent_supplemental_sources": [],
       "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
       "editorial_file_sha256": "6adb7f7264f0a2c8c50d11383fcc4e1631fddb900eddbb9c8c090b9b39ccd520"
+    },
+    {
+      "artifact": "g6-history-fop-3260-epic-palace-lustreware",
+      "requirement": "g6-hist-content-eastern-arts",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.6",
+      "locator": {
+        "reference": "150.4.1.6",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "physical_pdf_pages": [
+        4706,
+        4706
+      ],
+      "clause_search_phrase": "Культура народов Востока",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "fact_sources": [
+        {
+          "title": "Met, Folios from the Great Mongol Shahnama",
+          "url": "https://www.metmuseum.org/essays/folios-from-the-great-mongol-shahnama-book-of-kings",
+          "locator": "Персидский эпос Фирдоуси и рукопись XIV века"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Masjed-e Jāmé of Isfahan",
+          "url": "https://whc.unesco.org/en/list/1397/",
+          "locator": "Brief synthesis and criterion (ii): Seljuq expansion and four iwans around the courtyard"
+        },
+        {
+          "title": "The Met, Kashan bowl",
+          "url": "https://www.metmuseum.org/art/collection/search/450479",
+          "locator": "Bowl, 13th century, made in Kashan, Iran; stonepaste and luster-painting on opaque white glaze"
+        }
+      ],
+      "candidate_hash": "e51742b30b1c4fa8105cecd6a43fc39d9f82deeeb03cba157e840327620ee531",
+      "artifact_sha256": "e51742b30b1c4fa8105cecd6a43fc39d9f82deeeb03cba157e840327620ee531",
+      "file": "drafts/history-grade6-basic-knowledge-3260.json",
+      "objective": "Распознавать характерные образцы литературы, архитектуры и ремесла народов Востока.",
+      "previous_artifact_sha256": "fd3e976870a5c5e68ba6153b32dfa85b0e458e6aacef7db96a8ff8ef010e8147",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "PDF33, физ. с.4706: все три примера теперь выбраны из средневекового Ирана. Met подтверждает стихотворный персидский эпос Фирдоуси и отдельный музейный объект 41.199.3: чаша из Кашана XIII в., люстровая роспись по непрозрачной белой глазури. UNESCO связывает двор с четырьмя айванами с расширением при сельджуках. Контраст с дворцом, бронзой и книжной иллюстрацией оставляет единственный точный вариант №3 (индекс 2). Текст самодостаточен без изображений.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "«Шахнаме» — персидский стихотворный эпос; Пятничная мечеть Исфахана — памятник архитектуры с четырьмя айванами вокруг двора; чаша из Кашана — изделие керамики с люстровым декором.",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "0e38149ffb03fa5bb49fad52ab9b822fbc429ddbb7c52acc4b923584c8d4ec0a"
     }
   ]
 }

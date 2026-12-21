@@ -1,0 +1,266 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g8-mathematics-practice-3260-parabola-level-two-solutions",
+      "artifact_sha256": "465426aea0f6203992c4335c21f008f4ba31528a7ed78361183315266abdc26f",
+      "section": "146.5.3.4",
+      "requirement": "g8-math-content-algebra-graph-nonlinear-intersection",
+      "physical_pdf_pages": [
+        4568,
+        4568
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4568",
+      "review_notes": "Пересечения в ±√3; округления ±1,7, на чертеже две ветви, пять точек, обе точки пересечения и единый масштаб. Рубрика допускает разумную ручную погрешность.",
+      "editorial_model_sha256": "f51b5325ef901cda26dbf70828e7caf5423d2f669c4cdb789b00344e4dc48249",
+      "worked_solution": [
+        "На рисунке парабола проходит через (−2;4), (−1;1), (0;0), (1;1), (2;4); y=3 — горизонтальная прямая. Пересечения на обеих ветвях: примерно (−1,7;3) и (1,7;3). Возможен эскиз на поле x от −3 до 3, y от −1 до 5.",
+        "В каждой точке пересечения x²=3 и y=3. Точные пары (−√3;3) и (√3;3). Корни не равны по модулю 1,7 точно (1,7²=2,89), поэтому оценку записываем со знаком ≈."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g8-basic-3260-parabola-level-two-solutions.svg",
+        "sha256": "a45443542a2aeeead5f40a65e89c8d296d41f5db0e55c46effd1a9fec692706e",
+        "source_model_path_alias": "private-model-figures/parabola-level-two-solutions.svg"
+      }
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-negative-inverse-two-branches",
+      "artifact_sha256": "216a16325fcdadcd386d8399d0f979e1653ee4d66ff0b0330b7f74649045baaf",
+      "section": "146.5.5.2.4",
+      "requirement": "g8-math-algebra-result-plot-inverse-proportionality",
+      "physical_pdf_pages": [
+        4572,
+        4572
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4572",
+      "review_notes": "Все шесть точек соответствуют xy=−4, реальная двухветвенная фигура во II/IV, оси асимптоты, исключён нуль. Масштаб равный.",
+      "editorial_model_sha256": "84f0a5f8a5acc05edeee265cf8e44e067b6149fcd1a97cf010bc8aae8c0ae9db",
+      "worked_solution": [
+        "Опорные точки (−4;1), (−2;2), (−1;4), (1;−4), (2;−2), (4;−1). Ветви во II и IV четвертях, можно взять окно с обеими осями от −5 до 5. При x→0 слева ветвь уходит вверх, справа вниз; при больших |x| график приближается к Ox.",
+        "x=0 исключён из-за деления на нуль, y=0 невозможно из-за числителя −4. Оси не являются частями графика."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g8-basic-3260-negative-inverse-two-branches.svg",
+        "sha256": "c293cd13256b8b09e9a14c18186aa103cf722751524a76e26bead1333e2129bb",
+        "source_model_path_alias": "private-model-figures/negative-inverse-two-branches.svg"
+      }
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-inequality-two-marks-one-intersection",
+      "artifact_sha256": "d11f62b0bd2b088395ee70b5ae03d5624ef1cbbc8da0b2b5e2c0ae0e9db0174a",
+      "section": "146.5.5.2.3",
+      "requirement": "g8-math-algebra-result-draw-system-of-inequalities",
+      "physical_pdf_pages": [
+        4572,
+        4572
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4572",
+      "review_notes": "3x>−6, −x≥−3 обращает знак; пересечение (−2;3]. Приватная фигура действительно различает концы и три строки.",
+      "editorial_model_sha256": "50e1b108f0c3431e48aa6666f263e16d652357d72acca13d08a2d9131f050bd5",
+      "worked_solution": [
+        "Первое даёт 3x>−6, то есть x>−2. Второе даёт −x≥−3, при умножении на −1 знак меняется: x≤3. На прямой первый луч идёт вправо от пустой точки −2, второй влево от закрашенной 3.",
+        "Общая часть — между −2 и 3, не включая −2 и включая 3. На отдельной прямой или поверх выровненных лучей показываем участок от пустой −2 до закрашенной 3; интервал (−2;3]."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g8-basic-3260-inequality-two-marks-one-intersection.svg",
+        "sha256": "4fa450c7421d6f88501c471d9c41c719f4509556cfa0fdef404e5122b1080f86",
+        "source_model_path_alias": "private-model-figures/inequality-two-marks-one-intersection.svg"
+      }
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-negative-radical-versus-fractions",
+      "artifact_sha256": "85df9864fddf3853ce3da3f503842e3176d01d72f477c072cfe973955562eb3e",
+      "section": "146.5.5.2.1",
+      "requirement": "g8-math-algebra-result-compare-reals",
+      "physical_pdf_pages": [
+        4571,
+        4571
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "review_notes": "7<64/9 и 80<81; отрицание обращает порядок. Требуется точное сравнение.",
+      "editorial_model_sha256": "de7bbae83e404f113d845e226e83fa1cfdf54bafaada25e4fd7376e945672252",
+      "worked_solution": [
+        "Положительные 8/3 и 27/10 сравниваем: 80<81, значит 8/3<27/10. Числа √7 и 8/3 неотрицательны, сравниваем квадраты: 7=63/9<64/9, поэтому √7<8/3. Меняя знаки, меняем порядок: −2,7<−8/3<−√7."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-difference-rational-initial-domain",
+      "artifact_sha256": "5fcf4ad69c9009c51894d389b7c8c06dfb644fcc25ddcdc4bd1da966b5859a84",
+      "section": "146.5.5.2.2",
+      "requirement": "g8-math-algebra-result-algebraic-fraction-transform",
+      "physical_pdf_pages": [
+        4571,
+        4571
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "review_notes": "Сокращение допустимо лишь на исходном x≠0,−1; получается (x−3)/x, самостоятельное выражение допускает −1.",
+      "editorial_model_sha256": "b632cad7497b4f50aeaaefa28747b653269da9b36e288723127db42b7cf2e2aa",
+      "worked_solution": [
+        "Исходно x(x+1)≠0 и x≠0, значит, x≠0 и x≠−1. При этих ограничениях (x²−1)/(x²+x)=(x−1)/x, разность равна (x−3)/x. Отдельно последняя запись определена при x≠0 и допускает x=−1, но равенство с исходным выражением действует только при x≠0,−1."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-quadratic-root-filter-rational-equation",
+      "artifact_sha256": "8fd685027023aaceb51df5f8ee28ef19f31271d28f864f6d26b90db7b8eddec8",
+      "section": "146.5.5.2.3",
+      "requirement": "g8-math-algebra-result-solve-reducible-rational-equation",
+      "physical_pdf_pages": [
+        4571,
+        4571
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "review_notes": "После учёта x≠1 преобразование даёт x²+x−2=0; подстановка −2 верна, 1 отсеян.",
+      "editorial_model_sha256": "51175ce0556544eac91b2e475d55b94aac5a2eeb2d67db6ce8cc219615fce739",
+      "worked_solution": [
+        "x≠1. При этом условии x²−1=(2x+3)(x−1)=2x²+x−3, то есть x²+x−2=0=(x+2)(x−1). Кандидаты −2 и 1. Число 1 исключено из-за знаменателя; при x=−2 исходная дробь 3/(−3)=−1 и правая часть −1. Ответ x=−2."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-similar-murals-length-vs-area",
+      "artifact_sha256": "0adb3fe2ae32caeb57eee7574e506237d6268324a28be4acff7da2bd760afcd1",
+      "section": "146.6.3",
+      "requirement": "g8-math-content-geometry-similarity-area-scale",
+      "physical_pdf_pages": [
+        4575,
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "review_notes": "k=7/4, площади 49/16, 98 см². Подобие масштабирует основание и высоту, а не только одну длину.",
+      "editorial_model_sha256": "8ce508b5fb03b9169c5c78812adb9dea7be8cf6c8156db3cc04c0148ef93408c",
+      "worked_solution": [
+        "Коэффициент перехода k=14/8=7/4. Подобие масштабирует каждую из двух линейных размерностей в k раз, поэтому отношение площадей большой к малой равно k²=49/16. Для школьного обоснования можно разбить фигуру-многоугольник на треугольники: у каждого и основание, и высота умножаются на k, а площади складываются.",
+        "Площадь большей 32·49/16=98 см². Отношение соответствующих длин 7/4, площадей — 49/16."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-derive-three-trig-angle-columns",
+      "artifact_sha256": "f603594dee36671286a0099f9464399dda77a11c77bf4b76cc24fed690d27cd2",
+      "section": "146.6.3",
+      "requirement": "g8-math-content-geometry-trig-special-angles",
+      "physical_pdf_pages": [
+        4575,
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "review_notes": "Получены все девять значений из двух моделей, противолежащий и прилежащий катеты меняются между 30°/60°.",
+      "editorial_model_sha256": "5f35756d3413cb6f3dfe6e388ea46263fe8a7b5657fe90820557201468d2da6f",
+      "worked_solution": [
+        "При 45° оба катета 1, гипотенуза √2. Синус и косинус равны 1/√2=√2/2; тангенс 1.",
+        "Высота равностороннего треугольника делит сторону 2 пополам и угол при вершине 60° пополам. В половине гипотенуза 2, один катет 1, другой √3 по Пифагору. Для 30° противолежащий 1, прилежащий √3, поэтому sin=1/2, cos=√3/2, tg=1/√3=√3/3. Для 60° катеты меняются ролями: sin=√3/2, cos=1/2, tg=√3."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-centroid-recover-median-parts",
+      "artifact_sha256": "d3439470a1beb02d321b992c855e51ac4f91321f19d8058960f6439bd27b06a3",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-triangle-centroid",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Медианы делятся 2:1 от вершины; AM=12, AG=8, BG=10, GN=5 см.",
+      "editorial_model_sha256": "8f5221eee519c0d2874ef8f9866f61599fb59d3772e2a8ac304e3ac4f1331c0d",
+      "worked_solution": [
+        "От вершины до G две трети каждой медианы, от G до середины противоположной стороны — одна треть. GM=4 значит AM=12 см, AG=8 см.",
+        "BN=15 см даёт BG=10 см и GN=5 см. Проверки: 8+4=12 и 10+5=15."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-triangle-midline-perimeter-pair",
+      "artifact_sha256": "908cbfb9831cc3b33268da2607516453bd811b99b6b2fea890fc366af25ffb9d",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-apply-triangle-midline",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Средняя линия даёт BC=12; периметры 30 и 15 см, требуемое отношение 1:2.",
+      "editorial_model_sha256": "af12923a7f7c4114e84425970dcf4d0387016231cb37d07e65205fc7c9bc952d",
+      "worked_solution": [
+        "MN соединяет середины AB и AC, потому параллельна BC и равна BC/2. Значит, BC=12 см, AB=8 см, AC=10 см. Периметр ABC 30 см; периметр AMN=4+5+6=15 см. Искомое отношение 15:30=1:2."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-trapezoid-bases-from-two-conditions",
+      "artifact_sha256": "4943cdb488163d519dda38fb03456fb4782181e08a83ec1c3256af448d2cdc0d",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-apply-trapezoid-midline",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Полусумма 13 и разность 8 дают 17 и 9, обе связи проверены.",
+      "editorial_model_sha256": "b047803447540c3b0c73147155bbc974b0d36f350ac71c27eaed78e8d3680252",
+      "worked_solution": [
+        "Средняя линия равна полусумме оснований, откуда их сумма 26 см. Если a — большее, b — меньшее основание, то a+b=26 и a−b=8. Следовательно, a=17 см, b=9 см. Проверка: (17+9)/2=13, 17−9=8."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-parallel-terraces-equal-intervals",
+      "artifact_sha256": "9236bbbe3b8c966ea6eb4e5fea1e6e96ccd6cef41bfbb579a57d37a97873895b",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-apply-thales",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Параллельность переносит три равные последовательные отсечки; 15/3=5, A₁C₁=10.",
+      "editorial_model_sha256": "42b24c2d469464b8aed57fbe4adf555fa029dd8473632fb69c850ad8416a10e0",
+      "worked_solution": [
+        "По теореме Фалеса на второй секущей три последовательных отрезка A₁B₁, B₁C₁ и C₁D₁ равны. Между A₁ и D₁ ровно эти три отрезка, поэтому каждый 15/3=5 см. Итак, B₁C₁=5 см, A₁C₁=10 см."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-chord-angle-opposite-arcs-average",
+      "artifact_sha256": "7e36355930708d14d2b610503d45a3978aea41c0f5533e0d2c0ddb89c67be7d3",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-intersecting-chord-angle",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Внутренний угол равен полусумме нужных дуг 56°, смежный 124°. Дуги указаны однозначно заданным порядком.",
+      "editorial_model_sha256": "dfde152872070459adf2f0fbfbb0683e8f308658d56cf8f3e4957f1912312a62",
+      "worked_solution": [
+        "∠APB стягивает дугу AB, а вертикальный ∠CPD — дугу CD. Для пересекающихся внутри хорд ∠APB=(74°+38°)/2=56°. Лучи PA и PC противоположны, так что ∠BPC=180°−56°=124°."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-external-secants-near-far-arcs",
+      "artifact_sha256": "8f49068de2a8b73344761398c7ed2878792e41b5cb7e3345adb539a9b4eb9cab",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-secant-angle",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Из наружной точки берётся полуразность дальняя минус ближняя: (126−42)/2=42°. Конфигурация согласована с порядком точек.",
+      "editorial_model_sha256": "3dce1980178267e0fe9dbc65d8ec57515dfa85956f5d0254fc9fbb24c25111a1",
+      "worked_solution": [
+        "Вершина P вне окружности; дальние концы секущих B и D, ближние — A и C. Внешний угол секущих равен половине разности соответствующих дуг: (126°−42°)/2=42°. Полусумма относится к углу, образованному хордами с вершиной внутри окружности."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-3260-tangent-chord-two-rays",
+      "artifact_sha256": "4ef7323b08349ec316b0fd6a7bff2742f0290858a759c2784dedf7093f2142f8",
+      "section": "146.6.5.2",
+      "requirement": "g8-math-geometry-result-tangent-chord-angle",
+      "physical_pdf_pages": [
+        4577,
+        4577
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4577",
+      "review_notes": "Меньшая дуга даёт 56°, второй угол смежный 124°; согласуется и с половиной большей дуги.",
+      "editorial_model_sha256": "8d55469f19fc6c0856f126ad306c406e93e47ed4d1e40b8c59fa62288cbe18c4",
+      "worked_solution": [
+        "Угол при касательной и хорде, соответствующий меньшей дуге, равен 112°/2=56°. Другой угол смежен с ним, поэтому равен 180°−56°=124°; также он равен половине большей дуги (360°−112°)/2. Первый острый, второй тупой."
+      ]
+    }
+  ]
+}
