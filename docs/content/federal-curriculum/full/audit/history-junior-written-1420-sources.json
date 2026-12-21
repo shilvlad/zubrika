@@ -395,6 +395,27 @@
         "https://data.rijksmuseum.nl/about",
         "https://iiif.micr.io/QkOGy/full/max/0/default.jpg"
       ]
+    },
+    {
+      "artifact": "g7-history-practice-written1542-vermeer-interior-art-label",
+      "sha256": "707eeedcf09920e7eabc3c8434038143162f0836d42a9582532a59098d2ca5ae",
+      "requirement": "g7-hist-res-early-modern-art-monument",
+      "section": "150.8.3.4.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.rijksmuseum.nl/en/collection/object/The-Milkmaid--42dd0e658c2979aec8e144d2357c55c0"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1542-early-rail-conditions-differences",
+      "sha256": "126e571245190a459faadf44fd8043d0786071eada29e3f3585ff8669b81f240",
+      "requirement": "g9-hist-res-compare-contextual-differences",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://nav.shm.ru/en/exhibits/1410/",
+        "https://www.liverpool.ac.uk/victoria-gallery-and-museum/blog/2020/liverpool-and-manchester-railway/"
+      ]
     }
   ]
 }
