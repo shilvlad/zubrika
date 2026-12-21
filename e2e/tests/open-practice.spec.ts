@@ -4,6 +4,11 @@ test.skip(remote, 'Only isolated local or CI database');
 
 test('Открытая практика следует за программой и не собирает ответы', async ({student:page})=>{
   const choices=[{code:'basic',name:'Базовая программа'},{code:'advanced',name:'Углублённая программа',open_practice_only:true}];
+  // The CI baseline intentionally seeds only History. Other published subjects here are fixtures.
+  await page.route('**/api/v1/catalog/subjects',route=>route.fulfill({json:[
+    {code:'history',name:'История',description:null},
+    {code:'physics',name:'Физика',description:null},
+  ]}));
   await page.route('**/api/v1/catalog/scopes?*',route=>{
     const params=new URL(route.request().url()).searchParams;
     return route.fulfill({json:params.get('subject')==='physics'&&params.get('grade')==='7'&&params.get('include_open_practice')==='true'?choices:choices.slice(0,1)});
@@ -19,7 +24,9 @@ test('Открытая практика следует за программой
       prompt:scope==='advanced'?'Измерь длину линейкой':'Прочитай шкалу прибора',rubric:['Запиши результат с единицами'],
       automatic_check:false,source:{url:'https://fgosreestr.edsoo.ru/educational-program/33',section:'154.6.4.1',curriculum_version:'2026-08-19'}}]});
   });
+  await page.reload();
   await visit(page,'training','Тренировка');
+  await expect(page.getByRole('combobox',{name:'Предмет'}).locator('option[value=physics]')).toHaveCount(1);
   const panel=page.getByRole('region',{name:'Открытые задания'});
   await expect(panel.getByText('Пока нет утверждённых открытых заданий.')).toBeVisible();
   await page.getByRole('combobox',{name:'Предмет'}).selectOption('physics');

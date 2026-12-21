@@ -4,6 +4,11 @@ test.skip(remote, 'Only isolated local or CI database');
 
 test('Профиль программы разделяет темы, карточки и раунд', async ({student: page}) => {
   const block = [{code:'basic', name:'Базовая программа'}, {code:'advanced', name:'Углублённая программа'}];
+  // The CI baseline intentionally seeds only History. Other published subjects here are fixtures.
+  await page.route('**/api/v1/catalog/subjects',route=>route.fulfill({json:[
+    {code:'history',name:'История',description:null},
+    {code:'mathematics',name:'Математика',description:null},
+  ]}));
   await page.route('**/api/v1/catalog/scopes?*', async route => {
     const params = new URL(route.request().url()).searchParams;
     await route.fulfill({json:params.get('subject')==='mathematics'&&params.get('grade')==='7'?block:block.slice(0,1)});
@@ -21,7 +26,9 @@ test('Профиль программы разделяет темы, карто�
       back:'Ответ',explanation:'',semantic_revision:1,version:0,due:true,favorite:false,category:'new',excluded:false}]});
   });
 
+  await page.reload();
   await visit(page,'study','Заучивание');
+  await expect(page.getByRole('combobox',{name:'Предмет'}).locator('option[value=mathematics]')).toHaveCount(1);
   const program = page.getByRole('combobox',{name:'Программа'});
   await expect(program).toHaveCount(0);
   await page.getByRole('combobox',{name:'Предмет'}).selectOption('mathematics');
