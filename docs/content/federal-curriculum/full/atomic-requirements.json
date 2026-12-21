@@ -54986,6 +54986,277 @@
           "verification_method": "independent-check"
         }
       ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.2.1",
+      "requirements": [
+        {
+          "id": "g7-math-advanced-content-nine-rational-forms",
+          "kind": "written",
+          "objective": "Представить одно рациональное число в нескольких записях, нанести на ось и объяснить значение модуля как расстояния до нуля."
+        },
+        {
+          "id": "g7-math-advanced-content-nine-arithmetic-word-method",
+          "kind": "written",
+          "objective": "Построить арифметическую цепочку для задачи о цене, скидке и оставшемся количестве, проверяя единицы величин."
+        },
+        {
+          "id": "g7-math-advanced-content-nine-decimal-expansion",
+          "kind": "written",
+          "objective": "Развернуть десятичную запись натурального числа в сумму разрядных слагаемых со степенями десяти и восстановить запись."
+        },
+        {
+          "id": "g7-math-advanced-content-nine-divisibility-in-context",
+          "kind": "written",
+          "objective": "Выбрать уместный признак делимости для проверки равномерной упаковки небольшого количества предметов и объяснить, можно ли делить без остатка."
+        },
+        {
+          "id": "g7-math-advanced-content-nine-common-divisors-vs-multiples",
+          "kind": "written",
+          "objective": "На небольших количествах отличить задачу о размере одинаковых групп от задачи о совпадении циклов, выбрать НОД или НОК и пояснить выбор."
+        },
+        {
+          "id": "g7-math-advanced-content-nine-equal-group-count",
+          "kind": "written",
+          "objective": "Описать распределение небольшого числа школьных предметов на одинаковые группы, указав число полных групп и остаток, и проверить исходное количество."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.3.1",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-nine-arithmetic-root-meaning",
+          "kind": "written",
+          "objective": "Сравнить арифметический квадратный корень положительного числа с двумя решениями уравнения о квадрате числа, поясняя роль знака."
+        },
+        {
+          "id": "g8-math-advanced-content-nine-irrational-comparison",
+          "kind": "written",
+          "objective": "Сравнить положительный квадратный корень из неполного квадрата с рациональным числом по их квадратам и обосновать направление сравнения."
+        },
+        {
+          "id": "g8-math-advanced-content-nine-number-set-inclusion",
+          "kind": "knowledge",
+          "objective": "На примере нуля, отрицательного целого, обыкновенной дроби и иррационального числа показать вложение числовых множеств."
+        },
+        {
+          "id": "g8-math-advanced-content-nine-time-scale-comparison",
+          "kind": "written",
+          "objective": "Сопоставить две длительности из наблюдений, предварительно приведя их к одним единицам и записав в стандартном виде."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.3.2",
+      "requirements": [
+        {
+          "id": "g8-math-advanced-content-nine-similar-correspondence-proportion",
+          "kind": "written",
+          "objective": "Указать соответствующие вершины подобных треугольников, составить пропорцию сторон и проверить порядок отношений."
+        },
+        {
+          "id": "g8-math-advanced-content-nine-similar-scale-context",
+          "kind": "written",
+          "objective": "Выбрать нужное направление коэффициента подобия при переводе размера модели в размер объекта, проверив единицы и результат."
+        },
+        {
+          "id": "g8-math-advanced-content-nine-similarity-not-congruence",
+          "kind": "proof",
+          "objective": "Установить подобие треугольников по подходящему признаку и объяснить, при каком значении найденного коэффициента они также равны."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.4.4.1",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-root-parity-domain",
+          "kind": "written",
+          "objective": "Объяснить различие допустимых подкоренных чисел у корней чётной и нечётной степени и проверить результаты простых вычислений возведением в степень."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-rational-exponent-root-switch",
+          "kind": "written",
+          "objective": "Преобразовать степень положительного числа с рациональным показателем к корню и целой степени, в том числе при отрицательном показателе."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-root-product-conditions",
+          "kind": "written",
+          "objective": "Указать условия на действительные подкоренные выражения перед применением правила о корне из произведения и пояснить, почему оно здесь применимо."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.1",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-extended-trig-signs",
+          "kind": "written",
+          "objective": "По четверти и формуле приведения определить знак и значение тригонометрической функции для тупого угла в треугольнике."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-sine-cosine-choice",
+          "kind": "written",
+          "objective": "По набору известных элементов треугольника выбрать теорему синусов или косинусов, выполнить первый расчёт и проверить геометрическую возможность ответа."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-triangle-area-choice",
+          "kind": "written",
+          "objective": "Сравнить вычисление площади треугольника по трём сторонам и по двум сторонам с углом между ними: выбрать формулу по доступным данным."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-quadrilateral-diagonal-area",
+          "kind": "written",
+          "objective": "Найти площадь выпуклого четырёхугольника по диагоналям и углу между ними и показать связь с площадями составляющих треугольников."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-reflection-angle-triangle",
+          "kind": "written",
+          "objective": "По готовой схеме отражения света от зеркальной линии найти угол простейшей треугольной конфигурации, не воспроизводя оптическую установку."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.2",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-chords-via-similar-angles",
+          "kind": "proof",
+          "objective": "Выделить пару подобных треугольников при пересечении хорд внутри окружности и вывести связь произведений отрезков."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-secant-tangent-case-choice",
+          "kind": "written",
+          "objective": "На рисунке различить отрезки хорд, секущей и касательной и выбрать соответствующее равенство для нахождения неизвестной длины."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-ceva-menelaus-condition",
+          "kind": "written",
+          "objective": "Отличить условие прохождения отрезков через одну точку от условия коллинеарности и выбрать теорему Чевы или Менелая для готового чертежа."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-homothety-centre-rule",
+          "kind": "written",
+          "objective": "Построить образы двух вершин при гомотетии с известным центром и коэффициентом; проверить коллинеарность центра, точки и её образа."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.3",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-slope-and-vertical-line",
+          "kind": "written",
+          "objective": "По уравнению прямой определить её пересечение с осью и направление; отдельно разобраться с вертикальной прямой, для которой угловой коэффициент не определён."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-perpendicular-parallel-signs",
+          "kind": "written",
+          "objective": "Проверить взаимное расположение пары прямых по коэффициентам, включая случай горизонтальной и вертикальной прямых."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-circle-line-intersection-count",
+          "kind": "written",
+          "objective": "Найти точки пересечения прямой с окружностью через совместное решение их уравнений и различить случаи нуля, одного и двух пересечений."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-distance-nearest-point",
+          "kind": "written",
+          "objective": "Найти расстояние от точки до заданной координатами прямой и объяснить, почему перпендикуляр даёт наименьшее расстояние."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-parallelogram-orientation-switch",
+          "kind": "written",
+          "objective": "Вычислить ориентированную и обычную площади параллелограмма в координатах и показать, как перестановка направлений меняет только знак."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.5",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-regular-polygon-central-angles",
+          "kind": "written",
+          "objective": "Разделить окружность на равные дуги по числу сторон вписанного правильного многоугольника и определить центральный угол."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-arc-degree-to-radian",
+          "kind": "written",
+          "objective": "Перевести меру центрального угла из градусов в радианы и рассчитать длину соответствующей дуги."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-sector-vs-segment",
+          "kind": "written",
+          "objective": "Различить сектор и сегмент на чертеже; для меньшего сегмента найти площадь, вычитая площадь соответствующего треугольника из площади сектора."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-polygon-bounds-history",
+          "kind": "written",
+          "objective": "Объяснить на схеме с вписанным и описанным многоугольниками, как приближённо оценивали длину окружности сверху и снизу."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "area": "content",
+      "section": "147.5.4.6",
+      "requirements": [
+        {
+          "id": "g9-math-advanced-content-nine-motion-invariants",
+          "kind": "proof",
+          "objective": "Обосновать равенство фигуры и образа сохранением расстояний при отражении, повороте или переносе в заданной конфигурации."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-symmetry-axis-centre-distinction",
+          "kind": "written",
+          "objective": "Проверить на рисунке предполагаемые ось и центр симметрии, отметив переход характерных точек и пример фигуры с обоими видами симметрии."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-two-reflections-composition",
+          "kind": "written",
+          "objective": "Нанести на сетке последовательные отражения относительно двух параллельных осей и сравнить итог с одним переносом."
+        },
+        {
+          "id": "g9-math-advanced-content-nine-symmetry-pattern-description",
+          "kind": "written",
+          "objective": "По предоставленному орнаменту указать повторяющееся движение и объяснить, что подтверждает выбор на изображении."
+        }
+      ]
     }
   ]
 }

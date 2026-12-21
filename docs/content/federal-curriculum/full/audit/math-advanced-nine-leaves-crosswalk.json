@@ -1,0 +1,468 @@
+{
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "stage": "content-result-crosswalk-not-reviews",
+  "policy": "Связь показывает существующий предметный результат, не новый результат, не освоение и не независимую проверку. Пересечение ожидаемо; не складывать одинаковые учебные цели при метрике содержательного охвата. Эта дельта заполняет только точные content-листья.",
+  "items": [
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-rational-forms",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-decimal-to-fraction",
+        "g7-math-advanced-algebra-result-compare-and-order-rationals"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-arithmetic-word-method",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-applied-percentage",
+        "g7-math-advanced-algebra-result-arithmetic-word-problems",
+        "g7-math-advanced-algebra-result-interpret-applied-result"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-decimal-expansion",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-positional-notation",
+        "g7-math-advanced-algebra-result-positive-integer-powers"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-divisibility-in-context",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-divisibility-use"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-common-divisors-vs-multiples",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-gcd-lcm",
+        "g7-math-advanced-algebra-result-parity-coprimality"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 7,
+      "section": "147.4.2.1",
+      "result_section": "147.4.5.1.1",
+      "id": "g7-math-advanced-content-nine-equal-group-count",
+      "result_counterparts": [
+        "g7-math-advanced-algebra-result-remainders"
+      ],
+      "pdf_page_numbered_index": 4622,
+      "result_pdf_page_numbered_index": 4627
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.1",
+      "result_section": "147.4.5.2.1",
+      "id": "g8-math-advanced-content-nine-arithmetic-root-meaning",
+      "result_counterparts": [
+        "g8-math-advanced-algebra-result-root-concepts",
+        "g8-math-advanced-algebra-result-compute-estimate-square-root"
+      ],
+      "pdf_page_numbered_index": 4624,
+      "result_pdf_page_numbered_index": 4629
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.1",
+      "result_section": "147.4.5.2.1",
+      "id": "g8-math-advanced-content-nine-irrational-comparison",
+      "result_counterparts": [
+        "g8-math-advanced-algebra-result-irrational-number",
+        "g8-math-advanced-algebra-result-real-compare"
+      ],
+      "pdf_page_numbered_index": 4624,
+      "result_pdf_page_numbered_index": 4629
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.1",
+      "result_section": "147.4.5.2.1",
+      "id": "g8-math-advanced-content-nine-number-set-inclusion",
+      "result_counterparts": [
+        "g8-math-advanced-algebra-result-number-set-expansion"
+      ],
+      "pdf_page_numbered_index": 4624,
+      "result_pdf_page_numbered_index": 4629
+    },
+    {
+      "grade": 8,
+      "section": "147.4.3.1",
+      "result_section": "147.4.5.2.1",
+      "id": "g8-math-advanced-content-nine-time-scale-comparison",
+      "result_counterparts": [
+        "g8-math-advanced-algebra-result-powers-of-ten",
+        "g8-math-advanced-algebra-result-measurements-and-rounding"
+      ],
+      "pdf_page_numbered_index": 4624,
+      "result_pdf_page_numbered_index": 4629
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.2",
+      "result_section": "147.5.5.2",
+      "id": "g8-math-advanced-content-nine-similar-correspondence-proportion",
+      "result_counterparts": [
+        "g8-math-advanced-geometry-result-similarity-language",
+        "g8-math-advanced-geometry-result-triangle-similarity-criterion"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.2",
+      "result_section": "147.5.5.2",
+      "id": "g8-math-advanced-content-nine-similar-scale-context",
+      "result_counterparts": [
+        "g8-math-advanced-geometry-result-practical-similarity",
+        "g8-math-advanced-geometry-result-similarity-transformation"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 8,
+      "section": "147.5.3.2",
+      "result_section": "147.5.5.2",
+      "id": "g8-math-advanced-content-nine-similarity-not-congruence",
+      "result_counterparts": [
+        "g8-math-advanced-geometry-result-triangle-similarity-criterion"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.1",
+      "result_section": "147.4.5.3.1",
+      "id": "g9-math-advanced-content-nine-root-parity-domain",
+      "result_counterparts": [
+        "g9-math-advanced-algebra-result-root-nth-concept",
+        "g9-math-advanced-algebra-result-calculate-root-nth"
+      ],
+      "pdf_page_numbered_index": 4625,
+      "result_pdf_page_numbered_index": 4631
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.1",
+      "result_section": "147.4.5.3.1",
+      "id": "g9-math-advanced-content-nine-rational-exponent-root-switch",
+      "result_counterparts": [
+        "g9-math-advanced-algebra-result-rational-exponent-concept",
+        "g9-math-advanced-algebra-result-calculate-rational-exponent"
+      ],
+      "pdf_page_numbered_index": 4625,
+      "result_pdf_page_numbered_index": 4631
+    },
+    {
+      "grade": 9,
+      "section": "147.4.4.1",
+      "result_section": "147.4.5.3.1",
+      "id": "g9-math-advanced-content-nine-root-product-conditions",
+      "result_counterparts": [
+        "g9-math-advanced-algebra-result-apply-root-properties",
+        "g9-math-advanced-algebra-result-apply-rational-exponent-properties"
+      ],
+      "pdf_page_numbered_index": 4625,
+      "result_pdf_page_numbered_index": 4631
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-extended-trig-signs",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-reduction-formulas",
+        "g9-math-advanced-geometry-result-basic-trig-identity"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-sine-cosine-choice",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-apply-sine-theorem",
+        "g9-math-advanced-geometry-result-apply-cosine-theorem",
+        "g9-math-advanced-geometry-result-practical-triangle-solution"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-triangle-area-choice",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-heron-formula",
+        "g9-math-advanced-geometry-result-triangle-trig-area"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-quadrilateral-diagonal-area",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-convex-quadrilateral-area",
+        "g9-math-advanced-geometry-result-other-trig-areas"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.1",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-reflection-angle-triangle",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-practical-triangle-solution"
+      ],
+      "pdf_page_numbered_index": 4636,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.2",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-chords-via-similar-angles",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-products-of-chords-proof"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.2",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-secant-tangent-case-choice",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-products-of-secants-proof",
+        "g9-math-advanced-geometry-result-tangent-square-proof"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.2",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-ceva-menelaus-condition",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-ceva-theorem",
+        "g9-math-advanced-geometry-result-menelaus-theorem"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.2",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-homothety-centre-rule",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-homothety"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-slope-and-vertical-line",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-plane-coordinates-line",
+        "g9-math-advanced-geometry-result-slope-intercept-meaning"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-perpendicular-parallel-signs",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-parallel-perpendicular-coordinate"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-circle-line-intersection-count",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-circle-equation-proof",
+        "g9-math-advanced-geometry-result-circle-line-intersections"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-distance-nearest-point",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-point-line-distance",
+        "g9-math-advanced-geometry-result-practical-coordinate-method"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.3",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-parallelogram-orientation-switch",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-parallelogram-coordinate-area"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.5",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-regular-polygon-central-angles",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-regular-polygon-circle-language"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.5",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-arc-degree-to-radian",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-circumference-and-arc"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.5",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-sector-vs-segment",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-disk-and-components"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.5",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-polygon-bounds-history",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-circle-measurement-history"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.6",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-motion-invariants",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-plane-transformations",
+        "g9-math-advanced-geometry-result-apply-plane-motions"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.6",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-symmetry-axis-centre-distinction",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-symmetry-rotation-centers"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.6",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-two-reflections-composition",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-transform-compositions"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    },
+    {
+      "grade": 9,
+      "section": "147.5.4.6",
+      "result_section": "147.5.5.3",
+      "id": "g9-math-advanced-content-nine-symmetry-pattern-description",
+      "result_counterparts": [
+        "g9-math-advanced-geometry-result-apply-plane-motions",
+        "g9-math-advanced-geometry-result-plane-transformations"
+      ],
+      "pdf_page_numbered_index": 4637,
+      "result_pdf_page_numbered_index": 4639
+    }
+  ],
+  "validation": {
+    "standalone": {
+      "atomized_sections": 9,
+      "indexed_requirements": 38,
+      "requirements_with_reviewed_links": 0
+    },
+    "merged": {
+      "atomized_sections": 784,
+      "indexed_requirements": 6854,
+      "requirements_with_reviewed_links": 377
+    },
+    "previous": {
+      "atomized_sections": 775,
+      "indexed_requirements": 6816,
+      "requirements_with_reviewed_links": 377
+    },
+    "baseline": "c3e04ec0c049e7059677ae2e2e7359ca1080059d"
+  }
+}
