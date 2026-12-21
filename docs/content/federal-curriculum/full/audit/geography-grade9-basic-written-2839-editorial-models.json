@@ -1,0 +1,205 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g9-geography-practice-written2839-content-agro-fishery-strategy-2030",
+      "artifact_sha256": "f251c9b0702ec1fe83b4dcc759bbaba74cdf0edc062dd86e919c7e10f90d8fc9",
+      "section": "152.7.1.6",
+      "requirement": "g9-geo-content-agro-fishery-strategy-2030",
+      "physical_pdf_pages": [
+        4875,
+        4875
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4875",
+      "review_notes": "В датированной официальной копии на физ. с.10 два сценария 2030: базовый 23,6%, целевой 25%. Модель выбирает долю сельских жителей во всём населении, правильно задаёт знаменатель и сопоставимую дату, не выдаёт намерение за наблюдение.",
+      "independent_source_urls": [
+        "https://fish.gov.ru/wp-content/uploads/2025/02/pp_080922_2567r.pdf#page=9",
+        "https://fish.gov.ru/wp-content/uploads/2025/02/pp_080922_2567r.pdf#page=10"
+      ],
+      "editorial_model_sha256": "0f487f335afd50b241e665aeaa1f2fb79efac6073bed6af6bac0345ec8323713",
+      "model_answer": "Показатель: сельские жители ÷ все жители страны × 100% на одну дату. Сравнил бы фактическую долю в 2030 году с целевыми 25%. Число сельских жителей отдельно не учитывает изменение населения страны; объём выпуска не измеряет расселение. 23,6% — базовый вариант, не результат и не целевой ориентир."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-presentation-description",
+      "artifact_sha256": "d363e716f13750d033f47d1a2e3eb681400679e12eede2de7a6f2de1f820dc14",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-presentation-description",
+      "physical_pdf_pages": [
+        4889,
+        4889
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "review_notes": "Четыре связных предложения, обе цепочки и две роли моря. EIA табл.13/Fig.14 и оператор подтвердили сахалинский коммерческий экспорт СПГ; Росрыболовство физ.86 указывает 14 заводов Дальневосточного бассейна в первом этапе. Нет ранжирования или распространения двух связей на всю экономику Дальнего Востока.",
+      "independent_source_urls": [
+        "https://www.eia.gov/international/content/analysis/countries_long/russia/",
+        "https://fish.gov.ru/wp-content/uploads/2025/04/sbornik_25.03.25.pdf#page=86",
+        "https://www.sakhalinenergy.ru/en/company/overview/"
+      ],
+      "editorial_model_sha256": "0baab4f87b2ccf05e2b6f7ca1f7d0e1136f48815a6646e13cfad3a2e72568829",
+      "model_answer": "Два направления хозяйства Дальнего Востока связаны с морем. Сахалинский газ добывают и отправляют на внешний рынок в виде СПГ. Рыбный промысел даёт морское сырьё, которое по данным Росрыболовства перерабатывают, в том числе на новых дальневосточных заводах. Море в одном случае открывает экспортный путь, в другом служит источником сырья."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-state-position-and-industry",
+      "artifact_sha256": "96121f90daf700576b5ad26c00a3a4a9b812cee24dbafc3d272f58aa58d8a6ab",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-state-position-and-industry",
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_notes": "Подтверждены две цепочки: промысловые воды → сырьё и береговая переработка; газ с сахалинского шельфа → сжижение → морской вывоз. Модель отдельно называет необходимые ресурсы и мощности, не выдаёт берег за достаточную причину. Речь об отраслевом составе, не карте.",
+      "independent_source_urls": [
+        "https://www.eia.gov/international/content/analysis/countries_long/russia/",
+        "https://fish.gov.ru/wp-content/uploads/2025/04/sbornik_25.03.25.pdf#page=86",
+        "https://www.sakhalinenergy.ru/en/company/overview/"
+      ],
+      "editorial_model_sha256": "6e861478fbfb05cea30eff7c982e39b165697ce8029431754e76e9b2efc8175c",
+      "model_answer": "У выхода к Тихому океану можно вести морской промысел и снабжать береговую переработку, но нужны рыбные запасы и мощности. У Сахалина морской выход позволяет отправлять СПГ судном, но производство требует газового сырья и завода с инфраструктурой вывоза. Побережье поддерживает разные отрасли, однако не заменяет их ресурсы."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-state-position-and-spatial-pattern",
+      "artifact_sha256": "3f6bbc57f39821cd406564b255361360d6dc9ddf21ab9743d4e1cafdffb6dc80",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-state-position-and-spatial-pattern",
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_notes": "EIA подтверждает концентрацию добычи в Западной Сибири, восточный маршрут Китай и черноморские TurkStream/Blue Stream с Турцией. Модель различает природный фактор добычи и направление коридоров к рынкам; не предполагает единый источник газа. Не трактует карту или наличие магистрали как объём фактического потока.",
+      "independent_source_urls": [
+        "https://www.eia.gov/international/content/analysis/countries_long/russia/"
+      ],
+      "editorial_model_sha256": "66471d8a6fa64c2ebdec47e9dcd44721d4f3e46845c99a7664a89f8f2a50f8db",
+      "model_answer": "Добыча концентрируется там, где залегают запасы, например в Западной Сибири. Экспортные трубопроводы ориентируются на расположение потребителей, границы и доступные коридоры: в одном примере в сторону Китая, в другом через Чёрное море к Турции. Из этого не следует, что месторождения-источники у маршрутов общие."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-industry-development",
+      "artifact_sha256": "65cece667e2337d6a1a261950e5522a34c75bd1061cf662cba212808083f0097",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-industry-development",
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_notes": "Росрыболовство подтверждает реальные инвестиционные квоты, построенные заводы и сдачу судов; отдельный отчёт различает ввод и старт работы. Модель увязывает замещение выбывающей мощности с долей новых фактически работающих судов в активном флоте; это показатель эксплуатации, а не количества объявленных строек, не обещание роста улова.",
+      "independent_source_urls": [
+        "https://fish.gov.ru/wp-content/uploads/2025/04/sbornik_25.03.25.pdf#page=86",
+        "https://fish.gov.ru/main-news/2025/04/08/v-2024-godu-dostignuty-osnovnye-czelevye-pokazateli-gosudarstvennoj-programmy-razvitie-rybohozyajstvennogo-kompleksa/"
+      ],
+      "editorial_model_sha256": "9103a466f552a2d99fc8f7e2a9e097b170969e7b9eccaad4d04efdd2080095d5",
+      "model_answer": "Проблема: флот нужно обновлять, а объявление программы само суда не заменяет. Направление: вводить новые суда взамен выбывающих на промысле. Показатель: доля фактически работающих новых судов в активном промысловом флоте в одном бассейне; простое число объявленных строек не учитывает сдачу и эксплуатацию судов."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-region-development",
+      "artifact_sha256": "abf42f54338b697340bdae5269c5d1faef966a21bdfbae357dc1f3bd1f92298d",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-region-development",
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_notes": "Росрыболовство физ.86 проверено: 11 промысловых судов и 14 заводов, из них семь крупных для минтая и других видов. Условная несогласованность поставок отделена от этого факта. Региональная мера и доля переработанного на местных заводах вылова по сопоставимым сезонам точно отслеживают требуемую связку; это не утверждение о реальном простое заводов.",
+      "independent_source_urls": [
+        "https://fish.gov.ru/wp-content/uploads/2025/04/sbornik_25.03.25.pdf#page=86"
+      ],
+      "editorial_model_sha256": "e59db7185223eef70f3704693025f7ed6a6504eb41af8c9d45fc94326bf192a4",
+      "model_answer": "Из отчёта знаю, что в бассейне строили суда и заводы. Если сырьё поступает не в сезон загрузки заводов либо уходит на переработку в другой район, местные мощности простаивают. Развивать согласованные поставки и холодное хранение при прибрежной переработке. Проверка: доля выловленной в бассейне рыбы, переработанной на местных заводах, по одинаковым сезонам."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-industrial-environmental-evaluation",
+      "artifact_sha256": "5ff9df625abed6ebe51ef0292ee5c4fd18b517b631b7f7f3708f5a8f2b6911b8",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-industrial-environmental-evaluation",
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_notes": "Прямо сверены исходные 1 282,2 и 417,6 тыс. тонн за 2022 г. в официальной таблице 2.1 Росстата с данными Росприроднадзора; более позднее издание также индексирует химическую строку. Независимый расчёт 1282,2/417,6=3,0704; допустимо 3,07 или около 3,1. Модель ограничивает вывод массой стационарных выбросов, не переносит его на вред здоровью.",
+      "independent_source_urls": [
+        "https://rosstat.gov.ru/storage/mediabank/Prom_2025.pdf#page=220",
+        "https://www.rosstat.gov.ru/storage/mediabank/oxr_bul_2023.pdf#page=31"
+      ],
+      "editorial_model_sha256": "e40ae74d1074b60c80b26e23b4c55e2962ef16a3b7d5cfc3bbdbdaea251b4460",
+      "model_answer": "По массе стационарных выбросов металлургия выше: 1282,2 ÷ 417,6 ≈ 3,07 раза. Эта кратность не переносится на вред для здоровья: надо знать, какие вещества присутствуют, их концентрации там, где живут и работают люди, и длительность воздействия."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-region-position-and-nature",
+      "artifact_sha256": "ca22f6d6420b53e426c3408a9fb8997d2c833678b203542950dbd90a3be46b4b",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-region-position-and-nature",
+      "physical_pdf_pages": [
+        4891,
+        4891
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "review_notes": "Высокая широта укорачивает зимний день и в определённых пунктах и датах даёт полярную ночь. Постановление губернатора об угодьях независимо подтверждает тёплую Нордкапскую ветвь у северного берега, более мягкую температуру по сравнению с континентальной и широтную сезонность света. Модель разводит освещённость и перенос тепла, не считает всю область одинаковой.",
+      "independent_source_urls": [
+        "https://openregion.gov-murman.ru/upload/iblock/745/Lesnoy-plan-Murmanskoy-oblasti-tom-I.pdf#page=8",
+        "https://base.garant.ru/44684148/"
+      ],
+      "editorial_model_sha256": "3fa4b5d05387823c60d118222d19be1bfcc9e3665330df091d0fe6634ca01a58",
+      "model_answer": "Севернее полярного круга зимой день очень короток, местами наступает полярная ночь. Тёплое течение у северного берега помогает морскому воздуху смягчать зимний холод по сравнению с континентальной местностью сходной широты. Течение влияет на тепло, а не на продолжительность дня."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-compare-regional-population",
+      "artifact_sha256": "603fb22476cc431c6cd7be436cf9de464c585c6fe6240217b2325f3c82239dc3",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-compare-regional-population",
+      "physical_pdf_pages": [
+        4891,
+        4891
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "review_notes": "Итоговые оценки на 01.01.2024 в федеральном Росстате: 656438 и 5833002; Мурманскстат на ту же дату даёт 144,9 тыс. км² ⇒ 656,4/144,9=4,53 → 4,5. Краснодарский фрагмент официального издания даёт 77,3. Независимые отношения 8,8863 и 17,1778 округляются до 9 и 17; модель правильно различает среднюю плотность и внутреннее расселение.",
+      "independent_source_urls": [
+        "https://rosstat.gov.ru/storage/mediabank/Region_Goroda_2024.pdf#page=137",
+        "https://rosstat.gov.ru/storage/mediabank/Region_Goroda_2024.pdf#page=179",
+        "https://www.rosstat.gov.ru/folder/11110/document/13282?print=1",
+        "https://51.rosstat.gov.ru/storage/mediabank/01031_2024.pdf#page=6",
+        "https://www.rosstat.gov.ru/storage/mediabank/Region_Goroda_2024.pdf#page=179"
+      ],
+      "editorial_model_sha256": "c16795ef9056f893e6267f0b14a45ac61c24b78a8e9b7b87eaa5adba5a381300",
+      "model_answer": "Краснодарский край примерно в 9 раз больше по численности (5833,0 ÷ 656,4) и в 17 раз плотнее (77,3 ÷ 4,5). В плотности число жителей делится на площадь; территории разного размера, поэтому отношения не обязаны совпадать. Среднее по краю или области не равно плотности каждого города."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-evaluate-development-structure",
+      "artifact_sha256": "14b3c6c05e69b8e38c7799b44b5811460a7b83208dcc9598a2858dcb9b1721f8",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-evaluate-development-structure",
+      "physical_pdf_pages": [
+        4891,
+        4891
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "review_notes": "Пересмотрена непосредственно диаграмма первичного Data360 физ.2: 3/31/58 для добавленной стоимости в ВВП 2024, 6/26/68 для занятости 2023; подписи округлены (в графиках 2,74/30,72/57,53 и 5,70/26,38/67,93). Услуги лидируют; промышленность: 31>26 в показателях с разными знаменателями и датами. Не требовать суммы 100 для долей относительно ВВП; из отношения нельзя получить точную производительность.",
+      "independent_source_urls": [
+        "https://documents1.worldbank.org/curated/en/099806010092511017/pdf/IDU-59132543-cd7a-4d2a-ab10-8fc25c2e8517.pdf#page=2"
+      ],
+      "editorial_model_sha256": "81db664a6cc65dec0dabcb15225a5698398a3c0aba7ea2718b1f18048a61fadf",
+      "model_answer": "Услуги лидируют в обеих строках. В промышленности доля в ВВП (31%) в 2024 году больше, чем доля в занятости (26%) в 2023 году. Судить о точной производительности из отношения нельзя: разные годы и разные основания расчёта. Проценты не складываются между строками, и доля выпуска не является долей зарплат."
+    },
+    {
+      "artifact": "g9-geography-practice-written2839-result-russia-world-economy",
+      "artifact_sha256": "51271c6b6e5800c19095d9e0aa0c6c6564b41b6ec7b0066ed6f48e5e5647d56c",
+      "section": "152.8.7",
+      "requirement": "g9-geo-result-russia-world-economy",
+      "physical_pdf_pages": [
+        4891,
+        4891
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "review_notes": "EIA табл.12 подтверждает Китай для восточного трубопровода, табл.13 и график экспорта — Сахалин; оператор подтверждает использование газовозов. Модель связывает трубопровод с фиксированным рынком, а морской маршрут с доступными терминалами, контрактами и судами. Мировой ранг не выведен из двух связей.",
+      "independent_source_urls": [
+        "https://www.eia.gov/international/content/analysis/countries_long/russia/",
+        "https://www.sakhalinenergy.ru/en/company/overview/"
+      ],
+      "editorial_model_sha256": "7645785cc185499f9bffa860b34eec242b469e329d9979ee79c6ca0e707d2e06",
+      "model_answer": "Россия участвует в международном энергетическом хозяйстве как поставщик газа: трубопровод связывает её с покупателем в Китае, а СПГ с Сахалина можно доставлять к различным терминалам, когда есть суда, контракты и оборудование. Эти связи не устанавливают мировой ранг: нужны сопоставимые объёмы экспорта газа всех крупных поставщиков за один год."
+    }
+  ]
+}

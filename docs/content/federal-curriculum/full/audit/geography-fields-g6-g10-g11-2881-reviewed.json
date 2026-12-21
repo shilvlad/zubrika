@@ -1,0 +1,102 @@
+{
+  "scope": "Проверка протокола с наблюдением учителя. Не означает проведение работ, зачёт, публикацию или имитацию участия.",
+  "independent_review": [
+    {
+      "artifact": "g6-geography-practice-2881-local-complex-school-survey",
+      "requirement": "g6-geo-content-local-complex-site-survey",
+      "area": "content",
+      "grade": 6,
+      "level": "basic",
+      "subject": "geography",
+      "section": "152.4.1.4",
+      "kind": "field",
+      "verification": "teacher-observation",
+      "physical_pdf_pages": [
+        4866,
+        4866
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866",
+      "artifact_sha256": "c5abe254c25a23fe2d26b7113214b92bc3755f67c185488b8558bcfc2db52096",
+      "author_limitation": "Только учебный протокол; наблюдение учеником не проводилось. Нельзя поставить зачёт по текстовому ответу.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Две заранее согласованные точки и план компонентов, собственные записи и схематизация на месте, затем связь по записям. Есть прямой наблюдатель и перенос при недоступности; недопустима подмена Интернетом, фото или вымышленным отчётом. Никакого отбора образцов, копания или выхода за маршрут.",
+      "actual_assessment": false
+    },
+    {
+      "artifact": "g10-geography-practice-2881-conditions-same-site-observation",
+      "requirement": "g10-geo-result-observation-execution",
+      "area": "results",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "section": "125.5.3",
+      "kind": "field",
+      "verification": "teacher-observation",
+      "physical_pdf_pages": [
+        3077,
+        3078
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "artifact_sha256": "85722c37ab35b7ac40d0adc1f7817bba0e8a0415d7f8285ee206c36a62f38943",
+      "author_limitation": "Только учебный протокол; наблюдение учеником не проводилось. Нельзя поставить зачёт по текстовому ответу.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Два условно названных места и два согласованных срока, реальная фиксация признаков и условий, исходная таблица и сопоставление; учитель лично видит сбор. Одинаковое покрытие — разумный частичный контроль; формулировка не выдаёт освещённость за доказанную причину, «нет различия» принимается. Только разрешённое место, не трогать покрытие и перенос в плохую погоду.",
+      "actual_assessment": false
+    },
+    {
+      "artifact": "g11-geography-practice-2881-fixed-point-shade-repeat-observation",
+      "requirement": "g11-geo-result-observation-execution",
+      "area": "results",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "section": "125.5.4",
+      "kind": "field",
+      "verification": "teacher-observation",
+      "physical_pdf_pages": [
+        3080,
+        3080
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "artifact_sha256": "89a693f35c04fdb378dc8f42735c046214ac20d165da626a649d9ba76ca91f30",
+      "author_limitation": "Только учебный протокол; наблюдение учеником не проводилось. Нельзя поставить зачёт по текстовому ответу.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Реальные три серии у одной точки по тем же ориентирам, категориальная операционализация освещённости, облачность/время/неопределённость отслеживаются, заключение можно сверить с журналом. Прямой учительский контроль, запрет смотреть на Солнце и публиковать личные данные; протокол без исполнения явно не засчитывается.",
+      "actual_assessment": false
+    }
+  ],
+  "source_verification": {
+    "official_pdf_sha256": {
+      "33": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "34": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab"
+    },
+    "physical_pages": [
+      {
+        "register": 33,
+        "page": 4866
+      },
+      {
+        "register": 34,
+        "page": 3077
+      },
+      {
+        "register": 34,
+        "page": 3078
+      },
+      {
+        "register": 34,
+        "page": 3080
+      }
+    ],
+    "teacher_observation_protocol_only": true,
+    "actual_assessment": false,
+    "approved": false,
+    "git_changed": false
+  }
+}
