@@ -1,0 +1,547 @@
+{
+  "stage": "independent-exact-pass",
+  "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+  "items": [
+    {
+      "artifact": "g5-russian-result-closed-2839-contrast-link",
+      "checked_correct_text": "В первом — тропинка и дорожка, синонимы; во втором — пуст и полон, антонимы.",
+      "checked_correct_index": 2,
+      "solution_rationale": "«Тропинка» и «дорожка» в этом контексте называют один путь; «пуст» и «полон» называют противоположные состояния двора. «Двор — он» — другая связь: замена существительного местоимением.",
+      "artifact_sha256": "ec35b49a6d13f9c0abe23d7ae733ffd4878104597224ffaa19a6f6a58254a92c"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-doubt-consonant",
+      "checked_correct_text": "д",
+      "checked_correct_index": 0,
+      "solution_rationale": "В форме «пруды» после д слышится гласный ы: согласный не оглушается, и видно, что в «пруд» нужно писать д.",
+      "artifact_sha256": "4acc1327d0351def1469a1ab422dd5bb42b9e0219183e78b87e72e10a11eacf5"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-effective-not-showy",
+      "checked_correct_text": "эффективный",
+      "checked_correct_index": 1,
+      "solution_rationale": "«Эффективный» подчёркивает достигнутый результат. «Эффектный» и «эффектнейший» говорили бы о впечатлении, а «дефектный» — о недостатке.",
+      "artifact_sha256": "d895284738ba61b59b217c4bb8b8c2e5e4ff7508bf3b05546b3c12258a8af685"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-meaning-not-any-syllable",
+      "checked_correct_text": "Добавленная часть имеет значение небольшого размера и не делится дальше на значимые части.",
+      "checked_correct_index": 2,
+      "solution_rationale": "Суффикс -ик- добавляет значение небольшого предмета. По отдельности и и к не вносят в эту пару самостоятельных значений.",
+      "artifact_sha256": "569f45574a2d369b18a409bb2b2cdf8b603fc1745f2b3b612ffae7b8b2120803"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-garden-root",
+      "checked_correct_text": "-сад-",
+      "checked_correct_index": 0,
+      "solution_rationale": "«Сад» сохраняется во всех трёх словах и передаёт их общий смысл; -ов- и последующая часть есть не во всех примерах.",
+      "artifact_sha256": "786ae78f828ae6bfe4f592178f9e17aff640b90db949a5d99c2c3fea8b662dc7"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-entry-prefix",
+      "checked_correct_text": "пере-",
+      "checked_correct_index": 3,
+      "solution_rationale": "Сохраняется корень -пис-, а перед ним добавлена часть пере-. Выделять только некоторые её буквы нельзя.",
+      "artifact_sha256": "7e898adb58071323c4b63b5e647f768d5285d82a9f7dce4619f4734340372482"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-little-house-suffix",
+      "checked_correct_text": "-ик-",
+      "checked_correct_index": 1,
+      "solution_rationale": "В родственных «дом» и «домик» общий корень -дом-. Формы «домика», «домику» подтверждают, что -ик- входит в основу и не является окончанием.",
+      "artifact_sha256": "e8c4ac324fa31d2e1c170009f7584287139ea7ecd783d338dec7980d47a423fb"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-stem-of-the-letter",
+      "checked_correct_text": "книжк-",
+      "checked_correct_index": 2,
+      "solution_rationale": "Во всех названных формах общая часть — «книжк-». В форме «книжками» окончание -ами.",
+      "artifact_sha256": "2edf07a89a0b1734fc7a1aa2de18f1f89a355365642ff50a38e30ecc24caac62"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-draw-finish-aspect",
+      "checked_correct_text": "рисовать — несовершенный; нарисовать — совершенный",
+      "checked_correct_index": 0,
+      "solution_rationale": "«Рисовать» отвечает на «что делать?», «нарисовать» — на «что сделать?». Продолжительность действия сама по себе вид не определяет.",
+      "artifact_sha256": "836ffcfe45b3783feec64aeb8bcee3f96b478953785af2d1d9f0bfbf5f097b8d"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-return-form-postfix",
+      "checked_correct_text": "умыться — умыть",
+      "checked_correct_index": 3,
+      "solution_rationale": "В «умыться» есть -ся, а в «умыть» его нет. «Одеться» и «одеваться» обе возвратные формы.",
+      "artifact_sha256": "0abc3c5d6bc87b95133d20dd88d7b70492f50af202f0b9828881531dcb4e32a8"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-infinitive-cut-shape",
+      "checked_correct_text": "«Вырезать» — инфинитив, у него нет грамматических показателей лица, числа и времени.",
+      "checked_correct_index": 1,
+      "solution_rationale": "«Вырезать» — неопределённая форма. «Вырежем», «вырезал» и «вырежь» имеют другие грамматические значения и не являются инфинитивами.",
+      "artifact_sha256": "c45601aa15e9781434db85f07180a6b3013f0989982c3fb9b27b8bcefa686aa6"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-look-conjugation",
+      "checked_correct_text": "II спряжения: -ишь и -ят.",
+      "checked_correct_index": 2,
+      "solution_rationale": "В формах «глядишь» и «глядят» окончания -ишь и -ят. Они относятся к одной системе, II спряжению.",
+      "artifact_sha256": "92533cd77547eda97f869c08e0021ee1b9c0051d06ab29879dcef92dea01555c"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-paper-objects-generalization",
+      "checked_correct_text": "материалы",
+      "checked_correct_index": 0,
+      "solution_rationale": "Материалы — общее название картона, бумаги и ткани. «Коробке» обозначает место, а не весь перечень.",
+      "artifact_sha256": "9816c0ee2acc90b6e0d4bf35736b3aabf1ac08ab7defb96a6cb61e7e3b9b98a4"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-teacher-vocative",
+      "checked_correct_text": "Лена, передай мне лист, пожалуйста.",
+      "checked_correct_index": 3,
+      "solution_rationale": "Просьба «передай» адресована Лене. В остальных записях Лена — подлежащее, то есть названа как действующее лицо.",
+      "artifact_sha256": "50170418150e54255e97f05d040f21fe9111fd4b1902466a2e80d4bdee4c89eb"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-watchman-sentence-basis",
+      "checked_correct_text": "сторож закрыл",
+      "checked_correct_index": 1,
+      "solution_rationale": "Кто? — сторож; что сделал? — закрыл. Остальные слова распространяют предложение, но не входят в основу.",
+      "artifact_sha256": "38b9f9f0d78d10c0f342731766b237de27a228f6fc48bebb5456a623aa66c034"
+    }
+  ],
+  "independent_review": [
+    {
+      "requirement": "g5-russian-result-3-005",
+      "artifact": "g5-russian-result-closed-2839-contrast-link",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "clause_search_phrase": "слова, синонимы, антонимы",
+      "objective": "Распознать синонимы и антонимы как средства связи предложений.",
+      "artifact_sha256": "ec35b49a6d13f9c0abe23d7ae733ffd4878104597224ffaa19a6f6a58254a92c",
+      "candidate_hash": "ec35b49a6d13f9c0abe23d7ae733ffd4878104597224ffaa19a6f6a58254a92c",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 52, §19.11.4.3. «Тропинка — дорожка» в связи с продолжением пути — контекстные синонимы; «пуст — полон» — антонимы. Другие слова, включая пару «двор — он», не демонстрируют запрошенные связи.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "В первом — тропинка и дорожка, синонимы; во втором — пуст и полон, антонимы."
+    },
+    {
+      "requirement": "g5-russian-result-7-001",
+      "artifact": "g5-russian-result-closed-2839-doubt-consonant",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "clause_search_phrase": "Распознавать изученные орфограммы",
+      "objective": "Найти изученную орфограмму в слове.",
+      "artifact_sha256": "4acc1327d0351def1469a1ab422dd5bb42b9e0219183e78b87e72e10a11eacf5",
+      "candidate_hash": "4acc1327d0351def1469a1ab422dd5bb42b9e0219183e78b87e72e10a11eacf5",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 53, §19.11.4.7. Буква д проверяется формой «пруды» с последующим гласным; п, р и у не являются проверяемым парным согласным на конце корня.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "д"
+    },
+    {
+      "requirement": "g5-russian-result-8-007",
+      "artifact": "g5-russian-result-closed-2839-effective-not-showy",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "правильно употреблять слова-паронимы",
+      "objective": "Выбрать из паронимов слово, соответствующее контексту.",
+      "artifact_sha256": "d895284738ba61b59b217c4bb8b8c2e5e4ff7508bf3b05546b3c12258a8af685",
+      "candidate_hash": "d895284738ba61b59b217c4bb8b8c2e5e4ff7508bf3b05546b3c12258a8af685",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/meta/effektivnyy",
+        "https://gramota.ru/meta/effektnyy"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.8. Нужный смысл — достижение результата («эффективный»); «эффектный» и его превосходная форма обозначают впечатление, «дефектный» — недостаток. Условие прямо разводит нужные паронимы.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "эффективный"
+    },
+    {
+      "requirement": "g5-russian-result-9-001",
+      "artifact": "g5-russian-result-closed-2839-meaning-not-any-syllable",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "Характеризовать морфему как минимальную значимую единицу языка",
+      "objective": "Пояснить, чем значимая морфема отличается от последовательности звуков без собственного значения.",
+      "artifact_sha256": "569f45574a2d369b18a409bb2b2cdf8b603fc1745f2b3b612ffae7b8b2120803",
+      "candidate_hash": "569f45574a2d369b18a409bb2b2cdf8b603fc1745f2b3b612ffae7b8b2120803",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.9. Суффикс -ик- добавляет уменьшительное значение; в данном слове отдельные и/к его не несут. Ни число звуков, ни слог/ударение не определяют морфему.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Добавленная часть имеет значение небольшого размера и не делится дальше на значимые части."
+    },
+    {
+      "requirement": "g5-russian-result-9-002",
+      "artifact": "g5-russian-result-closed-2839-garden-root",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "Распознавать морфемы в слове",
+      "objective": "Найти корень слова.",
+      "artifact_sha256": "786ae78f828ae6bfe4f592178f9e17aff640b90db949a5d99c2c3fea8b662dc7",
+      "candidate_hash": "786ae78f828ae6bfe4f592178f9e17aff640b90db949a5d99c2c3fea8b662dc7",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.9. Общая и семантически связанная часть «сад», «садовый», «садовник» — -сад-. Другие ответы либо обрезают, либо добавляют необщие части.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "-сад-"
+    },
+    {
+      "requirement": "g5-russian-result-9-003",
+      "artifact": "g5-russian-result-closed-2839-entry-prefix",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "Распознавать морфемы в слове",
+      "objective": "Найти приставку слова.",
+      "artifact_sha256": "7e898adb58071323c4b63b5e647f768d5285d82a9f7dce4619f4734340372482",
+      "candidate_hash": "7e898adb58071323c4b63b5e647f768d5285d82a9f7dce4619f4734340372482",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.9. Сравнение с «писать» показывает пере- перед неизменным корнем -пис-. П- и пер- неполные, -пис- корень.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "пере-"
+    },
+    {
+      "requirement": "g5-russian-result-9-004",
+      "artifact": "g5-russian-result-closed-2839-little-house-suffix",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "Распознавать морфемы в слове",
+      "objective": "Найти суффикс слова.",
+      "artifact_sha256": "e8c4ac324fa31d2e1c170009f7584287139ea7ecd783d338dec7980d47a423fb",
+      "candidate_hash": "e8c4ac324fa31d2e1c170009f7584287139ea7ecd783d338dec7980d47a423fb",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.9. Дом-ик-∅ / дом-ик-а / дом-ик-у: -ик- сохраняется при изменении окончания и образует новое слово; остальные части неверно иссекают суффикс или включают часть корня.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "-ик-"
+    },
+    {
+      "requirement": "g5-russian-result-9-006",
+      "artifact": "g5-russian-result-closed-2839-stem-of-the-letter",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.9",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "clause_search_phrase": "выделять основу",
+      "objective": "Выделить основу слова.",
+      "artifact_sha256": "2edf07a89a0b1734fc7a1aa2de18f1f89a355365642ff50a38e30ecc24caac62",
+      "candidate_hash": "2edf07a89a0b1734fc7a1aa2de18f1f89a355365642ff50a38e30ecc24caac62",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/koren"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 54, §19.11.4.9. Книжк-а, книжк-е, книжк-ами показывают основу книжк- и окончание -ами. Другие ответы урезают основу или включают окончание.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "книжк-"
+    },
+    {
+      "requirement": "g5-russian-result-13-005",
+      "artifact": "g5-russian-result-closed-2839-draw-finish-aspect",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "clause_search_phrase": "Различать глаголы совершенного и несовершенного вида",
+      "objective": "Различить совершенный и несовершенный вид.",
+      "artifact_sha256": "836ffcfe45b3783feec64aeb8bcee3f96b478953785af2d1d9f0bfbf5f097b8d",
+      "candidate_hash": "836ffcfe45b3783feec64aeb8bcee3f96b478953785af2d1d9f0bfbf5f097b8d",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/glagol"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 55, §19.11.4.13. Рисовать — что делать?, несовершенный; нарисовать — что сделать?, совершенный. Возможность закончить или длительность действия не являются определяющими признаками.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "рисовать — несовершенный; нарисовать — совершенный"
+    },
+    {
+      "requirement": "g5-russian-result-13-006",
+      "artifact": "g5-russian-result-closed-2839-return-form-postfix",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "clause_search_phrase": "возвратные и невозвратные",
+      "objective": "Различить возвратную и невозвратную форму.",
+      "artifact_sha256": "0abc3c5d6bc87b95133d20dd88d7b70492f50af202f0b9828881531dcb4e32a8",
+      "candidate_hash": "0abc3c5d6bc87b95133d20dd88d7b70492f50af202f0b9828881531dcb4e32a8",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/glagol"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 55, §19.11.4.13. Искомый порядок умыться — умыть; -ся присутствует только в первом. Остальные пары дают обратный порядок, две возвратные или две невозвратные формы.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "умыться — умыть"
+    },
+    {
+      "requirement": "g5-russian-result-13-007",
+      "artifact": "g5-russian-result-closed-2839-infinitive-cut-shape",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "clause_search_phrase": "Называть грамматические свойства инфинитива",
+      "objective": "Распознать инфинитив и охарактеризовать его грамматические признаки.",
+      "artifact_sha256": "c45601aa15e9781434db85f07180a6b3013f0989982c3fb9b27b8bcefa686aa6",
+      "candidate_hash": "c45601aa15e9781434db85f07180a6b3013f0989982c3fb9b27b8bcefa686aa6",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/glagol"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 55, §19.11.4.13. Вырезать — инфинитив, не выражающий лица, числа или времени. Вырежем — будущее изъявительное, вырезал — прошедшее, вырежь — повелительное; приведённые утверждения в других вариантах не делают их инфинитивами.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "«Вырезать» — инфинитив, у него нет грамматических показателей лица, числа и времени."
+    },
+    {
+      "requirement": "g5-russian-result-13-008",
+      "artifact": "g5-russian-result-closed-2839-look-conjugation",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.13",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        55,
+        55
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=55",
+      "clause_search_phrase": "Определять спряжение глагола",
+      "objective": "Определить спряжение глагола.",
+      "artifact_sha256": "92533cd77547eda97f869c08e0021ee1b9c0051d06ab29879dcef92dea01555c",
+      "candidate_hash": "92533cd77547eda97f869c08e0021ee1b9c0051d06ab29879dcef92dea01555c",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/glagol"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 55, §19.11.4.13. Из личных форм извлекаются ударные -ишь и -ят, однозначно II спряжение; -еть в данном случае не заменяет личных окончаний. Карточка объясняет правило, вопрос применяет его к конкретному глаголу.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "II спряжения: -ишь и -ят."
+    },
+    {
+      "requirement": "g5-russian-result-14-005",
+      "artifact": "g5-russian-result-closed-2839-paper-objects-generalization",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.14",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "с обобщающим словом при однородных членах",
+      "objective": "Распознать обобщающее слово при однородных членах.",
+      "artifact_sha256": "9816c0ee2acc90b6e0d4bf35736b3aabf1ac08ab7defb96a6cb61e7e3b9b98a4",
+      "candidate_hash": "9816c0ee2acc90b6e0d4bf35736b3aabf1ac08ab7defb96a6cb61e7e3b9b98a4",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 56, §19.11.4.14. «Материалы» обобщает ряд «картон, бумага и ткань». Коробка обозначает место, а картон и ткань — отдельные виды.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "материалы"
+    },
+    {
+      "requirement": "g5-russian-result-14-006",
+      "artifact": "g5-russian-result-closed-2839-teacher-vocative",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.14",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "обращением, распознавать предложения",
+      "objective": "Отличить обращение от члена предложения.",
+      "artifact_sha256": "50170418150e54255e97f05d040f21fe9111fd4b1902466a2e80d4bdee4c89eb",
+      "candidate_hash": "50170418150e54255e97f05d040f21fe9111fd4b1902466a2e80d4bdee4c89eb",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 56, §19.11.4.14. В «Лена, передай мне лист, пожалуйста» «Лена» называет адресата, не действующее подлежащее; в других предложениях это подлежащее при сказуемом третьего лица.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Лена, передай мне лист, пожалуйста."
+    },
+    {
+      "requirement": "g5-russian-result-14-011",
+      "artifact": "g5-russian-result-closed-2839-watchman-sentence-basis",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.14",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "clause_search_phrase": "определять главные (грамматическую основу)",
+      "objective": "Найти грамматическую основу.",
+      "artifact_sha256": "38b9f9f0d78d10c0f342731766b237de27a228f6fc48bebb5456a623aa66c034",
+      "candidate_hash": "38b9f9f0d78d10c0f342731766b237de27a228f6fc48bebb5456a623aa66c034",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/chleny-predlozheniya-grammaticheskaya-osnova-klassifikatsiya-predlozheniy-po-kolichestvu-grammaticheskikh-osnov"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО №370, физ. с. 56, §19.11.4.14. «Сторож закрыл» — подлежащее и сказуемое. Калитку — дополнение; медленно и за окном — обстоятельства, не главные члены.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "сторож закрыл"
+    }
+  ]
+}
