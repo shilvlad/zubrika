@@ -1,0 +1,188 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g10-history-advanced-fop-1752-pacific-consultation-and-league",
+      "sha256": "d45238347bc28297bd4ebfd3f5747e9279ad0668d5943a930752fc5724915884",
+      "requirement": "g10-hist-adv-content-washington-league",
+      "section": "122.6.1.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2909",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1922v01/d15",
+        "https://www.un.org/unispal/en/document/auto-insert-199451"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-new-deal-three-instruments",
+      "sha256": "d0786ba3bc4942397e3fe8409b2a53ebeb95e4a2b82e970c80afb1bb9ea26090",
+      "requirement": "g10-hist-adv-content-new-deal-instruments",
+      "section": "122.6.1.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2910",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/tennessee-valley-authority-act",
+        "https://archive.fdic.gov/view/fdic/250",
+        "https://www.archives.gov/milestone-documents/social-security-act"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-nep-tax-market-and-state",
+      "sha256": "11a6fce041ce36fadf95aa6c6aa11b841f70bf40921abf854a877cd6fbd59c46",
+      "requirement": "g10-hist-adv-content-nep-mixed-economy",
+      "section": "122.6.2.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2914",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/354761",
+        "https://tile.loc.gov/storage-services/master/frd/frdcstdy/so/sovietunioncount00zick/sovietunioncount00zick.pdf#page=152"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-mass-school-coverage-and-aims",
+      "sha256": "9f35a9dde4ad630e921a8cc34fd6327b6f89755427772889aa70de44da36837b",
+      "requirement": "g10-hist-adv-content-mass-education-soviet",
+      "section": "122.6.2.3.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2916",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/352290",
+        "https://docs.historyrussia.org/ru/nodes/136713"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-recognition-and-party-network",
+      "sha256": "e4c23893be921190b755db6d59b009603b25c64a6f387c0ef848d2d87aa15961",
+      "requirement": "g10-hist-adv-content-diplomatic-recognition-and-comintern",
+      "section": "122.6.2.3.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2916",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1933v02/d585",
+        "https://docs.historyrussia.org/ru/nodes/151812"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-hemingway-and-dada-distinct-responses",
+      "sha256": "2af81bac366cd82de06621ae97e89afead141100a86fecbdcc17742b69f3ca3c",
+      "requirement": "g10-hist-adv-content-lost-generation-and-avant-garde",
+      "section": "122.6.1.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2911",
+      "source_urls": [
+        "https://loc.gov/exhibits/america-reads/1900-to-1949.html",
+        "https://www.moma.org/collection/works/37013/"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-fop-1752-yalta-voting-potsdam-administration",
+      "sha256": "28be29cc5fc7b902e2fb379d74fd049641741929af9c38e8ef9c5caad3621b5f",
+      "requirement": "g10-hist-adv-content-yalta-potsdam-outcomes",
+      "section": "122.6.1.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2911",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1945Malta/d501",
+        "https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1383"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-postwar-three-dynamics",
+      "sha256": "458ddbf946fbf2bcf3da86926b00801e320af006d8958b1b068c0319af30f18a",
+      "requirement": "g11-hist-adv-content-postwar-period-drivers",
+      "section": "122.7.1.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2919",
+      "source_urls": [
+        "https://science.nasa.gov/mission/tiros/",
+        "https://digitallibrary.un.org/record/206145",
+        "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/doppelte-staatsgruendung-1949/"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-european-markets-and-national-health",
+      "sha256": "e4a5cdd621fdb2bb8eab04dbd8dc14b3020221177f240b386f24f807b3c4da20",
+      "requirement": "g11-hist-adv-content-europe-integration-institutions",
+      "section": "122.7.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2920",
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=legissum%3Axy0022",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=URISERV%3Axy0023",
+        "https://www.legislation.gov.uk/ukpga/1946/81/pdfs/ukpga_19460081_en.pdf#page=5"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-three-west-europe-policy-functions",
+      "sha256": "2c0bea46a1319988ac927d7f3d37ee3771f1942c4a4d3e3f44cf19f8df5015b8",
+      "requirement": "g11-hist-adv-content-west-europe-social-state",
+      "section": "122.7.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2920",
+      "source_urls": [
+        "https://www.legislation.gov.uk/ukpga/1946/81/pdfs/ukpga_19460081_en.pdf#page=5",
+        "https://www.archives.gov/milestone-documents/marshall-plan",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=legissum%3Axy0022"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-apartheid-registration-election-and-rights",
+      "sha256": "efd2bab213bb13cbea673c25575647fe7f368f7514d4cf782c25c85ff2c24c1e",
+      "requirement": "g11-hist-adv-content-apartheid-and-institutions",
+      "section": "122.7.1.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2921",
+      "source_urls": [
+        "https://www.gov.za/documents/population-registration-act-repeal-act-11-may-2015-0922",
+        "https://www.gov.za/ve/issues/milestones-20-years-freedom",
+        "https://www.gov.za/documents/constitution/chapter-2-bill-rights"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-weather-observation-versus-information",
+      "sha256": "f21da28a614ad6728b5ffab3718112d569a7e9e133d12c91aee98dbec4366bfb",
+      "requirement": "g11-hist-adv-content-postwar-scientific-fields",
+      "section": "122.7.1.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2922",
+      "source_urls": [
+        "https://science.nasa.gov/mission/tiros/",
+        "https://archives.web.cern.ch/web_archives"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-johnson-health-reagan-tax",
+      "sha256": "8604d6c995923b4d621d2a347e5a728288d407b407e87a00528f39d44f456e70",
+      "requirement": "g11-hist-adv-content-us-economic-policy-shifts",
+      "section": "122.7.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2920",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg286.pdf#page=1",
+        "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-un-continuity-and-european-admission",
+      "sha256": "7288f01a21d6916212e9be53daafb61e97da226a2ae7d65945f647cb0f23b188",
+      "requirement": "g11-hist-adv-content-diplomatic-state-succession",
+      "section": "122.7.2.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2927",
+      "source_urls": [
+        "https://www.un.org/en/about-us/member-states/russian-federation",
+        "https://www.coe.int/en/web/execution/russian-federation",
+        "https://pace.coe.int/en/files/13932/html"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-constitutional-ballot-and-two-chambers",
+      "sha256": "bc1e2dc33723df1dbaef261ff029373fd429e79686288a8612afe9f8846c6b30",
+      "requirement": "g11-hist-adv-content-constitution-plebiscite",
+      "section": "122.7.2.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2927",
+      "source_urls": [
+        "https://www.prlib.ru/item/1919213",
+        "https://www.prlib.ru/history/619802"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-fop-1752-urban-sdg-interdependent-needs",
+      "sha256": "e32beea023dec6582da0e032033909ffcaf77405a0cbae1b30734f2c0a67be78",
+      "requirement": "g11-hist-adv-content-global-problems-interdependence",
+      "section": "122.7.1.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2922",
+      "source_urls": [
+        "https://sdgs.un.org/2030agenda",
+        "https://sdgs.un.org/goals/goal11",
+        "https://www.un.org/en/desa/2018-revision-world-urbanization-prospects"
+      ]
+    }
+  ]
+}
