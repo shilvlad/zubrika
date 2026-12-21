@@ -1,0 +1,130 @@
+{
+  "stage": "contextual-exclusions-not-an-import-package",
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "school_year": "2026/27",
+  "entries": [
+    {
+      "grade": 10,
+      "level": "advanced",
+      "section": "122.6.2.2.6",
+      "pdf_pages": [
+        2914,
+        2914
+      ],
+      "scope": "entire-section",
+      "period": "1914–1922",
+      "readiness": "requires-region-specific-sources",
+      "covered": false
+    },
+    {
+      "grade": 10,
+      "level": "advanced",
+      "section": "122.6.2.3.5",
+      "pdf_pages": [
+        2917,
+        2917
+      ],
+      "scope": "entire-section",
+      "period": "1920–1930-е гг.",
+      "readiness": "requires-region-specific-sources",
+      "covered": false
+    },
+    {
+      "grade": 10,
+      "level": "advanced",
+      "section": "122.6.2.4.5",
+      "pdf_pages": [
+        2919,
+        2919
+      ],
+      "scope": "entire-section",
+      "period": "1941–1945",
+      "readiness": "requires-region-specific-sources",
+      "covered": false
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.2.1",
+      "pdf_pages": [
+        2923,
+        2923
+      ],
+      "scope": "local-tail-only",
+      "period": "1945 — начало 1950-х",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 9
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.2.2",
+      "pdf_pages": [
+        2924,
+        2924
+      ],
+      "scope": "local-tail-only",
+      "period": "1953–1964",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 13
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.2.3",
+      "pdf_pages": [
+        2925,
+        2925
+      ],
+      "scope": "local-tail-only",
+      "period": "1964–1985",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 10
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.2.4",
+      "pdf_pages": [
+        2926,
+        2926
+      ],
+      "scope": "local-tail-only",
+      "period": "1985–1991",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 14
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.3.1",
+      "pdf_pages": [
+        2928,
+        2928
+      ],
+      "scope": "local-tail-only",
+      "period": "1992–1999",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 12
+    },
+    {
+      "grade": 11,
+      "level": "advanced",
+      "section": "122.7.2.3.2",
+      "pdf_pages": [
+        2930,
+        2930
+      ],
+      "scope": "local-tail-only",
+      "period": "2000 — начало 2020-х",
+      "readiness": "requires-region-specific-sources",
+      "covered": false,
+      "paragraph_index": 19
+    }
+  ]
+}

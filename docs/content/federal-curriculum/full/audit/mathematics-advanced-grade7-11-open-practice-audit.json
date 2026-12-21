@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "stage": "author-audit-not-independent-review",
+  "school_year": "2026/27",
+  "baseline_commit": "2795cb80e3462d3a27bfec86843e4dcf32fa5206",
+  "grade_counts": {
+    "7": 2,
+    "8": 3,
+    "9": 2,
+    "10": 2,
+    "11": 3
+  },
+  "candidate_requirements": 12,
+  "existing_practice_count": 179,
+  "merged_practice_count": 191,
+  "new_reviewed_links": 0,
+  "checks": [
+    "Каждая работа самостоятельна: все данные и соглашения заданы; геометрические задания не требуют приложенного чужого изображения.",
+    "Каждая кандидатская привязка соответствует одному действующему атому с совпадением класса, уровня, пункта и типа; обе дельты атомов уже были в репозитории на baseline.",
+    "Проверка validate_atomic и validate_practice отдельно и в объединении; 80 прежних reviewed links не менялись.",
+    "Проверены ветвления, арифметика, многочлен, распределение, комплексные корни и геометрия, векторное произведение и суммы квадратов; доказательства пересмотрены автором по шагам.",
+    "Три пункта рубрики можно оценивать по одному баллу; корректные равносильные решения и обоснования допустимы. Нужна независимая проверка перед добавлением reviewed."
+  ],
+  "items": [
+    {
+      "id": "g7-mathematics-advanced-practice-sign-split-modulus",
+      "section": "147.4.2.3",
+      "candidate_requirements": [
+        "g7-math-advanced-content-linear-modulus-split"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-exterior-angles-hexagon",
+      "section": "147.5.2.3",
+      "candidate_requirements": [
+        "g7-math-advanced-content-exterior-polygon-angle-sum"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-recover-fraction-quotient",
+      "section": "147.4.3.2",
+      "candidate_requirements": [
+        "g8-math-advanced-content-fraction-polynomial-part"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-midpoint-perimeter-varignon",
+      "section": "147.5.3.1",
+      "candidate_requirements": [
+        "g8-math-advanced-content-varignon-theorem"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-school-exhibits-union",
+      "section": "147.6.3",
+      "candidate_requirements": [
+        "g8-math-advanced-content-set-inclusion-exclusion-count"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-zero-parameter-inequality",
+      "section": "147.4.4.3",
+      "candidate_requirements": [
+        "g9-math-advanced-content-linear-inequality-parameter-threshold"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-three-neighbor-progression-laws",
+      "section": "147.4.4.5",
+      "candidate_requirements": [
+        "g9-math-advanced-content-progression-neighbor-properties"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-tangent-point-and-slope",
+      "section": "112.7.2.4",
+      "candidate_requirements": [
+        "g10-math-advanced-content-tangent-equation-point-slope"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-merge-probabilities-under-square",
+      "section": "112.9.2",
+      "candidate_requirements": [
+        "g10-math-advanced-content-random-variable-transform-collapse"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-cube-roots-negative-eight",
+      "section": "112.7.3.1",
+      "candidate_requirements": [
+        "g11-math-advanced-content-complex-roots-polygon"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-cross-product-swap-check",
+      "section": "112.8.3.2",
+      "candidate_requirements": [
+        "g11-math-advanced-content-cross-product-oriented-normal"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-compare-fit-squared-errors",
+      "section": "112.9.3",
+      "candidate_requirements": [
+        "g11-math-advanced-content-least-squares-candidate-line"
+      ],
+      "verification": "rubric"
+    }
+  ]
+}

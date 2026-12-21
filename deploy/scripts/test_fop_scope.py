@@ -181,7 +181,13 @@ class ScopeTests(unittest.TestCase):
         ten, eleven = (tracks[("history", grade, "advanced")] for grade in (10, 11))
         self.assertEqual(len(ten["references_not_atomized"]["regional"]), 3)
         self.assertEqual(len(eleven["unnumbered_regional_slots"]), 6)
-        self.assertIn("122.7.2.2.1", {r["section"] for r in eleven["references_not_atomized"]["content"]})
+        parent = "122.7.2.2.1"
+        self.assertIn(parent, {r["parent_section"] for r in eleven["unnumbered_regional_slots"]})
+        national = [r for r in eleven["unverified_requirements"]
+                    if r["area"] == "content" and r["section"] == parent]
+        self.assertTrue(national)
+        self.assertTrue(all(r["kind"] != "local-study" and
+                            r["locator"]["paragraph_index"] < 9 for r in national))
         slots["entries"][0]["parent_section"] = "122.6.2.2.6"
         with self.assertRaisesRegex(InvalidScope, "invalid regional text slot"):
             validate_regional_text_slots(numbered, slots)

@@ -51858,6 +51858,3134 @@
           "objective": "Сравнить две кандидатные прямые регрессии по сумме квадратов вертикальных остатков над одними и теми же данными."
         }
       ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-modern-periodization",
+          "kind": "knowledge",
+          "objective": "Сопоставлять основания периодизации Новейшего времени и объяснять, почему границы периода у разных авторов не совпадают.",
+          "locator": {
+            "reference": "122.6.1.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.2",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-industry-urbanization",
+          "kind": "knowledge",
+          "objective": "Связывать технологические новшества, концентрацию производства и изменения в социальной структуре.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-labor-social-democracy",
+          "kind": "knowledge",
+          "objective": "Объяснять связь новых условий труда с формированием профессиональных союзов и социалистических партий.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-imperial-national-interest",
+          "kind": "knowledge",
+          "objective": "Сопоставлять имперские, националистические и колониальные интересы держав накануне войны.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-war-alliance-system",
+          "kind": "knowledge",
+          "objective": "Различать долгосрочные причины мировой войны, союзнические обязательства и политические решения.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-war-propaganda",
+          "kind": "knowledge",
+          "objective": "Сопоставлять назначение мобилизационной пропаганды и свидетельства о повседневности фронта и тыла.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-war-economy",
+          "kind": "knowledge",
+          "objective": "Различать формы государственного регулирования экономики и распределения ресурсов в воюющих странах.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-us-entry-armistice",
+          "kind": "knowledge",
+          "objective": "Связывать изменение состава коалиций и внутреннее истощение держав с дипломатическим завершением войны.",
+          "locator": {
+            "reference": "122.6.1.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-wilson-peace-settlement",
+          "kind": "knowledge",
+          "objective": "Сопоставлять программу Вильсона с решениями Парижской конференции и мандатной системой.",
+          "locator": {
+            "reference": "122.6.1.3.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-washington-league",
+          "kind": "knowledge",
+          "objective": "Различать региональные задачи Вашингтонской конференции и коллективные функции Лиги Наций.",
+          "locator": {
+            "reference": "122.6.1.3.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-empire-fragmentation-map",
+          "kind": "map",
+          "objective": "Показывать на карте распад империй и объяснять связь новых границ с национальными и революционными движениями.",
+          "locator": {
+            "reference": "122.6.1.3.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2909,
+              2909
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.2",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-socialist-and-labor-rise",
+          "kind": "knowledge",
+          "objective": "Сопоставлять рост влияния профсоюзов и социалистических партий с послевоенными требованиями реформ.",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-italian-fascist-state",
+          "kind": "knowledge",
+          "objective": "Объяснять общественные предпосылки итальянского фашизма и способы политического подчинения представительных институтов.",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-credit-boom-depression",
+          "kind": "knowledge",
+          "objective": "Прослеживать связь кредитного подъёма, спада производства и занятости во время межвоенного кризиса.",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-alternative-crisis-policies",
+          "kind": "knowledge",
+          "objective": "Сопоставлять демократические и авторитарные стратегии выхода из кризиса по роли государства и институтов.",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-new-deal-instruments",
+          "kind": "knowledge",
+          "objective": "Различать экономическую, финансовую и социальную составляющие «Нового курса».",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-popular-fronts",
+          "kind": "knowledge",
+          "objective": "Сравнивать программы и состав антифашистских коалиций и Народных фронтов в межвоенной Европе.",
+          "locator": {
+            "reference": "122.6.1.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.3",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-kemal-reforms",
+          "kind": "knowledge",
+          "objective": "Разграничивать образование Турецкой Республики и её преобразования в праве, культуре и управлении.",
+          "locator": {
+            "reference": "122.6.1.3.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-interwar-asia-comparison",
+          "kind": "knowledge",
+          "objective": "Сопоставлять национальные и социальные преобразования в Китае, Индии и других странах Азии.",
+          "locator": {
+            "reference": "122.6.1.3.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.4",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-mexican-revolution-reforms",
+          "kind": "knowledge",
+          "objective": "Связывать Мексиканскую революцию с реформами собственности и общественных институтов.",
+          "locator": {
+            "reference": "122.6.1.3.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-latin-america-dependency",
+          "kind": "knowledge",
+          "objective": "Сопоставлять реформаторские и революционные движения Латинской Америки с экономической зависимостью региона.",
+          "locator": {
+            "reference": "122.6.1.3.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.5",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-dawes-young-locarno",
+          "kind": "knowledge",
+          "objective": "Различать задачи репарационных планов Дауэса и Юнга и договорённостей Локарно.",
+          "locator": {
+            "reference": "122.6.1.3.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-collective-security-failure",
+          "kind": "knowledge",
+          "objective": "Сопоставлять проекты коллективной безопасности, политику уступок и дипломатические последствия агрессии.",
+          "locator": {
+            "reference": "122.6.1.3.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2910,
+              2910
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.3.6",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-interwar-inventions-society",
+          "kind": "knowledge",
+          "objective": "Связывать научные открытия и развитие коммуникаций с переменами труда и быта.",
+          "locator": {
+            "reference": "122.6.1.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-lost-generation-and-avant-garde",
+          "kind": "knowledge",
+          "objective": "Различать литературные и художественные способы осмысления войны и опыт «потерянного поколения».",
+          "locator": {
+            "reference": "122.6.1.3.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-culture-public-opinion",
+          "kind": "knowledge",
+          "objective": "Объяснять роль массовой культуры и государственных институтов в формировании общественного мнения.",
+          "locator": {
+            "reference": "122.6.1.3.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.1.4",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-second-war-causal-models",
+          "kind": "knowledge",
+          "objective": "Сопоставлять дипломатические, экономические и идеологические объяснения возникновения Второй мировой войны.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-aid-and-coalition-documents",
+          "kind": "knowledge",
+          "objective": "Различать цели договоров о помощи и политический смысл Декларации Объединённых Наций.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-occupation-holocaust-context",
+          "kind": "knowledge",
+          "objective": "Отличать дискриминационные институты, геноцид и принудительный труд; оценивать источники с точки зрения опыта пострадавших.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civilian-resistance-context",
+          "kind": "knowledge",
+          "objective": "Сопоставлять формы гражданской солидарности, сопротивления и сотрудничества при оккупации без обсуждения способов действий.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-turning-point-international-effects",
+          "kind": "knowledge",
+          "objective": "Объяснять, как изменение общего баланса сил отражалось на дипломатии союзников и перспективах оккупированных стран.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-yalta-potsdam-outcomes",
+          "kind": "knowledge",
+          "objective": "Сопоставлять решения Ялтинской и Потсдамской конференций по послевоенным границам и международным институтам.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-postwar-justice-comparison",
+          "kind": "knowledge",
+          "objective": "Сравнивать задачи послевоенных трибуналов и значение формирования международно-правовой ответственности.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-pacific-war-political-effects",
+          "kind": "knowledge",
+          "objective": "Различать гуманитарные и политические последствия завершения мировой войны в Восточной Азии.",
+          "locator": {
+            "reference": "122.6.1.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2911,
+              2911
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-russian-periodization-1914-45",
+          "kind": "knowledge",
+          "objective": "Сопоставлять периодизацию отечественных процессов 1914–1945 годов с мировой и выделять особые для России рубежи.",
+          "locator": {
+            "reference": "122.6.2.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.2.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-russian-wwi-diplomatic-context",
+          "kind": "knowledge",
+          "objective": "Характеризовать внешнеполитические цели России и изменения её положения в союзной системе во время мировой войны.",
+          "locator": {
+            "reference": "122.6.2.2.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wwi-russian-economic-mobilization",
+          "kind": "knowledge",
+          "objective": "Сопоставлять роль государственных органов и общественных организаций в обеспечении экономики и населения.",
+          "locator": {
+            "reference": "122.6.2.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wwi-russian-provisioning",
+          "kind": "knowledge",
+          "objective": "Сопоставлять карточное распределение, благотворительность и добровольную помощь как ответы на социальные нужды.",
+          "locator": {
+            "reference": "122.6.2.2.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wwi-russian-legitimacy",
+          "kind": "knowledge",
+          "objective": "Прослеживать связь экономического кризиса, сообщений с фронта и изменения доверия к власти.",
+          "locator": {
+            "reference": "122.6.2.2.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.2.2",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-revolution-1917-22-concept",
+          "kind": "knowledge",
+          "objective": "Объяснять, на каком основании революцию, Гражданскую войну и послевоенное государственное строительство рассматривают как связанный период.",
+          "locator": {
+            "reference": "122.6.2.2.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-revolution-structural-drivers",
+          "kind": "knowledge",
+          "objective": "Различать политические, социальные, региональные и экономические предпосылки кризиса империи.",
+          "locator": {
+            "reference": "122.6.2.2.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2912,
+              2912
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-rival-revolution-institutions",
+          "kind": "knowledge",
+          "objective": "Сопоставлять легитимность, программы и социальную опору органов власти, возникших в 1917 году.",
+          "locator": {
+            "reference": "122.6.2.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2912,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.2.3",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-soviet-decrees-and-doctrine",
+          "kind": "knowledge",
+          "objective": "Различать идеологическое обоснование власти и содержание первых декретов.",
+          "locator": {
+            "reference": "122.6.2.2.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-constituent-assembly-closure",
+          "kind": "knowledge",
+          "objective": "Объяснять политическое значение созыва и прекращения работы Учредительного собрания.",
+          "locator": {
+            "reference": "122.6.2.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-soviet-state-apparatus",
+          "kind": "knowledge",
+          "objective": "Сопоставлять функции советских органов и новых учреждений ранней РСФСР.",
+          "locator": {
+            "reference": "122.6.2.2.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-rsfsr-constitution",
+          "kind": "knowledge",
+          "objective": "Связывать устройство власти и классификацию гражданских прав с положениями Конституции РСФСР 1918 года.",
+          "locator": {
+            "reference": "122.6.2.2.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.2.4",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-soviet-power-local-center",
+          "kind": "knowledge",
+          "objective": "Сопоставлять способы политического оформления советской власти в центре и разных регионах по типу институтов.",
+          "locator": {
+            "reference": "122.6.2.2.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civil-war-social-cost",
+          "kind": "knowledge",
+          "objective": "Сопоставлять объяснения Гражданской войны и анализировать её общественные и демографические последствия.",
+          "locator": {
+            "reference": "122.6.2.2.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-requisition-and-mobilization",
+          "kind": "knowledge",
+          "objective": "Сравнивать продразвёрстку и прочие меры военного коммунизма по их воздействию на город и деревню.",
+          "locator": {
+            "reference": "122.6.2.2.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civil-war-regional-politics",
+          "kind": "knowledge",
+          "objective": "Сопоставлять национальные движения и политические проекты на Украине, Кавказе и других окраинах.",
+          "locator": {
+            "reference": "122.6.2.2.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2913,
+              2913
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civil-war-end-and-migration",
+          "kind": "knowledge",
+          "objective": "Различать причины политического исхода войны и её последствия для дипломатии, экономики и эмиграции.",
+          "locator": {
+            "reference": "122.6.2.2.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2913,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.2.5",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-revolution-cultural-testimony",
+          "kind": "knowledge",
+          "objective": "Использовать «Несвоевременные мысли» Горького для анализа полемики о революции и сравнивать их с решениями власти в сфере культуры.",
+          "locator": {
+            "reference": "122.6.2.2.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civil-war-living-conditions",
+          "kind": "knowledge",
+          "objective": "Сопоставлять способы повседневного выживания населения города и деревни в годы войны.",
+          "locator": {
+            "reference": "122.6.2.2.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-children-and-postwar-society",
+          "kind": "knowledge",
+          "objective": "Связывать массовую детскую беспризорность с хозяйственным и семейным кризисом и анализировать социальные меры.",
+          "locator": {
+            "reference": "122.6.2.2.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.3.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-nep-war-damage",
+          "kind": "knowledge",
+          "objective": "Сопоставлять последствия демографических потерь, разрушения хозяйства и социальной напряжённости при переходе к миру.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-nep-mixed-economy",
+          "kind": "knowledge",
+          "objective": "Объяснять, как продналог, рынок и государственное регулирование сочетались в экономике НЭПа.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-union-federal-architecture",
+          "kind": "knowledge",
+          "objective": "Сопоставлять проекты союзного устройства и дальнейшую практику национально-государственного строительства.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-one-party-system",
+          "kind": "knowledge",
+          "objective": "Различать институциональное оформление однопартийной системы и внутрипартийное соперничество.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2914,
+              2914
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-nep-urban-welfare",
+          "kind": "knowledge",
+          "objective": "Сопоставлять положение рабочих и других городских групп с учётом государственной социальной политики.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2914,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-nep-rural-stratification",
+          "kind": "knowledge",
+          "objective": "Объяснять состав и различия сельских групп и учитывать политический смысл официальных категорий.",
+          "locator": {
+            "reference": "122.6.2.3.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.3.2",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-planning-and-industrialization",
+          "kind": "knowledge",
+          "objective": "Сопоставлять хозяйственную логику пятилетнего планирования и прежней смешанной экономики.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-collectivization-and-famine",
+          "kind": "knowledge",
+          "objective": "Различать цели коллективизации и её последствия для хозяйства, продовольствия, семей и местных сообществ.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-five-year-projects-map",
+          "kind": "map",
+          "objective": "Показывать на карте размещение основных строек и изменение промышленной географии СССР.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g10-hist-adv-content-modernization-tradeoffs",
+          "kind": "knowledge",
+          "objective": "Сопоставлять показатели промышленного роста с социальными и хозяйственными издержками.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-personality-cult",
+          "kind": "knowledge",
+          "objective": "Разграничивать публичные формы культа личности и устройство административного контроля.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-repressions-social-and-legal",
+          "kind": "knowledge",
+          "objective": "Сопоставлять официальные обвинения с правовыми и общественными последствиями репрессий без реконструкции насилия.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-soviet-social-mobility",
+          "kind": "knowledge",
+          "objective": "Различать социальную мобильность, массовые организации и решения национальной политики.",
+          "locator": {
+            "reference": "122.6.2.3.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.3.3",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-nep-city-village-everyday",
+          "kind": "knowledge",
+          "objective": "Сопоставлять повышение разнообразия быта в годы НЭПа и его неодинаковое влияние на город и село.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2915,
+              2915
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-labor-discipline-discourse",
+          "kind": "knowledge",
+          "objective": "Сопоставлять официальное описание трудовой дисциплины и общественных настроений со свидетельствами повседневности.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-proletkult-nep-culture",
+          "kind": "knowledge",
+          "objective": "Различать Пролеткульт, коммерческие формы культуры НЭПа и государственную культурную политику.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-new-soviet-person",
+          "kind": "knowledge",
+          "objective": "Анализировать способы изображения «нового человека» и коллективизма в культурных источниках.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-mass-education-soviet",
+          "kind": "knowledge",
+          "objective": "Различать расширение массового обучения и изменение его идейных и социальных целей.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-soviet-emigre-arts",
+          "kind": "knowledge",
+          "objective": "Сопоставлять советское искусство 1930-х и культурную жизнь русской эмиграции.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-research-institutions-thirties",
+          "kind": "knowledge",
+          "objective": "Связывать изменение структуры Академии наук и исследовательских учреждений с государственными приоритетами.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-thirties-everyday-gaps",
+          "kind": "knowledge",
+          "objective": "Соотносить материалы о потреблении, жилье и социальных различиях с условиями повседневной жизни 1930-х.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-traditional-values-shift",
+          "kind": "knowledge",
+          "objective": "Объяснять изменение отношения государства к семье и традиционным ценностям в середине 1930-х.",
+          "locator": {
+            "reference": "122.6.2.3.3",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.3.4",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-diplomatic-recognition-and-comintern",
+          "kind": "knowledge",
+          "objective": "Различать государственную дипломатию СССР и деятельность Коминтерна как каналы международного влияния.",
+          "locator": {
+            "reference": "122.6.2.3.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2916,
+              2916
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-soviet-collective-security",
+          "kind": "knowledge",
+          "objective": "Сравнивать дипломатические проекты коллективной безопасности и ограничивавшие их разногласия.",
+          "locator": {
+            "reference": "122.6.2.3.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2916,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-prewar-treaty-consequences",
+          "kind": "knowledge",
+          "objective": "Сопоставлять договорные решения и территориальные изменения непосредственно перед вступлением СССР в войну с Германией.",
+          "locator": {
+            "reference": "122.6.2.3.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.4.1",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-early-war-government-reorganization",
+          "kind": "knowledge",
+          "objective": "Характеризовать чрезвычайное административное управление и мобилизацию экономики в начале войны.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-moscow-social-significance",
+          "kind": "knowledge",
+          "objective": "Объяснять политическое и общественное значение обороны Москвы без реконструкции боевых действий.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-leningrad-civilian-history",
+          "kind": "knowledge",
+          "objective": "Оценивать свидетельства о повседневности населения блокированного Ленинграда и мерах гражданской помощи.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-evacuation-capacity",
+          "kind": "knowledge",
+          "objective": "Сопоставлять перемещение предприятий и населения с изменением производственных возможностей тыла.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-occupation-civilian-rules",
+          "kind": "knowledge",
+          "objective": "Различать институциональные формы оккупационной политики и их последствия для гражданского населения.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-civilian-solidarity-occupation",
+          "kind": "knowledge",
+          "objective": "Характеризовать общественное и нравственное значение помощи преследуемым и гражданского сопротивления.",
+          "locator": {
+            "reference": "122.6.2.4.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.4.2",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-stalingrad-global-position",
+          "kind": "knowledge",
+          "objective": "Объяснять влияние Сталинграда на международное положение и оценки союзников.",
+          "locator": {
+            "reference": "122.6.2.4.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2917,
+              2917
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-leningrad-blockade-relief",
+          "kind": "knowledge",
+          "objective": "Характеризовать гуманитарное значение облегчения и прекращения блокады.",
+          "locator": {
+            "reference": "122.6.2.4.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-kursk-initiative",
+          "kind": "knowledge",
+          "objective": "Объяснять общеполитическое значение перелома после Курской битвы.",
+          "locator": {
+            "reference": "122.6.2.4.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-occupation-resistance-institutions",
+          "kind": "knowledge",
+          "objective": "Различать общественную поддержку сопротивления и положение населения на оккупированных территориях.",
+          "locator": {
+            "reference": "122.6.2.4.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-collaboration-accountability",
+          "kind": "knowledge",
+          "objective": "Сопоставлять правовые и общественные подходы к оценке сотрудничества с оккупационными властями.",
+          "locator": {
+            "reference": "122.6.2.4.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.4.3",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-wartime-labor-social-groups",
+          "kind": "knowledge",
+          "objective": "Сравнивать вклад разных социальных и возрастных групп в работу советского тыла.",
+          "locator": {
+            "reference": "122.6.2.4.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wartime-daily-life",
+          "kind": "knowledge",
+          "objective": "Соотносить письма, дневники и хозяйственные документы с различными сторонами повседневности войны.",
+          "locator": {
+            "reference": "122.6.2.4.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wartime-cultural-forms",
+          "kind": "knowledge",
+          "objective": "Сопоставлять задачи художественных форм военного времени и значение документальных источников о культуре.",
+          "locator": {
+            "reference": "122.6.2.4.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-lend-lease-and-allied-diplomacy",
+          "kind": "knowledge",
+          "objective": "Различать материальную помощь, дипломатические обязательства и разногласия союзников.",
+          "locator": {
+            "reference": "122.6.2.4.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.6.2.4.4",
+      "requirements": [
+        {
+          "id": "g10-hist-adv-content-liberated-soviet-communities",
+          "kind": "knowledge",
+          "objective": "Характеризовать возобновление гражданской жизни и управления после прекращения оккупации советских территорий.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2918,
+              2918
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-liberated-european-societies",
+          "kind": "knowledge",
+          "objective": "Сопоставлять общественные и политические последствия освобождения стран Восточной и Центральной Европы.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-european-war-settlement",
+          "kind": "knowledge",
+          "objective": "Различать окончание войны в Европе и последовавшие международные решения по Германии.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-wartime-economy-assessment",
+          "kind": "knowledge",
+          "objective": "Сопоставлять вклад производственных возможностей, мобилизации и общественного труда в исход войны.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-allied-conferences-settlement",
+          "kind": "knowledge",
+          "objective": "Различать военное сотрудничество коалиции и договорённости союзников о послевоенном устройстве.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-asian-1945-impact",
+          "kind": "knowledge",
+          "objective": "Характеризовать изменения государственных границ и политических отношений в Азии по завершении войны.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-san-francisco-un",
+          "kind": "knowledge",
+          "objective": "Объяснять значение конференции в Сан-Франциско и различать функции главных органов ООН.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g10-hist-adv-content-war-loss-and-memory",
+          "kind": "knowledge",
+          "objective": "Сопоставлять демографические, экономические, юридические и мемориальные последствия войны.",
+          "locator": {
+            "reference": "122.6.2.4.4",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.1",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-postwar-period-drivers",
+          "kind": "knowledge",
+          "objective": "Сопоставлять научно-технические преобразования, деколонизацию и системное противостояние как разные процессы послевоенного мира.",
+          "locator": {
+            "reference": "122.7.1.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2919,
+              2919
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.2",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-european-blocs-origins",
+          "kind": "knowledge",
+          "objective": "Различать публичные декларации и решения, закрепившие разделение послевоенной Европы.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-american-growth-rights",
+          "kind": "knowledge",
+          "objective": "Сопоставлять послевоенный рост США с движениями против дискриминации и ограничениями гражданских свобод.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-us-economic-policy-shifts",
+          "kind": "knowledge",
+          "objective": "Сопоставлять государственные экономические и социальные приоритеты американских администраций разных периодов.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-west-europe-social-state",
+          "kind": "knowledge",
+          "objective": "Сопоставлять восстановление, социальные реформы и интеграцию западноевропейских стран.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-europe-integration-institutions",
+          "kind": "knowledge",
+          "objective": "Различать цели европейских интеграционных институтов и национальных правительств.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-east-europe-transition",
+          "kind": "knowledge",
+          "objective": "Сопоставлять развитие социалистических институтов, кризисы и постсоциалистические преобразования Центральной и Восточной Европы.",
+          "locator": {
+            "reference": "122.7.1.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.3",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-asian-independence-pathways",
+          "kind": "knowledge",
+          "objective": "Сопоставлять политические пути освобождения стран Восточной, Южной и Юго-Восточной Азии.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-china-development-shifts",
+          "kind": "knowledge",
+          "objective": "Различать изменения китайской политики от революционного преобразования институтов до рыночных реформ.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-japan-reconstruction-model",
+          "kind": "knowledge",
+          "objective": "Связывать послевоенные институциональные преобразования Японии с её экономическим ростом.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2920,
+              2920
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-turkey-iran-development",
+          "kind": "knowledge",
+          "objective": "Сопоставлять характер политической модернизации в Турции и Иране.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2920,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-middle-east-statehood-and-peace",
+          "kind": "knowledge",
+          "objective": "Различать этапы государственного строительства, международного признания и дипломатического урегулирования на Ближнем Востоке.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-africa-independence-map",
+          "kind": "map",
+          "objective": "Показывать на карте этапы деколонизации Тропической и Южной Африки и объяснять несинхронность процессов.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g11-hist-adv-content-apartheid-and-institutions",
+          "kind": "knowledge",
+          "objective": "Связывать ликвидацию апартеида с изменением правовых и общественных институтов.",
+          "locator": {
+            "reference": "122.7.1.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.4",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-latin-america-development-models",
+          "kind": "knowledge",
+          "objective": "Сопоставлять импортозамещение, аграрные преобразования и последующие модели экономического развития.",
+          "locator": {
+            "reference": "122.7.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-latin-america-regime-comparison",
+          "kind": "knowledge",
+          "objective": "Сопоставлять революционные, авторитарные и демократические преобразования Латинской Америки по правам и государственным институтам.",
+          "locator": {
+            "reference": "122.7.1.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.5",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-cold-war-periods",
+          "kind": "knowledge",
+          "objective": "Различать этапы блокового противостояния и методы международного урегулирования его кризисов.",
+          "locator": {
+            "reference": "122.7.1.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-detente-agreements",
+          "kind": "knowledge",
+          "objective": "Сопоставлять соглашения периода разрядки по кругу участников, предмету переговоров и последствиям.",
+          "locator": {
+            "reference": "122.7.1.5",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-end-of-detente",
+          "kind": "knowledge",
+          "objective": "Связывать возвращение международной напряжённости с конфликтом в Афганистане и различать это от позднейшего возобновления переговоров.",
+          "locator": {
+            "reference": "122.7.1.5",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-post-cold-war-international-order",
+          "kind": "knowledge",
+          "objective": "Сопоставлять объяснения однополярности и многополярности с решениями международных организаций и изменениями союзов.",
+          "locator": {
+            "reference": "122.7.1.5",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2921,
+              2921
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.6",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-postwar-scientific-fields",
+          "kind": "knowledge",
+          "objective": "Различать основные направления послевоенных научных исследований и общественное значение их результатов.",
+          "locator": {
+            "reference": "122.7.1.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2921,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-postwar-work-daily-life",
+          "kind": "knowledge",
+          "objective": "Характеризовать влияние технологических изменений на труд, образование и потребление.",
+          "locator": {
+            "reference": "122.7.1.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-late-modern-culture-styles",
+          "kind": "knowledge",
+          "objective": "Различать направления искусства и формы массовой культуры второй половины XX — начала XXI века.",
+          "locator": {
+            "reference": "122.7.1.6",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.1.7",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-global-problems-interdependence",
+          "kind": "knowledge",
+          "objective": "Различать экологические, демографические и социальные вызовы и оценивать взаимозависимость решений.",
+          "locator": {
+            "reference": "122.7.1.7",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-globalization-integration",
+          "kind": "knowledge",
+          "objective": "Сопоставлять процессы региональной интеграции и глобализации с задачами государств по сохранению автономии.",
+          "locator": {
+            "reference": "122.7.1.7",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.1",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-soviet-russian-periodization",
+          "kind": "knowledge",
+          "objective": "Сопоставлять политические, общественные и хозяйственные основания выделения периодов отечественной истории после войны.",
+          "locator": {
+            "reference": "122.7.2.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.2.1",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-postwar-soviet-demography",
+          "kind": "knowledge",
+          "objective": "Различать экономические, демографические и политические последствия победы для послевоенного СССР.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-reconstruction-allocation",
+          "kind": "knowledge",
+          "objective": "Сопоставлять приоритеты восстановления промышленности, сельского хозяйства и социальной сферы.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-consumer-market-and-money",
+          "kind": "knowledge",
+          "objective": "Объяснять связь денежной реформы, потребительского рынка и отмены карточного распределения.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2922,
+              2922
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-postwar-administrative-controls",
+          "kind": "knowledge",
+          "objective": "Сопоставлять государственные институты и идеологический контроль и объяснять политический смысл репрессий.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2922,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-postwar-labor-and-culture",
+          "kind": "knowledge",
+          "objective": "Характеризовать ограничения трудовых прав и автономии науки и культуры в послевоенном СССР.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-postwar-soviet-diplomacy",
+          "kind": "knowledge",
+          "objective": "Связывать расширение международного влияния СССР с договорным урегулированием и оформлением новой системы международных отношений.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-nato-and-soviet-bloc",
+          "kind": "knowledge",
+          "objective": "Различать функции новых блоковых институтов и их роль в холодной войне.",
+          "locator": {
+            "reference": "122.7.2.2.1",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.2.2",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-post-stalin-succession",
+          "kind": "knowledge",
+          "objective": "Соотносить борьбу за руководство после смерти Сталина с изменением политического курса.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-thaw-policy-and-rehabilitation",
+          "kind": "knowledge",
+          "objective": "Различать идейную критику культа личности, реабилитацию и пределы изменения политических институтов.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-soviet-thaw-cultural-space",
+          "kind": "knowledge",
+          "objective": "Сопоставлять новые формы публичности и сохранявшиеся ограничения культурного пространства.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-khrushchev-economic-priorities",
+          "kind": "knowledge",
+          "objective": "Сопоставлять заявленные цели роста благосостояния и хозяйственные результаты политики.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-soviet-science-organization",
+          "kind": "knowledge",
+          "objective": "Объяснять, как изменения организации исследований и научной инфраструктуры отразились на производстве.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-sovnarkhozy",
+          "kind": "knowledge",
+          "objective": "Различать отраслевую и территориальную организацию управления промышленностью.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2923,
+              2923
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-thaw-social-mobility",
+          "kind": "knowledge",
+          "objective": "Объяснять изменения профессионального состава, образования и социальной структуры при ускоренном развитии городов.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-communism-program-and-reality",
+          "kind": "knowledge",
+          "objective": "Сопоставлять обещания XXII съезда КПСС с наблюдаемыми изменениями государственных институтов и быта.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-thaw-social-programs",
+          "kind": "knowledge",
+          "objective": "Сопоставлять последствия жилищных, образовательных и иных социальных программ для разных групп.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-peaceful-coexistence",
+          "kind": "knowledge",
+          "objective": "Сопоставлять инициативы мирного сосуществования и противоречия блокового соперничества.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-end-of-thaw",
+          "kind": "knowledge",
+          "objective": "Объяснять политические и хозяйственные противоречия, ограничившие реформы конца оттепели.",
+          "locator": {
+            "reference": "122.7.2.2.2",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.2.3",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-brezhnev-institutional-shift",
+          "kind": "knowledge",
+          "objective": "Связывать приход Брежнева с изменением политической повестки и практики управления.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-kosygin-incentives",
+          "kind": "knowledge",
+          "objective": "Сопоставлять инструменты экономических реформ 1960-х и результаты их применения в промышленности и сельском хозяйстве.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-late-soviet-welfare-gaps",
+          "kind": "knowledge",
+          "objective": "Оценивать различия между социальными гарантиями, доступом к благам и уровнем снабжения.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-brezhnev-research-priorities",
+          "kind": "knowledge",
+          "objective": "Соотносить развитие университетов и науки с крупными научно-техническими проектами.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2924,
+              2924
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-late-soviet-culture-everyday",
+          "kind": "knowledge",
+          "objective": "Сопоставлять культурную и повседневную жизнь по официальным и личным источникам.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2924,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-developed-socialism-and-dissent",
+          "kind": "knowledge",
+          "objective": "Различать идеи развитого социализма, религиозную среду и гражданские формы несогласия.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-soviet-detente-limitations",
+          "kind": "knowledge",
+          "objective": "Сопоставлять итоги разрядки, сотрудничества и новых международных кризисов в советской внешней политике.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-brezhnev-historical-assessments",
+          "kind": "knowledge",
+          "objective": "Различать оценку Брежнева современниками и позднейшую историческую интерпретацию с опорой на основания источника.",
+          "locator": {
+            "reference": "122.7.2.2.3",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.2.4",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-early-eighties-soviet-slowdown",
+          "kind": "knowledge",
+          "objective": "Связывать кризисные тенденции с замедлением экономики и изменением стратегии государственной политики.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-perestroika-initial-measures",
+          "kind": "knowledge",
+          "objective": "Различать ранние административные преобразования и попытки реформирования хозяйственной системы.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-glasnost-and-public-sphere",
+          "kind": "knowledge",
+          "objective": "Сопоставлять расширение публичной дискуссии, политизацию культурной жизни и рост общественных инициатив.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-new-thinking-diplomacy",
+          "kind": "knowledge",
+          "objective": "Различать принципы нового мышления и последствия конкретных международных соглашений.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2925,
+              2925
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-party-conference-and-reforms",
+          "kind": "knowledge",
+          "objective": "Связывать XIX партийную конференцию и конституционную реформу с изменением выборных институтов.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2925,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-national-movements-sovereignty",
+          "kind": "knowledge",
+          "objective": "Различать требования культурной самостоятельности, суверенитета и выхода из СССР.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-article-six-multiparty",
+          "kind": "knowledge",
+          "objective": "Объяснять последствия отмены шестой статьи Конституции и изменения политической системы.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-union-treaty-projects",
+          "kind": "knowledge",
+          "objective": "Сопоставлять планы обновления федерации и центробежные интересы союзных республик.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-economic-crisis-union",
+          "kind": "knowledge",
+          "objective": "Связывать кризис снабжения и финансов с ограничениями согласованных экономических решений.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-rationing-evidence",
+          "kind": "knowledge",
+          "objective": "Соотносить документы о карточном снабжении со свидетельствами повседневного дефицита.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-market-transition-projects",
+          "kind": "knowledge",
+          "objective": "Сопоставлять проекты отказа от планового хозяйства по масштабу, последовательности и распределению полномочий.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-dissolution-documents",
+          "kind": "knowledge",
+          "objective": "Различать политические кризисы 1991 года, документы о прекращении существования СССР и создание СНГ.",
+          "locator": {
+            "reference": "122.7.2.2.4",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              2926,
+              2926
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.3.1",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-yeltsin-economic-transition",
+          "kind": "knowledge",
+          "objective": "Сопоставлять цели правительства и общественные ожидания при начале рыночных реформ.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-constitutional-crisis-causes",
+          "kind": "knowledge",
+          "objective": "Различать социально-экономические предпосылки и институциональные причины конституционного кризиса.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-constitution-plebiscite",
+          "kind": "knowledge",
+          "objective": "Объяснять связь голосования по проекту Конституции и переустройства представительных органов.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-federation-and-intergroup-relations",
+          "kind": "knowledge",
+          "objective": "Оценивать роль федеративных механизмов, диалога и правового урегулирования в межгрупповых отношениях.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-default-and-stabilization",
+          "kind": "knowledge",
+          "objective": "Отличать причины и последствия дефолта 1998 года от последующих стабилизационных решений.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-economic-structure-nineties",
+          "kind": "knowledge",
+          "objective": "Связывать изменение промышленной структуры с динамикой экспорта и зависимостью от сырьевых доходов.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-reform-distributional-effects",
+          "kind": "knowledge",
+          "objective": "Сопоставлять последствия реформ для занятости, доходов и общественных настроений.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-russian-speaking-communities",
+          "kind": "knowledge",
+          "objective": "Характеризовать правовое и общественное положение русскоязычных общин в новых государствах бывшего СССР.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2927,
+              2927
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-diplomatic-state-succession",
+          "kind": "knowledge",
+          "objective": "Различать международно-правовую преемственность России и дипломатические приоритеты её правительства в 1990-х.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              2927,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-civil-society-and-parties",
+          "kind": "knowledge",
+          "objective": "Различать формирование партий, парламентских институтов и автономных общественных организаций.",
+          "locator": {
+            "reference": "122.7.2.3.1",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.7.2.3.2",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-early-2000s-institutions",
+          "kind": "knowledge",
+          "objective": "Соотносить изменения федеральных институтов, государственной политики и экономических приоритетов начала 2000-х.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-modernization-medvedev",
+          "kind": "knowledge",
+          "objective": "Сопоставлять заявленные цели модернизации с документированными решениями периода президентства Медведева.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-state-development-after-2012",
+          "kind": "knowledge",
+          "objective": "Различать этапы политических реформ и социально-экономических приоритетов России после 2012 года.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-social-strata-and-mobility",
+          "kind": "knowledge",
+          "objective": "Объяснять формирование новых социальных групп и выделять источники социальной мобильности.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-population-statistics",
+          "kind": "knowledge",
+          "objective": "Анализировать динамику продолжительности жизни и демографии с учётом различий показателей и периодов.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2928,
+              2928
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-digitization-and-inequality",
+          "kind": "knowledge",
+          "objective": "Связывать изменения повседневности, качества услуг и социальной дифференциации с распространением цифровых технологий.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-consumption-and-leisure",
+          "kind": "knowledge",
+          "objective": "Сопоставлять изменения бытового потребления и досуга с развитием глобальных коммуникаций.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-foreign-policy-purposes",
+          "kind": "knowledge",
+          "objective": "Различать внешнеполитические цели и инструменты России на рубеже веков.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-foreign-policy-concepts",
+          "kind": "knowledge",
+          "objective": "Рассматривать государственные концепции внешней политики как источники заявленных приоритетов, а не доказательство их выполнения.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-cis-integration",
+          "kind": "knowledge",
+          "objective": "Сопоставлять механизмы интеграции на постсоветском пространстве и интересы отдельных государств.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-relations-west-institutions",
+          "kind": "knowledge",
+          "objective": "Различать межгосударственные отношения с США и ЕС и форматы участия России в общеевропейских институтах.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 12,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-ukraine-documents-and-humanitarian-issues",
+          "kind": "knowledge",
+          "objective": "Сопоставлять международно-правовые, дипломатические и гуманитарные документы по событиям с 2014 года, отделяя факт принятия документа от заявлений сторон.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 13,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-pandemic-policy",
+          "kind": "knowledge",
+          "objective": "Сопоставлять общественные, санитарные и хозяйственные аспекты противодействия пандемии по датированным документам.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 14,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-religion-science-culture-transformation",
+          "kind": "knowledge",
+          "objective": "Сопоставлять институциональные изменения в российской науке, культуре и религиозной жизни на рубеже веков.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 15,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-media-internet-public-sphere",
+          "kind": "knowledge",
+          "objective": "Объяснять, как развитие СМИ и Интернета изменило общественную коммуникацию и доступ к информации.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 16,
+            "pdf_pages": [
+              2929,
+              2929
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-confessions-civic-role",
+          "kind": "knowledge",
+          "objective": "Различать общественную деятельность конфессий и государственные институты регулирования религиозной сферы.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 17,
+            "pdf_pages": [
+              2929,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-contemporary-arts-public",
+          "kind": "knowledge",
+          "objective": "Сопоставлять тенденции современного искусства и формы взаимодействия культурных институтов с аудиторией.",
+          "locator": {
+            "reference": "122.7.2.3.2",
+            "paragraph_index": 18,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "area": "content",
+      "section": "122.8",
+      "requirements": [
+        {
+          "id": "g11-hist-adv-content-review-ancient-context",
+          "kind": "knowledge",
+          "objective": "Связывать историю обществ, существовавших на территории современной России до образования Руси, с общеевразийским контекстом.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-review-comparative-context",
+          "kind": "knowledge",
+          "objective": "Сопоставлять синхронные процессы истории России и зарубежных стран и объяснять причины общего и различного в их развитии.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-review-rus-to-state",
+          "kind": "knowledge",
+          "objective": "Различать возникновение Руси, политическую самостоятельность земель и формирование единого Российского государства в хронологической системе повторения.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-review-tsardom",
+          "kind": "knowledge",
+          "objective": "Обобщать преобразования институтов управления и сословных отношений России XVI–XVII веков.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-review-empire-origins",
+          "kind": "knowledge",
+          "objective": "Связывать изменение системы управления, общественного устройства и внешней политики с формированием империи в конце XVII–XVIII веке.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g11-hist-adv-content-review-late-empire",
+          "kind": "knowledge",
+          "objective": "Сопоставлять реформы и политические, общественные и хозяйственные преобразования империи XIX — начала XX века до 1914 года.",
+          "locator": {
+            "reference": "122.8",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              2930,
+              2930
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
     }
   ]
 }
