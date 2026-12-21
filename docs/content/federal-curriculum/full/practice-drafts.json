@@ -15557,6 +15557,24 @@
       "candidate_requirements": [
         "g9-phy-adv-r-13-plot-and-conclude"
       ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1129-trihedral-obtuse-dihedral",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.8.2.1",
+      "kind": "written",
+      "prompt": "В невырожденном трёхгранном угле с рёбрами OA, OB, OC даны ∠AOB=60°, ∠AOC=60°, ∠BOC=90°. Найди косинус внутреннего двугранного угла φ между гранями AOB и AOC при ребре OA. Запиши точное значение самого угла через arccos и объясни, острый он или тупой.",
+      "rubric": [
+        "Применена теорема cos∠BOC=cos∠AOB·cos∠AOC+sin∠AOB·sin∠AOC·cosφ; допустим эквивалентный вывод через проекции на плоскость, перпендикулярную OA.",
+        "Из 0=1/4+3cosφ/4 следует cosφ=−1/3. Поскольку внутренний двугранный угол лежит в интервале (0;180°), получаем φ=arccos(−1/3) (приблизительно 109,47°, если дать оценку). Отрицательный косинус означает, что угол тупой."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-trihedral-cosine-law"
+      ]
     }
   ]
 }
