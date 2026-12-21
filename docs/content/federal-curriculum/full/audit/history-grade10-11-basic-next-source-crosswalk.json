@@ -1,0 +1,282 @@
+[
+  {
+    "artifact": "g10-history-practice-source2-fireside-bank-claim",
+    "requirement": "g10-hist-res-fact-vs-opinion",
+    "objective": "Отделить проверяемое утверждение о факте 1914–1945 годов от мнения автора.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.4",
+    "clause_search_phrase": "факты и мнения",
+    "physical_pdf_page": 2853,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+    "historical_sources": [
+      {
+        "title": "UC Santa Barbara: текст первого банковского радиообращения, 12.03.1933",
+        "url": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking"
+      },
+      {
+        "title": "Президентская библиотека Франклина Рузвельта, банковский кризис",
+        "url": "https://www.fdrlibrary.org/banking-curriculum-hub"
+      },
+      {
+        "title": "GovInfo, прокламация 2039 о временной приостановке банковских операций",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1689.pdf"
+      }
+    ],
+    "candidate_digest": "9755044a7241ecd4cfa16273df67b7a3cf0fe2f385b4f05d1ab79a9c00aa97b0",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g10-history-practice-source2-ilo-hours-with-exceptions",
+    "requirement": "g10-hist-res-summarise-evidence",
+    "objective": "Обобщить относящиеся к вопросу исторические сведения 1914–1945 годов, не стирая существенных исключений.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.4",
+    "clause_search_phrase": "обобщать историческую информацию",
+    "physical_pdf_page": 2854,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+    "historical_sources": [
+      {
+        "title": "МОТ, Конвенция № 1 (1919), ст. 2",
+        "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A12100%3A0%3A%3ANO%3A%3AP12100_ILO_CODE%3AC001"
+      }
+    ],
+    "candidate_digest": "cb327d0addbed2000398a0151a370460828f72ab00fba2448778a20e839a808c",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g10-history-practice-source2-weimar-signed-copy-date-place",
+    "requirement": "g10-hist-res-written-date-place",
+    "objective": "Определить по признакам время и место создания письменного источника 1914–1945 годов.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "время и место его создания",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Бундесархив, подписанный экземпляр Веймарской конституции, август 1919",
+        "url": "https://weimar.bundesarchiv.de/WEIMAR/DE/Content/Dokumente-zur-Zeitgeschichte/1919-08-11_Verfassung.html"
+      }
+    ],
+    "candidate_digest": "debd619e3685da4aa6025f52d38a3e95c8120f8a9b91d7248155174807debf4e",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g10-history-practice-source2-tva-law-topic-purpose",
+    "requirement": "g10-hist-res-written-topic-and-purpose",
+    "objective": "Определить, о чём и для чего создан письменный документ 1914–1945 годов, с опорой на его признаки.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "с точки зрения его темы, цели",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Национальный архив США, Tennessee Valley Authority Act, 1933, преамбула и §10",
+        "url": "https://www.archives.gov/milestone-documents/tennessee-valley-authority-act"
+      }
+    ],
+    "candidate_digest": "3a7d9fedc0d8a2a3d7739d0ead62f8eaf363145eea4e59a0426b830a47c3e8b7",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g10-history-practice-source2-ekco-streamlined-radio-object",
+    "requirement": "g10-hist-res-object-function-and-date",
+    "objective": "Установить возможное назначение и исторический период гражданского предмета по контексту.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "определять утилитарное",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Science Museum Group, каталожная карточка радиоприёмника Ekco AD65",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8356281/ekco-ad65-radio-receiver"
+      },
+      {
+        "title": "Cooper Hewitt, каталожный комментарий к шкале и корпусу модели AD65",
+        "url": "https://www.cooperhewitt.org/2019/04/17/radio-in-the-round/"
+      }
+    ],
+    "candidate_digest": "fa5f42cb7b6bd1e0b709257ec86a265dc1b199bbbdd854f9b694014fc0941923",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g10-history-practice-source2-penicillin-finding-to-medicine",
+    "requirement": "g10-hist-res-cause-effect-chain",
+    "objective": "Построить и объяснить причинно-следственную связь между явлениями 1914–1945 годов по имеющимся данным.",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.5.5",
+    "clause_search_phrase": "устанавливать причинно-следственные",
+    "physical_pdf_page": 2854,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+    "historical_sources": [
+      {
+        "title": "Оксфордский университет, архивная история исследования пенициллина",
+        "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/"
+      }
+    ],
+    "candidate_digest": "4cea489c846fb4a82bf8300852ceb76ba50546b0d939791bfdf5c150c0f72fa3",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-interstate-description-or-explanation",
+    "requirement": "g11-hist-res-description-vs-explanation",
+    "objective": "Различить описание хода события с 1945 года до начала XXI века и объяснение его причин или значения.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.4",
+    "clause_search_phrase": "описания и объяснения",
+    "physical_pdf_page": 2860,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+    "historical_sources": [
+      {
+        "title": "Национальный архив США, закон о межштатных дорогах, 1956 и исторический обзор",
+        "url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+      }
+    ],
+    "candidate_digest": "196361aec3702caa286f6617ff50ae4571f7d7d607e10a9b39069482b1cf4e90",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-ilo-equal-value-main-idea",
+    "requirement": "g11-hist-res-written-key-information",
+    "objective": "Выделить главную мысль и отличить существенные сведения от дополнительных в письменном источнике 1945–2022 годов.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "основной мысли, основной и дополнительной информации",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "МОТ, Конвенция № 100 (1951), ст. 1–2",
+        "url": "https://www.ilo.org/resource/other/c100-equal-remuneration-convention-1951"
+      }
+    ],
+    "candidate_digest": "7c7e439a54363853eb05ab07ffea9d1fccde8ed41b245f161bf2a9555c349073",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-world-heritage-state-evidence",
+    "requirement": "g11-hist-res-written-evidence-in-dispute",
+    "objective": "Использовать проверяемые сведения письменного источника с 1945 года до начала XXI века как аргумент, обозначив предел вывода.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "использовать исторические письменные источники",
+    "physical_pdf_page": 2862,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2862",
+    "historical_sources": [
+      {
+        "title": "Центр Всемирного наследия ЮНЕСКО, Конвенция 1972 г., ст. 4 и 6",
+        "url": "https://whc.unesco.org/en/conventiontext/"
+      }
+    ],
+    "candidate_digest": "d74f0cb036fafaab61241595c76ed973cdd095c8ef462159f7193a51974e7a8f",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-civil-rights-check-study-summary",
+    "requirement": "g11-hist-res-source-check-against-study",
+    "objective": "Сопоставить сообщение источника с 1945 года до начала XXI века с учебным текстом и определить, совпадает ли его смысл.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "соотносить содержание исторического источника",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "Национальный архив США, Civil Rights Act, 1964, §201",
+        "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+      }
+    ],
+    "candidate_digest": "9a54f4d354a8f4c153684c911378b14dd543e99ec6bf7e47cfb8fffa57ce11fa",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-montreal-protocol-effects-hypothesis",
+    "requirement": "g11-hist-res-possible-effects-hypothesis",
+    "objective": "Предложить и обосновать гипотезу о возможном последствии события с 1945 года до начала XXI века, отличая её от установленного факта.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.5",
+    "clause_search_phrase": "делать предположения о возможных причинах (предпосылках) и последствиях",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "Секретариат ООН по озону, Монреальский протокол и мониторинг",
+        "url": "https://ozone.unep.org/treaties/montreal-protocol"
+      }
+    ],
+    "candidate_digest": "e0fa8bc12c4ebc438f22370320c8863b67fdb297678d48bea3ee8ca439872fe3",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  },
+  {
+    "artifact": "g11-history-practice-source2-early-bird-civilian-object",
+    "requirement": "g11-hist-res-object-function-and-date",
+    "objective": "Установить возможное назначение и исторический период гражданского предмета по контексту.",
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "kind": "written",
+    "area": "results",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "определять утилитарное",
+    "physical_pdf_page": 2862,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2862",
+    "historical_sources": [
+      {
+        "title": "Смитсоновский институт, каталог Satellite, Communications, Intelsat 1 (Early Bird)",
+        "url": "https://access.si.edu/object/nasm_A20220420000"
+      },
+      {
+        "title": "Смитсоновский институт, история программы Intelsat I в карточке отдельной масштабной модели",
+        "url": "https://access.si.edu/object/nasm_A19750767000"
+      }
+    ],
+    "candidate_digest": "c4c5dc3dc2c5bd5b631564e6351806ddd157fa88f076f88697f7d5b8df380ba3",
+    "ref": "917d86146281137455a61df0307a22ecdaad55cc"
+  }
+]

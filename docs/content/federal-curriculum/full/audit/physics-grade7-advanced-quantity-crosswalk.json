@@ -1,0 +1,110 @@
+[
+  {
+    "requirement": "g7-phy-adv-c-154-3-1-units-scales",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-1-units-scales",
+    "section": "154.3.1",
+    "area": "content",
+    "physical_pdf_page": 5007,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5007",
+    "artifact_sha256": "55800d487f593b32e1696adb4179ee6af57d9e5bfbae641f361ef3cf1722ffc6"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-1-scientific-method",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-1-scientific-method",
+    "section": "154.3.1",
+    "area": "content",
+    "physical_pdf_page": 5007,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5007",
+    "artifact_sha256": "12b63dbe8ca2ba214ab6e9841e7f02aba752fb732163481f3c163f23cf0cfa8f"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-2-states-water",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-2-states-water",
+    "section": "154.3.2",
+    "area": "content",
+    "physical_pdf_page": 5008,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5008",
+    "artifact_sha256": "c23177588e709ff0f1a4977351bd8bec860cd0d25e1bd1106bcaed38584895e1"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-3-inertia-density",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-3-inertia-density",
+    "section": "154.3.3",
+    "area": "content",
+    "physical_pdf_page": 5009,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5009",
+    "artifact_sha256": "97bd01894cf1c3de28e154a6b023af11cffc439e6ed34f32f013aa78f7e00ad2"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-3-forces-weight",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-3-forces-weight",
+    "section": "154.3.3",
+    "area": "content",
+    "physical_pdf_page": 5009,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5009",
+    "artifact_sha256": "e2ea049fedf4252ee539f7c586592bb27c225ab3649174871e0a0ec9262eaa06"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-3-elasticity-friction",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-3-elasticity-friction",
+    "section": "154.3.3",
+    "area": "content",
+    "physical_pdf_page": 5009,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5009",
+    "artifact_sha256": "b3f3800165da060874d50daf482d73cd2d02ab844e86af0e375411de1eafd0b7"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-4-pressure-transfer",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-4-pressure-transfer",
+    "section": "154.3.4",
+    "area": "content",
+    "physical_pdf_page": 5010,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5010",
+    "artifact_sha256": "54ea549c6a9270fac267165cf75914b4adba2f992e6942670e4a488646596722"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-4-hydrostatics",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-4-hydrostatics",
+    "section": "154.3.4",
+    "area": "content",
+    "physical_pdf_page": 5010,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5010",
+    "artifact_sha256": "ee3fc7b12bbf05183f27bd78f962102cf7133abeb55d84fe3fcebf73c067cb17"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-4-atmosphere",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-4-atmosphere",
+    "section": "154.3.4",
+    "area": "content",
+    "physical_pdf_page": 5010,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5010",
+    "artifact_sha256": "eb72813e2f1a3a21a5f01128669544d5f3841c201d9f91418a2ce30581a778d0"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-5-simple-machines",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-5-simple-machines",
+    "section": "154.3.5",
+    "area": "content",
+    "physical_pdf_page": 5011,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+    "artifact_sha256": "0bafe5611871f1d5a752c755acd3ca335307e91eae83d6ed021ba25c06cf4a03"
+  },
+  {
+    "requirement": "g7-phy-adv-c-154-3-5-mechanical-energy",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-c-154-3-5-mechanical-energy",
+    "section": "154.3.5",
+    "area": "content",
+    "physical_pdf_page": 5011,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5011",
+    "artifact_sha256": "1cfa9055073a231879c09997837aae32a83c91a148310597faaef01b946766af"
+  },
+  {
+    "requirement": "g7-phy-adv-r-12-plot-and-conclude",
+    "artifact": "g7-physics-advanced-practice-seventh-quantity-r-12-plot-and-conclude",
+    "section": "154.6.4.1",
+    "area": "results",
+    "physical_pdf_page": 5028,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5028",
+    "artifact_sha256": "161326f895df129f3a0d00a16ee423844a095c7b3352c7f8a33662bf9d26d5f4"
+  }
+]
