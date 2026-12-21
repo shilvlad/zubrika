@@ -1,0 +1,131 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-history-advanced-practice-written2715-recognition-role",
+      "artifact_sha256": "e7653ab9f5a7eabbaef9a5cae8989a895fd7b1ef8b1b0856c5a54dcf5c25eaa9",
+      "section": "122.9.6.1",
+      "requirement": "g10-hist-adv-res-characterise-russia-role",
+      "physical_pdf_pages": [
+        2940,
+        2940
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2940",
+      "review_notes": "Письма Рузвельта и Литвинова от 16.11.1933: один сообщил решение США, другой от имени правительства согласился на отношения и обмен послами. Office of the Historian подтверждает, что США были последней крупной державой без официального признания, и переговоры с Литвиновым. Модель не смешивает две стороны.",
+      "independent_source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1933v02/d585",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d586",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d601",
+        "https://history.state.gov/historicaldocuments/frus1933-39/d52",
+        "https://history.state.gov/milestones/1921-1936/ussr"
+      ],
+      "editorial_model_sha256": "af714a9f5ec28a6d9c1752139703e8c086ba1f0eb74221a151023e01a7b586bf",
+      "model_answer": "СССР через Литвинова участвовал в переговорах и согласился установить отношения и обменяться послами. Вашингтон через Рузвельта признал советское правительство. Так расширился круг держав, имевших официальные отношения с СССР. Советская сторона была участником соглашения, но не могла сама принять американское решение о признании."
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2715-recognition-consequences",
+      "artifact_sha256": "8ce3f8e466162991ee2920030b2a2f529e41a54be0841e95680abb27c5c16815",
+      "section": "122.9.6.1",
+      "requirement": "g10-hist-adv-res-consequences-of-russian-involvement",
+      "physical_pdf_pages": [
+        2940,
+        2940
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2940",
+      "review_notes": "FRUS d601 подтверждает распоряжение американским постам обращатьcя с советскими паспортами как с паспортами иных признанных государств; FRUS d52 удостоверяет вручение грамот Буллитом 13.12.1933. Модель правильно различает согласованное намерение и документированное посольское исполнение; паспортная часть описана как указание, не как доказательство поведения всех постов.",
+      "independent_source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1933v02/d585",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d586",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d601",
+        "https://history.state.gov/historicaldocuments/frus1933-39/d52",
+        "https://history.state.gov/milestones/1921-1936/ussr"
+      ],
+      "editorial_model_sha256": "31e8d221b3131ed65564e228f572e00171500ec77d0785299066a2bb3df06c12",
+      "model_answer": "В ноябре договорились об обмене послами; вручение Буллитом верительных грамот в Москве в декабре показывает, что посольский канал стал действовать. Кроме того, американские представительства получили указание обращаться с советскими паспортами как с паспортами признанных государств. Это конкретные изменения, а не доказательство решения всех споров."
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2715-recognition-distortion",
+      "artifact_sha256": "fdeb8951a139e28ad912ccefa3290c46e62f39b7ada12059f0142d473e08e96b",
+      "section": "122.9.6.1",
+      "requirement": "g10-hist-adv-res-distortion-of-international-role",
+      "physical_pdf_pages": [
+        2940,
+        2940
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2940",
+      "review_notes": "D585 — решение США; d586 — однозначный официальный ответ и согласие СССР. Ученик сопоставляет два пересказанных документа и отвергает конкретное ошибочное утверждение; модели достаточно названной границы: переписка не измеряет относительное переговорное влияние.",
+      "independent_source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1933v02/d585",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d586",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d601",
+        "https://history.state.gov/historicaldocuments/frus1933-39/d52",
+        "https://history.state.gov/milestones/1921-1936/ussr"
+      ],
+      "editorial_model_sha256": "e811d933fe4e7c2280a5aa6218561d39d594c86fe1c1dda0ef4609289042dac8",
+      "model_answer": "Сторона США действительно объявила решение письмом Рузвельта, но утверждение об отсутствии ответа неверно: Литвинов в тот же день подтвердил согласие на отношения и обмен послами. Оба письма показывают взаимное участие. По ним нельзя установить, кто больше повлиял на ход переговоров."
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2715-recognition-meaning",
+      "artifact_sha256": "45b4acf399e6a5d68e84d8b6ce686974e73cf08d7e4cefe9a9e54d54814d6d65",
+      "section": "122.9.6.6",
+      "requirement": "g10-hist-adv-res-source-information-interpretation",
+      "physical_pdf_pages": [
+        2942,
+        2942
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "review_notes": "Ответ Литвинова прямо сообщает согласие советского правительства; квалификация как официального принятия — вывод из полномочий и формулы письма. Об обмене грамотами в декабре свидетельствует другой документ. Слои модели чётко разделены.",
+      "independent_source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1933v02/d585",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d586",
+        "https://history.state.gov/historicaldocuments/frus1933v02/d601",
+        "https://history.state.gov/historicaldocuments/frus1933-39/d52",
+        "https://history.state.gov/milestones/1921-1936/ussr"
+      ],
+      "editorial_model_sha256": "7abf0943f559728d353a1d86795065af1007ba17a9536099b45e9bfcfcad5592",
+      "model_answer": "Прямо сказано, что советское правительство согласно на нормальные отношения и обмен послами. Мой вывод: это официальное принятие договорённости, не только частное мнение Литвинова. О действительной дате вручения верительных грамот письмо не сообщает; это установлено отдельным декабрьским документом."
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2715-parade-contribution",
+      "artifact_sha256": "3a04a6bb8cf7808e25912eb6c4e8853d8707d233e910ecbabdfa45c6716dc66c",
+      "section": "122.9.6.2",
+      "requirement": "g10-hist-adv-res-artist-international-contribution",
+      "physical_pdf_pages": [
+        2940,
+        2940
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2940",
+      "review_notes": "Каталог Met сообщает о том, что Дягилев ранее поощрил Кокто создать работу для него, не приписывая ему замысел, музыку, декорации или хореографию. Каталог указывает, что статья о балете вышла в Vanity Fair в 1917 г. Это международная публичная циркуляция текста автора, а не независимая рецензия или мнение всех зрителей. Уточнение сентября опирается на библиографическую карточку архива, а не на закрытый текст.",
+      "independent_source_urls": [
+        "https://www.loc.gov/resource/music.musihas-200181871/?sp=14&st=image",
+        "https://www.loc.gov/collections/ballets-russes-de-serge-diaghilev/articles-and-essays/works-listing-by-title/p/",
+        "https://www.metmuseum.org/art/collection/search/752609",
+        "https://archive.vanityfair.com/article/1923/6/les-maries-de-la-tour-eiffel",
+        "https://www.metmuseum.org/art/collection/search/752572"
+      ],
+      "editorial_model_sha256": "67f90846fc05a3598bcd5bdb224cad9790a7296f614c4429ba0ac1ea7441591e",
+      "model_answer": "Дягилев побудил Кокто подготовить работу для труппы и дал международному сотрудничеству сцену. Оформление принадлежало Пикассо, музыка — Сати, хореография — Мясину. Парижская программа показывает представление за рубежом; публикация Кокто о балете в американском Vanity Fair — отклик вне театра, но не независимая рецензия и не показатель мнения всех зрителей."
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written2715-parade-comparison",
+      "artifact_sha256": "02062c7dedaa8cf535e2a17db1964f51f26bc02d5d46361844d497c3be231832",
+      "section": "122.9.6.6",
+      "requirement": "g10-hist-adv-res-cross-source-corroboration",
+      "physical_pdf_pages": [
+        2942,
+        2942
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "review_notes": "Сопоставление типов работает: официальная программа указывает публично заявленную художественную роль, Met фиксирует участие Пикассо в рабочем контакте до премьеры, включая письмо 6 октября 1916. Совместное ядро — участие в проекте, а не одинаковые детали или оценки. Реакция публики из этих двух материалов не выводится.",
+      "independent_source_urls": [
+        "https://www.loc.gov/resource/music.musihas-200181871/?sp=14&st=image",
+        "https://www.loc.gov/collections/ballets-russes-de-serge-diaghilev/articles-and-essays/works-listing-by-title/p/",
+        "https://www.metmuseum.org/art/collection/search/752609",
+        "https://archive.vanityfair.com/article/1923/6/les-maries-de-la-tour-eiffel",
+        "https://www.metmuseum.org/art/collection/search/752572"
+      ],
+      "editorial_model_sha256": "a50fce7595ed0626fbc7ded75815d93c331de6415d9035421dd8a1113f27d4d5",
+      "model_answer": "Программа связывает Пикассо с оформлением «Парада» и фиксирует публичное представление в Париже. Рабочая корреспонденция с Кокто подтверждает участие Пикассо ещё до премьеры и относится к подготовке, а не к рекламе. Источники сходятся в том, что участие художника не случайное совпадение имён. Они не показывают реакцию зала."
+    }
+  ]
+}

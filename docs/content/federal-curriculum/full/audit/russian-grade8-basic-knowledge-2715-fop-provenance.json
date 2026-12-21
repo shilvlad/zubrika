@@ -124,6 +124,439 @@
       "independent_correct_index": 1,
       "independent_correct_text": "Инструменты",
       "evidence_kind": "editorial"
+    },
+    {
+      "requirement": "g8-russian-result-6-002",
+      "artifact": "g8-russian-result-closed-2715-subordinate-group",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "clause_search_phrase": "распознавать словосочетание и предложение как единицы синтаксиса",
+      "objective": "Распознать словосочетание как синтаксическую единицу.",
+      "artifact_sha256": "5a5fef92bd6a72a0af33f39168526fbf95fe82e8b7647e2f73b05c63a394f1e3",
+      "candidate_hash": "5a5fef92bd6a72a0af33f39168526fbf95fe82e8b7647e2f73b05c63a394f1e3",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Главное существительное «поезд», зависимое «дневной»; «поезд задержался» грамматическая основа, ряд «поезд и автобус» сочинительный, «около» не самостоятельное слово. Карточка оговаривает школьный подход.",
+      "reviewed_physical_pdf_pages": [
+        67
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 2,
+      "key_text": "Дневной поезд.",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-6-003",
+      "artifact": "g8-russian-result-closed-2715-sentence-as-unit",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "clause_search_phrase": "распознавать словосочетание и предложение как единицы синтаксиса",
+      "objective": "Распознать предложение как синтаксическую единицу.",
+      "artifact_sha256": "5b24486c52d013d98df78d9308ee870143b92527b5fa0a1ae9ebcae0f25b04e1",
+      "candidate_hash": "5b24486c52d013d98df78d9308ee870143b92527b5fa0a1ae9ebcae0f25b04e1",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie-predlozhenie-kak-edinitsa-sintaksisa-klassifikatsiya-predlozheniy-po-tseli-vyskazyvaniya-i-intonatsii"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Предикативная пара «облака появились». «Тёмные дождевые облака» потенциально назывное в иной подаче, но не имеет явно выраженного сказуемого и потому не конкурирует с ключом.",
+      "reviewed_physical_pdf_pages": [
+        67
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 3,
+      "key_text": "Над крышей появились облака",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie-predlozhenie-kak-edinitsa-sintaksisa-klassifikatsiya-predlozheniy-po-tseli-vyskazyvaniya-i-intonatsii"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-7-001",
+      "artifact": "g8-russian-result-closed-2715-nominal-head",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "Распознавать словосочетания по морфологическим свойствам главного слова",
+      "objective": "Распознать именное словосочетание по главному слову.",
+      "artifact_sha256": "239cf9ef401c6eaa1c57fdf62cc4374eb47e3db9c5db49e37f78ba1bb7d6233d",
+      "candidate_hash": "239cf9ef401c6eaa1c57fdf62cc4374eb47e3db9c5db49e37f78ba1bb7d6233d",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Главное существительное «дорога», остальные возглавлены инфинитивом или наречиями.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 0,
+      "key_text": "Дорога к причалу",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-7-002",
+      "artifact": "g8-russian-result-closed-2715-verbal-head",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "Распознавать словосочетания по морфологическим свойствам главного слова",
+      "objective": "Распознать глагольное словосочетание по главному слову.",
+      "artifact_sha256": "ffd1642c37886c0152adcbcce7774c00a145d724d0bb463c13ac9b7cc71b4994",
+      "candidate_hash": "ffd1642c37886c0152adcbcce7774c00a145d724d0bb463c13ac9b7cc71b4994",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Единственная запись с главным инфинитивом; «поворот направо» возглавляет отглагольное существительное.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 1,
+      "key_text": "Свернуть направо",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-7-005",
+      "artifact": "g8-russian-result-closed-2715-government-case",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "определять типы подчинительной связи слов в словосочетании",
+      "objective": "Определить управление как вид подчинительной связи слов.",
+      "artifact_sha256": "e8570b174c7554d92dc77784141d8f273cf3c476f97cc52e3ce79edf249dc624",
+      "candidate_hash": "e8570b174c7554d92dc77784141d8f273cf3c476f97cc52e3ce79edf249dc624",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "«С коллегой» — предложное управление формой творительного; в других записях примыкание или согласование. Пояснение не требует обязательного явного объекта при каждом употреблении глагола.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 0,
+      "key_text": "Встретиться с коллегой",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-7-007",
+      "artifact": "g8-russian-result-closed-2715-synonymous-phrases",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "выявлять грамматическую синонимию словосочетаний",
+      "objective": "Выявить грамматическую синонимию словосочетаний.",
+      "artifact_sha256": "082a5e5881c1e2cc17777e7cca53fd4954152098d4175f3485872b4679f37416",
+      "candidate_hash": "082a5e5881c1e2cc17777e7cca53fd4954152098d4175f3485872b4679f37416",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Смысл материала сохранён при смене зависимого прилагательного на предложно-именную форму; остальные варианты меняют отношение (место, назначение) или породу дерева.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 1,
+      "key_text": "Сосновая полка — полка из сосны",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-8-005",
+      "artifact": "g8-russian-result-closed-2715-utterance-purpose",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "Распознавать предложения по цели высказывания",
+      "objective": "Классифицировать предложение по цели высказывания.",
+      "artifact_sha256": "3075dac9e09cd44fce7e4cc4bc494bcc566fbb2657ad993270cee8f69f2889a0",
+      "candidate_hash": "3075dac9e09cd44fce7e4cc4bc494bcc566fbb2657ad993270cee8f69f2889a0",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie-predlozhenie-kak-edinitsa-sintaksisa-klassifikatsiya-predlozheniy-po-tseli-vyskazyvaniya-i-intonatsii"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Повелительное «подойдите» выражает побуждение; восклицательность не является самостоятельной целью высказывания.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 3,
+      "key_text": "Подойдите к первому вагону.",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie-predlozhenie-kak-edinitsa-sintaksisa-klassifikatsiya-predlozheniy-po-tseli-vyskazyvaniya-i-intonatsii"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-8-019",
+      "artifact": "g8-russian-result-closed-2715-circumstance-purpose",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "виды обстоятельств",
+      "objective": "Определить смысловой вид обстоятельства.",
+      "artifact_sha256": "e1b78d4d6aea162cf971b05be28efad4274bd08052ba8418f9d6cd36620789fe",
+      "candidate_hash": "e1b78d4d6aea162cf971b05be28efad4274bd08052ba8418f9d6cd36620789fe",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/prostoe-predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "«Для осмотра макета» отвечает на «зачем?». Остальные выделенные фрагменты — причина, время и место; скобки и точка больше не дублируют фрагмент.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 0,
+      "key_text": "Мы пришли (для осмотра макета).",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/prostoe-predlozhenie"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-8-025",
+      "artifact": "g8-russian-result-closed-2715-generic-personal",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "обобщенно-личное предложение",
+      "objective": "Распознать обобщённо-личное предложение.",
+      "artifact_sha256": "7137995c99aa67b28cc574a0f9a8e3b4de8e577f8cf1f41734c571823e4e192a",
+      "candidate_hash": "7137995c99aa67b28cc574a0f9a8e3b4de8e577f8cf1f41734c571823e4e192a",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/sintaksicheskiy-razbor-prostogo-predlozheniya"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Второе лицо ед. числа со значением любого человека; проверяющие у входа — конкретная, хотя неназванная группа, в других репликах конкретные участники и адресаты.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 1,
+      "key_text": "Пословица: «Слезами горю не поможешь».",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/sintaksicheskiy-razbor-prostogo-predlozheniya"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-8-034",
+      "artifact": "g8-russian-result-closed-2715-homogeneous-vs-layered",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "различать однородные и неоднородные определения",
+      "objective": "Отличить однородные определения от неоднородных.",
+      "artifact_sha256": "144f17674ea7bec9e6c71b9ec77c3406060dbd60b69056e5980bc3295b1c08f1",
+      "candidate_hash": "144f17674ea7bec9e6c71b9ec77c3406060dbd60b69056e5980bc3295b1c08f1",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/uchebnik/pravila/odnorodnye-i-neodnorodnye-opredeleniya"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Белые и серые — сочинённые определения у «листы»; варианты старый/новый деревянный, маленький/большой круглый и новая/старая стеклянная показаны как противопоставление внутри уже названного класса.",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 3,
+      "key_text": "Для фона нужны белые и серые листы; для надписи возьмём чёрные.",
+      "independent_source_urls": [
+        "https://gramota.ru/uchebnik/pravila/odnorodnye-i-neodnorodnye-opredeleniya"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-8-046",
+      "artifact": "g8-russian-result-closed-2715-introductory-source",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        69,
+        69
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=69",
+      "clause_search_phrase": "Различать группы вводных слов по значению",
+      "objective": "Определить смысловую группу вводного слова.",
+      "artifact_sha256": "d4801a617e2caeff027ef328bc67e6637eff4eb00a9f8c0829b239dfe51abc83",
+      "candidate_hash": "d4801a617e2caeff027ef328bc67e6637eff4eb00a9f8c0829b239dfe51abc83",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Оборот «по словам заведующей» указывает, от кого получены сведения, не выражает отдельной степени уверенности.",
+      "reviewed_physical_pdf_pages": [
+        69
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "key_index": 0,
+      "key_text": "Источник сообщения",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ]
+    },
+    {
+      "requirement": "g8-russian-result-7-003",
+      "artifact": "g8-russian-result-closed-2715-adverb-head",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "Распознавать словосочетания по морфологическим свойствам главного слова",
+      "objective": "Распознать наречное словосочетание по главному слову.",
+      "artifact_sha256": "ab082339d2ec915d686ca80893814d8d05fd6363bc20c036f16cba29ac34cddb",
+      "candidate_hash": "ab082339d2ec915d686ca80893814d8d05fd6363bc20c036f16cba29ac34cddb",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "Отдельно проверены все позиции: «работать» и «выходить» — главные глаголы, «выход» — главное существительное, «рано» — главное наречие в единственном наречном варианте; «чересчур» обозначает степень. Пояснение теперь называет оба фактических глагольных примера и правильно характеризует наречия в них. Изменено только пояснение.",
+      "key_index": 3,
+      "key_text": "Чересчур рано",
+      "reviewed_physical_pdf_pages": [
+        68
+      ],
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "independent_source_urls": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie",
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/narechie"
+      ]
     }
   ]
 }

@@ -64,5 +64,93 @@
     "asset_sha256": "c1c2a1bb01d4b371b50b8da4105bca8b1a54d1628bc9043d9cf320b0be152434",
     "manual_sha256": "f56600ef0abd764dc63076fc23102d25a2b2e2b0f5f824a48e28af817f94e2bc",
     "alt": "Внизу стороны трапеции отмечены вершины A и B, вверху D и C. Прямые углы помечены значками у A и D."
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-triangle-in-quadrilateral",
+    "file": "math5-2712-triangle.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "Контур 1 внутри большого четырёхугольника: A–B–D–A. Контур 2 — замкнутая цепочка из четырёх звеньев, контур 3 — из пяти, контур 4 — из четырёх.",
+    "asset_sha256": "9fd013ba67f3946bc72ac7768b3083538c8ffb7831749648f95934963fe1fbff",
+    "manual_sha256": "df5bb6088b11f39e3a5ab9dde49b8bd24b04b2e134e40d3f3af0c1ebb608b0d1",
+    "prompt_sha256": "269882e50977a30fde567d9005ce7ddf832599ab85b15390347c00043cf9836d"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-four-linear-symbols",
+    "file": "math5-2712-linear.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "У рисунка 1 слева отмечена точка на конце штриха, справа стрелка. У рисунка 2 отмечены две конечные точки. Рисунок 3 — одна отметка без соединений. У рисунка 4 стрелки с обеих сторон штриха.",
+    "asset_sha256": "bfd3e31398dadae04aeb877d8e600819cd0b0b09ad2ba459c5f73e36a764eb22",
+    "manual_sha256": "217cc2fd7f4344bb7bdd4f810b05e8745e73ed20f7acc0556518b7b9b3ca379a",
+    "prompt_sha256": "75f2cb1ab3d3295511da78d740c3c8c8fb542a184a0848fafe22b89399c4cc38"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-angle-versus-closed-polygon",
+    "file": "math5-2712-angle-polygon.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "На 1 незамкнутая цепочка из трёх отрезков. На 2 от общей точки проведены два штриха со стрелками. На 3 четыре соединённых отрезка образуют замкнутый простой контур.",
+    "asset_sha256": "df2d5a278843743b23937435601f9f77e495b6421cef1fd21d769d9197515aed",
+    "manual_sha256": "cb519ce7377f45671e897fae67db3e6f0d77c3b34833f77e6f9d40230186e4fd",
+    "prompt_sha256": "90dfc101fbcaf77032af967e32510bccf861f9d5fa1c2b0a62506d55910ae7cb"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-circumference-disk-regions",
+    "file": "math5-2712-disk.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "I: выделена тонкая замкнутая граница, внутренность не выделена. II: выделены такая же граница и сплошная внутренняя область.",
+    "asset_sha256": "1fea4859d3067f6d7b3cdafd67258f070a12e65f42b02d5271d6f052413140c6",
+    "manual_sha256": "31b086ab896c5849d652b1de3e3dd555dbcaaa6d2f995c9aa231a917becc600e",
+    "prompt_sha256": "1cd8229dd1c67b88a492f96d040a23e95fe27170de102ea206d28fd2a11887ab"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-vertex-and-two-rays",
+    "file": "math5-2712-angle-elements.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "Два штриха со стрелками выходят из точки M. На верхнем по дороге к стрелке точка K, на нижнем — N.",
+    "asset_sha256": "7f0cef315db8feafa35fce8b0b8e0657d3e34d358d6dfafe69fbedbb97a1f175",
+    "manual_sha256": "a699f1f4eb493058a9063b64bb26f44e08b14d15ce758e48449f930c251d3827",
+    "prompt_sha256": "cabf7c267763de0aafa33f21a246a1a7a7b6b4ad9ed2c8eab1481ebb83ec511c"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-segment-and-diagonal-of-quad",
+    "file": "math5-2712-polygon-elements.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "Граница идёт A–B–C–D–A. Из A в C внутри фигуры проведён дополнительный отрезок.",
+    "asset_sha256": "aade5cfc8dea3c53abfa9b1c3d79fd53e4904bd3a85b2092709fd51233a1fc1f",
+    "manual_sha256": "de88b1c1cb2a69ea3f133ba15265f1484a9e09fdcb0eab350dc163e0537fbc81",
+    "prompt_sha256": "db708ad76c7a7546b72028d04332e7537d9535ee1c2c4734c2246c763899e14f"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-identify-two-box-models",
+    "file": "math5-2712-two-solids.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "Модель A: переднее горизонтальное ребро 4 см, переднее вертикальное 4 см, наклонная размерная линия глубины над моделью 4 см. Модель B: переднее горизонтальное 6 см, переднее вертикальное 3 см, наклонная размерная линия глубины над моделью 2 см.",
+    "asset_sha256": "34756d5b6b406f6e25d923d4c5d8beeef701def379b65b9e67d8af85e43641c5",
+    "manual_sha256": "cf79479d8b9696bc139cbd574809412013a21e2376bfdc28271c2b3594e2303e",
+    "prompt_sha256": "b70849ee95e9b5c01d4e385684cfc07fc59d99ce85e234bc7928dead382b5ba5"
+  },
+  {
+    "external_id": "g5-mathematics-basic-knowledge-2712-box-elements-and-measures",
+    "file": "math5-2712-solid-elements.svg",
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "alt": "Передняя прямоугольная поверхность ограничена A–B–C–D–A. От A до B отмечено 7 см, от B до C — 4 см, над наклонным ребром глубины проведена параллельная ему размерная линия 3 см.",
+    "asset_sha256": "cfd1b52266ec4c4a5cef83ebba1a1c6a245b365ec9db0f5689c44b5cd2ea66a0",
+    "manual_sha256": "236cc4f19327068aaa0254a01b1e05aefcaf94f6bbc472366df52ca7376ff946",
+    "prompt_sha256": "a47c859448b790334205edbea8156be73dd5ae54ac422436121bb5b746c050a8"
   }
 ]

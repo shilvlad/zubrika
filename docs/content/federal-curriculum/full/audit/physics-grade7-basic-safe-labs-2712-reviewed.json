@@ -26,6 +26,87 @@
       "review_notes": "Полное погружение обеих сплошных моделей одной формы и объёма в одной воде контролируется с запасом, отдельно измерены воздушные отсчёты, проверены отличающиеся массы и две глубины. При сравнении меняется плотность тела при общей глубине, затем глубина для того же тела; подвеска, пузырьки, ориентация и накопление погрешности учтены. При заданных пределах F_A≈ρ_воды g V одинаковая, но результат не предзаписан: допускаются неразличимость или наблюдаемое расхождение. Прямое наблюдение и реальные отсчёты обязательны; выполнение не проверялось.",
       "evidence_kind": "practice",
       "runtime_status": "paper-review-only-no-lab-execution"
+    },
+    {
+      "artifact": "g7-physics-practice-2712-contained-cart-two-timing-segments",
+      "requirement": "g7-phy-basic-c-153-3-3-2-measure-speed-board",
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "section": "153.3.3.2",
+      "area": "content",
+      "kind": "lab",
+      "verification": "teacher-observation",
+      "objective": "Снять расстояние и время для лёгкой тележки в пределах устойчивой настольной дорожки, сравнив скорости на двух отрезках.",
+      "physical_pdf_page": 4951,
+      "physical_pdf_pages": [
+        4951
+      ],
+      "pdf_page_numbered_index": 4951,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4951",
+      "artifact_sha256": "b9b1c4fea93c3c4e5b90d546fca4f69c8f129b29bd8d51706d5eb5925c70dc78",
+      "teacher_script_sha256": "f2621edce58fdac4159031837288369f3d5d296eef9c4936a138714e9dd9623e",
+      "prior_artifact_sha256": "5621b0c447c62dc2394d386c7ae72898490fa7888c35227d6f70fdaaa74de990",
+      "prior_teacher_script_sha256": "640485059e1b1cca3ab89e4e7647ad823ab0c606c87056b9f691f12410a790bd",
+      "verdict": "PASS",
+      "review_notes": "Физ. ФОП33 с. 4951 §153.3.3.2: школьное измерение скорости, безопасная горизонтальная адаптация. Оба времени получены за одну поездку по общей метке Y двумя наблюдателями; сняты длины, ученик участвует в хронометраже. v₂−v₁ считается внутри пары, неверная пара отбрасывается целиком. Допускается неразличимость при ручном отсчёте; вывод не переносится за пределы секций.",
+      "teacher_script": "physics-g7-safe-labs-teacher-2712-revised.md",
+      "clause_search_phrase": "Определение скорости равномерного движения",
+      "actual_observations_performed": false
+    },
+    {
+      "artifact": "g7-physics-practice-2712-same-block-two-table-surfaces",
+      "requirement": "g7-phy-basic-c-153-3-3-2-spring-friction-observation",
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "section": "153.3.3.2",
+      "area": "content",
+      "kind": "lab",
+      "verification": "teacher-observation",
+      "objective": "Под учителем сравнить безопасные малые измерения удлинения пружины либо трения лёгкого бруска при двух заданных условиях; число опытов и диапазон выводов оговорить.",
+      "physical_pdf_page": 4951,
+      "physical_pdf_pages": [
+        4951
+      ],
+      "pdf_page_numbered_index": 4951,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4951",
+      "artifact_sha256": "c45d26e9e6b63ab641908a38d78d39d9d92793d55a9a41dd1e64b39f99eedfd4",
+      "teacher_script_sha256": "f2621edce58fdac4159031837288369f3d5d296eef9c4936a138714e9dd9623e",
+      "prior_artifact_sha256": "d289f4b6fcf01159bcc4011bf0e658382578df68e6c70fadccd754f3e6928b0a",
+      "prior_teacher_script_sha256": "640485059e1b1cca3ab89e4e7647ad823ab0c606c87056b9f691f12410a790bd",
+      "verdict": "PASS",
+      "review_notes": "Физ. ФОП33 с. 4951 §153.3.3.2: сравнение силы трения на двух покрытиях. Проверены равные соседние интервалы вокруг отсчёта и отсутствие заметных рывков, а не лишь стабильность стрелки; при непригодном контроле тягу не считают оценкой трения. При горизонтальном почти равномерном ходе результирующая горизонтальных сил близка к нулю, поэтому тяга приблизительно уравновешивает трение. Масса и грань постоянны; только два закреплённых покрытия и рабочая точность.",
+      "teacher_script": "physics-g7-safe-labs-teacher-2712-revised.md",
+      "clause_search_phrase": "зависимость силы трения скольжения от веса тела",
+      "actual_observations_performed": false
+    },
+    {
+      "artifact": "g7-physics-practice-2712-same-model-air-and-two-water-marks",
+      "requirement": "g7-phy-basic-c-153-3-4-2-measure-apparent-weight-water",
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "section": "153.3.4.2",
+      "area": "content",
+      "kind": "lab",
+      "verification": "teacher-observation",
+      "objective": "На штатной школьной модели определить изменение показания при погружении лёгкого тела и сравнить две заданные глубины погружения с учётом погружённого объёма.",
+      "physical_pdf_page": 4952,
+      "physical_pdf_pages": [
+        4952
+      ],
+      "pdf_page_numbered_index": 4952,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4952",
+      "artifact_sha256": "861c3e8b949607428e5798fc019b1d983128b78af6badac1856c594bfb2b2896",
+      "teacher_script_sha256": "f2621edce58fdac4159031837288369f3d5d296eef9c4936a138714e9dd9623e",
+      "prior_artifact_sha256": "509e4baeb1671dd3fa046f9448558f7b2ab4bbe745a455ab77c014414945c8bb",
+      "prior_teacher_script_sha256": "640485059e1b1cca3ab89e4e7647ad823ab0c606c87056b9f691f12410a790bd",
+      "verdict": "PASS",
+      "review_notes": "Физ. ФОП33 с. 4952 §153.3.4.2: определение выталкивающей силы при двух погружённых объёмах одной модели. Крепление целиком сухое, модель не касается сосуда, нет пузырьков/прилипания. Для одного контакта вертикальная составляющая поверхностной силы ограничена γP, разность двух поверхностных вкладов — суммой границ. Значимое смачивание или необосновываемая неопределённость исключают количественный вывод; учитель назначает критерий, учащийся не строит приспособлений. Разность показаний — оценка с оговоркой на мениск, воздух и неопределённость, не изменение силы тяжести.",
+      "teacher_script": "physics-g7-safe-labs-teacher-2712-revised.md",
+      "clause_search_phrase": "Определение выталкивающей силы, действующей на тело",
+      "actual_observations_performed": false
     }
   ]
 }

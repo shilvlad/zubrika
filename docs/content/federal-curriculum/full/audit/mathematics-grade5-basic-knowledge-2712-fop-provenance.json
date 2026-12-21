@@ -1,5 +1,5 @@
 {
-  "scope": "Только нижеперечисленные точные задания прошли независимую проверку; это не подтверждает публикацию или оценивание ученика.",
+  "scope": "Независимые проверки точных карточек, вопросов и схем. Выдача проверена в изолированной локальной сессии, не в DEV/PROD.",
   "items": [
     {
       "artifact": "g5-mathematics-basic-knowledge-2712-reciprocal-product",
@@ -48,6 +48,318 @@
       "content_review_status": "PASS",
       "review_status": "PASS",
       "runtime_status": "text-only-no-figure; not-deployed"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-triangle-in-quadrilateral",
+      "requirement": "g5-math-content-recognize-triangle",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.4",
+      "area": "content",
+      "kind": "knowledge",
+      "objective": "Распознать треугольник как частный случай многоугольника, в том числе в составе наглядной конфигурации.",
+      "physical_pdf_page": 4559,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4559",
+      "artifact_sha256": "783c27c85b8e77ef7792f91745be38a02b1850c1044fdbb29100fe8c5945f962",
+      "assessment_asset_sha256": {
+        "math5-2712-triangle.svg": "9fd013ba67f3946bc72ac7768b3083538c8ffb7831749648f95934963fe1fbff"
+      },
+      "physical_pdf_pages": [
+        4559
+      ],
+      "verification": "independent-check",
+      "review_notes": "Четыре видимые номера находятся внутри соответствующих контуров, решаемых и без цвета; SVG траектории передают 3/4/5/4 стороны. Верно 1 (нумерация с 0: correct_index=0); alt использует те же номера и геометрические признаки. В отличие от оригинала нет выбора только по цвету, карточка прежняя самостоятельная. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-triangle-in-quadrilateral",
+        "file": "math5-2712-triangle.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "Контур 1 внутри большого четырёхугольника: A–B–D–A. Контур 2 — замкнутая цепочка из четырёх звеньев, контур 3 — из пяти, контур 4 — из четырёх.",
+        "asset_sha256": "9fd013ba67f3946bc72ac7768b3083538c8ffb7831749648f95934963fe1fbff",
+        "manual_sha256": "df5bb6088b11f39e3a5ab9dde49b8bd24b04b2e134e40d3f3af0c1ebb608b0d1",
+        "prompt_sha256": "269882e50977a30fde567d9005ce7ddf832599ab85b15390347c00043cf9836d"
+      },
+      "prompt_sha256": "269882e50977a30fde567d9005ce7ddf832599ab85b15390347c00043cf9836d",
+      "manual_sha256": "df5bb6088b11f39e3a5ab9dde49b8bd24b04b2e134e40d3f3af0c1ebb608b0d1"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-four-linear-symbols",
+      "requirement": "g5-math-result-recognize-point-line-segment-ray",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать и различить точку, прямую, отрезок и луч на рисунке.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "91799ce1a96e6ec0e4145e8fbe7cde55aa69a78fb1ee78c8a2a04f7c1c270646",
+      "assessment_asset_sha256": {
+        "math5-2712-linear.svg": "bfd3e31398dadae04aeb877d8e600819cd0b0b09ad2ba459c5f73e36a764eb22"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Растровые пиксели полностью те же. По 1 одна стрелка и конец, 2 два конца, 3 изолированная точка, 4 две стрелки; correct_index=1. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-four-linear-symbols",
+        "file": "math5-2712-linear.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "У рисунка 1 слева отмечена точка на конце штриха, справа стрелка. У рисунка 2 отмечены две конечные точки. Рисунок 3 — одна отметка без соединений. У рисунка 4 стрелки с обеих сторон штриха.",
+        "asset_sha256": "bfd3e31398dadae04aeb877d8e600819cd0b0b09ad2ba459c5f73e36a764eb22",
+        "manual_sha256": "217cc2fd7f4344bb7bdd4f810b05e8745e73ed20f7acc0556518b7b9b3ca379a",
+        "prompt_sha256": "75f2cb1ab3d3295511da78d740c3c8c8fb542a184a0848fafe22b89399c4cc38"
+      },
+      "prompt_sha256": "75f2cb1ab3d3295511da78d740c3c8c8fb542a184a0848fafe22b89399c4cc38",
+      "manual_sha256": "217cc2fd7f4344bb7bdd4f810b05e8745e73ed20f7acc0556518b7b9b3ca379a"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-angle-versus-closed-polygon",
+      "requirement": "g5-math-result-recognize-angle-polygon",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать угол и многоугольник на рисунке.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "1d49b6ac536d687885495d9ab2f911d8801b3be6df9fb375accf423a87d771db",
+      "assessment_asset_sha256": {
+        "math5-2712-angle-polygon.svg": "df2d5a278843743b23937435601f9f77e495b6421cef1fd21d769d9197515aed"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Растровые пиксели полностью те же. Фигура 2 два луча с общим началом, 3 замкнутый многоугольник, 1 незамкнутая цепочка; correct_index=2. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-angle-versus-closed-polygon",
+        "file": "math5-2712-angle-polygon.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "На 1 незамкнутая цепочка из трёх отрезков. На 2 от общей точки проведены два штриха со стрелками. На 3 четыре соединённых отрезка образуют замкнутый простой контур.",
+        "asset_sha256": "df2d5a278843743b23937435601f9f77e495b6421cef1fd21d769d9197515aed",
+        "manual_sha256": "cb519ce7377f45671e897fae67db3e6f0d77c3b34833f77e6f9d40230186e4fd",
+        "prompt_sha256": "90dfc101fbcaf77032af967e32510bccf861f9d5fa1c2b0a62506d55910ae7cb"
+      },
+      "prompt_sha256": "90dfc101fbcaf77032af967e32510bccf861f9d5fa1c2b0a62506d55910ae7cb",
+      "manual_sha256": "cb519ce7377f45671e897fae67db3e6f0d77c3b34833f77e6f9d40230186e4fd"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-circumference-disk-regions",
+      "requirement": "g5-math-result-distinguish-circle-disk",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Различить окружность как границу и круг как фигуру с внутренней областью.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "bbc7111c1d1b730f2b03348503662bfb0db2f67e241059ba427c9fac09c9aff4",
+      "assessment_asset_sha256": {
+        "math5-2712-disk.svg": "1fea4859d3067f6d7b3cdafd67258f070a12e65f42b02d5271d6f052413140c6"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Растровые пиксели полностью те же. Контур I без заливки, II включает внутреннюю область и границу; correct_index=3. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-circumference-disk-regions",
+        "file": "math5-2712-disk.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "I: выделена тонкая замкнутая граница, внутренность не выделена. II: выделены такая же граница и сплошная внутренняя область.",
+        "asset_sha256": "1fea4859d3067f6d7b3cdafd67258f070a12e65f42b02d5271d6f052413140c6",
+        "manual_sha256": "31b086ab896c5849d652b1de3e3dd555dbcaaa6d2f995c9aa231a917becc600e",
+        "prompt_sha256": "1cd8229dd1c67b88a492f96d040a23e95fe27170de102ea206d28fd2a11887ab"
+      },
+      "prompt_sha256": "1cd8229dd1c67b88a492f96d040a23e95fe27170de102ea206d28fd2a11887ab",
+      "manual_sha256": "31b086ab896c5849d652b1de3e3dd555dbcaaa6d2f995c9aa231a917becc600e"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-vertex-and-two-rays",
+      "requirement": "g5-math-result-angle-elements",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Указать вершину и стороны данного угла.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "0ec7bfb8c02926cd4d602bb1fc912d9e18ab96a3b1699fd5e23dfb4452dd6da6",
+      "assessment_asset_sha256": {
+        "math5-2712-angle-elements.svg": "7f0cef315db8feafa35fce8b0b8e0657d3e34d358d6dfafe69fbedbb97a1f175"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Растровые пиксели полностью те же. Два луча имеют начало M, метки K/N на соответствующих сторонах; отрезки не подходят. correct_index=0. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-vertex-and-two-rays",
+        "file": "math5-2712-angle-elements.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "Два штриха со стрелками выходят из точки M. На верхнем по дороге к стрелке точка K, на нижнем — N.",
+        "asset_sha256": "7f0cef315db8feafa35fce8b0b8e0657d3e34d358d6dfafe69fbedbb97a1f175",
+        "manual_sha256": "a699f1f4eb493058a9063b64bb26f44e08b14d15ce758e48449f930c251d3827",
+        "prompt_sha256": "cabf7c267763de0aafa33f21a246a1a7a7b6b4ad9ed2c8eab1481ebb83ec511c"
+      },
+      "prompt_sha256": "cabf7c267763de0aafa33f21a246a1a7a7b6b4ad9ed2c8eab1481ebb83ec511c",
+      "manual_sha256": "a699f1f4eb493058a9063b64bb26f44e08b14d15ce758e48449f930c251d3827"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-segment-and-diagonal-of-quad",
+      "requirement": "g5-math-result-polygon-elements",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Указать угол, вершину, сторону и диагональ многоугольника, не смешивая сторону с диагональю.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "e607196c130c7c60f2baacf3a9e7f536ee0ae2c5d2c0930168431a9218d07b92",
+      "assessment_asset_sha256": {
+        "math5-2712-polygon-elements.svg": "aade5cfc8dea3c53abfa9b1c3d79fd53e4904bd3a85b2092709fd51233a1fc1f"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Растровые пиксели полностью те же. ABCD образует границу, AB на краю, AC внутри соединяет несоседние вершины, вершина ∠ABC — B. correct_index=2. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-segment-and-diagonal-of-quad",
+        "file": "math5-2712-polygon-elements.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "Граница идёт A–B–C–D–A. Из A в C внутри фигуры проведён дополнительный отрезок.",
+        "asset_sha256": "aade5cfc8dea3c53abfa9b1c3d79fd53e4904bd3a85b2092709fd51233a1fc1f",
+        "manual_sha256": "de88b1c1cb2a69ea3f133ba15265f1484a9e09fdcb0eab350dc163e0537fbc81",
+        "prompt_sha256": "db708ad76c7a7546b72028d04332e7537d9535ee1c2c4734c2246c763899e14f"
+      },
+      "prompt_sha256": "db708ad76c7a7546b72028d04332e7537d9535ee1c2c4734c2246c763899e14f",
+      "manual_sha256": "de88b1c1cb2a69ea3f133ba15265f1484a9e09fdcb0eab350dc163e0537fbc81"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-identify-two-box-models",
+      "requirement": "g5-math-result-identify-box-cube",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать прямоугольный параллелепипед и куб на модели или изображении.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "7453e2cc259999809054e7c29cc97f3ffe91b871c4ea1120df6d06f4c06ef796",
+      "assessment_asset_sha256": {
+        "math5-2712-two-solids.svg": "34756d5b6b406f6e25d923d4c5d8beeef701def379b65b9e67d8af85e43641c5"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Добавлены две отдельные размерные линии с выносными штрихами параллельно oblique depth vectors (37,−29) и (25,−20); подписи 4 и 2 см не пересекают вертикальные рёбра. Три измерения A=4/4/4, B=6/3/2; оба параллелепипеды, только A куб, correct_index=1. Alt согласован. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-identify-two-box-models",
+        "file": "math5-2712-two-solids.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "Модель A: переднее горизонтальное ребро 4 см, переднее вертикальное 4 см, наклонная размерная линия глубины над моделью 4 см. Модель B: переднее горизонтальное 6 см, переднее вертикальное 3 см, наклонная размерная линия глубины над моделью 2 см.",
+        "asset_sha256": "34756d5b6b406f6e25d923d4c5d8beeef701def379b65b9e67d8af85e43641c5",
+        "manual_sha256": "cf79479d8b9696bc139cbd574809412013a21e2376bfdc28271c2b3594e2303e",
+        "prompt_sha256": "b70849ee95e9b5c01d4e385684cfc07fc59d99ce85e234bc7928dead382b5ba5"
+      },
+      "prompt_sha256": "b70849ee95e9b5c01d4e385684cfc07fc59d99ce85e234bc7928dead382b5ba5",
+      "manual_sha256": "cf79479d8b9696bc139cbd574809412013a21e2376bfdc28271c2b3594e2303e"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-box-elements-and-measures",
+      "requirement": "g5-math-result-solid-elements",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Указать вершины, рёбра, грани и измерения параллелепипеда или куба.",
+      "physical_pdf_page": 4562,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "artifact_sha256": "7cef77f2fce1fd632451829a828dc2ede1f8f9501f2ae7be5c4469eb0573c7c6",
+      "assessment_asset_sha256": {
+        "math5-2712-solid-elements.svg": "cfd1b52266ec4c4a5cef83ebba1a1c6a245b365ec9db0f5689c44b5cd2ea66a0"
+      },
+      "physical_pdf_pages": [
+        4562
+      ],
+      "verification": "independent-check",
+      "review_notes": "Вынесенная линия 3 см имеет тот же вектор (53,−35), что и глубинное ребро, с короткими параллельными выносными штрихами. Передняя грань ABCD, A вершина, AB ребро; размеры 7/4/3 см, подписи не конфликтуют. correct_index=3, alt совпадает. Независимо сверены точные байты, whole item/manual/prompt SHA, alt, пассивный SVG, манифест, открываемый scope и правила Vue. Переданные протоколы отдельного локального прогона PostgreSQL и Playwright подтверждают выдачу именно для текущего задания, тип/заголовки, ограничения доступа и мобильный рендер; не подтверждают DEV/PROD, выпуск или школьное выполнение.",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "runtime_status": "PASS-disposable-local-staging-only",
+      "assessment_pin": {
+        "external_id": "g5-mathematics-basic-knowledge-2712-box-elements-and-measures",
+        "file": "math5-2712-solid-elements.svg",
+        "subject": "mathematics",
+        "grade": 5,
+        "level": "basic",
+        "alt": "Передняя прямоугольная поверхность ограничена A–B–C–D–A. От A до B отмечено 7 см, от B до C — 4 см, над наклонным ребром глубины проведена параллельная ему размерная линия 3 см.",
+        "asset_sha256": "cfd1b52266ec4c4a5cef83ebba1a1c6a245b365ec9db0f5689c44b5cd2ea66a0",
+        "manual_sha256": "236cc4f19327068aaa0254a01b1e05aefcaf94f6bbc472366df52ca7376ff946",
+        "prompt_sha256": "a47c859448b790334205edbea8156be73dd5ae54ac422436121bb5b746c050a8"
+      },
+      "prompt_sha256": "a47c859448b790334205edbea8156be73dd5ae54ac422436121bb5b746c050a8",
+      "manual_sha256": "236cc4f19327068aaa0254a01b1e05aefcaf94f6bbc472366df52ca7376ff946"
     }
   ]
 }

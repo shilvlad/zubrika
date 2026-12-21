@@ -313,6 +313,37 @@
       "independent_source_word_count": 243,
       "official_source_word_minimum": 200,
       "teacher_only_delivery_required": true
+    },
+    {
+      "requirement": "g7-russian-result-2-015",
+      "artifact": "g7-russian-practice-oral-2712-supply-shelf-detailed-retell",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.2",
+      "kind": "oral",
+      "area": "results",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "clause_search_phrase": "подробного изложения объем исходного текста должен составлять не менее 180 слов",
+      "objective": "Подробно передать содержание прослушанного публицистического текста устно: исходник от ста восьмидесяти слов.",
+      "artifact_sha256": "5f61a4acb54ae26afd7c374070a8ba8b30a95de297fc117f96c7c9b5886fd3f3",
+      "candidate_hash": "5f61a4acb54ae26afd7c374070a8ba8b30a95de297fc117f96c7c9b5886fd3f3",
+      "verification": "teacher-observation",
+      "file": "practice-drafts.json",
+      "teacher_script": "russian-g7-oral-2712-d-supply-retell-revised.md",
+      "teacher_script_sha256": "28124df3157b432df6d1c12547ffa83702226dff08cfcc436399ed18cb2a36ce",
+      "teacher_stimulus_word_count": 244,
+      "prompt_sha256": "1f2ff8d6ff6932a5f944d5524b579d6087c68b399a200fc4b5b8d95ae5206d14",
+      "prior_artifact_sha256": "b4c4dae990df25b0eebaaf7ce3722a59bda52433613d4d975aa8a5b2e0a4e503",
+      "prior_teacher_script_sha256": "70cfd3e395bff6879a96f9a9f44b9face99428dc38d1bedbff390299b5053874",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "practice",
+      "review_notes": "Исходник не изменён: 244 слова при минимуме 180 слов (PDF33 физ. 61, §19.11.6.2). В отдельных закрытых опорах теперь дословно «бумага почти закончилась», что совместимо с исходником; прочие этапы обмена, дефицит, ленты, картон и вывод сохранены. Опоры и исходник в закрытом отдельном сценарии; в prompt их нет, проводится устный пересказ по прослушанному. Фактическое выполнение не проверялось."
     }
   ]
 }

@@ -1,4 +1,5 @@
 """Code-only tests; no database, test dependencies or web server required."""
+import json
 import unittest
 from copy import deepcopy
 from hashlib import sha256
@@ -136,7 +137,11 @@ class FiguresTest(unittest.TestCase):
 
 class SVGTest(unittest.TestCase):
     def test_exact_packaged_files_are_passive(self):
-        self.assertEqual(len(figures.approved()),6)
+        declared = json.loads((figures.DIR / "manifest.json").read_text(encoding="utf-8"))
+        expected = {(p["subject"],p["grade"],p["level"],p["external_id"]) for p in declared}
+        self.assertTrue(expected)
+        self.assertEqual(len(declared),len(expected))
+        self.assertEqual(set(figures.approved()),expected)
         for pin,blob in figures.approved().values():
             self.assertTrue(figures.inert_svg(blob))
             self.assertEqual(sha256(blob).hexdigest(),pin["asset_sha256"])
