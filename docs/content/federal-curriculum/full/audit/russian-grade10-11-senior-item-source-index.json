@@ -1,0 +1,136 @@
+{
+  "stage": "draft-item-locators-not-reviewed",
+  "official_document": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "edition": "2026-08-19",
+  "academic_year": "2026/27",
+  "items": {
+    "g10-russian-senior-cultural-realia-sazhen": {
+      "section": "19.6.1.3",
+      "pdf_page": 23
+    },
+    "g10-russian-senior-levels-distinction": {
+      "section": "19.6.2.2",
+      "pdf_page": 23
+    },
+    "g10-russian-senior-ethical-correction": {
+      "section": "19.6.2.3",
+      "pdf_page": 23
+    },
+    "g10-russian-senior-clarity-ambiguity": {
+      "section": "19.6.2.6",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-alliteration-vowels": {
+      "section": "19.6.3.1",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-co-on-go-consonant": {
+      "section": "19.6.3.2",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-metonymy-dish": {
+      "section": "19.6.4.1",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-contempt-marking": {
+      "section": "19.6.4.4",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-abbreviation-clear-first-use": {
+      "section": "19.6.5",
+      "pdf_page": 24
+    },
+    "g10-russian-senior-cocoa-gender": {
+      "section": "19.6.6.3",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-short-adjective-calm": {
+      "section": "19.6.6.4",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-ordinal-year": {
+      "section": "19.6.6.5",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-defective-win": {
+      "section": "19.6.6.7",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-line-break": {
+      "section": "19.6.7.1",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-refuse-respectfully": {
+      "section": "19.6.8.3",
+      "pdf_page": 25
+    },
+    "g10-russian-senior-reference-hypertext-cross-check": {
+      "section": "19.6.9",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-discussion-jargon-shipping": {
+      "section": "19.7.1",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-predicates-unknown-form": {
+      "section": "19.7.3.1",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-agreement-initial-acronym": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-agreement-indeclinable-noun": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-agreement-toponym-apposition": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-governance-according-to": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-ambiguous-word-order-only": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-redundant-correlative": {
+      "section": "19.7.3.2",
+      "pdf_page": 26
+    },
+    "g11-russian-senior-question-exclamation-order": {
+      "section": "19.7.4.1",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-address-complex-punctuation": {
+      "section": "19.7.4.2",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-interjection-clause-punctuation": {
+      "section": "19.7.4.2",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-bsp-dash-consequence": {
+      "section": "19.7.4.2",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-dialogue-context-ellipsis": {
+      "section": "19.7.5.2",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-scientific-condition-precision": {
+      "section": "19.7.5.3",
+      "pdf_page": 27
+    },
+    "g11-russian-senior-official-instruction-v-act": {
+      "section": "19.7.5.4",
+      "pdf_page": 28
+    },
+    "g11-russian-senior-report-interview-question-genre": {
+      "section": "19.7.5.5",
+      "pdf_page": 28
+    }
+  }
+}
