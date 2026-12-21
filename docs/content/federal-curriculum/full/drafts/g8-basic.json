@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "mathematics",
+  "topic_title": "Математические понятия: распознавание",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "146.6.5.2"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-basic-knowledge-1800-geometry-result-identify-triangle-midline",
+      "card": {
+        "title": "Средняя линия треугольника",
+        "definition": "Средняя линия соединяет середины двух сторон треугольника. Медиана соединяет вершину с серединой противоположной стороны."
+      },
+      "question": {
+        "prompt": "В треугольнике ABC точки M и N — середины AB и AC, а P — любая внутренняя точка BC, не являющаяся серединой. Какой из отрезков — средняя линия?",
+        "options": [
+          "MN",
+          "AM",
+          "AP",
+          "NP"
+        ],
+        "correct_index": 0,
+        "explanation": "MN соединяет середины разных сторон. У NP только один конец в середине стороны, а AM и AP начинаются в вершине."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-basic-knowledge-1800-geometry-result-identify-trapezoid-midline",
+      "card": {
+        "title": "Средняя линия трапеции",
+        "definition": "Средняя линия трапеции соединяет середины боковых сторон, а не оснований."
+      },
+      "question": {
+        "prompt": "В трапеции ABCD основания AB и CD. Точки E, F, G, H — середины AB, BC, CD, DA соответственно. Какой отрезок является средней линией?",
+        "options": [
+          "EG",
+          "EF",
+          "FG",
+          "FH"
+        ],
+        "correct_index": 3,
+        "explanation": "BC и DA — боковые стороны, их середины — F и H. Отрезок EG соединяет середины оснований."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-basic-knowledge-1800-geometry-result-acute-tangent",
+      "card": {
+        "title": "Тангенс острого угла",
+        "definition": "Тангенс острого угла в прямоугольном треугольнике равен отношению противолежащего катета к прилежащему."
+      },
+      "question": {
+        "prompt": "Треугольник ABC прямоугольный при C; AC=12, BC=5, AB=13. Чему равен tg A и как получен?",
+        "options": [
+          "12/5, прилежащий катет разделили на противолежащий.",
+          "5/12, противолежащий катет разделили на прилежащий.",
+          "5/13, противолежащий катет разделили на гипотенузу.",
+          "12/13, прилежащий катет разделили на гипотенузу."
+        ],
+        "correct_index": 1,
+        "explanation": "Для A противолежащий катет BC=5, прилежащий AC=12. Гипотенуза в формуле тангенса не участвует."
+      }
+    }
+  ]
+}
