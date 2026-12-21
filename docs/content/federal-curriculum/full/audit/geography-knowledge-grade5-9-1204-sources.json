@@ -1,0 +1,170 @@
+{
+  "scope": "Exact reviewed knowledge drafts. Empty source_urls means a self-contained didactic example, not a quoted dataset. No publication or licence to redistribute cited material is implied.",
+  "items": [
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-processes",
+      "sha256": "d0e1e94d7f412d5ec8ce3533a89d546e54e5451d92b51fb3b41b5901d4f6203a",
+      "requirement": "g5-geo-result-processes",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-sun-nonliving",
+      "sha256": "56ff9b77dc38a4392b2908cfff57cbd03df77a5d235f5773eb3ff14b12a6da2f",
+      "requirement": "g5-geo-result-sun-nonliving",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-continental-oceanic-crust",
+      "sha256": "354f88e217ee7f03e8042b2b16fed1de969cd521a8cb0cc5ffb6f5e62707bad2",
+      "requirement": "g5-geo-result-continental-oceanic-crust",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "source_urls": [
+        "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+        "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+      ]
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-island-origin",
+      "sha256": "2e95a6bb57226245578fc4f120c52411a7765990756c1bf662f3c3c788355ccc",
+      "requirement": "g5-geo-result-island-origin",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4882",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-content-lake-basin-genesis",
+      "sha256": "7fff1bf06ead3a9dd159f45d8be68187be75e62a5016f4ee91fdcb8cf5b34f35",
+      "requirement": "g6-geo-content-lake-basin-genesis",
+      "section": "152.4.1.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4864",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-content-cloud-types-and-fog",
+      "sha256": "c809f502ca3a539d788985fe624863ae086294e9e5bba827e9de010679b82e52",
+      "requirement": "g6-geo-content-cloud-types-and-fog",
+      "section": "152.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4865",
+      "source_urls": [
+        "https://www.noaa.gov/jetstream/clouds/four-core-types-of-clouds",
+        "https://www.noaa.gov/jetstream/appendix/weather-glossary-s"
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-result-tsunami-cause",
+      "sha256": "329564a690967e5070fc64d00f2800727cfdc493917c331652b841a3c5e01b1a",
+      "requirement": "g6-geo-result-tsunami-cause",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "source_urls": [
+        "https://www.usgs.gov/publications/earthquake-mechanism-and-seafloor-deformation-tsunami-generation"
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-content-complex-scale-levels",
+      "sha256": "15f36ca59429030fb94cb1a38d89b263a512e01fd59d167a8abaf25243bea602",
+      "requirement": "g6-geo-content-complex-scale-levels",
+      "section": "152.4.1.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1204-result-urban-rural-settlements",
+      "sha256": "24d3583cb2ba7f06099760c184beff31086a646cb504ed97e2681dfbb293cce7",
+      "requirement": "g7-geo-result-urban-rural-settlements",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1204-result-global-problems-local-regional",
+      "sha256": "9ede6799a4f0ab4337e029b43c2ef131642d5190b45c89cd4abd55dad2ad7301",
+      "requirement": "g7-geo-result-global-problems-local-regional",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "source_urls": []
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1204-result-international-cooperation",
+      "sha256": "12e572615bca9c66a30165c71b033ce78ceceb5ed50c4c649907661ab71d496a",
+      "requirement": "g7-geo-result-international-cooperation",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "source_urls": [
+        "https://ozone.unep.org/treaties/montreal-protocol"
+      ]
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1204-result-solar-radiation-use",
+      "sha256": "183c1d5c2c7717b34846c402c7dd061e1a60d795bd97b4f7e4936af82f4f0cb7",
+      "requirement": "g8-geo-result-solar-radiation-use",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1204-result-russian-climate-class",
+      "sha256": "d80417d84b518ebaa12f0e84b7b55a68d068ea2a4ecec436a91adcc77a5641a7",
+      "requirement": "g8-geo-result-russian-climate-class",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1204-result-environment-indicators",
+      "sha256": "7882591e2a2c61591dbeecd9be84c84e7536ba52b3951ebe6845e814de0e8382",
+      "requirement": "g8-geo-result-environment-indicators",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1204-result-national-protected-areas",
+      "sha256": "6313c1c0dd2cf1fd627ba5cf23e997aa35cd8d8eebccae22f815d94ebfa210b7",
+      "requirement": "g8-geo-result-national-protected-areas",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "source_urls": [
+        "https://kronoki.ru/ru/about/about-us/",
+        "https://kronoki.ru/ru/about/documents/396.html"
+      ]
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1204-result-infrastructure-services",
+      "sha256": "ad7cfcc8b2dc8e54b78196adf7f71f17368d090829e701166fa32c5f8cc339f4",
+      "requirement": "g9-geo-result-infrastructure-services",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1204-result-recreation-economy",
+      "sha256": "9b29de5099dbfe3d52bf04bb7a00d7c4cb59cf6fa8f920aee04f71ae67dc198e",
+      "requirement": "g9-geo-result-recreation-economy",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1204-result-chemical-forest-complex",
+      "sha256": "65b298b542d15a97438d3e952c4e2a5881ca40a29118b082dbcf9cff987bfe54",
+      "requirement": "g9-geo-result-chemical-forest-complex",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1204-result-machinery-complex",
+      "sha256": "ca30c29b487616b201e5627142607be06e4b4b5b03a94d05221341ebaf315b27",
+      "requirement": "g9-geo-result-machinery-complex",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "source_urls": []
+    }
+  ]
+}
