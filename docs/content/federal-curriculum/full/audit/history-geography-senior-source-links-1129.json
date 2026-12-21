@@ -1,0 +1,265 @@
+{
+  "scope": "Editorial provenance for exact reviewed draft versions. No publication or permission to redistribute source files is implied.",
+  "items": [
+    {
+      "artifact": "g10-history-advanced-practice-source3-flsa-times-and-coverage-stages",
+      "sha256": "a95c67d59203387398349d44e9bfe210c4fbed0be02d8630ce187cac8784e09a",
+      "requirement": "g10-hist-adv-res-separate-process-stages",
+      "section": "122.9.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2941",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1060.pdf#page=4"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-national-archives-admission-value",
+      "sha256": "cc214b51964a899964f04782eb99dec7512076708ce52fe5d85d02dff7eac26e",
+      "requirement": "g10-hist-adv-res-information-value",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://www.archives.gov/about/history/national-archives-through-the-decades-timeline",
+        "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1122.pdf"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-paimio-design-and-patient-evidence",
+      "sha256": "f01918106788a403f13ececc009d035da2a01b4e92ed6b58c9c60cccfbda2e2b",
+      "requirement": "g10-hist-adv-res-source-completeness",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-nz-pension-tax-plan-method",
+      "sha256": "ac605c2f2b7f8c22012144e3b27952963edfb0a52dd9f119d8ea78d96bc9c2ce",
+      "requirement": "g10-hist-adv-res-inquiry-method-fit",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://www.legislation.govt.nz/act/public/1938/7/en/latest/",
+        "https://teara.govt.nz/en/1966/social-security/page-2",
+        "https://www.legislation.govt.nz/act/public/1938/0007/latest/whole.html"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-antarctic-ussr-and-collective-science",
+      "sha256": "1d68dbb6f85d80f7351f7eee63ed2c3facc487e02adb1f54f4a87bcf2489dc66",
+      "requirement": "g11-hist-adv-res-characterise-russia-role",
+      "section": "122.9.7.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2944",
+      "source_urls": [
+        "https://documents.ats.aq/keydocs/vol_1/vol1_2_AT_Antarctic_Treaty_e.pdf#page=1"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-alferov-shared-prize-civil-applications",
+      "sha256": "2f7737e1a4b8aed1ebbd8dca7e85e4c447dc724697f3f474a43df49439774a33",
+      "requirement": "g11-hist-adv-res-scientist-international-contribution",
+      "section": "122.9.7.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2944",
+      "source_urls": [
+        "https://www.nobelprize.org/prizes/physics/2000/press-release/",
+        "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2000-6.pdf#page=1"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-oecd-foundation-source-value",
+      "sha256": "d303825faba302a8856cb2c9611c2072736eff6597c3eb3d765d01fff5415795",
+      "requirement": "g11-hist-adv-res-information-value",
+      "section": "122.9.7.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://www.oecd.org/en/about/legal/text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-copyright-protect-works-interpretation",
+      "sha256": "5d34ef41b25ed0970ae4e72af6e836367f59019f521951e922cbbedea4af30f8",
+      "requirement": "g11-hist-adv-res-source-information-interpretation",
+      "section": "122.9.7.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-climate-convention-test-inventory-claim",
+      "sha256": "a829afc5d690b2f21b8288d9fb70465436eb25cfdc932d446dff6dc56f5601f9",
+      "requirement": "g11-hist-adv-res-test-historical-hypothesis",
+      "section": "122.9.7.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2945",
+      "source_urls": [
+        "https://unfccc.int/resource/ccsites/seychell/conven/text/art04.htm"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-ada-public-transit-claim",
+      "sha256": "ff88fcade664871f3df9eaa33ecc6c5abea6b5e8f52d071b305b8342767fa231",
+      "requirement": "g11-hist-adv-res-evaluate-social-claim",
+      "section": "122.9.7.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2947",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg327.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-104/pdf/STATUTE-104-Pg327.pdf#page=13"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-gatt-to-wto-substantive-link",
+      "sha256": "8e0ddb9988bd24d08f856669559d88bd20a80bd023643c92878e921b0038d600",
+      "requirement": "g11-hist-adv-res-causal-connections",
+      "section": "122.9.7.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2945",
+      "source_urls": [
+        "https://www.wto.org/english/docs_e/legal_e/gatt47_01_e.htm",
+        "https://www.wto.org/English/docs_e/legal_e/04-wto_e.htm"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-history-advanced-practice-source3-kizhi-listing-vs-construction-date",
+      "sha256": "79975c88f137284fd07096f7e02c02e7a06a94ea38988d821fe2f9fcef5223c1",
+      "requirement": "g11-hist-adv-res-source-context-check",
+      "section": "122.9.7.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2946",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/544/"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-practice-next-reader-resource-leaders",
+      "sha256": "a4c2d29aa8f5bd981a2cc52c711e20952514a2202c89eca8f7cbc6408b78184d",
+      "requirement": "g10-geo-result-resource-leaders",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3076",
+      "source_urls": [
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=115"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-practice-next-reader-compare-quality-of-life",
+      "sha256": "d56a548b7f1bf295efd7a9b066ec219d531293b160e89205f0bb13cf587b159c",
+      "requirement": "g10-geo-result-compare-quality-of-life",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "source_urls": [
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_Tables_1-7.pdf#page=2",
+        "https://hdr.undp.org/data-center/human-development-index"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-practice-next-reader-compare-urbanisation",
+      "sha256": "94307f06382408848aa9402e0aa38ee31aa0d7c56ead3f2c93d8a49cd5ac789f",
+      "requirement": "g10-geo-result-compare-urbanisation",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "source_urls": [
+        "https://api.worldbank.org/v2/country/JPN;BRA;VNM/indicator/SP.URB.TOTL.IN.ZS?date=2023&format=json",
+        "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.URB.TOTL.IN.ZS"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-practice-next-reader-compare-ocean-level-impacts",
+      "sha256": "ade5626f3c6f6ce4c84ce7a71097d85935d8a9022bf1e72d2a1e5cadcb18400e",
+      "requirement": "g10-geo-result-compare-ocean-level-impacts",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3079",
+      "source_urls": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/",
+        "https://english.deltaprogramma.nl/three-topics/flood-risk-management",
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-15/"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-next-reader-forecast-scientific-argument",
+      "sha256": "a5ecdb0abb1534287ba9b438930be1471995bfe560242305db3d00629fb94839",
+      "requirement": "g10-geo-advanced-result-forecast-scientific-argument",
+      "section": "126.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3116",
+      "source_urls": [
+        "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-3/",
+        "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Chapter03.pdf#page=16"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-geography-practice-next-reader-australia-export-two-structures",
+      "sha256": "1449b6b317ef212c4463181579bdbb0b71d878c5b45f4b7497a26c70d0b4abd4",
+      "requirement": "g11-geo-content-australia-export-two-structures",
+      "section": "125.4.1.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3069",
+      "source_urls": [
+        "https://www.dfat.gov.au/sites/default/files/australias-goods-services-by-top-25-exports-2023-24.pdf#page=1",
+        "https://www.dfat.gov.au/sites/default/files/australias-goods-services-by-top-15-partners-2023-24.pdf#page=1"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-geography-practice-next-reader-present-region-trend-graph",
+      "sha256": "571efe0dc5bce98f3d6b63ea48681eddd00ee7ffc101ee3149ed858b259b67ad",
+      "requirement": "g11-geo-result-present-region-trend-graph",
+      "section": "125.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3081",
+      "source_urls": [
+        "https://www.dfat.gov.au/sites/default/files/australias-goods-services-by-top-25-exports-2023-24.pdf#page=1"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-geography-practice-next-reader-observation-record-choice",
+      "sha256": "5641c53671093c7e5a46c62857bdf5b3bb925fc0850dbb3465792df6da881704",
+      "requirement": "g11-geo-result-observation-record-choice",
+      "section": "125.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "source_urls": [],
+      "scope": "paper observation-plan only; no data or observation performed"
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-next-reader-european-organisations-roles",
+      "sha256": "ec73fddae27fcf3f061576ceb8df96a602f191a6273f833be5935690c39bfcd4",
+      "requirement": "g11-geo-advanced-content-european-organisations-roles",
+      "section": "126.5.1.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3142",
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016M%2FTXT-20250315",
+        "https://www.efta.int/about-efta/faqs",
+        "https://eur-lex.europa.eu/eli/treaty/euratom_2016/2024-09-01/eng",
+        "https://www.esa.int/about-us/who-we-are/governance/the-esa-convention",
+        "https://www.esa.int/about-us/who-we-are/member-states",
+        "https://www.efta.int/eealaw"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-next-reader-classify-development-levels",
+      "sha256": "a1dc9f2bf9173e287eed1637b5667c2bfa2af001d1614984a17dd7ba7c4f9ab0",
+      "requirement": "g11-geo-advanced-result-classify-development-levels",
+      "section": "126.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3121",
+      "source_urls": [
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_Tables_1-7.pdf#page=1",
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_Tables_1-7.pdf#page=2",
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_Tables_1-7.pdf#page=3",
+        "https://hdr.undp.org/data-center/human-development-index"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
+    }
+  ]
+}
