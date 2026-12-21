@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-content-audit-not-completion",
+  "school_year": "2026/27",
+  "baseline_commit": "9a787cc0d2239f1b73a44342224df43f68f9f39b",
+  "official_consolidated": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "official_corroboration": "https://edsoo.ru/wp-content/uploads/2025/06/05_frp_matematika-5-9-klassy_baza_17062025_itog-na-sajt.pdf",
+  "edition": "Приказ Минпросвещения России от 18.05.2023 №370, ред. 19.08.2026",
+  "text_locator_mirrors": [
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.5/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.6/",
+    "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/146/146.7/"
+  ],
+  "scope": "Парафразы дополнительных целей содержания, не перечень предметных результатов. Общий объём освоения и наличие проверочных материалов этим не подтверждаются. Формулы, потерянные при HTML-отображении, не восстанавливались догадками: типовые формы уже индексированы в результатах.",
+  "excluded": [
+    {
+      "locators": [
+        "146.5.2",
+        "146.5.3",
+        "146.5.4"
+      ],
+      "why": "Надзаголовки, материал расположен в дочерних пунктах."
+    },
+    {
+      "locators": [
+        "146.6.4"
+      ],
+      "why": "Геометрия 9 класса уже содержится в действующем инвентаре; её содержание и §146.6.5.3 не менялись."
+    }
+  ],
+  "sections": [
+    {
+      "grade": 7,
+      "section": "146.5.2.1",
+      "pdf_page_numbered_index": 4566,
+      "count": 3,
+      "existing_result_overlap_omitted": "Обычные вычисления с дробями, признаки делимости, общие вычисления с натуральными степенями.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "146.5.2.2",
+      "pdf_page_numbered_index": 4566,
+      "count": 3,
+      "existing_result_overlap_omitted": "Подстановка, раскрытие скобок, общие операции и разложение многочленов уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "146.5.2.3",
+      "pdf_page_numbered_index": 4566,
+      "count": 2,
+      "existing_result_overlap_omitted": "Общее решение систем и графические решения уже в результатах; здесь явно требуется метод подстановки.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "146.5.2.4",
+      "pdf_page_numbered_index": 4567,
+      "count": 2,
+      "existing_result_overlap_omitted": "Нанесение точек, числовые промежутки, типовые графики и чтение графиков уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой.",
+        "Термин, классификация или короткое пояснение с граничным примером."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "146.6.2",
+      "pdf_page_numbered_index": 4574,
+      "count": 9,
+      "existing_result_overlap_omitted": "Общие определения фигур, признаки равенства, геометрические места, задачи на измерение уже в результатах; выделены конкретные конструкции и частные теоремы.",
+      "evidence_candidate_methods": [
+        "Термин, классификация или короткое пояснение с граничным примером.",
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 7,
+      "section": "146.7.2",
+      "pdf_page_numbered_index": 4580,
+      "count": 8,
+      "existing_result_overlap_omitted": "Таблицы, диаграммы и описательные характеристики учтены в результатах; здесь опыт, вероятность и графы.",
+      "evidence_candidate_methods": [
+        "Термин, классификация или короткое пояснение с граничным примером.",
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.5.3.1",
+      "pdf_page_numbered_index": 4567,
+      "count": 2,
+      "existing_result_overlap_omitted": "Сравнение, арифметический корень и стандартная запись уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой.",
+        "Термин, классификация или короткое пояснение с граничным примером."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.5.3.2",
+      "pdf_page_numbered_index": 4567,
+      "count": 1,
+      "existing_result_overlap_omitted": "Абстрактные правила преобразования дроби и разложение квадратного трёхчлена уже в результатах; здесь сохранение исходных исключений.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.5.3.3",
+      "pdf_page_numbered_index": 4567,
+      "count": 3,
+      "existing_result_overlap_omitted": "Общее решение квадратных уравнений, неравенств и систем уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.5.3.4",
+      "pdf_page_numbered_index": 4568,
+      "count": 3,
+      "existing_result_overlap_omitted": "Типовые графики и чтение свойств уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.6.3",
+      "pdf_page_numbered_index": 4575,
+      "count": 10,
+      "existing_result_overlap_omitted": "Пифагор, подобие, средние линии и типовые вычисления углов и площадей уже в результатах.",
+      "evidence_candidate_methods": [
+        "Письменное обоснование, проверяемое по логическим шагам.",
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой.",
+        "Термин, классификация или короткое пояснение с граничным примером."
+      ]
+    },
+    {
+      "grade": 8,
+      "section": "146.7.3",
+      "pdf_page_numbered_index": 4580,
+      "count": 6,
+      "existing_result_overlap_omitted": "Множества, стандартное отклонение, частоты и общее дерево опытов уже в результатах; здесь свойства дерева и отдельные правила событий.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "146.5.4.1",
+      "pdf_page_numbered_index": 4568,
+      "count": 4,
+      "existing_result_overlap_omitted": "Сравнение, округление и вычисления уже в результатах; здесь смысл точности измерения, десятичных записей и масштаба величин.",
+      "evidence_candidate_methods": [
+        "Термин, классификация или короткое пояснение с граничным примером.",
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "146.5.4.2",
+      "pdf_page_numbered_index": 4568,
+      "count": 3,
+      "existing_result_overlap_omitted": "Общие решения уравнений и систем уже в результатах; здесь конкретные подстановки и графическая интерпретация двух переменных.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "146.5.4.3",
+      "pdf_page_numbered_index": 4569,
+      "count": 1,
+      "existing_result_overlap_omitted": "Типовые графики и общие свойства параболы уже в результатах; здесь явное преобразование формулы с объяснением симметрии.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "146.5.4.4",
+      "pdf_page_numbered_index": 4569,
+      "count": 3,
+      "existing_result_overlap_omitted": "Формулы членов и сумм, распознавание прогрессий и построение их точек уже в результатах.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    },
+    {
+      "grade": 9,
+      "section": "146.7.4",
+      "pdf_page_numbered_index": 4580,
+      "count": 6,
+      "existing_result_overlap_omitted": "Общий перебор, перестановки, сочетания и вероятности серий уже в результатах; здесь треугольник Паскаля, геометрическая вероятность и моменты.",
+      "evidence_candidate_methods": [
+        "Самостоятельный письменный расчёт, модель или чертёж с рубрикой."
+      ]
+    }
+  ],
+  "validation": {
+    "additions": 69,
+    "results_edited": 0,
+    "grade_counts": {
+      "7": 27,
+      "8": 25,
+      "9": 17
+    },
+    "before": {
+      "sections": 416,
+      "requirements": 5570,
+      "reviewed_links": 31
+    },
+    "after": {
+      "sections": 433,
+      "requirements": 5639,
+      "reviewed_links": 31
+    },
+    "notes": "validate_atomic прошёл standalone и для объединения; исчерпывающий набор недублированных листьев проверен по numbered-sections; дословные дубли нормализованных целей отсутствуют. Независимой проверки новых целей нет."
+  }
+}

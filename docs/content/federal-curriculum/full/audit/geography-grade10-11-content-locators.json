@@ -1,0 +1,1189 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "editorial-content-gap-rationale-not-review-evidence",
+  "source": {
+    "order": 371,
+    "revision": "2026-08-19",
+    "source": "34",
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/34"
+  },
+  "items": [
+    {
+      "requirement": "g10-geo-content-traditional-digital-methods-contrast",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.1.1",
+        "official_pdf_start_page": 3064,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общий выбор источника или методики не требует различить традиционный и новый методы."
+    },
+    {
+      "requirement": "g10-geo-content-state-information-system-layers",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.1.1",
+        "official_pdf_start_page": 3064,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Итоговый выбор ГИС не проверяет специфику государственных источников и их метаданных."
+    },
+    {
+      "requirement": "g10-geo-content-method-to-geographic-forecast",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.1.1",
+        "official_pdf_start_page": 3064,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Содержание отличает прогноз как результат географического исследования; готовая оценка прогноза не показывает цепочку получения."
+    },
+    {
+      "requirement": "g10-geo-content-geographical-culture-components",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.1.2",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Структура географической культуры не выделена как итоговый термин."
+    },
+    {
+      "requirement": "g10-geo-content-geographical-culture-professions",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.1.2",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Итоговое построение карты или графика не требует адаптации представления для профессии."
+    },
+    {
+      "requirement": "g10-geo-content-geographic-environment-distinction",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общие результаты о взаимодействии природы и общества не проверяют терминологическую границу между двумя понятиями."
+    },
+    {
+      "requirement": "g10-geo-content-adaptation-through-time",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Итоги об условиях и расселении не фиксируют изменение адаптации во времени."
+    },
+    {
+      "requirement": "g10-geo-content-landscape-natural-human-classification",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.2",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общая классификация ландшафтов не требует конкретно сопоставить степень преобразования и два вида материала."
+    },
+    {
+      "requirement": "g10-geo-content-landscape-cultural-diversity-protection",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.2",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Видовой акцент на ландшафтном и культурном разнообразии не следует из общей оценки урбанизации."
+    },
+    {
+      "requirement": "g10-geo-content-hazard-ocean-observation-design",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.3",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Названный практикум требует совместного продукта по одному из конкретных направлений, не раздельных общих умений."
+    },
+    {
+      "requirement": "g10-geo-content-protected-and-heritage-statuses",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.3",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Конкретные природоохранные статусы не заданы итогом о снижении ущерба или устойчивости."
+    },
+    {
+      "requirement": "g10-geo-content-sustainable-goal-geographic-indicator",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.3",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общий итог о связи географии и проблем человечества не гарантирует выбор операционального показателя по цели."
+    },
+    {
+      "requirement": "g10-geo-content-country-resource-capital-profile",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Конкретный практический продукт включает несколько категорий и источников, а не только отдельный показатель ресурсообеспеченности."
+    },
+    {
+      "requirement": "g10-geo-content-strategic-oil-gas-uranium-comparison",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Уточняет конкретные стратегические ресурсы и разные основания сравнения."
+    },
+    {
+      "requirement": "g10-geo-content-freshwater-hydropower-limits",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Свойства рек и водных запасов относятся к разным хозяйственным ограничениям."
+    },
+    {
+      "requirement": "g10-geo-content-global-forest-fund-deforestation",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общая обеспеченность лесными ресурсами не требует отличить запас от изменения и причин."
+    },
+    {
+      "requirement": "g10-geo-content-ocean-resource-types",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Общие типы ресурсов не покрывают специально заданную типологию ресурсов океана."
+    },
+    {
+      "requirement": "g10-geo-content-agroclimatic-recreation-resource-use",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.2.4",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3065
+      },
+      "gap_rationale": "Эти две категории отдельно названы, общий ресурсный профиль их не гарантирует."
+    },
+    {
+      "requirement": "g10-geo-content-political-geography-geopolitics",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.3.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Итог знает политическую карту и положение, но не разделяет две дисциплины."
+    },
+    {
+      "requirement": "g10-geo-content-changing-political-map",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.3.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Умение описать положение государств не проверяет изменение самой политической карты."
+    },
+    {
+      "requirement": "g10-geo-content-russia-eurasian-arctic-position",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.3.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Русский евразийский и приарктический контекст задан отдельно, не подменяется общей многополярностью."
+    },
+    {
+      "requirement": "g10-geo-content-conflict-map-time-source",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.3.1",
+        "official_pdf_start_page": 3065,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Включает специально названный предмет и осторожную методику работы вместо общей классификации стран."
+    },
+    {
+      "requirement": "g10-geo-content-typology-criteria-sensitivity",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.3.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Итоги предлагают отдельные классификации; здесь проверяется несводимость систем при одном наборе стран."
+    },
+    {
+      "requirement": "g10-geo-content-largest-populations-growth-tempo",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.1",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Назван практикум по темпам с выбором формата; статическое сравнение крупных стран не равно ему."
+    },
+    {
+      "requirement": "g10-geo-content-demographic-transition-policy-case",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.1",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Заданный практикум связывает данные о воспроизводстве с развёрнутым объяснением политики."
+    },
+    {
+      "requirement": "g10-geo-content-population-pyramid-reproduction-compare",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Конкретная пара пирамид усложняет общий итог о составе населения."
+    },
+    {
+      "requirement": "g10-geo-content-multi-source-age-projection",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Явно названный многоисточниковый продукт; прогноз по одному ряду не доказывает синтез."
+    },
+    {
+      "requirement": "g10-geo-content-employment-structure-by-development",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Показатель занятости отдельно задан в содержании; общий экономический профиль может использовать выпуск."
+    },
+    {
+      "requirement": "g10-geo-content-language-families-geography",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Общее понятие народа и этноса и карта религий не заменяют языковую географию."
+    },
+    {
+      "requirement": "g10-geo-content-cultural-geography-boundaries",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Предметная география культуры и условность цивилизационных рубежей отсутствуют в общих демографических итогах."
+    },
+    {
+      "requirement": "g10-geo-content-population-globalisation-culture",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.2",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Уточняет глобализацию населения и культуры, а не только мировой экономики."
+    },
+    {
+      "requirement": "g10-geo-content-urban-rural-share-regional-practice",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.3",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Названная работа требует оба компонента, сравнение регионов и объяснение, а не общую долю горожан."
+    },
+    {
+      "requirement": "g10-geo-content-density-high-low-areas",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.3",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Вычисление плотности для страны не проверяет выявление пространственных ареалов."
+    },
+    {
+      "requirement": "g10-geo-content-agglomeration-megalopolis-settlement-shapes",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.3",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Итоговые определения не предполагают фактическую работу с геометрией и сетью расселения."
+    },
+    {
+      "requirement": "g10-geo-content-hdi-versus-quality-dimensions",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.4",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Итоговое владение ИЧР не требует явно сопоставить показатель с незакрываемыми им аспектами."
+    },
+    {
+      "requirement": "g10-geo-content-quality-of-life-source-contradiction",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.4.4",
+        "official_pdf_start_page": 3066,
+        "official_pdf_end_page": 3066
+      },
+      "gap_rationale": "Конкретная практическая работа требует интерпретации результатов и разных источников, а не одного рейтинга."
+    },
+    {
+      "requirement": "g10-geo-content-world-economy-development-stages",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.1",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3067
+      },
+      "gap_rationale": "Итоги сравнивают хозяйство в заданных условиях, но не его исторические этапы."
+    },
+    {
+      "requirement": "g10-geo-content-agrarian-industrial-postindustrial-table",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.1",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3067
+      },
+      "gap_rationale": "Конкретный практикум и функциональная структура требует нескольких сопоставимых представлений, не только названий типов."
+    },
+    {
+      "requirement": "g10-geo-content-russia-mgrt-case",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.1",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3067
+      },
+      "gap_rationale": "По сравнению с общим итогом задаёт конкретный российский случай международного разделения труда."
+    },
+    {
+      "requirement": "g10-geo-content-industry-regional-integration",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.2",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3067
+      },
+      "gap_rationale": "Общее применение понятия интеграции не требует различать названные формы группировок."
+    },
+    {
+      "requirement": "g10-geo-content-tnc-globalisation-development-types",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.2",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3067
+      },
+      "gap_rationale": "Содержательная связка ТНК, глобализации и контрастных типов стран шире определения ТНК."
+    },
+    {
+      "requirement": "g10-geo-content-fuel-reserves-production-trade",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Общий пример стран-лидеров не проверяет раздельные роли и виды топлива."
+    },
+    {
+      "requirement": "g10-geo-content-oil-exporters-organisation",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Названная отраслевая организация не раскрывается общим определением экономической интеграции."
+    },
+    {
+      "requirement": "g10-geo-content-electricity-world-dynamics-diagrams",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Прямо названный практикум требует два взаимосвязанных вида сравнения, а не произвольную диаграмму."
+    },
+    {
+      "requirement": "g10-geo-content-energy-transition-environmental-comparison",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Содержание требует сравнения типов электростанций, а общий итог — экологическая оценка отраслей."
+    },
+    {
+      "requirement": "g10-geo-content-global-metallurgy-input-output",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Отраслевой конкретный материал не следует из обобщённого промышленного показателя."
+    },
+    {
+      "requirement": "g10-geo-content-machinery-global-specialisations",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Названы три конкретных подотрасли, отсутствующие в общем результате о лидерстве."
+    },
+    {
+      "requirement": "g10-geo-content-chemistry-forest-global-chains",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.3",
+        "official_pdf_start_page": 3067,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Названный набор продуктов и экологическая сторона не подменяются одним примером промышленного выпуска."
+    },
+    {
+      "requirement": "g10-geo-content-world-land-fund-comparison",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.4",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Содержание конкретно требует структуру земельного фонда, а не абстрактные ресурсы."
+    },
+    {
+      "requirement": "g10-geo-content-food-trade-flow-map",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.4",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Это конкретная названная практическая работа и картографический продукт, не общий вывод о разделении труда."
+    },
+    {
+      "requirement": "g10-geo-content-russia-grain-exports-context",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.4",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Зерновая специализация России выделена как отдельный предметный контекст."
+    },
+    {
+      "requirement": "g10-geo-content-fisheries-aquaculture-distinction",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.4",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Мировое сельское хозяйство и аграрное сравнение не подразумевают различение морских продуктивных форм."
+    },
+    {
+      "requirement": "g10-geo-content-livestock-trade-and-environment",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.4",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Содержанию нужны торговля животноводством и её отраслевой контекст, не просто сельхозвыпуск."
+    },
+    {
+      "requirement": "g10-geo-content-international-transport-modes-corridors",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.5",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Простое перечисление магистралей и узлов не проверяет межвидовое сравнение."
+    },
+    {
+      "requirement": "g10-geo-content-research-production-finance-networks",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.5",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Мировая система НИОКР и финансовая география названы отдельно от общих внешнеэкономических связей."
+    },
+    {
+      "requirement": "g10-geo-content-tourism-versus-trade-flows",
+      "grade": 10,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.3",
+      "content_locator": {
+        "section": "125.3.5.5",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "География мирового туризма не выводится из общего описания международных экономических отношений."
+    },
+    {
+      "requirement": "g11-geo-content-world-regionalisation-approaches",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.1",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Описать взаимное положение регионов недостаточно для проверки альтернативного районирования."
+    },
+    {
+      "requirement": "g11-geo-content-europe-subregion-composition",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.1",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Раздел задаёт конкретный состав четырёх субрегионов, общий профиль региона его не проверяет."
+    },
+    {
+      "requirement": "g11-geo-content-europe-across-subregions-development",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.1",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Названная для выбора учителем работа требует контрастных европейских субрегионов, а не любой пары стран."
+    },
+    {
+      "requirement": "g11-geo-content-europe-geopolitical-problem-scale",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.1",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3068
+      },
+      "gap_rationale": "Конкретный субрегиональный проблемный контекст не задан общим итогом о положении."
+    },
+    {
+      "requirement": "g11-geo-content-asia-five-subregions",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.2",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Общее определение положения региона не проверяет географию пяти конкретных субрегионов."
+    },
+    {
+      "requirement": "g11-geo-content-china-india-export-specialisation",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.2",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Названная ФОП пара и две группы специализации не обязательны в общем результате о специализации стран."
+    },
+    {
+      "requirement": "g11-geo-content-iran-japan-position-resource-profiles",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.2",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Иран и Япония перечислены явно как предметные примеры, не заменяются произвольными странами."
+    },
+    {
+      "requirement": "g11-geo-content-russia-asia-economic-links",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.2",
+        "official_pdf_start_page": 3068,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Конкретный азиатский контекст и пространственная схема выходят за общий итог об изменении связей."
+    },
+    {
+      "requirement": "g11-geo-content-america-regionalisation",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Название двух регионов не подменяется характеристикой отдельных государств."
+    },
+    {
+      "requirement": "g11-geo-content-canada-brazil-economic-spatial-structure",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Канада, Бразилия и метод анализа карт прямо названы в практикуме."
+    },
+    {
+      "requirement": "g11-geo-content-us-mexico-country-profiles",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Предметные примеры двух конкретных стран не заменяются общим сравнением населения или экономики."
+    },
+    {
+      "requirement": "g11-geo-content-africa-five-subregions",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.4",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Точный перечень субрегионов не подразумевается общим результатом о взаимном положении стран."
+    },
+    {
+      "requirement": "g11-geo-content-africa-colonial-economy-evidence",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.4",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Тема последствий колониализма прямо задана и требует отличить историческую связь от автоматического объяснения."
+    },
+    {
+      "requirement": "g11-geo-content-algeria-ethiopia-agriculture",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.4",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Официальная практическая пара и сектор не выводятся из произвольного сравнения уровня развития."
+    },
+    {
+      "requirement": "g11-geo-content-africa-named-countries-resources-economy",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.4",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Указаны четыре конкретных страны, а общие результаты не задают набор обязательных предметных примеров."
+    },
+    {
+      "requirement": "g11-geo-content-australia-population-and-economy-location",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.5",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "На данном листе требуется конкретная австралийская причинная связка, а не вывод для произвольной страны."
+    },
+    {
+      "requirement": "g11-geo-content-australia-export-two-structures",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.5",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Итог о специализации не гарантирует раздельный анализ состава товаров и направлений."
+    },
+    {
+      "requirement": "g11-geo-content-oceania-island-economies",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.1.5",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Океания выделена как самостоятельный содержательный пример, а не часть общего австралийского профиля."
+    },
+    {
+      "requirement": "g11-geo-content-russia-trade-destination-redistribution",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "map",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.2",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Названный практикум требует воспроизводимого пространственно-временного продукта, а не общего заключения о динамике связей."
+    },
+    {
+      "requirement": "g11-geo-content-russia-political-economic-human-roles",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.2",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3069
+      },
+      "gap_rationale": "Специфический тройной ракурс содержания не равен отдельному итогу об экспорте ресурсов."
+    },
+    {
+      "requirement": "g11-geo-content-global-problem-family-classification",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "knowledge",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Приведение примера связи глобальных проблем не требует явной классификации по трём группам."
+    },
+    {
+      "requirement": "g11-geo-content-peace-instability-case",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Конкретная проблема сохранения мира названа отдельно от оценки общего ЭГП."
+    },
+    {
+      "requirement": "g11-geo-content-development-gap-causes",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Итог о сравнении уровня развития не гарантирует изучение причин самого разрыва."
+    },
+    {
+      "requirement": "g11-geo-content-water-quality-and-desertification-chain",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Называет конкретные проблемы, которые не гарантированы при свободном выборе глобального примера."
+    },
+    {
+      "requirement": "g11-geo-content-ocean-pollution-resource-conflict",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Общий геоэкологический результат может не включать океаническую часть нормативного списка."
+    },
+    {
+      "requirement": "g11-geo-content-biodiversity-resource-energy-links",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Уточняет содержательные связи ресурсно-энергетических проблем и биоразнообразия."
+    },
+    {
+      "requirement": "g11-geo-content-population-food-urban-health-links",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Группы проблем народонаселения перечислены прямо, не обязательно появляются в общем демографическом прогнозе."
+    },
+    {
+      "requirement": "g11-geo-content-global-links-russian-participation",
+      "grade": 11,
+      "level": "basic",
+      "subject": "geography",
+      "kind": "written",
+      "result_section_compared": "125.5.4",
+      "content_locator": {
+        "section": "125.4.3",
+        "official_pdf_start_page": 3069,
+        "official_pdf_end_page": 3070
+      },
+      "gap_rationale": "Конкретный названный практикум включает два оцениваемых результата и российское участие, а не только пример связи."
+    }
+  ]
+}
