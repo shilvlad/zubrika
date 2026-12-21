@@ -148,6 +148,17 @@ jobs:
               python /repo/deploy/scripts/smoke_curriculum_editorial_db.py
               python /repo/deploy/scripts/smoke_curriculum_mvp.py
             '
+      - name: Test additive approved curriculum publication on clean PostgreSQL
+        run: |
+          set -euo pipefail
+          db_id="$(docker compose ps -q db)"
+          docker compose exec -T db createdb -U zubrika zubrika_editorial_approved_ci
+          docker run --rm --network "container:$db_id" -e APP_ENV=local \
+            -e DB_HOST=127.0.0.1 -e DB_USER=zubrika -e DB_NAME=zubrika_editorial_approved_ci \
+            -e POSTGRES_PASSWORD -e PYTHONPATH=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
+              alembic upgrade head
+              python /repo/deploy/scripts/test_curriculum_approved_db.py
+            '
       - name: Test transactional CSV import on isolated DB
         run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py
       - name: Test user registration and profile on isolated DB
