@@ -1,0 +1,243 @@
+{
+  "scope": "Editorial audit for exact independently reviewed written work only. Physics examples are on paper; no experiments were run.",
+  "items": [
+    {
+      "artifact": "g5-russian-practice-written-2478-borrowed-map-new-story",
+      "artifact_sha256": "824657b5d9ce80bfb29ac989007746ef9f1e73c62f8e1db08d5268b2ebdeaed1",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-016",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "editorial_model_sha256": "59d8c431c70bb36ca3f0613ce732b32193cd6fd13a67f1af1d82172d35341257",
+      "review_notes": "Прочитанный эпизод задаёт исходные ориентиры, но Лера — новое лицо, листок у входа и путь в кабинет сохранены. В модели четыре последовательных предложения с завершением, без пересказа действий Дани.",
+      "editorial_model": "После уроков Лера впервые пришла на кружок. На столике у входа она заметила листок со стрелками. Лера поднялась по лестнице и пошла туда, куда показывала последняя стрелка. У нужной двери она услышала голоса ребят и вошла в кабинет."
+    },
+    {
+      "artifact": "g5-russian-practice-written-2478-noticing-the-quiet-flicker",
+      "artifact_sha256": "4791c215a3375786abcf49d609dcc5251daaca6bd758885f5dad77773dad1a65",
+      "section": "19.11.4.8",
+      "requirement": "g5-russian-result-8-011",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "editorial_model_sha256": "efcc209468662c18b43e4bb89c5d69b8da933f052b1ed159b3efe5873a184972",
+      "review_notes": "«На мгновение» естественно в обеих позициях и сохраняет очень короткую длительность. «На секунду» допустимо в обычном неточном значении; ключ не требует строго одну замену.",
+      "editorial_model": "Огонёк на панели на мгновение погас, потом снова замигал. Путники на мгновение остановились у ворот. «На миг» значит «на очень короткое время»."
+    },
+    {
+      "artifact": "g6-russian-practice-written-2478-yellowing-page-exhibition-plan",
+      "artifact_sha256": "57d739a16f4de38b6a2a274138b1d50d8a3b8c49dfe6910a990e086811201c3e",
+      "section": "19.11.5.3",
+      "requirement": "g6-russian-result-3-021",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "editorial_model_sha256": "5e8361154ddddd1632240b188b39e62a9c12c26e39db94d1bb007b8fe8a6dfa4",
+      "review_notes": "Каждый краткий пункт соответствует своему абзацу: щадящий показ, копия для посетителей, возврат оригинала и учебное использование копии. Простой план без подпунктов достаточен для пересказа.",
+      "editorial_model": "1. Выбор тетради и условие бережного показа.\n2. Тетрадь под стеклом и копия для посетителей.\n3. Тетрадь в архиве, копия для уроков."
+    },
+    {
+      "artifact": "g6-russian-practice-written-2478-paper-water-study-report",
+      "artifact_sha256": "b08e4e5a575c994d7a07c6cd9788c627c8551b8442e81e0b228b76866e488ef0",
+      "section": "19.11.5.4",
+      "requirement": "g6-russian-result-4-008",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "editorial_model_sha256": "52277ddccee22d5a525f89e003125849528e8204c1c4fc31b836a81065843959",
+      "review_notes": "Модель сохраняет условия, минуту и 18/11 мм в нужном порядке; нейтрально сравнивает длины, а скорость не приписывает. Это оформленное учебное высказывание научного стиля.",
+      "editorial_model": "На края одинаковых бумажных полосок нанесли по капле воды и через минуту измерили длину влажных участков. На полоске А она составила 18 мм, на полоске Б — 11 мм."
+    },
+    {
+      "artifact": "g6-russian-practice-written-2478-museum-count-words",
+      "artifact_sha256": "c458cd6921a4103b19d582f1d4ca9c502ce17739730f360a0f821eb254c9b251",
+      "section": "19.11.5.8",
+      "requirement": "g6-russian-result-8-032",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "editorial_model_sha256": "fa490616220d4d0eac6905e2298c1cdf81992fb68c04853277e7fb8661474f5a",
+      "review_notes": "Триста и тысячный написаны слитно; тридцать два раздельно; две-три через дефис как приблизительное небольшое количество. Форма «две» согласуется с «схемы».",
+      "editorial_model": "Триста открыток — слитно. Тридцать два письма — раздельно. Тысячный посетитель — слитно. Нарисовать две-три схемы — через дефис."
+    },
+    {
+      "artifact": "g6-russian-practice-written-2478-folder-paper-dependency",
+      "artifact_sha256": "1d71b962f0476f5e8f00c005efe125f9d5b0f821af5017d44ba0dd7b407107c0",
+      "section": "19.11.5.8",
+      "requirement": "g6-russian-result-8-050",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "editorial_model_sha256": "aa8c4aa39b1dca945a775257edfe30b9f5668c3d3240cd33a128fb8419516342",
+      "review_notes": "Главное «папку», зависимое существительное «картона» с предлогом «из», вопрос «из чего?». Родительный падеж зависимого сохраняется при «папка из картона»; в школьной классификации это управление.",
+      "editorial_model": "Папку (из чего?) из картона: главное и зависимое слова — существительные; связь — управление. Начальная форма — папка из картона."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2478-window-herbarium-nominative-plan",
+      "artifact_sha256": "e9705e4bb807eeabe91cbae5aecf1aece72a8a0125f740f966ad6b41b1bfc14c",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-018",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "editorial_model_sha256": "8e1cde3415b8bce14de4c6ac184dc83aed6a8c58476e82736b8738ca48250009",
+      "review_notes": "Назывные опоры «подготовка», «сравнение», «карточка» в именительном падеже, соответствуют абзацам. Нет личного сказуемого и нет подмены пунктов общими ярлыками.",
+      "editorial_model": "1. Подготовка подписанных конвертов.\n2. Сравнение листьев на уроке.\n3. Карточка с отличиями для повторения."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2478-repair-book-retell-as-rita",
+      "artifact_sha256": "50898cebbecbf39c02632ba928d8caf6d16ba3f44537e484f7f01fb3876007f7",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-021",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "editorial_model_sha256": "dd68ef0091b317cb2420c5677973ec5f4f9331c875a7f886d3e5e5cf28e76e10",
+      "review_notes": "Модель последовательно переносит лицо рассказчика на Риту, сохраняет дело Коли, идею Риты, шаблон и совместное завершение. Четыре предложения без смены лица.",
+      "editorial_model": "Коля принёс в мастерскую сломанную закладку. Я предложила заменить только порвавшийся уголок. Пока Коля подбирал картон, я сделала шаблон. Закладку мы закончили вместе."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2478-courtyard-kite-school-report",
+      "artifact_sha256": "bfcbfab82a3afdbe03e90e2eb1f8b1164e76f4e6058d5ff7537d9dc1038da75e",
+      "section": "19.11.6.4",
+      "requirement": "g7-russian-result-4-012",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "editorial_model_sha256": "89c2216de049f8a0b9731c6851220d27127e7bed278d5b3d350c6145f6d7e0ec",
+      "review_notes": "Заголовок и четыре предложения оформляют короткий репортаж с места; наблюдаемая деталь полосатого змея и атрибутированная дословная цитата на месте. Победитель не объявлен, настоящее репортажное допустимо.",
+      "editorial_model": "Змеи над школьным двором\nСегодня на школьном дворе проходит конкурс воздушных змеев. Команды проверяют бумажные модели перед запуском. Первым над двором поднимается полосатый змей команды седьмого класса. Волонтёр Оля говорит: «Сначала проверяем, крепко ли держится хвост»."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2478-labels-opened-adverbial-punctuation",
+      "artifact_sha256": "3facca87c580b4940c8303d14f49083a29057f0e8df8575090ce381ec304a12f",
+      "section": "19.11.6.8",
+      "requirement": "g7-russian-result-8-019",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "editorial_model_sha256": "6dc7edb8b6188509ff6c08c95da1bfd31f17b40cd345cb18505ed19ddb072134",
+      "review_notes": "Открыв выставочный ящик — весь препозитивный оборот с добавочным действием волонтёра; запятая на границе, основа «волонтёр сверил».",
+      "editorial_model": "Открыв выставочный ящик, волонтёр сверил номера на бирках. «Открыв выставочный ящик» — оборот перед основой «волонтёр сверил». Он обозначает добавочное действие волонтёра; запятая отделяет весь оборот."
+    },
+    {
+      "artifact": "g8-russian-practice-written-2478-word-formation-tiny-cottage",
+      "artifact_sha256": "30d50d51083b1cd682a7b388825c59e0e61661731686c19a0d9068f9f29db84d",
+      "section": "19.11.7.3",
+      "requirement": "g8-russian-result-3-011",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "editorial_model_sha256": "09c5c3a12d4242323cb96a1ef1eb2c01c97168f9d45c13b80e0793dc69980c28",
+      "review_notes": "Суффикс -ик- добавляет уменьшительный признак; возможная оценка связана с тёплым воспоминанием, а не обязательна во всех контекстах. Различены значение и выразительный эффект.",
+      "editorial_model": "В слове «домик» суффикс -ик- добавляет значение небольшого размера. В тёплом воспоминании уменьшительная форма может передать близкое рассказчику отношение к тому же строению, но сама по себе не делает его «добрым»."
+    },
+    {
+      "artifact": "g8-russian-practice-written-2478-notice-version-purpose-audit",
+      "artifact_sha256": "d532ec8354850f586a95759aabd5e05ad9a15312ad4e534b5b22a67d02d9b1f6",
+      "section": "19.11.7.3",
+      "requirement": "g8-russian-result-3-028",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "editorial_model_sha256": "6a835d875ccc52915f3ab35e8e893adbc1aeb0b74a4ffb540b43c5f01c14bd27",
+      "review_notes": "Сравнение версий выявляет точное место («главный вход») и точную просьбу («блокнот и карандаш»); объяснено практическое следствие каждого изменения для адресата.",
+      "editorial_model": "Вместо «там» назван главный вход в музей, поэтому участник не будет искать место сбора у другого входа. Вместо «что-нибудь для записей» названы блокнот и карандаш: участник знает, что подготовить."
+    },
+    {
+      "artifact": "g8-russian-practice-written-2478-library-application-reading-space",
+      "artifact_sha256": "e69176bfab3dc1e97b103be4e696c1be2171f378d14d4af26909669b380bc27a",
+      "section": "19.11.7.4",
+      "requirement": "g8-russian-result-4-012",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "editorial_model_sha256": "805eae1b3f525c1e5d6a786eafccfc2dc494bd59e963d329a2d581bfdd28597a",
+      "review_notes": "Верны формы адресата и заявительницы, заголовок, просьба официально-делового стиля, цель, дата/время события, отдельно дата документа и условная подпись.",
+      "editorial_model": "Заведующей школьной библиотекой М. П. Кленовой\nот ученицы 8 «Б» Веры Тишиной\n\nЗаявление\n\nПрошу предоставить читальный зал 18 ноября 2026 года с 15:00 до 16:00 для репетиции чтения.\n\n15 ноября 2026 года    В. Тишина"
+    },
+    {
+      "artifact": "g8-russian-practice-written-2478-lamp-evening-additional-detail",
+      "artifact_sha256": "8f0729838097cb7bb115ce7b7808e235f1267ac917d3d9ff5522201471b89257",
+      "section": "19.11.7.8",
+      "requirement": "g8-russian-result-8-075",
+      "physical_pdf_pages": [
+        69,
+        69
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=69",
+      "editorial_model_sha256": "fbbddf1b90f27ec579c35187443a45051a54ada251226a30a784827c13ff6402",
+      "review_notes": "«…вечером — да и то недолго» образует присоединительную конструкцию с требуемым тире; ограничение продолжительности прочитано отдельно от времени суток. Другие знаки исключены условием, а не объявлены неграмматичными вообще.",
+      "editorial_model": "Стенд горел только вечером — да и то недолго. Присоединено «да и то недолго»: даже вечером свет горел лишь короткое время."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2478-small-act-reader-miniature",
+      "artifact_sha256": "c7dd86b56e85c1283bdefa315134e7a6db61804c6611ca48d9b271cc90bdb7a7",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-017",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "editorial_model_sha256": "97004bc20fd1cd03f34ef17ce88c356d45b165180bf46a23baeae82b1dcddc69",
+      "review_notes": "В модели восемь предложений, одна мысль, деталь прочитанного текста и отдельный пример; вывод следует из обоих и не повторяет механически исходник.",
+      "editorial_model": "Незаметная помощь бывает важной, потому что она предупреждает неприятности. Из микротекста мы узнаём, что кто-то каждый день поправлял коврик. Когда он лежал ровно, прохожие не думали о нём. Значит, заметить пользу иногда мешает именно отсутствие проблемы. Так же может случиться в классе. Если один ученик после занятия закрывает окна, утром на столах не будет дождевых брызг. Утром ребята могут даже не заметить, что на улице ночью шёл дождь. Но забота не теряет ценности только потому, что о ней не знают."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2478-ash-snow-asyndetic-parse",
+      "artifact_sha256": "be6ba4e7f62565098e091c176e918cd2a2abbbbbea0ee0ed9f10be8cc52b72f8",
+      "section": "19.11.8.8",
+      "requirement": "g9-russian-result-8-007",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "editorial_model_sha256": "3ca9b32e645dbf6cae2b1213641b29d93402c5af7b7786de771a33d4da3e984d",
+      "review_notes": "Безличная основа «стало скользко», двусоставная «ступени покрылись», поясняется причина второй частью без союза, схема соответствует исходному двоеточию.",
+      "editorial_model": "Повествовательное, невосклицательное, бессоюзное сложное. Первая часть безличная, главный член «стало скользко»; вторая двусоставная, основа «ступени покрылись». Вторая часть сообщает причину. Схема: [стало скользко]: [ступени покрылись]."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2478-closed-orchid-window-punctuation",
+      "artifact_sha256": "1ca962e9d2c612ad268ad2207557bd00000f8ab416344f721b0c87e6f9e2a3fb",
+      "section": "19.11.8.8",
+      "requirement": "g9-russian-result-8-008",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "editorial_model_sha256": "c0cc49931e65a6253d5220d824beb68bd524bc91f16c029e9e473bf7875aa75e",
+      "review_notes": "Причинное двоеточие между двумя частями проверяется союзом «потому что»; конечная точка отмечена отдельно, не как граница частей. Обе части выписаны без изменения.",
+      "editorial_model": "Части: «Окно закрыли» и «на подоконник попадали капли дождя». Двоеточие стоит между ними: правая часть называет причину: «Окно закрыли, потому что на подоконник попадали капли дождя». Точка завершает всё повествовательное невосклицательное предложение."
+    }
+  ]
+}

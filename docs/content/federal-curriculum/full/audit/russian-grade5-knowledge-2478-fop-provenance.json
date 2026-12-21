@@ -1,0 +1,101 @@
+{
+  "scope": "Source pins for independently reviewed knowledge pairs using original Russian-language examples.",
+  "items": [
+    {
+      "artifact": "g5-russian-result-closed-2478-five-language-units",
+      "artifact_sha256": "b87748e838f3ba3854d4f1d0abb524417161176a3312d8fd96557459367a1f64",
+      "section": "19.11.4.1",
+      "requirement": "g5-russian-result-1-003",
+      "physical_pdf_pages": [
+        51
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=51",
+      "clause_search_phrase": "звук, морфема",
+      "review_notes": "Единственный порядок: [с] звук, -ик- суффикс/морфема, «лист» слово, «свежий лист» подчинительное словосочетание, «Лист упал» самостоятельное предложение; все пять различаются, форма соответствует 5 классу."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-school-chime-oral-written",
+      "artifact_sha256": "1d144f35cc49d7b68602d95e199d0b5aeaf4734dd5996683434643969815e592",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-001",
+      "physical_pdf_pages": [
+        51
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=51",
+      "clause_search_phrase": "различия между устной и письменной речью",
+      "review_notes": "Способ восприятия задан, а не угадывается: по радио звучит устная реализация даже при чтении заранее написанного текста; на стенде читатель воспринимает письменную речь. Не проверяет самостоятельную речь и не приравнивает её к чтению."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-workshop-replies-dialogue",
+      "artifact_sha256": "2180fd01c996e125d0d859a663956166682fa8309cd253dea1e692b832f68588",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-002",
+      "physical_pdf_pages": [
+        51
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=51",
+      "clause_search_phrase": "диалогом и монологом",
+      "review_notes": "Смена ролей и связь реплик начинаются с вопроса ученика; до этого слушатели не участвуют. Два предложения не делают высказывание диалогом. Распознавание структуры, не заявление об устной практике."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-save-school-message-for-absent-friend",
+      "artifact_sha256": "9131e0fab15e956111a3e68a82e6a30109aff25e08ac563a73d6150bb1222627",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-003",
+      "physical_pdf_pages": [
+        51
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=51",
+      "clause_search_phrase": "особенности видов речевой деятельности",
+      "review_notes": "Создание письменной записки — письмо, её получение/понимание позже — чтение. Остальные перечисленные речевые действия не выполняют заданную цель; единственный ключ."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-cohesive-potter-market-text",
+      "artifact_sha256": "1dfe172c3d824a83f8208268ba0a182e494230cfb2e24d79233e7ac41e6b51d1",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-001",
+      "physical_pdf_pages": [
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "clause_search_phrase": "наличие темы, главной мысли",
+      "review_notes": "Три предложения о чашке имеют общую тему и мысль (не подавать повреждённую чашку), связь (чашке/её/этой чашки; цепочка действий) и относительно завершённый исход. Дистракторы неполны или не образуют связного события."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-forms-of-the-word-bench",
+      "artifact_sha256": "8910f09d86aecee495dba0c7113a50a4b71b03332082a1a6851b7cd5973ecae4",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-003",
+      "physical_pdf_pages": [
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "clause_search_phrase": "формы слова, однокоренные",
+      "review_notes": "«Скамейка» — И. п. ед. ч., «возле скамейки» — Р. п. ед. ч.; один предмет и лексема. Синица/она — местоимение; берёза/березняк — разные однокоренные слова; газета/газета — та же форма."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-linking-personal-pronoun-box",
+      "artifact_sha256": "4b1c03a954dde56af5ed797a3cd4c310110fdd2fdff63417adbc22bd55f65ed9",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-006",
+      "physical_pdf_pages": [
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "clause_search_phrase": "личные местоимения, повтор слова",
+      "review_notes": "«Она» — личное местоимение с антецедентом Кира, «его» — личное местоимение в винительном падеже с антецедентом футляр (не притяжательное). «Нас» в одном дистракторе не связывает первое и второе предложения; остальные связи лексические или формальные."
+    },
+    {
+      "artifact": "g5-russian-result-closed-2478-exact-lexical-repeat-bell",
+      "artifact_sha256": "bef6a8ed2bef84725096bd1cb6157d78bba5d1507ffc54699e688142ae7ca441",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-007",
+      "physical_pdf_pages": [
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "clause_search_phrase": "личные местоимения, повтор слова",
+      "review_notes": "«Сторож» повторено в форме И. п. ед. ч.; ключом имеет другой падеж, она — местоимение, дорожка — близкое по значению слово. Сам вопрос задаёт тот же повтор формы, поэтому ключ однозначен, без утверждения о запрете более широкого понимания повтора."
+    }
+  ]
+}
