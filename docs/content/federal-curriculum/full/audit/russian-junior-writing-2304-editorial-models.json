@@ -1,0 +1,125 @@
+{
+  "scope": "Reviewed models for editorial audit only; practice records provide the learner-facing prompts and rubrics.",
+  "items": [
+    {
+      "artifact": "g5-russian-practice-written-2304-bead-tray",
+      "artifact_sha256": "7f2e367863f0cb2cdf5f3a44413c7111fe5cd1200b7a12f02010b85699f199f1",
+      "editorial_model": "Со[бир]ает: после корня стоит -а-. Со[бер]ёт: после корня нет -а-.",
+      "editorial_model_sha256": "5607c00b35db5c23aaf4066f3fcaa1e296a58899bbcd9b1f3fd12e089c4e3aa7"
+    },
+    {
+      "artifact": "g5-russian-practice-written-2304-tin-roof-reflection",
+      "artifact_sha256": "9fcdd892ddaa14ae930769865d875ef7afb764d9c0607cce949cef144f2fb668",
+      "editorial_model": "[Блест]ит: после корня нет -а-. [Блист]ают: после корня есть -а-.",
+      "editorial_model_sha256": "ded44df1b0102a9c4e4abdb0712cfa7648365084084328c3b61f13c56904ff59"
+    },
+    {
+      "artifact": "g5-russian-practice-written-2304-garden-root-extractor",
+      "artifact_sha256": "2e2b1d98426c25d0b973e00b99ff63a0ca85749be015927fd52c483ac26dc7bf",
+      "editorial_model": "Вы[дир]ает — после корня -а-. Вы[дер]ет — после корня нет -а-.",
+      "editorial_model_sha256": "66fa194bdc5d2028645262dfbdea285d4a4c0059fb58ca6e77b3a133fbad2957"
+    },
+    {
+      "artifact": "g5-russian-practice-written-2304-blackboard-chalk-lines",
+      "artifact_sha256": "3e14954157b82ddbaf96c78f63e90bbf07f27a90483b275117636be1e7d65870",
+      "editorial_model": "Вы[тир]ает: за корнем -а-. Вы[тер]: за корнем нет -а-.",
+      "editorial_model_sha256": "902ec2ad064e851e124ce1395de53b8cb765601332138760c2146d42d4d6192f"
+    },
+    {
+      "artifact": "g6-russian-practice-written-2304-station-platform-cases",
+      "artifact_sha256": "3b5238093d13b0dacdef6788c5fdfda94f58efb76987779a8e4be7837d3436c1",
+      "editorial_model": "Платформе — существительное со значением предметности; платформа; нарицательное, неодушевлённое, женский род, 1-е склонение; ед. ч., П. п.; «на платформе» — обстоятельство места.",
+      "editorial_model_sha256": "3e8864d035f169d2e7ebece98cd94efaa5e05abd2d948dd47ca37a3ae9460676"
+    },
+    {
+      "artifact": "g6-russian-practice-written-2304-sample-board-width",
+      "artifact_sha256": "e6ff0ac11e9f768f8b43fad049d82ffebfd6c7f97566952f6c40415bc208531e",
+      "editorial_model": "Картонный шаблон шире кожаного. Шире — простая сравнительная. Мастер выбрал самую широкую полоску из всех. Самую широкую — составная превосходная.",
+      "editorial_model_sha256": "6bc8cc46566ef784265593a49687023a42b4df90d67b6023f4ac39b9d345b86b"
+    },
+    {
+      "artifact": "g6-russian-practice-written-2304-model-bridge-forms",
+      "artifact_sha256": "6a4e32074f3f0979221b72dd718da465f0362edc9a2f13fdf1b15bfea9fb8207",
+      "editorial_model": "Прикрепишь — изъявительное; прикрепил бы — условное; прикрепи — повелительное.",
+      "editorial_model_sha256": "0e5e7d5266769f124c36e86425df6fdc157df5e9e68959777136c6117de5f630"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-light-map-assistance",
+      "artifact_sha256": "afe3bc958b185b9edeb21c9e2efd31b3429fcc09305cceb4261a9f316c99e536",
+      "editorial_model": "Благодаря новой лампе; благодаря волонтёрам. Дательный падеж.",
+      "editorial_model_sha256": "caf5ea0870d72ab3928390d493312c8275baf393970089f172f3f137ca1c3ad2"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-museum-model-motion",
+      "artifact_sha256": "87c44afa09662af6e4dce651cf16620c3f2c33535ea8f336b466c08789764a88",
+      "editorial_model": "Наперерез красной машинке; наперерез движущимся фигуркам. Дательный падеж.",
+      "editorial_model_sha256": "eb50600039beb508b48f34271c6379caae5c16a2c7a5976b948dda9e8fc90648"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-silent-workroom",
+      "artifact_sha256": "6269b2856e43b9f56ea14749361b07d1c5529e7e30eee6acdb7dece31b4573c1",
+      "editorial_model": "В мастерской не осталось ни одной чистой кисти. Куда ни загляни, на каждой полке стоят банки. «Не» отрицает, первое «ни» усиливает отрицание, второе обобщает.",
+      "editorial_model_sha256": "2f123e15f66543ad6b60bd588c1a99d2e9c8059d42ee6a04a4af24528ca2661a"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-maker-note-particles",
+      "artifact_sha256": "a9a250197b8d8221d523981927989a897eaff0b3437a3b789961ce5b80ae7305",
+      "editorial_model": "Успеет ли; он же; проверил бы. Частицы ли, же, бы здесь пишутся отдельно.",
+      "editorial_model_sha256": "f2600fb7ba80c0f1d603c0461cb9184a3953b3141cba77c11837c53d93d45fab"
+    },
+    {
+      "artifact": "g8-russian-practice-written-2304-quiet-audience-sign",
+      "artifact_sha256": "1dd57fccc6affdf11284a428b50dc6f05d3f8912a9d814a7d24f0f568478f8f5",
+      "editorial_model": "Пожалуйста, закройте дверь перед началом чтения. Форма побуждения: «закройте».",
+      "editorial_model_sha256": "44a4bd2b1ee113ef422c393b2a6bc4f240bb3d2810cb656c6cb5f4fc15db790b"
+    },
+    {
+      "artifact": "g8-russian-practice-written-2304-morning-before-lights",
+      "artifact_sha256": "6e1e151eea60cce7f1b4dd38dfc6c8768c09f56855cda643eac859b1a65352bd",
+      "editorial_model": "В мастерской погас свет. Сразу стало темно. Главный член второй фразы: «стало темно».",
+      "editorial_model_sha256": "9861ad45c3b5530f447e2dcbedf9dc2285a0f9cd6b4bc3d4b83e3332ec2b7937"
+    },
+    {
+      "artifact": "g8-russian-practice-written-2304-three-tools-display",
+      "artifact_sha256": "715b519f837ec6bf86f2cc1c2d707b282f4a7e0a0eb5c4ce1d70e5675b020afa",
+      "editorial_model": "Для показа приготовили и кисти, и губки, и шпатели. Дополнения: кисти, губки, шпатели. Перед первым «и» не разделяем члены ряда: ряд только начинается.",
+      "editorial_model_sha256": "70ff3fd13e7e43768b47542793fd9458baf64f460e9196d8ef321bb4fbab4276"
+    },
+    {
+      "artifact": "g9-russian-practice-written-2304-hall-shift-bell",
+      "artifact_sha256": "35427a6e51c719e0889ba5c57b7809c40d8da357242108cd2ece9c8195163879",
+      "editorial_model": "Объявят перерыв — мы откроем окна. Первая часть обозначает время: когда объявят перерыв.",
+      "editorial_model_sha256": "2488e8ec99a9090973f5eeb59112f66dcc68204b9c1fc301ef127fd20c25ac2d"
+    },
+    {
+      "artifact": "g9-russian-practice-written-2304-bad-weather-pavilion",
+      "artifact_sha256": "db4806aad630d0801545225f3b73e77f827122311391fd6be6f7724559631709",
+      "editorial_model": "Будет на улице слишком холодно — мы проведём занятие в помещении. Вместо первой части можно подставить условное «Если на улице будет слишком холодно…»; это возможная ситуация, а не утверждение о погоде сейчас.",
+      "editorial_model_sha256": "80ea0d6b3eca6015278be981d4b44d3330aa15ada3418ba6c786e27c5f1c1fb8"
+    },
+    {
+      "artifact": "g9-russian-practice-written-2304-paper-marking-impression",
+      "artifact_sha256": "c0815f4fc7bddc6d627e50aee67436546f525757010d18de03ce3694fb2965fc",
+      "editorial_model": "Штамп прижали к листу — на бумаге остался отпечаток. Отпечаток — следствие, можно вернуть «так что».",
+      "editorial_model_sha256": "0573611bdbcd756799b454ad5a64093d3634409fb6840abf757d0d6b7a353fc1"
+    },
+    {
+      "artifact": "g9-russian-practice-written-2304-light-window-mirror",
+      "artifact_sha256": "76a202edf1f0c50459f058172381ad95f9ad4cede9be71a2f86eefdb5c508ce7",
+      "editorial_model": "Окно блеснуло на солнце — на стене вспыхнуло зеркало. Блеск окна уподоблен вспышке зеркала; можно восстановить «словно».",
+      "editorial_model_sha256": "fbb393c8ba0bd36489a98f8f35608b7b972bbb2d572495ca8d3820aadcaf0457"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-print-room-schedule",
+      "artifact_sha256": "27a65aaaba5b56473189a9ae8e3fa4d6befff13c4e93088f0856cf1130544bd3",
+      "editorial_model": "Согласно утверждённому расписанию печатная мастерская откроется в десять. Согласно новым правилам материалы выдают на стойке. «Расписанию» и «правилам» стоят в дательном падеже.",
+      "editorial_model_sha256": "0bafa843c7ae2835f2ff10e9a0716ae22e1df71ccf9aced3e23b2049fd155746"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2304-exhibition-forecast",
+      "artifact_sha256": "dcdb9ce0a39c9fba1607454c492d96f2e71db95670a542512835ebf39a17754a",
+      "editorial_model": "Вопреки мрачному прогнозу; вопреки опасениям организаторов. «Прогнозу», «опасениям» — дательный; «организаторов» зависит от слова «опасениям».",
+      "editorial_model_sha256": "3d7f4b66da678e170e97249140803bb7fa012ae8bb243768151d33b9d7ddeb80"
+    }
+  ]
+}

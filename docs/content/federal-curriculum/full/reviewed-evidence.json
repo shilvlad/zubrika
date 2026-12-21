@@ -33378,5 +33378,33 @@
     "artifact_sha256": "07ddfb39493638968caa9dd1b70a58a688d9836d0264b61ccf3fb3c0a85aba8d",
     "review_notes": "Ответ точно указывает 13.03.1995 по Б и правило по В, не смешивая договоры. Официальное уведомление ВОИС №162 и ст. 5(2) подтверждают.",
     "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 7,
+    "level": "basic",
+    "section": "19.8.5.7",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-russian-practice-written-2304-print-room-schedule",
+    "requirement": "g7-russian-content-preposition-soglasno-case",
+    "artifact_sha256": "27a65aaaba5b56473189a9ae8e3fa4d6befff13c4e93088f0856cf1130544bd3",
+    "review_notes": "PDF33 физ. 36, §19.8.5.7. Внешняя модель теперь даёт оба полных предложения, включая время открытия и выдачу материалов; «утверждённому расписанию» и «новым правилам» согласованы в Д. п., зависимые существительные от «согласно» обозначены. Точный хеш самого задания не изменился, изменился хеш внешней модели.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 7,
+    "level": "basic",
+    "section": "19.8.5.7",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-russian-practice-written-2304-exhibition-forecast",
+    "requirement": "g7-russian-content-preposition-vopreki-case",
+    "artifact_sha256": "dcdb9ce0a39c9fba1607454c492d96f2e71db95670a542512835ebf39a17754a",
+    "review_notes": "PDF33 физ. 36, §19.8.5.7. Рубрика теперь требует назвать дательный только у непосредственно управляемых существительных «прогнозу», «опасениям». «Мрачному» согласуется с «прогнозу» и по условию отдельно не маркируется; «организаторов» остаётся Р. п. при «опасениям». Внешняя модель по смыслу совпадает с новой рубрикой, её текст и персональный хеш не изменились.",
+    "revision": 1
   }
 ]
