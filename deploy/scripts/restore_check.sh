@@ -39,13 +39,20 @@ FROM pg_tables WHERE schemaname IN ('identity','users','content','learning','ass
 SQL
 done
 diff -u "$work/zubrika.counts" "$work/zubrika_restore.counts"
-docker compose run --rm --no-deps -T -e DB_NAME=zubrika_restore backend python - <<'PY'
+docker compose run --rm --no-deps -T -e DB_NAME=zubrika_restore -v "$work/grade7:/grade7:ro" backend python - <<'PY'
+from pathlib import Path
+from app.modules.content.import_csv import load_bundle
 from app.db import make_engine
 from sqlalchemy.orm import Session
 from app.modules.content.service import catalog_items
 from app.modules.identity.service import login
+_, data = load_bundle(Path("/grade7"))
+expected = {r["external_id"] for name in ("events.csv", "terms.csv", "items.csv")
+            for r in data[name] if r["status"] == "published"}
+assert expected, "Empty acceptance catalogue"
 with Session(make_engine()) as db:
-    assert len(catalog_items(db,"history",7,None,None,0))==581
+    actual = {r["external_id"] for r in catalog_items(db,"history",7,None,None,0)}
+    assert actual == expected, (len(expected), len(actual))
     assert login(db,"student@example.com","test-password-123")
     db.rollback()
 print("Restored catalogue and verified user login OK")

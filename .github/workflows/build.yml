@@ -379,6 +379,7 @@ jobs:
       - name: Require all independent checks
         run: echo "Application, editorial and runtime-policy checks passed"
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        if: inputs.publish
         with:
           persist-credentials: false
       - name: Restore Trivy database cache
@@ -457,5 +458,5 @@ jobs:
           path: release-manifest.json
           retention-days: 90
       - name: Cleanup registry credentials
-        if: always()
+        if: always() && inputs.publish
         run: rm -rf "$RUNNER_TEMP/zubrika-registry"

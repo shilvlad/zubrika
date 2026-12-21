@@ -31,9 +31,6 @@ jobs:
       GH_TOKEN: "${{ github.token }}"
       RELEASE_RUN: "${{ inputs.release_run }}"
       TARGET: "${{ inputs.target }}"
-      DEV_HOST: "${{ inputs.target == 'prod' && vars.PROD_SERVER_HOST || vars.DEV_SERVER_HOST }}"
-      DEV_PORT: "${{ inputs.target == 'prod' && (vars.PROD_SERVER_PORT || '22') || (vars.DEV_SERVER_PORT || '22') }}"
-      TARGET_DOMAIN: "${{ inputs.target == 'prod' && vars.PROD_DOMAIN || vars.DEV_DOMAIN }}"
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
@@ -46,16 +43,38 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN" | python3 -c 'import json,os,sys; r=json.load(sys.stdin); assert r["head_sha"]==os.environ["GITHUB_SHA"] and r["head_branch"]=="main" and r["event"]=="push" and r["conclusion"]=="success" and r["path"].split("@")[0]==".github/workflows/ci.yml"'
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN/jobs?filter=latest&per_page=100" | python3 -c 'import json,sys; j={x["name"]:x["conclusion"] for x in json.load(sys.stdin)["jobs"]}; assert all(j.get(k)=="success" for k in ("publish / editorial","publish / build","CI gate","deploy"))'
           gh api "repos/$GITHUB_REPOSITORY/actions/workflows/security-check.yml/runs?head_sha=$GITHUB_SHA&branch=main&event=push&per_page=100" | python3 -c 'import json,sys,os; rows=[x for x in json.load(sys.stdin)["workflow_runs"] if x["head_sha"]==os.environ["GITHUB_SHA"]]; assert rows and max(rows,key=lambda x:x["id"])["conclusion"]=="success"'
-      - name: Verify target and prepare SSH
+      - name: Verify DEV target and prepare SSH
+        if: inputs.target == 'dev'
         env:
-          DEV_PRIVATE_KEY: "${{ inputs.target == 'prod' && secrets.PROD_SERVER_SSH_PRIVATE_KEY || secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
-          DEV_HOST_KEY: "${{ inputs.target == 'prod' && secrets.PROD_SERVER_SSH_HOST_KEY || secrets.DEV_SERVER_SSH_HOST_KEY }}"
+          DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+          DEV_PORT: "${{ vars.DEV_SERVER_PORT || '22' }}"
+          TARGET_DOMAIN: "${{ vars.DEV_DOMAIN }}"
+          DEV_PRIVATE_KEY: "${{ secrets.DEV_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.DEV_SERVER_SSH_HOST_KEY }}"
           EXPECTED_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
           EXPECTED_PROD_HOST: "${{ vars.PROD_SERVER_HOST }}"
         run: |
           set -euo pipefail
           python3 -c 'import os,ipaddress; a=ipaddress.ip_address(os.environ["EXPECTED_DEV_HOST"]); b=ipaddress.ip_address(os.environ["EXPECTED_PROD_HOST"]); assert a!=b and ipaddress.ip_address(os.environ["DEV_HOST"])==(b if os.environ["TARGET"]=="prod" else a)'
+          [[ -z "$TARGET_DOMAIN" || "$TARGET_DOMAIN" =~ ^[a-z0-9][a-z0-9.-]+[a-z0-9]$ ]]
           python3 deploy/scripts/prepare_ssh.py
+          printf 'DEV_HOST=%s\nDEV_PORT=%s\nTARGET_DOMAIN=%s\n' "$DEV_HOST" "$DEV_PORT" "$TARGET_DOMAIN" >> "$GITHUB_ENV"
+      - name: Verify PROD target and prepare SSH
+        if: inputs.target == 'prod'
+        env:
+          DEV_HOST: "${{ vars.PROD_SERVER_HOST }}"
+          DEV_PORT: "${{ vars.PROD_SERVER_PORT || '22' }}"
+          TARGET_DOMAIN: "${{ vars.PROD_DOMAIN }}"
+          DEV_PRIVATE_KEY: "${{ secrets.PROD_SERVER_SSH_PRIVATE_KEY }}"
+          DEV_HOST_KEY: "${{ secrets.PROD_SERVER_SSH_HOST_KEY }}"
+          EXPECTED_DEV_HOST: "${{ vars.DEV_SERVER_HOST }}"
+          EXPECTED_PROD_HOST: "${{ vars.PROD_SERVER_HOST }}"
+        run: |
+          set -euo pipefail
+          python3 -c 'import os,ipaddress; a=ipaddress.ip_address(os.environ["EXPECTED_DEV_HOST"]); b=ipaddress.ip_address(os.environ["EXPECTED_PROD_HOST"]); assert a!=b and ipaddress.ip_address(os.environ["DEV_HOST"])==(b if os.environ["TARGET"]=="prod" else a)'
+          [[ "$TARGET_DOMAIN" =~ ^[a-z0-9][a-z0-9.-]+[a-z0-9]$ ]]
+          python3 deploy/scripts/prepare_ssh.py
+          printf 'DEV_HOST=%s\nDEV_PORT=%s\nTARGET_DOMAIN=%s\n' "$DEV_HOST" "$DEV_PORT" "$TARGET_DOMAIN" >> "$GITHUB_ENV"
       - name: Backup and transactionally import geography only
         run: |
           set -euo pipefail

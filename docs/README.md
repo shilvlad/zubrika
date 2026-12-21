@@ -10,7 +10,8 @@
 - [Генерация вопросов и оценивание](algorithms/assessment.md)
 - [Учебная программа, CSV и импорт](content/csv-format.md)
 - [Разработка и тестирование](development/workflow.md)
-- [CI/CD и развёртывание](operations/deployment.md)
+- [GitHub Actions — справочник workflow и порядок запуска](operations/workflows.md)
+- [CI/CD и развёртывание (история архитектурных решений)](operations/deployment.md)
 - [Архитектурные решения](adr/README.md)
 
 - [Первый запуск DEV](operations/first-dev-deploy.md)
