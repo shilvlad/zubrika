@@ -33093,6 +33093,132 @@
       "candidate_requirements": [
         "g5-geo-result-plan-symbols"
       ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-alternating-root-bracket",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.5.2.1",
+      "kind": "written",
+      "prompt": "Найди √(121/196) точно. Затем без калькулятора заключи √31 между двумя соседними десятыми и докажи границы сравнением квадратов.",
+      "rubric": [
+        "Получено 11/14, поскольку числитель и знаменатель — положительные квадраты.",
+        "5,5<√31<5,6 обосновано: 30,25<31<31,36 и возведение в квадрат возрастает для неотрицательных чисел."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-algebra-result-compute-estimate-square-root"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-irrational-two-precisions",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.5.2.1",
+      "kind": "written",
+      "prompt": "Округли √58 до десятых и до сотых, каждый раз непосредственно исходное число, а не результат предыдущего округления. Для каждого ответа приведи достаточные точные границы либо пороги округления и объясни выбор.",
+      "rubric": [
+        "До десятых получается 7,6; достаточно показать 7,55≤√58<7,65.",
+        "До сотых получается 7,62; достаточно показать 7,615≤√58<7,625. Корректны любые более узкие точные границы внутри обоих интервалов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-algebra-result-real-rounding"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-ribbon-two-units",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.5.2.1",
+      "kind": "written",
+      "prompt": "Длина ленты по этикетке 2,4068 м. Переведи её в сантиметры, округли до целого сантиметра и запиши округлённый результат также в метрах. Отдельно округли исходное значение до десятых метра. Объясни, какое из двух округлений даёт более мелкий шаг точности.",
+      "rubric": [
+        "2,4068 м = 240,68 см ≈241 см = 2,41 м.",
+        "До десятых метра получаем 2,4 м; сантиметровый шаг 0,01 м меньше 0,1 м."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-algebra-result-measurements-and-rounding"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-two-original-denominators",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.4.5.2.2",
+      "kind": "written",
+      "prompt": "Найди ОДЗ выражения (z−4)/(z²−16) + 2/(z²+z−6). Укажи все исключённые значения и поясни, влияет ли на исходную ОДЗ сокращение первого числителя со знаменателем.",
+      "rubric": [
+        "Разложены знаменатели (z−4)(z+4) и (z+3)(z−2).",
+        "Исключены −4, 4, −3, 2. Сокращение действует лишь там, где исходная дробь определена, и не возвращает z=4."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-algebra-result-rational-domain"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-museum-model-scale-conversion",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.5.3.2",
+      "kind": "written",
+      "prompt": "Модель и объект геометрически подобны. На модели опорная ширина 7,5 см, у объекта эта ширина 1,8 м. Другая деталь модели имеет длину 12 см. Определи коэффициент перехода от модели к объекту и длину соответствующей детали объекта в метрах. Объясни, почему нужно умножать, а не делить.",
+      "rubric": [
+        "1,8 м=180 см, коэффициент «объект : модель» равен 180/7,5=24.",
+        "12·24=288 см=2,88 м; направление обосновано тем, что объект больше и масштаб применяется от модели к объекту."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-content-nine-similar-scale-context"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-area-factor-backward",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.5.5.2",
+      "kind": "written",
+      "prompt": "Два треугольных бумажных шаблона подобны; площадь меньшего 24 см², большего 54 см². Сторона большего шаблона 9 см. Найди соответствующую сторону меньшего и объясни, почему нельзя использовать 24/54 как линейный коэффициент.",
+      "rubric": [
+        "Отношение площадей меньшего к большему 24/54=4/9, оно равно квадрату линейного коэффициента.",
+        "Берётся положительный корень, k=2/3; отсюда сторона меньшего равна 6 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-geometry-result-similar-figure-areas"
+      ]
+    },
+    {
+      "id": "g8-mathematics-advanced-practice-2652-mean-two-reading-groups",
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "section": "147.6.5.2",
+      "kind": "written",
+      "prompt": "В условном журнале небольшая группа прочла за встречу 8, 10 и 12 страниц на человека, другая — 6 и 8. Найди среднее число страниц на одного участника среди всех пяти. Чему равно среднее из двух групповых средних и почему оно не обязано совпасть с общим?",
+      "rubric": [
+        "Общий итог 44 страницы, делитель 5, среднее 8,8 страницы на человека.",
+        "Групповые средние 10 и 7, их простое среднее 8,5. Группы разного размера, поэтому для общего среднего их веса 3 и 2, а не одинаковые."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-math-advanced-statistics-result-summary-mean"
+      ]
     }
   ]
 }
