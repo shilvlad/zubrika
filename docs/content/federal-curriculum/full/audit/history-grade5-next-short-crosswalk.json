@@ -1,0 +1,482 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "source_revision": "2026-08-19",
+  "base_HEAD": "c88a738a8b7afbe3c789bf3f2cd9397eb4e75b97",
+  "items": [
+    {
+      "requirement": "g5-hist-res-source-types",
+      "artifact": "g5-history-next-short-three-museum-source-types",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.2.2",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.2",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "049599ec159cdae555d367b61a8bb8be76fd6284ba725fdbcf8e5576709064bf",
+      "objective": "Отличить письменные, визуальные и вещественные исторические источники друг от друга.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/327384",
+        "https://www.britishmuseum.org/collection/object/Y_EA37977",
+        "https://www.metmuseum.org/art/collection/search/544254"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-sources",
+      "artifact": "g5-history-next-short-what-past-evidence-answers",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.1",
+      "physical_pdf_pages": [
+        4699,
+        4699
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4699,
+          4699
+        ],
+        "reference": "150.3.1"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4699",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "5965b268cd481caf774d82fa3ad23e8a5c938641bf7a52fd044466029484e8a7",
+      "objective": "Различать предмет истории и основные виды исторических источников.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/545445",
+        "https://www.britishmuseum.org/collection/object/Y_EA37977",
+        "https://www.metmuseum.org/art/collection/search/544258"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-economy",
+      "artifact": "g5-history-next-short-egypt-three-occupations",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "locator": {
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4700,
+          4700
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "fc9a5243b4be0c5f0884fa5e75655fb34745e3f90be18995ffc426fd9632b9fd",
+      "objective": "Различать основные занятия египтян в земледелии, скотоводстве и ремесле.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/544255",
+        "https://www.metmuseum.org/art/collection/search/544254",
+        "https://www.metmuseum.org/art/collection/search/544258"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-writing",
+      "artifact": "g5-history-next-short-papyrus-signs-champollion",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "locator": {
+        "paragraph_index": 10,
+        "pdf_pages": [
+          4701,
+          4701
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "953d4dc490499ba6e9907968456f97f274bcd22b1e66e91d28f7cc014b165008",
+      "objective": "Различать иероглифы и папирус; объяснять значение дешифровки Шампольона.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/551785",
+        "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "https://www.louvre.fr/decouvrir/vie-du-musee/karomama-sous-la-plume-de-jean-francois-champollion-au-coeur-du-parcours-dechiffrement"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-learning",
+      "artifact": "g5-history-next-short-granary-scribes-work",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "locator": {
+        "paragraph_index": 10,
+        "pdf_pages": [
+          4701,
+          4701
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "1a0d5d847bb645b52d42cd3491ce99e917df28fbbe5f32ea4de8a0cb2753c6cc",
+      "objective": "Объяснять, почему письменность и обучение имели значение для работы египетских писцов.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/545281"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-akhenaten",
+      "artifact": "g5-history-next-short-aten-and-older-cult",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "locator": {
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4700,
+          4700
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "5ea22f3825284d26b545cc2ae16f31020bbf8453244348931636179074f701fc",
+      "objective": "Отличать религиозную реформу Эхнатона от традиционного храмового культа.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/558139",
+        "https://www.metmuseum.org/art/collection/search/572218"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-visual-art",
+      "artifact": "g5-history-next-short-stone-building-carving-wall-paint",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "locator": {
+        "paragraph_index": 11,
+        "pdf_pages": [
+          4701,
+          4701
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "1a0c765b3b1127d87274d278aaae096012db68d91412085e7cbddf1257d5f27c",
+      "objective": "Различать по форме и материалу египетскую архитектуру, рельеф и фреску.",
+      "fact_sources": [
+        "https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual",
+        "https://www.metmuseum.org/art/collection/search/558139",
+        "https://www.britishmuseum.org/collection/object/Y_EA37977"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-art",
+      "artifact": "g5-history-next-short-egypt-building-functions",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "locator": {
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4700,
+          4700
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "f0e28404e67da9458a02aa996a483795e89d46255fe73f81ea4ded714f4b238e",
+      "objective": "Различать храмы, пирамиды и гробницы по назначению.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/547802",
+        "https://www.metmuseum.org/pt/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+        "https://www.metmuseum.org/art/collection/search/545281"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-nineveh",
+      "artifact": "g5-history-next-short-nineveh-tablets-what-can-know",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.5",
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4701,
+          4701
+        ],
+        "reference": "150.3.3.5"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "8d1c884f5a3de5f5b7e1c4d111fa3e8d4727abd03342b3455958def25cbafa8d",
+      "objective": "Объяснять значение памятников Ниневии для изучения Ассирии.",
+      "fact_sources": [
+        "https://collections.louvre.fr/en/ark:/53355/cl010167792",
+        "https://collections.louvre.fr/en/ark:/53355/cl010168547"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-india-cities",
+      "artifact": "g5-history-next-short-mohenjo-daro-plan-and-craft",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.6",
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4701,
+          4701
+        ],
+        "reference": "150.3.3.6"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "editorial/history-grade5-next-short-ancient-cultures.json",
+      "candidate_hash": "cfc4eb9fc69aa37463b83fce1b5e8fb5c2cf355640a2da1949b1ced3b10cd40b",
+      "objective": "Характеризовать древнейшие городские центры Индии на примере их устройства и хозяйства.",
+      "fact_sources": [
+        "https://whc.unesco.org/en/list/138/",
+        "https://www.metmuseum.org/de/toah/ht/02/ssa.html"
+      ]
+    },
+    {
+      "requirement": "g5-hist-res-source-contemporary",
+      "artifact": "g5-history-practice-next-short-rosetta-ancient-and-later",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.2.2",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.2",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "file": "practice-drafts.json",
+      "candidate_hash": "827d5fb8004d3cd34b6d594f4c5b7999de06341e68a8134ed304a5ca196719b1",
+      "objective": "Различить памятник древней эпохи и более позднее свидетельство о ней, приведя примеры.",
+      "fact_sources": [
+        "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "https://www.louvre.fr/decouvrir/vie-du-musee/karomama-sous-la-plume-de-jean-francois-champollion-au-coeur-du-parcours-dechiffrement"
+      ]
+    },
+    {
+      "requirement": "g5-hist-res-source-text-facts",
+      "artifact": "g5-history-practice-next-short-dugga-tablet-find-facts",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.2.2",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.2",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "file": "practice-drafts.json",
+      "candidate_hash": "6dd6a3e791dd1e7f8e49820a8aa245d21f0bbd7acd6641b3b78e14470d9a3de0",
+      "objective": "Найти в письменном источнике запрошенные имена, названия или даты.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/322447"
+      ]
+    },
+    {
+      "requirement": "g5-hist-res-source-meaning",
+      "artifact": "g5-history-practice-next-short-heqanakht-letter-main-intent",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.2.2",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.2",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "file": "practice-drafts.json",
+      "candidate_hash": "1876ed6a135d25f18d39330296e9b76821ed03ee8ec86fdce24cba843073775f",
+      "objective": "Сформулировать главную мысль данного древнего текста или изображения с опорой на его признаки.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/545445"
+      ]
+    },
+    {
+      "requirement": "g5-hist-res-monument-description",
+      "artifact": "g5-history-practice-next-short-meketre-model-museum-caption",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.2.3",
+      "physical_pdf_pages": [
+        4735,
+        4735
+      ],
+      "locator": {
+        "reference": "150.8.3.2.3",
+        "pdf_pages": [
+          4735,
+          4735
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4735",
+      "file": "practice-drafts.json",
+      "candidate_hash": "0fb062d94a792221ed3c70f064e5a51de8446e363fd68ffa7dc206a57f100d63",
+      "objective": "Кратко описать памятник первобытного общества или древней цивилизации.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/545281"
+      ]
+    },
+    {
+      "requirement": "g5-hist-res-heritage-preservation",
+      "artifact": "g5-history-practice-next-short-moenjodaro-why-keep",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.2.6",
+      "physical_pdf_pages": [
+        4736,
+        4736
+      ],
+      "locator": {
+        "reference": "150.8.3.2.6",
+        "pdf_pages": [
+          4736,
+          4736
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "file": "practice-drafts.json",
+      "candidate_hash": "135af6b53ed4447a1bc7f094a91ddf9a83401d0f289075ff76d77bc6d247a184",
+      "objective": "Обосновать, зачем сохранять древний памятник.",
+      "fact_sources": [
+        "https://whc.unesco.org/en/list/138/"
+      ]
+    },
+    {
+      "requirement": "g5-hist-content-egypt-nile",
+      "artifact": "g5-history-practice-next-short-nile-delta-valley-and-settlements",
+      "grade": 5,
+      "subject": "history",
+      "level": "basic",
+      "kind": "map",
+      "area": "content",
+      "section": "150.3.3.2",
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4700,
+          4700
+        ],
+        "reference": "150.3.3.2"
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "practice-drafts.json",
+      "candidate_hash": "a89a53955596493e7f53589e4bcb178190c716c38abee0e72ed3c36988d0fb6e",
+      "objective": "Находить долину и дельту Нила и связывать положение реки с расселением.",
+      "fact_sources": [
+        "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Art_in_the_Age_of_the_Pyramids.pdf#page=17",
+        "https://resources.metmuseum.org/resources/metpublications/pdf/The_Scepter_of_Egypt_Vol_1_From_the_Earliest_Times_to_the_End_of_the_Middle_Kingdom.pdf#page=21"
+      ]
+    }
+  ]
+}
