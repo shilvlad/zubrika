@@ -12,6 +12,8 @@ from sqlalchemy.dialects.postgresql import JSONB
 
 from app.db import Base
 from app.modules.content.models import Curriculum, Grade, Subject
+from app.modules.content.practice_attachments import (ASSET_DIR, ATTRIBUTION, asset_response,
+                                                      attachment_paths, attachment_pins, matches_attachment)
 from app.modules.content.scope import BASIC_SCOPE
 from app.modules.content.service import active_curriculum, selected_audiences
 from app.modules.identity.api import database, local_enabled, require_account
@@ -174,6 +176,29 @@ def available_open_practice_scopes(db, subject, grade):
     return set(db.scalars(query.with_only_columns(practice.c.scope_code).distinct()))
 
 
+@catalog_router.get("/open-practice/assets/worksheet-1914-1923-attribution.txt", include_in_schema=False)
+def practice_worksheet_attribution():
+    # The license notice is public; no student/teacher key or account information is included.
+    return asset_response(ATTRIBUTION)
+
+
+@catalog_router.get("/open-practice/assets/{name}")
+def download_practice_asset(name: str, request: Request, db=Depends(database)):
+    require_account(request, db)
+    pin = attachment_pins().get(name)
+    if pin is None:
+        raise HTTPException(404, "Practice attachment not found", headers={"Cache-Control": "no-store"})
+    curriculum = active_curriculum(db, pin["grade"])
+    if curriculum is not None and curriculum.version == approved_section_index()[0]:
+        p = practice.c
+        query = visible_practice_query(pin["subject"], pin["grade"], curriculum.id, (pin["level"],))
+        row = db.execute(query.where(p.external_id == pin["id"])).mappings().one_or_none()
+        if row is not None and matches_attachment(row, pin, pin["subject"], pin["grade"]):
+            if (ASSET_DIR / name).is_file():
+                return asset_response(name)
+    raise HTTPException(404, "Practice attachment not found", headers={"Cache-Control": "no-store"})
+
+
 @catalog_router.get("/open-practice")
 def list_approved_practice(
     request: Request,
@@ -199,6 +224,8 @@ def list_approved_practice(
     return [{"id": row["external_id"], "version": row["version"], "subject": subject, "grade": grade,
              "scope": row["scope_code"], "kind": row["kind"], "verification": row["verification"],
              "prompt": row["prompt"], "rubric": row["rubric"], "automatic_check": False,
+             "attachments": (attachment_paths(row, subject, grade)
+                             if curriculum.version == approved_section_index()[0] else []),
              "source": {"url": row["source_url"], "section": row["source_section"],
                         "curriculum_version": curriculum.version}} for row in rows]
 

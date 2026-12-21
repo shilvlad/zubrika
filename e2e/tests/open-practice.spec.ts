@@ -50,3 +50,35 @@ test('Открытая практика следует за программой
   expect(practiceRequests.length).toBeGreaterThanOrEqual(4);
   expect(practiceRequests.every(method=>method==='GET')).toBe(true);
 });
+
+test('Материалы открытой практики: только связанные локальные файлы', async ({student:page})=>{
+  const assets='/api/v1/catalog/open-practice/assets/';
+  const pdf=assets+'worksheet-1914-1923.pdf';
+  const svg=assets+'scaled-paper-spots.svg';
+  const row={version:1,subject:'history',grade:10,scope:'basic',kind:'map',verification:'rubric',
+    prompt:'Фикстура открытого задания',rubric:['Критерий'],automatic_check:false,
+    source:{url:'https://fgosreestr.edsoo.ru/api/files/foop/34',section:'121.3.1.2.1',curriculum_version:'2026-08-19'}};
+  await page.route('**/api/v1/catalog/open-practice?*',route=>route.fulfill({json:[
+    {...row,id:'g10-history-practice-post-imperial-continental-map',attachments:[
+      pdf,pdf,svg,pdf+'?q=1','https://outside.test/worksheet-1914-1923.pdf',
+      assets+'../assets/worksheet-1914-1923.pdf',assets+'teacher-key.pdf',
+    ]},
+    {...row,id:'g7-physics-advanced-practice-content-pixel-grain-repeats',kind:'written',prompt:'Вторая фикстура',
+      attachments:[svg]},
+    {...row,id:'unknown',prompt:'Фикстура без разрешения',attachments:[pdf,svg]},
+  ]}));
+  await page.route('**'+pdf,route=>route.fulfill({body:'%PDF-1.7 fixture',contentType:'application/pdf',
+    headers:{'Content-Disposition':'attachment; filename="worksheet-1914-1923.pdf"'}}));
+  await visit(page,'training','Тренировка');
+  const panel=page.getByRole('region',{name:'Открытые задания'});
+  const pdfLink=panel.getByRole('link',{name:'Скачать ученический лист 1914/1923 (PDF)',exact:true});
+  await expect(pdfLink).toHaveCount(1);
+  await expect(pdfLink).toHaveAttribute('href',pdf);
+  await expect(panel.getByRole('link',{name:'Источники карты и лицензия'})).toHaveAttribute('href',assets+'worksheet-1914-1923-attribution.txt');
+  await expect(panel.getByRole('link',{name:'Скачать масштабную схему пятен (SVG)'})).toHaveAttribute('href',svg);
+  await expect(panel.locator('a[download]')).toHaveCount(2);
+  await expect(panel.locator('iframe, object, img, a[href*="outside.test"], a[href*="teacher-key"]')).toHaveCount(0);
+  const event=page.waitForEvent('download');
+  await pdfLink.click();
+  expect((await event).suggestedFilename()).toBe('worksheet-1914-1923.pdf');
+});

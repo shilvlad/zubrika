@@ -1,0 +1,34 @@
+{
+  "worksheet-1914-1923.pdf": {
+    "id": "g10-history-practice-post-imperial-continental-map",
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "section": "121.3.1.2.1",
+    "prompt_sha256": "0537d2fa93c531057e1f2aab17cea4b36b4c299dc9b7c46cdfe1d0c34b4e1f80"
+  },
+  "africa-m49-scaffold.svg": {
+    "id": "g11-geography-practice-africa-un-statistical-subregions",
+    "subject": "geography",
+    "grade": 11,
+    "level": "basic",
+    "section": "125.4.1.4",
+    "prompt_sha256": "22f6080f75545ffc4a5b86ab25abe7c0f969c32a862a094ab4df97f07936ca36"
+  },
+  "scaled-paper-spots.svg": {
+    "id": "g7-physics-advanced-practice-content-pixel-grain-repeats",
+    "subject": "physics",
+    "grade": 7,
+    "level": "advanced",
+    "section": "154.3.2.2",
+    "prompt_sha256": "cbca04c9b1b1844150d28b24fbbfdfd54ec0388215110c66e3edae8fcf957666"
+  },
+  "physics-grade8-iv-curves.svg": {
+    "id": "g8-physics-practice-two-elements-iv-curves",
+    "subject": "physics",
+    "grade": 8,
+    "level": "basic",
+    "section": "153.4.2",
+    "prompt_sha256": "70b887203476e63a0461180a7fbe74db5025173fecf40c56ea4a37618af3eedd"
+  }
+}

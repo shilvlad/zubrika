@@ -2,6 +2,7 @@
 from contextlib import closing
 from datetime import UTC, datetime, timedelta
 from http.client import HTTPConnection
+from pathlib import Path
 import json as jsonlib
 import os
 import socket
@@ -36,7 +37,8 @@ class Response:
     def __init__(self, response):
         self.status_code = response.status
         self.headers = {key.lower(): value for key, value in response.getheaders()}
-        self.text = response.read().decode("utf-8")
+        self.content = response.read()
+        self.text = self.content.decode("utf-8", errors="replace")
 
     def json(self):
         return jsonlib.loads(self.text)
@@ -287,6 +289,90 @@ class OpenPracticeTests(unittest.TestCase):
             "expected_version": 1, "confirmation": "WITHDRAW-OPEN-PRACTICE", "review_ref": "test withdrawal"})
         self.assertEqual(response.status_code, 200, response.text)
         self.assertEqual([x["code"] for x in scopes(True)], ["basic"])
+
+
+    def test_06_only_approved_prompt_version_can_download_packaged_assets(self):
+        rows = jsonlib.loads((Path(__file__).resolve().parents[2] /
+            "docs/content/federal-curriculum/full/practice-drafts.json").read_text())["items"]
+        by_id = {row["id"]: row for row in rows}
+        name = "worksheet-1914-1923.pdf"
+        path = f"{CATALOG}/assets/"
+        row = by_id["g10-history-practice-post-imperial-continental-map"]
+        payload = approval("history-worksheet", subject="history", grade=10, kind=row["kind"],
+                           external_id=row["id"], prompt=row["prompt"], rubric=row["rubric"],
+                           source_url="https://fgosreestr.edsoo.ru/api/files/foop/34",
+                           source_section=row["section"])
+        self.assertEqual(self.request("GET", path + name).status_code, 401)
+        self.assertEqual(self.request("GET", path + name, who="revoked").status_code, 401)
+        self.assertEqual(self.request("GET", path + name, who="student").status_code, 404)
+        for missing in ("sources-and-key.md", "worksheet-1914-1923.svg", "%2e%2e%2fworksheet-1914-1923.pdf"):
+            self.assertIn(self.request("GET", path + missing, who="student").status_code, {400, 404})
+        notice = self.request("GET", path + "worksheet-1914-1923-attribution.txt")
+        self.assertEqual(notice.status_code, 200, notice.text)
+        self.assertIn("CC BY-SA 3.0", notice.text)
+        self.assertNotIn("Ключ", notice.text)
+
+        # Approval of a different exact prompt with the same stable identity is insufficient.
+        response = self.publish(payload | {"prompt": "Прежняя редакция без ученического листа."})
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(self.request("GET", path + name, who="student").status_code, 404)
+        response = self.publish(payload | {"expected_version": 1})
+        self.assertEqual(response.status_code, 200, response.text)
+        listed = self.catalog(subject="history", grade=10).json()
+        exact = next(item for item in listed if item["id"] == payload["external_id"])
+        self.assertEqual(exact["attachments"], [path + name])
+        self.assertTrue(all(not item["attachments"] for item in listed if item is not exact))
+
+        asset = self.request("GET", path + name, who="student", origin=None)
+        self.assertEqual(asset.status_code, 200, asset.text[:100])
+        self.assertEqual(asset.headers["content-type"], "application/pdf")
+        self.assertIn("attachment", asset.headers["content-disposition"])
+        self.assertEqual(asset.headers["cache-control"], "no-store")
+        self.assertEqual(asset.headers["x-content-type-options"], "nosniff")
+        self.assertIn("sandbox", asset.headers["content-security-policy"])
+        self.assertTrue(asset.content.startswith(b"%PDF-"))
+        self.assertEqual(self.request("GET", path + name, who=None).status_code, 401)
+
+        # Protect the download independently of the link payload, even if a stored row is faulty.
+        def change_scope_section(**values):
+            with Session(self.engine) as db:
+                db.execute(update(practice).where(practice.c.external_id == row["id"],
+                                                 practice.c.version == 2).values(**values))
+                db.commit()
+
+        try:
+            change_scope_section(source_section="121.3.4.2")
+            self.assertEqual(self.request("GET", path + name, who="student").status_code, 404)
+            change_scope_section(source_section=row["section"], scope_code="advanced")
+            self.assertEqual(self.request("GET", path + name, who="student").status_code, 404)
+        finally:
+            change_scope_section(source_section=row["section"], scope_code="basic")
+
+        response = self.request("POST", f"{ADMIN}/{row['id']}/withdraw", who="publisher", json={
+            "expected_version": 2, "confirmation": "WITHDRAW-OPEN-PRACTICE", "review_ref": "test withdrawal"})
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(self.request("GET", path + name, who="student").status_code, 404)
+        self.assertNotIn(row["id"], [item["id"] for item in self.catalog(subject="history", grade=10).json()])
+
+    def test_07_approved_scaled_svg_is_download_not_inline(self):
+        rows = jsonlib.loads((Path(__file__).resolve().parents[2] /
+            "docs/content/federal-curriculum/full/practice-drafts.json").read_text())["items"]
+        row = next(item for item in rows if item["id"] == "g7-physics-advanced-practice-content-pixel-grain-repeats")
+        payload = approval("scaled-spots", subject="physics", kind=row["kind"], scope=row["level"],
+                           external_id=row["id"], prompt=row["prompt"], rubric=row["rubric"],
+                           source_section=row["section"])
+        response = self.publish(payload)
+        self.assertEqual(response.status_code, 200, response.text)
+        path = CATALOG + "/assets/scaled-paper-spots.svg"
+        catalog = self.catalog(subject="physics", scope="advanced").json()
+        self.assertEqual(next(item for item in catalog if item["id"] == row["id"])["attachments"], [path])
+        svg = self.request("GET", path, who="student")
+        self.assertEqual(svg.status_code, 200, svg.text)
+        self.assertEqual(svg.headers["content-type"], "image/svg+xml")
+        self.assertIn("attachment", svg.headers["content-disposition"])
+        self.assertTrue(svg.content.startswith(b"<svg"))
+        self.assertEqual(self.request("GET", CATALOG + "/assets/physics-grade8-iv-curves.svg",
+                                      who="student").status_code, 404)
 
 
 if __name__ == "__main__":

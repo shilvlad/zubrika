@@ -1,5 +1,6 @@
 import { createApp, h, onMounted, onUnmounted, nextTick, ref, watch } from "vue";
 import "./style.css";
+import {practiceAttachments, worksheetAttribution} from "./practice-attachments";
 
 interface RoleDef {code:string;name:string;permissions:string[];system:boolean}
 interface RoleConfig {permissions:Record<string,string>;roles:RoleDef[]}
@@ -12,7 +13,7 @@ interface Subject {code:string;name:string;description:string|null}
 interface Topic {id:string;parent_id:string|null;code:string;name:string;description:string|null;directly_linked:boolean}
 interface ProgramScope {code:string;name:string;open_practice_only?:boolean}
 const practiceKinds={written:"Письменное задание",proof:"Доказательство",map:"Работа с картой",field:"Полевая работа",lab:"Лабораторная работа",oral:"Устное задание"};
-interface OpenPractice {id:string;version:number;subject:string;grade:number;scope:"basic"|"advanced";kind:keyof typeof practiceKinds;verification:"rubric"|"teacher-observation";prompt:string;rubric:string[];automatic_check:false;source:{url:string;section:string;curriculum_version:string}}
+interface OpenPractice {id:string;version:number;subject:string;grade:number;scope:"basic"|"advanced";kind:keyof typeof practiceKinds;verification:"rubric"|"teacher-observation";prompt:string;rubric:string[];attachments?:unknown;automatic_check:false;source:{url:string;section:string;curriculum_version:string}}
 interface Catalog {curriculum:{code:string;version:string;name:string}|null;topics:Topic[]}
 interface ImportJob {id:string;file_checksum:string;import_mode:string;status:string;counts:Record<string,number>;error:string|null;created_at:string}
 interface StudyCard {excluded:boolean;card_id:string;knowledge_item_id:string;direction:string;front:string;back:string;explanation:string;semantic_revision:number;version:number;due:boolean;favorite:boolean;category:string}
@@ -367,6 +368,10 @@ createApp({
         ...practiceRows.value.map(task=>h("article",{class:"test-feedback",key:task.id+":"+task.version},[
           h("h3",practiceKinds[task.kind]),
           h("p",{class:"open-practice-prompt"},task.prompt),
+          ...practiceAttachments(task.id,task.attachments).map(file=>h("p",{class:"hint",key:file.href},[
+            h("a",{href:file.href,download:file.filename},file.label),
+            file.hasAttribution?[" · ",h("a",{href:worksheetAttribution},"Источники карты и лицензия")]:null
+          ])),
           h("p",{class:"hint"},task.verification==="teacher-observation"?"Проверяет учитель":"Можно свериться с критериями"),
           h("details",[h("summary","Критерии проверки"),h("ul",task.rubric.map((criterion,i)=>h("li",{key:i},criterion)))]),
           /^https:\/\/fgosreestr\.edsoo\.ru\/(?:educational-program|api\/files\/foop)\/(33|34)$/.test(task.source.url)
