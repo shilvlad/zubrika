@@ -1,0 +1,243 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-exact-negative-decimal",
+      "artifact_sha256": "23745cc9d514ecaf16213d8b381bf549ef9642605ac4eba27269b6f812bef90a",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-decimal-to-fraction",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4627, §147.4.5.1.1. Три десятичных знака дают −1375/1000; сокращение на 125 даёт −11/8. Критерии допускают цепочку равносильных сокращений.",
+      "editorial_model_sha256": "38e58268527b698b7a9ee3f80e23ffcb6e83f8de88627f2af9761f1951e9e58a",
+      "worked_solution": [
+        "−1,375=−1375/1000, потому что последняя цифра стоит в разряде тысячных.",
+        "Числитель и знаменатель делим на 125: −11/8, дробь дальше не сокращается."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-period-after-one-digit",
+      "artifact_sha256": "db7b794cbb2054df8a6079ef3c186be0ebdc079582b095c5cad501dd8e9618ae",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-fraction-to-decimal",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4627, §147.4.5.1.1. Частные цифры 4, 1, 6 и остатки 2, 8, 8. Повтор остатка даёт период 6 после непериодической части 41: 0,41(6).",
+      "editorial_model_sha256": "edcaac9caac96cbb8baad0d417e5133da66f47495046fe384a71546ee5fed4fa",
+      "worked_solution": [
+        "50:12 даёт 4, остаток 2; 20:12 даёт 1, остаток 8; 80:12 даёт 6, остаток 8.",
+        "Тот же остаток повторяет цифру 6 на каждом шаге. Поэтому 5/12=0,41(6)."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-power-fraction-shared-denominator",
+      "artifact_sha256": "cc8c7337eff574937bd5c3791435639f52ecf612761da1c1ad56d0f36475c583",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-evaluate-fraction-power-expressions",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4627, §147.4.5.1.1. Степени 9/16 и −8 определены по чётности; умножение даёт −1, вычитание −1 эквивалентно прибавлению 1, итог 25/16. Подходящая смешанная запись предусмотрена.",
+      "editorial_model_sha256": "843e65f8319a139bbbce9c5e690732bac00dec455024705e627378aaeac67beb",
+      "worked_solution": [
+        "Чётная степень отрицательного числа положительна, нечётная сохраняет минус. Получаем 9/16−1/8·(−8).",
+        "1/8·(−8)=−1; итог 9/16+1=25/16."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-ratio-museum-postcards",
+      "artifact_sha256": "49ea9bec4fd07cd8571d9cc2f55804d17bf021c780c4ac59d2a7151f91b5cb74",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-applied-ratio",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4627, §147.4.5.1.1. 12 частей по 7 открыток; соответствие городских/природных — 35/49, природных на 14 больше. Расчёт отвечает именно на отношение величин.",
+      "editorial_model_sha256": "6d1aecaa4d68637a1198de186e2b898092f97ef945089a8341280625e5bcbcac",
+      "worked_solution": [
+        "Оба вида вместе образуют 12 частей, поэтому в части 7 открыток.",
+        "Городских 5·7=35, природных 7·7=49; разность 14, проверка 35+49=84."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-reduced-map-posters",
+      "artifact_sha256": "1e461137e907acb7ae0bc7a91fd31461cf2bd6c0116d69ec069f5c13214b9102",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-applied-proportion",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4627, §147.4.5.1.1. При постоянном расходе (прямой пропорциональности) 4,2:12=0,35 м на афишу, 35·0,35=12,25 м. Пропорция и расчёт через единицу оба разрешены.",
+      "editorial_model_sha256": "d20606fb700d919103910a6edd968fdeefbad29a3d56abef2a2985cf624d4cc1",
+      "worked_solution": [
+        "При постоянном расходе для одной афиши нужно 4,2:12=0,35 м.",
+        "Для 35 афиш нужно 35·0,35=12,25 м."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-opposite-sign-substitution",
+      "artifact_sha256": "3e648e3e346050acd44f9d3a4c538c6ba6e8bee99f282d4c7579e6cab811cd3a",
+      "section": "147.4.5.1.2",
+      "requirement": "g7-math-advanced-algebra-result-evaluate-variable-expression",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4628, §147.4.5.1.2. Три слагаемых равны 9/2, 6, 12, сумма 45/2=22,5. Отрицательная подстановка и минус перед ab обработаны корректно.",
+      "editorial_model_sha256": "a1c38da2c4bfd4924420fc351046193baa0a3bd05aee37b4da299f4e3bd3002d",
+      "worked_solution": [
+        "2(−3/2)²−(−3/2)·4+3·4=2·9/4+6+12.",
+        "Слагаемые 9/2, 6, 12 дают 45/2=22,5."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-subtract-and-add-like-terms",
+      "artifact_sha256": "18c00d2852bf2770d95ed7618888b75ee44afdcee30411c77a854ee84333b5fd",
+      "section": "147.4.5.1.2",
+      "requirement": "g7-math-advanced-algebra-result-add-subtract-polynomials",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4628, §147.4.5.1.2. При вычитании средней скобки все знаки меняются, затем коэффициенты 2, −5 и 15. Критерии проверяют раскрытие и группировку по степеням.",
+      "editorial_model_sha256": "dd5267b0d5831dc967d62f3bc168acd964711acb6798cf30eb77065d3acc5192",
+      "worked_solution": [
+        "Раскрываем: 5x²−3x+7−2x²−4x+9−x²+2x−1.",
+        "Степень 2: 5−2−1=2, степень 1: −3−4+2=−5, константы: 7+9−1=15. Ответ 2x²−5x+15."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-two-square-expansion-difference",
+      "artifact_sha256": "42a7538300f3fd5b43cfecad8535c5f9bc8632cebecd82005e5d942377c80c30",
+      "section": "147.4.5.1.2",
+      "requirement": "g7-math-advanced-algebra-result-binomial-squares",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4628, §147.4.5.1.2. Квадраты дают 4x²±20x+25; квадратичные и постоянные части взаимно уничтожаются, остаётся −40x. Обязательное раскрытие поддерживает точную цель.",
+      "editorial_model_sha256": "49220ed606b9c431a0595eeed34c8ee14431be30142984c4e0d7f441cd363fb8",
+      "worked_solution": [
+        "Квадрат разности даёт 4x²−20x+25, квадрат суммы — 4x²+20x+25.",
+        "Вычитаем всю вторую скобку: квадратичные и постоянные слагаемые сокращаются, остаётся −20x−20x=−40x."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-group-two-pairs-factoring",
+      "artifact_sha256": "aea98ff9032aee7918b806e734e2d620e77e8c84d0844f2f5c0e06f0abbc6cad",
+      "section": "147.4.5.1.2",
+      "requirement": "g7-math-advanced-algebra-result-factor-grouping",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4628, §147.4.5.1.2. Две группы дают (2a+3)(3−2b), раскрытие восстанавливает 6a+9−4ab−6b; равносильная группировка с общим 3−2b также допустима.",
+      "editorial_model_sha256": "0950100265eb6070aba7e5c072a67abe099cc2578076f0c7e0aa8143525b1d1d",
+      "worked_solution": [
+        "(6a+9)−(4ab+6b)=3(2a+3)−2b(2a+3)=(2a+3)(3−2b).",
+        "Проверка: 6a−4ab+9−6b совпадает с исходным многочленом после перестановки."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-linear-brackets-fraction-root",
+      "artifact_sha256": "18043b4eecef541cce30ae219fbfec4d3a547b26f5fde4779a7cb219ecd2470e",
+      "section": "147.4.5.1.3",
+      "requirement": "g7-math-advanced-algebra-result-linear-equation-equivalence",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4628, §147.4.5.1.3. Умножение обеих частей на 4 обратимо; раскрытие даёт x−6=4, корень 10 проверяется в исходном уравнении. Рубрика разрешает другие равносильные шаги.",
+      "editorial_model_sha256": "6025d655a385616ab2119a0ef4c3bef34f79ff24661a27ab39c78fd1d1294ab9",
+      "worked_solution": [
+        "Умножаем обе части на 4: 3x−2−2(x+2)=4. Раскрываем левую часть: 3x−2−2x−4=x−6.",
+        "Из x−6=4 прибавлением 6 получаем x=10. Проверка: (30−2)/4−(10+2)/2=7−6=1."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-fractional-system-elimination",
+      "artifact_sha256": "f650134128788dae66357262666e0c850e72f5dbeecaa155eca7571c79315176",
+      "section": "147.4.5.1.3",
+      "requirement": "g7-math-advanced-algebra-result-solve-linear-system-algebra",
+      "physical_pdf_pages": [
+        4629,
+        4629
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4629",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4629, §147.4.5.1.3. Подстановка y=4x даёт 14x=7, пара (1/2,2). Обе подстановки выполнены; исключение сложением также засчитывается.",
+      "editorial_model_sha256": "e69bf499f1eec2a3d4305bfb7f0cedbac1103c30861f2bdd69f9446a2ac127a7",
+      "worked_solution": [
+        "Из 4x−y=0 следует y=4x. Первое даёт 2x+3·4x=7, то есть 14x=7.",
+        "x=1/2, y=2. Подстановка: 2·1/2+3·2=7 и 4·1/2−2=0."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-walk-remaining-distance-formula",
+      "artifact_sha256": "b6dab33805f105fd4294ca12fdb19319adad9b82477eb16e804e3dce2c30c8fd",
+      "section": "147.4.5.1.4",
+      "requirement": "g7-math-advanced-algebra-result-model-motion-function",
+      "physical_pdf_pages": [
+        4629,
+        4629
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4629",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4629, §147.4.5.1.4. Функция 1260−70t применима от старта до 18 мин, включая точку прибытия допустимо; d(11)=490 м. Фразы «до прибытия» и «если включено прибытие» допускают оговорённый выбор конечной точки.",
+      "editorial_model_sha256": "54f4ef0d68da8dd1156f219c5e4be2d793ac37fd6a9b2f7a92ddcce5ecc2b676",
+      "worked_solution": [
+        "За t минут проходит 70t метров, значит остаётся 1 260−70t метров.",
+        "Прибытие через 1 260:70=18 мин, поэтому 0≤t≤18. При t=11 остаётся 1 260−770=490 м."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-membership-cost-function",
+      "artifact_sha256": "3fdc4ab50fb15d109346237d78d9d76f0c1d18c12f35d3fb0e9e83866ef5265d",
+      "section": "147.4.5.1.4",
+      "requirement": "g7-math-advanced-algebra-result-model-cost-function",
+      "physical_pdf_pages": [
+        4629,
+        4629
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4629",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4629, §147.4.5.1.4. Модель C(n)=90+35n, n — положительное целое, учитывает одну фиксированную упаковку. C(4)=230, C(9)=405, разность 175; разрешено верно сравнить без дополнительной разности.",
+      "editorial_model_sha256": "070831e5287853cd2c8aa8d3cb967dbe7e30164c6f7d44332620c7b9f76f1050",
+      "worked_solution": [
+        "Постоянная часть 90 рублей, переменная 35n рублей. Поэтому C(n)=90+35n при n=1,2,3,… .",
+        "C(4)=230, C(9)=405 рублей, второй заказ дороже на 175 рублей."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-2881-production-remaining-work",
+      "artifact_sha256": "a95afb1f68d472e77f4706f87f40ee2a4991bd05e5059eb1f822748c97643647",
+      "section": "147.4.5.1.4",
+      "requirement": "g7-math-advanced-algebra-result-model-work-function",
+      "physical_pdf_pages": [
+        4629,
+        4629
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4629",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4629, §147.4.5.1.4. Изначально остаётся 96 карточек, за полный час готовится 16; R(t)=96−16t на целых 0,…,6, R(4)=32. Дискретность не потеряна.",
+      "editorial_model_sha256": "599b6888fe1e4ee16b5d990bc258101e771c474c40022562a57b8dcbe09a83e4",
+      "worked_solution": [
+        "Через t полных часов готово 24+16t, поэтому осталось 96−16t.",
+        "Завершение: 96:16=6, t принимает целые значения от 0 до 6. R(4)=96−64=32."
+      ]
+    }
+  ]
+}

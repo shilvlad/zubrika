@@ -1,0 +1,173 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-geography-practice-written2858-content-natural-zone-components-table",
+      "artifact_sha256": "9b1ceb118a60f07eaa5b87e598e6b39fc19017058d00f412459d860fd5355132",
+      "section": "152.5.3.2",
+      "requirement": "g7-geo-content-natural-zone-components-table",
+      "physical_pdf_pages": [
+        4868,
+        4868
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "review_notes": "Первичный NPS подтверждает оттаивание активного слоя и мелкие корни на конкретных участках Берингова национального заповедника; NSIDC подтверждает мелкие водоёмы и задержку воды при мерзлоте. Образец действительно предъявляет три строки/три столбца с источниками, затем связывает воду с грунтом. Не переносит местный тип корней на каждую тундровую популяцию.",
+      "independent_source_urls": [
+        "https://www.nps.gov/subjects/arctic/naturescience.htm",
+        "https://www.nps.gov/bela/learn/nature/plants.htm",
+        "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/why-frozen-ground-matters"
+      ],
+      "editorial_model_sha256": "d60464425b52c5612a0e5982e236bfe2395389112c429699a5d3affa3f7de825",
+      "model_answer": "| Компонент | Особенность | Источник |\n|---|---|---|\n| Грунт | Летом оттаивает верхний слой | NPS, Арктика |\n| Воды | Вода задерживается близко к поверхности, есть мелкие водоёмы | NSIDC |\n| Растительность | Неглубокие корни на описанных участках | NPS, Аляска |\nМёрзлая часть грунта затрудняет просачивание воды вниз."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-nature-components-sources",
+      "artifact_sha256": "e92d8ecbc828851ed0bad26e9b25ef90089174abe0c5eff437c8dcf3ff47ba6c",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-nature-components-sources",
+      "physical_pdf_pages": [
+        4885,
+        4885
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "review_notes": "Две раздельные региональные климатологии NIWA подтверждают преобладающий западный поток и орографический подъём на западном берегу плюс низкие осадки именно равнин Кентербери. Модель правильно выстраивает подъём→охлаждение→конденсацию→осадки и суше на подветренной стороне, не превращая норму в прогноз каждого дня.",
+      "independent_source_urls": [
+        "https://niwa.co.nz/sites/default/files/West_Coast_Climatology_NIWA_web.pdf#page=7",
+        "https://niwa.co.nz/climate-and-weather/regional-climatologies/canterbury",
+        "https://teara.govt.nz/en/diagram/7750/rainfall-and-the-southern-alps"
+      ],
+      "editorial_model_sha256": "586b55d72ec2673760834c0708e646db23e6f47da77052875ef1563425bbc900",
+      "model_answer": "Из отчёта о западном побережье беру западный перенос и подъём воздуха над Альпами. Воздух остывает, водяной пар конденсируется, и на наветренной стороне чаще идут дожди. Равнины Кентербери на подветренной стороне, где вторая климатология отмечает меньшие осадки. Названия мест не объясняют механизм переноса и подъёма."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-environmental-impact-evaluation",
+      "artifact_sha256": "43b6a747db69e07ce1197c5f60791ebb918761238b7917bf65a4ac4ffccbda78",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-environmental-impact-evaluation",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "USGS до демонтажа использовала фото и промеры для эрозии; первичное исследование после начала работ в сентябре 2011 подтвердило накопление резко выросшего объёма наносов и расширение устьевого участка. Модель соединяет наблюдения с механизмом и ограничивает вывод рельефом, без обещания восстановления всей экосистемы или результатов на других реках.",
+      "independent_source_urls": [
+        "https://www.usgs.gov/centers/pcmsc/news/final-beach-erosion-survey-elwha-river-delta-dam-removal",
+        "https://pubs.usgs.gov/publication/70141427",
+        "https://www.usgs.gov/publications/coastal-vegetation-responses-large-dam-removal-elwha-river",
+        "https://www.usgs.gov/publications/large-scale-dam-removal-elwha-river-washington-usa-coastal-geomorphic-change"
+      ],
+      "editorial_model_sha256": "06da7c77ccb11fe78978e2aa127a9154464bb0fa4672c89c593010256a21537b",
+      "model_answer": "До демонтажа USGS документировала размыв берегов дельты, после него — появление новых отложений и продвижение дельты к морю. При удалении плотин часть задержанного материала снова поступила вниз по реке и отложилась у устья. Это свидетельство изменения рельефа; оно само по себе не доказывает полного восстановления всех видов."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-settlement-stages",
+      "artifact_sha256": "3fdff68b92f143fbf9501a311b7cf8427684cc298e921e4c2c59006ca141d6f7",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-settlement-stages",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "Te Ara датирует прибытие предков маори концом XIII века и исследование страны к концу XIV; не предполагается, что все сразу переселились в новые места. Manatū Taonga подтверждает организованное прибытие в Петоне в 1840 и последующее перемещение поселения, ставшего Веллингтоном. Модель явно исправляет миф о первом заселении в XIX веке и различает этапы.",
+      "independent_source_urls": [
+        "https://teara.govt.nz/en/maori/page-2",
+        "https://nzhistory.govt.nz/wellington-anniversary-day"
+      ],
+      "editorial_model_sha256": "c73b0418e31c49c7007d560bb257712dc784cafd2508ce8275012de2a0b953c3",
+      "model_answer": "Сначала в конце XIII века прибыли предки маори, затем они осваивали острова и расселялись по ним. В 1840 году в Петоне прибыла организованная группа поселенцев Новозеландской компании. Подпись: «В 1840 году начался этот эпизод колониального переселения у будущего Веллингтона; острова были населены маори намного раньше»."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-compare-spiritual-culture",
+      "artifact_sha256": "8de307d7ec3b2eb40fc3a9b190e3d464f8c466b5dea78b6a0d89dfda701fd70e",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-compare-spiritual-culture",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "Карточки ЮНЕСКО подтверждают местные стили грузинской полифонии и исполнение отдельных песен на праздниках; балтийская карточка подтверждает массовые песенно-танцевальные фестивали в Эстонии, Латвии и Литве. Образец сравнивает форму и передачу песен на указанных примерах, не обобщает участие и не ранжирует культуры.",
+      "independent_source_urls": [
+        "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
+        "https://ich.unesco.org/en/RL/baltic-song-and-dance-celebrations-00087",
+        "https://ich.unesco.org/en/RL/the-baltic-song-and-dance-celebrations-00087",
+        "https://ich.unesco.org/en/RL/gule-wamkulu-the-big-dance-of-the-nyau-brotherhood-00008"
+      ],
+      "editorial_model_sha256": "12f3b085540140efe68dbe13eb2a80114069b01264fba8a0a0b12f5e78ac2e6d",
+      "model_answer": "Обе традиции помогают передавать песни через совместное исполнение на праздниках. Грузинская карточка подчёркивает устройство многоголосия и различия местных стилей, балтийская — масштаб хоровых встреч и сочетание песен с танцами. Это описания традиций, а не данные об участии каждого жителя."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-compare-human-adaptation",
+      "artifact_sha256": "76f8bc7ce4807d77a0e5d021c9fef15e49a8aa49f30941df65db549287ae49df",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-compare-human-adaptation",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "ЮНЕСКО подтверждает наклонные подземные канаты Ирана, снабжение поселений и орошение; Бемстер осушён в 1612, сохраняет дамбу и каналы. Модель симметрично сравнивает недостаток/избыток воды, подвод/отвод и назначение, не заменяя оценку картой или строительной инструкцией.",
+      "independent_source_urls": [
+        "https://whc.unesco.org/en/list/899/",
+        "https://whc.unesco.org/en/list/1506/"
+      ],
+      "editorial_model_sha256": "481326b6418ed339f65e0b9d54cf65f47aa780bb28a5bb4068c3e1e82688fa41",
+      "model_answer": "В Иране канаты подводят недостающую воду из водоносного слоя к людям и посевам. В Бемстере убрали воду из низины и сохраняли условия для земледелия с помощью дамбы и дренажа. Общая цель — поддержать сельское хозяйство и жизнь людей, но в одном случае воду доставляют, в другом отводят."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-explain-territory-economy",
+      "artifact_sha256": "684441d674132cac5764caae1071d9b2f6518dd121ebd56ec3b5fbf2880f7fa8",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-explain-territory-economy",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "Orkustofnun подтверждает приуроченность высокотемпературных районов к вулканическому поясу и использование горячей воды коммунальными сетями. Модель показывает переход от природного потенциала к теплу для зданий через оборудование и сеть; не утверждает применение исключительно высокотемпературных источников или автоматическое подключение.",
+      "independent_source_urls": [
+        "https://orkustofnun.is/en/natural_resources/geothermal_energy",
+        "https://orkustofnun.is/en/natural_resources/district_heating"
+      ],
+      "editorial_model_sha256": "838f79c021606dc4537045f978f56fa162e5f375c1bede619bb81f9b9e7c636f",
+      "model_answer": "В вулканически активных областях тепло недр нагревает подземную воду. Её тепло можно использовать для отопления. Нужны оборудование для использования ресурса и сеть до домов; пока здание не подключено и вода недоступна потребителю, наличие геотермального участка не означает отопления."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-represent-description",
+      "artifact_sha256": "83bcfb2b4b790b33df0f6a33164f731a73579543bed196428443727126af365f",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-represent-description",
+      "physical_pdf_pages": [
+        4887,
+        4887
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "review_notes": "Статистика Исландии за конец IV квартала 2024: 249050/389450=0,63949, около 64%; дата и территория корректны, годовой пересмотр другого выпуска не подменяет исходный квартальный снимок. Три связных предложения охватывают природу, хозяйство и расселение; не объясняют концентрацию геотермией.",
+      "independent_source_urls": [
+        "https://orkustofnun.is/en/natural_resources/geothermal_energy",
+        "https://orkustofnun.is/en/natural_resources/district_heating",
+        "https://statice.is/publications/news-archive/inhabitants/population-in-the-4th-quarter-2024/"
+      ],
+      "editorial_model_sha256": "026c83a819bfef65d2fda19fe3baca2a1ab3b1eeb753454137e53bb91d8da67e",
+      "model_answer": "В Исландии вдоль вулканического пояса расположены районы с высокой температурой в недрах. Тепло горячей воды используют для отопления, где к ресурсу подведены коммунальные сети. Население размещено неравномерно: на конец 2024 года около 64% жителей страны жили в столичном регионе."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-nature-society-local",
+      "artifact_sha256": "9e0ebbbdbfe6ed6a482d39e4f25cc35f9a87ac4dc7b201fc4f6974296d0f4493",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-nature-society-local",
+      "physical_pdf_pages": [
+        4887,
+        4887
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "review_notes": "ЮНЕСКО подтверждает исходное озеро, низкое положение, причины осушения, 1612, дамбу, каналы, продолжающееся землепользование. Модель демонстрирует оба направления воздействия и продолжающийся контроль воды. Это письменный анализ конкретного примера, не заявка на работу в собственной местности, действующей дамбе или по карте.",
+      "independent_source_urls": [
+        "https://whc.unesco.org/en/list/899/"
+      ],
+      "editorial_model_sha256": "45c9b86a3e60d94485e89f95d445ab794a3af7d95718df640353f12eac06b985",
+      "model_answer": "Озеро и риск затопления ограничивали использование низины людьми. Осушение изменило водный режим, и на месте озера появились поля и поселения. Но низкое положение никуда не исчезло: дамба и каналы по-прежнему нужны, чтобы управлять водой и сохранять сухие участки."
+    }
+  ]
+}

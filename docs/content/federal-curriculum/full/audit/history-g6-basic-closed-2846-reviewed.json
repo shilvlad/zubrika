@@ -720,6 +720,57 @@
       "independently_consulted_reference": "https://for-school.kreml.ru/sixthzodchie",
       "evidence_kind": "editorial",
       "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-post-roman-rule",
+      "requirement": "g6-hist-content-post-roman-kingdoms",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Падение Западной Римской империи и образование варварских королевств.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "The Met, Italian Peninsula 1–500",
+          "url": "https://www.metmuseum.org/fr/toah/ht/05/eust.html",
+          "locator": "476: Odovacer deposes Romulus Augustulus; chronological list"
+        },
+        {
+          "title": "Gregory of Tours, History of the Franks II, Fordham sourcebook",
+          "url": "https://sourcebooks.web.fordham.edu/source/gregtours1.asp",
+          "locator": "II, sections about Clovis and conversion"
+        },
+        {
+          "title": "Austrian Academy of Sciences, historical study consulted in independent review",
+          "url": "https://epub.oeaw.ac.at/0xc1aa5576_0x003918d9.pdf#page=2",
+          "locator": "Physical p. 2, context for Romulus Augustulus and Julius Nepos"
+        }
+      ],
+      "candidate_hash": "8dc0bcb8354e87171c37163f6b65910f01dd803aaa099c01e19e10b40021afbe",
+      "artifact_sha256": "8dc0bcb8354e87171c37163f6b65910f01dd803aaa099c01e19e10b40021afbe",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Связывать распад власти Западной Римской империи с возникновением новых королевств.",
+      "previous_artifact_sha256": "5ac3221103e4ebb06977c6ac79c53f1bf0857d9a73dacc151b58a7c051acfea3",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "evidence_kind": "editorial",
+      "review_notes": "Карточка теперь точно называет смещение Ромула Августула Одоакром в Италии в 476 году и устанавливает власть Одоакра в Италии, не утверждая отсутствие западного титула Юлия Непота в Далмации. Остальное изложение корректно: расхождение послеримских политических центров и расширение франков в Галлии. MCQ не менялся, уникальный ключ — индекс 2. Независимые ссылки подтверждены ранее.",
+      "verification": "independent-check"
     }
   ],
   "source_verification": {

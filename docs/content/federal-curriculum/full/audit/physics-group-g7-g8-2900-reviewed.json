@@ -1,0 +1,50 @@
+{
+  "scope": "Независимо проверенный протокол. Выполнение проекта группой не проводилось и не засчитано.",
+  "independent_review": [
+    {
+      "artifact": "g7-physics-advanced-practice-2900-motion-group-plan",
+      "requirement": "g7-phy-adv-r-21-group-contribution",
+      "area": "results",
+      "grade": 7,
+      "level": "advanced",
+      "subject": "physics",
+      "section": "154.6.4.1",
+      "kind": "field",
+      "verification": "teacher-observation",
+      "physical_pdf_pages": [
+        5029,
+        5029
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029",
+      "artifact_sha256": "70ed18ab5b99355414a378766937b0a00da244b5d8a6022d244acbf518a37a64",
+      "author_limitation": "Очная наблюдаемая работа учебной группы, не лабораторный опыт. Цифры условные, действия и вклад должны быть реальными. Фактическое проведение проекта не заявлено.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required",
+      "review_notes": "ФОП ООО PDF33, физ. с. 5029, §154.6.4.1: показано очное реальное распределение обязанностей, исполнение роли, промежуточный обмен и предметная самооценка, которую учитель сопоставляет с лично наблюдавшимся действием. Расчёт верен: (24+12)/(8+6)=18/7 м/с; вымышленность исходных данных не заменяет реальную совместную деятельность и не требует измерений.",
+      "actual_assessment_observed": false
+    },
+    {
+      "artifact": "g8-physics-advanced-practice-2900-heat-group-plan-revision",
+      "requirement": "g8-phy-adv-r-20-group-contribution",
+      "area": "results",
+      "grade": 8,
+      "level": "advanced",
+      "subject": "physics",
+      "section": "154.6.4.2",
+      "kind": "field",
+      "verification": "teacher-observation",
+      "physical_pdf_pages": [
+        5032,
+        5032
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5032",
+      "artifact_sha256": "462ec5ccc2ef2eab6807f7ef0628e808d5abee5512837c46235f9e80bd156d4c",
+      "author_limitation": "Очная наблюдаемая работа учебной группы, не лабораторный опыт. Цифры условные, действия и вклад должны быть реальными. Фактическое проведение проекта не заявлено.",
+      "supersedes_artifact_sha256": "2776e3adbb1afe2f4121af5c6734ccd1973f58b422ac48b06fac06c8ba034576",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required",
+      "actual_assessment_observed": false,
+      "review_notes": "ФОП ООО PDF33, физ. с. 5032, §154.6.4.2, точный исходный атом. Условие теперь прямо требует двух способов с обсуждением при учителе; рубрика требует лично наблюдать обсуждение, принятие и вклад. Учитель не заменён бумажным результатом; ролевая работа и самооценка сохранены. 60−53=7, 60−56=4 °C; отсутствующий десятой минуты ряд Б не экстраполируется. Реальные нагревание и оборудование не нужны."
+    }
+  ]
+}

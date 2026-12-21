@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="210" viewBox="0 0 300 210" role="img" aria-labelledby="t d">
+<title id="t">Решение: отражение в плоском зеркале</title><desc id="d">Сплошной луч идёт из P в M и затем к E. Пунктир из M к P′ за вертикальным зеркалом. Горизонтальная нормаль отмечена штриховой линией.</desc>
+<rect width="300" height="210" fill="white"/><path d="M160 20V190" stroke="#1b4580" stroke-width="4"/><path d="M25 105H276" stroke="#737373" stroke-dasharray="4 4"/>
+<path d="M80 65L160 105L40 165" fill="none" stroke="#982b32" stroke-width="2.5"/><path d="M160 105L240 65" fill="none" stroke="#982b32" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M115 76L125 87L110 86 M108 122L99 135L114 131" fill="none" stroke="#982b32" stroke-width="2"/>
+<g fill="#111" font-family="sans-serif" font-size="12"><circle cx="80" cy="65" r="4"/><text x="54" y="52">P(−4;2)</text><circle cx="40" cy="165" r="4"/><text x="25" y="184">E(−6;−3)</text><circle cx="160" cy="105" r="4"/><text x="170" y="123">M(0;0)</text><circle cx="240" cy="65" r="4"/><text x="216" y="52">P′(4;2)</text><text x="169" y="31">зеркало</text><text x="219" y="99">нормаль</text></g></svg>
