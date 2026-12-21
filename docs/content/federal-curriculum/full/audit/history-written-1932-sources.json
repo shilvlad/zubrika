@@ -1,0 +1,171 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g8-history-practice-written1932-constitution-genres",
+      "sha256": "86e7987c92013854e6a5f3b7a49165c2eba68f0e88ba68ae9cc9289d2a23f278",
+      "requirement": "g8-hist-res-source-information-profile",
+      "section": "150.8.3.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/constitution",
+        "https://guides.loc.gov/federalist-papers/text-51-60",
+        "https://tile.loc.gov/storage-services/service/mss/mgw/mgw2/015/015.pdf#page=132"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1932-constitution-findings",
+      "sha256": "f47df428a2607d8d76ea2706ca430c2a5a28b9fccecb58ea221f8490cd189c9a",
+      "requirement": "g8-hist-res-organise-cross-source-findings",
+      "section": "150.8.3.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/constitution",
+        "https://guides.loc.gov/federalist-papers/text-51-60",
+        "https://www.archives.gov/education/lessons/constitution-day/ratification.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1932-constitution-ratification-effect",
+      "sha256": "767b1fad24f6e197a4b514d62492e3e65d36bb9d34d826a7ebbcd24f63ca84cf",
+      "requirement": "g8-hist-res-identify-consequence",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.archives.gov/education/lessons/constitution-day/ratification.html",
+        "https://www.archives.gov/legislative/resources/education/bill-of-rights"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1932-constitution-causal-notes",
+      "sha256": "eed093fce0b108f27942b11325929bd018713773a983aca431e010c3ebebe8fd",
+      "requirement": "g8-hist-res-organise-causal-explanations",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/constitution/how-did-it-happen",
+        "https://www.archives.gov/education/lessons/constitution-day/ratification.html",
+        "https://www.archives.gov/legislative/resources/education/bill-of-rights"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1932-federalist-historical-values",
+      "sha256": "c9cfbbfa2c4ab00fc8e552cfdadbfdd721ffc8610b9655e6ab0e0d71059d773a",
+      "requirement": "g8-hist-res-express-view-on-past-values",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://guides.loc.gov/federalist-papers/text-51-60"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1932-exhibition-museum-effect",
+      "sha256": "f1f81e968abe8f3126ac5c972b39708a18d82efa298aa35f37b363bbcb7c988c",
+      "requirement": "g9-hist-res-identify-consequence",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/building-the-museum"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1932-exhibition-one-cause-evaluation",
+      "sha256": "8016e32ee9163a3f0323232ad0c728847b6b575a78f29104d55efdcf4dc89cfa",
+      "requirement": "g9-hist-res-assess-causal-interpretation",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4744",
+      "source_urls": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/",
+        "https://www.vam.ac.uk/articles/building-the-museum"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written1932-bretton-time-processes",
+      "sha256": "e89941f0e61597a439acfe153b694c8c66c4fc1a580d9959c2799f6ac702c43b",
+      "requirement": "g10-hist-adv-res-temporal-connections",
+      "section": "122.9.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2941",
+      "source_urls": [
+        "https://www.elibrary.imf.org/view/journals/022/0021/001/article-A008-en.xml",
+        "https://www.imf.org/en/publications/ft/aa/index"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written1932-bretton-select-research-criterion",
+      "sha256": "29ec580ce084970c5e244d2293314c587fda3ad2c7f05fda322d9cfa566c46bc",
+      "requirement": "g10-hist-adv-res-select-sources-criteria",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://www.elibrary.imf.org/view/journals/022/0021/001/article-A008-en.xml",
+        "https://www.imf.org/en/publications/ft/aa/index"
+      ]
+    },
+    {
+      "artifact": "g10-history-advanced-practice-written1932-bretton-inquiry-question",
+      "sha256": "c0cbdf551436e50ed1cfb96bce1281bd0aa698f40b12762e3886b2dd7b1433bb",
+      "requirement": "g10-hist-adv-res-inquiry-problem",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2943",
+      "source_urls": [
+        "https://www.elibrary.imf.org/view/journals/022/0021/001/article-A008-en.xml",
+        "https://www.imf.org/en/publications/ft/aa/index"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written1932-metre-role-russia",
+      "sha256": "4003d9b90f5aad7da8399d9e84f347425cbc3b20d9f730e0a3e0bdff2385fd49",
+      "requirement": "g11-hist-adv-res-review-characterise-russia-role",
+      "section": "122.9.8.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2947",
+      "source_urls": [
+        "https://www.bipm.org/en/metre-convention",
+        "https://www.bipm.org/en/official-texts"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written1932-metre-role-distortion",
+      "sha256": "4d3f0347bcd624474f8de88e1c82d231554c9800d4d886d519ceb9444f2fe8aa",
+      "requirement": "g11-hist-adv-res-review-distortion-of-international-role",
+      "section": "122.9.8.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2947",
+      "source_urls": [
+        "https://www.bipm.org/en/metre-convention",
+        "https://www.bipm.org/en/official-texts"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written1932-metre-test-date-hypothesis",
+      "sha256": "b16a2620f404cf8e7b6a76cc8be1b2cf747cbc5e5724be60acf9cee40e679f21",
+      "requirement": "g11-hist-adv-res-review-test-historical-hypothesis",
+      "section": "122.9.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2948",
+      "source_urls": [
+        "https://www.bipm.org/en/official-texts",
+        "https://www.bipm.org/en/committees/cg/cgpm/1-1889/resolution-"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written1932-metre-stage-evidence",
+      "sha256": "5140574039e4b8e7b36753b3c9c9c520f070eccdb876dc88a3ddc9104b2b6fa7",
+      "requirement": "g11-hist-adv-res-review-separate-process-stages",
+      "section": "122.9.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2948",
+      "source_urls": [
+        "https://www.bipm.org/en/official-texts",
+        "https://www.bipm.org/en/committees/cg/cgpm/1-1889/resolution-"
+      ]
+    },
+    {
+      "artifact": "g11-history-advanced-practice-written1932-metre-limit-scope",
+      "sha256": "2d6fd53a7e48533fa2183b69fe48b518e5cb99adc410c84a329c596eb3686cbe",
+      "requirement": "g11-hist-adv-res-review-summarise-historical-information",
+      "section": "122.9.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2949",
+      "source_urls": [
+        "https://www.bipm.org/en/metre-convention",
+        "https://www.bipm.org/en/committees/cg/cgpm/1-1889/resolution-"
+      ]
+    }
+  ]
+}
