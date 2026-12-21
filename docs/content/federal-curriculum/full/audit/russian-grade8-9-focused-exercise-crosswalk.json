@@ -1,0 +1,288 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "b584176f6b65781d758bd83549786346757ff58b",
+  "items": [
+    {
+      "requirement": "g8-russian-content-functional-text-type-features",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.3",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "artifact": "g8-russian-content-closed-skating-three-types",
+      "candidate_hash": "cb141fb804983cc7b7454e4d9e996a1da3c92551df94fb0048535654bd494cc0",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-word-combination-essential-features",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.5.2",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "artifact": "g8-russian-content-closed-roof-grammatical-pairs",
+      "candidate_hash": "29dd783d3f1479438d6a4383cbc4e53eea343c6ce0f1157292160727bf54bc4d",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-subject-predicate-main-members",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.5.4.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        39,
+        39
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=39",
+      "artifact": "g8-russian-content-closed-spots-grass-basis",
+      "candidate_hash": "34ba806e5733e001f09ef3807428087f84d798c24617bb8b1e769c62fd533718",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-secondary-members-core-types",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.5.4.2",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        40,
+        40
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=40",
+      "artifact": "g8-russian-content-closed-loft-miner-three-roles",
+      "candidate_hash": "70388e9b5a939389dfc9e637b2e3c5c16205a6d6802dcf2b062d12995f762ab6",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-content-clarification-explanation-addition-identification",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.9.5.6.2",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        41,
+        41
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+      "artifact": "g8-russian-content-closed-ravine-decipher-addendum",
+      "candidate_hash": "3e271aa274a891125ea3a669bc9f4ae38745e0539a88945aaf21a19a49a307ed",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g9-russian-content-russian-in-contemporary-world",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        41,
+        41
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+      "artifact": "g9-russian-content-closed-un-language-context",
+      "candidate_hash": "d5a7d308ca571584d9dd4479e031dc548d0cef4c587d084ae03ae2e7ef4e978a",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g9-russian-content-complex-sentence-semantic-unity",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "artifact": "g9-russian-content-closed-pebbles-two-causal-links",
+      "candidate_hash": "a016a2282b200eabf69dc4c36dd52aa6b3bd7408ec1d264e76d25bc38dd6afed",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g9-russian-content-complex-sentence-structural-unity",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "artifact": "g9-russian-content-closed-lantern-clause-architecture",
+      "candidate_hash": "44468c939cae3279099c773c9dc9a15fa12558c0326637e35866219f3a8e57d4",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g9-russian-content-complex-sentence-intonation-unity",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.10.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        43,
+        43
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=43",
+      "artifact": "g9-russian-content-closed-ribbon-clause-incomplete-tone",
+      "candidate_hash": "22e79b2f1518284fa0a8fb4501cc9787bcf10cf7059d2774a4f5c54539122325",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g8-russian-result-8-067",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        69,
+        69
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=69",
+      "artifact": "g8-russian-practice-printing-room-generalizing-word-punctuation",
+      "candidate_hash": "478a92c07a85a523c21cfd131ff62aef06aee0e20e5f8666bcfc96f0827eadf9",
+      "method": "rubric",
+      "editorial_model": "На столе лежали инструменты: валик, нож и линейка. Валик, нож и линейка — всё лежало на столе. Все инструменты: валик, нож и линейка — лежали на столе."
+    },
+    {
+      "requirement": "g8-russian-result-8-061",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "artifact": "g8-russian-practice-velodrome-subject-predicate-dash",
+      "candidate_hash": "95fb69920d804ef872ba869268c828be930cd14f63ae6ee5cb9e50b26a5f25c8",
+      "method": "rubric",
+      "editorial_model": "Велотрек — спортивное сооружение. Задача дежурного — проверить шлемы. Наш велотрек крытый."
+    },
+    {
+      "requirement": "g8-russian-result-8-063",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "artifact": "g8-russian-practice-bell-tower-parallel-double-conjunction",
+      "candidate_hash": "41ed58b126ff89f24e680180ccd02e86b8fc153da223c68e9716b1ad344a90ab",
+      "method": "rubric",
+      "editorial_model": "На экскурсии мы поднялись не только на колокольню, но и на старую стену. Кружок не только собрал макет, но и приобрёл опыт работы с картоном."
+    },
+    {
+      "requirement": "g8-russian-result-8-081",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        69,
+        69
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=69",
+      "artifact": "g8-russian-practice-chalk-workbench-phrase-analysis",
+      "candidate_hash": "dd541cdb9c26d1fde7aa3d9f1b7885b9d7372cedd3dfb1cd07b86edabccbb2fc",
+      "method": "rubric",
+      "editorial_model": "Поверхность (какая?) шероховатая: именное, согласование. Начертить (чем?) мелом: глагольное, управление (орудие выражено творительным). Ярко (в какой степени?) слишком: наречное, примыкание (зависимое слово неизменяемо)."
+    },
+    {
+      "requirement": "g9-russian-result-6-012",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.6",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        72,
+        72
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=72",
+      "artifact": "g9-russian-practice-dawn-compound-parallel-rewrite",
+      "candidate_hash": "03a7587c02284f7f88cb0798a7f207809432a7412351f581ef104262721b55f0",
+      "method": "rubric",
+      "editorial_model": "Рассвет окрасил облака, и его свет осветил стены мастерской. Саша долго искал ключ, но ключ так и не нашёлся."
+    },
+    {
+      "requirement": "g9-russian-result-7-029",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.7",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        72,
+        72
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=72",
+      "artifact": "g9-russian-practice-courtyard-lanterns-subordinate-punctuation",
+      "candidate_hash": "0cdf74c23bf3e60a3d99175686f6a144c8421f87f658ee10386ea5b13057cf48",
+      "method": "rubric",
+      "editorial_model": "Когда зажглись фонари (1), я увидел (2), что двор залит тёплым светом (3) и что окна ещё открыты (4)."
+    },
+    {
+      "requirement": "g9-russian-result-9-004",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.9",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "artifact": "g9-russian-practice-courtyard-rain-mixed-link-parsing",
+      "candidate_hash": "2b89a1cc51964190882323605c8d542c3e98cf1f6912bf0aa78ff5308c90619e",
+      "method": "rubric",
+      "editorial_model": "[1]: (когда 2), [3]. Между первым высказыванием и блоком 2–3 — бессоюзная причинная связь; внутри блока часть 2 подчинена части 3."
+    },
+    {
+      "requirement": "g9-russian-result-10-007",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.10",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "artifact": "g9-russian-practice-reading-room-direct-speech-construction",
+      "candidate_hash": "92cdbc9b5eff09d52b4900ec0f601e90723d3ba3331c40aa8ba9040eeb46f1b3",
+      "method": "rubric",
+      "editorial_model": "Рита сказала: «Я верну эту книгу завтра». «Я верну эту книгу завтра», — сказала Рита."
+    }
+  ]
+}
