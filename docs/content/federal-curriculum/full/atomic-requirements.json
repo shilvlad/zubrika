@@ -31088,6 +31088,1928 @@
           "objective": "На материалах по одной стране сопоставить состояние природных компонентов до и после деятельности человека и отделить запись изменения от гипотезы о причине."
         }
       ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.1",
+      "requirements": [
+        {
+          "id": "g5-hist-content-sources",
+          "kind": "knowledge",
+          "objective": "Различать предмет истории и основные виды исторических источников.",
+          "locator": {
+            "reference": "150.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-disciplines",
+          "kind": "knowledge",
+          "objective": "Связывать археологию и другие вспомогательные дисциплины с видами изучаемых свидетельств.",
+          "locator": {
+            "reference": "150.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-chronology",
+          "kind": "knowledge",
+          "objective": "Расположить годы до нашей эры и нашей эры на шкале времени и определить столетие.",
+          "locator": {
+            "reference": "150.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-historical-map",
+          "kind": "map",
+          "objective": "Извлекать сведения о прошлом из условных обозначений исторической карты.",
+          "locator": {
+            "reference": "150.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.2",
+      "requirements": [
+        {
+          "id": "g5-hist-content-human-origins",
+          "kind": "knowledge",
+          "objective": "Различать происхождение, расселение и основные ступени развития древнейших людей.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-russia-settlement",
+          "kind": "map",
+          "objective": "Находить на карте территории раннего заселения современной России.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-russia-archaeology",
+          "kind": "knowledge",
+          "objective": "Различать по виду археологического свидетельства петроглифы Беломорья и Онежского озера и поселение Аркаим.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-daily-life",
+          "kind": "knowledge",
+          "objective": "Связывать природные условия с повседневными занятиями древнейших людей.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4699,
+              4699
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-fire",
+          "kind": "knowledge",
+          "objective": "Объяснять, как использование огня меняло повседневную жизнь.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-households",
+          "kind": "knowledge",
+          "objective": "Различать назначение первобытных жилищ и бытовых орудий.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-homo-sapiens",
+          "kind": "knowledge",
+          "objective": "Выделять появление человека разумного как этап развития человечества.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-appropriating-economy",
+          "kind": "knowledge",
+          "objective": "Распознавать охоту и собирательство как формы присваивающего хозяйства.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-kinship",
+          "kind": "knowledge",
+          "objective": "Объяснять, какую роль родственные связи играли в родовой общине.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-beliefs-art",
+          "kind": "knowledge",
+          "objective": "Различать материальные свидетельства раннего искусства и выводы исследователей о верованиях.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-food-production",
+          "kind": "knowledge",
+          "objective": "Объяснять различие между присваивающим и производящим хозяйством на примерах земледелия и скотоводства.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-farm-areas",
+          "kind": "map",
+          "objective": "Находить основные области раннего земледелия и скотоводства.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-craft-exchange",
+          "kind": "knowledge",
+          "objective": "Связывать выделение ремесла с развитием обмена и торговли.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-metallurgy",
+          "kind": "knowledge",
+          "objective": "Описывать изменения в хозяйстве и обществе с распространением металлических орудий.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-metallurgy-areas",
+          "kind": "map",
+          "objective": "Находить центры ранней металлургии на исторической карте.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-wheel",
+          "kind": "knowledge",
+          "objective": "Объяснять значение появления колёсного транспорта для хозяйства и обмена.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-community-change",
+          "kind": "knowledge",
+          "objective": "Различать родовую и соседскую общины и связывать изменение общинных отношений с появлением знати.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-steppe-societies",
+          "kind": "knowledge",
+          "objective": "Объяснять, как кочевые общества степей бронзового и раннего железного веков способствовали культурным контактам.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-civilization",
+          "kind": "knowledge",
+          "objective": "Связывать распад первобытнообщинных отношений с переходом к ранним цивилизациям.",
+          "locator": {
+            "reference": "150.3.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3",
+      "requirements": [
+        {
+          "id": "g5-hist-content-ancient-scope",
+          "kind": "knowledge",
+          "objective": "Обозначать хронологические рамки курса Древнего мира.",
+          "locator": {
+            "reference": "150.3.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-ancient-map",
+          "kind": "map",
+          "objective": "Находить ключевые регионы Древнего мира на обзорной исторической карте.",
+          "locator": {
+            "reference": "150.3.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.1",
+      "requirements": [
+        {
+          "id": "g5-hist-content-east-concept",
+          "kind": "knowledge",
+          "objective": "Соотносить понятие Древнего Востока с изучаемыми цивилизациями.",
+          "locator": {
+            "reference": "150.3.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-east-map",
+          "kind": "map",
+          "objective": "Различать на карте основные регионы древневосточных цивилизаций.",
+          "locator": {
+            "reference": "150.3.3.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.2",
+      "requirements": [
+        {
+          "id": "g5-hist-content-egypt-nile",
+          "kind": "map",
+          "objective": "Находить долину и дельту Нила и связывать положение реки с расселением.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-egypt-unification",
+          "kind": "knowledge",
+          "objective": "Связывать объединение Египта с формированием единой государственной власти.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-government",
+          "kind": "knowledge",
+          "objective": "Различать полномочия фараона, вельмож и чиновников.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-society",
+          "kind": "knowledge",
+          "objective": "Сопоставлять положение групп населения Египта по правам, повинностям и зависимости.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-economy",
+          "kind": "knowledge",
+          "objective": "Различать основные занятия египтян в земледелии, скотоводстве и ремесле.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-neighbors",
+          "kind": "knowledge",
+          "objective": "Описывать основные особенности египетского хозяйства середины II тыс. до н. э. и место войска в государстве.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check",
+          "scope_limitation": "Роль института в государстве, без оружия и приёмов боя."
+        },
+        {
+          "id": "g5-hist-content-egypt-contact",
+          "kind": "knowledge",
+          "objective": "Различать виды отношений Египта с соседними народами.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-power",
+          "kind": "knowledge",
+          "objective": "Характеризовать роль Тутмоса III и Рамсеса II в усилении Египта.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-religion",
+          "kind": "knowledge",
+          "objective": "Связывать представления о богах с храмовым культом и деятельностью жрецов.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-akhenaten",
+          "kind": "knowledge",
+          "objective": "Отличать религиозную реформу Эхнатона от традиционного храмового культа.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-art",
+          "kind": "knowledge",
+          "objective": "Различать храмы, пирамиды и гробницы по назначению.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4700,
+              4700
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-writing",
+          "kind": "knowledge",
+          "objective": "Различать иероглифы и папирус; объяснять значение дешифровки Шампольона.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-learning",
+          "kind": "knowledge",
+          "objective": "Объяснять, почему письменность и обучение имели значение для работы египетских писцов.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 10,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-knowledge",
+          "kind": "knowledge",
+          "objective": "Соотносить практические задачи египтян с астрономией, математикой и медициной.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-egypt-visual-art",
+          "kind": "knowledge",
+          "objective": "Различать по форме и материалу египетскую архитектуру, рельеф и фреску.",
+          "locator": {
+            "reference": "150.3.3.2",
+            "paragraph_index": 11,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.3",
+      "requirements": [
+        {
+          "id": "g5-hist-content-mesopotamia-rivers",
+          "kind": "map",
+          "objective": "Находить Тигр и Евфрат и объяснять связь их долин с хозяйством населения.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-mesopotamia-state",
+          "kind": "knowledge",
+          "objective": "Различать устройство отдельных городов-государств и объединённого государства.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sumer-writing",
+          "kind": "knowledge",
+          "objective": "Связывать письменность и научные достижения шумеров с их практическими потребностями.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sumer-beliefs",
+          "kind": "knowledge",
+          "objective": "Характеризовать религиозные представления древних шумеров.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sumer-tales",
+          "kind": "knowledge",
+          "objective": "Объяснять, что мифы и сказания Междуречья сообщают о представлениях людей.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-hammurabi",
+          "kind": "knowledge",
+          "objective": "Объяснять, что законы Хаммурапи сообщают о власти и положении разных людей.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-neo-babylon",
+          "kind": "knowledge",
+          "objective": "Различать Древний Вавилон и Нововавилонское царство и отделять легенды о памятниках от установленных сведений.",
+          "locator": {
+            "reference": "150.3.3.3",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.4",
+      "requirements": [
+        {
+          "id": "g5-hist-content-levant-conditions",
+          "kind": "map",
+          "objective": "Находить Финикию и Палестину и объяснять связь природных условий региона с занятиями жителей.",
+          "locator": {
+            "reference": "150.3.3.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-phoenician-exchange",
+          "kind": "knowledge",
+          "objective": "Связывать ремесло, морскую и караванную торговлю финикийских городов с основанием колоний.",
+          "locator": {
+            "reference": "150.3.3.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-phoenician-innovations",
+          "kind": "knowledge",
+          "objective": "Описывать значение финикийского алфавита и приводить пример других достижений финикийцев.",
+          "locator": {
+            "reference": "150.3.3.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-israel-solomon",
+          "kind": "knowledge",
+          "objective": "Характеризовать образование Израильского государства и правление Соломона.",
+          "locator": {
+            "reference": "150.3.3.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-levant-traditions",
+          "kind": "knowledge",
+          "objective": "Различать религиозные представления жителей Палестины и сюжеты ветхозаветных преданий.",
+          "locator": {
+            "reference": "150.3.3.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.5",
+      "requirements": [
+        {
+          "id": "g5-hist-content-assyrian-state",
+          "kind": "knowledge",
+          "objective": "Объяснять расширение, устройство и распад Ассирийской державы на уровне исторических причин и последствий.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-nineveh",
+          "kind": "knowledge",
+          "objective": "Объяснять значение памятников Ниневии для изучения Ассирии.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-achaemenid-rise",
+          "kind": "knowledge",
+          "objective": "Связывать образование державы Ахеменидов и расширение её границ с правлением Кира II и Дария I.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-achaemenid-government",
+          "kind": "knowledge",
+          "objective": "Объяснять, как сатрапии связывали территории державы с центральной властью.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-persian-beliefs",
+          "kind": "knowledge",
+          "objective": "Характеризовать религиозные представления древних персов.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-derbent",
+          "kind": "map",
+          "objective": "Находить Дербент на карте и относить его к древним городским центрам на территории современной России.",
+          "locator": {
+            "reference": "150.3.3.5",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.6",
+      "requirements": [
+        {
+          "id": "g5-hist-content-india-conditions",
+          "kind": "map",
+          "objective": "Находить основные природные области Древней Индии и связывать их с занятиями населения.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-india-cities",
+          "kind": "knowledge",
+          "objective": "Характеризовать древнейшие городские центры Индии на примере их устройства и хозяйства.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-india-indoaryans",
+          "kind": "knowledge",
+          "objective": "Связывать приход индоариев в Северную Индию с последующими социальными и культурными изменениями.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-india-states",
+          "kind": "knowledge",
+          "objective": "Различать державы Маурьев и Гуптов в хронологии индийской древности.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-india-varnas",
+          "kind": "knowledge",
+          "objective": "Объяснять, что деление на варны означало для общественного устройства Древней Индии.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-india-religion",
+          "kind": "knowledge",
+          "objective": "Различать религиозные представления, сюжеты сказаний и историю возникновения и распространения буддизма.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-india-inheritance",
+          "kind": "knowledge",
+          "objective": "Соотносить эпические, художественные и научные достижения с культурным наследием Индии.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-conditions",
+          "kind": "map",
+          "objective": "Находить основные районы Древнего Китая и связывать природные условия с хозяйством и расселением.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-china-unification",
+          "kind": "knowledge",
+          "objective": "Различать этап древних царств и объединение страны при Цинь Шихуанди.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-wall",
+          "kind": "knowledge",
+          "objective": "Связывать сооружение Великой Китайской стены с укреплением границ и объединением государства.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4701,
+              4701
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-han",
+          "kind": "knowledge",
+          "objective": "Характеризовать порядок управления при Хань и положение разных групп подданных.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4701,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-silk-road",
+          "kind": "map",
+          "objective": "Показывать на карте общее направление Великого шёлкового пути и объяснять значение торговли и ремесла.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4701,
+              4702
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-china-confucius",
+          "kind": "knowledge",
+          "objective": "Соотносить конфуцианство с вопросами поведения человека, семьи и управления обществом.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-inventions",
+          "kind": "knowledge",
+          "objective": "Приводить примеры научных знаний и изобретений древних китайцев и объяснять их применение.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-china-schools",
+          "kind": "knowledge",
+          "objective": "Различать религиозно-философские учения Древнего Китая по кругу основных вопросов.",
+          "locator": {
+            "reference": "150.3.3.6",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.7.1",
+      "requirements": [
+        {
+          "id": "g5-hist-content-greece-conditions",
+          "kind": "map",
+          "objective": "Находить Крит и материковые центры и связывать географию Греции с хозяйством.",
+          "locator": {
+            "reference": "150.3.3.7.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-minoan",
+          "kind": "knowledge",
+          "objective": "Определять место расцвета и гибели минойской цивилизации в хронологии древнейшей Греции.",
+          "locator": {
+            "reference": "150.3.3.7.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-mycenaeans",
+          "kind": "knowledge",
+          "objective": "Характеризовать ахейские государства по памятникам Микен и Тиринфа.",
+          "locator": {
+            "reference": "150.3.3.7.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-greek-myths",
+          "kind": "knowledge",
+          "objective": "Соотносить греческих богов с их ролями и объяснять, как мифы изображают отношения богов и людей.",
+          "locator": {
+            "reference": "150.3.3.7.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-homer",
+          "kind": "knowledge",
+          "objective": "Различать исторический контекст Трои, дорийские переселения и поэтическое повествование «Илиады» и «Одиссеи».",
+          "locator": {
+            "reference": "150.3.3.7.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.7.2",
+      "requirements": [
+        {
+          "id": "g5-hist-content-polis-trade",
+          "kind": "knowledge",
+          "objective": "Связывать подъём земледелия и ремесла после «тёмных веков» со становлением полисов.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-polis-government",
+          "kind": "knowledge",
+          "objective": "Объяснять устройство полиса и различать аристократию и демос.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-colonization",
+          "kind": "map",
+          "objective": "Показывать направления греческой колонизации и различать метрополию и колонию.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-black-sea-cities",
+          "kind": "map",
+          "objective": "Находить Пантикапей, Херсонес и Фанагорию и соотносить их с античным Северным Причерноморьем и Боспорским царством.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-black-sea-peoples",
+          "kind": "knowledge",
+          "objective": "Различать киммерийцев, скифов и сарматов, узнавать памятники скифской культуры и связывать крымских скифов с их царством.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-athens-democracy",
+          "kind": "knowledge",
+          "objective": "Разграничивать вклад законов Солона и реформ Клисфена в развитие Афин.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sparta-society",
+          "kind": "knowledge",
+          "objective": "Различать основные социальные группы Спарты и их роль в устройстве полиса.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sparta-institutions",
+          "kind": "knowledge",
+          "objective": "Объяснять связь места военного дела в общественном устройстве Спарты с воспитанием граждан.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check",
+          "scope_limitation": "Только историческое и общественное значение."
+        },
+        {
+          "id": "g5-hist-content-persian-wars-causes",
+          "kind": "knowledge",
+          "objective": "Объяснять причины и политические результаты греко-персидских войн, роль Фемистокла и усиление Афин.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-persian-wars-landmarks",
+          "kind": "map",
+          "objective": "Находить географические ориентиры греко-персидских войн: Марафон, Фермопилы, Аттику, Саламин, Платеи и Микале.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "rubric",
+          "scope_limitation": "Историческая география, без реконструкции маршрутов, боевых действий и способов их ведения."
+        },
+        {
+          "id": "g5-hist-content-pericles",
+          "kind": "knowledge",
+          "objective": "Характеризовать хозяйственный подъём Афин и значение правления Перикла.",
+          "locator": {
+            "reference": "150.3.3.7.2",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.7.3",
+      "requirements": [
+        {
+          "id": "g5-hist-content-greek-art",
+          "kind": "knowledge",
+          "objective": "Различать виды греческого искусства и объяснять назначение Акрополя, храмов и жречества.",
+          "locator": {
+            "reference": "150.3.3.7.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-greek-daily",
+          "kind": "knowledge",
+          "objective": "Описывать повседневную жизнь и обучение в древнегреческих полисах.",
+          "locator": {
+            "reference": "150.3.3.7.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-greek-ideas",
+          "kind": "knowledge",
+          "objective": "Распознавать примеры наследия греческой литературы, наук и философии.",
+          "locator": {
+            "reference": "150.3.3.7.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-greek-leisure",
+          "kind": "knowledge",
+          "objective": "Объяснять значение театра и общегреческих игр в Олимпии для культурной жизни.",
+          "locator": {
+            "reference": "150.3.3.7.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4702
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.7.4",
+      "requirements": [
+        {
+          "id": "g5-hist-content-peloponnesian-war",
+          "kind": "knowledge",
+          "objective": "Сопоставлять участников, причины и политические итоги Пелопоннесской войны.",
+          "locator": {
+            "reference": "150.3.3.7.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-philip",
+          "kind": "knowledge",
+          "objective": "Связывать политику Филиппа II и Коринфский союз с установлением македонского главенства.",
+          "locator": {
+            "reference": "150.3.3.7.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4702,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-alexander",
+          "kind": "map",
+          "objective": "Показывать территориальный размах державы Александра и объяснять, как её распад привёл к появлению новых государств.",
+          "locator": {
+            "reference": "150.3.3.7.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "rubric",
+          "scope_limitation": "Территория государства и распад; не реконструкция походов."
+        },
+        {
+          "id": "g5-hist-content-hellenistic-culture",
+          "kind": "knowledge",
+          "objective": "Объяснять смешение культур в эллинистическом мире на примере Александрии Египетской.",
+          "locator": {
+            "reference": "150.3.3.7.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.8.1",
+      "requirements": [
+        {
+          "id": "g5-hist-content-italy-etruscans",
+          "kind": "map",
+          "objective": "Находить Апеннинский полуостров и районы этрусских городов-государств.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-etruscan-heritage",
+          "kind": "knowledge",
+          "objective": "Выделять вклад этрусского наследия в культуру раннего Рима.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-foundation",
+          "kind": "knowledge",
+          "objective": "Различать легенду об основании Рима и сведения о Риме царского периода.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-republic",
+          "kind": "knowledge",
+          "objective": "Объяснять, как управление и законы республики отражали различия между патрициями и плебеями.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-religion",
+          "kind": "knowledge",
+          "objective": "Соотносить римских богов и жрецов с общественной религиозной жизнью.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-italy",
+          "kind": "knowledge",
+          "objective": "Объяснять, как расширение власти Рима в Италии влияло на положение общин и роль войска.",
+          "locator": {
+            "reference": "150.3.3.8.1",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.8.2",
+      "requirements": [
+        {
+          "id": "g5-hist-content-punic-wars",
+          "kind": "knowledge",
+          "objective": "Характеризовать соперничество Рима и Карфагена, роль Ганнибала и значение Канн без разбора приёмов боя.",
+          "locator": {
+            "reference": "150.3.3.8.2",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check",
+          "scope_limitation": "Причины, участники и политические результаты; без разбора тактики."
+        },
+        {
+          "id": "g5-hist-content-roman-provinces",
+          "kind": "map",
+          "objective": "Показывать расширение римского господства в Средиземноморье и находить примеры провинций.",
+          "locator": {
+            "reference": "150.3.3.8.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "rubric"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.8.3",
+      "requirements": [
+        {
+          "id": "g5-hist-content-latifundia",
+          "kind": "knowledge",
+          "objective": "Объяснять связь развития сельского хозяйства, крупных поместий и рабского труда.",
+          "locator": {
+            "reference": "150.3.3.8.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-gracchi",
+          "kind": "knowledge",
+          "objective": "Связывать предложения братьев Гракхов с земельным вопросом и описывать политический результат реформ.",
+          "locator": {
+            "reference": "150.3.3.8.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-sulla",
+          "kind": "knowledge",
+          "objective": "Объяснять, как гражданский конфликт привёл к установлению диктатуры Суллы.",
+          "locator": {
+            "reference": "150.3.3.8.3",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-spartacus",
+          "kind": "knowledge",
+          "objective": "Описывать социальные причины и последствия восстания Спартака.",
+          "locator": {
+            "reference": "150.3.3.8.3",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-caesar",
+          "kind": "knowledge",
+          "objective": "Связывать влияние армии в политике, первый триумвират и приход Цезаря к диктаторской власти.",
+          "locator": {
+            "reference": "150.3.3.8.3",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "content",
+      "section": "150.3.3.8.4",
+      "requirements": [
+        {
+          "id": "g5-hist-content-augustus-rise",
+          "kind": "knowledge",
+          "objective": "Объяснять переход к единоличной власти через соперничество преемников Цезаря и победу Октавиана.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-augustus-empire",
+          "kind": "knowledge",
+          "objective": "Различать республиканские институты и императорское правление при Августе.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-citizenship",
+          "kind": "knowledge",
+          "objective": "Описывать значение римского гражданства для прав и положения жителей империи.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-literature",
+          "kind": "knowledge",
+          "objective": "Распознавать примеры римской литературы и соотносить расцвет поэзии с эпохой Августа.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-empire-government",
+          "kind": "map",
+          "objective": "Находить главные регионы Римской империи и объяснять административную роль провинций и императора.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-rome-rulers",
+          "kind": "knowledge",
+          "objective": "Сопоставлять римских императоров по задачам территориального расширения и управления империей.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 3,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-empire-christianity",
+          "kind": "knowledge",
+          "objective": "Устанавливать последовательность возникновения и распространения христианства в империи.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              4703,
+              4703
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-arts",
+          "kind": "knowledge",
+          "objective": "Распознавать архитектуру и скульптуру Рима и объяснять назначение Пантеона.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4703,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-learning",
+          "kind": "knowledge",
+          "objective": "Оценивать значение римского права и научного наследия на конкретных примерах.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4703,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-orators",
+          "kind": "knowledge",
+          "objective": "Различать историческое сочинение и публичную речь и соотносить Цицерона с римским ораторским искусством.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 5,
+            "pdf_pages": [
+              4703,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-rome-daily",
+          "kind": "knowledge",
+          "objective": "Сопоставлять повседневную жизнь в столице и провинциях Римской империи.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 6,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-constantine",
+          "kind": "map",
+          "objective": "Находить Константинополь и различать перенос столицы и последующее разделение империи.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 7,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "rubric"
+        },
+        {
+          "id": "g5-hist-content-rome-fall",
+          "kind": "knowledge",
+          "objective": "Связывать переселение народов и отношения Рима с внешними обществами с падением Западной империи.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 8,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        },
+        {
+          "id": "g5-hist-content-antiquity-inheritance",
+          "kind": "knowledge",
+          "objective": "Распознавать примеры исторического и культурного наследия древних цивилизаций.",
+          "locator": {
+            "reference": "150.3.3.8.4",
+            "paragraph_index": 9,
+            "pdf_pages": [
+              4704,
+              4704
+            ]
+          },
+          "verification_method": "independent-check"
+        }
+      ]
     }
   ]
 }

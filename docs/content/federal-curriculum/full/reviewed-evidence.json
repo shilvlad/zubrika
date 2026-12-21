@@ -82,5 +82,35 @@
     "revision": 1,
     "artifact_sha256": "1428b2e1f2ec93298ab765ea8c9d1961c86f41934d6e9a71e4dc3d88667f2064",
     "review_notes": "Проверены оба множества упорядоченных пар и причина появления решений со знаком суммы −1."
+  },
+  {
+    "subject": "russian",
+    "grade": 5,
+    "level": "basic",
+    "section": "19.11.4.2",
+    "kind": "oral",
+    "verification": "teacher-observation",
+    "area": "results",
+    "artifact": "g5-russian-practice-listening-selective-bird-note",
+    "requirement": "g5-russian-result-2-007",
+    "revision": 1,
+    "artifact_sha256": "41373affc9c338e2bf16efb6f29fef70528e6c1733f2fa516a79d9821a38e5ed",
+    "teacher_script_sha256": "c43fca673aeb784bf2f192b7390b75a8686d67bb169f2fef0161ecfb07252f43",
+    "review_notes": "Проверены однозначность места, времени и автора снимка и методика выборочного аудирования; не засчитывает понимание развёрнутого текста."
+  },
+  {
+    "subject": "russian",
+    "grade": 6,
+    "level": "basic",
+    "section": "19.11.5.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g6-russian-practice-connected-dictation-year-norms",
+    "requirement": "g6-russian-result-2-034",
+    "revision": 1,
+    "artifact_sha256": "832ed42481cabafa080ebae5f35852fcb2689fb6fe2381b762cc85ada4262aa8",
+    "teacher_script_sha256": "c43fca673aeb784bf2f192b7390b75a8686d67bb169f2fef0161ecfb07252f43",
+    "review_notes": "Независимо проверены 105 слов связного диктанта, подходящие изученные написания и разделение учительского сценария и ученического условия."
   }
 ]

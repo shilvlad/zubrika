@@ -1,6 +1,9 @@
 import copy
+import hashlib
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, review_digest, validate_review_artifacts, validate_regional_sources, validate_regional_text_slots
 
@@ -95,7 +98,7 @@ class ScopeTests(unittest.TestCase):
                    kind=item["kind"], revision=1, artifact=item["id"],
                    requirement=item["candidate_requirements"][0], artifact_sha256=review_digest(item),
                    review_notes="Check the decisive non-collinear-point argument.")
-        validate_review_artifacts([row], {}, practice)
+        validate_review_artifacts([row], {}, practice, SCOPE / "audit")
         for override, regex in (
             ({"artifact": "missing"}, "not found"),
             ({"grade": 9}, "does not match"),
@@ -104,10 +107,34 @@ class ScopeTests(unittest.TestCase):
             ({"review_notes": ""}, "review rationale"),
         ):
             with self.assertRaisesRegex(InvalidScope, regex):
-                validate_review_artifacts([dict(row, **override)], {}, practice)
+                validate_review_artifacts([dict(row, **override)], {}, practice, SCOPE / "audit")
         item["rubric"][0] += " changed"
         with self.assertRaisesRegex(InvalidScope, "revision changed"):
-            validate_review_artifacts([row], {}, practice)
+            validate_review_artifacts([row], {}, practice, SCOPE / "audit")
+
+    def test_teacher_script_required_and_immutable_for_review(self):
+        item = dict(id="g5-russian-practice-listening-mock", subject="russian", grade=5,
+                    level="basic", section="19.11.4.2", kind="oral", verification="teacher-observation",
+                    candidate_requirements=["listening-one"], teacher_script="listening.md")
+        row = dict(subject="russian", grade=5, level="basic", section=item["section"],
+                   kind="oral", verification=item["verification"], artifact=item["id"],
+                   requirement="listening-one", artifact_sha256=review_digest(item),
+                   review_notes="Listen for the detail in the exact teacher script.")
+        bundle = {"items": [item]}
+        with tempfile.TemporaryDirectory() as dirname:
+            root = Path(dirname)
+            helper = root / "listening.md"
+            helper.write_text(f"## {item['id']}\n\nRead this privately.\n", encoding="utf-8")
+            with self.assertRaisesRegex(InvalidScope, "revision missing"):
+                validate_review_artifacts([row], {}, bundle, root)
+            row["teacher_script_sha256"] = hashlib.sha256(helper.read_bytes()).hexdigest()
+            validate_review_artifacts([row], {}, bundle, root)
+            helper.write_text(f"## {item['id']}\n\nDifferent wording.\n", encoding="utf-8")
+            with self.assertRaisesRegex(InvalidScope, "changed"):
+                validate_review_artifacts([row], {}, bundle, root)
+            item["teacher_script"] = "../listening.md"
+            with self.assertRaisesRegex(InvalidScope, "invalid teacher script reference"):
+                validate_review_artifacts([row], {}, bundle, root)
 
     def test_knowledge_artifact_review_can_reference_a_narrower_locator(self):
         item = {"external_id": "original-one", "card": {"title": "test"}}

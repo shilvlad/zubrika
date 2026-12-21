@@ -352,21 +352,36 @@ def baseline_ids():
     return ids
 
 
-
 def review_digest(item):
     """Fingerprint the exact artifact text and metadata; cosmetic JSON formatting is immaterial."""
     encoded = json.dumps(item, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False)
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
 
 
-def validate_review_artifacts(reviews, artifacts, practice):
+def validate_review_artifacts(reviews, artifacts, practice, audit_directory=None):
     """Require a repo artifact and the exact independently reviewed snapshot before counting a link."""
     available = dict(artifacts)
+    supporting = {}
+    file_cache = {}
     for item in (practice or {}).get("items", []):
         key = (item["subject"], item["grade"], item["level"])
         require(item["id"] not in available, f"ambiguous artifact ID: {item['id']}")
         available[item["id"]] = (key, item["kind"], item["verification"],
             {item["section"]}, set(item.get("candidate_requirements", [])), review_digest(item))
+        if "teacher_script" in item:
+            name = item["teacher_script"]
+            require(isinstance(name, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]+[.]md", name)
+                    and audit_directory is not None, f"invalid teacher script reference: {item['id']}")
+            if name not in file_cache:
+                root = audit_directory.resolve()
+                path = (root / name).resolve()
+                require(path.parent == root and path.is_file(), f"teacher script is missing: {name}")
+                raw = path.read_bytes()
+                file_cache[name] = (hashlib.sha256(raw).hexdigest(),
+                    set(re.findall(r"^## .{0,30}?(g[0-9]+-[a-z0-9-]+)", raw.decode("utf-8"), flags=re.M)))
+            digest, ids = file_cache[name]
+            require(item["id"] in ids, f"teacher script does not identify task: {item['id']}")
+            supporting[item["id"]] = digest
     for row in reviews:
         artifact = row["artifact"]
         found = available.get(artifact)
@@ -380,6 +395,8 @@ def validate_review_artifacts(reviews, artifacts, practice):
                 and (kind == "knowledge" or row["requirement"] in candidates),
                 f"review does not identify a valid artifact-to-requirement link: {artifact}")
         require(row.get("artifact_sha256") == digest, f"reviewed artifact revision changed: {artifact}")
+        require(row.get("teacher_script_sha256") == supporting.get(artifact),
+                f"teacher script review revision missing or changed: {artifact}")
         require(isinstance(row.get("review_notes"), str) and row["review_notes"].strip(),
                 f"missing review rationale: {artifact}")
 
@@ -411,7 +428,7 @@ def main(argv=None):
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
-        validate_review_artifacts(reviews, artifacts, practice)
+        validate_review_artifacts(reviews, artifacts, practice, args.scope / "audit")
         output = gap_report(numbered, inventory, reviews, practice, regional_slots) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
