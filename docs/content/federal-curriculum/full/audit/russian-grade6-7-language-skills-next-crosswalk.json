@@ -1,0 +1,298 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "61fb2b037b9d7d922e0c40ed82c4222fdd286aad",
+  "items": [
+    {
+      "requirement": "g6-russian-result-3-005",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "artifact": "g6-russian-content-closed-lantern-demonstrative-link",
+      "candidate_hash": "97309fc40995b34d8a514f0db858f97354b03e2abcdff82cfe27270930282fba",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g6-russian-result-6-013",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "artifact": "g6-russian-content-closed-exhibit-setting-into-drawer-idiom",
+      "candidate_hash": "1e34bacdadc106611342114239b24d12176549077580153052f1e4c52d03d9fa",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g6-russian-result-7-003",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "artifact": "g6-russian-content-closed-school-signage-prefix-formation",
+      "candidate_hash": "fdaeb4a1e9dcb0be73226077ca7643eb05b8589de0c069d04424351c4f390175",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g6-russian-result-3-022",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "artifact": "g6-russian-practice-arch-model-structured-plan",
+      "candidate_hash": "5f772d3556b8e1c151fd79b44382e20c72a6eb2b2771c546d090e6ce4e5d5981",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g6-russian-result-4-007",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.4",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "artifact": "g6-russian-practice-gym-admin-register-request",
+      "candidate_hash": "1a48de72aa5cd2aac156f41c56ad355bec69f047b3727ccc033e6757a4f2a2b7",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g6-russian-result-8-021",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "artifact": "g6-russian-practice-basket-pol-orthography",
+      "candidate_hash": "f728d259e32ea075418597c0fe4cc2ef5a9d0ca2bd404461119723a984d2ae76",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g6-russian-result-8-036",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "artifact": "g6-russian-practice-folders-ambiguous-third-person",
+      "candidate_hash": "f2729c65f97e088da4544f92044eb4ce0ef21aa3e306d0dd3ec5c2fc55062be4",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-content-dialogue-induce-action",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.2",
+      "area": "content",
+      "kind": "oral",
+      "physical_pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "artifact": "g7-russian-practice-murals-dialogue-action",
+      "candidate_hash": "a5d382143dbc75b618cfc570f695538259608fb923e7e9727f463be1f5925b5b",
+      "method": "teacher-observation",
+      "teacher_script_sha256": "9a5ba558f9b4c29e3e564cae5c378482a5da2a15fb1c2525c2e7ae1151a5ee6d"
+    },
+    {
+      "requirement": "g7-russian-content-dialogue-exchange-views",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.2",
+      "area": "content",
+      "kind": "oral",
+      "physical_pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "artifact": "g7-russian-practice-quiet-corner-dialogue-views",
+      "candidate_hash": "93bdf748c03dd64f07b701265d94f9b7af9d118efd3dd2a60c5d146dc04b0c0e",
+      "method": "teacher-observation",
+      "teacher_script_sha256": "9a5ba558f9b4c29e3e564cae5c378482a5da2a15fb1c2525c2e7ae1151a5ee6d"
+    },
+    {
+      "requirement": "g7-russian-content-publicistic-expressive-means-application",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.4",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "artifact": "g7-russian-practice-safe-steps-newspaper-expression",
+      "candidate_hash": "a8bee72d5400ecc5b4e3da26d79a2cafaae6bab3b90f111ad868dd101c66fea1",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-content-state-words-grammatical-status",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.5.5",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=36",
+      "artifact": "g7-russian-content-closed-field-predicative-status",
+      "candidate_hash": "31ccef6d885b4a2b5d4515741637f24a35e598136207e0056d972be435deb23a",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-8-005",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.8",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "artifact": "g7-russian-content-closed-coach-gerund-aspect-pair",
+      "candidate_hash": "2097627550e120ab006f324a173aecf7dbc19eed3ea23f2e030405370039faa6",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-14-004",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.14",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "artifact": "g7-russian-content-closed-bridge-even-particle-emphasis",
+      "candidate_hash": "7c43c6b6bf91864752a11fc51e9260b3ba4a92974379dad5ec00016530dd3d2b",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-14-005",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.14",
+      "area": "results",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "artifact": "g7-russian-content-closed-stencil-conditional-forming-particle",
+      "candidate_hash": "3928e15671cadf43517633141a70b490c8c97d1e47c58b535919cddbb32888db",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g7-russian-result-7-015",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.7",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "artifact": "g7-russian-practice-catalogue-participle-inflections",
+      "candidate_hash": "b4045a44eae8096e857641b2e6a8b8f7ba018b6ac1940c536831d77cb9e0df94",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-8-011",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "artifact": "g7-russian-practice-torn-zine-ne-gerunds",
+      "candidate_hash": "90bdbc1ae9e728e34dcd9737f993d745f6d360e98139e6748d75f48c7a81919c",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-8-013",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.8",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "artifact": "g7-russian-practice-street-murals-gerund-same-agent",
+      "candidate_hash": "c195394cfd59921f503aa9ac58146220845aacf5a7f53c7d55ec94e5988e8c8b",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g7-russian-result-9-011",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.9",
+      "area": "results",
+      "kind": "written",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "artifact": "g7-russian-practice-clay-workshop-a-o-adverbs",
+      "candidate_hash": "62c9ea3ca8685a8b3a7c5b297914483cc1398ccd982620e5c24a02c6aa6c89d0",
+      "method": "rubric"
+    }
+  ]
+}

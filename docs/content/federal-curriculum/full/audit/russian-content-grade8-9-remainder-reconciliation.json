@@ -1,0 +1,230 @@
+{
+  "snapshot": "64c28412dcfb7e3868fc99d02f0f08df6b81982c",
+  "primary_document": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "edition": "19.08.2026",
+  "school_year": "2026/27",
+  "scope": "Remaining 2 of 14 grade 8–9 substantive references, not reviewed",
+  "selected_pointers": [
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "section": "19.9.2",
+      "pdf_pages": [
+        38,
+        38
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Монолог-описание, монолог-рассуждение и монолог-повествование",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-2-001",
+              "section": "19.11.7.2"
+            },
+            {
+              "id": "g8-russian-result-2-002",
+              "section": "19.11.7.2"
+            },
+            {
+              "id": "g8-russian-result-2-003",
+              "section": "19.11.7.2"
+            }
+          ],
+          "reason": "Три типа монолога раздельно представлены в атомах устной практики."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Выступление с научным сообщением",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-2-004",
+              "section": "19.11.7.2"
+            }
+          ],
+          "reason": "Сформулировано прямо тем же учебным действием."
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            38,
+            38
+          ],
+          "topic": "Диалог",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g8-russian-result-2-005",
+              "section": "19.11.7.2"
+            },
+            {
+              "id": "g8-russian-result-2-006",
+              "section": "19.11.7.2"
+            }
+          ],
+          "reason": "В листе нет перечня дополнительных видов/задач; результат задаёт два контекста и объём реплик."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "content",
+      "section": "19.10.5.6",
+      "pdf_pages": [
+        44,
+        44
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=44",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Прямая и косвенная речь; синонимия высказываний с ними",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-10-001",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-002",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-003",
+              "section": "19.11.8.10"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Цитирование и способы включения цитаты в высказывание",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-10-004",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-005",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-006",
+              "section": "19.11.8.10"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Нормы построения предложений с прямой и косвенной речью",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-10-007",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-008",
+              "section": "19.11.8.10"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Знаки препинания в предложениях с косвенной, прямой речью и цитатой",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-10-010",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-011",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-012",
+              "section": "19.11.8.10"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "topic": "Синтаксис и пунктуация в практике правописания",
+          "relation": "cross-cutting-application-no-new-norm",
+          "existing_results": [
+            {
+              "id": "g9-russian-result-10-007",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-008",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-009",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-010",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-011",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-10-012",
+              "section": "19.11.8.10"
+            },
+            {
+              "id": "g9-russian-result-2-022",
+              "section": "19.11.8.2"
+            },
+            {
+              "id": "g9-russian-result-2-024",
+              "section": "19.11.8.2"
+            }
+          ],
+          "reason": "Итоговый абзац не обозначает нового синтаксического явления или новых знаков. Практическое применение норм чужой речи прямо входит в 10-007–012; шире по письму — действующие атомы диктанта/норм письменного высказывания. Это соответствие навыка, не утверждение, что он уже проверен."
+        }
+      ]
+    }
+  ],
+  "out_of_selected_scope": []
+}

@@ -1,0 +1,526 @@
+[
+  {
+    "artifact": "g6-history-fop-short-kamakura-two-centres",
+    "requirement": "g6-hist-content-medieval-japan",
+    "objective": "Различать статус императора и полномочия сёгуна.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.4.1.6",
+    "locator": {
+      "reference": "150.4.1.6",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        4706,
+        4706
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+    "historical_sources": [
+      {
+        "title": "Японское Агентство по делам культуры: официальный пакет Камакуры, правительство сёгуна отдельно от двора",
+        "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/isanbukai/sekaitokubetsu/2_02/pdf/sanko_2.pdf#page=1"
+      }
+    ],
+    "candidate_digest": "6b3e316f041e48fcf84be9c1ca32d6c1bfdfe58c38b16e5138aa3e7f4376faca",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-fop-short-nerl-icon-distinction",
+    "requirement": "g6-hist-content-white-stone-architecture",
+    "objective": "Соотносить памятники Владимиро-Суздальской земли с белокаменным зодчеством; отличать икону как иной вид искусства.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.4.2.3",
+    "locator": {
+      "reference": "150.4.2.3",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        4708,
+        4708
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4708",
+    "historical_sources": [
+      {
+        "title": "UNESCO: белокаменные памятники по реестру, Покров на Нерли и Успенский собор",
+        "url": "https://whc.unesco.org/en/list/633/"
+      },
+      {
+        "title": "Хранитель и государственный музей: описание Владимирской иконы как памятника византийской иконописи",
+        "url": "https://tretyakov.ru/for-visitors/museums/istoricheskoe-zdanie/"
+      }
+    ],
+    "candidate_digest": "dd42025cfcb1cf968e0b4a0d63ec5ad10bbacfe0d1f1b0dc07d0a82bf6a75608",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-fop-short-chronicle-and-instruction-genres",
+    "requirement": "g6-hist-content-rus-literature",
+    "objective": "Распознавать памятники летописания и литературы по жанру и историческому контексту.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.4.2.3",
+    "locator": {
+      "reference": "150.4.2.3",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        4708,
+        4708
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4708",
+    "historical_sources": [
+      {
+        "title": "РНБ, факсимиле Лаврентьевской летописи и описание состава, «Повесть» и «Поучение», л. 78а–85а",
+        "url": "https://www.prlib.ru/item/342021"
+      }
+    ],
+    "candidate_digest": "b11294b6184766db060b02ec6494cbd7e6c9d617f60b9e5f6ca3ffe8e24e6092",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-fop-short-tribute-tour-distinction",
+    "requirement": "g6-hist-content-tribute-polyudie",
+    "objective": "Различать дань и полюдье по их месту в ранней организации управления.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.4.2.2",
+    "locator": {
+      "reference": "150.4.2.2",
+      "paragraph_index": 11,
+      "pdf_pages": [
+        4707,
+        4707
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4707",
+    "historical_sources": [
+      {
+        "title": "Константин Багрянородный, De Administrando Imperio, гл. 9, заключительный абзац; академический перевод Moravcsik/Jenkins",
+        "url": "https://www.cristoraul.org/BYZANTIUM/Porphyrogenitus_De-Administrando-Imperio.pdf#page=64"
+      }
+    ],
+    "candidate_digest": "8c7d76106b28f52465de96563c70d3d792e11cbee9f7dd7321e0391d39ceba37",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-fop-short-craft-merchants-fair-functions",
+    "requirement": "g6-hist-content-guilds",
+    "objective": "Различать функции цехов, купеческих гильдий и ярмарок.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.4.1.4",
+    "locator": {
+      "reference": "150.4.1.4",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        4705,
+        4705
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+    "historical_sources": [
+      {
+        "title": "Устав цеха ткачей Штендаля, 1233, средневековый текст в Fordham Sourcebook",
+        "url": "https://sourcebooks.fordham.edu/source/1233Weavers4.asp"
+      },
+      {
+        "title": "Правила купеческой гильдии Саутгемптона, пункты 19–20 и исключения для дней рынка/ярмарки, Fordham",
+        "url": "https://sourcebooks.fordham.edu/source/guild-sthhmptn.asp"
+      }
+    ],
+    "candidate_digest": "3aa90fd5732dd8e6fd5307291e4f4e117d4b2b0de5e47f25d0dde788cbbd6417",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-fop-short-peasant-exit-and-search-period",
+    "requirement": "g7-hist-content-fixed-years",
+    "objective": "Различать заповедные и урочные лета по их действию на положение крестьян.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.5.2.1",
+    "locator": {
+      "reference": "150.5.2.1",
+      "paragraph_index": 9,
+      "pdf_pages": [
+        4712,
+        4712
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4712",
+    "historical_sources": [
+      {
+        "title": "Президентская библиотека: указ об урочных летах, нормы судебников и предшествующие ограничения перехода, указаны издания документов",
+        "url": "https://www.prlib.ru/history/619780"
+      }
+    ],
+    "candidate_digest": "654c0db3f52c976ee7104dc59a8b5429451b460e3357813b2be24445f3da3f68",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-fop-short-raphael-and-duerer-traditions",
+    "requirement": "g7-hist-content-renaissance-comparison",
+    "objective": "Соотносить памятники Высокого и Северного Возрождения с их художественной традицией.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.5.1.3",
+    "locator": {
+      "reference": "150.5.1.3",
+      "paragraph_index": 10,
+      "pdf_pages": [
+        4711,
+        4711
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+    "historical_sources": [
+      {
+        "title": "Музеи Ватикана: «Афинская школа», фреска и композиция",
+        "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html"
+      },
+      {
+        "title": "Прадо: «Автопортрет» Дюрера 1498 года, оригинал и описание",
+        "url": "https://www.elmuseodelprado.es/obras/autorretrato.htm"
+      }
+    ],
+    "candidate_digest": "086fd5ab7e557adf5590d52776d6df3a03238def48af53f1c8306c12cb9a4373",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-fop-short-cervantes-and-shakespeare-editions",
+    "requirement": "g7-hist-content-early-modern-literature",
+    "objective": "Соотносить Сервантеса и Шекспира с литературой раннего Нового времени.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.5.1.3",
+    "locator": {
+      "reference": "150.5.1.3",
+      "paragraph_index": 10,
+      "pdf_pages": [
+        4711,
+        4711
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+    "historical_sources": [
+      {
+        "title": "Колумбийская университетская библиотека: ранний экземпляр «Дон Кихота» и сведения об оригинальных изданиях 1605/1615",
+        "url": "https://online-exhibitions.library.columbia.edu/exhibits/show/lit_hum/cervantes/donquixote"
+      },
+      {
+        "title": "Фолджеровская библиотека: Первое фолио Шекспира 1623 года",
+        "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"
+      }
+    ],
+    "candidate_digest": "1bd1cdf17267985d22dbdd1e915cc02f3b433136e3d07f004405296b1e76cf7f",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-fop-short-mughal-mausoleum-and-kano-screen",
+    "requirement": "g7-hist-content-eastern-arts",
+    "objective": "Распознавать примеры художественной культуры стран Востока XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.5.1.4",
+    "locator": {
+      "reference": "150.5.1.4",
+      "paragraph_index": 6,
+      "pdf_pages": [
+        4711,
+        4711
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+    "historical_sources": [
+      {
+        "title": "UNESCO: могольский мавзолей Тадж-Махал в Агре, XVII век",
+        "url": "https://www.unesco.org/en/articles/taj-mahal"
+      },
+      {
+        "title": "Met: One Hundred Boys, Кано Эйно, Япония XVII века; материал и формат",
+        "url": "https://www.metmuseum.org/art/collection/search/75372"
+      }
+    ],
+    "candidate_digest": "4b8d32a2f99fa44172fe394f735c56d4ff3e598374a13f9c05eb2553bb0c5e7c",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-fop-short-bernini-and-racine-traditions",
+    "requirement": "g7-hist-content-baroque-classicism",
+    "objective": "Различать барокко и классицизм, включая французский классический театр.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "knowledge",
+    "level": "basic",
+    "area": "content",
+    "section": "150.5.1.3",
+    "locator": {
+      "reference": "150.5.1.3",
+      "paragraph_index": 10,
+      "pdf_pages": [
+        4711,
+        4711
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4711",
+    "historical_sources": [
+      {
+        "title": "V&A: предметное описание Бернини, римская капелла, барокко и свет",
+        "url": "https://www.vam.ac.uk/articles/bernini-and-baroque"
+      },
+      {
+        "title": "Национальная библиотека Франции: «Федра» Расина, первое издание, 1677, пять актов",
+        "url": "https://data.bnf.fr/fr/ark%3A/12148/cb11940749z"
+      }
+    ],
+    "candidate_digest": "2f8be84623d5182ea0ec9715d6e23f0b0aa3c590c2b9d580d8457dcb8edd5748",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-practice-mortlake-economic-relations",
+    "requirement": "g6-hist-res-medieval-economy-relations",
+    "objective": "Выделить характерные черты хозяйственных отношений на Руси или в другом средневековом государстве.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.3.6",
+    "locator": {
+      "reference": "150.8.3.3.6",
+      "pdf_pages": [
+        4737,
+        4737
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+    "historical_sources": [
+      {
+        "title": "The National Archives: Книга Страшного суда, запись о Мортлейке и учебный пояснительный пересказ, PDF с. 5",
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/domesday-pack.pdf#page=5"
+      }
+    ],
+    "candidate_digest": "47e9ed7757b17e2133b1d30905894595ebb70e07158ab14db3b176f8983007f8",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-practice-bayeux-art-caption",
+    "requirement": "g6-hist-res-medieval-art-monument",
+    "objective": "Описать памятник средневековой художественной культуры.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.3.5",
+    "locator": {
+      "reference": "150.8.3.3.5",
+      "pdf_pages": [
+        4737,
+        4737
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+    "historical_sources": [
+      {
+        "title": "Музей Байё: сохранившаяся вышивка, лен, шерсть и последовательность сцен",
+        "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/"
+      }
+    ],
+    "candidate_digest": "723c7e15ebcd201aed8b70e8a1127e8ad0e6fbf01e9e3d86cbd96005689ccf88",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-practice-cuthbert-book-material-description",
+    "requirement": "g6-hist-res-medieval-material-monument",
+    "objective": "Описать памятник материальной культуры Средневековья.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.3.5",
+    "locator": {
+      "reference": "150.8.3.3.5",
+      "pdf_pages": [
+        4737,
+        4737
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+    "historical_sources": [
+      {
+        "title": "Британская библиотека: Add MS 89000, оригинальные текст и переплёт",
+        "url": "https://searcharchives.bl.uk/catalog/032-002226193"
+      }
+    ],
+    "candidate_digest": "5610410756aa0c0fdef34076bf389d11d9fbbf16084a9df11d2598303f4ec8c8",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g6-history-practice-ilarion-authors-position",
+    "requirement": "g6-hist-res-medieval-written-position",
+    "objective": "Охарактеризовать позицию автора средневекового письменного исторического источника.",
+    "subject": "history",
+    "grade": 6,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.3.4",
+    "locator": {
+      "reference": "150.8.3.3.4",
+      "pdf_pages": [
+        4737,
+        4737
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+    "historical_sources": [
+      {
+        "title": "«Слово о законе и благодати», публикация текста БЛДР по рукописи ГИМ Син. 591",
+        "url": "https://azbyka.ru/otechnik/istorija_tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/1"
+      }
+    ],
+    "candidate_digest": "8116e1e13ba1cced62e4202d6db0a6cfde054fbd29e99449f3f3489b13f39688",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-practice-bill-rights-find-two-clauses",
+    "requirement": "g7-hist-res-early-modern-written-search",
+    "objective": "Найти запрошенное историческое свидетельство в тексте источника XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.4",
+    "locator": {
+      "reference": "150.8.3.4.4",
+      "pdf_pages": [
+        4738,
+        4738
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+    "historical_sources": [
+      {
+        "title": "Парламент Великобритании: текст Билля о правах 1689 г., нормы о деньгах, выборах и дебатах, PDF с. 6",
+        "url": "https://www.parliament.uk/globalassets/documents/commons-enquiry-service/g03.pdf#page=6"
+      }
+    ],
+    "candidate_digest": "131d136df1a3e86a952c44e9a233f20925383c26c6a9a0e10ad5ac79ae396342",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-practice-galileo-observation-as-cultural-change",
+    "requirement": "g7-hist-res-early-modern-cultural-change",
+    "objective": "Объяснить на примере новое явление духовной жизни или культуры XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Библиотека Смитсоновского института: Sidereus Nuncius, первое издание 1610",
+        "url": "https://library.si.edu/digital-library/book/sidereusnuncius00gali"
+      }
+    ],
+    "candidate_digest": "60d15cbfa44cf773c279884a3b6f1146a0ca827a6aac3591343e9a786d90f432",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-practice-tokugawa-port-governance",
+    "requirement": "g7-hist-res-early-modern-government",
+    "objective": "Объяснить существенную черту политического развития России или другой страны XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Колумбийский университет: перевод указа сёгуната 1635 года властям Нагасаки, учебное издание источника",
+        "url": "https://afe.easia.columbia.edu/ps/japan/tokugawa_edicts_foreigners.pdf#page=1"
+      }
+    ],
+    "candidate_digest": "74ac2b7ca25a56fd39ca4ec391cad8fc1246871b8cdf8f274f1df37308526cb7",
+    "ref": "0bef6ca"
+  },
+  {
+    "artifact": "g7-history-practice-delft-import-and-local-craft",
+    "requirement": "g7-hist-res-early-modern-economy",
+    "objective": "Выделить существенную черту экономического развития России или другой страны XVI–XVII веков.",
+    "subject": "history",
+    "grade": 7,
+    "kind": "written",
+    "level": "basic",
+    "area": "results",
+    "section": "150.8.3.4.6",
+    "locator": {
+      "reference": "150.8.3.4.6",
+      "pdf_pages": [
+        4739,
+        4739
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+    "historical_sources": [
+      {
+        "title": "Рейксмузеум: коллекция Delftware, пояснения к местной керамике и импорту",
+        "url": "https://www.rijksmuseum.nl/en/collection/node/Delftware--9796684f8d234ce4a661750b1a3a1748"
+      },
+      {
+        "title": "Рейксмузеум: китайская чаша с судна Ост-Индской компании «Белый лев», подлинный предмет",
+        "url": "https://id.rijksmuseum.nl/200107679"
+      }
+    ],
+    "candidate_digest": "f001bad3ce1bf0305d2b4ad9992652f8fb2d06f79e5a64d4dcfe21e57979a60b",
+    "ref": "0bef6ca"
+  }
+]
