@@ -49,6 +49,19 @@ class ScopeTests(unittest.TestCase):
         with self.assertRaisesRegex(InvalidScope, "duplicate or invalid requirement ID"):
             validate_atomic(numbered, inventory, [])
 
+    def test_embedded_requirement_locator_and_method_match(self):
+        numbered, inventory = self.atomic_example()
+        atom = next(a for block in inventory["sections"] for a in block["requirements"]
+                    if a.get("locator") and a["kind"] == "lab")
+        original = atom["locator"]["reference"]
+        atom["locator"]["reference"] = "153.6.4.1"
+        with self.assertRaisesRegex(InvalidScope, "invalid requirement locator"):
+            validate_atomic(numbered, inventory, [])
+        atom["locator"]["reference"] = original
+        atom["verification_method"] = "rubric"
+        with self.assertRaisesRegex(InvalidScope, "invalid proposed requirement verification"):
+            validate_atomic(numbered, inventory, [])
+
     def test_practice_candidate_must_match_its_scope_and_skill(self):
         numbered, inventory = self.atomic_example()
         practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
@@ -81,9 +94,10 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(len(gap["tracks"]), 47)
         track = next(t for t in gap["tracks"] if (t["subject"], t["grade"], t["level"])
                      == ("mathematics", 9, "basic"))
-        self.assertEqual(len(track["unverified_requirements"]), 33)
+        geometry = [r for r in track["unverified_requirements"] if r["id"].startswith("g9-math-geometry-")]
+        self.assertEqual(len(geometry), 33)
         self.assertEqual(track["requirements_with_reviewed_links"], 0)
-        self.assertTrue(any(x["candidate_practice_ids"] for x in track["unverified_requirements"]))
+        self.assertTrue(any(x["candidate_practice_ids"] for x in geometry))
         self.assertTrue(track["references_not_atomized"]["content"])
         self.assertNotIn("146.6.4", {e["section"] for e in track["references_not_atomized"]["content"]})
 

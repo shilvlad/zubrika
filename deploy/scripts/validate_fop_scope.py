@@ -175,6 +175,23 @@ def validate_atomic(numbered, inventory, reviews):
             require(kind in KINDS and (area != "regional" or kind == "local-study")
                     and isinstance(objective, str) and objective.strip(),
                     f"invalid requirement: {uid}")
+            if "locator" in atom:
+                loc = atom["locator"]
+                require(set(loc) == {"reference", "paragraph_index", "pdf_pages"}
+                        and loc["reference"] == section and type(loc["paragraph_index"]) is int
+                        and loc["paragraph_index"] > 0 and isinstance(loc["pdf_pages"], list)
+                        and len(loc["pdf_pages"]) == 2 and all(type(page) is int for page in loc["pdf_pages"])
+                        and tracks[track][area][section] <= loc["pdf_pages"][0] <= loc["pdf_pages"][1],
+                        f"invalid requirement locator: {uid}")
+            if "verification_method" in atom:
+                method = atom["verification_method"]
+                require(method in VERIFICATIONS
+                        and (kind not in PRACTICAL or method == "teacher-observation")
+                        and (kind == "knowledge" or method != "independent-check"),
+                        f"invalid proposed requirement verification: {uid}")
+            if "scope_limitation" in atom:
+                require(isinstance(atom["scope_limitation"], str) and atom["scope_limitation"].strip(),
+                        f"invalid requirement limitation: {uid}")
             atoms[uid] = (*key, kind)
     reviewed = set()
     for row in reviews:
