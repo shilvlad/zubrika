@@ -1,0 +1,102 @@
+{
+  "stage": "author-drafts-not-reviewed",
+  "baseline": "becad4c",
+  "items": [
+    {
+      "id": "g10-physics-practice-next-application-viscous-record-small-bead",
+      "requirement": "g10-phy-basic-c-115-6-2-1-viscous-record",
+      "section": "115.6.2.1",
+      "pdf_page_numbered_index": 2586,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2586",
+      "draft_sha256": "e7784f51f4c7b3bcc4bcdc61583bdb65ecd38591deff55cd55f1b795e7e802e2"
+    },
+    {
+      "id": "g10-physics-practice-next-application-apparent-weight-elevator-record",
+      "requirement": "g10-phy-basic-c-115-6-2-2-weight-and-hooke",
+      "section": "115.6.2.2",
+      "pdf_page_numbered_index": 2587,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2587",
+      "draft_sha256": "4cdcfee928d5e5a234f4959bc4731d2c4e51f802107392d8cbc6cd613aa2cabd"
+    },
+    {
+      "id": "g10-physics-practice-next-application-dry-slide-drag-and-bearing",
+      "requirement": "g10-phy-basic-c-115-6-2-2-friction-and-drag",
+      "section": "115.6.2.2",
+      "pdf_page_numbered_index": 2587,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2587",
+      "draft_sha256": "2d8c8c6e749602dfca3bc29c869e68d833c5b1cc24fd0f82cd3bfe86a4689046"
+    },
+    {
+      "id": "g10-physics-practice-next-application-one-element-thermal-transfer",
+      "requirement": "g10-phy-basic-c-115-6-3-2-heat-transfer-modes",
+      "section": "115.6.3.2",
+      "pdf_page_numbered_index": 2589,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2589",
+      "draft_sha256": "86ddfa4830759db0d18856fe64334ec8a2d12a08c135f970efbcbd2028701fe2"
+    },
+    {
+      "id": "g10-physics-practice-next-application-thermal-balance-direction-constraint",
+      "requirement": "g10-phy-basic-c-115-6-3-2-second-law",
+      "section": "115.6.3.2",
+      "pdf_page_numbered_index": 2589,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2589",
+      "draft_sha256": "92ce3e18826415f03a1f606ab82493c0a93c3500707a0cd8d848abcf169775ef"
+    },
+    {
+      "id": "g10-physics-practice-next-application-electrostatic-potential-sign-check",
+      "requirement": "g10-phy-basic-c-115-6-4-1-potential-work",
+      "section": "115.6.4.1",
+      "pdf_page_numbered_index": 2590,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2590",
+      "draft_sha256": "728d08ea583af55eaede421c3758e2652d0366b0cd29139226fb09fa031022cf"
+    },
+    {
+      "id": "g11-physics-practice-next-application-mechanical-waves-gallery",
+      "requirement": "g11-phy-basic-c-115-7-2-2-wave-phenomena",
+      "section": "115.7.2.2",
+      "pdf_page_numbered_index": 2596,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2596",
+      "draft_sha256": "6c4136da5c832cb0bb07c4e24aecdd93bb6667d0486ead8c4193f1b1ae626df7"
+    },
+    {
+      "id": "g11-physics-practice-next-application-civil-model-three-blocks",
+      "requirement": "g11-phy-basic-c-115-7-2-2-civil-communication-model",
+      "section": "115.7.2.2",
+      "pdf_page_numbered_index": 2596,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2596",
+      "draft_sha256": "68b7b2a40c29e6ae92470bfd0a0ecefb54259b13dd407a39f7ba6330fdb85938"
+    },
+    {
+      "id": "g11-physics-practice-next-application-photo-devices-energy-arrows",
+      "requirement": "g11-phy-basic-c-115-7-4-1-photo-devices",
+      "section": "115.7.4.1",
+      "pdf_page_numbered_index": 2598,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2598",
+      "draft_sha256": "42a53f90ceb8bd3ae843c1445aa59eee9705e132a69ed4bab8999363503f4954"
+    },
+    {
+      "id": "g11-physics-practice-next-application-atomic-model-neutral-evidence",
+      "requirement": "g11-phy-basic-c-115-7-4-2-thomson-rutherford-bohr",
+      "section": "115.7.4.2",
+      "pdf_page_numbered_index": 2598,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2598",
+      "draft_sha256": "0ade884ea0cb3515303bdaf8bfe44d77593555bcff99f1d370321a126f815db5"
+    },
+    {
+      "id": "g11-physics-practice-next-application-planet-shifts-star-grid",
+      "requirement": "g11-phy-basic-c-115-7-5-sky-map-motion",
+      "section": "115.7.5",
+      "pdf_page_numbered_index": 2600,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2600",
+      "draft_sha256": "20b52be9c79475c10811b80497bd8db31f715b6f89e9b46c2836a85a6b14b638"
+    },
+    {
+      "id": "g11-physics-practice-next-application-spectral-pollen-filter-bio-links",
+      "requirement": "g11-phy-basic-c-115-7-7-bio-chem-crosslinks",
+      "section": "115.7.7",
+      "pdf_page_numbered_index": 2600,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2600",
+      "draft_sha256": "f60de0df6a37439549d9e73016f83eecc8f61fd0490ebc785acd7e60de636fa1"
+    }
+  ]
+}

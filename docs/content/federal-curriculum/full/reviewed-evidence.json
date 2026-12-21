@@ -12400,5 +12400,69 @@
     "revision": 1,
     "artifact_sha256": "7b5fe8e7849ee121c0d4ffa8d026d2f1d502f6aa7935a1a484d164ad96a15b4c",
     "review_notes": "LOC 2013647225 подтверждает датировку между приблизительно 1900 и 1910 годами, четырёх работников, двух у коммутатора и фотографический отпечаток. Проверяется распознавание типа и вида по описанию, не чтение непредъявленного снимка. ФОП §150.8.3.6.4, физ. 4742."
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g6-geography-practice-next-source-river-climate-chains",
+    "requirement": "g6-geo-result-river-climate-chains",
+    "revision": 1,
+    "artifact_sha256": "d9e0adf38f36b05b90cd3c6a3a80fffa3504476eaab028224be5c7cb6139fc4c",
+    "review_notes": "И апрель–июнь, и ограничение причинного вывода поддержаны архивной строкой Кюсюра; запрос вида проверочных данных и их источника теперь в задании явно, рубрика не добавляет скрытое требование. Для упражнения не требуется реально найти сохранившиеся данные именно за 1936.",
+    "asset_sha256": {}
+  },
+  {
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.8.5",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g7-geography-practice-next-source-explain-territory-nature",
+    "requirement": "g7-geo-result-explain-territory-nature",
+    "revision": 1,
+    "artifact_sha256": "74c6b0d52865c1e8f7f4ad6c5068c6d6dc4ef2279fa9920a360bfba31ac2ddce",
+    "review_notes": "UNESCO формулирует исходную связь возраста, изоляции и необычности фауны. Условие теперь отдельно требует свой механизм и подход к проверке; рубрика прозрачно оценивает обе части и не выдаёт гипотезу за факт.",
+    "asset_sha256": {}
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "area": "results",
+    "kind": "map",
+    "verification": "rubric",
+    "artifact": "g6-geography-practice-next-source-hemisphere-location",
+    "requirement": "g6-geo-result-hemisphere-location",
+    "revision": 1,
+    "artifact_sha256": "9601d8c76c3539e43b20edfb2fa8da395a44189c873a9ead45df4f4b17892bf3",
+    "review_notes": "Физическая карта двух полушарий проверена визуально: точка P, параллель 60° и качественный рельеф читаемы; пункт проверяет описание положения по физической карте. Прямой вызов runtime-модулей локального checkout подтверждает точный pin, относительный URL и MIME; реальный HTTP/роли/деплой не тестировались в этом проходе.",
+    "asset_sha256": {
+      "physical-hemispheres.png": "2d7a91954cd89d01a77940515931ad91320588dbb986c4fb58d352ff7f3d5f5f"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.8.5",
+    "area": "results",
+    "kind": "map",
+    "verification": "rubric",
+    "artifact": "g7-geography-practice-next-source-spatial-relief-patterns",
+    "requirement": "g7-geo-result-spatial-relief-patterns",
+    "revision": 1,
+    "artifact_sha256": "263011bf17331f939a629266f214a581f540b2d3617d1256cca51a18c2f818cb",
+    "review_notes": "Проверенный JPEG PIA03388 не менялся по байтам. Качественная цветовая легенда, ограничение светотени, кредит NASA/JPL/NIMA и первичный JPL источник теперь встроены в точное условие. Западные Анды и Амазонская низменность различимы, вывод ограничен участком. Прямой вызов runtime-модулей локального checkout подтверждает точный pin, относительный URL и MIME; реальный HTTP/роли/деплой не тестировались в этом проходе.",
+    "asset_sha256": {
+      "south-america-srtm-nasa-pia03388.jpg": "4f880f0ae9f536a563bf461f5eef5fd3a969db606768484b7e8643081515b8f4"
+    }
   }
 ]

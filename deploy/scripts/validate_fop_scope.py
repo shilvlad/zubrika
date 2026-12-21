@@ -431,7 +431,7 @@ def validate_reviewed_practice_assets(reviews, practice, runtime_directory=PRACT
     require(isinstance(delivery, dict), "invalid practice attachment manifest")
     by_id = {}
     for name, value in delivery.items():
-        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*[.](?:pdf|svg|geojson)", name),
+        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*[.](?:pdf|svg|geojson|png|jpg)", name),
                 f"invalid practice attachment filename: {name}")
         pins = [value] if isinstance(value, dict) else value
         require(isinstance(pins, list) and pins, f"invalid practice attachment pin list: {name}")

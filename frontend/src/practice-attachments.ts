@@ -18,6 +18,8 @@ const files=[
   ["senior-physics-thin-film-paths.svg", "g11-physics-advanced-practice-next-senior-coating-phase-bookkeeping", "Скачать схему оптических путей (SVG)"],
   ["senior-physics-wien-normalised.svg", "g11-physics-advanced-practice-next-senior-wien-peaks-two-curves", "Скачать графики теплового излучения (SVG)"],
   ["math-grade6-reading-line-chart.svg", "g6-mathematics-practice-mixed-next-reading-slope-chart-grid", "Скачать линейную диаграмму (SVG)"],
+  ["physical-hemispheres.png", "g6-geography-practice-next-source-hemisphere-location", "Скачать физическую карту полушарий (PNG)"],
+  ["south-america-srtm-nasa-pia03388.jpg", "g7-geography-practice-next-source-spatial-relief-patterns", "Скачать карту рельефа Южной Америки (JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

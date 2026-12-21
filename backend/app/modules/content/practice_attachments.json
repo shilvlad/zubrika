@@ -152,5 +152,23 @@
     "section": "146.4.4.2.3",
     "prompt_sha256": "6e3de3281dbe6fb71be95ac32565ea5d8c3ec9a90873e92da563d272d3a06c0f",
     "editorial_asset_review_required": true
+  },
+  "physical-hemispheres.png": {
+    "id": "g6-geography-practice-next-source-hemisphere-location",
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "prompt_sha256": "c4f29a9ec828738f2ec993c64e8bd34d1b55bb406d89978baa7db999b28e2f05",
+    "editorial_asset_review_required": true
+  },
+  "south-america-srtm-nasa-pia03388.jpg": {
+    "id": "g7-geography-practice-next-source-spatial-relief-patterns",
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.8.5",
+    "prompt_sha256": "83d5342b8d071fa34ecebbe75dd6b877e40059d3ce95fd6aa0941561bda9d4a7",
+    "editorial_asset_review_required": true
   }
 }
