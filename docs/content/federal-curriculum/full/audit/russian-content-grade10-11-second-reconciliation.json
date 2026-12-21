@@ -1,0 +1,676 @@
+{
+  "snapshot": "0bef6ca271faf6c2d29956fad611cea1fc60c335",
+  "primary_document": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+  "edition": "19.08.2026",
+  "school_year": "2026/27",
+  "scope": "All 9 senior substantive references not in the first 12; not reviewed",
+  "selected_pointers": [
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2.3",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            23,
+            23
+          ],
+          "topic": "Культура речи как раздел лингвистики",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-002",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-003",
+              "section": "19.8.5.2"
+            }
+          ],
+          "reason": "Короткий пункт закрепляет предмет раздела, без дополнительного перечисления теорий."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.2.6",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Качества хорошей речи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-007",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-008",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-009",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-010",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-011",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-2-012",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-8-030",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-031",
+              "section": "19.8.5.8"
+            }
+          ],
+          "reason": "Заголовочное содержание конкретизируется действующими результатами о целесообразности, уместности, точности, ясности, выразительности и нормативности. Не дополняем открытое название неподтверждённым перечнем качеств."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.3.1",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Фонетика и орфоэпия как разделы лингвистики",
+          "relation": "review-no-new-scope",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-002",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-003",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-004",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-005",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-006",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-007",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-008",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-010",
+              "section": "19.8.5.3"
+            }
+          ],
+          "reason": "В пункте прямо стоит «повторение, обобщение»; предметы разделов проявляются в уже названных операциях фонетического анализа и проверки произносительных норм. Отдельная карточка на определение может быть методической, но не новый обязательный атом."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Фонетический анализ слова",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-007",
+              "section": "19.8.5.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Изобразительно-выразительные средства фонетики",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-001",
+              "section": "19.8.5.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.3.2",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Литературное произношение безударных гласных, отдельных согласных и сочетаний согласных",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-002",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-003",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-004",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-008",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-011",
+              "section": "19.8.5.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Произношение изученных грамматических форм",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-005",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-008",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-011",
+              "section": "19.8.5.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Особенности произношения иноязычных слов",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-006",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-008",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-010",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-011",
+              "section": "19.8.5.3"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Нормы ударения",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-3-009",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-010",
+              "section": "19.8.5.3"
+            },
+            {
+              "id": "g10-russian-result-3-012",
+              "section": "19.8.5.3"
+            }
+          ],
+          "reason": "Физически тот же абзац. Объяснение, словарная проверка и устное применение уже представлены раздельно. Лист не приводит списка обязательных слов и вариантов."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Морфемика и словообразование как разделы лингвистики",
+          "relation": "review-no-new-scope",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-5-001",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-5-002",
+              "section": "19.8.5.5"
+            }
+          ],
+          "reason": "Повторение и обобщение; самостоятельную теоретическую классификацию разделов не вводим."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Морфемный и словообразовательный анализ",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-5-001",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-5-002",
+              "section": "19.8.5.5"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Словообразовательные трудности (обзор)",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-5-002",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-5-004",
+              "section": "19.8.5.5"
+            },
+            {
+              "id": "g10-russian-result-9-032",
+              "section": "19.8.5.9"
+            }
+          ],
+          "reason": "Анализ строения/проверка способа образования и общее исправление грамматической ошибки не требуют выбора нормативного способа образования слова в специально заданном трудном случае. Не задаются списки аффиксов или пограничные ненормативные неологизмы.",
+          "new_atom": "g10-russian-content-word-formation-difficulty-repair"
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Особенности употребления сложносокращённых слов",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-5-003",
+              "section": "19.8.5.5"
+            }
+          ],
+          "reason": "Уместность аббревиатур прямо названа. Их графическое написание относится к §19.6.7.1, а согласование с ними — к отдельной синтаксической цели 11 класса."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.6.1",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Морфология как раздел лингвистики",
+          "relation": "review-no-new-scope",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-6-001",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-002",
+              "section": "19.8.5.6"
+            }
+          ],
+          "reason": "Вводное повторение обобщается в анализе слов и их употребления; в пункте отдельной таксономии частей речи не названо."
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Морфологический анализ слова",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-6-002",
+              "section": "19.8.5.6"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            24,
+            24
+          ],
+          "topic": "Особенности употребления слов разных частей речи в тексте",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-6-001",
+              "section": "19.8.5.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.6.2",
+      "pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            25,
+            25
+          ],
+          "topic": "Общее представление о морфологических нормах",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-2-005",
+              "section": "19.8.5.2"
+            },
+            {
+              "id": "g10-russian-result-6-003",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-004",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-005",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-006",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-007",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-008",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-009",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-010",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-011",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-012",
+              "section": "19.8.5.6"
+            },
+            {
+              "id": "g10-russian-result-6-013",
+              "section": "19.8.5.6"
+            }
+          ],
+          "reason": "Ближайшие частные нормы содержания — §19.6.6.3–.7. Имеющаяся классификация видов норм и практика трудных форм уже обеспечивают отображение общего обзорного пункта, не нового списка исключений."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.8.1",
+      "pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            25,
+            25
+          ],
+          "topic": "Речь как деятельность; виды речевой деятельности",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g10-russian-result-8-001",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-004",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-005",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-010",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-014",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-019",
+              "section": "19.8.5.8"
+            },
+            {
+              "id": "g10-russian-result-8-022",
+              "section": "19.8.5.8"
+            }
+          ],
+          "reason": "Умение выбирать вид чтения/аудирования и выполнять отдельные продуктивные операции отличается от распознавания четырёх видов речевой деятельности как одной системы. Это обобщение, без расширения до социолингвистических классификаций.",
+          "new_atom": "g10-russian-content-speech-activity-four-types"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.1",
+      "pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            27,
+            27
+          ],
+          "topic": "Функциональная стилистика как раздел лингвистики",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-4-001",
+              "section": "19.8.6.4"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            27,
+            27
+          ],
+          "topic": "Стилистическая норма (повторение и обобщение)",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g11-russian-result-4-002",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-003",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-004",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-005",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-006",
+              "section": "19.8.6.4"
+            },
+            {
+              "id": "g11-russian-result-4-017",
+              "section": "19.8.6.4"
+            }
+          ],
+          "reason": "Выбор функциональной разновидности и распознавание её признаков не проверяют, соответствует ли конкретное языковое средство уже заданному стилю в контексте. В 10 классе g10-russian-result-4-007 ограничен лексической уместностью; здесь признаки могут быть нелексическими.",
+          "new_atom": "g11-russian-content-functional-style-norm-in-context"
+        }
+      ]
+    }
+  ],
+  "previously_selected_pointers": [
+    "19.6.1.1",
+    "19.6.1.2",
+    "19.6.1.3",
+    "19.6.1.4",
+    "19.6.1.5",
+    "19.6.2.2",
+    "19.6.2.5",
+    "19.6.4.3",
+    "19.6.4.4",
+    "19.6.9",
+    "19.7.1",
+    "19.7.5.6"
+  ],
+  "out_of_selected_scope": []
+}

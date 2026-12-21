@@ -55711,6 +55711,72 @@
           }
         }
       ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.5",
+      "requirements": [
+        {
+          "id": "g10-russian-content-word-formation-difficulty-repair",
+          "kind": "written",
+          "objective": "Исправить словообразовательную ошибку в изученном трудном случае, сохранив смысл высказывания, и объяснить выбор нормативного производного слова.",
+          "locator": {
+            "reference": "19.6.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              24,
+              24
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "area": "content",
+      "section": "19.6.8.1",
+      "requirements": [
+        {
+          "id": "g10-russian-content-speech-activity-four-types",
+          "kind": "knowledge",
+          "objective": "Различить слушание, говорение, чтение и письмо по способу получения или создания сообщения в речевой ситуации.",
+          "locator": {
+            "reference": "19.6.8.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              25,
+              25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.1",
+      "requirements": [
+        {
+          "id": "g11-russian-content-functional-style-norm-in-context",
+          "kind": "knowledge",
+          "objective": "Отличить стилистически неуместную, но грамматически правильную конструкцию от нормативного для заданной речевой ситуации варианта.",
+          "locator": {
+            "reference": "19.7.5.1",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              27,
+              27
+            ]
+          }
+        }
+      ]
     }
   ]
 }
