@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, report
+from validate_fop_scope import InvalidScope, SCOPE, report, validate_numbered
 
 
 class ScopeTests(unittest.TestCase):
@@ -23,6 +23,13 @@ class ScopeTests(unittest.TestCase):
         self.scope["tracks"].pop()
         with self.assertRaisesRegex(InvalidScope, "all 47"):
             report(self.scope, [])
+
+    def test_all_numbered_roots_must_be_present(self):
+        numbered = json.loads((SCOPE / "numbered-sections.json").read_text(encoding="utf-8"))
+        self.assertGreater(validate_numbered(self.scope, numbered), 300)
+        numbered["tracks"][0]["content"].pop(self.scope["tracks"][0]["content"][0]["section"])
+        with self.assertRaisesRegex(InvalidScope, "missing official root"):
+            validate_numbered(self.scope, numbered)
 
     def test_local_scope_requires_edition_and_observation(self):
         row = dict(self.example(), area="regional", section="150.5.3",

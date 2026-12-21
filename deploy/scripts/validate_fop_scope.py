@@ -1,10 +1,13 @@
 """Verify the program scope and the reviewed-content ledger; never infer coverage from file counts."""
 import argparse
+import csv
 from collections import Counter
 import json
 from pathlib import Path
 import re
 import sys
+
+from validate_curriculum_editorial import ValidationError, read_batch, validate_batch
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = ROOT / "docs/content/federal-curriculum/full"
@@ -101,6 +104,66 @@ def report(index, reviews):
     return dict(stats)
 
 
+
+def validate_numbered(index, numbered):
+    require(numbered["schema_version"] == 1 and numbered["school_year"] == index["school_year"],
+            "numbered section index edition mismatch")
+    keys = ("subject", "grade", "level", "source")
+    index_tracks = {tuple(t[k] for k in keys): t for t in index["tracks"]}
+    seen = set()
+    count = 0
+    for track in numbered["tracks"]:
+        key = tuple(track[k] for k in keys)
+        require(key in index_tracks and key not in seen, f"invalid numbered-section track: {key}")
+        seen.add(key)
+        for area in ("content", "results", "regional"):
+            roots = {r["section"]: r["page"] for r in index_tracks[key][area]}
+            for section, page in track[area].items():
+                require(SECTION.fullmatch(section) and type(page) is int and page > 0
+                        and any(related(section, root) for root in roots),
+                        f"section outside source scope: {key}/{area}/{section}")
+                count += 1
+            require(all(track[area].get(section) == page for section, page in roots.items()),
+                    f"missing official root: {key}/{area}")
+    require(seen == set(index_tracks), "numbered sections must account for every program track")
+    return count
+
+
+def validate_drafts(index, numbered, directory, baseline=()):
+    seen = {key: "existing content" for key in baseline}
+    scopes = {(t["subject"], t["grade"], t["level"]): t for t in index["tracks"]}
+    exact = {(t["subject"], t["grade"], t["level"]): set(t["content"]) | set(t["results"])
+             for t in numbered["tracks"]}
+    counts = Counter()
+    for path in sorted(directory.glob("*.json")):
+        batch = read_batch(path)
+        counts["draft_items"] += validate_batch(batch, str(path), seen)
+        counts["draft_batches"] += 1
+        key = (batch["subject"], batch["grade"], batch["level"])
+        require(key in scopes, f"{path}: invalid subject/grade/level")
+        track = scopes[key]
+        source = track["source"]
+        urls = {index["sources"][source]["url"], f"https://fgosreestr.edsoo.ru/educational-program/{source}"}
+        require(batch["source"]["url"] in urls and batch["school_year"] == index["school_year"],
+                f"{path}: wrong federal source or academic year")
+        for section in batch["source"]["sections"]:
+            require(section in exact[key],
+                    f"{path}: section outside subject/grade/level: {section}")
+    return dict(counts)
+
+
+def baseline_ids():
+    ids = set()
+    for path in (ROOT / "data").rglob("*.csv"):
+        if path.name not in {"items.csv", "terms.csv", "events.csv"}:
+            continue
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            ids.update(row["external_id"] for row in csv.DictReader(stream) if row.get("external_id"))
+    for path in (SCOPE.parent / "editorial").glob("*.json"):
+        ids.update(i["external_id"] for i in read_batch(path)["items"])
+    return ids
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--scope", type=Path, default=SCOPE)
@@ -109,8 +172,12 @@ def main(argv=None):
         index = json.loads((args.scope / "programs.json").read_text(encoding="utf-8"))
         reviews = json.loads((args.scope / "reviewed-evidence.json").read_text(encoding="utf-8"))
         require(isinstance(reviews, list), "reviewed evidence must be a list")
-        print(json.dumps(report(index, reviews), sort_keys=True))
-    except (OSError, InvalidScope, KeyError, TypeError, json.JSONDecodeError) as error:
+        numbered = json.loads((args.scope / "numbered-sections.json").read_text(encoding="utf-8"))
+        stats = report(index, reviews)
+        stats["numbered_sections"] = validate_numbered(index, numbered)
+        stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
+        print(json.dumps(stats, sort_keys=True))
+    except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
         print(str(error), file=sys.stderr)
         return 1
     return 0

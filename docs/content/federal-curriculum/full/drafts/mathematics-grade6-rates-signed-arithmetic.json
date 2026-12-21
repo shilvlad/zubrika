@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 6,
+  "subject": "mathematics",
+  "strand": "arithmetic",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "146.4.3",
+      "146.4.4.2.2",
+      "146.4.4.2.3"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-ratio",
+      "card": {
+        "title": "Деление в заданном отношении",
+        "definition": "Найдите размер одной доли, разделив общее число на сумму долей."
+      },
+      "question": {
+        "prompt": "60 тетрадей делят между группами в отношении 3:2. Сколько получит большая группа?",
+        "options": [
+          "36",
+          "24",
+          "30",
+          "40"
+        ],
+        "correct_index": 0,
+        "explanation": "В каждой доле 60÷5=12 тетрадей; берём три доли."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-original-price",
+      "card": {
+        "title": "Цена до скидки",
+        "definition": "После скидки 20% остаётся 80% начальной цены."
+      },
+      "question": {
+        "prompt": "После скидки 20% альбом стоит 72 рубля. Какова начальная цена?",
+        "options": [
+          "92 руб.",
+          "90 руб.",
+          "86,4 руб.",
+          "57,6 руб."
+        ],
+        "correct_index": 1,
+        "explanation": "72÷0,8=90 руб."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-new-price",
+      "card": {
+        "title": "Цена после скидки",
+        "definition": "Скидка 25% оставляет 75% начальной цены, то есть 3/4."
+      },
+      "question": {
+        "prompt": "Альбом за 36 рублей подешевел на 25%. Сколько он теперь стоит?",
+        "options": [
+          "11 руб.",
+          "48 руб.",
+          "27 руб.",
+          "9 руб."
+        ],
+        "correct_index": 2,
+        "explanation": "36·0,75=27 руб."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-scale-forward",
+      "card": {
+        "title": "Масштаб: карта и местность",
+        "definition": "В масштабе 1:n одна единица на карте соответствует n таким же единицам на местности."
+      },
+      "question": {
+        "prompt": "На карте 1:10 000 путь равен 2,4 см. Найдите длину на местности в метрах.",
+        "options": [
+          "24 м",
+          "2 400 м",
+          "24 000 м",
+          "240 м"
+        ],
+        "correct_index": 3,
+        "explanation": "2,4·10 000=24 000 см=240 м."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-scale-reverse",
+      "card": {
+        "title": "Масштаб: местность и карта",
+        "definition": "Чтобы найти длину на карте, делите настоящую длину в тех же единицах на знаменатель масштаба."
+      },
+      "question": {
+        "prompt": "На карте 1:4 000 нужно отложить путь 40 м. Какова длина отрезка на карте?",
+        "options": [
+          "1 см",
+          "10 см",
+          "0,1 см",
+          "4 см"
+        ],
+        "correct_index": 0,
+        "explanation": "40 м=4 000 см; делим на 4 000."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-direct-rate",
+      "card": {
+        "title": "Прямая пропорциональность цены",
+        "definition": "При постоянной цене за штуку стоимость прямо пропорциональна количеству."
+      },
+      "question": {
+        "prompt": "Три одинаковые ручки стоят 18 рублей. Сколько стоят пять?",
+        "options": [
+          "90 руб.",
+          "30 руб.",
+          "24 руб.",
+          "36 руб."
+        ],
+        "correct_index": 1,
+        "explanation": "Одна ручка стоит 6 руб.; пять стоят 30 руб."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-work-rate",
+      "card": {
+        "title": "Производительность",
+        "definition": "При равномерной работе производительность равна объёму работы, делённому на время."
+      },
+      "question": {
+        "prompt": "За 6 минут устройство напечатало 18 страниц с постоянной скоростью. Какова производительность?",
+        "options": [
+          "12 страниц в минуту",
+          "108 страниц в минуту",
+          "3 страницы в минуту",
+          "6 страниц в минуту"
+        ],
+        "correct_index": 2,
+        "explanation": "18÷6=3 страницы в минуту."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-signed-sum",
+      "card": {
+        "title": "Сложение чисел с разными знаками",
+        "definition": "Вычтите меньший модуль из большего и возьмите знак числа с большим модулем."
+      },
+      "question": {
+        "prompt": "Утром было −7 °C, к обеду температура поднялась на 11 °C. Какова температура к обеду?",
+        "options": [
+          "−4 °C",
+          "18 °C",
+          "−18 °C",
+          "4 °C"
+        ],
+        "correct_index": 3,
+        "explanation": "−7+11=4 °C."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-negative-subtract",
+      "card": {
+        "title": "Вычитание отрицательного числа",
+        "definition": "Вычесть отрицательное число — прибавить противоположное ему положительное."
+      },
+      "question": {
+        "prompt": "Вычислите 12−(−5).",
+        "options": [
+          "17",
+          "7",
+          "−7",
+          "−17"
+        ],
+        "correct_index": 0,
+        "explanation": "12−(−5)=12+5=17."
+      }
+    },
+    {
+      "external_id": "g6-mathematics-rates-signed-arithmetic-signed-product",
+      "card": {
+        "title": "Произведение двух отрицательных чисел",
+        "definition": "Произведение двух отрицательных множителей положительно, его модуль — произведение модулей."
+      },
+      "question": {
+        "prompt": "Вычислите (−3)·(−8).",
+        "options": [
+          "−11",
+          "24",
+          "−24",
+          "11"
+        ],
+        "correct_index": 1,
+        "explanation": "Два отрицательных знака дают положительный результат: 3·8=24."
+      }
+    }
+  ]
+}
