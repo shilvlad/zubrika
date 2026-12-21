@@ -702,6 +702,147 @@
       "independently_consulted_reference": "https://www.prlib.ru/history/619222",
       "evidence_kind": "editorial",
       "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-five-visual-directions",
+      "requirement": "g9-hist-content-nineteenth-art",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.1",
+      "locator": {
+        "reference": "150.7.1.1",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "классицизм, романтизм, реализм. Импрессионизм. Модернизм.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "Louvre, The Oath of the Horatii",
+          "url": "https://musee.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-oath-of-the-horatii",
+          "locator": "Classical style and subject"
+        },
+        {
+          "title": "Louvre, Romanticism, topicality, sensuality",
+          "url": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+          "locator": "Romantic work and vivid image"
+        },
+        {
+          "title": "Musée d’Orsay, Un enterrement à Ornans",
+          "url": "https://www.musee-orsay.fr/en/artworks/un-enterrement-ornans-924",
+          "locator": "Realism and ordinary provincial scene"
+        },
+        {
+          "title": "Musée Marmottan Monet, Claude Monet",
+          "url": "https://www.marmottan.fr/en/collections/claude-monet/",
+          "locator": "Impression, Sunrise"
+        },
+        {
+          "title": "Musée d’Orsay, Hector Guimard and the Genesis of the Metro",
+          "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/hector-guimard-and-genesis-metro",
+          "locator": "Entrances and Art Nouveau"
+        },
+        {
+          "title": "Musée d’Orsay, Paris, Le Métropolitain, Hector Guimard",
+          "url": "https://www.musee-orsay.fr/fr/oeuvres/paris-le-metropolitain-79020",
+          "locator": "Object explicitly indexed as Art nouveau, circa 1900"
+        },
+        {
+          "title": "SFMOMA, Henri Matisse, Femme au chapeau",
+          "url": "https://www.sfmoma.org/artwork/91.161/",
+          "locator": "Exact named painting, 1905 and expressive non-naturalistic color"
+        },
+        {
+          "title": "The Metropolitan Museum of Art, Fauvism and Collioure",
+          "url": "https://www.metmuseum.org/de/perspectives/collioure-in-color",
+          "locator": "Fauvism, Woman with a Hat and relationship to Modernism"
+        }
+      ],
+      "candidate_hash": "bffb07622b18a128ba76880c399c3f440d9d796d850dd53d501f88eb8e627fc4",
+      "artifact_sha256": "bffb07622b18a128ba76880c399c3f440d9d796d850dd53d501f88eb8e627fc4",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Различать признаки классицизма, романтизма и реализма и распознавать направления искусства рубежа веков.",
+      "previous_artifact_sha256": "e61ac45f1bab192a022edd7daf7bb799ed42474ceeca4f5be7c29863aba1ad7d",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Музей-владелец SFMOMA подтверждает Матисса, название, дату 1905 и фовистскую ненатуралистическую работу цветом. Модерн Гимара теперь явно отделён от раннего модернизма Матисса; в вопросе проверяется обоих различение, и выбранный порядок всех шести примеров уникален.",
+      "independently_consulted_reference": "https://www.sfmoma.org/artwork/91.161/",
+      "independent_correct_index": 1,
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-history-fop-2873-union-and-reconstruction-rights",
+      "requirement": "g9-hist-content-us-civil-war-outcomes",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.1.2",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "physical_pdf_pages": [
+        4723,
+        4723
+      ],
+      "clause_search_phrase": "Гражданская война",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "fact_sources": [
+        {
+          "title": "Library of Congress, Reconstruction Resource Guide",
+          "url": "https://guides.loc.gov/reconstruction/introduction",
+          "locator": "Readmission and constitutional changes"
+        },
+        {
+          "title": "US National Archives, 13th Amendment",
+          "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+          "locator": "Section 1 exception after conviction"
+        },
+        {
+          "title": "Library of Congress, The Civil War in America: Prologue",
+          "url": "https://www.loc.gov/exhibits/civil-war-in-america/prologue.html",
+          "locator": "Industrial North, slave-dependent South and secession"
+        },
+        {
+          "title": "US Statutes at Large, 15 Stat. 73",
+          "url": "https://www.govinfo.gov/app/details/STATUTE-15/STATUTE-15-Pg73",
+          "locator": "Explicitly representation in Congress, with Reconstruction conditions"
+        },
+        {
+          "title": "US Reports, Texas v. White, 74 U.S. 700 (1869)",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep074/usrep074700/usrep074700.pdf#page=2",
+          "locator": "Continuity of the Union distinguished from restoration of state government and institutions"
+        }
+      ],
+      "candidate_hash": "fbbd67725fa623ed873c92065e1de811415d0a254578c94551653782031410fa",
+      "artifact_sha256": "fbbd67725fa623ed873c92065e1de811415d0a254578c94551653782031410fa",
+      "file": "drafts/history-grade9-basic-knowledge-2873.json",
+      "objective": "Характеризовать политические и социальные итоги Гражданской войны в США.",
+      "previous_artifact_sha256": "3c54ddb6efb3b8cbb526548aa47b1b3ffefc723818b8514aa2ce0d9a253faf1e",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Вместо подразумеваемого юридического выхода и возвращения теперь сохранение Союза и восстановление представительства южных штатов в Конгрессе в ходе Реконструкции. Сенат прямо документирует такое восстановление представительства; поправки и разрыв между нормой и практикой корректны; верен только индекс 0.",
+      "independently_consulted_reference": "https://www.senate.gov/artandhistory/history/common/generic/JointCommitteeonReconstruction.htm",
+      "independent_correct_index": 0,
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
     }
   ]
 }

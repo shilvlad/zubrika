@@ -209,6 +209,74 @@
       "independent_correct_index": 2,
       "independent_correct_text": "Это пример связей промышленного кластера: предприятия кооперируются ради общего изделия; официальный статус из условия не следует.",
       "independent_additional_sources": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-content-russia-cis-eaeu-membership",
+      "requirement": "g9-geo-content-russia-cis-eaeu-membership",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.7.3",
+      "physical_pdf_page": 4877,
+      "physical_pdf_pages": [
+        4877
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4877",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://e-cis.info/news/564/132937/",
+        "https://eec.eaeunion.org/upload/iblock/d2c/3gu8hf62kdbwr7qpyaqlzulvqnsoftvd/EEC-Armenia-Brochure.pdf#page=2"
+      ],
+      "artifact_sha256": "c9c25fc72f4d70f3f94303b18ea1ad4bb76494fda913b0faa76d7b52eff6db9e",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4877",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Октябрьская брошюра ЕЭК 2025 прямо называет пять членов и Узбекистан наблюдателем; Исполком СНГ 18.12.2025 прямо называет РФ и Узбекистан участниками заседания. Все сведения теперь в стимуле. Вывод различает межрегиональное сотрудничество в СНГ и общий экономический рынок ЕАЭС; участие Узбекистана не равнозначно членству.",
+      "independent_additional_sources": [
+        "https://eec.eaeunion.org/upload/iblock/69c/mutq450gxmmn90861uvhvu1t98xedekl/EAEU-over-10-Years-oct-2025.pdf#page=3",
+        "https://e-cis.info/news/564/132937/"
+      ],
+      "independent_correct_index": 3,
+      "independent_correct_text": "Россия участвует в обоих форматах; пример Узбекистана показывает, что участие в сотрудничестве СНГ не равно членству в ЕАЭС, который развивает общий рынок.",
+      "previous_artifact_sha256": "89049424926e7280073aade7a5f6472f67dbe6a29608931463ef9e7fb669dadb",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-result-russia-economy-features",
+      "requirement": "g9-geo-result-russia-economy-features",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.7",
+      "physical_pdf_page": 4890,
+      "physical_pdf_pages": [
+        4890
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://documents1.worldbank.org/curated/en/099806010092511017/pdf/IDU-59132543-cd7a-4d2a-ab10-8fc25c2e8517.pdf#page=2",
+        "https://rosstat.gov.ru/storage/mediabank/Ejegodnik_2025.pdf#page=275"
+      ],
+      "artifact_sha256": "9bd59d75a659ef3e0bcfc57195840c34ad7d1dbef3a5b9fdd32baa0a9b4dfd2e",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Data360 физ. 2 подтверждает именно добавленную стоимость за 2024: услуги 58, промышленность 31, сельское хозяйство 3. Росстат табл. 12.22 физ. 275 за 2023 подтверждает 54 101 687,1 и 157 074 172,0 млн руб.; округление до 54,1 и 157,1 трлн, доля ≈34,4%. Единственный ключ сочетает отраслевую структуру и территориальную концентрацию, не смешивая ВВП, сумму ВРП и население.",
+      "independent_additional_sources": [
+        "https://documents1.worldbank.org/curated/en/099806010092511017/pdf/IDU-59132543-cd7a-4d2a-ab10-8fc25c2e8517.pdf#page=2",
+        "https://rosstat.gov.ru/storage/mediabank/Ejegodnik_2025.pdf#page=275"
+      ],
+      "independent_correct_index": 1,
+      "independent_correct_text": "Среди трёх групп наибольший вклад дают услуги, промышленность тоже заметна; около трети суммы ВРП регионов приходится на Центральный округ.",
+      "previous_artifact_sha256": "08f644a364ad89b1ff59b25c7f80150cfb6a0d4e779283fbf3a99911f1d8519d",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
     }
   ]
 }
