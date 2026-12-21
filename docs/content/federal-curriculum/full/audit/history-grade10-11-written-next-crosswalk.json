@@ -1,0 +1,356 @@
+[
+  {
+    "artifact": "g10-history-practice-nep-tax-recovery",
+    "requirement": "g10-hist-res-nep-historical-significance",
+    "objective": "Объяснить историческое значение нэпа для восстановления хозяйственной деятельности.",
+    "section": "121.5.5.1",
+    "clause_search_phrase": "новой экономической политики",
+    "physical_pdf_page": 2852,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+    "historical_sources": [
+      {
+        "title": "ЭБИД: декрет ВЦИК от 21.03.1921, п. 1–8",
+        "url": "https://docs.historyrussia.org/ru/nodes/354761"
+      }
+    ],
+    "candidate_digest": "1ac71a85b737a88102fb67c304fe40023eda7c77c414a06e9bdb161613e7e4d6",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-bauhaus-program-author",
+    "requirement": "g10-hist-res-written-author",
+    "objective": "Установить авторство письменного источника 1914–1945 годов либо обосновать, почему оно не установлено.",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "определять авторство письменного исторического источника",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Германский исторический институт: программа Гропиуса, брошюра 1919",
+        "url": "https://ghdi.ghi-dc.org/pdf/eng/ARCH_BAUHAUS_PROGRAM_ENG.pdf#page=1"
+      },
+      {
+        "title": "Bauhaus-Archiv: экземпляр программы с обложкой Фейнингера",
+        "url": "https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/"
+      }
+    ],
+    "candidate_digest": "9ec17c30d976aab66716828cb79258a2adaa5adcbd3a9b601930a333fbab23c9",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-beck-cultural-artifact-purpose",
+    "requirement": "g10-hist-res-monument-purpose",
+    "objective": "Описать памятник материальной либо художественной культуры 1914–1945 годов и объяснить его назначение.",
+    "section": "121.5.5.3",
+    "clause_search_phrase": "представлять описание памятников материальной и художественной культуры",
+    "physical_pdf_page": 2853,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+    "historical_sources": [
+      {
+        "title": "London Transport Museum: карманный экземпляр схемы Бека 1933",
+        "url": "https://artsandculture.google.com/asset/pocket-underground-map-henry-c-beck/AQGrQloi9u07rQ?hl=en"
+      },
+      {
+        "title": "London Museum: описание оригинального принципа схемы",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/"
+      }
+    ],
+    "candidate_digest": "588e56e4d95ffe4710bd03b92e2de13a5d3b01ec40e6078c3e807a3ac6bad44c",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-social-security-act-features",
+    "requirement": "g10-hist-res-written-essential-features",
+    "objective": "Выявить характерные признаки исторического события 1914–1945 годов непосредственно по письменному источнику.",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "характерные признаки описываемых событий",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Social Security Administration: текст закона 1935 года, Titles II, III, VII",
+        "url": "https://www.ssa.gov/history/35act.html"
+      }
+    ],
+    "candidate_digest": "49de03fc45ea14b3f350facf72be68b2512340aa3b144fd2dffcadc088ad76c1",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-bbc-identify-public-service",
+    "requirement": "g10-hist-res-written-event-identify",
+    "objective": "Определить, о каком событии, процессе или явлении 1914–1945 годов говорит письменный источник.",
+    "section": "121.5.5.6",
+    "clause_search_phrase": "события, явления, процессы",
+    "physical_pdf_page": 2855,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+    "historical_sources": [
+      {
+        "title": "Nature, 7 ноября 1936: свидетельство современника об открытии телеслужбы",
+        "url": "https://www.nature.com/articles/138793a0"
+      },
+      {
+        "title": "BBC Year-Book 1937, PDF p. 145: отчёт BBC об открытии службы",
+        "url": "https://worldradiohistory.com/UK/BBC/BBC-Annual/BBC-Year-Book-1937.pdf#page=145"
+      }
+    ],
+    "candidate_digest": "43802667ff49260102c7869d656115c03e5896bbae818fab1d00e7b452d1a1b2",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-migrant-camp-living-conditions",
+    "requirement": "g10-hist-res-daily-life-description",
+    "objective": "Охарактеризовать условия и образ жизни людей в России или за рубежом на материале 1914–1945 годов.",
+    "section": "121.5.5.3",
+    "clause_search_phrase": "характеризовать условия и образ жизни людей",
+    "physical_pdf_page": 2853,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+    "historical_sources": [
+      {
+        "title": "Library of Congress: исходная фотография из серии и архивная подпись",
+        "url": "https://www.loc.gov/item/2017762903/"
+      }
+    ],
+    "candidate_digest": "42a4a7b793959c03c2c155aa707996e5b1df89b4354de03fb400d90d55fcb6c4",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-suffrage-counterclaim-text",
+    "requirement": "g10-hist-res-rebut-unsupported-distortion",
+    "objective": "Привести контраргумент к недостоверному утверждению о событии 1914–1945 годов, указав проверяемый факт или источник.",
+    "section": "121.5.5.1",
+    "clause_search_phrase": "противостоять попыткам фальсификации истории",
+    "physical_pdf_page": 2852,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+    "historical_sources": [
+      {
+        "title": "US National Archives: оригинал и транскрипция 19-й поправки",
+        "url": "https://www.archives.gov/milestone-documents/19th-amendment"
+      }
+    ],
+    "candidate_digest": "037481f8bb11a3d27b6dbd2f3855b336f05a35aa343765af6880168441239285",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-malevich-style-evidence",
+    "requirement": "g10-hist-res-monument-genre-style",
+    "objective": "Определить жанр или стиль гражданского культурного памятника 1914–1945 годов, сославшись на наблюдаемые признаки.",
+    "section": "121.5.5.3",
+    "clause_search_phrase": "определять жанр, стиль",
+    "physical_pdf_page": 2853,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+    "historical_sources": [
+      {
+        "title": "Эрмитаж: карточка выставки, атрибуция и контекст первого «Чёрного квадрата»",
+        "url": "https://www.hermitagemuseum.org/what-s-on/2949b3ed7dcc8d4533f768c9e3f7da6e?lng=en"
+      }
+    ],
+    "candidate_digest": "7eadcfbcc087b90762121a771897ba6289d0501ac2970332553b0fb9785b87b5",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g10-history-practice-chervonets-concept-currency",
+    "requirement": "g10-hist-res-historical-concept-source",
+    "objective": "Объяснить исторический термин из материала 1914–1945 годов по учебному тексту или дополнительному источнику.",
+    "section": "121.5.5.3",
+    "clause_search_phrase": "объяснять смысл изученных/изучаемых исторических понятий",
+    "physical_pdf_page": 2853,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+    "historical_sources": [
+      {
+        "title": "Банк России: история учреждения, экземпляры билетов Госбанка РСФСР",
+        "url": "https://www.cbr.ru/about_br/history/"
+      },
+      {
+        "title": "Музей Банка России: денежное обеспечение, размен, изображения банкнот",
+        "url": "https://museum.cbr.ru/articles/put-chervontsa-listaem-stranitsy-istorii/"
+      }
+    ],
+    "candidate_digest": "ee6ff7776ca1d079e00b18884da93ba75539711bdccae98070d3fb480ee95d9a",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-unesco-purpose-evidence",
+    "requirement": "g11-hist-res-written-topic-and-purpose",
+    "objective": "Определить, о чём и для чего создан письменный документ 1945–2022 годов, с опорой на его признаки.",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "с точки зрения его темы, цели",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "ЮНЕСКО: устав, преамбула и статья I",
+        "url": "https://www.unesco.org/en/legal-affairs/constitution"
+      }
+    ],
+    "candidate_digest": "cdd5ea89eaea5831090f195396f3bc33b9d14b7d15310ba403510fff841cb650",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-education-right-two-documents",
+    "requirement": "g11-hist-res-compare-two-written-sources",
+    "objective": "Сопоставить не менее двух письменных источников с 1945 года до начала XXI века и сделать вывод из совпадений и противоречий.",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "сопоставлять, анализировать информацию из двух или более письменных",
+    "physical_pdf_page": 2862,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2862",
+    "historical_sources": [
+      {
+        "title": "ООН: Всеобщая декларация прав человека, статья 26",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      },
+      {
+        "title": "ООН: Конвенция о правах ребёнка, статья 28, PDF p. 10",
+        "url": "https://dppa.un.org/sites/default/files/2026-03/Convention_on_the_Rights_of_the_Child.pdf#page=10"
+      }
+    ],
+    "candidate_digest": "9a65680f020f6f70cd58b882cedd9850d6f483995f84b95e61a53a4cf12162a6",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-ecs-community-outcome-significance",
+    "requirement": "g11-hist-res-result-consequence-significance",
+    "objective": "Различить итог, последующие изменения и историческую значимость события с 1945 года до начала XXI века.",
+    "section": "121.5.6.5",
+    "clause_search_phrase": "причины, предпосылки, поводы, последствия",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "Европейский союз: заявление Шумана, 9.05.1950",
+        "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en"
+      },
+      {
+        "title": "Совет ЕС: Парижский договор 1951, PDF p. 24",
+        "url": "https://www.consilium.europa.eu/media/30388/qc3111407enc.pdf#page=24"
+      },
+      {
+        "title": "EUR-Lex: Римский договор об учреждении ЕЭС",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex%3A11957E%2FTXT"
+      }
+    ],
+    "candidate_digest": "17738bdc757a8d8dfca90cc56b99adf09f68de5b1a119be94f0942bfb24b009b",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-cern-announcement-reliability",
+    "requirement": "g11-hist-res-written-source-reliability",
+    "objective": "Оценить, какие сообщения письменного источника 1945–2022 годов надёжны и какие требуют внешней проверки.",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "достоверности содержания",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "CERN: пояснение архивного заявления о лицензировании",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web"
+      },
+      {
+        "title": "Архив W3C: сообщение Тима Бернерса-Ли от 7.05.1993",
+        "url": "https://lists.w3.org/Archives/Public/www-talk/1993May/0047.html"
+      },
+      {
+        "title": "Архив W3C: текст сообщения CERN о статусе отдельных компонентов",
+        "url": "https://www.w3.org/History/1993/WWW/Conditions/old/FreeofCharge.html"
+      }
+    ],
+    "candidate_digest": "7f57896fd2eaabac8c75ca4453c5a918c9ee1fcda6df6f5088eaa1033f35b65d",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-india-constitutional-election-features",
+    "requirement": "g11-hist-res-written-essential-features",
+    "objective": "Выявить характерные признаки исторического события с 1945 года до начала XXI века непосредственно по письменному источнику.",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "характерные признаки описываемых событий",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "India Code: официальный текст Конституции Индии, статьи 325–326, PDF p. 198 (с изменениями)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/19150/1/constitution_of_india.pdf#page=198"
+      },
+      {
+        "title": "National Archives of India: факсимиле исходного текста Конституции, Part XV, articles 325–326",
+        "url": "https://nationalarchives.nic.in/en/constitution-india"
+      }
+    ],
+    "candidate_digest": "50371aeca52ffde00a81904bd76d5d304ed0344c76652b32c49fcc17d782b53b",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-housing-policy-testable-hypothesis",
+    "requirement": "g11-hist-res-testable-cause-hypothesis",
+    "objective": "Предложить проверяемое объяснение возможной причины или предпосылки события с 1945 года до начала XXI века.",
+    "section": "121.5.6.5",
+    "clause_search_phrase": "делать предположения о возможных причинах",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "ЭБИД: постановление № 931 от 31.07.1957",
+        "url": "https://docs.historyrussia.org/ru/nodes/409070"
+      }
+    ],
+    "candidate_digest": "40cc4e215a1f47c21db9a431daf292030a3aae1ef9fab6ca6651ff171ae435e9",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-nhs-leaflet-historical-context",
+    "requirement": "g11-hist-res-written-historical-context",
+    "objective": "Соотнести письменное свидетельство с 1945 года до начала XXI века с историческими обстоятельствами его создания.",
+    "section": "121.5.6.6",
+    "clause_search_phrase": "соотносить информацию письменного источника с историческим контекстом",
+    "physical_pdf_page": 2861,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+    "historical_sources": [
+      {
+        "title": "National Archives: архивная листовка и контекст её распространения",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-topic/health-and-welfare/nhs-posters-and-leaflets/"
+      },
+      {
+        "title": "National Archives: разворот листовки мая 1948, PDF p. 15",
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-beveridge-report.pdf#page=15"
+      }
+    ],
+    "candidate_digest": "f079195dd5ae6290fa7b76fca8443442c3eaa8446581cdf13ea2f57fc889827c",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-festival-poster-author-context",
+    "requirement": "g11-hist-res-monument-author-context",
+    "objective": "Установить автора и обстоятельства создания памятника 1945–2022 годов либо обосновать, чего для атрибуции не хватает.",
+    "section": "121.5.6.3",
+    "clause_search_phrase": "характеризовать обстоятельства их создания",
+    "physical_pdf_page": 2859,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2859",
+    "historical_sources": [
+      {
+        "title": "РГБ: экземпляр плаката 1957, запись 01008009803",
+        "url": "https://search.rsl.ru/ru/record/01008009803"
+      }
+    ],
+    "candidate_digest": "e90f313c57935bc0460c01de782753bd93f54ef55cfd4a4aa1ee6540ed703c96",
+    "ref": "2070e8b"
+  },
+  {
+    "artifact": "g11-history-practice-swiss-referendum-data-display",
+    "requirement": "g11-hist-res-historical-data-representation",
+    "objective": "Представить исторические данные с 1945 года до начала XXI века в подходящей форме: таблице, схеме, графике или диаграмме.",
+    "section": "121.5.6.8",
+    "clause_search_phrase": "представлять историческую информацию в виде таблиц",
+    "physical_pdf_page": 2863,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2863",
+    "historical_sources": [
+      {
+        "title": "Федеральный архив Швейцарии: избирательная реформа 1971, материалы голосования",
+        "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"
+      },
+      {
+        "title": "Федеральное статистическое ведомство Швейцарии: официальный итог, PDF p. 11",
+        "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/15864379/master#page=11"
+      }
+    ],
+    "candidate_digest": "e4d1a24d61dcd2b5b8038801ec9c2ca5af198afb4fbafa41351aefea42be6aa7",
+    "ref": "2070e8b"
+  }
+]

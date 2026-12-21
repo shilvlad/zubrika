@@ -1,0 +1,521 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "b584176f6b65781d758bd83549786346757ff58b",
+  "items": [
+    {
+      "requirement": "g10-russian-content-noun-gender",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.3",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.3"
+      },
+      "objective": "Выбирать нормативную форму согласуемого слова с учётом рода существительного в изученном трудном случае.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-memo-cabinet-gender",
+      "candidate_hash": "c6aee3584b128acf7bffb6131c1def614c663f3e49cbc1f80f532ffeb1211fb4",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-noun-number",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.3",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.3"
+      },
+      "objective": "Выбирать нормативную форму числа существительного в изученном трудном случае.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-lab-shift-noun-number",
+      "candidate_hash": "efd86e17105cd4aaf5b1b1df07ea8627acc92aed085ac6ba825542fd730dd06d",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-noun-case",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.3",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.3"
+      },
+      "objective": "Выбирать нормативную падежную форму существительного в изученном трудном случае.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-kit-travel-noun-case",
+      "candidate_hash": "162638a43038a2e6985984d51be79198dfb75808276443d215bf8de52e3f07a9",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-cardinal-usage",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.5",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.5"
+      },
+      "objective": "Употреблять нормативную форму количественного числительного в изученном контексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-inventory-number-inflection",
+      "candidate_hash": "c67f393d7d2ccdd8d781294536d517214dcc13f6a2d5a762604ed388b6c43592",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-ordinal-usage",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.5",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.5"
+      },
+      "objective": "Употреблять нормативную форму порядкового числительного в изученном контексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-archive-shelf-ordinal",
+      "candidate_hash": "77b63c9ca1aadab6be30f2e8e521c1a383090f5552500a61903f8972efdc18cd",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-third-person-pronoun",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.6",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.6.6"
+      },
+      "objective": "Выбирать нормативную форму личного местоимения третьего лица в изученной синтаксической позиции.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-courtyard-third-person-forms",
+      "candidate_hash": "5780b7ce508d4d8a06337dbb415f48ce4dc531c443edaab491a246d1091a3e8b",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-hard-soft-separators",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.7.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          25,
+          25
+        ],
+        "reference": "19.6.7.2"
+      },
+      "objective": "Выбирать разделительный ъ либо ь в изученном слове.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-expo-separators",
+      "candidate_hash": "a01154c2c0edec3156961ce59b84cbe5082c5b959ce1aafea7380f6bbd929b38",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-word-order-repair",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.2"
+      },
+      "objective": "Исправлять порядок слов в предложении, устраняя искажение смысла или двусмысленность.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-practice-staircase-word-order",
+      "candidate_hash": "1e490981c7af50bc1a0bebc1b720c4d88f90d6badeb5b2e766862eb3970e4a15",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-predicate-indeclinable-agreement",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.2"
+      },
+      "objective": "Согласовывать сказуемое с подлежащим, выраженным заимствованным несклоняемым существительным.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-practice-window-indeclinable-predicate",
+      "candidate_hash": "e5b18a675bdb8c98ef72910520ece7a5f0f9d0e2c2a607a3c07084dab7f97b39",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-introductory-punctuation",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.4.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "locator": {
+        "paragraph_index": 4,
+        "pdf_pages": [
+          27,
+          27
+        ],
+        "reference": "19.7.4.2"
+      },
+      "objective": "Расставлять знаки при вводной конструкции в изученном контексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "artifact": "g11-russian-practice-forecast-introductory-word",
+      "candidate_hash": "398830b93c3f8011d7453b5a3cb5099157f1220226f034f06fb973f6e0b10e28",
+      "file": "practice-drafts.json",
+      "method": "rubric",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g10-russian-content-winged-saying",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.4.5",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          24,
+          24
+        ],
+        "reference": "19.6.4.5"
+      },
+      "objective": "Распознавать изученное крылатое выражение в контексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "artifact": "g10-russian-content-closed-cranich-winged-line",
+      "candidate_hash": "b04d8ca7ff842b32f31cd0560dd0e1fcf8980136a4e8a4a9a356b4a5273167ed",
+      "file": "batches/russian-grade10-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "И. А. Крылов, «Лебедь, Щука и Рак»: строка из общественного достояния. Четыре рамочных контекста авторские."
+    },
+    {
+      "requirement": "g10-russian-content-public-talk-argument-types",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.8.4",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 1,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.6.8.4"
+      },
+      "objective": "Различать изученные виды аргументации в публичном выступлении.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g10-russian-content-closed-greenhouse-three-arguments",
+      "candidate_hash": "1d99fd12d891d2468593bc78937dbbb1b6b69e9e08ce637c0398068f894ae0b7",
+      "file": "batches/russian-grade10-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-parallelism",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать синтаксический параллелизм в тексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-rainyard-parallel-clauses",
+      "candidate_hash": "3248d9e44b7ca1598a2982c13ad68747198abc701bf6fa3a5a6eaac116871473",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-question-answer-structure",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать вопросно-ответную форму изложения в тексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-poster-question-with-answer",
+      "candidate_hash": "5cf3c709134c02ed80505e08ff37d35f5346bdff6c9d8239d2998630bf21623d",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-anaphora",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать анафору по повтору в начале соотносимых фрагментов.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-workshop-anaphora",
+      "candidate_hash": "b1dd233c2b5098009f6bee79208f156e57f4ca0c5d37a49f01d0f993eedb143e",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-rhetorical-question",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать риторический вопрос в контексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-lighthouse-rhetorical-question",
+      "candidate_hash": "75ecb9ec53ae2f4620d0ca27dbae89161dd4d0bd9ce146a8d60fdf892b17f73b",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-polysyndeton",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать выразительное многосоюзие в тексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-attic-polysyndeton",
+      "candidate_hash": "76f50b24bde7c8e0e54ce1f08bdb02346d640441c0aa5847665cea4913241431",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-asyndeton",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать выразительное бессоюзие в тексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-doorway-asyndeton",
+      "candidate_hash": "7c0fc77ab38f4dfaa67bd2a3c9bbd384f23acb0eaf3cb5a1809c79c0b1b80400",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    },
+    {
+      "requirement": "g11-russian-content-antithesis",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "locator": {
+        "paragraph_index": 2,
+        "pdf_pages": [
+          26,
+          26
+        ],
+        "reference": "19.7.3.1"
+      },
+      "objective": "Распознавать антитезу по выраженному противопоставлению в тексте.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-room-antithesis",
+      "candidate_hash": "36eaac2b56efc2ebcc796ce1aa1dc8668e3ce8726af6e4a8bee7eee17ee9f44d",
+      "file": "batches/russian-grade11-morphology-rhetoric-short.json",
+      "method": "independent-check",
+      "stimulus": "Оригинальный учебный текст; не нормативный источник."
+    }
+  ]
+}

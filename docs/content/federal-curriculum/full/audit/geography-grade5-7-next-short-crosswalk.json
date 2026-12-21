@@ -76,7 +76,7 @@
       "section": "152.8.4",
       "physical_pdf_page": 4883,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
-      "artifact_sha256": "06b0b18d092335bf1948b919d5e43a601688d9f58ab09666400e48fd2856fde4"
+      "artifact_sha256": "2d72b61d4318a88e959e888ffa2be537cb37cb142d99f3295e98aad611201bc5"
     },
     {
       "artifact": "g6-geography-next-short-result-weather-climate",
@@ -98,7 +98,7 @@
       "section": "152.8.4",
       "physical_pdf_page": 4884,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
-      "artifact_sha256": "db161eb6ce5b35eeb25b0d18ba5302ef546b998ae16912f8cb101bdaefdf33ed"
+      "artifact_sha256": "c524cff67c86573c662bddea2ff60d659868c36170f313333d5a0e692e4556ca"
     },
     {
       "artifact": "g6-geography-next-short-result-tides-cause",
@@ -153,7 +153,7 @@
       "section": "152.5.1.4",
       "physical_pdf_page": 4867,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
-      "artifact_sha256": "249c99a08bbd3f6a8cfa78339410f8fcc3a24e314190058999b7556d401f345e"
+      "artifact_sha256": "dadbb83cf4d554e42294b29583f5d72f4205c7cbbb2534853dee2a23810854b3"
     },
     {
       "artifact": "g7-geography-next-short-result-economic-activity-types",
@@ -164,7 +164,7 @@
       "section": "152.8.5",
       "physical_pdf_page": 4886,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
-      "artifact_sha256": "2af6ee6a3d3ad81d080f5559fafbb5e9fa318e26faa41c337043fdcb9cb99232"
+      "artifact_sha256": "f96f3803dd75b1e64993b73612c8cc5f9cbc6632bd15db48930a98ffee372404"
     },
     {
       "artifact": "g5-geography-practice-next-short-graticule",
