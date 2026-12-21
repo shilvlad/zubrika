@@ -165,6 +165,73 @@
       "section": "152.8.7",
       "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
       "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-objects",
+      "sha256": "ce9b70934717f0ce9b5905e89dab9939c413d38184938ceb25d7c06538e2248f",
+      "requirement": "g5-geo-result-objects",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "source_urls": []
+    },
+    {
+      "artifact": "g5-geography-knowledge-next1204-result-methods",
+      "sha256": "ecdcf8903074696139e910bc9c4f9e4c99c2b33fea1eb9f9cf13fdc1e1b2b9a8",
+      "requirement": "g5-geo-result-methods",
+      "section": "152.8.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-result-atmospheric-structure",
+      "sha256": "4f8dabe5581f8fbe88143b06e5004ef1495c14a11f3efffe00687acaf0072c38",
+      "requirement": "g6-geo-result-atmospheric-structure",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": [
+        "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere",
+        "https://spaceplace.nasa.gov/mesosphere/en/"
+      ]
+    },
+    {
+      "artifact": "g6-geography-knowledge-next1204-result-breeze-monsoon",
+      "sha256": "5c08f1a3ee318d51cb63879382a84010dfa80747ab012ea88e7fb1072031f8a2",
+      "requirement": "g6-geo-result-breeze-monsoon",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": [
+        "https://www.noaa.gov/jetstream/ocean/sea-breeze",
+        "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon"
+      ]
+    },
+    {
+      "artifact": "g7-geography-knowledge-next1204-result-language-classification",
+      "sha256": "d73b0d05ef01e585fbc819b5266bca241b08c7b40aac74df7c8c5e243de3cd45",
+      "requirement": "g7-geo-result-language-classification",
+      "section": "152.8.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "source_urls": []
+    },
+    {
+      "artifact": "g8-geography-knowledge-next1204-result-air-mass-effects",
+      "sha256": "db2b46d9d65599753f76cbf6d5302158f47d10de99ada07985ff68f95dd20a81",
+      "requirement": "g8-geo-result-air-mass-effects",
+      "section": "152.8.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4888",
+      "source_urls": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next1204-result-unesco-examples",
+      "sha256": "1e40fc55c13ceb6a85f9c0833c950a805de84c9ec746a36c863cbd1c09954466",
+      "requirement": "g9-geo-result-unesco-examples",
+      "section": "152.8.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "source_urls": [
+        "https://whc.unesco.org/en/statesparties/ru/",
+        "https://whc.unesco.org/en/list/754/",
+        "https://whc.unesco.org/en/list/1023/",
+        "https://whc.unesco.org/en/tentativelists/5113/"
+      ]
     }
   ]
 }
