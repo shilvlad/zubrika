@@ -1,0 +1,218 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-mathematics-practice-3162-zeroes-as-axis-crossings",
+      "artifact_sha256": "4eac41c24557d93019f70bc3bfec76ab707d5b5d34ac40ef5ac236b027c28910",
+      "section": "111.7.4.1.3",
+      "requirement": "g10-math-algebra-result-function-zeroes",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2470, §111.7.4.1.3. Нули −3, 2, точки (−3;0), (2;0); пересечение (0;−6), и 0 не ноль функции, так как значение не равно 0.",
+      "editorial_model_sha256": "e6227fcb8f231826e77ac960cc8562f3e6a221148152828fdbd8450be8e317c3",
+      "worked_solution": [
+        "Из (x+3)(x−2)=0 следуют x=−3 и x=2, других нет. На Ox ордината 0, поэтому точки (−3;0) и (2;0). На Oy абсцисса 0, f(0)=−6, значит, точка (0;−6). Нулём функции было бы то значение x, при котором f(x)=0, так что 0 не является нулём этой функции."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-absolute-and-horizontal-graph",
+      "artifact_sha256": "fbc74f35efbc5db4096697f05ab9bd5761e106e78d147b968c48d9a8e0c0a226",
+      "section": "111.7.4.1.3",
+      "requirement": "g10-math-algebra-result-graph-solve-equation",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2470, §111.7.4.1.3. Приватный график геометрически корректен: вершина (1;1), прямая y=3 и пересечения (−1;3),(3;3). Проверен единый шаг 42 px по обеим осям. Задание самодостаточно и требует, чтобы ученик построил оба графика; закрытая иллюстрация ответа не нужна ученику.",
+      "editorial_model_sha256": "520f267dab0fd6ce9da5519e9419825f6f796d63638539408ef20a4e76e6bfd7",
+      "worked_solution": [
+        "На чертеже строим ломаную: левый луч проходит через (−1;3), (0;2), (1;1); правый — через (1;1), (2;2), (3;3). Ветви продолжаются соответственно влево и вправо, вершина (1;1). На том же единичном масштабе прямая y=3 горизонтальна и пересекает каждый луч один раз.",
+        "Точки пересечения: (−1;3) и (3;3), по их абсциссам получаем x=−1 и x=3. Ордината 3 — общее значение обеих функций, а не ещё один корень (хотя одно из решений случайно тоже равно 3)."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g10-basic-3162-absolute-and-horizontal-graph.svg",
+        "sha256": "3fbdcda688a2ea8ad0baf6ef2230dae4bd025da581b4b5ee3247b19b92b159c4",
+        "source_model_path_alias": "private-model-graphs/absolute-and-horizontal-graph.svg"
+      }
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-inverse-square-draw-and-read",
+      "artifact_sha256": "1e5d2ddda12468a9abd54c6de870077aff96f8620f50ea0b12ddbef1a94d1cbe",
+      "section": "111.7.4.1.3",
+      "requirement": "g10-math-algebra-result-build-read-integer-power-graph",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2470, §111.7.4.1.3. Приватный график подтверждён: шесть точно нанесённых точек, обе ветви отдельно, положительные ординаты и асимптотическое поведение. Решения y=1: ±1, x=0 исключён. Ученик строит собственный график из формулы, без доступа к иллюстрации решения.",
+      "editorial_model_sha256": "28f9607a2af8ca94d7fe7c0576090de5f0a362dcf4cc77d06946653b55caf50f",
+      "worked_solution": [
+        "y=1/x² существует при x≠0. В порядке заданных x ординаты: 1/4, 1, 4, 4, 1, 1/4. На эскизе удобно видеть обе ветви на поле x от −3 до 3 и y от 0 до 5 с единичным масштабом; это лишь окно отображения.",
+        "Ветви лежат в I и II четвертях, симметричны относительно Oy. При приближении к Oy поднимаются без границы, при движении от Oy опускаются к Ox, но не касаются ни одной из осей. На уровне y=1 видны (−1;1) и (1;1), то есть x=−1 или 1."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g10-basic-3162-inverse-square-draw-and-read.svg",
+        "sha256": "a2d4c8e78239e441cb9c4879a6db24e998727cdc4a05d512e31cd80a973c891c",
+        "source_model_path_alias": "private-model-graphs/inverse-square-draw-and-read.svg"
+      }
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-cuboid-intersect-parallel-skew",
+      "artifact_sha256": "6f336fba72e628310f7d6c05b813a47c7e787cd519af7ecb337878dc7cbe2734",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-relative-lines",
+      "physical_pdf_pages": [
+        2476,
+        2476
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2476",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2476, §111.8.4.1. AB и B₁C₁ лежат на разных параллельных гранях и имеют непараллельные направления: скрещиваются. AB∥D₁C₁; AB и BC пересекаются в B. Три случая различены.",
+      "editorial_model_sha256": "e0745bc7ffa9204d7198319aa6d25e6637963c72558ffe34a3126445ad2e38d1",
+      "worked_solution": [
+        "AB и B₁C₁ лежат в разных параллельных плоскостях оснований, поэтому не пересекаются; их направления различны, потому что B₁C₁∥BC, а AB⊥BC. Значит, AB и B₁C₁ скрещиваются.",
+        "AB∥DC, DC∥D₁C₁, поэтому AB∥D₁C₁; они различны. AB и BC имеют общую точку B и пересекаются."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-line-plane-three-cases",
+      "artifact_sha256": "8e82065f39bdc91816dc0de69c8846cedbf2ce82fb234066cff63e8d1667d187",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-relative-line-plane",
+      "physical_pdf_pages": [
+        2476,
+        2476
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2476",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2476, §111.8.4.1. BD лежит в нижней плоскости по двум точкам; A₁C₁ параллельна ей по нахождению в отдельной параллельной верхней плоскости; B₁D имеет ровно одну общую точку D, поскольку B₁ не лежит в плоскости.",
+      "editorial_model_sha256": "2a15297b641ba5fff02f3efc3070cbd0b451cfe7e967748f1ea16b0697442338",
+      "worked_solution": [
+        "BD лежит в плоскости нижней грани, так как B и D в этой плоскости. A₁C₁ лежит в плоскости верхней грани, параллельной и не совпадающей с плоскостью нижней; общих точек нет, значит, прямая параллельна нижней плоскости.",
+        "B₁D проходит через D нижней грани, но B₁ принадлежит параллельной верхней грани и не лежит в нижней плоскости. Следовательно, пересечение — ровно D."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-solid-convexity-segment-test",
+      "artifact_sha256": "fa0daf358367c5fb83efc8a55656750708beb5d46beff541159928fe3c54bac5",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-convex-classification",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Для I отрезок сохраняет координатные диапазоны. Для II обе точки (3;1;1) и (1;3;1) допустимы, середина (2;2;1) вне обоих компонентов; невыпуклость строго установлена.",
+      "editorial_model_sha256": "59194e24f6bacbed816c07f928910b82a04ca5a550fdf33a841ce0741c552422",
+      "worked_solution": [
+        "Все координаты точек отрезка между двумя точками I лежат между одноимёнными координатами концов, поэтому остаются в заданных диапазонах. I выпукло.",
+        "Для II можно взять P=(3;1;1) в первом ящике и Q=(1;3;1) во втором. Их середина (2;2;1) не принадлежит ни первому (y>1), ни второму (x>1). Значит, II невыпукло."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-sort-prisms-by-sides-and-base",
+      "artifact_sha256": "94249043acf712f4d2273ea4f87b2708af0cf93a5ef992c217d6767645e33980",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-prism-classification",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Боковые рёбра призмы параллельны, поэтому перпендикулярность одного достаточна. I прямая треугольная, II наклонный параллелепипед, III прямоугольный параллелепипед. Признаки описывают разные свойства.",
+      "editorial_model_sha256": "ef74ad056543a4aac744320ea7b9f6f715a8baa8510ba61480c43b94f26eefa4",
+      "worked_solution": [
+        "Боковые рёбра призмы параллельны, поэтому перпендикулярность одного основанию характеризует прямую призму. I и III прямые, II наклонная.",
+        "Призма с основанием-параллелограммом является параллелепипедом. У I основание треугольное, это не параллелепипед. II — наклонный параллелепипед. Основание III прямоугольник, то есть частный случай параллелограмма; III — прямоугольный параллелепипед."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-inner-to-center-of-face",
+      "artifact_sha256": "08197728e47e4acdbee4357eae92617cbeb9b023633a174be3c85096483f23a5",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-distance-between-points",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Ортогональная проекция центра верхней грани — центр нижней K. AK=½√(6²+8²)=5, MK=12, MK⊥AK, AM=√169=13 см.",
+      "editorial_model_sha256": "dd6688701111500d98363152d48e86e8fe09f89c088025b140a5dcf572fca9d2",
+      "worked_solution": [
+        "Проекция M — центр K нижней грани: соответствующие вершины проецируются друг на друга, а середина диагонали верхнего основания проецируется в середину AC. Длина AC=√(6²+8²)=10 см, поэтому AK=5 см. MK=AA₁=12 см и MK перпендикулярен плоскости ABCD, следовательно, MK⊥AK.",
+        "Из прямоугольного треугольника AKM: AM=√(5²+12²)=13 см."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-edge-to-base-equal-legs",
+      "artifact_sha256": "b20daf11beb672baa9704646f284f7dfb70f78d71cc94ea5e4ddf1d90e9efa53",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-angle-line-plane",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Проекция прямой AT — AH, треугольник AHT прямоугольный при H, равнокатетный, угол TAH=45°. Отражение T в α сохраняет оба катета и величину угла.",
+      "editorial_model_sha256": "0eeec288cbd491e849c6a90ca25d8f9b342888d1e1e94782f3ece8c351059f57",
+      "worked_solution": [
+        "Проекция T — H, A проецируется в себя, поэтому проекция AT — AH. Угол между прямой и плоскостью — меньший угол ∠TAH. TH⊥α, значит, TH⊥AH. Катеты AH и TH равны 7 см, поэтому ∠TAH=45°.",
+        "При отражении T относительно α длины TH и AH не меняются, как и острый угол в новом прямоугольном треугольнике; выбор стороны не влияет."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-planes-through-common-axis",
+      "artifact_sha256": "338725832fdfe16c9d7b1274f5d63ad0256be6faa14789be4bbf00d070689ab3",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-angle-between-planes",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. α и β различны, общая прямая — Ox. Плоскость x=0 перпендикулярна ей; OC и OB — линии сечения. Проекция C на OB (0;3;0) даёт равные катеты 3, отсюда меньший угол 45°.",
+      "editorial_model_sha256": "96db5901814ef1e18b46dbe82ece4800fb690a45ccd651c82198b9d28808cf8c",
+      "worked_solution": [
+        "Плоскости различны: C не в α, поскольку z(C)=3, а все точки α имеют z=0. Их общая прямая OA — ось Ox. Прямые OB и OC проходят через O и лежат в плоскости x=0, перпендикулярной Ox, поэтому они обе перпендикулярны OA.",
+        "В сечении x=0 ортогональная проекция C на линию OB — P=(0;3;0), OP=PC=3. Прямоугольный треугольник OPC равнобедренный, поэтому меньший угол ∠BOC=∠POC=45°."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-obtuse-dihedral-halfplane-choice",
+      "artifact_sha256": "ea6c392066f2de357b4f7e471c1a66c8882c32b45ab40f47a0ed3412e1d9b539",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-measure-dihedral-angle",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Оба луча перпендикулярны ребру в O и лежат в указанных полуплоскостях; cos∠AOB=(9+9−27)/18=−½, величина 120°. 60° потребовало бы сменить направление одного луча и, следовательно, грань.",
+      "editorial_model_sha256": "a4068fe8d8c4ce22672c6fdce4f26de8dc023a433578b03840d7e17e41802050",
+      "worked_solution": [
+        "Лучи OA и OB лежат в соответствующих полуплоскостях, проходят через одну точку ребра и перпендикулярны ребру. Поэтому ∠AOB — линейный угол. По теореме косинусов cos∠AOB=(9+9−27)/18=−1/2, откуда ∠AOB=120°.",
+        "Для двух полных прямых меньший угол 60° получается, если поменять направление одного луча. Такой луч уже не лежит в выбранной полуплоскости соответствующей грани; это не мера заданного двугранного угла."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3162-triangular-container-material-total",
+      "artifact_sha256": "6ded2c949a44d5037de9feff378cd452cd233c4c10470724bf8c5193deafd60e",
+      "section": "111.8.4.1",
+      "requirement": "g10-math-geometry-result-prism-surface",
+      "physical_pdf_pages": [
+        2477,
+        2477
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2477",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2477, §111.8.4.1. Гипотенуза 13, периметр основания 30; боковая площадь 9·30=270 см². Каждое основание имеет площадь 30 см², всего 330 см².",
+      "editorial_model_sha256": "1268fef8ec719c0f64846bc3c28cd6d61765cb804565d1decb2ff6414fe7b075",
+      "worked_solution": [
+        "Гипотенуза √(5²+12²)=13 см, периметр 30 см. Боковые грани прямой призмы — три прямоугольника со сторонами 9 см и 5, 12, 13 см соответственно. Их суммарная площадь 30·9=270 см².",
+        "Одно основание имеет площадь 5·12/2=30 см². Полная площадь 270+2·30=330 см²."
+      ]
+    }
+  ]
+}

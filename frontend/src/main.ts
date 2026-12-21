@@ -367,6 +367,23 @@ createApp({
       void loadPractice();
     });
     onUnmounted(()=>{++practiceGeneration;});
+    function practicePrompt(prompt:string){
+      // Some source exercises use a text graph. Keep it literal and aligned
+      // rather than wrapping it as prose; do not interpret it as HTML.
+      const blocks=[...prompt.matchAll(/^```(?:text)?[\t ]*\r?\n([\s\S]*?)^```[\t ]*(?=\r?\n|$)/gm)];
+      if(!blocks.length)return h("p",{class:"open-practice-prompt"},prompt);
+      const parts=[];
+      let offset=0;
+      for(const block of blocks){
+        const body=prompt.slice(offset,block.index).replace(/^\r?\n|\r?\n$/g,"");
+        if(body)parts.push(h("p",{class:"open-practice-prompt"},body));
+        parts.push(h("pre",{class:"open-practice-diagram",tabindex:0,"aria-label":"Текстовая схема"},block[1].replace(/\r?\n$/,"")));
+        offset=block.index+block[0].length;
+      }
+      const rest=prompt.slice(offset).replace(/^\r?\n/,"");
+      if(rest)parts.push(h("p",{class:"open-practice-prompt"},rest));
+      return h("div",{class:"open-practice-stimulus"},parts);
+    }
     function openPracticePanel(){
       return h("section",{class:"assessment open-practice","aria-labelledby":"open-practice-title","aria-busy":practiceBusy.value},[
         h("h2",{id:"open-practice-title"},"Открытые задания"),
@@ -376,7 +393,7 @@ createApp({
         !practiceRows.value.length&&!practiceBusy.value&&!practiceError.value?h("p","Пока нет утверждённых открытых заданий."):null,
         ...practiceRows.value.map(task=>h("article",{class:"test-feedback",key:task.id+":"+task.version},[
           h("h3",practiceKinds[task.kind]),
-          h("p",{class:"open-practice-prompt"},task.prompt),
+          practicePrompt(task.prompt),
           ...practiceAttachments(task.id,task.attachments).map(file=>h("p",{class:"hint",key:file.href},[
             h("a",{href:file.href,download:file.filename},file.label),
             file.hasAttribution?[" · ",h("a",{href:worksheetAttribution},"Источники карты и лицензия")]:null
