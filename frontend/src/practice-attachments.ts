@@ -54,6 +54,9 @@ const files=[
   ["history-g8-hogarth-looms-met.jpg", "g8-history-practice-visual3047-hogarth-workshop", "Скачать: Гравюра Уильяма Хогарта, лист 1 серии о двух учениках, 1747. (The Met, JPEG)"],
   ["history-g8-rowlandson-tea-met.jpg", "g8-history-practice-visual3047-three-tea-source-types", "Скачать: А. Офорт Томаса Роулендсона по Сэмюэлу Коллингсу, 1786. (The Met, JPEG)"],
   ["history-g8-export-teacup-met.jpg", "g8-history-practice-visual3047-three-tea-source-types", "Скачать: Б. Музейная фотография фарфоровой чашки, 1785–1800. (The Met, JPEG)"],
+  ["g7-canada-climate-worksheet.jpg", "g7-geography-practice-map3047-compare-january-july-canadian-transect", "Скачать карту и климатический профиль юга Канады (JPEG)"],
+  ["g7-canada-climate-worksheet.jpg", "g7-geography-practice-map3047-climate-map-climatogram-two-canadian-airports", "Скачать карту и климатический профиль юга Канады (JPEG)"],
+  ["g7-pacific-seismic-volcano-worksheet.jpg", "g7-geography-practice-map3047-read-cascadia-and-japan-seismic-pairs", "Скачать карты сейсмичности и вулканов Каскадии и Японии (JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

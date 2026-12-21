@@ -484,5 +484,34 @@
     "section": "150.8.3.5.4",
     "prompt_sha256": "0963cbb0ed28f3e49bdf21d495d07d7055d0d24791e97d701d832c0a9e509e39",
     "editorial_asset_review_required": true
+  },
+  "g7-canada-climate-worksheet.jpg": [
+    {
+      "id": "g7-geography-practice-map3047-compare-january-july-canadian-transect",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "prompt_sha256": "bf8565c151defbb2791cc2c1240cbe16547e75fe970190df310fb14c9c33b164",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g7-geography-practice-map3047-climate-map-climatogram-two-canadian-airports",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5.1.3",
+      "prompt_sha256": "2561847959050e487884f297bbcdfeeaebdb0e5e7a27ad5af1fec0f427836392",
+      "editorial_asset_review_required": true
+    }
+  ],
+  "g7-pacific-seismic-volcano-worksheet.jpg": {
+    "id": "g7-geography-practice-map3047-read-cascadia-and-japan-seismic-pairs",
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.5.3.2",
+    "prompt_sha256": "15e2bfc2a30805d0816eababc94e46af32e0bb016a791074e3a42035295bf69b",
+    "editorial_asset_review_required": true
   }
 }

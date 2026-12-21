@@ -1,0 +1,144 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-physics-advanced-practice-3098-gallery-cart-return-graph",
+      "artifact_sha256": "00e8c0afd89a82596e445f736f5dd5bea8ed50dc037496a0eb1c55451634277c",
+      "section": "154.3.3",
+      "requirement": "g7-phy-adv-c-154-3-3-kinematic-description",
+      "physical_pdf_pages": [
+        5008,
+        5009
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5009",
+      "review_notes": "Символьный график находится в ученическом тексте и дополнен всеми вершинами. Модель отдельно не опубликована; серверного или внешнего вложения не требуется.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5009"
+      ],
+      "editorial_model_sha256": "1a44be7b36dfcf758b0c0fb50ea363e32bb9fe251bf1b63d906fd5ed9c6b1fa3",
+      "worked_solution": [
+        "По отрезкам тележка проходит 6+0+4=10 м, конечная координата 2 м даёт Δx=+2 м. v_ср.пут=10/6=5/3 м/с. Горизонтальный отрезок 2–4 с означает покой.",
+        "От 4 до 6 с vₓ=(2−6)/2=−2 м/с. Проекция относительно подвижной сетки v′ₓ=−2−0,50=−2,50 м/с, то есть влево."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-door-handle-from-observation",
+      "artifact_sha256": "b7c0d09927057fd1017888c47443fbe09a6516dd7ed467a7182728c476d780f4",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-03-real-world-abstraction",
+      "physical_pdf_pages": [
+        5027,
+        5027
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5027",
+      "review_notes": "Образец фактически преобразует наблюдение в новую расчётную задачу и решает её, не предлагая реального действия с дверью. Допустимы иные согласованные параметры.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5027"
+      ],
+      "editorial_model_sha256": "30ddf910b46ea415d1818d72ed96210b9909708559d29ed3ef93d628ae417051",
+      "worked_solution": [
+        "Например: при том же моменте 3 Н·м сравни силу, направленную перпендикулярно плоскости двери в точках 0,30 и 0,60 м от оси. F₁=10 Н, F₂=5 Н. Существенны расстояние до оси и направление силы; окраска и рисунок на ручке не входят в уравнение."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-two-path-model-falsifiable",
+      "artifact_sha256": "371b769f9c19aa4e82e403e8ea8bc495e6c98ad236e000adab54392f80acbd09",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-09-hypothesis",
+      "physical_pdf_pages": [
+        5028,
+        5028
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5028",
+      "review_notes": "Порог применён правильно, оба исхода различимы и модельные, не предлагается ставить или выполнять опыт.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5028"
+      ],
+      "editorial_model_sha256": "6d12a7840d42713995dfc0d6a04bf117d1215b22becf831a144542fe1a71dd17",
+      "worked_solution": [
+        "Пример: при одинаковых фишке, начальной скорости и горизонтальности грубая дорожка уменьшает время до остановки минимум на 0,20 с. Если времена 1,20 и 1,55 с (грубая и гладкая), разность 0,35 с поддерживает гипотезу. Если 1,42 и 1,50 с, разность 0,08 с её не поддерживает, хотя направление совпало."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-fixed-block-museum-diagram-description",
+      "artifact_sha256": "5d361a6f07e321f541941a0ac90cd1536b5e5e674ba360b1f1da0b72b7f05d36",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-15-technology-principles",
+      "physical_pdf_pages": [
+        5028,
+        5028
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5028",
+      "review_notes": "В модели правильно указано изменение направления и отсутствие выигрыша. Термин «выбрать» лучше пояснять как удлинение свободной ветви, но направление и расстояние уже выражены однозначно; устройство не собирается и груз не подвешивается.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5028"
+      ],
+      "editorial_model_sha256": "650e367594ac64a761f4127a84130e723ff9e2f45fd6db024765deca89ba25fd",
+      "worked_solution": [
+        "В модели блок неподвижен, предмет поддерживает одна вертикальная ветвь с натяжением 4 Н. На свободном конце модуль силы также 4 Н. Когда подвешенный конец укорачивается на 0,20 м, другие 0,20 м приходится выбрать движением свободного конца вниз. Выигрыша в силе нет, меняется направление действия."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-carry-folder-as-group-choice",
+      "artifact_sha256": "12cf4a2e32bc5f3354a0998ebbd0b38830e8c797429801b90cb19902f42a0666",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-17-safety-environment",
+      "physical_pdf_pages": [
+        5028,
+        5029
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029",
+      "review_notes": "Обоснование выводится только из указанных карточек; модель не превращает его в гарантию или самостоятельную проверку скольжением.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029"
+      ],
+      "editorial_model_sha256": "0b75d92382fe10cafb26ebab5fe95473406ebb027de341fae8cb351849ef3e6a",
+      "worked_solution": [
+        "А лучше по данным карточки: чтобы нога не скользила, горизонтальная сила трения покоя должна оставаться ниже максимума, который у А больше при прочих равных. Это не гарантия — подошва, локальная грязь или резкий шаг меняют условия."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-storage-cart-record-table",
+      "artifact_sha256": "a3e104ed30cb5bc7b83127a3ead4a7a4e0da24ca98b7f71a3f32e2fad9d39532",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-19-source-transform",
+      "physical_pdf_pages": [
+        5029,
+        5029
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029",
+      "review_notes": "В редакторской модели есть настоящая четырёхстрочная таблица и обе короткие заметки; заявлений об эксперименте нет.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029"
+      ],
+      "editorial_model_sha256": "73cc0a5b90aae9d8c77722c897d0a78410f220d56ec909f11fea2bdf2ee67152",
+      "worked_solution": [
+        "Время считаем с начала журнала, координату — от входа вдоль коридора.",
+        "| t, с | x, м |\n|---:|---:|\n| 0 | 2 |\n| 4 | 6 |\n| 7 | 6 |\n| 10 | 3 |",
+        "Одинаковы координаты при t=4 и 7 с. Записанные точки не показывают траекторию между ними."
+      ]
+    },
+    {
+      "artifact": "g7-physics-advanced-practice-3098-two-source-model-lever-report",
+      "artifact_sha256": "a61a996f3f4760246eda9571f1fb93c18ccc480cd60999a40a2f26e16c6a75c8",
+      "section": "154.6.4.1",
+      "requirement": "g7-phy-adv-r-20-write-report",
+      "physical_pdf_pages": [
+        5029,
+        5029
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029",
+      "review_notes": "Пять предложений отделяют наблюдение в готовой модели от двух изданий; отчёт не утверждает опыт. Факты обоих учебных источников проверены; при недоступности прямого HTTPS GSU краткий пересказ уже в условии, а официальный параллельный материал подтверждает формулу.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5029",
+        "https://openstax.org/books/college-physics/pages/9-2-the-second-condition-for-equilibrium",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/torq.html",
+        "https://hyperphysics.phy-astr.gsu.edu/hbase/torq2.html"
+      ],
+      "editorial_model_sha256": "87c9f897a0b141d1bc4e5dd23b9013714179c94d447f1ca61fc2bb2150d2bb5f",
+      "worked_solution": [
+        "В двух модельных записях я увидел одинаковую силу 2 Н и плечи 0,10 и 0,30 м. В OpenStax плечо определяется как перпендикулярное расстояние от оси до линии действия силы, поэтому в обеих записях указанные расстояния применимы. Из формулы HyperPhysics я вычислил моменты 0,20 и 0,60 Н·м. При неизменной силе и указанном направлении второе плечо даёт втрое больший момент, но для другого угла сравнение требует заново найти плечо. Это вывод по готовой модели, не по поставленному мной опыту."
+      ]
+    }
+  ]
+}

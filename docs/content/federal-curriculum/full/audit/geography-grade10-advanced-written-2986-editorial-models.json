@@ -167,6 +167,64 @@
       "independent_source_urls": [],
       "editorial_model_sha256": "a5fe0bceac8271e44b842bfb575c217183bc3fd749d6868398ba7c175401edbd",
       "model_answer": "По происхождению А и Б речные: на обеих есть речные наносы; В на водоразделе сложена коренными породами. А затапливается сейчас, Б — нет, у В нет прямого наблюдения, хотя по положению речное затопление маловероятно. Плоскость общая, для разделения нужны положение относительно реки, возраст наносов и факты паводков."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-country-resource-capital",
+      "artifact_sha256": "49110a0483871773f84b662f3d561ed7ff44e1da06c7952149661fa7f4d8e578",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-country-resource-capital",
+      "physical_pdf_pages": [
+        3112,
+        3112
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3112",
+      "review_notes": "USGS MCS 2025 p69/p115: Cu 190000/5300 тыс. т; Li 9300000/49000 т. 2024 10-K Albemarle, Chile lithium operations, прямо указывает крайне редкие осадки, высокую испаряемость и концентрацию литиевого рассола солнечным испарением; SQM подтверждает эксплуатацию рассолов того же Салара. Это как раз фактор технологической доступности, а не круговое объяснение. В модели точно ограничен вывод: облегчена подготовка сырья, весь запас не становится автоматически доступен.",
+      "independent_source_urls": [
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=69",
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=115",
+        "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-chile.pdf#page=5",
+        "https://www.sec.gov/Archives/edgar/data/909037/000090903725000020/sqm-20241231.htm",
+        "https://www.sec.gov/Archives/edgar/data/915913/000091591325000026/alb-20241231.htm"
+      ],
+      "editorial_model_sha256": "7227b9bb2f6da1edf8ea721babbeecb822412a07311ee1138d127decba850ba3",
+      "model_answer": "Чили осваивает два металлических ресурса: 5,3 млн т добытой меди при оценке запасов 190 млн т и 49 тыс. т лития при запасах 9,3 млн т. Оценки добычи относятся к 2024 году. На Салар-де-Атакама редкие осадки и интенсивное испарение позволяют концентрировать литиевый рассол в солнечных бассейнах: вода уходит, доля солей растёт. Это облегчает этап подготовки сырья, но не гарантирует извлечения всего запаса."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-compare-development",
+      "artifact_sha256": "12d44c2148450016b828d35d5f451a41a7bb3d809ff73a8c9bd4e87a33e2c176",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-compare-development",
+      "physical_pdf_pages": [
+        3116,
+        3116
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3116",
+      "review_notes": "Первичная таблица 1 Human Development Report 2025: Казахстан 0,837/74,4/30989 и Коста-Рика 0,833/80,8/23417; оценки 2023, GNI per capita в международных долларах по ППС 2021. 80,8−74,4=6,4 и 30989/23417≈1,32335. Образец теперь явно сохраняет обе временные метки/ППС и не выводит причину долголетия из дохода.",
+      "independent_source_urls": [
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_Tables_1-7.pdf",
+        "https://hdr.undp.org/data-center/human-development-index"
+      ],
+      "editorial_model_sha256": "7737ac8935382c860ee2c89c7d426ac8333f82fcd2ed336ac872401ba3cd018e",
+      "model_answer": "Сравниваем данные 2023 года, душевой ВНД в международных долларах по ППС 2021 года. ИЧР почти одинаков: 0,837 и 0,833. Душевой ВНД Казахстана выше примерно в 1,32 раза, но ОПЖ Коста-Рики выше на 6,4 года. Это не опровергает композитный индекс: он учитывает доход, образование и долголетие. Пример показывает, что сравнение только по одному показателю скрывает разнонаправленные различия."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-russia-other-production-role",
+      "artifact_sha256": "e07c42f4182e5f158652fd74e035bd48d250975e05f07b2f49cb0be85cd07ff1",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-russia-other-production-role",
+      "physical_pdf_pages": [
+        3114,
+        3114
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3114",
+      "review_notes": "Worldsteel 2025 за календарный 2024: Россия 71,0 млн т, 5-я; Индия 149,4; мир 1885, предварительное 70,7 за тот же год. USDA FAS December 2026 Grain: World Markets and Trade, phys p17, Wheat Production/Local Marketing Years 2024/25: Россия 81,600, Индия 113,292, мир 799,000 тыс. т. Доли 3,7666% и 10,2128%; соотношения Индия/Россия 2,1042 и 1,3884. Агропродукт и промтовар реально включены, нет смешения периодов, точного ранжирования пшеницы или выводов об экспорте.",
+      "independent_source_urls": [
+        "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2025/",
+        "https://worldsteel.org/media/press-releases/2025/december-2024-crude-steel-production-and-2024-global-totals/",
+        "https://apps.fas.usda.gov/PSDOnline/Circulars/2026/12/Grain.pdf#page=17"
+      ],
+      "editorial_model_sha256": "65ea8acb0d317752ec64f198208ed80c04fb9ee8ede587b72348c9980469977a",
+      "model_answer": "Сырая сталь: 71,0 ÷ 1885 ≈ 3,8% в 2024 году, Россия пятая; Индия выпустила примерно в 2,1 раза больше. Пшеница: 81,6 ÷ 799,0 ≈ 10,2% в 2024/25, Индия произвела примерно в 1,4 раза больше. Доля России выше в пшенице, но этот ряд относится к местным маркетинговым годам. Числа 70,7 и 71,0 относятся к одному году и разным выпускам. Данные не показывают экспорт."
     }
   ]
 }

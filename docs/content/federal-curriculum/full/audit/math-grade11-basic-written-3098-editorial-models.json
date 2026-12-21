@@ -1,0 +1,261 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g11-mathematics-practice-3098-roots-and-inverse-exponents",
+      "artifact_sha256": "448a3711415b56d61b3f2ec3fd41f04e3f6e8acebf47acdd087dac7d53539463",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-transform-powers",
+      "physical_pdf_pages": [
+        2471,
+        2471
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2471",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2471, §111.7.4.2.2. Начальная область x>0: квадратный корень даёт x≥0, кубический в знаменателе исключает 0. Степень 1/2+2−1/3=13/6 и 64^(13/6)=8192.",
+      "editorial_model_sha256": "cc84d19bc8453b50fbe1114c9026f433801b161b7d41d58b116d6891dfa65b22",
+      "worked_solution": [
+        "Из √x следует x≥0; ∛x=0 только при x=0, поэтому область x>0. Для положительного x: x^(1/2+2−1/3)=x^(13/6). При x=64=2⁶ получаем 2¹³=8192."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-equal-bases-with-variable",
+      "artifact_sha256": "3b50c5ac0ed4d9c1b33b9a7a9f0eac835ff9b25f81a4959e60dbcc1c680d36d2",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-solve-exponential-equation",
+      "physical_pdf_pages": [
+        2471,
+        2471
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2471",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2471, §111.7.4.2.2. Возрастающее основание 2 обеспечивает равносильность; показатели 2x+2 и 6−3x, x=4/5, подстановка даёт общий показатель 18/5.",
+      "editorial_model_sha256": "02dceef228919ed7ebc609668f0fa7234cdb0b3208a9b975a4fd3cbfb2b87adb",
+      "worked_solution": [
+        "Пишем 2^(2x+2)=2^(6−3x). Функция 2^t строго возрастает, значит, 2x+2=6−3x, откуда x=4/5. В обеих частях подставленный показатель при основании 2 равен 18/5; других решений нет."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-combine-and-retain-domain",
+      "artifact_sha256": "83754856ea9506e15e43e7c6b83a68296fda9ca0e7b1dddc0dc1132ed80afd09",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-transform-logarithms",
+      "physical_pdf_pages": [
+        2471,
+        2471
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2471",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2471, §111.7.4.2.2. Основание 5>0 и ≠1. Исходная область x>1, одной записи log₅((x+4)/(x−1)²) — x>−4, x≠1; преобразование не расширяет исходную область.",
+      "editorial_model_sha256": "5b069666b0524d0aceba1d62db07968cea4ea2fd8c5c889ab03b2a9d0ea38886",
+      "worked_solution": [
+        "Основание 5 положительно и не равно 1. Требуются x+4>0 и x−1>0, вместе x>1. Свойства степени аргумента и частного дают log₅((x+4)/(x−1)²). Отдельно этот логарифм определён при x>−4 и x≠1 (знаменатель положителен всюду, кроме 1). Исходное равенство действует только при x>1."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-stationery-order-count-and-cost",
+      "artifact_sha256": "1342f3f61efe266558467c09670cfa5bdecbe91954b54b12a8f4fb134a3d0397",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-apply-linear-system",
+      "physical_pdf_pages": [
+        2471,
+        2471
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2471",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2471, §111.7.4.2.2. Система суммы и цены даёт 9 блокнотов, 8 папок, 17 предметов и 1720 руб., оба количества допустимы.",
+      "editorial_model_sha256": "dabc2a9c606d31c8712a8558554eeb231df51377342ff918c3cc9ec00a07a1bc",
+      "worked_solution": [
+        "Пусть b — число блокнотов, p — число папок. Система b+p=17, 120b+80p=1720. Вычитаем 80(b+p)=1360 из второго равенства: 40b=360, b=9, p=8. Проверка: 9+8=17, 1080+640=1720; оба количества целые неотрицательные."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-rational-system-common-root",
+      "artifact_sha256": "249db6e160903bbe3378c6fe4dcb52e7c65b79fcf2259ca45021add2586034ef",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-solve-rational-equation-system",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. Первая строка — тождество на ℝ∖{2}; вторая при x≠−3 имеет корень 2. Этот корень запрещён в первой, пересечение пусто.",
+      "editorial_model_sha256": "bb5a6ebff561fcc68af6e9d5f6f48f6ef35cf2bda97dd46a9a9ae72a88fd71a4",
+      "worked_solution": [
+        "При x≠2 первая дробь равна x+2 и уравнение верно для всех x, кроме 2. При x≠−3 вторая дробь равна x−3; уравнение даёт x=2, этот корень допустим именно во второй строке. Пересечение ℝ∖{2} и {2} пусто, поэтому система не имеет решений."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-rational-union-local-holes",
+      "artifact_sha256": "7988db74bf8f9883e5b136a4f96097a3c356e2d66eb711ff8d29149a6b023f00",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-solve-rational-equation-alternatives",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. Первая ветвь с x≠1 даёт 3, вторая с x≠3 даёт 1, потому ответ {1;3}; неопределённость другой ветви не исключает корень.",
+      "editorial_model_sha256": "3ad1ff0415c5180f48e744246caa203bd89114850984c194f54e050118404bed",
+      "worked_solution": [
+        "В первой ветви x≠1, дробь равна x+1, откуда x=3. Во второй x≠3, дробь равна x+3, откуда x=1. Оба корня допустимы в своей ветви. Для совокупности достаточно одной выполненной ветви, поэтому ответ {1;3}, несмотря на то что каждый корень запрещён в другой ветви."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-intersect-two-sign-sets",
+      "artifact_sha256": "59447953090105da1a3dab9c1e7cd5cde235212bfc01adf254088077c90bc103",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-solve-rational-inequality-system",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. Первая строка (−∞;−1)∪[4;∞), вторая (2;5); пересечение [4;5), нуль первой дроби при 4 допускается, 5 запрещено.",
+      "editorial_model_sha256": "15bb50649cd83d9e752b59c4aab990d884e033aa74006a2a0b72d4d494173ada",
+      "worked_solution": [
+        "В первой строке критические точки −1 и 4: дробь положительна слева от −1 и справа от 4, отрицательна между; 4 включается. Множество (−∞;−1)∪[4;+∞). Во второй критические точки 2 и 5: отрицательный знак только между ними, строгое неравенство даёт (2;5). Пересечение [4;5); при 4 первая дробь равна нулю, 5 запрещено во второй."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-union-with-shared-exclusion",
+      "artifact_sha256": "abdb483d1408133b590ef5c51411f50a387fdacaa9b4dd7bb2e8fb35e17ad86d",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-solve-rational-inequality-alternatives",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. После переноса во второй строке (−x−1)/(x+2)>0 даёт (−2;−1), первая (−2;1]. Объединение (−2;1], полюс исключён без умножения на неизвестный знак.",
+      "editorial_model_sha256": "c4108c526359d48b3da17941d459e967187f1efda326cdad99a0c700e103f075",
+      "worked_solution": [
+        "При x≠−2 первая дробь отрицательна между −2 и 1 и положительна вне промежутка; в 1 она нулевая. Первая ветвь даёт (−2;1]. Во второй переносим 1 влево: (−x−1)/(x+2)>0. Критические точки −2 и −1; знак положителен только между ними, поэтому решение (−2;−1). Эта ветвь содержится в первой; итог (−2;1]."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-digital-proofing-service-expression",
+      "artifact_sha256": "1d414a1b5f72bdf396898669807678b82f82aa51a87dfe3ff42efe922049a0ee",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-context-expression",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. 28,8n+235 руб. сохраняет обе добавки без скидки, скидка только на тираж; при n=10 523 руб.",
+      "editorial_model_sha256": "d476a83f9e6fcfeba418abe65e737b239411beca4d9f9d2fecbcf1be8d511fcd",
+      "worked_solution": [
+        "При натуральном n общая стоимость в рублях 0,80·36n+180+55=28,8n+235. Первое слагаемое — стоимость тиража после скидки, далее макет и проба. При n=10 это 288+235=523 рубля."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-tray-book-sections-balance",
+      "artifact_sha256": "ce8aff6e0d8a4ad4824db7839dd9c27fdd9594411ca0101f5f1469025773660b",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-context-equation",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. Начальные 8 и 16, после переноса 13 и 11. x+5=(2x−5)+2, перенос возможен, направление разности сохранено.",
+      "editorial_model_sha256": "75e1c97577ac8fc1beb3dcf6d33e6d845da27c428c0c7441460253a32cead23d",
+      "worked_solution": [
+        "Пусть x — исходное число снизу; сверху 2x. После переноса снизу x+5, сверху 2x−5. Получаем x+5=(2x−5)+2, откуда x=8. Было 8 и 16; стало 13 и 11. Перенос пяти возможен, разность 2 в пользу нижней полки."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-minimum-whole-days-plan",
+      "artifact_sha256": "184c91c3f715f039b44d28a36fc92615d25e90856366b7f458cfec531a51ad87",
+      "section": "111.7.4.2.2",
+      "requirement": "g11-math-algebra-result-context-inequality",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.2. При целом n≥0 необходимо 18+24n≥148, минимум 6 следующих дней. Пять дают 138 (<148), затем достаточно 10 страниц.",
+      "editorial_model_sha256": "326b6f406449feadc0ef8ed15b45529958e9caceb3422e76579174938c0dfffe",
+      "worked_solution": [
+        "При целом n≥0 необходимо 18+24n≥148, то есть n≥130/24. Минимум n=6. За пять следующих дней можно прочитать лишь 138 страниц вместе с первым днём, за шесть — до 162; в шестой после первого достаточно 10 страниц."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-tangent-through-point-and-axis",
+      "artifact_sha256": "5bfabae5b98066d470c3b476e18b9231d8848eea5a8d9ea546bb8c1279a7d921",
+      "section": "111.7.4.2.4",
+      "requirement": "g11-math-algebra-result-derivative-geometric-meaning",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.4. f(2)=1, f′(2)=3, y=3x−5, пересечение (0;−5). Абсцисса 2 фиксирует местный наклон в точке касания.",
+      "editorial_model_sha256": "87be52eab44d4477f67ba7cbe5984e37640525700efad5be415f067c79233f2a",
+      "worked_solution": [
+        "f(2)=1, f′(x)=2x−1 и f′(2)=3. Производная в абсциссе точки касания даёт наклон этой касательной. Поэтому y−1=3(x−2), то есть y=3x−5. При x=0 получаем пересечение (0;−5)."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-instantaneous-rate-vs-interval",
+      "artifact_sha256": "38668cc0acb54a7a0e609b9816b80c5f1d0c9e44ef5b09950da4740858ca3328",
+      "section": "111.7.4.2.4",
+      "requirement": "g11-math-algebra-result-derivative-physical-meaning",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.4. s′(2)=11 см/с и Δs/Δt=15 см/с по s(4)=44, s(2)=14. На данном интервале s′>0, поэтому знак/разворот не создаёт двусмысленности между путевой средней и средней по координате.",
+      "editorial_model_sha256": "70f93a79b18e168d65f14b6cb79c2015050c287bc7be9d1b08a1429d9aadf573",
+      "worked_solution": [
+        "s′(t)=4t+3, поэтому мгновенная скорость 11 см/с. s(4)=44 см, s(2)=14 см, средняя скорость (44−14)/(4−2)=15 см/с. Первое число описывает один момент, второе — весь интервал."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-exp-cos-ln-at-pinned-arguments",
+      "artifact_sha256": "e5787097c7b7b8160b3c01c09158b69a2f3ba4540b3a61a63de6a64cfc559265",
+      "section": "111.7.4.2.4",
+      "requirement": "g11-math-algebra-result-derivative-elementary",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.4. Верны формулы и значения: 1, −1, 1/2. Домен ln x указан как x>0, косинус в радианах.",
+      "editorial_model_sha256": "54636d1c45fd22c51c755d8a1c891c3c620f42ed5a3c6ca911416fb7512ad4bd",
+      "worked_solution": [
+        "f′(x)=eˣ, f′(0)=1. g′(x)=−sin x, g′(π/2)=−1. При x>0 h′(x)=1/x, h′(2)=1/2."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-antiderivative-cos-and-power-point",
+      "artifact_sha256": "f8ae0d88da8b2e09f4932f72cef6168d473773a2ac38ae03182075d2b3cd7fba",
+      "section": "111.7.4.2.4",
+      "requirement": "g11-math-algebra-result-antiderivative-elementary",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.4. Все первообразные x³+2sin x+C на ℝ, из точки C=4; обратное дифференцирование и подстановка подтверждают ответ.",
+      "editorial_model_sha256": "b8e6536abb6f3afec6feff5386fefb421c8abcaaaf0b5ffa13a6a4546b5001af",
+      "worked_solution": [
+        "Все первообразные имеют вид x³+2sin x+C. Из F(0)=4 получаем C=4. Для F(x)=x³+2sin x+4 дифференцирование даёт 3x²+2cos x, а F(0)=4."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-practice-3098-differentiate-sum-at-positive-input",
+      "artifact_sha256": "b001423c3e4de7e168fc86c964b855a7d7c5b977ade06087da6b028faded0c0c",
+      "section": "111.7.4.2.4",
+      "requirement": "g11-math-algebra-result-derivative-sum",
+      "physical_pdf_pages": [
+        2472,
+        2472
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2472",
+      "review_notes": "ФОП СОО PDF34, физ. с. 2472, §111.7.4.2.4. При x>0 верно применено правило суммы: 6x², 1/(2√x), 0; теперь явным образом записано f′(x)=6x²+1/(2√x). f′(4)=96+1/4=385/4. Ученический объект и цель не менялись.",
+      "editorial_model_sha256": "b1a149c99141d632db490c622c81ffb60395d3830e0474f211be4b100ddc4cb9",
+      "worked_solution": [
+        "При x>0: (2x³)′=6x², (√x)′=1/(2√x), (−5)′=0. По правилу производной суммы f′(x)=6x²+1/(2√x) при x>0. Подставляем x=4: f′(4)=96+1/4=385/4."
+      ]
+    }
+  ]
+}

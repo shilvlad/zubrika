@@ -1,0 +1,794 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g8-history-fop-3073-field-to-factory",
+      "requirement": "g8-hist-content-industrial-capitalism",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.2",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "physical_pdf_pages": [
+        4715,
+        4715
+      ],
+      "clause_search_phrase": "Аграрная и",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "fact_sources": [
+        {
+          "title": "US National Park Service, The Industrial Revolution in England",
+          "url": "https://home.nps.gov/articles/lowell-handbook-industrial-revolution-in-england.htm",
+          "locator": "Mechanization and factory capital in textile production"
+        },
+        {
+          "title": "UK Parliament, Enclosing the land",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland/",
+          "locator": "Agricultural improvement and changes in landholding"
+        },
+        {
+          "title": "Historic England, Historic Farmsteads East of England part 2",
+          "url": "https://historicengland.org.uk/images-books/publications/historic-farmsteads-preliminary-character-statement-east-of-england/historic-farmsteads-east-england-part2/#page=6",
+          "locator": "Winter feed crops, turnips and clover in rotations"
+        }
+      ],
+      "candidate_hash": "7d8813b33024a8702fee13825d1c39c6110e974097ecd79f060d7dd60eb8946f",
+      "artifact_sha256": "7d8813b33024a8702fee13825d1c39c6110e974097ecd79f060d7dd60eb8946f",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Различать признаки аграрной и промышленной революций и связывать их с капитализмом и разделением труда.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4715, §150.6.1.2. Севооборот относится к земледелию, машинное прядение к фабричному производству; фабричное вложение и разделение операций сохраняют нужную связь с капитализмом. NPS подтверждает механизацию, UK Parliament и Historic England — аграрный контекст.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Первое изменяет сельское хозяйство; второе показывает вложение капитала в машины и разделение фабричных операций.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-newton-to-voltaire",
+      "requirement": "g8-hist-content-enlightenment-roots",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.2",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "physical_pdf_pages": [
+        4715,
+        4715
+      ],
+      "clause_search_phrase": "Истоки европейского Просвещения.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "fact_sources": [
+        {
+          "title": "Bibliothèque nationale de France, Voltaire chronology",
+          "url": "https://candide.bnf.fr/reperes",
+          "locator": "England: Locke and Newton; spread of philosophical/scientific ideas"
+        }
+      ],
+      "candidate_hash": "7c8ebc2e759f492a55e10b94a4efc9962758b2fe626ea9ee595dbc1044c58b1c",
+      "artifact_sha256": "7c8ebc2e759f492a55e10b94a4efc9962758b2fe626ea9ee595dbc1044c58b1c",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Связывать научные открытия и рационализм со становлением Просвещения.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4715, §150.6.1.2. Хронология BnF подтверждает знакомство Вольтера в Англии с Ньютоном. Ключ связывает проверяемое научное объяснение с рационализмом, не с престолонаследием.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Она показывала, что явления природы объяснимы общими законами, которые можно обсуждать и проверять, а не только ссылкой на авторитет.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-pombal-charles-reform",
+      "requirement": "g8-hist-content-iberian-reforms",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.2",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "physical_pdf_pages": [
+        4715,
+        4715
+      ],
+      "clause_search_phrase": "Государства Пиренейского полуострова.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "fact_sources": [
+        {
+          "title": "A. Pereira, Journal of Economic History",
+          "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/opportunity-of-a-disaster-the-economic-impact-of-the-1755-lisbon-earthquake/1B56CD03A5683C8A9452DE69E871BB54",
+          "locator": "Reconstruction and Portuguese economic policies after 1755"
+        },
+        {
+          "title": "Cambridge Modern History, Spain and Portugal",
+          "url": "https://www.cambridge.org/core/books/abs/new-cambridge-modern-history/spain-and-portugal-1793-to-c-1840/301971C4286CFEDC046A912E5E5BB244",
+          "locator": "Charles III and Spanish societies; contrast with Pombal"
+        }
+      ],
+      "candidate_hash": "5892556aec0f1fd40ed955c208d3c3d523236faae70749c3f4156c22e3a482f5",
+      "artifact_sha256": "5892556aec0f1fd40ed955c208d3c3d523236faae70749c3f4156c22e3a482f5",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Характеризовать внутренние затруднения и преобразования государств Пиренейского полуострова.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4715, §150.6.1.2. Португальское восстановление и хозяйственное регулирование Помбала отделены от испанских экономических обществ. Галерея королевских коллекций подтверждает общества при Карле III, португальская институциональная публикация — координацию и регулирование торговли.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Португалия — восстановление Лиссабона и усиление регулирования торговли; Испания — распространение хозяйственных знаний через экономические общества при Карле III.",
+      "independent_supplemental_sources": [
+        "https://parc.ipp.pt/index.php/rebules/article/download/1025/481/949#page=5",
+        "https://www.galeriadelascoleccionesreales.es/en/monarch/charles-iii/d4afab34-bbd3-50fe-9e17-7befad9a18ac"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-assembly-convention-directory",
+      "requirement": "g8-hist-content-french-revolution-phases",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.3",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "physical_pdf_pages": [
+        4716,
+        4716
+      ],
+      "clause_search_phrase": "основные этапы революции.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "fact_sources": [
+        {
+          "title": "Assemblée nationale: first written Constitution",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-premiere-constitution-ecrite-francaise",
+          "locator": "1791 monarchy with legislative assembly"
+        },
+        {
+          "title": "Assemblée nationale: abolition of monarchy",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/journee-insurrectionnelle-parisienne-abolition-de-la-royaute",
+          "locator": "Convention abolition of monarchy, 1792"
+        },
+        {
+          "title": "Assemblée nationale: Constitution of Year III",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/constitution-de-l-an-iii-le-directoire",
+          "locator": "1795 separation of legislative councils and executive Directory"
+        }
+      ],
+      "candidate_hash": "1e6d30839ac405d58dbfed4536928f55745a7b8ed180e2aa48d21d462f0cdd8a",
+      "artifact_sha256": "1e6d30839ac405d58dbfed4536928f55745a7b8ed180e2aa48d21d462f0cdd8a",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Упорядочивать ключевые политические этапы Французской революции и различать их институты.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4716, §150.6.1.3. Документы Ассамблеи подтверждают конституционную монархию 1791, упразднение монархии Конвентом 1792 и Директорию с двухпалатным законодательством 1795.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Конституционная монархия и собрание → республика и Конвент → два законодательных совета и Директория.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-qing-and-edo-art",
+      "requirement": "g8-hist-content-eastern-arts",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.4",
+      "locator": {
+        "reference": "150.6.1.4",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4717,
+          4717
+        ]
+      },
+      "physical_pdf_pages": [
+        4717,
+        4717
+      ],
+      "clause_search_phrase": "Культура стран Востока в XVIII в.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4717",
+      "fact_sources": [
+        {
+          "title": "The Met, Wall panel with poetic scenery of autumn",
+          "url": "https://www.metmuseum.org/art/collection/search/897908",
+          "locator": "Qianlong imperial workshop and court arts"
+        },
+        {
+          "title": "The Met, Suzuki Harunobu, Two Ladies",
+          "url": "https://www.metmuseum.org/art/collection/search/54863",
+          "locator": "Edo multicolor nishiki-e print"
+        }
+      ],
+      "candidate_hash": "5004bbdd8eb6aaa64c9d65eea332dd0d9b1fa1e3aea82f34d8661d04891805c6",
+      "artifact_sha256": "5004bbdd8eb6aaa64c9d65eea332dd0d9b1fa1e3aea82f34d8661d04891805c6",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Сопоставлять примеры культуры стран Востока XVIII века.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4717, §150.6.1.4. Оба музейных каталожных номера проверены: 897908 китайская придворная панель Цяньлуна, 54863 “Two Ladies” Харунобу — цветная ксилография на бумаге, Япония Эдо. Это сравнение описаний, а не просмотр учащимся изображений.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Панель Цяньлуна — китайское придворное декоративное искусство; лист Харунобу — цветная японская печатная графика эпохи Эдо.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-census-to-tax-unit",
+      "requirement": "g8-hist-content-poll-tax",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.2",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "physical_pdf_pages": [
+        4718,
+        4718
+      ],
+      "clause_search_phrase": "Введение подушной подати.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Указ Петра I от 26 июня 1724",
+          "url": "https://www.prlib.ru/item/394459",
+          "locator": "ПСЗ т.7 №4533, подушный сбор"
+        },
+        {
+          "title": "Президентская библиотека, Указ Петра I от 20 января 1724",
+          "url": "https://www.prlib.ru/item/388531",
+          "locator": "Свидетельство мужских душ; налоговая единица"
+        }
+      ],
+      "candidate_hash": "0751a712b49018764a8b0f5a3439f551e3c4ac43162d230807cb3d46b055015a",
+      "artifact_sha256": "0751a712b49018764a8b0f5a3439f551e3c4ac43162d230807cb3d46b055015a",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Связывать подушную подать с ревизией населения и изменением налоговой нагрузки.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4718, §150.6.2.2. Январский указ 1724 года подтверждает учёт мужских душ и ставку с души; сравнение хозяйств касается только числа облагаемых, не всей семьи.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "При подушном расчёте больший список облагаемых мужчин означает больший сбор; для этого ревизия должна была установить число таких лиц.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-planned-neva-capital",
+      "requirement": "g8-hist-content-petersburg-capital",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.2",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 12,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "physical_pdf_pages": [
+        4718,
+        4718
+      ],
+      "clause_search_phrase": "Санкт-Петербург - новая столица.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: как создавали Петербург",
+          "url": "https://www.prlib.ru/news/1336055",
+          "locator": "Столичные учреждения, застройка, ассамблеи и городской быт"
+        }
+      ],
+      "candidate_hash": "9c1ac57ce826e57fa9ae840c3b66d0131749e1ea809b18714ecbccf350f82a3d",
+      "artifact_sha256": "9c1ac57ce826e57fa9ae840c3b66d0131749e1ea809b18714ecbccf350f82a3d",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Объяснять значение новой столицы и распознавать особенности её ранней городской среды.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4718, §150.6.2.2. Сенат и учреждения перенесены, а планы и каменная застройка относятся к организационному облику города; подтверждается Президентской библиотекой.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Государственный центр у Балтики: сюда перемещались учреждения, одновременно город застраивали по планам и развивали набережные.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/news/1881680"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-assembly-civic-culture",
+      "requirement": "g8-hist-content-assemblies",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.2",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 15,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "physical_pdf_pages": [
+        4718,
+        4718
+      ],
+      "clause_search_phrase": "Ассамблеи, балы",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: как создавали Петербург",
+          "url": "https://www.prlib.ru/news/1336055",
+          "locator": "Столичные учреждения, застройка, ассамблеи и городской быт"
+        }
+      ],
+      "candidate_hash": "e794bb56c8aac7dfd987cd2f9f8b62fba6bdc9e3b696edc27323a2096cd62268",
+      "artifact_sha256": "e794bb56c8aac7dfd987cd2f9f8b62fba6bdc9e3b696edc27323a2096cd62268",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Объяснять значение ассамблей и других новых форм публичного и дворянского общения.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4718, §150.6.2.2. Русский музей описывает ассамблеи как новую светскую практику, связанную в том числе с участием женщин; карточка разумно ограничивает её придворной и дворянской средой.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Они давали дворянской среде светское пространство для общения женщин и мужчин, но не принимали государственные решения.",
+      "independent_supplemental_sources": [
+        "https://rusmuseumvrm.ru/online_resources/art_gallery/petr_i/index.php?lang=ru&mp2=1&p=0&page=1&ps=500&show=alpha&t=829"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-council-conditions-1730",
+      "requirement": "g8-hist-content-privy-council-conditions",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.3",
+      "locator": {
+        "reference": "150.6.2.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4719,
+          4719
+        ]
+      },
+      "physical_pdf_pages": [
+        4719,
+        4719
+      ],
+      "clause_search_phrase": "Создание Верховного тайного совета.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4719",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: Кондиции Анны Иоанновны",
+          "url": "https://www.prlib.ru/item/797540?mode=full",
+          "locator": "Архивный документ, политические ограничения 1730 г."
+        },
+        {
+          "title": "Президентская библиотека: документы о царствовании Анны",
+          "url": "https://www.prlib.ru/news/1309370",
+          "locator": "Отказ от кондиций, восстановление самодержавия"
+        }
+      ],
+      "candidate_hash": "dcbad7f7237adc92b8bba994435219b8e14ab05392184189ae2af5c62aa5e10b",
+      "artifact_sha256": "dcbad7f7237adc92b8bba994435219b8e14ab05392184189ae2af5c62aa5e10b",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Различать роль Верховного тайного совета и попытку ограничить монархию условиями приглашения Анны Иоанновны.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4719, §150.6.2.3. Кондиции предложены существующими членами Совета, подписаны при приглашении и затем отвергнуты. Каталог документа и архивный обзор подтверждают различие органа и несостоявшегося устойчивого порядка.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Совет был органом управления; «Кондиции» пытались сделать его согласие обязательным для решений монарха, но не стали устойчивым порядком.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-estate-rights-and-enlightenment",
+      "requirement": "g8-hist-content-catherine-nobility",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.4",
+      "locator": {
+        "reference": "150.6.2.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4719,
+          4719
+        ]
+      },
+      "physical_pdf_pages": [
+        4719,
+        4719
+      ],
+      "clause_search_phrase": "Особенности Просвещенного абсолютизма в России.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4719",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: Жалованные грамоты 1785",
+          "url": "https://www.prlib.ru/history/619213",
+          "locator": "Права и собрания дворян, городские категории"
+        },
+        {
+          "title": "Президентская библиотека: манифест об Уложенной комиссии",
+          "url": "https://www.prlib.ru/node/619840",
+          "locator": "Назначение комиссии, выбор депутатов, Наказ"
+        }
+      ],
+      "candidate_hash": "98a9b94026831598557d4ab9b850bdb1ea6e758f4e32fa8cea8bb2c9544f0811",
+      "artifact_sha256": "98a9b94026831598557d4ab9b850bdb1ea6e758f4e32fa8cea8bb2c9544f0811",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Объяснять, как сословные привилегии дворян сочетались с практикой просвещённого абсолютизма.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4719, §150.6.2.4. Различены идеи «Наказа» и сословные права дворян по грамоте, ни один из документов не передал самодержавную власть выборным органам.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Попытка совершенствовать законы по идеям Просвещения сочеталась с сохранением самодержавия и закреплением отдельных прав дворян.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-three-catherine-measures",
+      "requirement": "g8-hist-content-catherine-early-reforms",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.4",
+      "locator": {
+        "reference": "150.6.2.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4719,
+          4720
+        ]
+      },
+      "physical_pdf_pages": [
+        4719,
+        4719
+      ],
+      "clause_search_phrase": "Внутренняя политика Екатерины II.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4719",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: Екатерина II",
+          "url": "https://static.prlib.ru/site_zemskiy_sobor/EkaterinaII.html",
+          "locator": "Секуляризация, ликвидация гетманства, созыв комиссии"
+        },
+        {
+          "title": "Президентская библиотека: манифест об Уложенной комиссии",
+          "url": "https://www.prlib.ru/node/619840",
+          "locator": "Назначение комиссии, выбор депутатов, Наказ"
+        }
+      ],
+      "candidate_hash": "74be31a4e3fd99caa31df1703c8ad9e9cde98d434bf82031ef3fd425892fe99b",
+      "artifact_sha256": "74be31a4e3fd99caa31df1703c8ad9e9cde98d434bf82031ef3fd425892fe99b",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Разграничивать секуляризацию, изменение управления Гетманщиной и деятельность Уложенной комиссии.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4719, §150.6.2.4. Архивный обзор Екатерины и манифест о Комиссии подтверждают три разных объекта: церковные владения, управление Гетманщиной, проект нового Уложения. Составление проекта не выдано за принятие свода.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Секуляризация — церковные земли; упразднение гетманства — областное управление; Уложенная комиссия — проект законов.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-new-district-centres",
+      "requirement": "g8-hist-content-catherine-provinces",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.4",
+      "locator": {
+        "reference": "150.6.2.4",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4720,
+          4720
+        ]
+      },
+      "physical_pdf_pages": [
+        4720,
+        4720
+      ],
+      "clause_search_phrase": "Губернская реформа. Увеличение числа",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4720",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: губернская реформа 1775",
+          "url": "https://www.prlib.ru/history/619731",
+          "locator": "Деление на губернии и уезды, центры, дворянские институты"
+        },
+        {
+          "title": "Президентская библиотека: Жалованные грамоты 1785",
+          "url": "https://www.prlib.ru/history/619213",
+          "locator": "Права и собрания дворян, городские категории"
+        }
+      ],
+      "candidate_hash": "c1a5241f67da44fa6ffaf077f7952c8605a095e33090486eff1365b5597135e4",
+      "artifact_sha256": "c1a5241f67da44fa6ffaf077f7952c8605a095e33090486eff1365b5597135e4",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Связывать губернскую реформу, рост числа уездных городов и дворянские институты самоуправления.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4720, §150.6.2.4. Музейное исследование Коврова подтверждает специальный выбор поселений под уездные города. Правильный вариант связывает центры управления и уровни дворянских собраний.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Новые уезды требовали центров, часть поселений стала городами, а дворянские собрания действовали на губернском и уездном уровнях.",
+      "independent_supplemental_sources": [
+        "https://museum-murom.ru/scientific-work/materialy-konferencij-muzeya/konferenciya-uvarovskie-chteniya/uvarovskie-chteniya-viii/monyakova-kak-selo-kovrovo-stalo-gorodom"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-expedition-to-academic-publication",
+      "requirement": "g8-hist-content-science-eighteenth",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.5",
+      "locator": {
+        "reference": "150.6.2.5",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4721,
+          4721
+        ]
+      },
+      "physical_pdf_pages": [
+        4721,
+        4721
+      ],
+      "clause_search_phrase": "Российская наука в XVIII в. Академия наук",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: учреждение Академии наук",
+          "url": "https://www.prlib.ru/history/1942708",
+          "locator": "Основание и научная работа"
+        },
+        {
+          "title": "Президентская библиотека: организация Второй Камчатской экспедиции",
+          "url": "https://www.prlib.ru/history/619199",
+          "locator": "Экспедиционные результаты и академическая картография"
+        },
+        {
+          "title": "Президентская библиотека: Описание Земли Камчатки",
+          "url": "https://www.prlib.ru/node/434710",
+          "locator": "Первичное академическое издание труда Крашенинникова"
+        }
+      ],
+      "candidate_hash": "3b3f515135bcc5fb2670c579a34295adf18b5da63f308a87d74eeed3249bca75",
+      "artifact_sha256": "3b3f515135bcc5fb2670c579a34295adf18b5da63f308a87d74eeed3249bca75",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Объяснять роль Академии наук, учёных и экспедиций в исследовании страны.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4721, §150.6.2.5. Экспедиционный сбор сведений, полевые исследования Крашенинникова и академическая публикация разделены. Президентская библиотека подтверждает учреждение экспедиции, академические издания и отдельную картографическую работу Академии.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Экспедиции собирали новые сведения, Крашенинников изучал Камчатку, Академия публиковала результаты в книгах и картах.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/item/394137",
+        "https://www.prlib.ru/section/1983902"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-ministry-plan-council",
+      "requirement": "g8-hist-content-alexander-reforms",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.6",
+      "locator": {
+        "reference": "150.6.2.6",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4721,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4721,
+        4721
+      ],
+      "clause_search_phrase": "М.М. Сперанский и его деятельность.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: Манифест об учреждении министерств",
+          "url": "https://www.prlib.ru/item/426747",
+          "locator": "РГИА, Ф.1329 Оп.1 Д.252, лл.74–86"
+        },
+        {
+          "title": "Президентская библиотека: план Сперанского",
+          "url": "https://www.prlib.ru/item/357574",
+          "locator": "Введение к Уложению государственных законов; проект 1809"
+        },
+        {
+          "title": "Президентская библиотека: Сперанский",
+          "url": "https://www.prlib.ru/history/618936",
+          "locator": "Частичное осуществление: Государственный совет и реорганизация министерств"
+        }
+      ],
+      "candidate_hash": "c806780268e23988f7c406dc201d6b1e76fbc3aa82c5f52242f6789cca027036",
+      "artifact_sha256": "c806780268e23988f7c406dc201d6b1e76fbc3aa82c5f52242f6789cca027036",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Объяснять цели ранних преобразований Александра I и основные идеи проектов Сперанского.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4721, §150.6.2.6. Манифест об учреждении министерств и план Сперанского — акты разного статуса; учреждение Государственного совета реализовало лишь часть замысла. Ключ отделяет 1802, 1809 и 1810.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Министерства организовали управление по ведомствам; Сперанский предложил более широкий план разделения функций; Государственный совет реализовал часть преобразований.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g8-history-fop-3073-finland-and-poland-institutions",
+      "requirement": "g8-hist-content-alexander-autonomies",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.6",
+      "locator": {
+        "reference": "150.6.2.6",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4722,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "Финляндского и Царства Польского в составе Российской империи.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека: Великое княжество Финляндское",
+          "url": "https://www.prlib.ru/section/2205760",
+          "locator": "Прежние государственно-правовые законы и Боргоский сейм 1809"
+        },
+        {
+          "title": "Президентская библиотека: Царство Польское",
+          "url": "https://www.prlib.ru/section/2205762",
+          "locator": "Конституционная хартия 1815 и акты учреждения польских органов"
+        }
+      ],
+      "candidate_hash": "c43e30e856817c151c3b3f43dc1a409629f061409a411aa77b1b8712dcb50b47",
+      "artifact_sha256": "c43e30e856817c151c3b3f43dc1a409629f061409a411aa77b1b8712dcb50b47",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Сравнивать положение Финляндии и Царства Польского в Российской империи.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4722, §150.6.2.6. Фридрихсгамский договор в изложении Президентской библиотеки подтверждает сохранение прежних законов Финляндии; первичная хартия 1815 в Сейме подтверждает отдельное правовое устройство Польского царства. Общий монарх не означает единой конституции.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Финляндия сохраняла прежние законы; Царство Польское получило новую хартию и сейм; обе территории входили в империю.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/history/619545",
+        "https://libr.sejm.gov.pl/tek01/txt/kpol/1815-spis.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-3073-bread-privilege-representation",
+      "requirement": "g8-hist-content-french-revolution-causes",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.1.3",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "physical_pdf_pages": [
+        4716,
+        4716
+      ],
+      "clause_search_phrase": "Причины революции.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "fact_sources": [
+        {
+          "title": "Assemblée nationale: cahiers de doléances",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/reunion-des-etats-generaux-les-cahiers-de-doleances",
+          "locator": "Fiscal crisis, high bread prices, three estates"
+        },
+        {
+          "title": "Assemblée nationale constituante",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/assemblee-nationale-constituante",
+          "locator": "Privileged orders, reform difficulty, vote by head versus order"
+        },
+        {
+          "title": "Château de Versailles, Ouverture des États Généraux",
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grandes-dates/ouverture-etats-generaux",
+          "locator": "Госфинансы, созыв и обсуждение налогов в 1789 г."
+        },
+        {
+          "title": "Assemblée nationale, cahiers de doléances",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/reunion-des-etats-generaux-les-cahiers-de-doleances",
+          "locator": "Бюджетный кризис, дороговизна и требование равного налогообложения трёх сословий"
+        }
+      ],
+      "candidate_hash": "5bfa6dc37675e5353064b24ca36b288997aed9f98931e8bcfc40ad0d9d060f21",
+      "artifact_sha256": "5bfa6dc37675e5353064b24ca36b288997aed9f98931e8bcfc40ad0d9d060f21",
+      "file": "drafts/history-grade8-basic-knowledge-3073.json",
+      "objective": "Различать долгосрочные экономические, сословные и политические предпосылки Французской революции.",
+      "previous_artifact_sha256": "74a9c3b8d69b377a9c069990062905ec88d12b2b84c4d41a9f1c1e42627810ad",
+      "verification": "independent-check",
+      "evidence_kind": "card-question",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "Учебная карточка и ключ теперь отделяют многолетние финансовые трудности, устойчивые налоговые привилегии и недопредставленность третьего сословия от обострения в 1788–1789. Первичные жалобы, опубликованные Assemblée nationale, требуют не голосования по сословиям, а счёта по головам; сопровождающий материал отмечает резкое подорожание хлеба как усилитель кризиса. Versailles подтверждает финансовый мотив созыва и способность собрания решать вопрос новых налогов; историческая аргументация третьего сословия об ограниченной политической роли также представлена у Сийеса (Gallica). Ключ единственный: три дистрактора ошибочно относят одно или несколько краткосрочных явлений к долговременным или наоборот. Никаких реалий за пределами причин революции или опасных деталей.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Долгосрочно: государственный долг, налоговые привилегии и ограниченное влияние третьего сословия. Обострение: дороговизна хлеба и спор о голосовании в Генеральных штатах.",
+      "independent_supplemental_sources": [
+        "https://www.chateauversailles.fr/decouvrir/histoire/les-grandes-dates/serment-jeu-paume",
+        "https://gallica.bnf.fr/selections/fr/html/personnalites-politiques-de-la-revolution-lempire"
+      ],
+      "batch_file_sha256": "dfdc6b326bc384df8be6df6c7d4be5ea159f3932925a3deafafb6fe559f9f699",
+      "prompt_sha256": "7c1b9092feea88989f7d989c0c92c87a7771fed3658eaf63fb1d57945425a382"
+    }
+  ]
+}

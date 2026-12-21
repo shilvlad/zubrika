@@ -1,0 +1,386 @@
+{
+  "scope": "Точные модели ответов, происхождение карт и тесты локальной выдачи. Не означает публикацию, реальный зачёт или выпуск.",
+  "sources": {
+    "downloaded_inputs": {
+      "noaa-volcano-page-1": {
+        "sha256": "e27e96276fa0d13da41116b6a626a41553f5ef5295ad19e43cd0afaa60355408",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=1"
+      },
+      "noaa-volcano-page-2": {
+        "sha256": "f4e49b740aed356167c7177efb1ca118ffab53523ccf1bc94dbbc970716d5b03",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=2"
+      },
+      "noaa-volcano-page-3": {
+        "sha256": "dd69dc3169be8354fb0802974fa20bef220288406378f4907e57f5eee52e9303",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=3"
+      },
+      "noaa-volcano-page-4": {
+        "sha256": "9e4716768f1c7392d409873c699d032c734afeef17a05542c458073275c66ede",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=4"
+      },
+      "noaa-volcano-page-5": {
+        "sha256": "9bdeaab3c94bd84a0db9b96cd42cb534cb18d9c3844dd79d205030cdeb8f7d93",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=5"
+      },
+      "noaa-volcano-page-6": {
+        "sha256": "ddab0fba70aec677f87e2faf61b7d8a28c24698ebf86ee38511bfae7d7c1b950",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=6"
+      },
+      "noaa-volcano-page-7": {
+        "sha256": "68ce6cfa695fdcd0a0957dce6b2070c96ec2450048cc3f936451f0c1f6225de1",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=7"
+      },
+      "noaa-volcano-page-8": {
+        "sha256": "717b29180dfeaf2d5da33ee27ea48cd9ca0086f6dd48713cc67cf01dcd7605e4",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=8"
+      },
+      "noaa-volcano-page-9": {
+        "sha256": "03b7aea9420d48ab1061c81ea37059676eae2f9eacd01a210f9767054a73d770",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=9"
+      },
+      "cascadia-comcat": {
+        "sha256": "aad7bc6df33cbc613846a3314ac51b662d50e3971580a19e7fc08e248bbfd1de",
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2015-01-01&endtime=2024-12-31T23%3A59%3A59.999&minmagnitude=5&eventtype=earthquake&orderby=time-asc&minlatitude=41&maxlatitude=52&minlongitude=-132&maxlongitude=-118"
+      },
+      "japan-comcat": {
+        "sha256": "963432af72d74cc479e9cf00dc6b602eca313d29efdb2d1b5b9354d802170a66",
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2015-01-01&endtime=2024-12-31T23%3A59%3A59.999&minmagnitude=5&eventtype=earthquake&orderby=time-asc&minlatitude=33&maxlatitude=45&minlongitude=136&maxlongitude=151"
+      },
+      "A-JMA": {
+        "sha256": "55a444ae4d1698fef37159fdc3a495382499598da209233de8ef04621182774a",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71892&r=0&s=1&y=2026"
+      },
+      "B-JMA": {
+        "sha256": "b7de03f955bcf4421d24d8aa246195ad17e0514794376f8fd79962989d488d46",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71887&r=0&s=1&y=2026"
+      },
+      "C-JMA": {
+        "sha256": "5d5dadd632d6629aed2f8aadd4694f434c7cd239012559c8b37f819a3dd65708",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71852&r=0&s=1&y=2026"
+      },
+      "beck-v2-archive": {
+        "sha256": "bb84453d4541f1a0bc5a804ead83f483c19ce70f16a5197f6d3a7b6a63e65562",
+        "url": "https://ndownloader.figshare.com/files/61012822"
+      },
+      "Natural Earth land": {
+        "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+        "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip"
+      },
+      "Natural Earth coastline": {
+        "sha256": "640f805509b822f57f4840a2e18d9ff2412cf1cf6976124701c2789436166fde",
+        "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_coastline.zip"
+      }
+    },
+    "licenses": {
+      "Natural Earth": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "Beck; attribution required, cropped & recolored": "https://www.gloh2o.org/koppen/",
+      "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+      "JMA citation & edited data": "https://www.jma.go.jp/jma/en/copyright.html",
+      "JMA TCC notice": "https://www.data.jma.go.jp/tcc/tcc/notice.html",
+      "NOAA coordinates; see use limitations": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02135",
+      "NOAA catalog CC0": "https://catalog.data.gov/dataset/global-volcano-locations-database",
+      "USGS public domain": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
+    "version_notes": {
+      "Beck": "v2 archive SHA/MD5, historical only, exact COG source subset no resampling",
+      "JMA": "ClimateView 1991–2020 station normals; Kamloops precipitation missing and never plotted",
+      "USGS": "Only USGS network and USGS location and magnitude selections are plotted; fields latitude, longitude and unique event id. Raw download contains associated source fields; only these selected data are displayed.",
+      "NOAA": "Unique IDs, exact source page checks, volcano location flags D1–D4 and elevation>0, not submarine; absence is not evidence of no activity."
+    },
+    "included_inputs": {
+      "cascadia-usgs.csv": "aad7bc6df33cbc613846a3314ac51b662d50e3971580a19e7fc08e248bbfd1de",
+      "cascadia-volcanoes.json": "eeed5060d0cb5ac8a4a5e617e46c4bdaf0000236564f59e3b25b11baa3b818ab",
+      "figshare-v2.json": "665042cbbaeede9b0baa0b33146c1f296a6364fb5b789a37029fba0925c69bed",
+      "japan-usgs.csv": "963432af72d74cc479e9cf00dc6b602eca313d29efdb2d1b5b9354d802170a66",
+      "japan-volcanoes.json": "97e120c8cba1930af69295f17bab0d15668f19f5290358a5b7abde1659471b50",
+      "jma-station-normals.json": "f2a5231c3d28815a507c1bc07ab95ad3d329e005d39a8ab54daa0ef1399af19b",
+      "koppen-canada-1991-2020.tif": "5f4d65a3cbf0018400e59d11c979618d9988c3da4babf5f7f9a0477e7b3fb45f",
+      "koppen-legend.txt": "2ede2ad270a036cc11c31705a2c1dbf0314a8cf011fc972cd4a9665e3339e5e5",
+      "ne-50m-coastline.zip": "640f805509b822f57f4840a2e18d9ff2412cf1cf6976124701c2789436166fde",
+      "ne-50m-land.zip": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162"
+    }
+  },
+  "revised_climate_sources": {
+    "downloaded_inputs": {
+      "noaa-volcano-page-1": {
+        "sha256": "e27e96276fa0d13da41116b6a626a41553f5ef5295ad19e43cd0afaa60355408",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=1"
+      },
+      "noaa-volcano-page-2": {
+        "sha256": "f4e49b740aed356167c7177efb1ca118ffab53523ccf1bc94dbbc970716d5b03",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=2"
+      },
+      "noaa-volcano-page-3": {
+        "sha256": "dd69dc3169be8354fb0802974fa20bef220288406378f4907e57f5eee52e9303",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=3"
+      },
+      "noaa-volcano-page-4": {
+        "sha256": "9e4716768f1c7392d409873c699d032c734afeef17a05542c458073275c66ede",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=4"
+      },
+      "noaa-volcano-page-5": {
+        "sha256": "9bdeaab3c94bd84a0db9b96cd42cb534cb18d9c3844dd79d205030cdeb8f7d93",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=5"
+      },
+      "noaa-volcano-page-6": {
+        "sha256": "ddab0fba70aec677f87e2faf61b7d8a28c24698ebf86ee38511bfae7d7c1b950",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=6"
+      },
+      "noaa-volcano-page-7": {
+        "sha256": "68ce6cfa695fdcd0a0957dce6b2070c96ec2450048cc3f936451f0c1f6225de1",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=7"
+      },
+      "noaa-volcano-page-8": {
+        "sha256": "717b29180dfeaf2d5da33ee27ea48cd9ca0086f6dd48713cc67cf01dcd7605e4",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=8"
+      },
+      "noaa-volcano-page-9": {
+        "sha256": "03b7aea9420d48ab1061c81ea37059676eae2f9eacd01a210f9767054a73d770",
+        "url": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?page=9"
+      },
+      "cascadia-comcat": {
+        "sha256": "aad7bc6df33cbc613846a3314ac51b662d50e3971580a19e7fc08e248bbfd1de",
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2015-01-01&endtime=2024-12-31T23%3A59%3A59.999&minmagnitude=5&eventtype=earthquake&orderby=time-asc&minlatitude=41&maxlatitude=52&minlongitude=-132&maxlongitude=-118"
+      },
+      "japan-comcat": {
+        "sha256": "963432af72d74cc479e9cf00dc6b602eca313d29efdb2d1b5b9354d802170a66",
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2015-01-01&endtime=2024-12-31T23%3A59%3A59.999&minmagnitude=5&eventtype=earthquake&orderby=time-asc&minlatitude=33&maxlatitude=45&minlongitude=136&maxlongitude=151"
+      },
+      "A-JMA": {
+        "sha256": "55a444ae4d1698fef37159fdc3a495382499598da209233de8ef04621182774a",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71892&r=0&s=1&y=2026"
+      },
+      "B-JMA": {
+        "sha256": "b7de03f955bcf4421d24d8aa246195ad17e0514794376f8fd79962989d488d46",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71887&r=0&s=1&y=2026"
+      },
+      "C-JMA": {
+        "sha256": "5d5dadd632d6629aed2f8aadd4694f434c7cd239012559c8b37f819a3dd65708",
+        "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71852&r=0&s=1&y=2026"
+      },
+      "beck-v2-archive": {
+        "sha256": "bb84453d4541f1a0bc5a804ead83f483c19ce70f16a5197f6d3a7b6a63e65562",
+        "url": "https://ndownloader.figshare.com/files/61012822"
+      },
+      "Natural Earth land": {
+        "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+        "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip"
+      },
+      "Natural Earth coastline": {
+        "sha256": "640f805509b822f57f4840a2e18d9ff2412cf1cf6976124701c2789436166fde",
+        "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_coastline.zip"
+      }
+    },
+    "licenses": {
+      "Natural Earth": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "Beck; attribution required, cropped & recolored": "https://www.gloh2o.org/koppen/",
+      "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+      "JMA citation & edited data": "https://www.jma.go.jp/jma/en/copyright.html",
+      "JMA TCC notice": "https://www.data.jma.go.jp/tcc/tcc/notice.html",
+      "NOAA coordinates; see use limitations": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02135",
+      "NOAA catalog CC0": "https://catalog.data.gov/dataset/global-volcano-locations-database",
+      "USGS public domain": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
+    "version_notes": {
+      "Beck": "v2 archive SHA/MD5, historical only, exact COG source subset no resampling",
+      "JMA": "ClimateView 1991–2020 station normals; Kamloops precipitation missing and never plotted",
+      "USGS": "Only USGS network and USGS location and magnitude selections are plotted; fields latitude, longitude and unique event id. Raw download contains associated source fields; only these selected data are displayed.",
+      "NOAA": "Unique IDs, exact source page checks, volcano location flags D1–D4 and elevation>0, not submarine; absence is not evidence of no activity."
+    },
+    "included_inputs": {
+      "cascadia-usgs.csv": "aad7bc6df33cbc613846a3314ac51b662d50e3971580a19e7fc08e248bbfd1de",
+      "cascadia-volcanoes.json": "eeed5060d0cb5ac8a4a5e617e46c4bdaf0000236564f59e3b25b11baa3b818ab",
+      "figshare-v2.json": "665042cbbaeede9b0baa0b33146c1f296a6364fb5b789a37029fba0925c69bed",
+      "japan-usgs.csv": "963432af72d74cc479e9cf00dc6b602eca313d29efdb2d1b5b9354d802170a66",
+      "japan-volcanoes.json": "97e120c8cba1930af69295f17bab0d15668f19f5290358a5b7abde1659471b50",
+      "jma-station-normals.json": "f2a5231c3d28815a507c1bc07ab95ad3d329e005d39a8ab54daa0ef1399af19b",
+      "koppen-canada-1991-2020.tif": "5f4d65a3cbf0018400e59d11c979618d9988c3da4babf5f7f9a0477e7b3fb45f",
+      "koppen-legend.txt": "2ede2ad270a036cc11c31705a2c1dbf0314a8cf011fc972cd4a9665e3339e5e5",
+      "ne-50m-coastline.zip": "640f805509b822f57f4840a2e18d9ff2412cf1cf6976124701c2789436166fde",
+      "ne-50m-land.zip": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162"
+    }
+  },
+  "items": [
+    {
+      "artifact": "g7-geography-practice-map3047-compare-january-july-canadian-transect",
+      "requirement": "g7-geo-result-spatial-climate-patterns",
+      "artifact_sha256": "ae13df6715fcb4af9b9a4bd5161c88599a5059b224e3823563d9ada005bff002",
+      "model_answer": "А–Б–В от побережья к внутренней части материка. Январь: примерно +4, −3, −17 °C; июль: примерно +18, +22, +19 °C. Зимой по точкам становится холоднее, а летом промежуточный Камлупс теплее обеих крайних. С запада на восток зимний контраст крайних около 21 °C, июльский около 1 °C. Океан у А помогает смягчать зиму, но профиль из трёх пунктов не доказывает, что только океан объясняет различия."
+    },
+    {
+      "artifact": "g7-geography-practice-map3047-read-cascadia-and-japan-seismic-pairs",
+      "requirement": "g7-geo-content-north-america-eurasia-seismic-zones",
+      "artifact_sha256": "707449a9fac1f491d379b1df5e43f41e3a7d6c70f38f29a4d2c6992f5bf29f33",
+      "model_answer": "На карте А заметны группы морских эпицентров к западу от берега, а Каскадные вулканы вытянуты на суше восточнее. На карте Б многие точки лежат к востоку от Хонсю; вулканы идут по островной дуге. В обоих случаях стрелки направлены от океана к суше, но в разные стороны света; при субдукции возникают землетрясения, а плавление над уходящей плитой питает вулканизм. Не всякое морское землетрясение обязано быть на контакте плит. Слабые события и подводные вулканы не показаны."
+    },
+    {
+      "artifact": "g7-geography-practice-map3047-climate-map-climatogram-two-canadian-airports",
+      "requirement": "g7-geo-content-climate-map-diagram-synthesis",
+      "artifact_sha256": "dbd683224c673af1be0383587aa738cb6f334ded87dac38cf01b7cd0fb47ea36",
+      "model_answer": "На карте у А (Ванкувер) Csb, у В (Виннипег) Dfb. По климатограммам в В зима холоднее (в январе около −17 °C против +4 °C), осадки достигают максимума летом; в А их больше в холодные месяцы. В августе на станции А 44,4 мм. Это меньше трети 177,1 мм (около 59,0 мм), но больше 40 мм. Условие s требует обоих неравенств, поэтому станция по этим нормам критерию s не отвечает, хоть лето здесь и относительно суше. Это расходится с буквой s в коде ячейки Csb. Карта классифицирует сеточную оценку из обработанных климатических данных, а JMA даёт норму измерений конкретной станции. Прибрежное положение или рельеф могут влиять на пространственное различие, но из листа точную причину установить нельзя."
+    }
+  ],
+  "independent_review": [
+    {
+      "requirement": "g7-geo-result-spatial-climate-patterns",
+      "artifact": "g7-geography-practice-map3047-compare-january-july-canadian-transect",
+      "section": "152.8.5",
+      "pdf_physical_page": 4885,
+      "source_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "sha256": "ae13df6715fcb4af9b9a4bd5161c88599a5059b224e3823563d9ada005bff002",
+      "model_sha256": "2619436f3a42bba24e05c69fe8522b4112430832137e6623f261b41002af6ce5",
+      "prompt_sha256": "bf8565c151defbb2791cc2c1240cbe16547e75fe970190df310fb14c9c33b164",
+      "attachment": "g7-canada-climate-worksheet.jpg",
+      "attachment_sha256": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3",
+      "source_manifest_sha256": "3ee89bd8b3b179c5e8e0c4047dd72775dbe95d5fbd8b127aaa4c5228a9e2e365",
+      "data_sources": [
+        "https://doi.org/10.6084/m9.figshare.21789074.v2",
+        "https://doi.org/10.1038/s41597-023-02549-6",
+        "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/outline.html",
+        "https://www.naturalearthdata.com/about/terms-of-use/"
+      ],
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "kind": "map",
+      "verification": "rubric",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "physical_pdf_pages": [
+        4885,
+        4885
+      ],
+      "clause_search_phrase": "описывать закономерности изменения в пространстве рельефа, климата, внутренних вод",
+      "artifact_sha256": "ae13df6715fcb4af9b9a4bd5161c88599a5059b224e3823563d9ada005bff002",
+      "editorial_model_sha256": "2619436f3a42bba24e05c69fe8522b4112430832137e6623f261b41002af6ce5",
+      "editorial_model_utf8_sha256": "19793be8d73ac27b637b4e76190d06e57bbbade906cec488fead9caa9cc40d3c",
+      "editorial_models_file_sha256": "558262439319220ebcb6ef4502b12de21d4aca9b62d091db573f67a07cacdbfa",
+      "asset_sha256": {
+        "g7-canada-climate-worksheet.jpg": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3"
+      },
+      "reviewed_asset_metadata": {
+        "g7-canada-climate-worksheet.jpg": {
+          "width": 1920,
+          "height": 2080,
+          "mime": "image/jpeg",
+          "sha256": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3",
+          "inspected_preview_width": 1024
+        }
+      },
+      "verdict": "PASS",
+      "review_notes": "При ширине 1024 px читаются обе оси, подписи и точки. Порядок А–Б–В подтверждён долготою −123,18 / −120,44 / −97,23; температуры +3,9 / −2,7 / −17,3 и +17,7 / +21,9 / +18,9 °C. Прямой расчёт: контраст 21,2 и 1,2 °C. Январский тренд и немонотонность июля, океан как правдоподобный вклад, а не доказанная единственная причина, измерены задачей; пунктир явно не наблюдения между точками. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точные JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "attachment_state": "Exact reviewed mapped bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    },
+    {
+      "requirement": "g7-geo-content-north-america-eurasia-seismic-zones",
+      "artifact": "g7-geography-practice-map3047-read-cascadia-and-japan-seismic-pairs",
+      "section": "152.5.3.2",
+      "pdf_physical_page": 4868,
+      "source_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "sha256": "707449a9fac1f491d379b1df5e43f41e3a7d6c70f38f29a4d2c6992f5bf29f33",
+      "model_sha256": "8a0a705f8450fc2405d009ac97f5882e95d5469bd95b755725bc3f8bfba6c226",
+      "prompt_sha256": "15e2bfc2a30805d0816eababc94e46af32e0bb016a791074e3a42035295bf69b",
+      "attachment": "g7-pacific-seismic-volcano-worksheet.jpg",
+      "attachment_sha256": "bc0331b716246b254f8057ec978ab5e8f52750de46b68da2f7118d8cf1d8350f",
+      "source_manifest_sha256": "3ee89bd8b3b179c5e8e0c4047dd72775dbe95d5fbd8b127aaa4c5228a9e2e365",
+      "data_sources": [
+        "https://earthquake.usgs.gov/fdsnws/event/1/",
+        "https://catalog.data.gov/dataset/global-volcano-locations-database",
+        "https://www.usgs.gov/media/images/subduction-juan-de-fuca-plate-beneath-north-american-pla",
+        "https://www.usgs.gov/publications/seismicity-earth-1900-2007-japan-and-vicinity"
+      ],
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "kind": "map",
+      "verification": "rubric",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "physical_pdf_pages": [
+        4868,
+        4868
+      ],
+      "clause_search_phrase": "Объяснение распространения зон современного вулканизма и землетрясений на территории Северной Америки и Евразии",
+      "artifact_sha256": "707449a9fac1f491d379b1df5e43f41e3a7d6c70f38f29a4d2c6992f5bf29f33",
+      "editorial_model_sha256": "8a0a705f8450fc2405d009ac97f5882e95d5469bd95b755725bc3f8bfba6c226",
+      "editorial_model_utf8_sha256": "bc9522e6a644cba06bf1f1382f6f7afd5e9d141fedbcfd2855e0ae45fe629076",
+      "editorial_models_file_sha256": "558262439319220ebcb6ef4502b12de21d4aca9b62d091db573f67a07cacdbfa",
+      "asset_sha256": {
+        "g7-pacific-seismic-volcano-worksheet.jpg": "bc0331b716246b254f8057ec978ab5e8f52750de46b68da2f7118d8cf1d8350f"
+      },
+      "reviewed_asset_metadata": {
+        "g7-pacific-seismic-volcano-worksheet.jpg": {
+          "width": 2080,
+          "height": 1488,
+          "mime": "image/jpeg",
+          "sha256": "bc0331b716246b254f8057ec978ab5e8f52750de46b68da2f7118d8cf1d8350f",
+          "inspected_preview_width": 1024
+        }
+      },
+      "verdict": "PASS",
+      "review_notes": "При ширине 1024 px оба региона, точки/треугольники/стрелки и подписи читаются. Независимый пересчёт отобранных USGS ComCat событий даёт 92/513, NOAA сухопутных вулканов 6/38; проверены границы координат, годы и M≥5, D1–D4 (D4=1700–1799), высота >0 и уникальность. USGS действительно описывает погружение океанических плит под запад Северной Америки и север Хонсю/Хоккайдо с разных сторон. Ответ связывает морские группы и наземные дуги, но не отождествляет все землетрясения с одним межплитным контактом. Подводные и слабые события не отображены; вывод ограничен выборкой. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точные JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "attachment_state": "Exact reviewed mapped bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    },
+    {
+      "requirement": "g7-geo-content-climate-map-diagram-synthesis",
+      "artifact": "g7-geography-practice-map3047-climate-map-climatogram-two-canadian-airports",
+      "section": "152.5.1.3",
+      "pdf_physical_page": 4867,
+      "source_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "sha256": "dbd683224c673af1be0383587aa738cb6f334ded87dac38cf01b7cd0fb47ea36",
+      "model_sha256": "2bb80896fe2b156c9a0fbdddc6b50fe35dd086110b40516879ca5ffda3f6b291",
+      "prompt_sha256": "2561847959050e487884f297bbcdfeeaebdb0e5e7a27ad5af1fec0f427836392",
+      "attachment": "g7-canada-climate-worksheet.jpg",
+      "attachment_sha256": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3",
+      "source_manifest_sha256": "3ee89bd8b3b179c5e8e0c4047dd72775dbe95d5fbd8b127aaa4c5228a9e2e365",
+      "data_sources": [
+        "https://doi.org/10.6084/m9.figshare.21789074.v2",
+        "https://doi.org/10.1038/s41597-023-02549-6",
+        "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/outline.html",
+        "https://www.naturalearthdata.com/about/terms-of-use/",
+        "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=71892&r=0&s=1&y=2026",
+        "https://www.nature.com/articles/s41597-023-02549-6.pdf#page=2"
+      ],
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "kind": "map",
+      "verification": "rubric",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "physical_pdf_pages": [
+        4867,
+        4867
+      ],
+      "clause_search_phrase": "Климатограмма как графическая форма отражения климатических особенностей территории",
+      "artifact_sha256": "dbd683224c673af1be0383587aa738cb6f334ded87dac38cf01b7cd0fb47ea36",
+      "editorial_model_sha256": "2bb80896fe2b156c9a0fbdddc6b50fe35dd086110b40516879ca5ffda3f6b291",
+      "editorial_model_utf8_sha256": "f4e77d8b8553ce722e04c449dabf7e5ac10aa5f81c297ce4ce632fc051071691",
+      "editorial_models_file_sha256": "c784ebdce6b81066e7ad5630b9dc2ade50cedab74e04cca9038731afef2c160c",
+      "asset_sha256": {
+        "g7-canada-climate-worksheet.jpg": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3"
+      },
+      "reviewed_asset_metadata": {
+        "g7-canada-climate-worksheet.jpg": {
+          "width": 1920,
+          "height": 2080,
+          "mime": "image/jpeg",
+          "sha256": "f53204c55ea3df08f8a8861111b67f6fde0fd3debe6fca5e18049746d46fc7f3",
+          "inspected_preview_width": 1024
+        }
+      },
+      "verdict": "PASS",
+      "review_notes": "JMA Vancouver WMO 71892, 1991–2020: 44,4 мм в августе и 177,1 в ноябре; Beck et al., табл. 1 физ. с. 2, требует одновременно <40 и <177,1/3. 44,4<59,033… и 44,4>40; станция не удовлетворяет s, хотя лето относительно суше. Цель теперь действительно требует выявить расхождение с Csb исходной ячейки, отличая сеточную оценку от точечных норм и не утверждая причину конкретного различия. JPEG прежний, новый SHA условия привязан; runtime не проверялся. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точные JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "attachment_state": "Exact reviewed mapped bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    }
+  ],
+  "runtime_smoke": [
+    "anonymous 401; no approved or withdraw 404",
+    "wrong grade, section, prompt or another task never unlocks the image",
+    "each approved fixture object returns exact SHA, MIME and safe attachment headers",
+    "production Vue build served locally; desktop and mobile downloaded maps for all three approved fixture tasks, no horizontal overflow"
+  ]
+}

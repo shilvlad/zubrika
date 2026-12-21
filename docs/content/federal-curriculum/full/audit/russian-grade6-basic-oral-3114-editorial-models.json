@@ -1,0 +1,62 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g6-russian-practice-oral-3114-two-slide-dictionary-message",
+      "artifact_sha256": "e70b07914cb5993e8de7bb11154557bdc5e927c217251e943ff6ad92a01cbbf7",
+      "section": "19.11.5.3",
+      "requirement": "g6-russian-result-3-011",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "review_notes": "Два последовательно показанных слайда и наблюдаемая устная речь, а не файл или письменный план. В примере «одела пальто» → «надела пальто» исправлена контекстная лексическая сочетаемость; печатный или электронный способ показа не подменяет презентацию, разные проверяемые примеры допустимы.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%B4%D0%B5%D1%82%D1%8C"
+      ],
+      "editorial_model_sha256": "8efb52adc2dce528012fade7859fb439ab78951276d6eeb24cfad5e37b25559d",
+      "worked_solution": [
+        "Например: первая карточка «Как исправить слово, которое не подходит» + «Маша одела пальто»; вторая «Маша надела пальто» + «надеть что, одеть кого» со ссылкой на толковую словарную статью. В выступлении объяснить, что исходная цель та же, меняется только выбранный глагол; без фактического показа работа ещё не выполнена."
+      ]
+    },
+    {
+      "artifact": "g6-russian-practice-oral-3114-adjective-forms-for-exhibit",
+      "artifact_sha256": "dad945c3806d91a3e65edb356152c5418058070099464608ca312427b298baa3",
+      "section": "19.11.5.8",
+      "requirement": "g6-russian-result-8-055",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "review_notes": "Словарная статья подтверждает краси́в, краси́ва, краси́вее (три формы с ударным и). Учитель наблюдает и формы в контексте, и повтор; нет условной автоматической оценки. Можно принимать самостоятельное исправление.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/meta/krasivyy"
+      ],
+      "editorial_model_sha256": "763ec50a9f91899302a01dbd81a6b72381fc74a39f50c8ff105547b2c75c5781",
+      "worked_solution": [
+        "Краси́в, краси́ва, краси́вее — во всех трёх формах ударный слог с и. Такие формы с нормативными знаками ударения приведены в словарной статье «красивый»."
+      ]
+    },
+    {
+      "artifact": "g6-russian-practice-oral-3114-listen-to-final-and-neighbor-consonants",
+      "artifact_sha256": "ed2bf2e939de73d824937726a24cced7a1b9e29f5c76b8c3526397e1a106d772",
+      "section": "19.11.5.8",
+      "requirement": "g6-russian-result-8-056",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "review_notes": "В отдельном «пруд» конечный д читается [т], в «лодка» д перед [к] оглушается до [т], в «сдать» с озвончается перед [д] до [з]. Доброкачественные разные условия применения фонетики/графики, живая речь и объяснение, а не подстановка ключа из текста.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/pozicionnoe-oglushenie-ozvonchenie"
+      ],
+      "editorial_model_sha256": "59687c4eef37d015dd2ff57a01817357c50939bb4bd4a0039d8da042deb7d02a",
+      "worked_solution": [
+        "В «пруд» конечный д передаёт глухой [т]; в «лодка» д перед [к] тоже [т]; в «сдать» с перед звонким шумным [д] передаёт [з]. Написание букв сохраняется, а позиционная звонкость/глухость определяется произнесением в конкретном окружении."
+      ]
+    }
+  ]
+}
