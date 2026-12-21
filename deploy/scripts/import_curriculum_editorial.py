@@ -61,7 +61,7 @@ def apply_batch(db, batch):
 
     topic_code = f"g{grade}-{subject_code}-editorial-{strand}"
     require(len(topic_code) <= 96, "reserved topic code too long")
-    topic_title = batch["items"][0]["card"]["title"].strip()
+    topic_title = batch.get("topic_title", batch["items"][0]["card"]["title"]).strip()
     desc = "Редакторский черновик"
     old_topic = db.execute(select(Topic).where(Topic.subject_id == subject.id,
                           Topic.code == topic_code).with_for_update()).scalar_one_or_none()

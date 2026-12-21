@@ -17,10 +17,11 @@ from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.import_csv import apply, load_bundle
 from app.modules.content.knowledge import items, item_grades
-from app.modules.content.models import Curriculum, Topic
+from app.modules.content.models import Curriculum
 from app.modules.content.service import catalog_items
 from app.modules.learning.models import progress
-from import_curriculum_editorial import assert_disposable, main as import_drafts
+from import_curriculum_editorial import assert_disposable
+from publish_curriculum_mvp import main as publish
 from smoke_curriculum_editorial_db import PATHS, ROOT
 
 ORIGIN = "http://127.0.0.1:18080"
@@ -97,30 +98,19 @@ def exercise():
         grade7_before = {s: [x["external_id"] for x in catalog_items_for(engine, s, 7)] for s in SUBJECTS}
         before = dict(memory())
         assert not cards("history", 11), "Draft content or grade-band fallback leaked"
+        original_args = list(map(str, PATHS))
+        assert publish(original_args) == 0
+        assert not cards("history", 11), "Dry run leaked through"
+        assert publish(["--commit-dev-candidate", *original_args]) == 0
+        assert publish(["--commit-dev-candidate", *original_args]) == 0
         with Session(engine) as db, db.begin():
-            # Deliberately attach a senior item to a lower curriculum's grade 10.
-            # It must not be visible under ru-soo even if linked to a senior topic.
+            # A stray lower-curriculum grade-10 link must never qualify a senior topic.
             senior = db.execute(select(Curriculum).where(Curriculum.code == "ru-soo")).scalar_one()
             lower = db.execute(select(Curriculum).where(Curriculum.code == "ru-ooo")).scalar_one()
-            assert senior.status == "draft"
             db.execute(update(item_grades).where(item_grades.c.curriculum_id == senior.id,
                        item_grades.c.knowledge_item_id == select(items.c.id)
                        .where(items.c.external_id == "g10-history-february-causes").scalar_subquery())
                        .values(curriculum_id=lower.id))
-        # Replay repairs the missing correct link without editing previous records.
-        assert import_drafts(["--upsert-drafts", *map(str, PATHS)]) == 0
-        with Session(engine) as db, db.begin():
-            senior = db.execute(select(Curriculum).where(Curriculum.code == "ru-soo")).scalar_one()
-            assert senior.status == "draft"
-            senior.status = "active"
-            topic_ids = select(Topic.id).where(Topic.code.like("g10-%-editorial-%") |
-                                               Topic.code.like("g11-%-editorial-%"))
-            db.execute(update(Topic).where(Topic.id.in_(topic_ids)).values(status="published"))
-            senior_items = select(item_grades.c.knowledge_item_id).where(item_grades.c.curriculum_id == senior.id)
-            db.execute(update(items).where(items.c.id.in_(senior_items)).values(status="published"))
-            db.execute(item_grades.delete().where(item_grades.c.curriculum_id == senior.id,
-                       item_grades.c.knowledge_item_id == select(items.c.id)
-                       .where(items.c.external_id == "g10-history-february-causes").scalar_subquery()))
         assert dict(memory()) == before
         assert {s: [x["external_id"] for x in catalog_items_for(engine, s, 7)] for s in SUBJECTS} == grade7_before
         assert "g10-history-february-causes" not in {x["external_id"] for x in catalog_items_for(engine, "history", 10)}

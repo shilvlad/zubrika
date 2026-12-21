@@ -57,13 +57,15 @@ def normalize_option(value):
 
 
 def validate_batch(batch, where, seen):
-    obj(batch, ("schema_version", "stage", "grade", "subject", "strand", "level", "school_year", "source", "items"), where)
+    obj(batch, ("schema_version", "stage", "grade", "subject", "strand", "level", "school_year", "source", "items"), where, ("topic_title",))
     require(type(batch["schema_version"]) is int and batch["schema_version"] == 1, where, "schema_version must be integer 1")
     require(batch["stage"] == DRAFT_STAGE, where, "expected editorial draft stage")
     grade = batch["grade"]
     require(type(grade) is int and 5 <= grade <= 11, where, "grade must be integer 5–11")
     subject = matching(batch["subject"], SLUG, f"{where}.subject", 64)
     matching(batch["strand"], SLUG, f"{where}.strand", 64)
+    if "topic_title" in batch:
+        string(batch["topic_title"], f"{where}.topic_title", 200)
     require(batch["level"] in ("basic", "advanced"), where, "level must be basic or advanced")
     year = matching(batch["school_year"], r"20[0-9]{2}/[0-9]{2}", f"{where}.school_year", 7)
     require((int(year[:4]) + 1) % 100 == int(year[5:]), where, "expected consecutive school_year")
