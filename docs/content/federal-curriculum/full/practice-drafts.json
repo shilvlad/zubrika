@@ -18943,6 +18943,384 @@
       "candidate_requirements": [
         "g8-russian-result-8-074"
       ]
+    },
+    {
+      "id": "g10-mathematics-practice-1538-different-root-parities",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.2.1",
+      "kind": "written",
+      "prompt": "Упрости √((2x−3)²)+∛((x+1)³) для всех действительных x. Объясни, откуда появляется модуль, и запиши ответ без модуля на двух промежутках.",
+      "rubric": [
+        "Оба корня определены при всех x. Арифметический квадратный корень неотрицателен, поэтому первый член равен │2x−3│; кубический корень возвращает x+1 без модуля.",
+        "При x<3/2 получаем 4−x, при x≥3/2 — 3x−2. На границе обе формулы дают 5/2."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-algebra-root-operation-conditions"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1538-rational-chart-multiplicity",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.2.2",
+      "kind": "written",
+      "prompt": "Реши (x−3)(x+1)²/(x−2)≤0 методом интервалов. Покажи знаки на всех интервалах, отдельно объясни нуль чётной кратности и исключённую точку.",
+      "rubric": [
+        "При x=−1, 3 числитель нулевой; при x=2 выражение не определено. На промежутках (−∞;−1), (−1;2), (2;3), (3;+∞) знаки +,+,−,+, поскольку квадрат положителен вне −1.",
+        "−1 включается как отдельный нуль, хотя знак там не меняется; 2 исключается, 3 включается. Ответ {−1}∪(2;3]."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-algebra-interval-sign-chart"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1538-three-values-quadrant",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.2.2",
+      "kind": "written",
+      "prompt": "Известно, что cos α=−5/13 и π<α<3π/2. Найди sin α и tg α. Объясни выбор знака обоих ответов и напиши, почему тангенс определён.",
+      "rubric": [
+        "sin²α=1−25/169=144/169. В III четверти синус отрицателен, поэтому sin α=−12/13.",
+        "Косинус ненулевой, tg α=sin α/cos α=12/5. В III четверти обе координаты отрицательны, поэтому отношение положительно."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-algebra-trig-main-identity-choice"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1538-arcsine-two-angles",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Найди все θ∈[0;2π), для которых sin θ=2/5. Вырази углы через arcsin, укажи диапазон главного значения и обоснуй полноту.",
+      "rubric": [
+        "β=arcsin(2/5) лежит в главном диапазоне [−π/2;π/2], здесь 0<β<π/2.",
+        "На одном обороте положительный синус даёт соответствующие точки I и II четвертей: θ=β и θ=π−β; других пересечений горизонтали с окружностью нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-inverse-trig-angle"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-1538-square-with-rejected-root",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Реши √(x+5)=x−1. Укажи ограничения до возведения в квадрат и явно проверь кандидатов в исходной записи.",
+      "rubric": [
+        "Нужны x+5≥0 и x−1≥0, вместе x≥1. После квадрата x+5=(x−1)², то есть x²−3x−4=0; кандидаты −1 и 4.",
+        "−1 исключён: √4=2, правая часть −2. При 4 имеем √9=3=4−1. Единственный ответ 4."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-solve-irrational-equation"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1538-singular-slope-pair",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.2.2",
+      "kind": "written",
+      "prompt": "Сравни две системы. В обеих первое уравнение 2x−3y=5; второе в A: 4x−6y=10, в Б: 4x−6y=7. Найди определитель коэффициентов, классифицируй взаимное положение прямых и запиши множества решений. Почему нельзя делить на определитель?",
+      "rubric": [
+        "Δ=2·(−6)−4·(−3)=0, поэтому формулы решения с делением на Δ не применимы.",
+        "В A второе уравнение — первое, умноженное на 2, прямые совпадают, решения (t;(2t−5)/3), t∈ℝ. В Б коэффициенты пропорциональны, но свободные члены нет: две различные параллельные прямые, решений нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-determinant-singular-geometry"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1538-translated-reciprocal-form",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.2.3",
+      "kind": "written",
+      "prompt": "Представь y=(3x−2)/(x−2) в виде y=a+b/(x−c). Запиши область определения, обе асимптоты и объясни, какое преобразование даёт этот график из y=1/x.",
+      "rubric": [
+        "3x−2=3(x−2)+4, поэтому y=3+4/(x−2); x≠2.",
+        "Масштабирование по вертикали в 4 раза, сдвиг вправо на 2 и вверх на 3. При x→2 модуль дроби растёт неограниченно, а при │x│→∞ дробь стремится к нулю: асимптоты x=2 и y=3."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-fractional-linear-shifted-hyperbola"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1538-induction-consecutive-product",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.2.4",
+      "kind": "proof",
+      "prompt": "Докажи индукцией для целых n≥1, что Σ от k=1 до n величин k(k+1) равна n(n+1)(n+2)/3. Покажи, как извлечь общий множитель на шаге.",
+      "rubric": [
+        "При n=1 обе части 2. Предположено равенство для произвольного n≥1.",
+        "Добавляют (n+1)(n+2); сумма становится (n+1)(n+2)(n/3+1)=(n+1)(n+2)(n+3)/3. Сделан вывод по индукции."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-content-induction-start-and-step"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1538-inverse-fourth-power",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.4.1.3",
+      "kind": "written",
+      "prompt": "Рассмотри f(x)=x⁴ только при x≥0. Обоснуй, почему исходная функция на всей ℝ не имеет однозначной обратной и почему выбор x≥0 делает её обратимой, и построй график обратной функции отражением относительно y=x. Укажи обе области определения/значений и как переходят точки (0;0), (1;1), (2;16).",
+      "rubric": [
+        "На всей ℝ разные x и −x имеют одно значение; на [0;+∞) функция строго возрастает и принимает все неотрицательные значения. Обратная функция y=⁴√x, у обеих область определения и значений [0;+∞).",
+        "На общей схеме начерчены графики и y=x; (0;0),(1;1) остаются, (2;16) переходит в (16;2). Показана монотонная ветвь обратной функции, без отрицательных аргументов."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-algebra-result-root-as-inverse-graph"
+      ]
+    },
+    {
+      "id": "g10-mathematics-advanced-practice-1538-sum-sines-cancel-domain",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "112.7.4.1.2",
+      "kind": "written",
+      "prompt": "Преобразуй (sin 3x+sin x)/(2cos x), применив формулу суммы синусов. Запиши исходные ограничения и объясни, можно ли после упрощения подставить x=π/2.",
+      "rubric": [
+        "Исходно cos x≠0, то есть x≠π/2+πk, k∈ℤ. Формула суммы синусов даёт sin 3x+sin x=2sin 2x·cos x.",
+        "После сокращения значение равно sin 2x только в исходной области. При x=π/2 исходный знаменатель нулевой, поэтому в исходное выражение подставлять нельзя."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-advanced-algebra-result-trig-formula-transform"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1538-same-rational-conditions",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.7.3.2",
+      "kind": "written",
+      "prompt": "Условия: I, (x−2)/(x+1)≥0; II, x²≤9. Реши отдельно систему обоих условий и их совокупность «хотя бы одно». Приведи одно допустимое значение только для совокупности и объясни, что происходит с x=−1 в каждой конструкции.",
+      "rubric": [
+        "I даёт (−∞;−1)∪[2;+∞), II даёт [−3;3]. Для системы пересечение [−3;−1)∪[2;3].",
+        "Для совокупности объединение ℝ. Например x=0 удовлетворяет только II. x=−1 не допустим в I и системе; в совокупности подходит по II, так как требуется хотя бы одно выполненное условие."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-algebra-system-vs-alternatives-same-conditions"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1538-cosine-inclusive-arcs",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши cos x≤−√2/2 на ℝ. Запиши решение на одном обороте, объясни включение границ и восстанови все интервалы с периодом.",
+      "rubric": [
+        "На [0;2π) косинус равен −√2/2 при 3π/4 и 5π/4 и не превышает его на дуге между этими точками.",
+        "Ответ [3π/4+2πk;5π/4+2πk], k∈ℤ; обе границы включены, поскольку неравенство нестрогое."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-algebra-result-solve-simple-trig-inequality"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1538-decreasing-log-three-points",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.7.4.2.3",
+      "kind": "written",
+      "prompt": "Построй график y=log₍₁⁄₃₎x, отметив точки при x=1/3, 1, 3. Подпиши область определения, направление изменения и объясни, почему график не пересекает ось y.",
+      "rubric": [
+        "Опорные точки (1/3;1), (1;0), (3;−1); область x>0, поэтому при x=0 значение не определено и ось y не пересекается.",
+        "Основание между 0 и 1, функция убывает; схема подходит к вертикальной асимптоте x=0 справа, при уменьшении x к 0 значения растут."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-algebra-result-plot-log-graph"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-1538-cubic-stationary-sketch",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.7.4.2.4",
+      "kind": "written",
+      "prompt": "По производной исследуй f(x)=x³−3x+1 и набросай её график. Найди промежутки роста и убывания, локальные экстремумы и пересечение с осью y; на схеме согласуй форму с этим исследованием.",
+      "rubric": [
+        "f′(x)=3(x−1)(x+1); возрастает на (−∞;−1) и (1;+∞), убывает на (−1;1). Допустимы включённые концы промежутков монотонности.",
+        "Максимум (−1;3), минимум (1;−1), пересечение оси y (0;1). Эскиз имеет указанные повороты и правильное поведение кубической функции по обеим сторонам."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-algebra-result-derivative-sketch-graph"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1538-modular-sine-branches",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "Реши на ℝ уравнение │2sin x−1│=2. Раскрой модуль, проверь допустимость каждой ветви и запиши полный периодический ответ.",
+      "rubric": [
+        "Из 2sin x−1=2 следует sin x=3/2, что невозможно; из 2sin x−1=−2 следует sin x=−1/2.",
+        "x=7π/6+2πk или x=11π/6+2πk, k∈ℤ. Других ветвей модуля нет; обе серии удовлетворяют исходному равенству."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-trig-modulus-parameter"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1538-two-distances-level-family",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.2",
+      "kind": "written",
+      "prompt": "На одной схеме построй y=│x│+│x−2│ и семейство горизонталей y=k. Найди по пересечениям все корни уравнения │x│+│x−2│=k для любого действительного k. Объясни, почему есть уровень с бесконечным числом корней.",
+      "rubric": [
+        "По частям: y=2−2x при x≤0; y=2 при 0≤x≤2; y=2x−2 при x≥2. На графике горизонтальный отрезок и два луча; горизонтали ниже 2 не пересекают его.",
+        "При k=2 вся область x∈[0;2] даёт решения. При k>2 по одному пересечению на каждом луче: x=(2−k)/2 и x=(k+2)/2."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-graphical-parameters"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1538-upper-semicircle-compose",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.7.4.2.3",
+      "kind": "written",
+      "prompt": "Пусть f(u)=√u и g(x)=9−x². Построй график композиции f(g(x)): выведи область определения и множество значений, укажи симметрию, изменения, опорные точки и объясни, какая часть окружности получается.",
+      "rubric": [
+        "f(g(x))=√(9−x²), область [−3;3], значения [0;3]; функция чётная. Точки (−3;0), (0;3), (3;0); рост на [−3;0], убывание на [0;3].",
+        "Уравнение x²+y²=9 и условие y≥0 дают верхнюю полуокружность радиуса 3. Нижнюю половину исключает знак арифметического корня; построена только верхняя дуга."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-algebra-result-graph-function-composition"
+      ]
+    },
+    {
+      "id": "g11-mathematics-advanced-practice-1538-compose-turn-flip",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "section": "112.8.3.3",
+      "kind": "proof",
+      "prompt": "В пространстве сначала применяют поворот на 90° вокруг Oz по правилу (x;y;z)→(−y;x;z), затем отражают относительно плоскости xy. Докажи по координатам, что композиция сохраняет расстояние любых двух точек. Сравни с преобразованием (x;y;z)→(−2y;2x;−2z).",
+      "rubric": [
+        "Композиция (x;y;z)→(−y;x;−z). Разность координат любых точек переходит в (−Δy;Δx;−Δz), сумма квадратов остаётся прежней, значит расстояние сохраняется.",
+        "Во втором преобразовании каждая компонента новой разности вдвое больше соответствующей компоненты после движения, квадраты дают множитель 4, расстояние удваивается. Это подобие с коэффициентом 2, не движение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-advanced-content-spatial-motion-preserves-distance"
+      ]
+    },
+    {
+      "id": "g5-russian-practice-junior-1538-wooden-sled",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.14",
+      "kind": "written",
+      "prompt": "Разбери словосочетание «деревянные санки»: укажи главное и зависимое слово, задай вопрос, назови тип по главному слову и вид связи. Выдели окончание зависимого слова и объясни, какие грамматические значения совпадают у обоих слов.",
+      "rubric": [
+        "«Санки» — главное, «деревянные» — зависимое: санки какие? деревянные; словосочетание именное.",
+        "Названо согласование; в «деревянные» выделено окончание -ые и указано совпадение числа и падежа: в данном изолированном сочетании множественное число, именительный падеж (возможна также омонимичная форма винительного, если явно указан подходящий контекст)."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-14-018"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-junior-1538-town-loaf",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Образуй прилагательные в сочетаниях «(ткач) станок», «(француз) язык», используя -к- или -ск-. Выпиши слова целиком и объясни выбор суффиксов.",
+      "rubric": [
+        "Записаны «ткацкий станок» и «французский язык».",
+        "Объяснено: «ткач → ткац- + -к-» с чередованием ч/ц; «француз- + -ск-», конечное з основы сохраняется, поскольку основа не оканчивается на к, ч или ц."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-026"
+      ]
+    },
+    {
+      "id": "g6-russian-practice-junior-1538-gloves-children",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "written",
+      "prompt": "Запиши две подписи к рисункам с собирательными числительными, соответствующими цифрам: «3 ребят у витрины», «2 ножниц на столе». Объясни, почему собирательное числительное возможно в обеих подписях.",
+      "rubric": [
+        "Записаны «трое ребят у витрины», «двое ножниц на столе».",
+        "Объяснено, что «ребята» допускает сочетание с собирательным числительным подобно словам «дети», «люди», а «ножницы» употребляется только во множественном числе."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-8-029"
+      ]
     }
   ]
 }
