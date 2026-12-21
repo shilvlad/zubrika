@@ -1,0 +1,200 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g6-history-fop-3260-florence-and-jonah",
+      "requirement": "g6-hist-content-florence-autocephaly",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4708,
+          4708
+        ]
+      },
+      "physical_pdf_pages": [
+        4708,
+        4708
+      ],
+      "clause_search_phrase": "Флорентийская уния",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4708",
+      "fact_sources": [
+        {
+          "title": "Росархив, документальная хрестоматия",
+          "url": "https://archives.gov.ru/sites/default/files/book_o-edinstve-rus-ukr_hrest.pdf#page=64",
+          "locator": "Физ. с. 64: Флорентийская уния 1439, поставление Ионы в 1448"
+        }
+      ],
+      "candidate_hash": "2be6e164d9ec8b023ea09060cc21c696261363ded9f1c0d6b71d48eb5c379036",
+      "artifact_sha256": "2be6e164d9ec8b023ea09060cc21c696261363ded9f1c0d6b71d48eb5c379036",
+      "file": "drafts/history-grade6-basic-knowledge-3260.json",
+      "objective": "Связывать Флорентийскую унию с обстоятельствами установления самостоятельности Русской церкви.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "Росархив и Православная энциклопедия подтверждают даты унии и самостоятельного поставления Ионы. Ключ проверяет связанную последовательность, а объяснение не выдаёт унию за юридический акт предоставления самостоятельности.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Москва не приняла Флорентийскую унию, а русские епископы поставили Иону митрополитом без утверждения Константинополя.",
+      "independent_supplemental_sources": [
+        "https://www.pravenc.ru/text/578250.html?reader=1"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "6adb7f7264f0a2c8c50d11383fcc4e1631fddb900eddbb9c8c090b9b39ccd520"
+    },
+    {
+      "artifact": "g6-history-fop-3260-monastic-land-and-work",
+      "requirement": "g6-hist-content-josephites-nonpossessors",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "physical_pdf_pages": [
+        4709,
+        4709
+      ],
+      "clause_search_phrase": "иосифляне и нестяжатели",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "fact_sources": [
+        {
+          "title": "Православная энциклопедия, Иосифляне",
+          "url": "https://www.pravenc.ru/text/673717.html?reader=1",
+          "locator": "Корпоративное землевладение в полемике; расходящиеся датировки начала спора"
+        },
+        {
+          "title": "Православная энциклопедия, Нил",
+          "url": "https://pravenc.ru/text/2577607.html",
+          "locator": "Землевладение и скитский уклад; полемика и источники"
+        }
+      ],
+      "candidate_hash": "718b5296cda70dfb5dc9b7a1949323edd9fa86b0f8a5349cd3cb0ff5664ded05",
+      "artifact_sha256": "718b5296cda70dfb5dc9b7a1949323edd9fa86b0f8a5349cd3cb0ff5664ded05",
+      "file": "drafts/history-grade6-basic-knowledge-3260.json",
+      "objective": "Различать позиции иосифлян и нестяжателей в споре о церковном землевладении.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "Энциклопедия подтверждает спор о владении сёлами монастырями и требование отказа или существенного ограничения у нестяжателей. Карточка отделяет собственность общины от личного богатства и не навязывает спорную датировку полемики.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Иосифляне защищали владение сёлами самими монастырями; нестяжатели настаивали на ограничении или отказе от таких владений.",
+      "independent_supplemental_sources": [],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "6adb7f7264f0a2c8c50d11383fcc4e1631fddb900eddbb9c8c090b9b39ccd520"
+    },
+    {
+      "artifact": "g6-history-fop-3260-religious-duty-not-territory",
+      "requirement": "g6-hist-content-third-rome",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "physical_pdf_pages": [
+        4709,
+        4709
+      ],
+      "clause_search_phrase": "Москва - третий Рим",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "fact_sources": [
+        {
+          "title": "РВИО, публикация посланий о третьем Риме",
+          "url": "https://history.ru/read/articles/trietii-rim-event",
+          "locator": "Послание в русском переложении: православие и ответственность государя"
+        },
+        {
+          "title": "Большая российская энциклопедия, Филофей",
+          "url": "https://old.bigenc.ru/religious_studies/text/4713504",
+          "locator": "Перенос христианского центра как идея"
+        }
+      ],
+      "candidate_hash": "b5d1195b8047c377ecc054af2241bcb2eeb4b2a215912079ec04d1571eb3f8a8",
+      "artifact_sha256": "b5d1195b8047c377ecc054af2241bcb2eeb4b2a215912079ec04d1571eb3f8a8",
+      "file": "drafts/history-grade6-basic-knowledge-3260.json",
+      "objective": "Объяснять, как представление о Москве как о третьем Риме связано с религиозным обоснованием власти.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "БРЭ и исследование древнерусских текстов ИРЛИ подтверждают связь православного центра с религиозной ответственностью государя, не юридическую передачу территорий. Карточка осторожно говорит о связи корпуса с именем Филофея, не утверждает спорное авторство каждого текста.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Его рассматривали как правителя православного государства, ответственного за сохранение веры и заботу о церкви.",
+      "independent_supplemental_sources": [
+        "https://odrl.pushkinskijdom.ru/LinkClick.aspx?fileticket=R5SwZ5lZJqE%3D&tabid=2283#page=3"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "6adb7f7264f0a2c8c50d11383fcc4e1631fddb900eddbb9c8c090b9b39ccd520"
+    },
+    {
+      "artifact": "g6-history-fop-3260-cathedral-and-audience-chamber",
+      "requirement": "g6-hist-content-moscow-architecture",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 6,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "physical_pdf_pages": [
+        4709,
+        4709
+      ],
+      "clause_search_phrase": "Каменные соборы",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "fact_sources": [
+        {
+          "title": "Музеи Московского Кремля, Успенский собор",
+          "url": "https://kreml.ru/ru/museums/uspenskii-sobor/o-muzee-4",
+          "locator": "Фиораванти, Иван III, 1475–1479, церковные церемонии"
+        },
+        {
+          "title": "Музеи Московского Кремля, Грановитая палата",
+          "url": "https://kreml.ru/ru/education/educators/methodics/chapter/granovitaia-palata",
+          "locator": "Дворцовый зал, итальянские мастера, 1491, приём послов"
+        }
+      ],
+      "candidate_hash": "5c79e0b8faa021e55043ba565f36a171d944efd1801478cffebd8fcc74260baa",
+      "artifact_sha256": "5c79e0b8faa021e55043ba565f36a171d944efd1801478cffebd8fcc74260baa",
+      "file": "drafts/history-grade6-basic-knowledge-3260.json",
+      "objective": "Распознавать памятники искусства и архитектуры складывающегося единого государства.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "Музеи Кремля подтверждают постройку собора Фиораванти по указу Ивана III, а для палаты — обоих мастеров и приём послов. Вопрос отличает функции сооружений; каждый неверный вариант перепутал назначение, авторство или оба.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Успенский собор — храм Фиораванти; Грановитая палата — парадный зал, где великий князь принимал послов.",
+      "independent_supplemental_sources": [],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "6adb7f7264f0a2c8c50d11383fcc4e1631fddb900eddbb9c8c090b9b39ccd520"
+    }
+  ]
+}
