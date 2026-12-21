@@ -1,0 +1,36 @@
+[
+  {
+    "artifact": "g11-russian-content-closed-after-last-tram",
+    "requirement": "g11-russian-content-parcellation",
+    "artifact_sha256": "85d24052493ccb55f1a37674391997e3460f8f951f4f52bbf0d89b49d9f32367",
+    "verdict": "PASS",
+    "reason": "Определение теперь корректно говорит о синтаксической связи, а не об одной основе. Только в ключе точкой парцеллировано обстоятельство «после последнего трамвая». Два самостоятельных предложения, непарцеллированное сложное предложение и перечисление не подходят.",
+    "fop_locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+    "commit": "ecec4dafc3d245d554870d3d43ea193a09e4a24f"
+  },
+  {
+    "artifact": "g11-russian-content-closed-chorus-shared-ending",
+    "requirement": "g11-russian-content-epiphora",
+    "artifact_sha256": "b48dbba0b413a94f4d96c8dfed2ba22879dc67074948edba297eeabd3fd9f035",
+    "verdict": "PASS",
+    "reason": "Кавычки и точка в ключе исправлены. Два самостоятельных соотносимых предложения оканчиваются одинаковым «для города». Другие варианты показывают повтор в начале, на стыке или в зеркальном порядке; второго ключа нет.",
+    "fop_locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+    "commit": "ecec4dafc3d245d554870d3d43ea193a09e4a24f"
+  }
+]

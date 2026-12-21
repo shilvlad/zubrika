@@ -1,0 +1,259 @@
+{
+  "stage": "independent-editorial-fact-key-review-not-reviewed-evidence",
+  "snapshot": "9f18d4b",
+  "shared_package_sha256": "1017db6cddd2bb3411f1030f0d86920fa66fa98eb105a32f3bb8566b6b2fb5ff",
+  "items": [
+    {
+      "artifact": "g8-history-practice-american-documents",
+      "requirement": "g8-hist-content-us-founding",
+      "section": "150.6.1.3",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "f2afe8a1eba330175a4d3e5b68af8daf0770e9c8d510831b51bdec1c48e20ae0",
+      "notes": "А — разрыв с Великобританией и обоснование независимости; Б — устройство союзной власти. Конституция подготовлена в 1787 году, а не вступила тогда в силу: запись корректно говорит «подготовили»."
+    },
+    {
+      "artifact": "g8-history-practice-petrine-service-cases",
+      "requirement": "g8-hist-content-table-of-ranks",
+      "section": "150.6.2.2",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "c491383543e2798d73f6e1412e1623060df7d87eac5339f7d2a2acaa8da9be89",
+      "notes": "Б имеет чин и вправе получить статус при выполнении условий; происхождение А не равно чину. Сохранять условность: не любая служба автоматически давала дворянство, правила различались между ветвями службы."
+    },
+    {
+      "artifact": "g8-history-practice-monarchy-three-cases",
+      "requirement": "g8-hist-content-european-monarchies",
+      "section": "150.6.1.2",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass-with-nuance",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "1931dbf66c334a31a7e9c843e6034d962cd493d5da9959d458bcc8bc9502b3f3",
+      "notes": "А — абсолютная монархия, Б — ограниченная парламентом, В — просвещённый абсолютизм. Для Б точнее «монархия, ограниченная парламентом»: акт 1689 г. не означает, что сразу существовала парламентская система современного вида."
+    },
+    {
+      "artifact": "g9-history-practice-charter-and-reform",
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "section": "150.7.1.2",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "80ab3a519519550f47c106111f40b7d5f17d738cb97d9f455f4faddfc19f4f60",
+      "notes": "В колонке закона — перераспределение мест и расширение электората с ограничениями; в колонке Хартии — в том числе мужское избирательное право, тайное голосование и оплата депутатов. Требование не равно принятой норме."
+    },
+    {
+      "artifact": "g9-history-practice-emancipation-land-and-commune",
+      "requirement": "g9-hist-content-emancipation",
+      "section": "150.7.2.4",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass-with-nuance",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "f884071c3864a54a0267e838a79e5742533c61f16f9e9f6942619376aa4847db",
+      "notes": "Личная свобода, земельный надел/выкуп и общинный порядок разведены. Оговорка «в местах с общинным землепользованием» существенна; не обобщать единый порядок на всех крестьян и не отождествлять надел с немедленной бесплатной собственностью."
+    },
+    {
+      "artifact": "g9-history-practice-witte-policy-mechanism",
+      "requirement": "g9-hist-content-witte-industrial-policy",
+      "section": "150.7.2.9",
+      "locator": {
+        "reference": "150.7.2.9",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4727,
+          4727
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "partial",
+      "strict_pass": false,
+      "artifact_sha256": "f9b6ccf2b22135f7d4cabd1ddd1c5d850ab30d0e02061d97db7a99f85986fae4",
+      "notes": "Золотая конвертируемость могла уменьшить курсовую неопределённость относительно других валют золотого стандарта; не гарантирует инвестиции и выпуск. Для всего атома нужен самостоятельный материал и критерий о роли государства в промышленной политике и росте, а не лишь финансовый механизм."
+    },
+    {
+      "artifact": "g10-history-practice-post-imperial-continental-map",
+      "requirement": "g10-hist-content-post-imperial-europe-map",
+      "section": "121.3.1.2.1",
+      "locator": {
+        "reference": "121.3.1.2.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "artifact_kind": "map",
+      "atom_kind": "map",
+      "fact_key": "pass-factual-only",
+      "alignment": "partial-modality",
+      "strict_pass": false,
+      "artifact_sha256": "551b68b4e08fb096380acccaab59bcd06997ed0bb5e951ed9d868e3268a9a5b5",
+      "notes": "Сопоставление городов верно; контрольные примеры: Познань — из Германии, Варшава — из Российской империи, Краков/Львов — из Австро-Венгрии. Пространственная сетка зачитывает воспроизведение матрицы, а не нанесение территориальных изменений на карту. Нужна геопривязанная контурная основа, показ хотя бы части границ/переходящих территорий, две даты (1914 и 1923), ключ по локализации."
+    },
+    {
+      "artifact": "g10-history-practice-new-deal-policy-matching",
+      "requirement": "g10-hist-content-new-deal",
+      "section": "121.3.1.2.3",
+      "locator": {
+        "reference": "121.3.1.2.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "a743571563aff81eb7d2f88df57303e1ddb77126ed9c21aa169569b21ca4f8d6",
+      "notes": "CCC — оплачиваемая занятость, FDIC — страхование вкладов, закон 1935 года — выплаты по старости. Страхование вкладов — часть регулирования банковского сектора, не вся реформа; не объявлять выплаты в первый год или универсальное покрытие."
+    },
+    {
+      "artifact": "g10-history-practice-yalta-potsdam-un",
+      "requirement": "g10-hist-content-yalta-potsdam",
+      "section": "121.3.1.3.2",
+      "locator": {
+        "reference": "121.3.1.3.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2836,
+          2836
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "f5bd6851dc517944baf921dc61b5780d8f0475062e7c88e837460d61534c4b5e",
+      "notes": "Ялта — подготовка созыва конференции; Потсдам — управление Германией и репарации; Сан-Франциско — согласован Устав. Если уточнять дату появления ООН, отдельно различать подписания Устава в июне и его вступление в силу 24 октября 1945 г."
+    },
+    {
+      "artifact": "g11-history-practice-early-bipolarity-explanations",
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "section": "121.4.1.2",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass-with-nuance",
+      "alignment": "full-editorial",
+      "strict_pass": false,
+      "artifact_sha256": "9befc9cf20a2d69981fab2bffcc37a129dce36f6b3e381adb0dea12fa586162a",
+      "notes": "Помощь Греции и Турции, восстановление Европы и отказ СССР различены. «Страны региона» лучше заменить на «в итоге правительства государств Восточной Европы, ориентировавшиеся на Москву, не участвовали»; не выдавать ход событий за одномоментный или общепризнанно единственную причину."
+    },
+    {
+      "artifact": "g11-history-practice-twentieth-congress-and-rehabilitation",
+      "requirement": "g11-hist-content-destalinization",
+      "section": "121.4.2.1.2",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "revise-wording",
+      "alignment": "full-editorial-after-clarification",
+      "strict_pass": false,
+      "artifact_sha256": "351283844ef97a14f362f4fff0b473b6fbb073fb63ef929754ea798537bea73c",
+      "notes": "Доклад был закрытым; «публично-политического поворота» противоречиво. Заменить на «политического поворота в оценке сталинского курса». Реабилитация отдельных пострадавших через пересмотр дел не начинается исключительно с доклада, не всеобщая; прежняя партийная монополия сохраняется."
+    },
+    {
+      "artifact": "g11-history-practice-apartheid-institutions-ending",
+      "requirement": "g11-hist-content-apartheid-end",
+      "section": "121.4.1.4.3",
+      "locator": {
+        "reference": "121.4.1.4.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "artifact_kind": "written",
+      "atom_kind": "knowledge",
+      "fact_key": "pass-facts-revise-rubric",
+      "alignment": "partial",
+      "strict_pass": false,
+      "artifact_sha256": "d527bc247c084eed1e1a2e0f069596c598e60c19c67514dced351d5fe20d0c38",
+      "notes": "Расовые ограничения проживания и участия, отмена законов, выборы 1994 г. и неравенство изложены верно. Условие требует сравнения до/после по обеим осям, но материал и критерий не требуют явно сказать, что отменили законодательно закреплённое распределение районов проживания по расе. Назвать отмену Group Areas Act и проверять это последствие отдельно от фактической сегрегации."
+    }
+  ]
+}
