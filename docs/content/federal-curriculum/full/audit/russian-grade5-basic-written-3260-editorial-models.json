@@ -1,0 +1,240 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-russian-practice-written-3260-window-seat-main-idea",
+      "artifact_sha256": "d3a6e0a5eda64b5739969df33acf4463f46a02d5edcd0cd18cccf0a40b38dc41",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-018",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "Самостоятельно формулируются тема и тезис. 167 слов исходного рассказа ≥150. В примере читательские реакции изменились после перестановки; конкретная лодка действительно названа.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "d326674fd5fbca8571879b53631df286862b066b0c520ee2e0bb232424b1578a",
+      "model_answer": "Тема рассказа — выставка рисунков и работа ребят с отзывами гостей. Главная мысль: прежде чем судить, что людям неинтересна работа, нужно проверить, могли ли они её увидеть. Это видно по тому, что после переноса коробки в коробке появились записки о разных работах, в том числе о небольшой лодке."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-seed-tray-text-question",
+      "artifact_sha256": "64e47e7e0bf6adeb07860cdaad75c48dc097c5d5407dcfb15d81d1e3b9cf47d1",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-019",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "158 слов исходника ≥150. Письменно составлены содержательный вопрос, полный ответ и проверяемое подтверждение. Книга закрыла бы надписи; перегородки с подписями сохраняют возможность выбора.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "ec9b05b1d2f18382d20b600ed1b2e10999cce90b55d23a1bb0aa4aea1168d1ab",
+      "model_answer": "Почему пакетики не стали прижимать книгой? Под книгой названия семян скрылись бы, поэтому Даша разделила коробку на части и подписала их. В рассказе прямо сказано, что под книгой надписей не было бы видно."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-bookmark-hints-compressed-retell",
+      "artifact_sha256": "af61a8b5b09481bdd63a5b9ad53311778199b3a65f559d41c5cb97bab822e72c",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-021",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "124 слова ≥110. Четыре фразы сохраняют исходную проблему, разговор о предпочтениях, замену неинформативной похвалы конкретным указанием и облегчение последующего выбора; не утверждают, что мальчик взял книгу домой.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "7c279437b97ae4e71d2231c3af6f831ef1fc9efcfbb269b73e47210df024b56a",
+      "model_answer": "Таня оставила на книжных закладках одинаковую похвалу, но она не помогла мальчику выбрать книгу. Таня спросила, какие истории и какой объём ему нравятся. Вместо общей похвалы она указала, о ком книга и какая она по объёму, и мальчик взял книгу посмотреть. Позже такие конкретные подсказки помогли и другим читателям."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-blue-folder-notice-and-story",
+      "artifact_sha256": "076a5a6abca13b71614eeeab268b9fb881831f6055548af839dee6a4b9ec7b93",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-022",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "Две самостоятельно написанные строки различаются задачей и сохраняют цвет и положение. Олицетворение во второй строке действительно передаёт настроение; рубрика допускает другие уместные приёмы.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "43b5ea55e619263446c797a3c6501a2e589e20b3697c5c1f0219842b86533064",
+      "model_answer": "Для дежурных: «Синяя папка лежит на краю стола у окна». Для рассказа: «На краю стола у окна синяя папка одиноко ждала хозяина». Выражение «одиноко ждала хозяина» придаёт папке черты человека и создаёт нужное настроение, а в подсказке оно только отвлекало бы."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-glass-on-sill-visible-copy",
+      "artifact_sha256": "35eea6ed658727e5a63ad246444726da0acce8e439ed5b9ffd040057e72b6c1c",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-023",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "94 слова находятся в диапазоне 90–100. Образец совпадает посимвольно с видимым исходником, включая ё; сверка запрашивается после реального списывания.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "a2b238ce19a1f62a4a76f991f55d466d60edeffd8f6d3c692840b955139a5ac1",
+      "model_answer": "На подоконнике стояли три стакана с веточками. В первом стакане вода была прозрачной, а во втором на дне лежала горстка мелких камешков. Третий стакан ребята поставили у дальней стены, потому что возле окна не хватило места. Утром на одной веточке появился светлый лист. Сначала его заметил дежурный. Он позвал одноклассников и показал лист, не вынимая веточку из воды. Потом ребята записали дату и нарисовали лист в тетради. Они не стали менять местами стаканы, чтобы не перепутать наблюдения. К концу недели ещё два листа появились на соседней веточке. Новые рисунки дети положили рядом с первыми."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-parcel-note-compare-original",
+      "artifact_sha256": "a73cd01c259fa5024ed1f5808c15e273911f715e931b5bc2afe8ffe61ab87048",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-020",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "review_notes": "Сопоставление восстановленной записки с образцом требует самостоятельно сделать две правки, сохранить остальное и обозначить обе замены. Модель верна.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "29b36b50903a08caecf8df2c9ca005e631eb936d83533a052830c7a3d947da21",
+      "model_answer": "За сценой стоит коробка с лентами. Возьми жёлтую ленту. Положи её на край круглого стола.\nИсправления: «зелёную → жёлтую»; «длинного → круглого»."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-cabinet-bulb-semantic-continuity",
+      "artifact_sha256": "bb4f2f85e700ba1f1bda8cb5a9a2ecf2f41a1a533817dc7807e00c9e62458c64",
+      "section": "19.11.4.3",
+      "requirement": "g5-russian-result-3-026",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "review_notes": "Предложение 3 в заданном причинном эпизоде тематически лишнее. Первые две фразы и последствие остаются в логическом порядке. Требуется собственное объяснение, а не выбор номера как единственный критерий.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "4b957b85623124d6a4d79a43bd8dea374c55225749151788849d0b6e8b55d95b",
+      "model_answer": "Убираю предложение 3: расписание кружков не объясняет ни плохую видимость ступеньки, ни замену лампы.\nНа школьной лестнице плохо было видно верхнюю ступеньку. Дежурный сообщил об этом взрослым. После замены лампы ступенька стала хорошо видна."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-folded-sail-context-meaning",
+      "artifact_sha256": "c4c908e6d67fa6a4b58849f1545a2ca03ded9c76308e8b0173b068e5ead27e6e",
+      "section": "19.11.4.8",
+      "requirement": "g5-russian-result-8-013",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "review_notes": "Фрагмент «обхватывала мачту несколькими витками» указывает именно на скрученное положение паруса. Ученик формулирует значение и объясняет, как его вывел по контексту.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "af3237d277e870d5754cf884af09e6243bb8f34cdb36cf90f731fc0721b18f79",
+      "model_answer": "«Свёрнут» здесь значит «скручен вокруг мачты». Подсказка — «обхватывала мачту несколькими витками»: витки показывают, что полоску намотали, а не убрали. После того как Петя потянул за край, парус расправился."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-clay-figure-root-orthography",
+      "artifact_sha256": "7c783afb1855465fb1f910f912821f95556bdf059566765d994b761b1c8710c2",
+      "section": "19.11.4.9",
+      "requirement": "g5-russian-result-9-009",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "review_notes": "Исправляется е; -леп- — корень. Лепи́ли и ле́пка имеют указанное ударение и однокоренны. Допустимая проверка ле́пит также сохраняет ударное е. Академический §34 подтверждает принцип.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bezudarnye-glasnye-v-kornyakh"
+      ],
+      "editorial_model_sha256": "fa4fa3c6c1ccf7056e26842a9a0d2a1f887536afcecbe6f013854e2da6acaadb",
+      "model_answer": "Дети лепили фигурки из глины. Корень -леп-. Первая гласная без ударения: лепи́ли. В однокоренном слове ле́пка е стоит под ударением, поэтому в корне слова «лепили» пишу е."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-paint-edges-prefix-voice",
+      "artifact_sha256": "fff40af2ac580f24325bfb3bc8f52931f6106b0ebaf42e78dea9b2965facf548",
+      "section": "19.11.4.9",
+      "requirement": "g5-russian-result-9-011",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "review_notes": "Рас-чертил / раз-ложил: после приставки соответственно глухой ч и звонкий л, область правила ограничена приставками на з/с. Оба направления различены и объяснены независимо.",
+      "supporting_norm_sources": [
+        "https://orthographia.ru/orfografia.php?sid=44"
+      ],
+      "editorial_model_sha256": "8978b3f55f11f144aaf395f03bcdf6bc89bdeb91e36dd17b29c2cb791361bab0",
+      "model_answer": "Рас-чертил: пишу рас-, потому что ч после приставки — глухой. Раз-ложил: пишу раз-, потому что л после приставки — звонкий. Выбор зависит от первого согласного после этих приставок."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-shared-notebook-noun-analysis",
+      "artifact_sha256": "8407bf253fb42a98d920780a14fdf6309f3f3abe0f0ae377836b3d2eea012b9e",
+      "section": "19.11.4.10",
+      "requirement": "g5-russian-result-10-005",
+      "physical_pdf_pages": [
+        54,
+        54
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=54",
+      "review_notes": "Тетрадь: нарицательное неодушевлённое существительное ж. р., третьего склонения; в исходной фразе ед. ч., тв. п., дополнение. Запрошен реальный письменный морфологический разбор.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "a653b1bec1d803b278e5a7163fb4022e5c28e0cba8efa455d144c0db399f4f9e",
+      "model_answer": "Тетрадью — имя существительное, обозначает предмет; поделилась чем? тетрадью. Начальная форма — тетрадь. Постоянные признаки: нарицательное, неодушевлённое, женский род, третье склонение. Непостоянные признаки: единственное число, творительный падеж. В предложении это дополнение."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-table-supplies-as-list",
+      "artifact_sha256": "a962fbfd7215e1cc536df93e5ecd4e99201d35310b019d7ef23a5e3b60d5db47",
+      "section": "19.11.4.14",
+      "requirement": "g5-russian-result-14-023",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "review_notes": "Четыре однородных подлежащих при одном сказуемом стояли образуют один бессоюзный ряд, три запятые. Нет спорного обобщающего слова или сложной части.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "editorial_model_sha256": "add826b4f8bbeffb51fe5a6d7c80fcde741f1bc1d6da4a507d090637bd31c423",
+      "model_answer": "На полке стояли чашки, кувшины, тарелки, кружки. «Чашки», «кувшины», «тарелки», «кружки» — однородные подлежащие при сказуемом «стояли». Между ними нет союзов, поэтому в перечислении ставлю три запятые."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-classroom-two-bases-six-links",
+      "artifact_sha256": "02c85864f525492c3419b5925891a0dacfc8dba5c406bc240f293750dae1b34a",
+      "section": "19.11.4.14",
+      "requirement": "g5-russian-result-14-030",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "review_notes": "Во всех шести примерах две разные основы, нет общих зависимых элементов; перед каждым из шести союзов нужна запятая, после союзного однако не нужна. Частица не правильно сохраняется в составной записи основы шестого примера, значение да = но задано.",
+      "supporting_norm_sources": [
+        "https://orthographia.ru/punctum.php?paragraph=pg112.php"
+      ],
+      "editorial_model_sha256": "6c3c52611375ced61342c3d57e510f793ce59a221d5d91bf201b5f95e5cb9d2f",
+      "model_answer": "1. Оля раскрыла тетрадь, и Паша прочитал задание. Основы: Оля раскрыла; Паша прочитал. Союз и.\n2. Марина нашла карандаш, но ручка лежала в другом ящике. Основы: Марина нашла; ручка лежала. Союз но.\n3. Вера рисовала обложку, а Коля подписывал страницы. Основы: Вера рисовала; Коля подписывал. Союз а.\n4. Дверь закрылась, однако в коридоре оставался свет. Основы: дверь закрылась; свет оставался. Союз однако.\n5. Бумага закончилась, зато картон ещё оставался. Основы: бумага закончилась; картон оставался. Союз зато.\n6. Саша позвал ребят, да никто не услышал. Основы: Саша позвал; никто не услышал. Союз да в значении «но»."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-club-preparations-own-punctuation",
+      "artifact_sha256": "5f6dc5aee5fa7d38722f268ef76104320a99e4d80667d7178ced35f1cc6c8ba1",
+      "section": "19.11.4.14",
+      "requirement": "g5-russian-result-14-032",
+      "physical_pdf_pages": [
+        56,
+        56
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=56",
+      "review_notes": "Три собственных связанных предложения и последующая разметка проверяют реальную письменную пунктуацию: обращение, однородные члены и граница частей сложного предложения. Модель соответствует всем трём, рубрика разрешает другие сюжеты в рамках ситуации.",
+      "supporting_norm_sources": [
+        "https://orthographia.ru/punctum.php?paragraph=pg112.php"
+      ],
+      "editorial_model_sha256": "0388b1436d90ae6022155674c377f6ac330a89cccfbb74104e491eb8bb4c1706",
+      "model_answer": "Мила, помоги накрыть стол для кружка. На полке лежат салфетки, карандаши, листы. Я принесу карандаши, но листы останутся на полке до начала занятия.\nВ первом предложении «Мила» — обращение. Во втором перечислены три однородных подлежащих. В третьем перед «но» проходит граница основ «я принесу» и «листы останутся»."
+    },
+    {
+      "artifact": "g5-russian-practice-written-3260-kite-tail-detailed-retell",
+      "artifact_sha256": "5a790a824161e54f63d5b21f7f6c1055a716da0467b8add8b10f7cacd0b2b6f8",
+      "section": "19.11.4.2",
+      "requirement": "g5-russian-result-2-020",
+      "physical_pdf_pages": [
+        52,
+        52
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=52",
+      "review_notes": "PDF33 физ.52 §19.11.4.2, порог исходника 100 слов. Те же 107 слов исходника посимвольно. Условие, критерии и модель различают замысел Оли (подумала и потянулась за бантом) и высказанное предложение Саши (вернуть сдвинувшийся бант на середину). Ребята проверяют второе, результат и назначение рисунка точны. 15 исходных PASS хешей идентичны; singleton ничего в них не меняет.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "8ac8c3af493053acc460956b227fcb40980eced7ecd0b5238c948f29c7071461",
+      "model_answer": "На кружке ребята сделали бумажного змея. Они привязали к тонкой бумажной ленте два матерчатых бантика. На столе змей лежал ровно, но на площадке поворачивался боком. Оля подумала, что хвост слишком лёгкий, и потянулась за новым бантом. Саша заметил сдвинувшийся верхний бантик и предложил сначала вернуть его на середину. Ребята поправили узел и снова запустили змея. Он полетел ровнее, поэтому третий бант не понадобился. После занятия Оля нарисовала змея, отметила места бантиков и прикрепила рисунок к коробке, чтобы в следующий раз дети сразу собрали такой же хвост."
+    }
+  ]
+}

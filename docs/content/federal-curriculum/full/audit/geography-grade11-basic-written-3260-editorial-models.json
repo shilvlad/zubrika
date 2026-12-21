@@ -1,0 +1,140 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g11-geography-practice-written3260-norway-water-to-electricity",
+      "artifact_sha256": "c578088c16a206516e76492ea0bddf0766b5c10b138984621bfe0ea885fb62ed",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-country-conditions-resource-economy",
+      "physical_pdf_pages": [
+        3080,
+        3080
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "review_notes": "Критерии требуют расчёта и объяснения источников числителя и знаменателя, но не раскрывают процент или вывод об отрасли. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://www.ssb.no/en/statbank/table/08307/",
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet/",
+        "https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/",
+        "https://publikasjoner.nve.no/diverse/2005/norwegianwaterlandscape2005.pdf#page=6"
+      ],
+      "editorial_model_sha256": "14df9391d276b9a273fc169bc1b5072b8c708540a0fb01a8ec93c867f3cfaddd",
+      "model_answer": "Доля гидроэлектростанций составила около 89,1%. Осадки и таяние снега питают водотоки; перепад высот создаёт напор, который используют гидротурбины. Чтобы превратить потенциал в устойчивую отрасль, нужны станции и водохранилища: они позволяют использовать часть воды позже. Это доля выработки электричества за 2024 год, а не доля во всём хозяйстве Норвегии."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-egypt-nile-and-settlement",
+      "artifact_sha256": "37b42c74299c358d8b0bc12b723ac314f9d15f37930dd02ba3112604caf9297d",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-country-environment-settlement",
+      "physical_pdf_pages": [
+        3080,
+        3080
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "review_notes": "Критерии требуют связать обе опоры, предложить свой проверяемый фактор и объяснить масштаб данных; конкретные причины и пример не выданы. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://faolex.fao.org/docs/pdf/egy216644E_2022.pdf#page=4",
+        "https://www.fao.org/in-action/water-scarcity-initiative-nena/countries/egy/en",
+        "https://faolex.fao.org/docs/pdf/egy216644E_2022.pdf#page=4"
+      ],
+      "editorial_model_sha256": "6beeb76f69ee1e22097af38d9fbf8c0ff938698cfa081ad6ea1cb2a2e42abd2a",
+      "model_answer": "В долине и дельте доступ к воде облегчает водоснабжение и орошаемое земледелие; за их пределами засушливость ограничивает заселение. Это согласуется с указанными в документе 2022 года 95%, но не объясняет всё. Например, я бы проверил, совпадает ли концентрация населения с концентрацией рабочих мест в крупных городах. Чтобы сравнить плотность населённых пунктов, нужны их численность и площадь, а не одна доля для всего коридора."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-australia-overseas-born-median",
+      "artifact_sha256": "09f0d1c7bac1ad16418c8770bddcb0293158db84feacfcb8635261018645df45",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-evaluate-migration-demography",
+      "physical_pdf_pages": [
+        3082,
+        3082
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3082",
+      "review_notes": "Критерии не раскрывают направления и величины изменения, ожидаемый вердикт о миграции и перечень требуемых данных. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://www.abs.gov.au/statistics/people/population/australias-population-country-birth/jun-2024",
+        "https://www.abs.gov.au/statistics/people/population/australias-population-country-birth/jun-2024"
+      ],
+      "editorial_model_sha256": "c3be04797d2e12d9e98ae0ebd36f4f5116bf7566024b61181f92f3d90472be7e",
+      "model_answer": "Медиана выросла на год, затем снизилась на два. Более молодой приток после открытия границ мог добавить вес к младшим возрастам среди родившихся за рубежом; это соответствует данным и объяснению ABS. Нельзя приписывать весь сдвиг одной причине: состав меняется и из-за выезда, смертности и старения прежних когорт. Для оценки страны в целом нужны возрастные распределения всего населения и миграционного баланса, а не только медиана жителей, родившихся за рубежом."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-russia-eu-trade-contrasting-denominators",
+      "artifact_sha256": "648383aca53c6e4707c5b54def5e1fc444b12994f505b299cc6bd87cf2b0afd2",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-evaluate-russia-trade-links",
+      "physical_pdf_pages": [
+        3082,
+        3082
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3082",
+      "review_notes": "Критерии задают раздельное сопоставление и границы интерпретации, не раскрывают суммы, доли или какой поток сократился сильнее. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://webgate.ec.europa.eu/isdb_results/factsheets/country/details_russia_en.pdf#page=3",
+        "https://www.eca.europa.eu/ECAPublications/SR-2026-30/SR-2026-30_EN.pdf#page=19",
+        "https://webgate.ec.europa.eu/isdb_results/factsheets/country/details_russia_en.pdf#page=3"
+      ],
+      "editorial_model_sha256": "573489fcc22643557d9681bbcbe799e65bbf07ac6c520be7fb6e0c1c8d185449",
+      "model_answer": "2022→2025: ввоз в ЕС из России снизился на 174 600 млн евро и 5,6 п.п.; вывоз ЕС в Россию — на 24 873 млн евро и 1,0 п.п. Ввоз снизился сильнее. Знаменатели — весь ввоз ЕС из-за его пределов и весь вывоз ЕС за его пределы соответственно. На этих рядах видно ослабление двусторонней торговли и её доли во внешних потоках ЕС, но нельзя назвать новых ведущих партнёров России или вычислить физические объёмы поставок."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-ewaste-evidence-versus-control",
+      "artifact_sha256": "a9ba9bde6de62c0b35751856194b19d8b0b3b7406cc6ddee94bb9804819eb15d",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-evaluate-environment-arguments",
+      "physical_pdf_pages": [
+        3082,
+        3082
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3082",
+      "review_notes": "Критерии требуют выбора, проверки дат и оценки измеримости; не указывают, что лучше обосновано А, и не подсказывают конкретный показатель заранее. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-Waste-Monitor-2024.aspx",
+        "https://www.basel.int/Countries/StatusofRatifications/EwasteAmendments/tabid/10103/Default.aspx",
+        "https://www.itu.int/dms_pub/itu-d/opb/gen/D-GEN-E_WASTE.01-2024-PDF-E.pdf#page=30",
+        "https://www.basel.int/tabid/10103"
+      ],
+      "editorial_model_sha256": "74ab09fa3d2f20984d1fe73392a4f9d37678a60bdf450a47715bd9bbdf100c10",
+      "model_answer": "А лучше обосновано текстом решения: согласие до перевозки помогает контролировать законное трансграничное перемещение. Но переработка зависит и от сбора, инфраструктуры и исполнения правил. Для Б данных 2022 года недостаточно: нужны одинаково рассчитанные доли переработки до и после 2025 года для сопоставимого круга стран, а также проверка того, не выросла ли только полнота документирования."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-north-africa-hdi-cutoffs",
+      "artifact_sha256": "6c7f8e8d33185452463ced28582aecba6fcd0a607f5f22d3f676b99f894fc6b1",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-classify-regional-development",
+      "physical_pdf_pages": [
+        3080,
+        3080
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "review_notes": "Классификация стран и численное расстояние до порога скрыты, выражение «национальный агрегированный индекс» точно описывает масштаб. ПРООН, Table 1, фактическая физ. с. 3, строка Sudan=0,511, отдельно закреплена. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf#page=2",
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf#page=5",
+        "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf#page=3"
+      ],
+      "editorial_model_sha256": "1afc49868e70b5a890d365d86862acf58c74b6971bfb2bc91252eec6385d3fae",
+      "model_answer": "В высокой группе Алжир, Египет и Марокко; в низкой — Судан. Ближе всех к границе 0,700 Марокко (0,710; разница 0,010). ИЧР даёт сравнимую сводку по здоровью, образованию и доходу. Например, два региона внутри одной страны могут иметь разную длительность обучения, хотя национальный ИЧР для них приводится один."
+    },
+    {
+      "artifact": "g11-geography-practice-written3260-fiji-samoa-tourism-and-remittances",
+      "artifact_sha256": "d7e525e79314e87ed3039bad0bddab9ccd093214ee1a6f162d625274de5b6610",
+      "section": "125.5.4",
+      "requirement": "g11-geo-result-compare-place-in-division",
+      "physical_pdf_pages": [
+        3080,
+        3080
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
+      "review_notes": "Критерии требуют обосновать обе роли и сравнимость показателей, не раскрывают страну по каждой роли, вычисления или готовый вывод. Не добавляют непрошеное обязательное вычисление. ФОП и исходные факты проверены ранее; текст задания и текст закрытой модели идентичны исходным.",
+      "verified_fact_sources": [
+        "https://thedocs.worldbank.org/en/doc/a04d2954d291f783c8a729d0a7342f51-0070062026/original/Pacific-Economic-Update-May-2026-Full-report.pdf#page=101",
+        "https://documents1.worldbank.org/curated/en/099740408142422676/pdf/IDU-84dfd61b-e135-4242-a202-3728b2e8fa86.pdf#page=32",
+        "https://www.statsfiji.gov.fj/provisional-visitor-arrivals-december-2025/",
+        "https://www.sbs.gov.ws/documents/social/International_Arrival_Statistics/2025/Annual_25.pdf#page=1"
+      ],
+      "editorial_model_sha256": "039df84cdc6fc1c75450013f922ebc5911ea85fe46fe5fef496ea3d3504e4dd2",
+      "model_answer": "Фиджи ярче выделяется в данных как направление международных поездок: развитые рейсы облегчают оказание туристических услуг приезжим. В Самоа в оценке 2023 г. переводы составляют 31,9% ВВП против 9,1% у Фиджи, на 22,8 п.п. выше. Это один из признаков значимости денежных связей семей с зарубежьем, в том числе через работу за границей, но не доля занятых за рубежом. Туризм есть в обеих странах. Долю переводов нельзя ранжировать на одной шкале с числом визитов, а приведённые значения относятся к разным годам."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g8-history-fop-3269-succession-charter-corvee",
+      "requirement": "g8-hist-content-paul-domestic-policy",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.4",
+      "locator": {
+        "reference": "150.6.2.4",
+        "paragraph_index": 10,
+        "pdf_pages": [
+          4720,
+          4721
+        ]
+      },
+      "physical_pdf_pages": [
+        4720,
+        4720
+      ],
+      "clause_search_phrase": "Россия при Павле I",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4720",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Акт о престолонаследии",
+          "url": "https://www.prlib.ru/history/619170",
+          "locator": "1797: новый порядок вместо назначения преемника по указу 1722"
+        },
+        {
+          "title": "Президентская библиотека, жалованные грамоты 1785",
+          "url": "https://www.prlib.ru/history/619213",
+          "locator": "Объём дворянских прав при Екатерине II и ограничения отдельных положений при Павле"
+        },
+        {
+          "title": "Президентская библиотека, Павел I",
+          "url": "https://www.prlib.ru/history/619588",
+          "locator": "Манифест 1797 и ограничения владельческих прав; не отмена крепостной зависимости"
+        }
+      ],
+      "candidate_hash": "85889c5c8c4b66ae26d8c3a3511273b3ada980bb5aa5908d74db12ba0cbac2a1",
+      "artifact_sha256": "85889c5c8c4b66ae26d8c3a3511273b3ada980bb5aa5908d74db12ba0cbac2a1",
+      "file": "drafts/history-grade8-basic-knowledge-3269.json",
+      "objective": "Сопоставлять решения Павла I о наследовании, дворянстве и крестьянах с предыдущим курсом.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF33, физ. 4720. Президентская библиотека прямо подтверждает смену указа 1722 установленной очередностью 1797 и ограничения ряда положений грамоты, а Манифест касается барщины, не отменяет зависимость. В ключе сопоставлены все три оси, без неподтверждённого обещания одинакового исполнения Манифеста.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Павел ввёл установленную очередность наследования, ограничил некоторые дворянские привилегии и обратился к регулированию барщины без отмены крепостной зависимости.",
+      "independent_supplemental_sources": [],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "c3be55ff9e4990da7a2a07a21348875037d265fb12516369b233e5d5e7ad0f0a"
+    },
+    {
+      "artifact": "g8-history-fop-3269-three-different-land-measures",
+      "requirement": "g8-hist-content-alexander-peasant-measures",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.6",
+      "locator": {
+        "reference": "150.6.2.6",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4721,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "хлебопашцах, разрешение купцам",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "Именной указ 12.12.1801, ПСЗ №20075",
+          "url": "https://base.garant.ru/58101088/",
+          "locator": "Текст указа: категории приобретателей земли, покупка и оформление от своего имени"
+        },
+        {
+          "title": "Президентская библиотека, Крестьянская реформа",
+          "url": "https://www.prlib.ru/collections/467127",
+          "locator": "Отдельные положения 1803 г. и отмена крепостного права в прибалтийских губерниях в 1816–1819 гг."
+        },
+        {
+          "title": "Президентская библиотека, Александр I",
+          "url": "https://www.prlib.ru/history/619833",
+          "locator": "Указ 1803 года: порядок освобождения с землёй"
+        }
+      ],
+      "candidate_hash": "ee7b3e5f5087482a7a9e4ef88b2bf79a1be53987304f80ac9119c4a6ab137d63",
+      "artifact_sha256": "ee7b3e5f5087482a7a9e4ef88b2bf79a1be53987304f80ac9119c4a6ab137d63",
+      "file": "drafts/history-grade8-basic-knowledge-3269.json",
+      "objective": "Различать указ о вольных хлебопашцах, расширение прав покупки земли и изменение крепостного права в прибалтийских губерниях.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF33, физ. 4722. ПСЗ 1801: расширены права покупки, а не изменён личный статус; указ 1803 прямо основан на взаимном согласии и предусматривает освобождение с землёй; институциональные исторические источники подтверждают локальную отмену 1816–1819. Карточка не приписывает прибалтийским мерам наделение землёй.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "В 1801 году расширили круг тех, кто мог купить землю; указ 1803 года разрешил освобождение с землёй по соглашению; отмена крепостной зависимости в 1816–1819 годах касалась прибалтийских губерний.",
+      "independent_supplemental_sources": [
+        "https://base.garant.ru/58101827/",
+        "https://publications.hse.ru/articles/304911520",
+        "https://histrf.ru/uploads/media/default/0001/02/9f29855fcdd92fd256b29b0b94eda259015ba90e.pdf#page=9"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "c3be55ff9e4990da7a2a07a21348875037d265fb12516369b233e5d5e7ad0f0a"
+    },
+    {
+      "artifact": "g8-history-fop-3269-autocracy-versus-representative-draft",
+      "requirement": "g8-hist-content-karamzin-novosiltsev",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.6.2.6",
+      "locator": {
+        "reference": "150.6.2.6",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4722,
+          4722
+        ]
+      },
+      "physical_pdf_pages": [
+        4722,
+        4722
+      ],
+      "clause_search_phrase": "Уставная грамота Российской Империи Н.Н. Новосильцева",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4722",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Записка о древней и новой России",
+          "url": "https://www.prlib.ru/section/1328167",
+          "locator": "Текст записки, защита самодержавия и критика нововведений"
+        },
+        {
+          "title": "Президентская библиотека, Государственная уставная грамота",
+          "url": "https://www.prlib.ru/item/797542",
+          "locator": "Цифровой оригинал РГАДА, проект подготовлен к 1820 году"
+        },
+        {
+          "title": "Государственная уставная грамота Новосильцева, текст проекта",
+          "url": "https://constitution.garant.ru/history/act1600-1918/31000/",
+          "locator": "Законодательной власти государя содействует государственный сейм"
+        }
+      ],
+      "candidate_hash": "19c8947a077e8730ea3da82b2b71753148321104fe8a7ebb710a232302c39326",
+      "artifact_sha256": "19c8947a077e8730ea3da82b2b71753148321104fe8a7ebb710a232302c39326",
+      "file": "drafts/history-grade8-basic-knowledge-3269.json",
+      "objective": "Сопоставлять взгляды Карамзина и конституционный проект Новосильцева.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF33, физ. 4722. Записка Карамзина 1811 защищает самодержавную модель. Статья 91 проекта грамоты сохраняет законодательную власть государя и вводит участие сейма; проект не назван действующим законом. Противопоставление не приписывает Новосильцеву отказ от монархии и не отождествляет проект с позицией Карамзина.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Карамзин защищал самодержавный порядок, а проект Новосильцева предусматривал участие сейма в законодательстве, сохраняя власть императора.",
+      "independent_supplemental_sources": [
+        "https://www.prlib.ru/history/2106488"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "c3be55ff9e4990da7a2a07a21348875037d265fb12516369b233e5d5e7ad0f0a"
+    }
+  ]
+}
