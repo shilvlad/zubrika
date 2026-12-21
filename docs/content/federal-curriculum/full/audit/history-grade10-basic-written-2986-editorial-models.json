@@ -474,6 +474,46 @@
       ],
       "editorial_model_sha256": "f7fb903b5024cb8d5e8bcc5549351996e4baeed66555e876c56e8a999a0a5f0a",
       "model_answer": "Оба государства расширили участие женщин. В Британии в 1918 году часть женщин не моложе 30 лет получила право на парламентское голосование при дополнительных условиях; в 1928 году правила уравняли с мужскими с 21 года. В США поправка 1920 года запретила отказ в голосе по признаку пола, не устанавливая британский возрастной порог. Эти акты не доказывают исчезновение иных препятствий или одинаковую явку."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-vote-table",
+      "artifact_sha256": "cebf21b6eef14c2e3ac8d1f7933f3909425485db5032e3ae7cb939c4530567ea",
+      "section": "121.5.5.8",
+      "requirement": "g10-hist-res-historical-data-representation",
+      "physical_pdf_pages": [
+        2857,
+        2857
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2857",
+      "review_notes": "Первичный закон 1918 §4(1)(a)–(c) действительно различает парламентские и университетские округа, возраст от 30, отсутствие ограничения и избирательную квалификацию по пользованию в округе домом либо землёй/иными помещениями с годовой стоимостью ≥£5 самой женщиной или мужем. Статус права на список местных избирателей точно отличен от регистрации проживания; §4(3) отдельно регулирует местное голосование и не перенесён на парламентский допуск. Первичные акты 1920 и 1928 подтверждают запрет отказа по полу в США (без нового возраста, иных барьеров или вывода о явке) и равные условия с 21 года в Британии. Реальная таблица из четырёх столбцов, три строки в точной хронологии с самостоятельными пределами вывода.",
+      "verified_fact_sources": [
+        {
+          "title": "Парламент Великобритании: Representation of the People Act 1918",
+          "url": "https://www.parliament.uk/globalassets/documents/upload/1918-rep-people-act.pdf#page=1",
+          "locator": "Ст. 4(1)(a)–(c): допуск для парламентских округов, кроме университетских; 30 лет; отсутствие установленного законом ограничения; право самой женщины или мужа быть внесённым в список местных избирателей по пользованию в округе жилым домом либо землёй/иными помещениями, чья годовая стоимость не ниже £5. Ст. 4(3) отдельно регулирует местные выборы.",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Парламент Великобритании: Equal Franchise Act 1928",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/unesco/equal-franchise-act-1928/index/",
+          "locator": "Документ 1928 года; равенство избирательных условий",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "National Archives: 19th Amendment",
+          "url": "https://www.archives.gov/milestone-documents/19th-amendment",
+          "locator": "Оригинальный акт, ратификация 18.08.1920; запрещённый критерий — пол",
+          "source_kind": "primary-archive"
+        }
+      ],
+      "independent_source_urls": [
+        "https://www.parliament.uk/globalassets/documents/upload/1918-rep-people-act.pdf#page=1",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/unesco/equal-franchise-act-1928/index/",
+        "https://www.archives.gov/milestone-documents/19th-amendment",
+        "https://www.legislation.gov.uk/ukpga/Geo5/7-8/64/pdfs/ukpga_19180064_en.pdf#page=3"
+      ],
+      "editorial_model_sha256": "1760db2821160736278c9c758b444c08bcb91f59c4f2edcc457ce1349c375473",
+      "model_answer": "Год | Страна | Правило | Предел\n---|---|---|---\n1918 | Британия | Парламент: с 30 лет; женщина или муж имели право на включение в список местных избирателей по жилищному или имущественному критерию; есть и другие условия (неуниверситетские округа) | Не все женщины; местные выборы регулируются отдельно\n1920 | США | Запрет отказа в голосе по полу | Иные барьеры не исключены\n1928 | Британия | Одинаковые с мужчинами условия с 21 года | Явка неизвестна"
     }
   ]
 }
