@@ -138,6 +138,70 @@
         "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
         "https://www.wipo.int/wipolex/en/text/283698"
       ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-wider-context",
+      "sha256": "c14a2158854fc8de5cdaa98368c47104f04718817e28481851dec461a265121c",
+      "requirement": "g10-hist-res-domestic-wider-context",
+      "section": "121.5.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2851",
+      "source_urls": [
+        "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A12100%3A0%3A%3ANO%3A%3AP12100_ILO_CODE%3AC001",
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written2304-working-time-compare-arguments",
+      "sha256": "9b1deb1d330100ad970c4d3dfbf9e35485ff3929faa77ed283750abcb437e2fa",
+      "requirement": "g10-hist-res-compare-arguments",
+      "section": "121.5.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "source_urls": [
+        "https://www.prlib.ru/item/1417135",
+        "https://e-ecolog.ru/docs/vyy1LsH937Vu-xMJV2BgW/210",
+        "https://www.senat.fr/comptes-rendus-seances/3eme/pdf/1919/04/S19190423_0697_0712.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-compare-own-criteria",
+      "sha256": "792ceec8ca505d496bf02505a5c961f97eafdc4327f2762123782f38ee385a03",
+      "requirement": "g11-hist-res-compare-with-own-criteria",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-bounded-analogy",
+      "sha256": "ece034ff5b2af70e66bd5cd7efbd183b3440421c6b00673b485815fb71c51a2d",
+      "requirement": "g11-hist-res-historical-analogy-limits",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written2304-copyright-rebut-false-date",
+      "sha256": "0c52e1b3b2c5fe9a42af2c08bb6d4c321c1e5311b49ee043d159954113277ce6",
+      "requirement": "g11-hist-res-rebut-unsupported-distortion",
+      "section": "121.5.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2858",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20861/volume-861-A-2937-English_French.pdf#page=1",
+        "https://www.unesco.org/en/legal-affairs/universal-copyright-convention-appendix-declaration-relating-article-xvii-and-resolution-concerning?hub=66535",
+        "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_berne_162",
+        "https://www.wipo.int/wipolex/en/text/283698"
+      ]
     }
   ]
 }

@@ -1,0 +1,149 @@
+{
+  "scope": "Reviewed editorial models; kept for editor audit rather than runtime learner responses.",
+  "items": [
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-terms-in-notes",
+        "requirement": "g10-hist-res-historical-terms-notes",
+        "artifact_sha256": "a5a8b00380254d151df02ebc8782ac8be6df3c229819ec0d56d744cc62d0778c",
+        "model_answer": "Нормирование рабочего времени. 1. КЗоТ РСФСР 1922 г. ограничил нормальную продолжительность рабочего дня восемью часами. 2. Французский закон 1919 г. назвал недельный предел 48 часов как один из способов нормирования. 3. Оба текста устанавливают правовые нормы, но не измеряют отработанные часы."
+      },
+      "editorial_model_sha256": "c9c28a988bed0980ab4463e761485d30ba6bbeef95567abbc508160edf1875d7"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-select-facts",
+        "requirement": "g10-hist-res-fact-selection-for-dispute",
+        "artifact_sha256": "0e492ced14d51cf9b9ea8a98a2991ca3ec1f4ab121558f751a7eefd5fe805209",
+        "model_answer": "А доказывает ограничение нормального дня, Б — одну французскую недельную альтернативу и наличие других способов. Ни дата, ни язык этого не меняют; равный максимум на любой неделе не установлен."
+      },
+      "editorial_model_sha256": "c4d2342276d35b050b0b855648bb90c793fbb75d5f0499032150cd56e4ed3be6"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-own-criteria",
+        "requirement": "g10-hist-res-compare-with-own-criteria",
+        "artifact_sha256": "7f14a477b55adb3b2e6ab1276feec81149de89ebd7198087f9d3b049565109c6",
+        "model_answer": "По дневному пределу в обоих текстах фигурирует восемь часов; по способам расчёта фрагмент РСФСР говорит о нормальном дне, французский прямо называет альтернативу недельного или эквивалентного учёта. Это вывод о предоставленных нормах, а не обо всём законодательстве."
+      },
+      "editorial_model_sha256": "e279db96e6b6cc7bdbb230ffe92afff72a6f0d276508f3b4c09daaa74d74a0ea"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-bounded-analogy",
+        "requirement": "g10-hist-res-historical-analogy-limits",
+        "artifact_sha256": "3381a233774ad51825aedc7b58692820e3536573552d86d5b3d157738753ee58",
+        "model_answer": "Оба государства использовали числовое ограничение рабочего дня. Переносить французские 48 часов на советскую ст. 94 нельзя: приведённый фрагмент указывает рабочий день, а не недельный способ расчёта."
+      },
+      "editorial_model_sha256": "ff4c304ce374efcaf227289c585a7a83b5b7e479042cbeaf658e800683e15667"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-sequence",
+        "requirement": "g10-hist-res-time-links",
+        "artifact_sha256": "54d17a200d3606b23e59afa6dcc87b24eae665b52e7f631ba2f52b568abf5ec7",
+        "model_answer": "1919 Франция, 1922 РСФСР, 1936 Франция. Советский акт находится между двумя французскими по времени, но это не свидетельство заимствования или влияния."
+      },
+      "editorial_model_sha256": "20abc470457e55084d5a8787a3cd03bed38429c92476d0087e01aae7c1dda67a"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-two-primary-sources",
+        "requirement": "g10-hist-res-compare-two-written-sources",
+        "artifact_sha256": "ec28762c7ac356e69378b586deec4a2f6b7c92572c1ac68b16a2fe71927e80ab",
+        "model_answer": "Совпадает дневной ориентир. А говорит о нормальном рабочем дне и учитываемых работах, Б называет также недельный и эквивалентный варианты. Это разные правовые режимы, а не спор двух сообщений об одном юридическом факте."
+      },
+      "editorial_model_sha256": "0f2dd8954b5c9dbeffb5e3c0826a57a29abbbeaa6149104693c3ed0ecbdac6f6"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-accession-domestic-significance",
+        "requirement": "g11-hist-res-event-domestic-significance",
+        "artifact_sha256": "9d6f052e2c35d7c0c90a1072731c0b897cf7eb2a084f7a47e51ecb1b744597d9",
+        "model_answer": "СССР с 27 мая 1973 г. стал стороной многостороннего соглашения и взял предусмотренные им обязательства охраны авторских прав. Это изменение международной рамки в сфере культуры, но не измерение того, как работали отдельные издательства."
+      },
+      "editorial_model_sha256": "5d70896e4b3d9a84c529b1cd9fa02a16df1f78bc77623a0dfd67ab99150594b9"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-formalities-concept",
+        "requirement": "g11-hist-res-historical-concept-source",
+        "artifact_sha256": "606149fa022473b0e66013d7f9b00b1c60f3c5639f2e907c6b5d7b166db64882",
+        "model_answer": "Формальность — требуемая процедура, например отметка © с именем и годом. Она отличается от самого права автора: приведённая бернская норма для других стран Союза не ставит осуществление права в зависимость от такой процедуры."
+      },
+      "editorial_model_sha256": "39407cfc338e53f52de4dec8aeb7e9728cccd0c75d0b37948ef3176781b13df2"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-conclude-comparison",
+        "requirement": "g11-hist-res-conclude-from-comparison",
+        "artifact_sha256": "dd59f11f9486a96b09bfdffb10577bfd20599a74e6115429e826f180e74e6a23",
+        "model_answer": "Обе нормы помогают международной охране, но разными средствами: одна признаёт при условиях установленную отметку достаточной, другая не требует выполнения формальности в указанной сфере. По этим статьям нельзя автоматически решить любое отдельное дело."
+      },
+      "editorial_model_sha256": "5a3e0b85aefea39e52c76e83c9c795e6fbbfb1bde50878f57759ca83041e05e5"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-written-event",
+        "requirement": "g11-hist-res-written-event-identify",
+        "artifact_sha256": "467644541b8d2909d855eff00d5bdb655b92504355d78c339825a594cacffbb8",
+        "model_answer": "Международный договор подписан в 1952 г.; запись 27 февраля 1973 г. касается присоединения СССР, которое приобрело силу для СССР 27 мая."
+      },
+      "editorial_model_sha256": "92705aa620118a7ad113685ec1765e9db523f432fa814ae3626862f60e92a64d"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-answer-from-text",
+        "requirement": "g11-hist-res-text-content-questions",
+        "artifact_sha256": "07ddfb39493638968caa9dd1b70a58a688d9836d0264b61ccf3fb3c0a85aba8d",
+        "model_answer": "Дата — 13 марта 1995 г. (Б). Пользование и осуществление прав в других странах Союза не требуют выполнения формальностей (В)."
+      },
+      "editorial_model_sha256": "6449e88f6dc7e44ce3ac17eecd7aa2c7d9e6ac5a0f268df68e56d487aa25b104"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-wider-context",
+        "requirement": "g10-hist-res-domestic-wider-context",
+        "artifact_sha256": "c14a2158854fc8de5cdaa98368c47104f04718817e28481851dec461a265121c",
+        "model_answer": "Статья 94 КЗоТ РСФСР 1922 г. с восьмичасовым пределом нормального рабочего дня соотносится с международной попыткой ограничить время труда: Конвенция МОТ № 1 1919 г. назвала для охватываемой промышленности восемь часов в день и 48 в неделю с исключениями. Французский закон 1919 г. — отдельная национальная параллель. Из сходства норм не следует ни ратификация конвенции какой-либо из этих стран, ни прямое заимствование."
+      },
+      "editorial_model_sha256": "c3e4984c03dbe115a7a13c824a912920d9cb76ceffc98092134a044f998076bd"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-practice-written2304-working-time-compare-arguments",
+        "requirement": "g10-hist-res-compare-arguments",
+        "artifact_sha256": "9b1deb1d330100ad970c4d3dfbf9e35485ff3929faa77ed283750abcb437e2fa",
+        "model_answer": "Аргумент А подтверждён: в двух нормах назван восьмичасовой дневной ориентир. Аргумент Б о практике из текстов не следует. Для его проверки нужны сопоставимые журналы рабочего времени или акты инспекций по предприятиям обеих стран за сходный период, где указаны фактически отработанные часы."
+      },
+      "editorial_model_sha256": "872ebba628692447b27a0d91d73600a5a752f0dc972a5d1e3412d5b4ac60c005"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-compare-own-criteria",
+        "requirement": "g11-hist-res-compare-with-own-criteria",
+        "artifact_sha256": "792ceec8ca505d496bf02505a5c961f97eafdc4327f2762123782f38ee385a03",
+        "model_answer": "По времени действия: для СССР Всемирная конвенция действует с 27 мая 1973 г., для Российской Федерации Парижский акт Бернской конвенции — с 13 марта 1995 г. По формальностям: первая при определённых условиях признаёт отметку достаточной, вторая не ставит осуществление конвенционных прав в других странах Союза в зависимость от формальностей. Вывод: это два отдельных механизма международной охраны и два разных участника, а не повторное вступление одной страны в один договор."
+      },
+      "editorial_model_sha256": "9584582ffae8ab34df2ac321f1c95e56ea7af0e6d783048a34ebf34a3a0f443b"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-bounded-analogy",
+        "requirement": "g11-hist-res-historical-analogy-limits",
+        "artifact_sha256": "ece034ff5b2af70e66bd5cd7efbd183b3440421c6b00673b485815fb71c51a2d",
+        "model_answer": "В 1973 г. СССР вступил во Всемирную конвенцию, а в 1995 г. Россия — в Бернскую: оба шага вводили страну в многостороннюю систему охраны произведений. Аналогия работает на уровне участия, но не правил о формальностях: условно достаточную отметку © в одном договоре нельзя переносить на бернский режим, где права в указанной сфере не зависят от формальностей."
+      },
+      "editorial_model_sha256": "75917dfcbe0104f202215618bbab59ffffa2cd468b2318205a384c4eb87de7ce"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-practice-written2304-copyright-rebut-false-date",
+        "requirement": "g11-hist-res-rebut-unsupported-distortion",
+        "artifact_sha256": "0c52e1b3b2c5fe9a42af2c08bb6d4c321c1e5311b49ee043d159954113277ce6",
+        "model_answer": "Депозитарная запись ООН связывает 27 мая 1973 г. со вступлением в силу для СССР Всемирной конвенции, а не Бернской. Уведомление ВОИС № 162 связывает 13 марта 1995 г. со вступлением в силу для Российской Федерации Парижского акта Бернской конвенции. Обе даты относятся к началу действия договоров для участников, а не к депонированию документов; это разные соглашения, а не повторное вступление в одно."
+      },
+      "editorial_model_sha256": "e420a44423404d632949973a560cf3c84f2973c211c2513d9bbe5b6a38b11752"
+    }
+  ]
+}
