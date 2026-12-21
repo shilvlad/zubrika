@@ -430,13 +430,21 @@ def validate_reviewed_practice_assets(reviews, practice, runtime_directory=PRACT
     delivery = json.loads(index_path.read_text(encoding="utf-8"))
     require(isinstance(delivery, dict), "invalid practice attachment manifest")
     by_id = {}
-    for name, pin in delivery.items():
-        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*[.](?:pdf|svg|geojson)", name)
-                and isinstance(pin, dict) and isinstance(pin.get("id"), str)
-                and type(pin.get("editorial_asset_review_required", False)) is bool,
-                f"invalid practice attachment filename or metadata: {name}")
-        if pin.get("editorial_asset_review_required"):
-            by_id.setdefault(pin["id"], {})[name] = pin
+    for name, value in delivery.items():
+        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*[.](?:pdf|svg|geojson)", name),
+                f"invalid practice attachment filename: {name}")
+        pins = [value] if isinstance(value, dict) else value
+        require(isinstance(pins, list) and pins, f"invalid practice attachment pin list: {name}")
+        ids = set()
+        for pin in pins:
+            require(isinstance(pin, dict) and isinstance(pin.get("id"), str)
+                    and type(pin.get("editorial_asset_review_required", False)) is bool,
+                    f"invalid practice attachment metadata: {name}")
+            artifact = pin["id"]
+            require(artifact not in ids, f"duplicate practice attachment pin: {name}: {artifact}")
+            ids.add(artifact)
+            if pin.get("editorial_asset_review_required"):
+                by_id.setdefault(artifact, {})[name] = pin
     items = {item["id"]: item for item in (practice or {}).get("items", [])}
     asset_root = runtime_directory / "practice_assets"
     hashes = {}

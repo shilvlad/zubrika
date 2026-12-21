@@ -185,16 +185,17 @@ def practice_worksheet_attribution():
 @catalog_router.get("/open-practice/assets/{name}")
 def download_practice_asset(name: str, request: Request, db=Depends(database)):
     require_account(request, db)
-    pin = attachment_pins().get(name)
-    if pin is None:
-        raise HTTPException(404, "Practice attachment not found", headers={"Cache-Control": "no-store"})
-    curriculum = active_curriculum(db, pin["grade"])
-    if curriculum is not None and curriculum.version == approved_section_index()[0]:
-        p = practice.c
-        query = visible_practice_query(pin["subject"], pin["grade"], curriculum.id, (pin["level"],))
-        row = db.execute(query.where(p.external_id == pin["id"])).mappings().one_or_none()
-        if row is not None and matches_attachment(row, pin, pin["subject"], pin["grade"]):
-            if (ASSET_DIR / name).is_file():
+    pins = attachment_pins().get(name, ())
+    if pins and (ASSET_DIR / name).is_file():
+        version = approved_section_index()[0]
+        for pin in pins:
+            curriculum = active_curriculum(db, pin["grade"])
+            if curriculum is None or curriculum.version != version:
+                continue
+            p = practice.c
+            query = visible_practice_query(pin["subject"], pin["grade"], curriculum.id, (pin["level"],))
+            row = db.execute(query.where(p.external_id == pin["id"])).mappings().one_or_none()
+            if row is not None and matches_attachment(row, pin, pin["subject"], pin["grade"]):
                 return asset_response(name)
     raise HTTPException(404, "Practice attachment not found", headers={"Cache-Control": "no-store"})
 

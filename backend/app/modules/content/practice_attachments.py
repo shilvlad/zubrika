@@ -15,6 +15,14 @@ MEDIA_TYPES = {
     "physics-grade8-iv-curves.svg": "image/svg+xml",
     "europe-cities-ne.geojson": "application/geo+json",
     "ethnicity-contours.svg": "image/svg+xml",
+    "world-map-worksheet.svg": "image/svg+xml",
+    "math-grade6-reading-line-chart.svg": "image/svg+xml",
+    "senior-physics-equilibrium-support.svg": "image/svg+xml",
+    "senior-physics-acoustics-graphs.svg": "image/svg+xml",
+    "senior-physics-thin-film-paths.svg": "image/svg+xml",
+    "senior-physics-grating-readout.svg": "image/svg+xml",
+    "senior-physics-polarisation-readings.svg": "image/svg+xml",
+    "senior-physics-wien-normalised.svg": "image/svg+xml",
 }
 ASSET_DIR = Path(__file__).with_name("practice_assets")
 
@@ -24,7 +32,8 @@ def attachment_pins():
     pins = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf-8"))
     if set(pins) != set(MEDIA_TYPES):
         raise RuntimeError("Invalid bundled practice attachment allowlist")
-    return pins
+    return {name: (value,) if isinstance(value, dict) else tuple(value)
+            for name, value in pins.items()}
 
 
 def matches_attachment(row, pin, subject, grade):
@@ -41,7 +50,8 @@ def matches_attachment(row, pin, subject, grade):
 def attachment_paths(row, subject, grade):
     return [
         ASSET_PATH + name for name, pin in attachment_pins().items()
-        if matches_attachment(row, pin, subject, grade) and (ASSET_DIR / name).is_file()
+        if any(matches_attachment(row, entry, subject, grade) for entry in pin)
+        and (ASSET_DIR / name).is_file()
     ]
 
 

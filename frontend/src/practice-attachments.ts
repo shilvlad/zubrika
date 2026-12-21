@@ -7,6 +7,17 @@ const files=[
   ["physics-grade8-iv-curves.svg","g8-physics-practice-two-elements-iv-curves","Скачать график силы тока и напряжения (SVG)"],
   ["europe-cities-ne.geojson","g10-geography-advanced-practice-overlay-area-and-category","Скачать данные городов для ГИС (GeoJSON)"],
   ["ethnicity-contours.svg","g8-geography-practice-titular-ethnos-classed-grid","Скачать контурную карту (SVG)"],
+  ["world-map-worksheet.svg", "g5-geography-practice-next-source-map-directions", "Скачать контурную карту мира (SVG)"],
+  ["world-map-worksheet.svg", "g5-geography-practice-next-source-map-symbols", "Скачать контурную карту мира (SVG)"],
+  ["world-map-worksheet.svg", "g5-geography-practice-next-source-locate-continents", "Скачать контурную карту мира (SVG)"],
+  ["world-map-worksheet.svg", "g5-geography-practice-next-source-locate-oceans", "Скачать контурную карту мира (SVG)"],
+  ["senior-physics-acoustics-graphs.svg", "g11-physics-advanced-practice-next-senior-sound-record-spectrum-room", "Скачать графики акустических сигналов (SVG)"],
+  ["senior-physics-equilibrium-support.svg", "g10-physics-advanced-practice-next-senior-shelf-threshold-centre-gravity", "Скачать схему опор и равновесия (SVG)"],
+  ["senior-physics-grating-readout.svg", "g11-physics-advanced-practice-next-senior-grating-photo-measurement", "Скачать шкалу дифракционных углов (SVG)"],
+  ["senior-physics-polarisation-readings.svg", "g11-physics-advanced-practice-next-senior-polaroid-two-rotations", "Скачать сравнительную схему поляризации (SVG)"],
+  ["senior-physics-thin-film-paths.svg", "g11-physics-advanced-practice-next-senior-coating-phase-bookkeeping", "Скачать схему оптических путей (SVG)"],
+  ["senior-physics-wien-normalised.svg", "g11-physics-advanced-practice-next-senior-wien-peaks-two-curves", "Скачать графики теплового излучения (SVG)"],
+  ["math-grade6-reading-line-chart.svg", "g6-mathematics-practice-mixed-next-reading-slope-chart-grid", "Скачать линейную диаграмму (SVG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

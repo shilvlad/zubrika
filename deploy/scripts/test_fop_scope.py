@@ -205,6 +205,37 @@ class ScopeTests(unittest.TestCase):
             # Independently reviewed text may still rely only on its inline fallback.
             validate([{"artifact": id_}])
 
+    def test_shared_practice_asset_requires_a_separate_exact_pin_for_each_task(self):
+        name = "world-map-worksheet.svg"
+        data = b"<svg/>"
+        with tempfile.TemporaryDirectory() as dirname:
+            root = Path(dirname)
+            assets = root / "practice_assets"
+            assets.mkdir()
+            (assets / name).write_bytes(data)
+            items = [dict(id=f"task-{grade}", subject="geography", grade=grade, level="basic",
+                          section=section, prompt=prompt)
+                     for grade, section, prompt in [(5, "152.8.3", "Locate"), (6, "152.8.4", "Compare")]]
+            pins = []
+            evidence = []
+            for item in items:
+                pin = dict(item)
+                pin["prompt_sha256"] = hashlib.sha256(pin.pop("prompt").encode()).hexdigest()
+                pin["editorial_asset_review_required"] = True
+                pins.append(pin)
+                evidence.append(dict(artifact=item["id"], asset_sha256={name: hashlib.sha256(data).hexdigest()}))
+            manifest = root / "practice_attachments.json"
+            manifest.write_text(json.dumps({name: pins}))
+            validate_reviewed_practice_assets(evidence, {"items": items}, root)
+
+            with self.assertRaisesRegex(InvalidScope, "no longer matches"):
+                changed = [items[0], dict(items[1], prompt=items[0]["prompt"])]
+                validate_reviewed_practice_assets(evidence, {"items": changed}, root)
+
+            manifest.write_text(json.dumps({name: [pins[0], pins[0]]}))
+            with self.assertRaisesRegex(InvalidScope, "duplicate practice attachment pin"):
+                validate_reviewed_practice_assets(evidence, {"items": items}, root)
+
     def test_real_reviewed_assets_pass_and_spots_do_not_claim_svg_review(self):
         reviews = json.loads((SCOPE / "reviewed-evidence.json").read_text(encoding="utf-8"))
         practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))

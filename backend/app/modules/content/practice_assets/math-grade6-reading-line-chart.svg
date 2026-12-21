@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="250" viewBox="0 0 510 250" role="img" aria-labelledby="t d">
+<title id="t">Чтение за четыре дня</title>
+<desc id="d">Линейная диаграмма с соединёнными последовательными точками: Пн — 10, Вт — 20, Ср — 15, Чт — 25 страниц. Общая равномерная вертикальная шкала 0–25 страниц с шагом 5.</desc>
+<rect width="510" height="250" fill="white"/><g font-family="sans-serif" font-size="15" fill="#192d3e"><text x="54" y="24">Страниц</text>
+<line x1="54" x2="440" y1="200" y2="200" stroke="#c5d0da"/>
+<text x="43" y="205" text-anchor="end">0</text>
+<line x1="54" x2="440" y1="170" y2="170" stroke="#c5d0da"/>
+<text x="43" y="175" text-anchor="end">5</text>
+<line x1="54" x2="440" y1="140" y2="140" stroke="#c5d0da"/>
+<text x="43" y="145" text-anchor="end">10</text>
+<line x1="54" x2="440" y1="110" y2="110" stroke="#c5d0da"/>
+<text x="43" y="115" text-anchor="end">15</text>
+<line x1="54" x2="440" y1="80" y2="80" stroke="#c5d0da"/>
+<text x="43" y="85" text-anchor="end">20</text>
+<line x1="54" x2="440" y1="50" y2="50" stroke="#c5d0da"/>
+<text x="43" y="55" text-anchor="end">25</text>
+<path d="M54 43V200H452" stroke="#192d3e" stroke-width="2" fill="none"/>
+<text x="94" y="223" text-anchor="middle">Пн</text>
+<text x="202" y="223" text-anchor="middle">Вт</text>
+<text x="310" y="223" text-anchor="middle">Ср</text>
+<text x="418" y="223" text-anchor="middle">Чт</text>
+<text x="455" y="223">День</text>
+<polyline points="94,140 202,80 310,110 418,50" fill="none" stroke="#1b5b8c" stroke-width="3"/>
+<circle cx="94" cy="140" r="5" fill="#1b5b8c"/>
+<circle cx="202" cy="80" r="5" fill="#1b5b8c"/>
+<circle cx="310" cy="110" r="5" fill="#1b5b8c"/>
+<circle cx="418" cy="50" r="5" fill="#1b5b8c"/>
+</g></svg>

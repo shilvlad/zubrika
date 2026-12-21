@@ -51,5 +51,106 @@
     "level": "basic",
     "section": "152.6.3.3",
     "prompt_sha256": "b8bedc3c845136902adb555a2338a46320d36e8fc54320732663c007da57e60d"
+  },
+  "world-map-worksheet.svg": [
+    {
+      "id": "g5-geography-practice-next-source-map-directions",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "604f29cc517eb5f71c27e8c999f77e172debcced709ce705d7a956ca070b79c6",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-source-map-symbols",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "22d7b2471c99aac61db83053272d509dfd14d44f7eeb88116088514e1113da5a",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-source-locate-continents",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "25b4d3513ef0b1b04b28e60bbfaab463f8d6ecae8e5a2d4093a741f6270b4e42",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-source-locate-oceans",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "38232c5d4a0d8866be47ddeddf52534eedca61563cfae2f58615bac9977c8d6a",
+      "editorial_asset_review_required": true
+    }
+  ],
+  "senior-physics-equilibrium-support.svg": {
+    "id": "g10-physics-advanced-practice-next-senior-shelf-threshold-centre-gravity",
+    "subject": "physics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "116.6.2.3",
+    "prompt_sha256": "b5248ddb55a06138b180b44304b292688dec9f313ae7916c670f61036adeb009",
+    "editorial_asset_review_required": true
+  },
+  "senior-physics-acoustics-graphs.svg": {
+    "id": "g11-physics-advanced-practice-next-senior-sound-record-spectrum-room",
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.7.2.3",
+    "prompt_sha256": "2569141327ec1ff5a21aae0763b43bb1e2d1023830e7b7553bb8ecb713d4a492",
+    "editorial_asset_review_required": true
+  },
+  "senior-physics-thin-film-paths.svg": {
+    "id": "g11-physics-advanced-practice-next-senior-coating-phase-bookkeeping",
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.7.2.4",
+    "prompt_sha256": "514039fd923a2cc9487d7b2b5ce62b2d6c49e817dbf8442dded8f6b02b20e891",
+    "editorial_asset_review_required": true
+  },
+  "senior-physics-grating-readout.svg": {
+    "id": "g11-physics-advanced-practice-next-senior-grating-photo-measurement",
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.7.2.4",
+    "prompt_sha256": "be3a47c078b54f1007380c8b15af5422df9109e10514fe064762b3385fd97cfd",
+    "editorial_asset_review_required": true
+  },
+  "senior-physics-polarisation-readings.svg": {
+    "id": "g11-physics-advanced-practice-next-senior-polaroid-two-rotations",
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.7.2.4",
+    "prompt_sha256": "1e04a2815b2397764be05bbc0e0fff1b34e80b40c7929518215105b5209a4eb3",
+    "editorial_asset_review_required": true
+  },
+  "senior-physics-wien-normalised.svg": {
+    "id": "g11-physics-advanced-practice-next-senior-wien-peaks-two-curves",
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.7.4.1",
+    "prompt_sha256": "787bfab4e2a3164ea340524c11261380b56b96887c1893b49a60fe8562e1333e",
+    "editorial_asset_review_required": true
+  },
+  "math-grade6-reading-line-chart.svg": {
+    "id": "g6-mathematics-practice-mixed-next-reading-slope-chart-grid",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.3",
+    "prompt_sha256": "6e3de3281dbe6fb71be95ac32565ea5d8c3ec9a90873e92da563d272d3a06c0f",
+    "editorial_asset_review_required": true
   }
 }

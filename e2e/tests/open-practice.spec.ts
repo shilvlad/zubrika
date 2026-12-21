@@ -82,3 +82,36 @@ test('Материалы открытой практики: только свя�
   await pdfLink.click();
   expect((await event).suggestedFilename()).toBe('worksheet-1914-1923.pdf');
 });
+
+test('Одна контурная карта доступна только в задачах со своей привязкой', async ({student:page})=>{
+  const world='/api/v1/catalog/open-practice/assets/world-map-worksheet.svg';
+  const base={version:1,subject:'geography',grade:5,scope:'basic',kind:'map',verification:'rubric',
+    rubric:['Критерий'],automatic_check:false,
+    source:{url:'https://fgosreestr.edsoo.ru/api/files/foop/33',section:'152.8.3',curriculum_version:'2026-08-19'}};
+  await page.route('**/api/v1/catalog/subjects',route=>route.fulfill({json:[
+    {code:'history',name:'История',description:null},
+    {code:'geography',name:'География',description:null},
+  ]}));
+  await page.route('**/api/v1/catalog/open-practice?*',route=>{
+    const params=new URL(route.request().url()).searchParams;
+    if(params.get('subject')!=='geography'||params.get('grade')!=='5')return route.fulfill({json:[]});
+    return route.fulfill({json:[
+    {...base,id:'g5-geography-practice-next-source-map-directions',prompt:'Направления',attachments:[world,world]},
+    {...base,id:'g5-geography-practice-next-source-locate-continents',prompt:'Материки',attachments:[world]},
+    {...base,id:'g5-geography-practice-not-allowlisted',prompt:'Без карты',attachments:[world]},
+    ]});
+  });
+  await page.route('**'+world,route=>route.fulfill({body:'<svg xmlns="http://www.w3.org/2000/svg"/>',
+    contentType:'image/svg+xml',headers:{'Content-Disposition':'attachment; filename="world-map-worksheet.svg"'}}));
+  await page.reload();
+  await visit(page,'training','Тренировка');
+  await page.getByRole('combobox',{name:'Предмет'}).selectOption('geography');
+  await page.getByRole('combobox',{name:'Класс'}).selectOption('5');
+  const panel=page.getByRole('region',{name:'Открытые задания'});
+  const maps=panel.getByRole('link',{name:'Скачать контурную карту мира (SVG)',exact:true});
+  await expect(maps).toHaveCount(2);
+  await expect(panel.locator('a[download]')).toHaveCount(2);
+  const event=page.waitForEvent('download');
+  await maps.last().click();
+  expect((await event).suggestedFilename()).toBe('world-map-worksheet.svg');
+});
