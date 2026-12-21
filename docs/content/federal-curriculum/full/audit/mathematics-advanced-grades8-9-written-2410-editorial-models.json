@@ -1,0 +1,215 @@
+{
+  "scope": "Editorial audit for exact independently reviewed written or proof tasks; no publication or actual classroom performance asserted.",
+  "items": [
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-parameter-cancel-left-coefficient",
+      "artifact_sha256": "e6be3601bda55e983b56beee2b5c80cd28da473ccbe922580f0137ef98f238ba",
+      "section": "147.4.5.2.3",
+      "requirement": "g8-math-advanced-algebra-result-linear-equation-parameters",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "editorial_model_sha256": "af7c185a2ae37fe1406cdafd72d31abc4cb5f807b77d10a45d17fc4c56b90769",
+      "review_notes": "PDF33 физ. 4630, §147.4.5.2.3. (a−3)x=5−2a. a=3 даёт 4=3, иначе деление обратимо; общий ответ и проверка верны.",
+      "worked_solution": "Раскрытие скобок даёт (a−3)x=5−2a. При a≠3 деление равносильно и x=(5−2a)/(a−3). При a=3 выходит 2x+4=2x+3, решений нет. Для остальных значений обратное умножение на a−3 восстанавливает равенство."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-factor-gated-rational-two-branches",
+      "artifact_sha256": "26c8a9ffb10bc62ed3dfd686396fafb2b885e54f2b8316a8f5dfd6aec61dbcdb",
+      "section": "147.4.5.2.3",
+      "requirement": "g8-math-advanced-algebra-result-solve-fractional-rational-equation",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "editorial_model_sha256": "7b3672c263bf7b449154fb4a01e9893c80ef7e552eac13324b25167e45cb6f07",
+      "review_notes": "PDF33 физ. 4630, §147.4.5.2.3. ОДЗ ℝ без ±2, перемножение даёт 2x=−8; при −4 обе дроби =1/2, 2 не входит в ОДЗ.",
+      "worked_solution": "ОДЗ: x≠2 и x≠−2. На ней умножение на общий ненулевой знаменатель равносильно: (x+1)(x+2)=(x+3)(x−2). Раскрытие скобок даёт x²+3x+2=x²+x−6, откуда x=−4. При x=−4 исходные отношения равны (−3)/(−6)=1/2 и (−1)/(−2)=1/2. При x=2 левый знаменатель нулевой; единственное решение x=−4."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-rhombus-diagonals-both-directions",
+      "artifact_sha256": "e7ac6027dc38c70d7624453a53d66c6a052e1519d3d9228a1c32a080ca0ca6cb",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-rhombus-properties-and-criteria",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "editorial_model_sha256": "c40038e5d9e2907ff36e1dab593a60ea84f47ec43298b5ee15f93d3ee2a87f26",
+      "review_notes": "PDF33 физ. 4639, §147.5.5.2. Три стороны дают равенство смежных углов при O, значит каждый 90°; обратно равенство треугольников по катетам даёт соседние равные стороны ромба. Некруговое двустороннее доказательство.",
+      "worked_solution": "Свойство: если AB=BC, то в ΔAOB и ΔCOB AO=OC, OB общая, AB=CB. По трём сторонам ∠AOB=∠COB; эти углы смежные, значит по 90°. Признак: из AC⊥BD получаются равные прямоугольные ΔAOB и ΔCOB по двум катетам. Поэтому AB=BC; вместе с равенством противоположных сторон это даёт ромб."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-rectangle-diagonals-both-directions",
+      "artifact_sha256": "cbc0be8714f80dc9911be7fbc948763e3faeab09a0c7c7a31dfbca9cc0182be5",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-rectangle-properties-and-criteria",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "editorial_model_sha256": "68c10cc557f9b45cdaadb9026ab8e99e98d1360e3ee2bcc3e223b955d71cb8fe",
+      "review_notes": "PDF33 физ. 4639, §147.5.5.2. В прямом направлении общая AB, AD=BC и 90° дают равенство по двум сторонам и углу; обратно BD=AC дают три стороны, равные соседние углы суммой 180° и прямоугольник.",
+      "worked_solution": "Если ABCD прямоугольник, то ΔDAB и ΔCBA имеют общую AB, равные AD и BC и равные прямые углы между ними. По двум сторонам и углу между ними BD=AC. Если BD=AC, те же треугольники равны по трём сторонам, значит ∠DAB=∠CBA. Эти соседние углы в сумме 180°, значит оба прямые; прочие также прямые."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-trapezoid-midline-through-diagonal",
+      "artifact_sha256": "dcfa50bdd28fbf39862e0492e3098dbfb6e3830beb4f3b92836ab0e548df8205",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-trapezoid-midline",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "editorial_model_sha256": "9be6eb869d97c10d9ec11e83909bf10de0bf7ed8efc97140eac26bb5e376bab8",
+      "review_notes": "PDF33 физ. 4639, §147.5.5.2. MN∥BC∥AD, MN=14. В ABC через M параллель BC попадает в середину AC; MP=5; в ACD PN=9. 5+9=14 подтверждает внутреннее расположение на известной прямой.",
+      "worked_solution": "MN — средняя линия трапеции, параллельна обоим основаниям; MN=(18+10)/2=14 см. В ΔABC прямая через середину M стороны AB, параллельная BC, пересекает AC в середине P и даёт MP=5 см. В ΔACD отрезок PN соединяет середины AC и CD, поэтому PN=9 см. P лежит между M и N, что согласуется с суммой 5+9=14."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-two-rehearsal-counters-same-mean",
+      "artifact_sha256": "d23cd9f246bf64c0fa556a52662df1a69fc5d6a2835d124d7f70677d9890a82d",
+      "section": "147.6.5.2",
+      "requirement": "g8-math-advanced-statistics-result-variance",
+      "physical_pdf_pages": [
+        4645,
+        4645
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4645",
+      "editorial_model_sha256": "0769656e452bbda3563d7d73cbcb40491447de6dda7fcfe801f2c17df06a4ac2",
+      "review_notes": "PDF33 физ. 4645, §147.6.5.2. Средние 8 мин; квадраты отклонений суммарно 8 и 20, делитель 4, дисперсии 2 и 5 мин², вывод только о заданных наборах.",
+      "worked_solution": "Среднее каждого равно 8 мин. Для A квадраты отклонений 4,0,0,4 и дисперсия 8/4=2 мин². Для Б квадраты 9,1,1,9 и дисперсия 20/4=5 мин². Б имеет больший разброс по дисперсии при одинаковом центре. Это вывод о двух заданных наборах, не обо всех возможных наблюдениях."
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2410-two-stickers-overlap-both-at-once",
+      "artifact_sha256": "8ac32280048a186b4657b3cce9a1fa69ee9a48dd2e779eac65f41c510a249a43",
+      "section": "147.6.5.2",
+      "requirement": "g8-math-advanced-statistics-result-probability-addition",
+      "physical_pdf_pages": [
+        4645,
+        4645
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4645",
+      "editorial_model_sha256": "b0fa598dab82e9bc260ad4545bdd204a5bd663021cd9566a59bbba5fca7eb3d7",
+      "review_notes": "PDF33 физ. 4645, §147.6.5.2. 19+16−7=28 из 40; со взаимоисключающими группами 12/9/7/12, дополнение 12/40; обе наклейки входят в «хотя бы».",
+      "worked_solution": "P(A∪B)=P(A)+P(B)−P(A∩B)=(19+16−7)/40=7/10; иначе семь карточек посчитались бы дважды. Только синяя 12, только круглая 9, обе 7, ни одной 12; 1−12/40=7/10. «Хотя бы» включает обе сразу."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-mixed-root-cubic-even-identity",
+      "artifact_sha256": "42144694b0c2e0db33436086e19c0bfed587dc711ea34773cdd6e8ae743ee161",
+      "section": "147.4.4.2",
+      "requirement": "g9-math-advanced-content-radical-identity-domain",
+      "physical_pdf_pages": [
+        4625,
+        4625
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4625",
+      "editorial_model_sha256": "ecaa6910dd7e7d391404e8a8927ea67a6be18660295a1e61f93d205fdc91e8c1",
+      "review_notes": "PDF33 физ. 4625, §147.4.4.2. √((x−2)²)=|x−2| и ∛((x−2)³)=x−2 для всех ℝ; равенство ⇔ x≥2. При x=1 левая 0, правая −2.",
+      "worked_solution": "Обе части определены на ℝ. Первый корень равен модулю x−2, второй равен x−2. При x≥2 сумма равна 2(x−2). При x<2 левая часть равна 0, правая строго отрицательна. Множество верности [2;+∞), общая область ℝ; при x=1 получаются 0 и −2."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-sine-ambiguous-two-triangles",
+      "artifact_sha256": "f77c2e20e904d61d50102a53cdb9ff3fa4314653d8c08a4a96adba665545526b",
+      "section": "147.5.5.3",
+      "requirement": "g9-math-advanced-geometry-result-apply-sine-theorem",
+      "physical_pdf_pages": [
+        4640,
+        4640
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+      "editorial_model_sha256": "5f6a76ab03a878b566bc2db1aabe27a6fd3c95455904a837238966d6c3882ae5",
+      "review_notes": "PDF33 физ. 4640, §147.5.5.3. sin B=√3/2; B=60°/120°, C=90°/30°, c=10/5 см. Для обоих наборов положительных углов масштаб a=5 возможен; b подтверждается тем же синусом.",
+      "worked_solution": "По теореме синусов sin B=b sin A/a=√3/2; B=60° или 120°. Обе суммы A+B меньше 180°, поэтому C=90° или 30° соответственно. a/sin A=10 см; c=10·sin C даёт 10 см или 5 см. Для обоих положительных наборов углов существует треугольник нужного масштаба a=5; соответствующее b проверяется тем же отношением. Допустима проверка неравенствами сторон."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-ceva-two-ratios-third-point",
+      "artifact_sha256": "719655685c1fb38711206ff167a5cdb2a07b6fe6da57d2d107823868ad8adc1c",
+      "section": "147.5.5.3",
+      "requirement": "g9-math-advanced-geometry-result-ceva-theorem",
+      "physical_pdf_pages": [
+        4640,
+        4640
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+      "editorial_model_sha256": "54798ed3693a8233d6a8067659546d7f5211a17513d0ddadd1624e7ef9b00fe5",
+      "review_notes": "PDF33 физ. 4640, §147.5.5.3. (2/3)(3/4)(AF/FB)=1 ⇒ AF:FB=2:1, 10 и 5 см. Обратная Чева гарантирует пересечение, деление единственно.",
+      "worked_solution": "По теореме Чевы (BD/DC)(CE/EA)(AF/FB)=1, поэтому AF/FB=2. Это условие пересечения чевиан, а не коллинеарности D,E,F, которую проверял бы Менелай. AF=10 см и FB=5 см. Внутреннее деление в фиксированном отношении единственно, общее пересечение следует из обратной теоремы Чевы."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-chord-intersection-proof-and-length",
+      "artifact_sha256": "593c54cb09c3362ecf2d193f7f6f01dc629683cc5816af23e9698f7440af4b71",
+      "section": "147.5.5.3",
+      "requirement": "g9-math-advanced-geometry-result-products-of-chords-proof",
+      "physical_pdf_pages": [
+        4640,
+        4640
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+      "editorial_model_sha256": "f1722060b8acbf8a548bc1ea566c802c4d0cec4eeda66d4973d6fbde8d67c71a",
+      "review_notes": "PDF33 физ. 4640, §147.5.5.3. Вертикальные углы при P и вписанные на дуге BC дают ΔAPC∼ΔDPB; PA/PD=PC/PB и PD=6 см. Никакой ссылки на требуемое утверждение в качестве предпосылки.",
+      "worked_solution": "Для ΔAPC и ΔDPB углы APC и DPB вертикальны, а PAC и PDB равны как вписанные углы: ∠PAC=∠BAC и ∠PDB=∠CDB опираются на одну дугу BC. Соответствие A↔D, P↔P, C↔B. Из PA/PD=PC/PB следует PA·PB=PC·PD. При данных длинах PD=3·8/4=6 см. Требуется доказательство, а не ссылка на готовую теорему."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-oblique-basis-coordinate-check",
+      "artifact_sha256": "49b26c24449736f222206ef13dba7b834974517ff96d4012124b4a0aa3d0474c",
+      "section": "147.5.5.3",
+      "requirement": "g9-math-advanced-geometry-result-plane-basis",
+      "physical_pdf_pages": [
+        4640,
+        4640
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+      "editorial_model_sha256": "f5209fdaf22d271bcbb9f1ce1e8413e3a0719f082ed8ce1e7e26970ec5579c7b",
+      "review_notes": "PDF33 физ. 4640, §147.5.5.3. Векторы не пропорциональны (отношения 2 и −1), определитель −3; система даёт α=2, β=3, 2u+3v=(7;−1). Допустима проверка базиса без определителя.",
+      "worked_solution": "u и v неколлинеарны, например из-за определителя −3≠0. Уравнения 2α+β=7, α−β=−1. α=2, β=3; 2u+3v=(4;2)+(3;−3)=(7;−1). Пара (2;3) обозначает координаты w в базисе (u,v), а не в исходных ортогональных осях."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-nonoverlap-arcs-uniform-marker",
+      "artifact_sha256": "1a43f104ca8151fd1fb71a43319902915be39b3be5676ab2f3728c30a2ffa230",
+      "section": "147.6.5.3",
+      "requirement": "g9-math-advanced-statistics-result-geometric-probability-circle",
+      "physical_pdf_pages": [
+        4645,
+        4645
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4645",
+      "editorial_model_sha256": "9d9b3472b131a6bfbf264615b1311a628960b4a763ed2a53deb5dc57916d36e2",
+      "review_notes": "PDF33 физ. 4645, §147.6.5.3. Дуги 90° и 60° не пересекаются; 9π/2 и 3π из 18π дают 5/12. Отдельные концы имеют меру 0.",
+      "worked_solution": "Углы неперекрывающихся зон 90° и 60°, вся окружность 18π см, длины зон 9π/2 и 3π см. Вероятность (9π/2+3π)/(18π)=5/12. Отдельная точка имеет вероятность ноль, поэтому включение концов ничего не меняет."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-weighted-cards-average-and-meaning",
+      "artifact_sha256": "dd07257a2cd13aef06789527597ad8581fefc094d35e22ea84031f505e03fb05",
+      "section": "147.6.5.3",
+      "requirement": "g9-math-advanced-statistics-result-expectation",
+      "physical_pdf_pages": [
+        4645,
+        4645
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4645",
+      "editorial_model_sha256": "cf1b6db4e3e732848c11a088e394b44b76077975eed783ff46b8f59b8f837076",
+      "review_notes": "PDF33 физ. 4645, §147.6.5.3. 0/4+3/2+8/4=3,5; 4−3,5=0,5. Ожидание не обязано быть исходом, возможны только 0,3,8.",
+      "worked_solution": "Сумма вероятностей 1; E X=0·0,25+3·0,50+8·0,25=3,5 очка. Постоянная выплата имеет ожидание 4, больше на 0,5 очка. Ожидание — взвешенное среднее модели, а не обещанный результат одного опыта. Возможны только 0,3,8; 3,5 не выпадает."
+    },
+    {
+      "artifact": "g9-mathematics-advanced-practice-2410-degenerate-family-discriminant-map",
+      "artifact_sha256": "cf47424bb5dd707301b8c4501accf32c627e869b9e1b2202a827098346fc6f55",
+      "section": "147.4.5.3.3",
+      "requirement": "g9-math-advanced-algebra-result-quadratic-equation-parameter",
+      "physical_pdf_pages": [
+        4632,
+        4632
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4632",
+      "editorial_model_sha256": "e0661c4b440a04a142c46fe04fde3ba47c6d6ad05374b9229ce04687d7f13bc1",
+      "review_notes": "PDF33 физ. 4632, §147.4.5.3.3. Инструкция теперь требует обе отдельные подстановки: при a=0, x=1/2, 0·(1/2)²−2·(1/2)+1=0; при нулевом D, a=1, x=1, 1−2+1=0. Вырождение отделено до деления, остальные ветви и формула корней верны; рубрика и модель полностью согласованы.",
+      "worked_solution": "Если a=0, уравнение линейное: −2x+1=0, поэтому x=1/2. Подстановка в исходное при a=0 даёт 0·(1/2)²−2·(1/2)+1=0. Если a≠0, то D=(−2)²−4a·1=4(1−a). При a<1 и a≠0 два различных действительных корня x=(1±√(1−a))/a. При a=1 дискриминант нулевой, корень x=1; проверка 1·1²−2·1+1=0. При a>1 дискриминант отрицателен, действительных корней нет."
+    }
+  ]
+}

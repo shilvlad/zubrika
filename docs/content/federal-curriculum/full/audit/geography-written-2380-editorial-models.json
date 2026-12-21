@@ -1,0 +1,267 @@
+{
+  "scope": "Editorial audit for exact independently reviewed written or proof tasks; no publication or actual classroom performance asserted.",
+  "items": [
+    {
+      "artifact": "g6-geography-practice-written2380-compare-lamps-slope-angles",
+      "artifact_sha256": "6fb1470de2d775c6658e56157adea43c6c60e505b0ec380d398fccb8eddaa0bd",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-received-solar-heat",
+      "physical_pdf_pages": [
+        4884,
+        4884
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "reviewed_model_sha256": "7b725b77e6a35beae75a3c49e3800a697c546bb08effff11977a8d6d9d0c16a7",
+      "review_notes": "30/10=3, 30/20=1,5 Дж/см²; при указанном условии больший угол к поверхности даёт меньшую площадь и большее поступление энергии на единицу площади. Это не готовый прогноз температуры. Не требует реального оборудования.",
+      "model_answer": "Первый участок получает 30/10 = 3 Дж/см², второй 30/20 = 1,5 Дж/см². В первом случае угол больше. На Земле при прочих равных более отвесные лучи дают больше энергии одному и тому же участку, но реальную температуру определяют и другие условия.",
+      "data_type": "explicitly fictional",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-written2380-select-global-climate-evidence",
+      "artifact_sha256": "aa888cc4c2c5f336622be71a691e2f1ef11450ce01f521236fd393a45bcbf5e8",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-climate-change-source-select",
+      "physical_pdf_pages": [
+        4884,
+        4884
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "reviewed_model_sha256": "ff172f02d4a91fa7ec5d67ce201c89cc33d7972c25141df6d2d5aaa92cfd2ef4",
+      "review_notes": "NOAA действительно включает сушу и океан; IPCC синтезирует наблюдения и модели, а одна станция и один климатический период не измеряют планетарную многолетнюю тенденцию. Сравнение требует единых периодов и баз, определения величины и охвата; повторное использование данных не принято за независимость.",
+      "model_answer": "Беру годовой глобальный ряд NOAA, чтобы заметить общее направление изменения, и доклад IPCC, чтобы сверить вывод с другими рядами и понять надёжность. Таблица Токио показывает ход внутри среднего года у одной станции. Перед сравнением отклонений сверю годы, норму и то, включены ли суша и океан.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series",
+        "https://www.ncei.noaa.gov/products/land-based-station/noaa-global-temp",
+        "https://www.ipcc.ch/report/ar6/syr/longer-report/",
+        "https://ds.data.jma.go.jp/obd/stats/data/en/normal/normal.html"
+      ]
+    },
+    {
+      "artifact": "g7-geography-practice-written2380-compare-climate-causes-evidence",
+      "artifact_sha256": "996d176ac2ace880d1d35b6f37a2e74b2c2a59cbc9b6d9ea45a7ff7ba2128f79",
+      "section": "152.5.1.3",
+      "requirement": "g7-geo-content-climate-attribution-source-evaluation",
+      "physical_pdf_pages": [
+        4867,
+        4867
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "reviewed_model_sha256": "71ce9989906f04ef602f8abf37b3f1079dd3c17ba26c8d36b97cb81a06074d59",
+      "review_notes": "IPCC SYR §2.1.1 и рис. 2.1d подтверждают одинаковую базу и период, вероятный человеческий вклад 0,8–1,3 °C и природный ±0,1 °C. Разницу не переносят на отдельный город и не исключают природные влияния вообще.",
+      "model_answer": "Оценка человеческого вклада 0,8–1,3 °C значительно больше природной оценки −0,1…+0,1 °C. Данные и модели поддерживают объяснение долгосрочного глобального потепления прежде всего человеческим воздействием, а не одним Солнцем. Этим сравнением нельзя объяснить погоду или краткий скачок температуры в одном городе.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://www.ipcc.ch/report/ar6/syr/longer-report/",
+        "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"
+      ]
+    },
+    {
+      "artifact": "g7-geography-practice-written2380-north-aral-compare-before-after",
+      "artifact_sha256": "06abc8ae93d322d2304010b88b9309053f8ea963f2d343dbf52940a7139122a9",
+      "section": "152.5.3.3",
+      "requirement": "g7-geo-content-country-environment-before-after",
+      "physical_pdf_pages": [
+        4869,
+        4869
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4869",
+      "reviewed_model_sha256": "ded555061bd6d22e6b5af185a77aecb0cf72791fc251abc031d0d0eacf00b5f3",
+      "review_notes": "NASA Terra/MODIS проверены даты 15.04.2005 и 14.04.2007 и рост водного зеркала; отчёт World Bank p2 — уменьшение солёности примерно вдвое до <10 г/л к 2007. Измерения солёности не приписаны снимкам; идея удержания большего притока отличена от оценки доли причин, ряд притока и осадков релевантен.",
+      "model_answer": "На апрельском снимке 2007 года водная площадь северной части больше, чем на апрельском снимке 2005 года. К 2007 году солёность упала примерно вдвое, до менее 10 г/л. Возможная причина: плотина удержала больше речной воды. Проверю ряд притока и осадков за несколько лет до и после 2005 года, чтобы учесть возможные влажные годы.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://science.nasa.gov/earth/earth-observatory/north-aral-sea-recovery-7645/",
+        "https://documents1.worldbank.org/curated/en/888771468089960580/pdf/462360BRI0Box31e0no0FS231Kazakhstan.pdf#page=2"
+      ]
+    },
+    {
+      "artifact": "g9-geography-practice-written2380-gasification-goal-versus-baseline",
+      "artifact_sha256": "c6f9f0bb6641c74458498a0cd47134e31045bb992344c80263d71972ee535830",
+      "section": "152.7.1.2",
+      "requirement": "g9-geo-content-energy-strategy-2050",
+      "physical_pdf_pages": [
+        4873,
+        4873
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4873",
+      "reviewed_model_sha256": "57ae2603c76f63013ffd28ed797f3ba6f0c63329d60fc7c64be29ac21fd1e949",
+      "review_notes": "Точное исходное распоряжение №908-р проверено в официальном PDF Минэнерго, раздел «Газовая отрасль» и строка таблицы приложения №9: 73,8 / 82,9 / 84,0 / 86,2. 86,2−73,8=12,4 п.п.; 2050 — цель, а не наблюдение. Для проверки требуется факт той же методики.",
+      "model_answer": "Цель — повысить уровень газификации населения. 73,8% в 2023 году — база, 86,2% в 2050 — цель, разница 12,4 п. п. Выполнение можно будет проверить по фактическому итоговому уровню за 2050 год, рассчитанному по сопоставимому определению.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://minenergo.gov.ru/upload/iblock/d6a/Energostrategiya-RF-do-2050-goda.pdf#page=3",
+        "https://minenergo.gov.ru/upload/iblock/d6a/Energostrategiya-RF-do-2050-goda.pdf?ysclid=mck4mojpq1852796048#page=3"
+      ]
+    },
+    {
+      "artifact": "g9-geography-practice-written2380-place-small-berry-processing-unit",
+      "artifact_sha256": "c4213cc44c16a003b187cb7f45ba24c865af5a760587ace3c4ca79ff4afa09f9",
+      "section": "152.7.1.6",
+      "requirement": "g9-geo-content-agroindustrial-natural-social-factors",
+      "physical_pdf_pages": [
+        4875,
+        4875
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4875",
+      "reviewed_model_sha256": "1ac4d1f461ca8b3bff19adf9dd298a2b4bce29cf3f25521be35a8f6f63573fee",
+      "review_notes": "Условные данные; равная пригодность почв/участков не различает варианты. 50<60 мин; устойчивое питание/подготовка прежде меньшего времени доставки. Главный изменяемый барьер Б — надёжное электроснабжение, а подготовка операторов нужна отдельно.",
+      "model_answer": "Природные условия для ягод не различают А и Б. Сейчас выгоднее А: доставка 50 минут допустима, а сеть и обученные работники могут поддерживать холод. В Б прежде всего нужно обеспечить резервное или надёжное внешнее питание, иначе быстрая доставка не спасёт урожай после отключения.",
+      "data_type": "explicitly fictional",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-written2380-compare-sector-employment-wdi",
+      "artifact_sha256": "6f0ae49eb94426be1e51a37d6798aff199cf203317d8697a87edb3d1d45f8d44",
+      "section": "125.3.4.2",
+      "requirement": "g10-geo-content-employment-structure-by-development",
+      "physical_pdf_pages": [
+        3066,
+        3066
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3066",
+      "reviewed_model_sha256": "441b5a4de014d65d22328cd5d8ea4a84ae97553b12cd01f1b16fc6745f826bb9",
+      "review_notes": "Выполнены независимые запросы WDI API; все 6 записей совпали с прилагаемыми сырыми рядами. Германия: 1,2116839 / 26,3957028 / 72,3926156; Нигер: 74,1907786 / 9,2131743 / 16,5960471. Сельское хозяйство 72,9790947 п.п. разницы →72,98. Доли от занятых, не ВВП/производительность; уровни доходов подтверждены WB.",
+      "model_answer": "В Германии из трёх групп больше всего работников в услугах, 72,39%. В Нигере ведущая группа — сельское хозяйство, 74,19%. Его доля превышает германскую на 72,98 п. п. Это различие в том, где работают люди; доли выпуска и ВВП не известны.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://api.worldbank.org/v2/country/NER;DEU/indicator/SL.AGR.EMPL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/NER;DEU/indicator/SL.IND.EMPL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/NER;DEU/indicator/SL.SRV.EMPL.ZS?date=2023&format=json",
+        "https://wits.worldbank.org/CountryProfile/Metadata/en/Country/All",
+        "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups"
+      ]
+    },
+    {
+      "artifact": "g10-geography-practice-written2380-reclassify-four-model-countries",
+      "artifact_sha256": "7dcff942855114032dd8b7df3aea03f70de44ac22cc1b0564a282c316e58aaa2",
+      "section": "125.3.3.2",
+      "requirement": "g10-geo-content-typology-criteria-sensitivity",
+      "physical_pdf_pages": [
+        3066,
+        3066
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3066",
+      "reviewed_model_sha256": "4e3750bc647c66a1f008ba9f8a353ba1a83e14af80d8a3d5827d7e9d303b30c9",
+      "review_notes": "По условному порогу А/Б и В/Г; по устройству А/В и Б/Г. Допустимы пары А/Б или В/Г, критерии измеряют разные системы признаков. Учебный порог не представлен как официальный UNDP.",
+      "model_answer": "По ИЧР вместе А и Б, отдельно вместе В и Г. По устройству федерации А и В, унитарные Б и Г. А и Б разошлись, потому что близкий уровень человеческого развития не делает одинаковым распределение полномочий между центром и частями страны.",
+      "data_type": "explicitly fictional",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2380-follow-catchment-change-chain",
+      "artifact_sha256": "b7a8dae5bf1e6b94ab6cb74f4fb78093d8159bb38767c751a43a5e63d3e96e74",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-geosystem-component-chain",
+      "physical_pdf_pages": [
+        3115,
+        3115
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3115",
+      "reviewed_model_sha256": "58ba26e8aa66b80a82fbeab860eb458a1e2b75d7b70bbb0508fa278ae7d0c194",
+      "review_notes": "Механистическая цепь правдоподобна: снятие покрова/уплотнение → гипотеза о меньшей инфильтрации → сток/унос → взвесь в ручье. Темп стока и мутность наблюдались, инфильтрация не измерялась; контроль со сходным ненарушенным участком и одной подачей воды проверяет звено. Не предлагаются опасные полевые действия.",
+      "model_answer": "Снятие покрова и уплотнение почвы → вода хуже просачивается → усиливается поверхностный сток и унос частиц → взвесь попадает в ручей. Быстрое стекание и мутность уже наблюдали, но снижение впитывания пока предполагаем. Сравню время впитывания одинакового объёма воды на нарушенном и сходном ненарушенном участке.",
+      "data_type": "explicitly fictional",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-written2380-compare-ipcc-conditional-futures",
+      "artifact_sha256": "e2f48ede23570dbe38cf9e636c0502d1e7fbc44530da34904183f8c409f95e03",
+      "section": "126.5.8.1",
+      "requirement": "g11-geo-advanced-content-human-future-scenario-assumptions",
+      "physical_pdf_pages": [
+        3166,
+        3166
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3166",
+      "reviewed_model_sha256": "79410178c5bfd306d82edcf15fb5a9c988986bab38ee72d508e23b80ddf89e53",
+      "review_notes": "WGI SPM table SPM.1: SSP2-4.5 +2,7 [2,1;3,5], SSP5-8.5 +4,4 [3,3;5,7]. 4,4−2,7=1,7 °C; пересечение [3,3;3,5]. База 1850–1900, горизонт 2081–2100 общие; не прогноз вероятности выбора траектории и не местная температура. В модели желательна явная запись горизонта, он уже дан в условии и критерии.",
+      "model_answer": "Для SSP2-4.5 допущена промежуточная траектория выбросов; сравнение веду по одинаковой глобальной средней и базе 1850–1900. Для SSP5-8.5 центральное потепление выше на 4,4 − 2,7 = 1,7 °C, хотя диапазоны пересекаются между 3,3 и 3,5 °C. Сценарий не говорит, какую траекторию реально выберет мир, и не предсказывает погоду конкретного места.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/",
+        "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_final.pdf#page=18"
+      ]
+    },
+    {
+      "artifact": "g6-geography-practice-written2380-shoreline-litter-protocol",
+      "artifact_sha256": "fed9b0e743ac8616aec271fd922048495b4248e73014e846790327cf0676f390",
+      "section": "152.4.1.1",
+      "requirement": "g6-geo-content-ocean-pollution-monitoring",
+      "physical_pdf_pages": [
+        4864,
+        4864
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4864",
+      "reviewed_model_sha256": "f30abc9019dbda1895c55c2a991ccb818bdc2ed31a8a54a1080380b657927507",
+      "review_notes": "Физ. p4864 §152.4.1.1. Фото теперь однозначно сделано без подсчёта; сопоставимый учёт задаёт одну пространственную единицу и порог 2,5 см по длинной стороне, фиксирует возможные помехи и отличает видимый береговой мусор от общего мусора в океане. NOAA используется как основа адаптированной методики, не предписывается применять её буквально или подбирать мусор.",
+      "model_answer": "Повторю счёт на одних и тех же стометровых участках и запишу число предметов на 100 м отдельно по каждому участку. Каждый раз считаю только предметы длиной не менее 2,5 см по самой длинной стороне. Отмечу дату, прилив, шторм и уборку. Фото угла без подсчёта и число со всего пляжа несопоставимы. Такой учёт покажет изменение количества видимого мусора, обнаруженного на этом берегу, но не количество мусора во всём океане.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://marinedebris.noaa.gov/protocol/noaa-marine-debris-monitoring-and-assessment-project-shoreline-survey-guide",
+        "https://repository.library.noaa.gov/view/noaa/33282/noaa_33282_DS1.pdf#page=11"
+      ]
+    },
+    {
+      "artifact": "g6-geography-practice-written2380-tokyo-seasonal-temperature",
+      "artifact_sha256": "a9e831f3d2730f403e42cbde9123bb50f529a4f9b5d46377ab3d2ecdf19a6091",
+      "section": "152.8.4",
+      "requirement": "g6-geo-result-annual-temperature-cycle",
+      "physical_pdf_pages": [
+        4884,
+        4884
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "reviewed_model_sha256": "d8968902efac1f087ecd5af0f5dfe66a0bd34459d5c4125191480be1df544f70",
+      "review_notes": "Физ. p4884 §152.8.4. Независимо сверенная таблица JMA 1991–2020: 5,4 °C в январе и 26,9 °C в августе, разность 21,5 °C; весна теплеет, осень охлаждается. Модель теперь связывает высоту Солнца и длительность дня с наклоном оси и не запрещает отдельному августу совпасть с нормой. Задание (SHA) не менялось.",
+      "model_answer": "От января к августу средняя температура поднимается с 5,4 до 26,9 °C; разница 21,5 °C. Весной месячные нормы растут, осенью снижаются. Из-за наклона земной оси летом в Северном полушарии Солнце выше над горизонтом и день длиннее, поэтому поверхность получает за день больше солнечного тепла. Августовская норма не позволяет узнать фактическое среднее конкретного августа; оно может как совпасть с нормой, так и отличаться от неё.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://ds.data.jma.go.jp/obd/stats/data/en/normal/normal.html",
+        "https://www.data.jma.go.jp/stats/en/normal/normal.html"
+      ]
+    },
+    {
+      "artifact": "g7-geography-practice-written2380-antarctic-history-and-science",
+      "artifact_sha256": "0e21e4618a676749850915a912e6af65e8c8fb11801db0ccd9261512a18d86a9",
+      "section": "152.5.3.1",
+      "requirement": "g7-geo-content-antarctic-research-role",
+      "physical_pdf_pages": [
+        4868,
+        4868
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "reviewed_model_sha256": "22e6d7503e874b46e8bbb7f3256a385f7e7eac58e5f7bd7e4525b10ecd8f3880",
+      "review_notes": "Физ. p4868 §152.5.3.1. Рубрика больше не требует непрошеного сравнения названий. Сохраняет Б→В→А, роль экспедиции Беллинсгаузена и Лазарева, основание Востока в 1957 в период МГГ, исследование кернов 69-й РАЭ в 2024. Источники ААНИИ и Секретариата Договора подтверждают конкретику.",
+      "model_answer": "Сначала Б, экспедиция Беллинсгаузена и Лазарева наблюдала берега материка. Затем В, во время Международного геофизического года разные страны проводили систематические исследования, а СССР основал станцию Восток. Наконец А: российские специалисты получили ледяные керны, то есть материал для специального изучения ледника и прошлого природных условий.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://antarctica.aari.ru/activity/rossiyskaya-antarkticheskaya-ekspeditsiya/",
+        "https://www.ats.aq/e/science.html",
+        "https://aari.ru/press-center/news/news-archive/kopiya-esche-odin-razdel/v-aanii-dostavili-unikalnye-obraztsy-iz-glubin-lednika-v-tsentralnoy-antarktide",
+        "https://www.aari.ru/ekspeditsii/rossiyskaya-antarkticheskaya-ekspeditsiya-%28rae%29/vostok",
+        "https://data.aari.ru/publicat/rpr/sources/57/RPR-57el.pdf#page=57"
+      ]
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-written2380-export-quota-not-territorial-concentration",
+      "artifact_sha256": "10da010ff5d82c057e15129edf32c7dd77433fb6537b14e2409af71726f62f45",
+      "section": "126.5.3.4",
+      "requirement": "g11-geo-advanced-content-latin-america-export-quota-and-uneven-development",
+      "physical_pdf_pages": [
+        3152,
+        3152
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3152",
+      "reviewed_model_sha256": "5e34dca9eb6109277fe122baf7e6407aaa0a7391c0dd2703d0bbd4fe0ae77d1e",
+      "review_notes": "Физ. p3152 §126.5.3.4. Сырые WDI 2023 уже сверены независимыми повторными выгрузками: Чили 30,7750617%, Бразилия 17,9693243%; порядок объёмов обратный. Модель теперь прямо отрицает вывод о пространственной концентрации из национальной экспортной квоты и задаёт сопоставимый показатель с числителем из топ-3 регионов и знаменателем из всех регионов каждой страны за один и тот же год, с сопоставимым районированием и ВРП. Задание (SHA) не менялось.",
+      "model_answer": "Чили: 103,34/335,80×100 ≈ 30,8%; Бразилия: 393,73/2191,13×100 ≈ 18,0%. Квота выше в Чили, хотя объём экспорта больше в Бразилии. Нет, из экспортной квоты нельзя заключить, где хозяйство сильнее сосредоточено. Это отношение национального экспорта к национальному ВВП, а не мера распределения выпуска внутри страны. Для каждой страны за один и тот же год разделю сумму ВРП трёх ведущих регионов на сумму ВРП всех её регионов и умножу на 100. Сопоставлять такие доли можно, если региональные единицы сопоставимы по масштабу, а ВРП рассчитаны по сопоставимой методике.",
+      "data_type": "published source",
+      "source_urls": [
+        "https://api.worldbank.org/v2/country/CHL;BRA/indicator/NE.EXP.GNFS.CD?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/CHL;BRA/indicator/NY.GDP.MKTP.CD?date=2023&format=json"
+      ]
+    }
+  ]
+}

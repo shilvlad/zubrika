@@ -200,6 +200,43 @@
         "https://api.parliament.uk/historic-hansard/lords/1867/aug/09/no-296-second-reading",
         "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/laterfactoryleg/"
       ]
+    },
+    {
+      "artifact": "g6-history-fop-2380-otto-distinct-empire",
+      "sha256": "6f1f035bbfe7fa35cc329cec62927822f60d2a70da52279b38134811f7a58b30",
+      "requirement": "g6-hist-content-holy-roman-origin",
+      "section": "150.4.1.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "source_urls": [
+        "https://www.metmuseum.org/en/essays/ottonian-art",
+        "https://www.aachenerdom.de/en/a-place-of-history/charlemagne/",
+        "https://artistproject.metmuseum.org/toah/ht/06/euwc.html"
+      ]
+    },
+    {
+      "artifact": "g8-history-fop-2380-betskoy-educational-institutions",
+      "sha256": "692863df5836f65304ba8a1d4f81ea6d019af26681e771494b74510e6728613e",
+      "requirement": "g8-hist-content-education-eighteenth",
+      "section": "150.6.2.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4721",
+      "source_urls": [
+        "https://www.prlib.ru/item/394430",
+        "https://www.prlib.ru/item/459874",
+        "https://www.prlib.ru/node/903496",
+        "https://www.prlib.ru/news/658586"
+      ]
+    },
+    {
+      "artifact": "g9-history-fop-2380-science-centres-and-public",
+      "sha256": "617c154d6f2f38fab68360b920216d9301ceddd47fd7dd7a17a702d7a26faf38",
+      "requirement": "g9-hist-content-science-institutions",
+      "section": "150.7.2.9",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "source_urls": [
+        "https://www.prlib.ru/node/619469",
+        "https://polymus.ru/pages/timeline",
+        "https://www.spbstu.ru/university/about-the-university/history/opening_institute/"
+      ]
     }
   ]
 }
