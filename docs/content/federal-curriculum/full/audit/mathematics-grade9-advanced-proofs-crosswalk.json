@@ -1,0 +1,110 @@
+[
+  {
+    "requirement": "g9-math-advanced-content-nine-chords-via-similar-angles",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-content-nine-chords-via-similar-angles",
+    "section": "147.5.4.2",
+    "area": "content",
+    "physical_pdf_page": 4637,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4637",
+    "artifact_sha256": "49b06675d1663c07cbd364ade8773013df443c7f85619d7941ca198075160071"
+  },
+  {
+    "requirement": "g9-math-advanced-content-dot-product-distributivity",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-content-dot-product-distributivity",
+    "section": "147.5.4.4",
+    "area": "content",
+    "physical_pdf_page": 4637,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4637",
+    "artifact_sha256": "cd4dff6c78171396f2cfc7746c8c607c76da3c04cb37dc85f34fff0ed51c8899"
+  },
+  {
+    "requirement": "g9-math-advanced-content-nine-motion-invariants",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-content-nine-motion-invariants",
+    "section": "147.5.4.6",
+    "area": "content",
+    "physical_pdf_page": 4637,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4637",
+    "artifact_sha256": "e678e138f8896c57919bea217ee60326932e16873a970a31483162c37288dabb"
+  },
+  {
+    "requirement": "g9-math-advanced-algebra-result-equivalent-transformations-higher-equation",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-algebra-result-equivalent-transformations-higher-equation",
+    "section": "147.4.5.3.3",
+    "area": "results",
+    "physical_pdf_page": 4632,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4632",
+    "artifact_sha256": "0b16396f2e4c45b4b49fcf7437a8ccec44c85f035b8a56bb210dc89c07df826f"
+  },
+  {
+    "requirement": "g9-math-advanced-algebra-result-mathematical-induction",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-algebra-result-mathematical-induction",
+    "section": "147.4.5.3.5",
+    "area": "results",
+    "physical_pdf_page": 4633,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4633",
+    "artifact_sha256": "e3afb5db89d922c954b4e2a0aa0d103d22d2a391a6242801f6cf86f35697e18e"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-sine-theorem-proof",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-sine-theorem-proof",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "1582553ac4f6e9527ac22821c39c1c083ac4010f8b9b77b45d0dac7ccd572f7c"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-cosine-theorem-proof",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-cosine-theorem-proof",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "b3f373cbad95338d6ec5345dc77d089a4249f855c2923b520f66adee2f6c7045"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-triangle-trig-area",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-triangle-trig-area",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "77a7607863e387839d476cc466b2c93e755e77f7592ae2f57db74c69c1145b63"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-heron-formula",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-heron-formula",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "0724021dc2486b4f70a7cbcba7c9670c122eb98995cd07f19a019ff4540861cd"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-products-of-secants-proof",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-products-of-secants-proof",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "6b46916f1c334bcb56071e4985e8efad059dd74a53f2821a79351019981a7e3b"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-tangent-square-proof",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-tangent-square-proof",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "67a3dac5358518576b921a489e155da644e34e0c0f045dc4900f4e0548680195"
+  },
+  {
+    "requirement": "g9-math-advanced-geometry-result-circle-equation-proof",
+    "artifact": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-circle-equation-proof",
+    "section": "147.5.5.3",
+    "area": "results",
+    "physical_pdf_page": 4640,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4640",
+    "artifact_sha256": "dfc984c82bf2bd6ab3609441146fd3f9ef3da6f7eb81f58be8d152ffaa5763d4"
+  }
+]

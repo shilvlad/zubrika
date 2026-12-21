@@ -1,0 +1,232 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "school_year": "2026/27",
+  "primary_edition": "19.08.2026",
+  "base_HEAD": "5ed86406ee6d7d49416a7d92a37ab46af1887b14",
+  "items": [
+    {
+      "requirement": "g10-russian-content-tautology-revision",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.4.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "artifact": "g10-russian-practice-exhibit-register-redundant-cognate",
+      "candidate_hash": "91ff3344be53811d5637dbc0820603ff412fa259be83dbc3b66f268e4b96fbeb",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-word-formation-difficulty-repair",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.5",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "artifact": "g10-russian-practice-rehearsal-word-derivation-correction",
+      "candidate_hash": "840cb2d40dc20cfd8bf1f71769cc893047a8b2fa4f43380d0e90b2d78dbabe2b",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-collective-usage",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.5",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-backstage-collective-numerals",
+      "candidate_hash": "3cd0560efa29a2e74d120ad4dcd52cdf3e70bbaa5da38821cb0a53079dcd9149",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-difficult-personal-verb-forms",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.7",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-rehearsal-promises-first-person",
+      "candidate_hash": "b7cd91d6b698c426ea9d43a1d30b04492bd4e6072fb00903b79b0607631bd3e5",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-verb-imperative",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.7",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-stage-route-imperatives",
+      "candidate_hash": "48f7587528b41eb11639c8932af5de38f40a08ec0fb9e73dcf27726095824cb1",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-after-prefix-y-or-i",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.7.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        25,
+        25
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+      "artifact": "g10-russian-practice-committee-prefix-boundary-y-i",
+      "candidate_hash": "e04fd0e2f384c7809a01f0477553661dab8826f1a8ed4b9656a6f1a287c4dc0b",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g10-russian-content-public-talk-plan",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.8.4",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g10-russian-practice-council-two-minute-public-speech",
+      "candidate_hash": "cd8c6006b1620f045790742d671fcb37f41b4e116f8bc9e31f47da40e3774601",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g11-russian-content-inversion",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-content-closed-quay-fronted-predicative-inversion",
+      "candidate_hash": "197103d6c3e49efa8da594bf9ded975f0715d3415bb1e8f569bf0656512c9b61",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g11-russian-content-colloquial-genres",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.5.2",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "artifact": "g11-russian-content-closed-three-recess-oral-genres",
+      "candidate_hash": "3d2f67a46ff6279452f05a16b1d72114ca48733a51977c5630f0ba1fd193c370",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g11-russian-content-formal-genre-recognition",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.5.4",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        28,
+        28
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=28",
+      "artifact": "g11-russian-content-closed-workroom-request-receipt-authority-genres",
+      "candidate_hash": "08f23107944121ce588153ec7251046ec71f567f9de479cdb2fdf41186fcaa2a",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g11-russian-content-functional-style-norm-in-context",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.5.1",
+      "area": "content",
+      "kind": "knowledge",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "artifact": "g11-russian-content-closed-hall-official-style-without-jargon",
+      "candidate_hash": "b4242dff82c7ce1d64df9eabfeba07da7ed6e4ca733c5f1ee251005eaf8189c0",
+      "method": "independent-check"
+    },
+    {
+      "requirement": "g11-russian-content-predicate-apposition-agreement",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        26,
+        26
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+      "artifact": "g11-russian-practice-route-sheet-proper-name-apposition",
+      "candidate_hash": "2473cdb0d1829e63b3be2783db03782cf1a5e17eeb3a3a0a9471f33f21a0f4c3",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g11-russian-content-combined-punctuation-signs",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.4.1",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "artifact": "g11-russian-practice-script-direct-speech-adjacent-signs",
+      "candidate_hash": "4a753c82c09b59b6435291a8ad7ba869aeb6e5741966d2f25ae5c05e2fe69ea2",
+      "method": "rubric"
+    },
+    {
+      "requirement": "g11-russian-content-detachment-punctuation",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.4.2",
+      "area": "content",
+      "kind": "written",
+      "physical_pdf_pages": [
+        27,
+        27
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+      "artifact": "g11-russian-practice-tower-gate-detached-attributes",
+      "candidate_hash": "1ba0b23c7c43e09d1b63e2d20f998c8db904888f560474b69e146d939b07ab10",
+      "method": "rubric"
+    }
+  ]
+}

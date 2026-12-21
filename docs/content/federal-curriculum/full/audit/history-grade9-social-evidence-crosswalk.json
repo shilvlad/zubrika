@@ -1,0 +1,353 @@
+{
+  "stage": "author-candidates-only-no-independent-review",
+  "source_revision": "2026-08-19",
+  "base_HEAD": "becad4cb012a3cdff63dac76acc1f6eaa85ab54d",
+  "items": [
+    {
+      "requirement": "g9-hist-res-key-dates",
+      "artifact": "g9-history-fop-short3-two-emancipation-date-anchors",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.1",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.1",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "b073bec74d4e30a8f98ee5a8d573838ed24cb25970a89ee148e5860fcefff125",
+      "objective": "Назвать даты важнейших событий отечественной и всеобщей истории XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.prlib.ru/history/619069",
+        "https://www.archives.gov/milestone-documents/13th-amendment"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-event-place",
+      "artifact": "g9-history-fop-short3-exhibition-hyde-park-location",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.2",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.2",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "33bf01c9eedf4abc47878f872d4381e6a78ac7d0bfbff40ce1acc2296158e626",
+      "objective": "Охарактеризовать место важного события отечественной или всеобщей истории XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-event-participants",
+      "artifact": "g9-history-fop-short3-seneca-falls-who-participated",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.2",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.2",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "255577b306fc64d22dc4965af56571c3fca7ad313cbaa29a7102b2bb584358b2",
+      "objective": "Охарактеризовать состав участников важного события XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.nps.gov/wori/learn/historyculture/the-first-womens-rights-convention.htm",
+        "https://www.nps.gov/wori/learn/historyculture/signers-of-the-declaration-of-sentiments.htm"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-social-thought-source",
+      "artifact": "g9-history-fop-short3-mill-equality-essay-evidence",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "150.8.3.6.4",
+      "physical_pdf_pages": [
+        4742,
+        4742
+      ],
+      "locator": {
+        "reference": "150.8.3.6.4",
+        "pdf_pages": [
+          4742,
+          4742
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "db9e0f7d0d2bd6f2321f4433c15b270e7a1ee06d58f1de15cb8bbdf96a8bb2b3",
+      "objective": "Объяснить, о чём свидетельствует произведение общественной мысли как исторический источник.",
+      "fact_sources": [
+        "https://www.loc.gov/static/research-centers/rare-book-and-special-collections/documents/AnthonyBib.pdf",
+        "https://wwws.loc.gov/rr/rarebook/coll/AnthonyBib.html"
+      ]
+    },
+    {
+      "requirement": "g9-hist-content-legal-educational-reforms",
+      "artifact": "g9-history-fop-short3-three-imperial-1864-reform-documents",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.4",
+      "physical_pdf_pages": [
+        4725,
+        4725
+      ],
+      "locator": {
+        "reference": "150.7.2.4",
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "af7a8824bc09f6b8a76c5b65367fbc6bbdbdc0a179e3e55b5333bf0a7cd578eb",
+      "objective": "Разграничивать цели судебной, образовательной и других Великих реформ.",
+      "fact_sources": [
+        "https://www.prlib.ru/node/372590",
+        "https://www.prlib.ru/item/734770",
+        "https://www.prlib.ru/item/412178"
+      ]
+    },
+    {
+      "requirement": "g9-hist-content-late-russian-literature",
+      "artifact": "g9-history-fop-short3-russian-novel-and-poem-authors",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.7.2.6",
+      "physical_pdf_pages": [
+        4726,
+        4726
+      ],
+      "locator": {
+        "reference": "150.7.2.6",
+        "pdf_pages": [
+          4726,
+          4726
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4726",
+      "file": "editorial/history-grade9-social-evidence-short3.json",
+      "candidate_hash": "cde89c235965f60ca24b6632d84e3bb07e3672ab4abeece018cb9ae099709e6c",
+      "objective": "Соотносить авторов второй половины XIX века с произведениями и литературными жанрами.",
+      "fact_sources": [
+        "https://www.prlib.ru/news/2214816",
+        "https://www.prlib.ru/section/1327893",
+        "https://www.prlib.ru/news/1282981"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-social-development",
+      "artifact": "g9-history-practice-fop-short3-textile-work-age-school-inspection",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.6",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.6",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "0d8cbac697864751eed88d3e1378e64084f9b0c29308263e21db636a1975451c",
+      "objective": "Раскрыть существенную черту социального развития России или другой страны XIX — начала XX века.",
+      "fact_sources": [
+        "https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf#page=2",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-art-heritage-description",
+      "artifact": "g9-history-practice-fop-short3-monet-art-show-modern-railway",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.5",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.5",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "25b17b4766191b1e7dcc5ecc76ea7c1ec0db27a1dff11f7149959dcda8a35fd1",
+      "objective": "Описать выразительные особенности и назначение памятника художественной культуры XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.musee-orsay.fr/en/artworks/la-gare-saint-lazare-10897"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-material-heritage-description",
+      "artifact": "g9-history-practice-fop-short3-singer-patent-object-appearance-use",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.5",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.5",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "08934a1bde12d7a83d5221d84c2a5a92c680b1c71af1631e8ef4187bdaea341d",
+      "objective": "Описать внешний облик и назначение памятника материальной культуры XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.americanhistory.si.edu/collections/object/nmah_1071133"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-modernisation-comparison",
+      "artifact": "g9-history-practice-fop-short3-two-school-reforms-level-and-machinery",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.6",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.6",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "8b6b5bbdb21807dc6aae6e16c22566e31fadad385fd373b50b359a765c8cbb80",
+      "objective": "Сопоставить проявление модернизации в России и иной стране XIX — начала XX века.",
+      "fact_sources": [
+        "https://www.prlib.ru/item/734770",
+        "https://www.prlib.ru/history/619772",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/1870educationact/"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-historical-values-in-context",
+      "artifact": "g9-history-practice-fop-short3-douglass-holiday-and-freedom-values",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.7",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.7",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "f48533102275e62251bd065f82333ed747d1c535e4c8c31065fd7419440bca87",
+      "objective": "На материале конкретной ситуации или биографии объяснить, какими ценностями руководствовались люди XIX — начала XX века.",
+      "fact_sources": [
+        "https://blogs.loc.gov/teachers/2021/06/what-to-the-american-slave-is-your-4th-of-july/"
+      ]
+    },
+    {
+      "requirement": "g9-hist-res-concept-linked-to-facts",
+      "artifact": "g9-history-practice-fop-short3-public-health-city-sanitation-facts",
+      "grade": 9,
+      "subject": "history",
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.6.6",
+      "physical_pdf_pages": [
+        4743,
+        4743
+      ],
+      "locator": {
+        "reference": "150.8.3.6.6",
+        "pdf_pages": [
+          4743,
+          4743
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "file": "practice-drafts.json",
+      "candidate_hash": "9d10630c27a44d6cd598164c86ff8308194b091043da04179f472286dc8c8f92",
+      "objective": "Соотнести общее историческое понятие XIX — начала XX века с подтверждающими его фактами.",
+      "fact_sources": [
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/towns/tyne-and-wear-case-study/about-the-group/public-administration/the-1848-public-health-act/"
+      ]
+    }
+  ]
+}

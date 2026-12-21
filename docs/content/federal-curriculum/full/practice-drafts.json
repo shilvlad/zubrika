@@ -12430,6 +12430,1099 @@
       "candidate_requirements": [
         "g11-phy-basic-c-115-7-7-bio-chem-crosslinks"
       ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-content-nine-chords-via-similar-angles",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.4.2",
+      "kind": "proof",
+      "prompt": "Хорды AB и CD пересекаются внутри окружности в точке P. Назови подобные треугольники среди APC, BPD, APD, BPC, укажи равные углы и выведи равенство PA·PB=PC·PD.",
+      "rubric": [
+        "В треугольниках APC и DPB углы APC и DPB вертикальны, а PAC и PDB равны как вписанные углы, опирающиеся на одну дугу BC. Также допустима корректная альтернативная пара.",
+        "Соответствие A↔D, P↔P, C↔B даёт PA/PD=PC/PB и потому PA·PB=PC·PD."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-content-nine-chords-via-similar-angles"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-content-dot-product-distributivity",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.4.4",
+      "kind": "proof",
+      "prompt": "По координатному определению докажи (u+v)·w=u·w+v·w. Затем по отдельным скалярным произведениям найди (u+v)·w для u=(2;−1), v=(−3;4), w=(1;2) и сверь ответ прямым подсчётом.",
+      "rubric": [
+        "Для произвольных координат раскрыты суммы покомпонентно: (u₁+v₁)w₁+(u₂+v₂)w₂=(u₁w₁+u₂w₂)+(v₁w₁+v₂w₂).",
+        "u·w=0, v·w=5, сумма 5. u+v=(−1;3), прямой результат −1+6=5."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-content-dot-product-distributivity"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-content-nine-motion-invariants",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.4.6",
+      "kind": "proof",
+      "prompt": "Треугольник ABC переходит в A′B′C′ при отражении относительно оси y. По формуле расстояния обоснуй сохранение длины для любой пары отражённых точек. Как из этого следует равенство (конгруэнтность) треугольников?",
+      "rubric": [
+        "Для произвольных точек (x₁;y₁),(x₂;y₂) разность x меняет знак, разность y остаётся прежней. Сумма квадратов и расстояние сохраняются.",
+        "Следует AB=A′B′, BC=B′C′, CA=C′A′. Треугольники равны по трём сторонам; одного совпадения площади недостаточно."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-content-nine-motion-invariants"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-algebra-result-equivalent-transformations-higher-equation",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.4.5.3.3",
+      "kind": "proof",
+      "prompt": "Реши x⁴−10x²+9=0 в действительных числах заменой t=x². Объясни, какие t допускаются, почему переход обратно даёт все корни и почему посторонних решений нет.",
+      "rubric": [
+        "Заменяется x² на t≥0. Получено t²−10t+9=(t−1)(t−9)=0, обе кандидатуры t=1 и t=9 допустимы.",
+        "Уравнение x²=t для положительного t даёт два числа ±√t; все решения −3,−1,1,3. Обратная подстановка t=x² даёт исходное равенство, поэтому шаги не теряют и не прибавляют решений."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-algebra-result-equivalent-transformations-higher-equation"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-algebra-result-mathematical-induction",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.4.5.3.5",
+      "kind": "proof",
+      "prompt": "Докажи математической индукцией для целых n≥1, что 1+3+5+…+(2n−1)=n². В переходе явно назови добавляемое слагаемое и покажи преобразование.",
+      "rubric": [
+        "База n=1: обе части равны 1. Предположено равенство для произвольного k≥1.",
+        "При n=k+1 добавляется 2k+1; по предположению сумма становится k²+2k+1=(k+1)². Отмечен вывод по индукции для всех n≥1."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-algebra-result-mathematical-induction"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-sine-theorem-proof",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Докажи теорему синусов a/sin A=b/sin B=c/sin C через три формулы площади для произвольного невырожденного треугольника. Стороны a,b,c лежат напротив углов A,B,C. Поясни, почему допустимо деление и почему рассуждение годится и для тупоугольного треугольника.",
+      "rubric": [
+        "Записаны S=bc·sin A/2=ca·sin B/2=ab·sin C/2. Для тупого угла формула площади сохраняется, поскольку синус дополнительного угла совпадает.",
+        "Деление на abc>0 даёт sin A/a=sin B/b=sin C/c=2S/(abc)>0. Переход к обратным величинам допустим."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-sine-theorem-proof"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-cosine-theorem-proof",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Из вершины A отложи AB=c вдоль положительной оси x, AC=b выше оси, угол BAC равен α, a=BC. Докажи a²=b²+c²−2bc cos α по координатам и объясни, что изменится, если α тупой.",
+      "rubric": [
+        "A=(0;0), B=(c;0), C=(b cos α;b sin α). Тогда a²=(b cos α−c)²+(b sin α)².",
+        "Раскрытие скобок и sin²α+cos²α=1 дают формулу. При тупом α координата x точки C и cos α отрицательны, но те же координатные формулы и вычисление остаются верны."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-cosine-theorem-proof"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-triangle-trig-area",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Выведи формулу S=ab·sin γ/2 для треугольника с двумя сторонами a,b и углом γ между ними. Объясни, почему она работает при тупом угле. Затем найди S при a=6 см, b=8 см и γ=150°.",
+      "rubric": [
+        "При основании a высота равна b·sin γ; для тупого угла она вычисляется как b·sin(180°−γ), то же число.",
+        "S=ab·sin γ/2. sin 150°=1/2, поэтому S=12 см²."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-triangle-trig-area"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-heron-formula",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Используя формулу площади через синус и теорему косинусов, выведи S²=p(p−a)(p−b)(p−c), где p — полупериметр. Подсказка: представь 16S² как разность квадратов. Затем вычисли площадь треугольника со сторонами 5, 5 и 6 см.",
+      "rubric": [
+        "Для γ между сторонами a,b: 16S²=4a²b²−(a²+b²−c²)². Факторизация даёт [(a+b)²−c²][c²−(a−b)²]=(a+b+c)(a+b−c)(c+a−b)(c−a+b).",
+        "Деление произведения на 16 приводит к формуле. Для 5,5,6 имеем p=8, S=√(8·3·3·2)=12 см²; положительный корень, поскольку площадь положительна."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-heron-formula"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-products-of-secants-proof",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Из внешней точки P проведены две секущие: на первой порядок P,A,B, на второй P,C,D. Докажи PA·PB=PC·PD с помощью подобия и найди PD, если PA=3, PB=12 и PC=4. Считай расстояния от P, не длины хорд.",
+      "rubric": [
+        "Треугольники PAD и PCB подобны: угол при P общий между лучами, а ∠PDA=∠CDA и ∠PBC=∠ABC опираются на дугу AC. Соответствие D↔B, A↔C.",
+        "PA/PC=PD/PB, откуда PA·PB=PC·PD. При данных из условия PD=36/4=9>PC=4."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-products-of-secants-proof"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-tangent-square-proof",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Из внешней точки P проведены касательная PT и секущая P,A,B (A ближе). Докажи PT²=PA·PB через подобие треугольников PAT и PTB, указав угол между касательной и хордой. Найди PT при PA=4 см и AB=5 см.",
+      "rubric": [
+        "Угол при P одинаков. По теореме об угле между касательной PT и хордой TA ∠PTA равен вписанному ∠TBA=∠PBT; треугольники подобны при соответствии A↔T, T↔B.",
+        "PA/PT=PT/PB, откуда PT²=PA·PB. PB=4+5=9, PT=√36=6 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-tangent-square-proof"
+      ]
+    },
+    {
+      "id": "g9-mathematics-advanced-practice-ninth-proof-geometry-result-circle-equation-proof",
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "section": "147.5.5.3",
+      "kind": "proof",
+      "prompt": "Выведи уравнение окружности центра K=(−2;3), радиуса 5. Обоснуй оба направления: почему точка окружности удовлетворяет уравнению и почему всякая точка, удовлетворяющая уравнению, лежит на окружности. Проверь M=(1;−1) и N=(−2;9).",
+      "rubric": [
+        "По формуле расстояния KQ²=(x+2)²+(y−3)². Для точки окружности KQ=5, поэтому сумма равна 25; обратно, из KQ²=25 и KQ≥0 следует KQ=5.",
+        "Для M сумма 3²+(−4)²=25, значит M на окружности. Для N сумма 0²+6²=36, значит N не лежит на ней."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-math-advanced-geometry-result-circle-equation-proof"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-parallel-cabinet-edges",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.2.1",
+      "kind": "proof",
+      "prompt": "В прямоугольном параллелепипеде ABCDA₁B₁C₁D₁ основания расположены одно над другим. Известно, что AB∥A₁B₁ и CD∥A₁B₁. Ученик считает, что AB и CD могут быть скрещивающимися: у трёх указанных прямых нет общей плоскости. Опровергни его вывод пространственной теоремой, а затем назови плоскость, которая содержит именно AB и CD.",
+      "rubric": [
+        "Выделены две прямые AB и CD и третья прямая A₁B₁, параллельность которой обеим дана.",
+        "Применена теорема: две различные прямые, параллельные третьей, параллельны друг другу; общей плоскости для всех трёх не требуется.",
+        "AB и CD лежат в плоскости основания ABCD, поэтому не скрещиваются."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-geometry-three-parallel-lines"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-foot-of-sloping-rail",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.2.1",
+      "kind": "proof",
+      "prompt": "Точка H — основание перпендикуляра MH к плоскости α. Точка A лежит в α и отличается от H. Прямая a лежит в α, проходит через A и перпендикулярна AH. Обоснуй, почему a перпендикулярна MA. Явно назови наклонную, её проекцию и основание наклонной.",
+      "rubric": [
+        "MA названа наклонной; A — её основание; AH — проекция, поскольку M проецируется в H, а A лежит в α.",
+        "Указаны условия: a лежит в α, проходит через A и перпендикулярна AH.",
+        "По теореме о трёх перпендикулярах сделан вывод a⊥MA."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-geometry-three-perpendiculars-application"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-shelf-line-to-floor",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.2.1",
+      "kind": "written",
+      "prompt": "Прямая l параллельна плоскости α и не лежит в ней. Из точки P на l опустили на α перпендикуляр PP′ длиной 7 см. Точка Q лежит на l в 24 см от P. Найди расстояние от l до α и докажи, что перенос исходной точки с P на Q не меняет это расстояние.",
+      "rubric": [
+        "Расстояние равно 7 см; PQ=24 см не является высотой.",
+        "Построен перпендикуляр QQ′; в плоскости, содержащей l и PP′, он параллелен PP′. Линия P′Q′ является следом этой плоскости на α и параллельна l, иначе l пересекла бы α.",
+        "Из прямоугольника PQQ′P′ следует QQ′=PP′=7 см; учтена произвольность точки Q."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-geometry-parallel-line-plane-distance"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-pentagonal-net-wrap",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.2.2",
+      "kind": "written",
+      "prompt": "Развёртка прямой пятиугольной призмы имеет полосу прямоугольников R₁,R₂,R₃,R₄,R₅ слева направо. Каждая соседняя пара в полосе соединена вертикальным ребром. Верхнее основание прикреплено к верхнему ребру R₂, нижнее — к нижнему ребру R₄. После сборки назови двух соседей R₁ по вертикальным рёбрам и перечисли рёбра прямоугольников, образующие границу верхнего основания. Объясни замыкание полосы.",
+      "rubric": [
+        "Соседи R₁ по вертикальным рёбрам: R₂ и R₅; свободные вертикальные края R₁ и R₅ совмещаются.",
+        "Верхнее основание граничит с верхними рёбрами всех пяти прямоугольников, по одному на каждую сторону пятиугольника, хотя на развёртке соединено только с R₂."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-geometry-n-gonal-prism-net"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-crate-diagonal-two-steps",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.2.2",
+      "kind": "written",
+      "prompt": "Основание прямоугольного короба — прямоугольник 8×15 см, высота короба 12 см. На основании ABCD, верхняя вершина C₁ находится над C. Объясни отличие AC от AC₁ и вычисли обе длины через два прямоугольных треугольника.",
+      "rubric": [
+        "AC — диагональ грани: AC=√(8²+15²)=17 см.",
+        "AC₁ — пространственная диагональ; треугольник ACC₁ прямоугольный при C, так как CC₁ перпендикулярно основанию.",
+        "AC₁=√(17²+12²)=√433 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-geometry-prism-space-vs-face-diagonals"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-choose-cross-edge-angle",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.8.4.1",
+      "kind": "written",
+      "prompt": "Для двугранного угла с ребром l точка O расположена на l. Лучи OA и OB лежат в разных гранях угла, каждый перпендикулярен l, и ∠AOB=115°. В тех же гранях проведены ещё лучи OC и OD: OC образует с ребром острый угол. Ученик предлагает взять ∠COD или заменить 115° на 65°. Выбери линейный угол именно указанного двугранного угла и объясни, почему оба предложения неверны.",
+      "rubric": [
+        "Выбран ∠AOB, поскольку оба луча выходят из одной точки ребра и перпендикулярны ребру в своих гранях.",
+        "OC не перпендикулярен ребру, поэтому ∠COD не годится.",
+        "Мера именно указанного двугранного угла 115°; 65° относится к смежному линейному углу, а не к указанной паре граней."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-geometry-result-linear-dihedral-angle"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-temperature-sd-units",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.9.2",
+      "kind": "written",
+      "prompt": "Дисперсия ряда отклонений температуры от заданной величины равна 2,25 °C². Вычисли стандартное отклонение и объясни, почему его можно сопоставить с отдельным отклонением в градусах, а число 2,25 без преобразования нельзя.",
+      "rubric": [
+        "Стандартное отклонение — неотрицательный корень из дисперсии: √2,25=1,5.",
+        "У дисперсии квадрат исходной единицы, у стандартного отклонения исходная единица; ответ 1,5 °C."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-probability-standard-deviation-units"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-pascal-coefficient-choose",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.9.2",
+      "kind": "written",
+      "prompt": "Не раскрывая все скобки в (2+x)⁵, найди коэффициент при x³. Объясни, откуда берутся число способов выбора и оставшийся числовой множитель.",
+      "rubric": [
+        "Чтобы получить x³, выбирают x в трёх из пяти скобок: C(5,3)=10, либо указано то же число из треугольника Паскаля.",
+        "Из остальных двух скобок берут 2, поэтому коэффициент равен 10·2²=40."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-probability-binomial-expansion-pascal"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-seed-trials-two-variables",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.9.2",
+      "kind": "written",
+      "prompt": "Для учебной модели каждый новый тест семени даёт успех независимо с одной и той же вероятностью 1/3; число доступных тестов в модели не ограничено. X — номер теста, на котором впервые будет успех; Y — число успехов ровно в пяти тестах. Укажи тип распределения и все допустимые значения каждой величины. Объясни, в какой модели ноль возможен и почему.",
+      "rubric": [
+        "Для X указано геометрическое распределение, возможные конечные значения 1,2,3,…; нулевого номера испытания нет.",
+        "Для Y указано биномиальное распределение, значения 0,1,2,3,4,5.",
+        "Y=0 означает пять неудач, что возможно; модель X считает номер, а Y — количество."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-content-probability-geometric-vs-binomial-outcome"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-senior-geometry-probability-catalog-intersection-event",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.9.4.1",
+      "kind": "written",
+      "prompt": "Из каталога выбирают одну карточку с номером от 1 до 20. A — номер делится на 4, B — номер больше 10. Сформулируй словами A∩B, перечисли его исходы и объясни, почему 8 и 15 в пересечение не входят.",
+      "rubric": [
+        "A∩B означает одновременное выполнение двух условий.",
+        "Пересечение равно {12,16,20}.",
+        "8 не больше 10; 15 не кратно 4, хотя больше 10."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-statistics-result-event-intersection"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-cone-two-plane-sections",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.3.1",
+      "kind": "written",
+      "prompt": "У прямого кругового конуса высота 12 см и радиус основания 6 см. Первая плоскость параллельна основанию и проходит через середину высоты. Вторая плоскость содержит ось конуса. Назови обе фигуры сечения, обоснуй их форму и укажи радиус первого сечения и длину основания второго.",
+      "rubric": [
+        "Сечение плоскостью, параллельной основанию, — круг; по подобию радиус равен 3 см.",
+        "Осевое сечение — равнобедренный треугольник из двух образующих и диаметра основания.",
+        "Основание осевого треугольника равно 12 см."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-geometry-cone-section-plane-choice"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-cylindrical-container-interior",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.3.1",
+      "kind": "written",
+      "prompt": "Идеализированный цилиндрический корпус имеет внешний радиус 5 см и высоту 9 см. Из него сверху удалена соосная цилиндрическая полость радиуса 3 см и глубины 8 см; снизу полость не выходит наружу. Найди объём оставшегося материала и объясни, почему объёмы вычитаются.",
+      "rubric": [
+        "Внешний объём 225π см³; полость целиком внутри внешнего цилиндра и имеет объём 72π см³.",
+        "Объём материала равен 153π см³; вычитают только удалённую часть и сохраняют кубические сантиметры."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-geometry-volume-additive-composite"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-unit-cube-layers",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.3.1",
+      "kind": "written",
+      "prompt": "Ящик имеет внутренние размеры 6 см × 4 см × 3 см и целиком заполнен кубиками 1×1×1 см без зазоров. Объясни формулу его объёма через слои, параллельные основанию 6×4, и проверь результат, если слоями считать срезы, параллельные стенке 4×3.",
+      "rubric": [
+        "В горизонтальном слое 6·4=24 кубика, таких слоёв 3; каждый кубик занимает 1 см³.",
+        "При второй группировке в слое 4·3=12 кубиков, слоёв 6.",
+        "В обоих случаях 72 кубика, то есть 72 см³; три множителя дают число кубиков вдоль трёх измерений."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-geometry-box-volume-unit-layers"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-slanted-basis-decomposition",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.3.2",
+      "kind": "written",
+      "prompt": "Даны три некомпланарных вектора u=(1;0;0), v=(1;1;0), w=(0;1;1). Разложи t=(3;−1;2) по этим векторам и проверь разложение сложением координат.",
+      "rubric": [
+        "Из третьей координаты коэффициент при w равен 2; из второй коэффициент при v равен −3; из первой коэффициент при u равен 6.",
+        "Проверка: 6u−3v+2w=(6;0;0)+(−3;−3;0)+(0;2;2)=(3;−1;2)."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-geometry-three-noncoplanar-basis"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-service-minutes-weighted-spread",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.3",
+      "kind": "written",
+      "prompt": "Дополнительное время обслуживания X равно 0, 2 или 4 минутам с вероятностями 1/4, 1/2 и 1/4 соответственно. Найди дисперсию и стандартное отклонение X. Покажи, как вероятности учитываются в расчёте, и укажи единицы.",
+      "rubric": [
+        "Среднее рассчитано с весами: E(X)=0·1/4+2·1/2+4·1/4=2 мин.",
+        "Дисперсия равна 4·1/4+0·1/2+4·1/4=2 мин²; допустим эквивалентный расчёт E(X²)−E(X)².",
+        "Стандартное отклонение √2 мин; исходная единица восстанавливается после извлечения квадратного корня."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-probability-random-variable-variance-sd"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-shared-weather-binary-means",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.3",
+      "kind": "written",
+      "prompt": "При одной погодной обстановке могут задержаться два автобуса. Вероятность задержки первого 0,2, второго 0,35; возможна общая причина задержки. Запиши число задержанных автобусов как сумму индикаторов, вычисли ожидание и объясни, нужно ли знать совместную вероятность.",
+      "rubric": [
+        "I₁ и I₂ принимают 1 при задержке соответствующего автобуса и 0 иначе, поэтому число задержек S=I₁+I₂.",
+        "E(I₁)=0,2 и E(I₂)=0,35; по линейности E(S)=0,55.",
+        "Линейность ожидания не требует независимости или знания вероятности совместной задержки."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-probability-binary-means-sum"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-quiz-coin-dispersion",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.3",
+      "kind": "written",
+      "prompt": "Сравни две серии независимых испытаний. В первой 8 попыток с вероятностью успеха 1/4 в каждой; во второй тоже 8, но вероятность успеха 1/2. Найди дисперсии чисел успехов. Затем укажи, что произошло бы с дисперсией первой серии при удвоении числа попыток без изменения вероятности.",
+      "rubric": [
+        "В обеих сериях числа успехов имеют биномиальное распределение; использована формула np(1−p).",
+        "Первая дисперсия 8·1/4·3/4=3/2, вторая 8·1/2·1/2=2; сдвиг p к 1/2 увеличивает разброс при фиксированном n.",
+        "С 16 попытками и p=1/4 дисперсия первой серии равна 3, то есть удваивается."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-probability-binomial-dispersion-model"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-simulation-first-match-moments",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.3",
+      "kind": "written",
+      "prompt": "В виртуальной игре каждый независимый раунд даёт совпадение с вероятностью 1/4. X — номер первого раунда с совпадением, нумерация с 1. Найди математическое ожидание и дисперсию X. Объясни среднее значение через серию повторных запусков игры с начала.",
+      "rubric": [
+        "Использованы формулы E(X)=1/p и Var(X)=(1−p)/p² для номера первого успеха; получено 4 и 12 соответственно.",
+        "Число 4 — ориентир для среднего номера первого совпадения по многим независимым запускам, а не гарантированный момент."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-probability-geometric-moments-meaning"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-whole-school-library-survey",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.9.3",
+      "kind": "written",
+      "prompt": "Школа хочет оценить долю всех учеников 5–11 классов, пользующихся библиотекой хотя бы раз в месяц. Сначала анкеты раздавали только тем, кто пришёл в библиотеку сегодня. Назови конкретный способ выбрать небольшую группу из всех учеников, объясни перекос исходного отбора и скажи, поможет ли удвоение числа анкет тем же способом.",
+      "rubric": [
+        "Предложен вероятностный отбор из полного списка учащихся: например, простая случайная выборка из общего списка или случайный пропорциональный отбор в каждом классе и явная работа со случаями неответа.",
+        "Объяснено, что отбор в библиотеке исключает отсутствующих посетителей и непосетителей и завышает представленность частых посетителей.",
+        "Больше анкет из той же смещённой рамки отбора не устраняет систематический перекос."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-content-probability-sample-method-representativeness"
+      ]
+    },
+    {
+      "id": "g11-mathematics-practice-senior-geometry-probability-two-plane-directions",
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "section": "111.8.4.2",
+      "kind": "written",
+      "prompt": "В пространстве даны u=(1;1;0) и v=(0;1;1). Убедись, что они неколлинеарны, и разложи t=(2;5;3) по u и v. Покажи проверку по всем трём координатам.",
+      "rubric": [
+        "u и v неколлинеарны, например, их первые координаты различаются 1 и 0 при ненулевом v.",
+        "Из первой и третьей координат коэффициенты 2 и 3; 2u+3v=(2;5;3), вторая координата совпадает."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-math-geometry-result-decompose-on-two-vectors"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-birth-death-rates",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. Среднегодовое население района 25 000 человек. За календарный год родилось живыми 275 детей, умерло 325 человек. Рассчитай общие коэффициенты рождаемости и смертности, укажи единицу и объясни своими словами, что означает больший коэффициент.",
+      "rubric": [
+        "275 ÷ 25 000 × 1000 = 11‰; 325 ÷ 25 000 × 1000 = 13‰.",
+        "На 1000 жителей за год приходилось 13 смертей и 11 рождений; превышение 2 на 1000, не 2%."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-birth-death-rates"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-natural-increase",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. На острове за год родилось 440 человек, умерло 510, а прибывших было на 100 больше выбывших. Рассчитай абсолютный естественный прирост и объясни, какой показатель для этого не нужен.",
+      "rubric": [
+        "440 − 510 = −70 человек за год: естественная убыль.",
+        "Миграция относится к перемещениям; её сальдо в естественный прирост не входит."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-natural-increase"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-migration-increase",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. За год в границах района 380 человек переехали между его посёлками; на постоянное жительство из-за границ района прибыло 920 человек, за его пределы выбыло 1100. Рассчитай сальдо миграции района, истолкуй результат и объясни, почему 380 не меняет сальдо.",
+      "rubric": [
+        "920 − 1100 = −180 человек: выбывших за границы района больше прибывших извне.",
+        "Внутрирайонный переезд границу района не пересекает и не меняет его сальдо."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-migration-increase"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-urbanisation-case",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. В год А в регионе было 72 тыс. городских жителей из 120 тыс.; в год Б — 70 тыс. из 100 тыс. Границы и классификация населённых пунктов не менялись. Изменилась ли степень урбанизации? Сравни доли и отдельно скажи, что произошло с числом горожан.",
+      "rubric": [
+        "Доля городского населения выросла с 60% до 70% (+10 процентных пунктов).",
+        "Численность городских жителей упала на 2 тыс.; рост доли не означает притока в города."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-urbanisation-case"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-density-calculation",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. В районе А 36 000 жителей на 1200 км², в районе Б 45 000 жителей на 2250 км². В каком районе средняя плотность выше? Проверь утверждение «в более населённом районе плотность всегда выше». Можно ли по этим данным сказать, в каком районе дальше друг от друга расположены два конкретных села?",
+      "rubric": [
+        "А: 30 чел./км²; Б: 20 чел./км². А плотнее, хотя жителей больше в Б.",
+        "Средней плотности недостаточно для оценки расстояния конкретных сёл: нужны их местоположения."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-density-calculation"
+      ]
+    },
+    {
+      "id": "g8-geography-practice-next-source-labour-market",
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "section": "152.8.6",
+      "kind": "written",
+      "prompt": "Учебная модель. Среди 1000 обследованных жителей 540 работают, 60 не работают, но искали работу и готовы к ней приступить, 400 не входят в рабочую силу. Сколько человек в рабочей силе и каков уровень безработицы? Фирмы открыли 25 вакансий по специальности, которой владеют только 10 из 60 соискателей. Почему число вакансий не означает, что 25 человек из этой группы найдут работу?",
+      "rubric": [
+        "Рабочая сила 600 человек (540 + 60), безработица 60 ÷ 600 = 10%; делить на 1000 нельзя.",
+        "Здесь только 10 имеют нужную квалификацию; число вакансий не равно числу трудоустроенных."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-geo-result-labour-market"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-freight-turnover",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. За день автоперевозчик А доставил 6 т на 40 км и 4 т на 10 км; перевозчик Б доставил 8 т на 35 км. Сравни объём перевезённого груза и грузооборот. Объясни, откуда берётся различие между сравнениями.",
+      "rubric": [
+        "Масса: у А 10 т, у Б 8 т. Грузооборот: А — 6 × 40 + 4 × 10 = 280 т·км; Б — 8 × 35 = 280 т·км.",
+        "Грузооборот учитывает и массу, и расстояние каждой перевозки; равный грузооборот не означает равную массу."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-freight-turnover"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-passenger-turnover",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. По короткому автобусному маршруту за утро совершено 120 пассажиропоездок по 5 км; по длинному — 40 поездок по 20 км и ещё 20 по 10 км. Рассчитай пассажирооборот обоих маршрутов и объясни, почему у маршрута с меньшим числом поездок результат может быть выше.",
+      "rubric": [
+        "Короткий: 600 пасс.·км; длинный: 40 × 20 + 20 × 10 = 1000 пасс.·км, хотя поездок 60 против 120.",
+        "При одинаковом числе поездок более дальние дают больший пассажирооборот; показатель взвешивает поездки расстоянием."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-passenger-turnover"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-cost-and-profitability",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. Мастерская за неделю произвела и продала 80 одинаковых изделий по 1500 руб. Полная себестоимость всей партии — 96 000 руб.; иных доходов и расходов нет. Найди себестоимость одного изделия и рентабельность продукции (прибыль, делённая на полную себестоимость партии, в процентах). Объясни, чем различаются показатели.",
+      "rubric": [
+        "Себестоимость единицы 96 000 ÷ 80 = 1200 руб./изделие.",
+        "Выручка 120 000 руб., прибыль 24 000 руб.; рентабельность 24 000 ÷ 96 000 × 100% = 25%. Первый показатель — затраты на единицу, второй — прибыль на рубль затрат."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-cost-and-profitability"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-contradictory-information",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. В макете ведомости А за 2025 год указан грузооборот всех автомобильных перевозчиков округа М в его границах: 420 тыс. т·км. Бюллетень Б за тот же год, округ и охват: 510 тыс. т·км. Справочник В за тот же год указывает массу перевезённого ими груза: 60 тыс. т. Какие два сведения противоречат друг другу? Приведи оба утверждения и объясни, почему третье не устраняет противоречие.",
+      "rubric": [
+        "Противоречат А (420 тыс. т·км) и Б (510 тыс. т·км): один год, территория, охват, показатель и размерность, но разные значения.",
+        "В измеряет массу без учёта расстояния; он не разрешает расхождение без исходных данных о перевозках."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-contradictory-information"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-missing-information",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. Молочный завод сравнивает две площадки: стоимость земли, доступная мощность электросети и спрос уже известны. По правилу завода от места охлаждения молока до приёмки может проходить не более 90 минут. По прямой до площадок 35 и 50 км. Назови недостающее сведение и источник. Какой результат позволил бы отклонить выбранную площадку?",
+      "rubric": [
+        "Нужно сопоставимое время доставки от места охлаждения до приёмки по фактической дорожной сети с обычными задержками для обеих площадок.",
+        "Подойдёт хронометраж типичных поездок с приёмкой; >90 минут — площадка не проходит, ровно 90 минут допустимо. Расстояние по прямой не заменяет время."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-missing-information"
+      ]
+    },
+    {
+      "id": "g9-geography-practice-next-source-presentation-table",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "section": "152.8.7",
+      "kind": "written",
+      "prompt": "Учебная модель. За апрель база А отправила 64 тонны, выполнив работу 1800 тонно-километров; база Б — 52 тонны и 2100 тонно-километров; база В — 39 тонн, а грузооборот не передан. Сделай таблицу, по которой можно сравнить обе величины. Обозначь отсутствие измерения, не приписывая В нулевой грузооборот.",
+      "rubric": [
+        "Есть заголовок, указывающий апрель, три строки по базам и отдельные колонки «Перевезено, т» и «Грузооборот, т·км».",
+        "А: 64 и 1800; Б: 52 и 2100; В: 39 и «нет данных» (или знак, расшифрованный в примечании), без подмены пропуска нулём."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-geo-result-presentation-table"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-exhibit-register-redundant-cognate",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.4.2",
+      "kind": "written",
+      "prompt": "Вычитай две строки для выставочной программы: 1. «Составитель составил краткий список участников». 2. «Помним тех, кто строил, помним тех, кто сохранял». Убери неоправданный повтор, сохранив автора действия и результат. В другой строке сохрани повтор, если он выразителен, и объясни разницу.",
+      "rubric": [
+        "В первой фразе устранён однокоренной повтор, но по-прежнему ясно, что составитель подготовил краткий список участников.",
+        "Во второй сохранён параллельный повтор «помним»: объяснено, что он связывает две части и одинаково подчёркивает вклад обеих групп."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-tautology-revision"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-rehearsal-word-derivation-correction",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.5",
+      "kind": "written",
+      "prompt": "В черновиках два слова образованы ненормативно: «На мокром полу декоратор едва не подскользнулся»; «Персонаж объяснил, что средство должно обезбаливать, то есть уменьшать боль». Замени только неверно образованные слова. Объясни, какие элементы неверной формы пришлось исправить.",
+      "rubric": [
+        "Сохранены два исходных смысла и правильные формы «поскользнулся», «обезболивать».",
+        "Объяснено, что в первом глаголе нормативная приставка по-, а не под-; во втором используется производящая основа с корнем -бол-, а не -бал-."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-word-formation-difficulty-repair"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-backstage-collective-numerals",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.5",
+      "kind": "written",
+      "prompt": "Для сообщения об инвентаризации перепиши числа словами, используя собирательное числительное только там, где оно нормативно: «К выставке готовились 2 участницы и 2 мальчика. Макет сушили 3 суток. В наборе было 2 ножниц». Объясни, почему для «участниц» нельзя взять ту же форму, что для «мальчиков».",
+      "rubric": [
+        "Получены сочетания «две участницы», «двое мальчиков», «трое суток», «двое ножниц»; падеж исходных конструкций сохранён.",
+        "Разграничены существительные женского рода, называющие лиц, и допустимые группы: лица мужского пола и существительные, имеющие только форму множественного числа."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-collective-usage"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-rehearsal-promises-first-person",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.7",
+      "kind": "written",
+      "prompt": "Перепиши три обещания от первого лица единственного числа в будущем времени. Сохрани уверенность говорящего. Исходные действия: «Победить в финале. Убедить судей пересмотреть решение. Выздороветь к воскресенью». Если обычная форма первого лица не употребляется, подбери нормативную конструкцию, не меняя смысл. Объясни различие между третьим и первыми двумя глаголами.",
+      "rubric": [
+        "В первых двух случаях употреблены нормативные конструкции передачи будущего действия, например «я одержу победу» и «мне удастся убедить»; субъекты и цели не меняются, искусственные формы не принимаются.",
+        "Для «выздороветь» употреблена нормативная форма «я выздоровею». Объяснено, что она существует, а у «победить» и «убедить» нормативной простой формы первого лица в данном значении нет."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-difficult-personal-verb-forms"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-stage-route-imperatives",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.6.7",
+      "kind": "written",
+      "prompt": "Перепиши указания, образуя нормативные формы повелительного наклонения для одного человека. «(Поехать) за реквизитом к заднему входу. (Положить) папку на стол. В сцене со сном (лечь) на ковёр». Назови, от каких глаголов образованы формы, и не заменяй команды инфинитивами.",
+      "rubric": [
+        "Записаны нормативные формы «поезжай», «положи», «ляг» от данных глаголов.",
+        "Сохранены адресат в единственном числе и все три действия с исходными местами; команды выражены повелительным наклонением, не заменены рассказом или инфинитивом."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-verb-imperative"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-committee-prefix-boundary-y-i",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.7.2",
+      "kind": "written",
+      "prompt": "Восстанови и/ы на месте пропусков: «На меж_нститутской встрече ведущий решил под_тожить обсуждение. Участники подготовили сверх_нтересный выпуск, а редактор попросил под_грать ведущему в финальной сцене». Отметь приставку или начальную часть и объясни, почему две пары слов пишутся по-разному.",
+      "rubric": [
+        "Восстановлены «межинститутской», «подытожить», «сверхинтересный», «подыграть».",
+        "После обычной русской приставки под- на согласную исходная и заменена на ы; после меж- и сверх- сохраняется и. Указана конкретная граница в каждом слове."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-after-prefix-y-or-i"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-council-two-minute-public-speech",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.6.8.4",
+      "kind": "written",
+      "prompt": "Составь план двухминутного выступления перед школьным советом. Тема: почему стоит отметить безопасный маршрут от остановки до входа на школьной схеме. Факты для выступления: на плане два входа; один из этих входов открывают только вечером; днём регистратор направляет гостей к центральным воротам. Укажи цель, сформулируй тезис одним предложением и запиши последовательность 3–4 частей плана. Не выдумывай происшествий и статистики.",
+      "rubric": [
+        "Цель называет ожидаемое действие школьного совета; тезис кратко утверждает, что схему нужно уточнить по реальному дневному маршруту, и объясняет зачем.",
+        "План ведёт от проблемы к доводу на основе данных и выполнимому предложению; не подменён готовой речью или списком тем без логики."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-content-public-talk-plan"
+      ]
+    },
+    {
+      "id": "g11-russian-practice-route-sheet-proper-name-apposition",
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.3.2",
+      "kind": "written",
+      "prompt": "Выпусти вычитанную версию трёх предложений маршрутной справки. Поставь глаголы в форму прошедшего времени: «Озеро Байкал рано (покрыться) льдом. Река Енисей в этом месте резче (повернуть) к востоку. Город Тула в заметке (упоминаться) дважды». Подчеркни слово, по которому согласовано сказуемое, и объясни роль собственного имени.",
+      "rubric": [
+        "Восстановлены формы «покрылось», «повернула», «упоминался».",
+        "Установлено согласование с родовым словом «озеро», «река», «город» в среднем, женском и мужском роде; собственные имена поясняют название, но не меняют род согласования."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-russian-content-predicate-apposition-agreement"
+      ]
+    },
+    {
+      "id": "g11-russian-practice-script-direct-speech-adjacent-signs",
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.4.1",
+      "kind": "written",
+      "prompt": "Отредактируй три записи для сценарной колонки. Сделай реплики прямой речью в кавычках; слова автора во всех случаях идут после реплики. 1. [Я проверю стойки] сказала Лена. 2. [Где хранится карта] спросил Пётр. 3. [Какая удача] воскликнула Лена. Объясни, какие знаки встречаются на стыке реплики и слов автора и почему после вопросительного и восклицательного знаков не нужна ещё и запятая.",
+      "rubric": [
+        "Правильно оформлены стыки: закрывающая кавычка, запятая и тире при повествовательной реплике; вопросительный/восклицательный знак перед закрывающей кавычкой, а затем тире без запятой в остальных двух.",
+        "Слова автора после реплики начаты со строчной буквы; объяснено, что знаки ?/! принадлежат самой реплике и не дублируются запятой на переходе к словам автора."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-russian-content-combined-punctuation-signs"
+      ]
+    },
+    {
+      "id": "g11-russian-practice-tower-gate-detached-attributes",
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "section": "19.7.4.2",
+      "kind": "written",
+      "prompt": "Перепиши фрагмент, расставляя знаки именно при определениях. 1. «Сторож поднял обронённый экскурсоводом блокнот». 2. «Сторож поднял блокнот обронённый экскурсоводом». 3. «Обронённый экскурсоводом он лежал у входа» (он — блокнот). Подчеркни определяемое слово и объясни, почему одна и та же группа обособляется не везде.",
+      "rubric": [
+        "В первом предложении определения перед существительным не обособлены; во втором постпозитивный причастный оборот отделён запятой; в третьем оборот при личном местоимении обособлен.",
+        "Указаны «блокнот», «блокнот», «он» и основание каждой запятой или её отсутствия; различено положение определения и тип определяемого слова."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g11-russian-content-detachment-punctuation"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-textile-work-age-school-inspection",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.6",
+      "kind": "written",
+      "prompt": "В британском фабричном законе 1833 года, учебный пересказ: для предприятий, охваченных законом, запретили наём детей младше девяти лет; для детей от девяти до тринадцати лет ввели предел 48 рабочих часов в неделю и требование школьного обучения; за исполнением следили инспекторы. Выдели одну существенную черту социального развития Великобритании и объясни её по двум нормам. Отдельно укажи, почему принятие закона не доказывает исчезновения детского труда.",
+      "rubric": [
+        "Выделена черта: условия труда детей стали предметом государственного регулирования, а не только решением работодателя. Даны две разные опоры из закона (возраст, время работы, школа, инспекция).",
+        "Различены ограничение и полная отмена детского труда; охват закона и его принятие не приравнены к выполнению на любом предприятии."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-social-development"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-monet-art-show-modern-railway",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.5",
+      "kind": "written",
+      "prompt": "Составь 3–5 предложений для выставки о картине Клода Моне «Вокзал Сен-Лазар» (1877), которую хранит музей Орсе. Учебная справка: живопись маслом на холсте; над поездами под прозрачным покрытием вокзала поднимается пар, он скрывает часть линий и меняет восприятие света. По справке опиши две выразительные особенности (что происходит с контурами и освещением) и поясни, зачем художнику понадобился такой городской мотив. Не выдавай картину за чертёж вокзала.",
+      "rubric": [
+        "Названы автор, произведение, время и вид искусства; содержательно описано влияние пара на контуры, а света под крышей — на вид сцены.",
+        "Предложено обоснованное художественное назначение: передать изменчивое зрительное впечатление от современного места, а не зафиксировать полную точную схему станции; вывод опирается на данные справки."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-art-heritage-description"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-singer-patent-object-appearance-use",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.5",
+      "kind": "written",
+      "prompt": "Карточка Национального музея американской истории: патентная модель швейной машины Исаака Зингера, 1851. По музейному описанию, механизм металлический. Прямая игла движется вверх и вниз, а челнок перемещается по прямой. Модель представляет конструкцию, поданную при получении патента. Напиши инвентарную аннотацию из 3–4 предложений: назови объект, две детали его внешнего вида и два назначения (что делал механизм и зачем была подана именно модель).",
+      "rubric": [
+        "Это патентная модель швейной машины Зингера 1851 года, а не готовая одежда или поздняя реклама; из справки описаны хотя бы две внешние детали.",
+        "Указаны назначение механизма (соединять ткань стежками) и функция модели (представить устройство при подаче заявки на патент); не сделано утверждений о выпуске или производительности по одному экземпляру."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-material-heritage-description"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-two-school-reforms-level-and-machinery",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.6",
+      "kind": "written",
+      "prompt": "Сопоставь два примера модернизации образования. А. Россия, устав 1864 года: гимназии разделили на классические и реальные; различались учебные программы среднего образования. Б. Англия и Уэльс, закон 1870 года: там, где существующих начальных школ не хватало, школьные советы могли создавать и управлять новыми; уже существовавшие добровольные школы продолжали работать. Объясни одну общую черту преобразований и одно существенное различие: на какую ступень образования и каким способом воздействовал каждый акт. Не сравнивай их так, будто речь идёт об одних и тех же учениках.",
+      "rubric": [
+        "Общая черта относится к государственному организационному изменению образования посредством норм и учреждений, а не к неподтверждённому росту грамотности во всех районах.",
+        "Различены уровни и механизмы: российская реорганизация программ средних гимназий, английские и валлийские советы и создание дополнительных начальных школ при сохранении прежних. Вывод ограничен двумя актами."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-modernisation-comparison"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-douglass-holiday-and-freedom-values",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.7",
+      "kind": "written",
+      "prompt": "Фредерик Дуглас, речь в Рочестере 1852 года, учебный пересказ: он признаёт значение борьбы за независимость и напоминает слушателям об американском идеале свободы. При этом он спрашивает, что означает национальный праздник для человека, который остаётся в рабстве, и показывает противоречие между торжеством и правовым положением порабощённых. Объясни, какие две связанные ценности направляют аргумент Дугласа и почему выбрана именно тема праздника. Подкрепи ответ двумя деталями пересказа, не приписывая услышанное всему обществу.",
+      "rubric": [
+        "Распознаны свобода и равная применимость/неизбирательность провозглашённых прав; обе ценности выведены из аргумента, а не названы как несвязанный список.",
+        "Связано обращение к празднику независимости и различие между публичным идеалом и реальным положением порабощённых. Две текстовые опоры указаны; позиция отнесена к Дугласу, а не всему населению."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-historical-values-in-context"
+      ]
+    },
+    {
+      "id": "g9-history-practice-fop-short3-public-health-city-sanitation-facts",
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "section": "150.8.3.6.6",
+      "kind": "written",
+      "prompt": "Примени понятие «муниципальное общественное здравоохранение» к примеру Англии и Уэльса середины XIX века. В обзоре парламента о законе 1848 года указано, что местные советы здравоохранения занимались отводом стоков и канализацией, удалением отходов и снабжением водой; закон предусматривал центральный орган для наблюдения. Выбери две разные обязанности и свяжи каждую с данным понятием. Объясни, почему это не равнозначно лечению отдельного пациента.",
+      "rubric": [
+        "Выбраны две разные фактические опоры и объяснены механизмы на уровне поселения: очищение среды/сточной воды, удаление отходов или доступ к воде, а не просто перечислены названия.",
+        "Понятие связано с профилактикой условий, влияющих на многих жителей, а не с индивидуальной лечебной процедурой; не утверждается, что закон обеспечил мгновенный результат во всех городах."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-hist-res-concept-linked-to-facts"
+      ]
     }
   ]
 }
