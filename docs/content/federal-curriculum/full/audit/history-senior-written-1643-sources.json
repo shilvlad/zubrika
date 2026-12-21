@@ -1,0 +1,203 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed History written practice for grades 10–11. Source links are not a claim of publication or redistribution rights.",
+  "items": [
+    {
+      "artifact": "g10-history-practice-written1643-goelro-history-civic-significance",
+      "sha256": "e522fb31a2804bb2527032af996450901003a10fc886777e0d9ccee8fd1577f8",
+      "requirement": "g10-hist-res-civilian-science-technology-significance",
+      "section": "121.5.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/106874",
+        "https://library.bmstu.ru/ThematicExhibitions/Details/32"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-goelro-census-event-process",
+      "sha256": "87ab4f3e79c4dd4c3f0da82172b78789e93ff11e69f91aefe3c00d9563ef5cab",
+      "requirement": "g10-hist-res-event-phenomenon-process",
+      "section": "121.5.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/106874",
+        "https://stathistory.rosstat.gov.ru/history",
+        "https://static.statmuseum.ru/ebook/censuses_2022_rosstat.pdf#page=173"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-goelro-written-source-context",
+      "sha256": "22ed1666f63f2ebae0c61e2bdef79f1249f8fc140dd4a1e9e39c68b6b55ff817",
+      "requirement": "g10-hist-res-written-historical-context",
+      "section": "121.5.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/106874",
+        "https://library.bmstu.ru/ThematicExhibitions/Details/32",
+        "https://stathistory.rosstat.gov.ru/history"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-goelro-approval-claims",
+      "sha256": "9498a75c90b36fd92e041d2a0efb495f923ebd57f967c1dc17b3091f92a6bb7f",
+      "requirement": "g10-hist-res-spot-unsupported-distortion",
+      "section": "121.5.5.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/106874",
+        "https://library.bmstu.ru/ThematicExhibitions/Details/32",
+        "https://www.prlib.ru/node/1417130"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-census-coverages-comparison-limit",
+      "sha256": "24122cf73cf6d0b60470c0bc5d14ab9014364b437af22d744b4645eafd9f5740",
+      "requirement": "g10-hist-res-comparison-applicability",
+      "section": "121.5.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "source_urls": [
+        "https://55.rosstat.gov.ru/news_vpn-2020/document/71050",
+        "https://stathistory.rosstat.gov.ru/history"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-ssa-section-two-key-information",
+      "sha256": "1297457a2c3349c4b7a8413bb0b860f642c736503c22487f3178e4a1f059829e",
+      "requirement": "g10-hist-res-written-key-information",
+      "section": "121.5.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/social-security-act#transcript"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-ssa-law-reliability-boundary",
+      "sha256": "1ce660ea79764bf7541d670b78b5f15bfd63e65c51f1f9ba14c58805f8880db2",
+      "requirement": "g10-hist-res-written-source-reliability",
+      "section": "121.5.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/social-security-act#transcript"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-ssa-claim-evidence-argument",
+      "sha256": "f9e580ec53c88a7d97b9bd379aa2346b3938158eeed33478669547cd28f9b241",
+      "requirement": "g10-hist-res-written-evidence-in-dispute",
+      "section": "121.5.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/social-security-act#transcript"
+      ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-pavlov-congress-scientific-role",
+      "sha256": "d2d3a7d7a3bfdc00d50d478ba2f22f3cac419322b1450df5e051f725980e8064",
+      "requirement": "g10-hist-res-person-action-role",
+      "section": "121.5.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "source_urls": [
+        "https://www.ras.ru/pavlov/2b5d9086-e965-49fe-a757-4e1b864b4949.aspx?hidetoc=1",
+        "https://www.infran.ru/Documents/Peterburg%20Ivana%20Pavlova%2C2013.pdf#page=76"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-who-constitution-date-place",
+      "sha256": "5b287eeab996ab0658c444e1263db31647dbaec3c636f6773db9b05656b35248",
+      "requirement": "g11-hist-res-written-date-place",
+      "section": "121.5.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "source_urls": [
+        "https://www.who.int/about/history",
+        "https://www.who.int/about/governance/constitution",
+        "https://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf#page=18"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-who-unesco-comparison-aim",
+      "sha256": "cfa26e7d5a1a7418496e8b5d8c91da907a2f17aecba1107b7cffeb215a4dd9b7",
+      "requirement": "g11-hist-res-comparison-applicability",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://www.who.int/about/governance/constitution",
+        "https://whc.unesco.org/en/conventiontext",
+        "https://whc.unesco.org/document/184461#page=6"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-unesco-kizhi-context",
+      "sha256": "316130ce710d2f522c18637baeb2523b64f94974ed1cccdd30fe2870653906e1",
+      "requirement": "g11-hist-res-domestic-wider-context",
+      "section": "121.5.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2858",
+      "source_urls": [
+        "https://whc.unesco.org/en/conventiontext",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-unesco-responsibility-notes",
+      "sha256": "4f0f02470ac73da1ac1c1657d6069863d5046eabe6b0ee86c846485e51cc9fce",
+      "requirement": "g11-hist-res-historical-terms-notes",
+      "section": "121.5.6.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2859",
+      "source_urls": [
+        "https://whc.unesco.org/en/conventiontext",
+        "https://whc.unesco.org/en/decisions/3564"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-kizhi-argument-selection",
+      "sha256": "494aca69fbc6049ec2a33397f8f1b6309a9339ed877889cd45f9f19c4f6d8211",
+      "requirement": "g11-hist-res-fact-selection-for-dispute",
+      "section": "121.5.6.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://whc.unesco.org/en/conventiontext",
+        "https://whc.unesco.org/en/decisions/3564",
+        "https://whc.unesco.org/en/list/544/"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-census-urban-rural-grouping",
+      "sha256": "ad4b19e97a39dcfe88827c44f2b1ff674ba088afef4763b05e6c3542e4b6f20b",
+      "requirement": "g11-hist-res-self-selected-fact-criterion",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://rosstat.gov.ru/FREE_DOC/NEW_SITE/PEREPIS2010/CROC/Documents/Vol11/pub-11-1-1.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-census-fact-versus-valuation",
+      "sha256": "eb6389523923a1ca6fbad1102f2bc698aa9ef5d4bef664a8e961c399e30e5c48",
+      "requirement": "g11-hist-res-fact-vs-opinion",
+      "section": "121.5.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2860",
+      "source_urls": [
+        "https://rosstat.gov.ru/FREE_DOC/NEW_SITE/PEREPIS2010/CROC/Documents/Vol11/pub-11-1-1.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-census-answer-completeness",
+      "sha256": "e08e78a0414f0c1173ce5b2f20741d03325ec31a4f383dca7f8b62a4ff71d429",
+      "requirement": "g11-hist-res-search-result-completeness",
+      "section": "121.5.6.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2862",
+      "source_urls": [
+        "https://rosstat.gov.ru/FREE_DOC/NEW_SITE/PEREPIS2010/CROC/Documents/Vol11/pub-11-1-1.pdf#page=1"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-unesco-text-to-plan",
+      "sha256": "4b834e063bc94a613a337245b71285d2175ee8319a35f800fc74e7e354ab168f",
+      "requirement": "g11-hist-res-text-to-plan-or-table",
+      "section": "121.5.6.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2863",
+      "source_urls": [
+        "https://whc.unesco.org/en/conventiontext"
+      ]
+    }
+  ]
+}
