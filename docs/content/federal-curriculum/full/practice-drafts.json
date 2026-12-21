@@ -21621,6 +21621,310 @@
       "candidate_requirements": [
         "g9-geo-result-financial-national-context"
       ]
+    },
+    {
+      "id": "g5-russian-practice-oral-1644-clock-first",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.6.5.9",
+      "kind": "oral",
+      "prompt": "30 секунд прочитай молча фразу «Часы уже идут». Затем произнеси её учителю дважды: спокойно сообщи о работе часов, потом удивлённо переспроси, действительно ли они идут. Слова не меняй. Ответ принимается только в живом звучании.",
+      "rubric": [
+        "В первом исполнении слышно завершённое спокойное сообщение; слова сохранены.",
+        "Во втором исполнении слухом различим вопрос и удивление: меняются выделение голосом и интонационный рисунок, не слова."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-content-sentence-intonation"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g5-russian-practice-oral-1644-workshop-enumeration",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.6.5.9",
+      "kind": "oral",
+      "prompt": "После 20 секунд молчаливой подготовки прочитай учителю: «На нижней полке лежали скрепки, ленты, обложки и ярлыки». Передай голосом, что четыре предмета составляют один ряд. Ничего не дописывай.",
+      "rubric": [
+        "При живом чтении четыре однородных члена образуют единый перечислительный рисунок, не звучат как отдельные предложения.",
+        "До конца ряда сохраняется ощущение продолжения; завершение слышно лишь после последнего элемента."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-content-homogeneous-intonation"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g5-russian-practice-oral-1644-paper-window-overview",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.2",
+      "kind": "oral",
+      "prompt": "Учитель один раз прочитает короткий учебно-научный текст, не показывая его. Слушай, чтобы понять главное. После чтения устно объясни, какой вопрос проверяла группа и что наблюдение показало. Все числа запоминать не нужно.",
+      "rubric": [
+        "Передана цель сравнения: узнать, где бумага высыхает быстрее — на воздухе или в закрытой папке.",
+        "Передан результат наблюдения в данном опыте: открытый лист высох раньше закрытого. Одно перечисление деталей не заменяет основного содержания."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-2-008"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g5-russian-practice-oral-1644-library-clock-details",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.2",
+      "kind": "oral",
+      "prompt": "Учитель дважды прочитает небольшой художественный отрывок, не показывая текста. После второго чтения устно восстанови существенные детали: где остановился герой, что он увидел на циферблате, чем проверил наблюдение и что сделал затем.",
+      "rubric": [
+        "Восстановлены место и исходная деталь: у двери библиотеки, часы показывали без десяти два.",
+        "Названы проверка по телефону (было ровно два) и действие: сообщил библиотекарю. Не засчитывайте догадку, меняющую значения времени или способ проверки."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g5-russian-result-2-009"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g6-russian-practice-oral-1644-moss-select",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "prompt": "Учитель один раз прочитает учебно-научный текст вслух. Найди на слух только два сведения: в каких двух местах наблюдали мох и где через три дня сохранилась влага. Ответь устно, не пересказывая весь текст.",
+      "rubric": [
+        "Названы два пункта: под раскидистой елью и у открытой каменной дорожки.",
+        "Указано, что мох оставался влажным под елью; результат не перенесён на открытый участок."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-2-007"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g6-russian-practice-oral-1644-library-label-overview",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "prompt": "Послушай один раз художественный рассказ учителя. После чтения устно скажи, с какой трудностью столкнулась героиня и что ей помогло её преодолеть. Перечислять цвета или вещи по порядку не требуется.",
+      "rubric": [
+        "Передана главная трудность: Нина не понимала, куда сдавать книги, потому что искала привычное место.",
+        "Передано разрешение: заметила указатель и нашла новый стол. Ответ не сводится к внешней детали."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-2-008"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g6-russian-practice-oral-1644-box-paper-hierarchy",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "oral",
+      "prompt": "Учитель прочитает учебный текст вслух, не показывая его. Назови устно главное сообщение и один второстепенный факт. Поясни одним предложением, почему без этого факта главное сообщение сохраняется.",
+      "rubric": [
+        "Названо главное: бумагу для повторного использования теперь складывают в специальную коробку у копира, чтобы отделять пригодные листы.",
+        "Верно приведена одна второстепенная деталь, например цвет метки или материал таблички, и пояснено, что она не меняет назначение коробки."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-result-3-010"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g6-russian-practice-oral-1644-notice-board-stress",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.7.5.3.5",
+      "kind": "oral",
+      "prompt": "Двадцать секунд просмотри фразы молча, затем прочитай учителю: «Дежурный включит свет. Секретарь звонит в канцелярию. Утром Лена взяла список». Учитель оценивает ударение в трёх глаголах по живому чтению. Письменно ударения не проставляй.",
+      "rubric": [
+        "В двух формах слышны нормативные ударения: включит и звонит с ударением на втором слоге.",
+        "В форме «взяла» ударение на последнем слоге; проверяется звучание, а не исправление на бумаге."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g6-russian-content-verb-stress"
+      ],
+      "teacher_script": "russian-oral-1644-grades5-6.md"
+    },
+    {
+      "id": "g7-russian-practice-oral-1644-public-garden-select",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.2",
+      "kind": "oral",
+      "prompt": "Учитель один раз прочитает учебную публицистическую заметку. Выбери на слух только сведения, нужные волонтёру: когда начинается встреча и что просят принести. Ответь устно, не пересказывая заметку.",
+      "rubric": [
+        "Названы суббота и 11:00.",
+        "Названы рабочие перчатки; таблички не объявлены вещью, которую должен принести участник."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-2-009"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g7-russian-practice-oral-1644-public-signs-details",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.11.6.2",
+      "kind": "oral",
+      "prompt": "Дважды послушай короткую публицистическую заметку, которую прочитает учитель. После второго чтения назови всё существенное для её аргумента: где поставили указатели, что именно на них добавили и что произошло с числом вопросов на вахте.",
+      "rubric": [
+        "Названы точные места: в вестибюле и у лестницы и главное новшество: номера кабинетов вместе со стрелками направления.",
+        "Передан наблюдённый результат: в первые три дня на вахте стали реже спрашивать дорогу; численного подсчёта заметка не приводит."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-result-2-011"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g7-russian-practice-oral-1644-poster-oh-live",
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "section": "19.8.5.10",
+      "kind": "oral",
+      "prompt": "После 20 секунд подготовки прочитай учителю «Ох, до открытия осталась одна минута!» как реплику человека, заметившего, что времени мало. Выдели междометие голосом так, чтобы оно было слышно отдельно от самого сообщения. Не добавляй слов.",
+      "rubric": [
+        "Междометие «ох» слышно как интонационно выделенный возглас, а не слитный начальный слог следующего слова.",
+        "Сохранены остальные слова и единое сообщение о времени; выбранный тон подходит лёгкой тревоге или удивлению."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-russian-content-interjection-intonation"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g8-russian-practice-oral-1644-sound-cabinet-select",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.2",
+      "kind": "oral",
+      "prompt": "Учитель прочитает небольшой учебно-научный текст. Перед чтением держи в уме цель: найти, из чего изготовили две панели и на каком расстоянии поставили микрофон. После одного прослушивания устно назови только эти сведения.",
+      "rubric": [
+        "Названы оба материала: плотный картон и войлок.",
+        "Названо расстояние: один метр от источника звука; не подменено количеством повторов."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-2-007"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g8-russian-practice-oral-1644-community-repair-overview",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.2",
+      "kind": "oral",
+      "prompt": "Один раз послушай, как учитель читает публицистическую мини-заметку. Затем устно передай её основное содержание: какую идею поддерживает автор и почему. Все примеры и даты повторять не нужно.",
+      "rubric": [
+        "Выражена основная идея: школьникам стоит создать или поддержать место для обмена мелкими исправными вещами.",
+        "Передана причина автора: ненужные одному вещи могут пригодиться другому и не стать отходами. Перечисление примеров без вывода недостаточно."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-2-008"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g8-russian-practice-oral-1644-parcel-ellipsis-live",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "oral",
+      "prompt": "Учитель сыграет сотрудника выдачи и задаст два коротких вопроса. По очереди ответь ему ровно этими неполными фразами: «В верхнем» и «А в нижнем — для черновиков». Произнеси ответы так, чтобы было понятно, какое место или предмет подразумевается из вопроса и что сопоставляются два ящика.",
+      "rubric": [
+        "В первом ответе голосом выделено «верхнем» как новое сведение; пропущенное из вопроса слово не добавлено.",
+        "Во втором ответе слышно сопоставление «в нижнем» и назначение «для черновиков»; сохранена неполная форма, а интонационная граница не разрывает смысл."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g8-russian-result-8-085"
+      ],
+      "teacher_script": "russian-oral-1644-grades7-8.md"
+    },
+    {
+      "id": "g9-russian-practice-oral-1644-river-exhibit-select",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.2",
+      "kind": "oral",
+      "prompt": "Один раз послушай учебно-научный комментарий учителя к выставке о городской реке. Выбери только сведения о двух источниках данных: чьи наблюдения использовали и за какой период брали записи. Сообщи их устно.",
+      "rubric": [
+        "Названы школьная группа и городская метеостанция.",
+        "Назван период: первые две недели апреля. Данные не спутаны с датой выставки."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-2-012"
+      ],
+      "teacher_script": "russian-oral-1644-grade9.md"
+    },
+    {
+      "id": "g9-russian-practice-oral-1644-public-notice-overview",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.2",
+      "kind": "oral",
+      "prompt": "Учитель один раз прочитает короткую публицистическую заметку. После прослушивания своими словами устно передай главное: какой недостаток описывает автор, что предлагает изменить и зачем. Не пересказывай частные примеры.",
+      "rubric": [
+        "Названы проблема несогласованных объявлений и предложение вести единую обновляемую доску расписания.",
+        "Объяснена цель для посетителя: сверяться с одним надёжным местом и не приходить к закрытому кабинету. Ответ устный и не сводится к примерам."
+      ],
+      "verification": "teacher-observation",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g9-russian-result-2-013"
+      ],
+      "teacher_script": "russian-oral-1644-grade9.md"
     }
   ]
 }
