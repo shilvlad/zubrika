@@ -1,0 +1,70 @@
+[
+  {
+    "artifact": "g8-russian-content-closed-intro-source-buoys",
+    "requirement": "g8-russian-content-introductory-source",
+    "artifact_sha256": "12193696b1d28ea76ce8b1222cafbec64144737100a84d4a04cb3b905ff745a5",
+    "verdict": "PASS",
+    "reason": "Четыре полных предложения. «По словам смотрителя» вводит источник и обособляется. В последнем примере источник тоже есть, но «смотритель» — подлежащее, а не вводная конструкция. Оставшиеся варианты передают чувство и порядок изложения.",
+    "fop_locator": {
+      "reference": "19.9.5.6.3",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        41,
+        41
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41",
+    "commit": "277cf064223139558632fe9a88d0a597519e3ea9"
+  },
+  {
+    "artifact": "g10-russian-content-closed-visitor-contact-formula",
+    "requirement": "g10-russian-content-speech-etiquette-function",
+    "artifact_sha256": "099b9de559cd1d0ecc24f588bfce53c2cdb63dc0a0e5d2ff87fa8253a670c1b8",
+    "verdict": "PASS",
+    "reason": "Заданы три контекста и требуется классифицировать одновременно все три реплики: приветствие устанавливает контакт, просьба продолжить его поддерживает, формула сочувствия выражает отношение. «Основная задача» отделяет сопутствующую вежливость от ключа.",
+    "fop_locator": {
+      "reference": "19.6.8.3",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        25,
+        26
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25",
+    "commit": "277cf064223139558632fe9a88d0a597519e3ea9"
+  },
+  {
+    "artifact": "g11-russian-content-closed-workshop-increasing-actions",
+    "requirement": "g11-russian-content-gradation",
+    "artifact_sha256": "16b7446f879a80543a06481658d7a2fa769a12365e196718dccd5ed8e829897b",
+    "verdict": "PASS",
+    "reason": "Нужно именно распознать и назвать фигуру в сопоставлении двух контекстов. Шёпот→речь→крик — восходящая градация, обмен репликами признака не усиливает. Карточка верно определяет также нисходящую градацию.",
+    "fop_locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26",
+    "commit": "277cf064223139558632fe9a88d0a597519e3ea9"
+  },
+  {
+    "artifact": "g11-russian-content-closed-microscope-substyle",
+    "requirement": "g11-russian-content-science-substyles",
+    "artifact_sha256": "e9814f7761d7d5b756a46021b8cb8eae469a7d017f69a0a0b7934e660c415410",
+    "verdict": "PASS",
+    "reason": "Общая тема та же. Нужно распределить все три текста, различая и адресата, и цель: коллегам результаты метода, учащимся последовательное освоение, широкой публике доступное знакомство. Нет прежнего ложного ограничения «впервые».",
+    "fop_locator": {
+      "reference": "19.7.5.3",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        27,
+        28
+      ]
+    },
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27",
+    "commit": "277cf064223139558632fe9a88d0a597519e3ea9"
+  }
+]

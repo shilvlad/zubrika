@@ -1,0 +1,15 @@
+{
+  "artifact": "g10-history-practice-post-imperial-continental-map",
+  "requirement": "g10-hist-content-post-imperial-europe-map",
+  "section": "121.3.1.2.1",
+  "artifact_sha256": "8355b0e79e762ecec18a1f2bb35dd0b3f7c31bc3c5ffa667bb0c8043d3fc0e2b",
+  "status": "FACTUAL_KEY_PASS_OFFLINE_ONLY",
+  "runtime_delivered": false,
+  "stage": "independent-candidate-review-not-reviewed-evidence",
+  "files": {
+    "worksheet-1914-1923.svg": "5c6218037643a2c4ca8470e7dff02e3ba2aa39dc44cef249164e8e81e7e590e5",
+    "worksheet-1914-1923.pdf": "d47c6e1042e88d41c8dbbad41be7dec68a803e9a63b09a5c9ea6eb3da59a53d2",
+    "europe-1914-source.svg": "fb7204d2e1a142b7a7a329d87cf062f17292638ed91c1cab528b680b1799e1a5",
+    "europe-1923-source.svg": "35200c05fbfa389c8955939def6e9d23156b592b8890ef27fbafad59a5719eb6"
+  }
+}

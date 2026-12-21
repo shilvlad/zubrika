@@ -1,0 +1,137 @@
+{
+  "stage": "independent-candidate-review-not-reviewed-evidence",
+  "items": [
+    {
+      "artifact": "g9-history-fop-compare-petition-and-law",
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "section": "150.7.1.2",
+      "grade": 9,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "old_artifact_sha256": "b4f6d0a611c1a2ffb17fd2c766b784a2ab03688e7f2d3cec9c47b44635b6fce0",
+      "artifact_sha256": "852724f98bdde9bcad9a5e72af4248bba2e00cb67c37de70f5e6fd44a3d77e0e",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Закон перераспределил представительство и расширил, но не сделал всеобщим, право голоса; Хартия требовала всеобщего мужского и тайного голосования",
+      "review_notes": "Правильный вариант одновременно требует знать перераспределение мест и ограниченное расширение электората по закону 1832 г. и требования всеобщего мужского и тайного голосования 1838 г. Ни один отвлекатель не удовлетворяет обеим частям. Хартия не принята как закон, карточка этого не утверждает."
+    },
+    {
+      "artifact": "g9-history-fop-compare-freedom-and-land-terms",
+      "requirement": "g9-hist-content-emancipation",
+      "section": "150.7.2.4",
+      "grade": 9,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "old_artifact_sha256": "71c25204dcb70587fb10b719906b93ea3302972903f909c4f98a46cf9d361e13",
+      "artifact_sha256": "f36cc546887d1de53dccffe27611dd5431f73acc34905de0c50eee56bc41f4d4",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Личная свобода уже получена; обязанность связана с временнообязанным пользованием землёй; распределение участков между дворами относится к общине",
+      "review_notes": "Опции различаются по независимым компонентам. Ключ единственный сохраняет личную свободу, временные обязанности за надел до выкупа и участие общины в распределении участков. Нет обобщения общинного землепользования на все населённые пункты."
+    },
+    {
+      "artifact": "g11-history-fop-compare-recovery-different-responses",
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "section": "121.4.1.2",
+      "grade": 11,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "old_artifact_sha256": "63523e61359335c8300ee3878d69803b26956b90137cbb1fcf7dc6732d8123d5",
+      "artifact_sha256": "b706d991ccd85a97664fdf723d6602c2f17023c5498372eb5354869b0684c812",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Доктрина обеспечивала поддержку Греции и Турции, план — восстановление экономик; укрепление просоветских правительств и неучастие стран региона в плане усиливали разделение Европы",
+      "review_notes": "В ключе отдельно присутствуют политическая инициатива в Греции и Турции, восстановление по плану Маршалла и утверждение просоветских правительств с неучастием в плане. Пояснение связывает политическое и экономическое разделение, не утверждая единственной причины. «Неучастие стран региона» читается в контексте просоветских правительств пакета; сведений об одновременности нет."
+    },
+    {
+      "artifact": "g11-history-fop-compare-party-report-and-legal-review",
+      "requirement": "g11-hist-content-destalinization",
+      "section": "121.4.2.1.2",
+      "grade": 11,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "old_artifact_sha256": "3fda559b8478d0ff4bddcb42d865fa28737c0ce7f5f2964aed19748075443be3",
+      "artifact_sha256": "0a9cecb946e52015be761c57a72ccdb7a2a586150f5b2457fc68aecf28849c96",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Доклад обозначил поворот в партийной оценке культа личности; реабилитация означала признание необоснованности преследования и восстановление прав в конкретном случае",
+      "review_notes": "Единственный ответ объясняет обе перемены, а не только называет виды документов: закрытый доклад изменил партийную оценку культа личности; решение о реабилитации признаёт необоснованность преследования и влечёт правовой результат. Условие говорит именно о принятом решении о реабилитации, а не о начале пересмотра."
+    },
+    {
+      "artifact": "g8-history-fop-compare-rights-vs-royal-reform",
+      "requirement": "g8-hist-content-european-monarchies",
+      "section": "150.6.1.2",
+      "grade": 8,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "old_artifact_sha256": "0625834c86f31f708642d8795f2cc21f246f84445a4e46b91538baf0faf42571",
+      "artifact_sha256": "5cba140c94ffc5dd62ff54c5a1fdd5a770fb2649b0a70c234797ab488188114d",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Абсолютизм → парламентская монархия → просвещённый абсолютизм",
+      "review_notes": "Три независимых примера, затребованные предыдущей рецензией, присутствуют: Людовик XIV, законное согласие парламента в Англии, веротерпимость Иосифа II без передачи власти. Только ключ правильно классифицирует все три. Термин «парламентская» используется для школьного сопоставления ограничения монарха, не в смысле полного современного парламентаризма."
+    },
+    {
+      "artifact": "g10-history-fop-compare-league-institutional-limits",
+      "requirement": "g10-hist-content-league-of-nations",
+      "section": "121.3.1.2.2",
+      "grade": 10,
+      "kind": "knowledge",
+      "locator": {
+        "reference": "121.3.1.2.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "old_artifact_sha256": "547b64923d41b7c9e7ec220ba2eaaff6ee006f393c203dd29b49ed102f863545",
+      "artifact_sha256": "702b69adcf4cc44f81de0443486fcd906c4420a8c6d93c296561d52821626568",
+      "status": "PASS",
+      "factual_alignment": "COMPLETE",
+      "key": "Предотвращение конфликтов через коллективную безопасность — действенность совместных мер зависела от участвующих государств",
+      "review_notes": "Ключ отвечает по обеим осям: предотвращение конфликтов через коллективную безопасность и зависимость исполнения от государств. Сценарий не выдаётся за датированное событие; ст. 16 пакта подтверждает предусмотренность коллективных мер. Не утверждается, что пакт вообще не накладывал обязательств."
+    }
+  ]
+}

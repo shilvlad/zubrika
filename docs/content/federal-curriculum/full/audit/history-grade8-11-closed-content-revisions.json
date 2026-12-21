@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "stage": "candidate-revisions-not-reviewed-evidence",
+  "links": [
+    {
+      "item": "g10-history-fop-compare-league-institutional-limits",
+      "grade": 10,
+      "kind": "knowledge",
+      "requirement": "g10-hist-content-league-of-nations",
+      "locator": {
+        "reference": "121.3.1.2.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://www.un.org/unispal/en/document/auto-insert-199451",
+        "https://digitallibrary.un.org/record/4022558/files/1384517_EN.pdf?ln=ru#page=10"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "547b64923d41b7c9e7ec220ba2eaaff6ee006f393c203dd29b49ed102f863545",
+      "candidate_digest": "702b69adcf4cc44f81de0443486fcd906c4420a8c6d93c296561d52821626568"
+    },
+    {
+      "item": "g11-history-fop-compare-recovery-different-responses",
+      "grade": 11,
+      "kind": "knowledge",
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "historical_sources": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+        "https://history.state.gov/milestones/1945-1952/marshall-plan",
+        "https://history.state.gov/milestones/1945-1952/nato"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "63523e61359335c8300ee3878d69803b26956b90137cbb1fcf7dc6732d8123d5",
+      "candidate_digest": "b706d991ccd85a97664fdf723d6602c2f17023c5498372eb5354869b0684c812"
+    },
+    {
+      "item": "g11-history-fop-compare-party-report-and-legal-review",
+      "grade": 11,
+      "kind": "knowledge",
+      "requirement": "g11-hist-content-destalinization",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619027"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "3fda559b8478d0ff4bddcb42d865fa28737c0ce7f5f2964aed19748075443be3",
+      "candidate_digest": "0a9cecb946e52015be761c57a72ccdb7a2a586150f5b2457fc68aecf28849c96"
+    },
+    {
+      "item": "g8-history-fop-compare-rights-vs-royal-reform",
+      "grade": 8,
+      "kind": "knowledge",
+      "requirement": "g8-hist-content-european-monarchies",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "historical_sources": [
+        "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+        "https://www.habsburger.net/en/chapter/joseph-ii-reformist-emperor-or-enlightened-despot"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "0625834c86f31f708642d8795f2cc21f246f84445a4e46b91538baf0faf42571",
+      "candidate_digest": "5cba140c94ffc5dd62ff54c5a1fdd5a770fb2649b0a70c234797ab488188114d"
+    },
+    {
+      "item": "g9-history-fop-compare-petition-and-law",
+      "grade": 9,
+      "kind": "knowledge",
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseofcommons/reformacts/overview/reformact1832/",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/chartistmovement/"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "b4f6d0a611c1a2ffb17fd2c766b784a2ab03688e7f2d3cec9c47b44635b6fce0",
+      "candidate_digest": "852724f98bdde9bcad9a5e72af4248bba2e00cb67c37de70f5e6fd44a3d77e0e"
+    },
+    {
+      "item": "g9-history-fop-compare-freedom-and-land-terms",
+      "grade": 9,
+      "kind": "knowledge",
+      "requirement": "g9-hist-content-emancipation",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "historical_sources": [
+        "https://www.prlib.ru/item/725894",
+        "https://www.prlib.ru/node/619069"
+      ],
+      "relationship": "candidate-revision-not-reviewed",
+      "previous_digest": "71c25204dcb70587fb10b719906b93ea3302972903f909c4f98a46cf9d361e13",
+      "candidate_digest": "f36cc546887d1de53dccffe27611dd5431f73acc34905de0c50eee56bc41f4d4"
+    }
+  ]
+}
