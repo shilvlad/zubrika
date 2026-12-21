@@ -540,6 +540,158 @@
       "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
       "checked_correct_index": 1,
       "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-paper-and-earthquake-record",
+      "requirement": "g5-hist-content-china-inventions",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.6",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.6",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4702,
+          4702
+        ]
+      },
+      "physical_pdf_pages": [
+        4702,
+        4702
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "The Metropolitan Museum of Art: China, 1–500 A.D.",
+          "url": "https://www.metmuseum.org/zh/toah/ht/05/eac.html",
+          "locator": "эпоха Хань и совершенствование изготовления бумаги при Цай Луне"
+        },
+        {
+          "title": "National Museum of China: Chinese Epic Exhibition",
+          "url": "https://en.chnmuseum.cn/Portals/0/web/exhibition/exhibitions/161120Chines-Epic/en.html",
+          "locator": "Чжан Хэн и прибор для определения направления уже произошедшего землетрясения"
+        },
+        {
+          "title": "Cambridge University Press: календарная комиссия эпохи Хань",
+          "url": "https://assets.cambridge.org/97805210/21630/excerpt/9780521021630_excerpt.pdf#page=8",
+          "locator": "физ. с. 8, около 104 до н. э.: наблюдения и расчёт фаз Луны, равноденствий и солнцестояний"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "54ef2cb6b90ac63ced103e0abaf2fb05ff618503dc7e4657b8dcc47ed7dfbf72",
+      "review_notes": "Проверены и научное знание, и два изобретения. Cambridge физ. с. 8 (OCR изображения) цитирует Хань шу о фазах Луны, равноденствиях и солнцестояниях у календарной комиссии около 104 до н. э.; Met подтверждает бумагу Хань, Национальный музей Китая — определение направления после события, не прогноз. Варианты меняют по одному назначению.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 1,
+      "additional_sources": [],
+      "clause_search_phrase": "изобретения древних китайцев"
+    },
+    {
+      "artifact": "g5-history-fop-2652-caracalla-free-status",
+      "requirement": "g5-hist-content-rome-citizenship",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.8.4",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.8.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4703,
+          4703
+        ]
+      },
+      "physical_pdf_pages": [
+        4703,
+        4703
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Justus Liebig University Giessen: Constitutio Antoniniana, Known History",
+          "url": "https://www.constitutio.de/en/papyrus/known-history-of-the-constitutio-antoniniana",
+          "locator": "эдикт Каракаллы и расширение гражданства почти на всех свободных жителей"
+        },
+        {
+          "title": "Justus Liebig University Giessen: The Text of the Edict",
+          "url": "https://www.constitutio.de/en/constitutio-antoniniana/the-text-of-the-edict",
+          "locator": "папирус и реконструкция текста с ограничениями"
+        },
+        {
+          "title": "Гай, «Институции», книга II, §§114–115, издание Poste",
+          "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/gai2_Poste.htm",
+          "locator": "первичный юридический текст: право составить завещание и отдельное соблюдение правил гражданского права"
+        },
+        {
+          "title": "Law’s Empire: Roman Universalism and Legal Practice",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9780748668182-008/html",
+          "locator": "анализ расширения права пользоваться римским правом без всеобщего принуждения применять только его"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "80ce635c02b2790966f9a80b94f1d7f7c1fc31bee5edf8f618068cfe515ea3c4",
+      "review_notes": "Конституция Антонина подтверждает расширение гражданства почти на всех свободных; Гай II §§114–115 отделяет завещательную правоспособность от соблюдения формы. Ключ проверяет конкретную частноправовую возможность с условиями, не всеобщую способность и не отмену местного права или рабства.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 2,
+      "additional_sources": [],
+      "clause_search_phrase": "Римское гражданство"
+    },
+    {
+      "artifact": "g5-history-fop-2652-aeneid-augustan-poem",
+      "requirement": "g5-hist-content-rome-literature",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.8.4",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.8.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4703,
+          4703
+        ]
+      },
+      "physical_pdf_pages": [
+        4703,
+        4703
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "The Metropolitan Museum of Art: Augustan Rule",
+          "url": "https://www.metmuseum.org/essays/augustan-rule-27-b-c-14-a-d",
+          "locator": "литература эпохи Августа, Вергилий и Тит Ливий"
+        },
+        {
+          "title": "Library of Congress: Homage to Heroes",
+          "url": "https://blogs.loc.gov/international-collections/2020/04/homage-to-heroes/",
+          "locator": "«Энеида», Вергилий, Эней и разграничение с греческим эпосом"
+        },
+        {
+          "title": "Cambridge Greek and Latin Classics: Horace, Odes Book III",
+          "url": "https://www.cambridge.org/highereducation/books/horace-odes-book-iii/5E785BB9C80EBC833D67EDEA9C28CB33",
+          "locator": "публикация первых трёх книг 23 до н. э.; лирика Горация и поэзия эпохи Августа"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "dc25ad17a40456c96e596dc99ee766374d44e3ab2ea5c5ce260837b9c812f01f",
+      "review_notes": "Теперь для выбора нужны эпоха и два литературных примера: неверные альтернативы меняют эпоху или подменяют поэзию прозой Ливия. Met подтверждает августовский контекст Вергилия, критическое издание Cambridge — первые три книги «Од» в 23 до н. э.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 3,
+      "additional_sources": [],
+      "clause_search_phrase": "Римская литература, золотой век поэзии"
     }
   ]
 }

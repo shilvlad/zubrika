@@ -115,6 +115,141 @@
         "Потеря U=m g·0,25=1,25 Дж; при отсутствии трения и нулевой работе реакции это прирост K, v=√5≈2,24 м/с.",
         "При 2,0 м/с K=1,00 Дж, механическая энергия меньше идеальной на 0,25 Дж. Такая запись не согласуется с моделью без потерь; возможна диссипация, но одно число не устанавливает конкретный механизм."
       ]
+    },
+    {
+      "artifact": "g10-physics-practice-2652-side-by-side-linear-motion-traces",
+      "artifact_sha256": "893f030599403450e73f13e723f4671d18d076b72ccda7c6aa0eb2cf798d5d65",
+      "section": "115.6.2.1",
+      "requirement": "g10-phy-basic-c-115-6-2-1-linear-graphs",
+      "physical_pdf_pages": [
+        2586
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2586",
+      "review_notes": "Rendered four panels with both labelled series, correct axes/units and endpoints. Independent checks: xₐ 6→2, xᵦ 6→22; s 0→4/16; vₐ −1 and vᵦ 0→8; aₐ 0 and aᵦ 2. Intermediates and nonnegative path correct.",
+      "editorial_model_sha256": "18f2ef4c743a80523f704f50815fa7441d2ab847f9d204584d0ee382acd0e96b",
+      "worked_solution": [
+        "А: x — прямая от 6 до 2 м; s=t — прямая от 0 до 4 м; vₓ=−1 м/с, aₓ=0. Начальные и конечные значения, оси и единицы согласованы.",
+        "Б: x=6+t² возрастает по параболе от 6 до 22 м, s=t² от 0 до 16 м; vₓ=2t растёт от 0 до 8 м/с, aₓ=2 м/с². Путь — неотрицательная длина; для А движение без смены направления, поэтому s равен модулю разности x−6."
+      ],
+      "editorial_answer_figure": {
+        "file": "physics-grade10-basic-written-2652-models/kinematics-four-panels.svg",
+        "sha256": "f0787fbaf753897f74e9ecc0a356157ac87f75c3ca51047a01315d1bd3daa91d",
+        "rendered_png_sha256_independent": "f8b40b50bb6078acead05c1e163efee3d44bf891fef8cdb4a0f34b90a5bea3b3",
+        "visibility": "private-editorial-answer-not-learner-attachment"
+      }
+    },
+    {
+      "artifact": "g10-physics-practice-2652-two-side-tugs-on-drawing",
+      "artifact_sha256": "4c17e1a88fb957b4da197ea794e616d55ccd86717e6dc689ffd328a6184dacca",
+      "section": "115.6.2.2",
+      "requirement": "g10-phy-basic-c-115-6-2-2-newton-diagram",
+      "physical_pdf_pages": [
+        2587
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2587",
+      "review_notes": "Rendered separate bodies and clearly opposing 7 N pair. On box: +7−3=+4 N horizontally, vertical N and mg balance, acceleration +2 m/s². On first string: box applies 7 N left. The correct force is not the other 3 N arrow.",
+      "editorial_model_sha256": "80a9ea5ea980f7f9ffa8cac71be4faaf19cd2e7b8d2383c0cf2acf7b1c55d775",
+      "worked_solution": [
+        "На первом эскизе горизонтальные силы действуют на коробку, Fₓ=7−3=4 Н вправо, a=4/2=2,0 м/с² вправо. Вертикальная составляющая равнодействующей равна нулю.",
+        "Парная к силе нити на коробку — сила коробки на первую нить, 7 Н влево. Её показывают на другом теле; сила 3 Н не подменяет пару третьего закона Ньютона."
+      ],
+      "editorial_answer_figure": {
+        "file": "physics-grade10-basic-written-2652-models/newton-force-and-pair.svg",
+        "sha256": "42f65c1a273f203847b8d104dd33751713e6d6aec1b0a09ca38c1803ecfc1c9c",
+        "rendered_png_sha256_independent": "fed9f6d557e50c0ba10534d378581065f98de8bdb633ceed8a3588f02bb78e4e",
+        "visibility": "private-editorial-answer-not-learner-attachment"
+      }
+    },
+    {
+      "artifact": "g10-physics-practice-2652-paper-hinged-board-two-placements",
+      "artifact_sha256": "9deea939fb15db858fdbed14ccba120c10b97d8447570b09094080186f8a3b9d",
+      "section": "115.6.2.2",
+      "requirement": "g10-phy-basic-c-115-6-2-2-rigid-body-moment",
+      "physical_pdf_pages": [
+        2587
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2587",
+      "review_notes": "Normal axis to the vertical side view is now explicit. Right-down moment clockwise 1.20 N·m; left-down produces opposite moment F·0.30; F=4.0 N. Point paths in translation/rotation explained safely.",
+      "editorial_model_sha256": "182a65b45ff0ae946ec60a78fef52d861a6eeff3600c67c42f6556b9916e6443",
+      "worked_solution": [
+        "При первом движении все точки получают одинаковое перемещение на 3 см вправо. При вращении точки проходят дуги с радиусами, равными их расстояниям до оси; чем дальше от неё, тем длиннее дуга при том же угле.",
+        "В виде сбоку M₁=3,0·0,40=1,20 Н·м по часовой стрелке. Сила слева вниз даёт противоположный момент; F₂·0,30=1,20, следовательно F₂=4,0 Н. В равновесии поворот не начинается; ось даёт необходимую опорную реакцию.",
+        "Перпендикулярная плоскости ось означает, что вращательное действие сил в плоскости рисунка учитывается именно относительно показанной оси."
+      ]
+    },
+    {
+      "artifact": "g10-physics-practice-2652-two-stage-cart-impulse-record",
+      "artifact_sha256": "725aa3e16a829f3222b5252963658f41d4e1e18d0ab14e174f8486f85594c855",
+      "section": "115.6.2.3",
+      "requirement": "g10-phy-basic-c-115-6-2-3-momentum-impulse",
+      "physical_pdf_pages": [
+        2588
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2588",
+      "review_notes": "Each trolley separately has negligible other horizontal impulse over the same contact. Independent: pA=+0.30→+0.12, vA=+0.24; pB=−0.06→+0.12, vB=+0.40, totals +0.24 twice.",
+      "editorial_model_sha256": "c3a610908cb213cd3d6f5f2e4b04fb572858890a67c966ca136e9447e051c61d",
+      "worked_solution": [
+        "До взаимодействия pₐ=+0,30, pᵦ=−0,06 кг·м/с; Δpₐ≈J(Б→А)=−0,18 Н·с по условию о прочих силах на А, поэтому pₐ после +0,12 и vₐ после +0,24 м/с.",
+        "Проверка Б: pᵦ после=0,30·0,40=+0,12 кг·м/с. Суммарно +0,24 кг·м/с и до, и после. Парные изменения −0,18 и +0,18 согласуются при пренебрежимо малом внешнем импульсе на каждой тележке.",
+        "Нуль только суммы внешних импульсов пары недостаточен для вычисления изменения импульса А по одному импульсу силы контакта."
+      ]
+    },
+    {
+      "artifact": "g10-physics-practice-2652-two-views-particles-and-material-states",
+      "artifact_sha256": "fa7cfa11f26824b4abea1102b2844a5bce6b20b577bfa31eff2c023a2004acc9",
+      "section": "115.6.3.1",
+      "requirement": "g10-phy-basic-c-115-6-3-1-mkt-observations",
+      "physical_pdf_pages": [
+        2588
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2588",
+      "review_notes": "Persistent irregular suspended-grain zigzags without obstacles/bulk flow support Brownian motion, diffusion is spreading of colour without bulk flow; both linked to particle motion, and liquid versus crystal model is distinguished. No unique causal proof claimed.",
+      "editorial_model_sha256": "86af8d17a440be9d1c441675d7b80cc20c9613e28d35ec7e9b1a95ea94c86a91",
+      "worked_solution": [
+        "Первое согласуется с броуновским движением: наблюдают беспорядочный след крупинки без заметного общего потока, не молекулу, нерегулярные удары молекул меняют её движение. Во втором диффузия: хаотическое движение приводит к расширению области красителя без массового течения.",
+        "В обычной жидкости частицы близко взаимодействуют, но меняют соседей, поэтому объём меняется мало, а форма зависит от сосуда. В идеальном кристалле частицы колеблются около устойчивых мест, объясняя сохранение формы; наблюдения косвенны.",
+        "Один поворот мог бы иметь другие причины; готовая запись указывает на нерегулярные зигзаги без наблюдаемого потока или преград, что поддерживает, но не доказывает единственность модели."
+      ]
+    },
+    {
+      "artifact": "g10-physics-practice-2652-one-pv-plane-three-control-curves",
+      "artifact_sha256": "eb377a2bd3e80c23def7c091581fb07a39deed89e7ed36a400c031b4f1cf07eb",
+      "section": "115.6.3.1",
+      "requirement": "g10-phy-basic-c-115-6-3-1-isoprocess-graphs",
+      "physical_pdf_pages": [
+        2588,
+        2589
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2589",
+      "review_notes": "Rendered and inspected three curves and units. Hyperbola through (1,200),(2,100),(4,50); horizontal 100; vertical V=2 from p=50 to 200. Shared intersection (2,100) and labels correct; n fixed, constants T/p/V respectively.",
+      "editorial_model_sha256": "a7c60f030eb2c41906074e458966999d5ba371b0d4a4b6cb9c9316ff53289b18",
+      "worked_solution": [
+        "На горизонтальной оси V в л, на вертикальной p в кПа. А — убывающая ветвь через (1;200),(2;100),(4;50); Б — горизонталь p=100; В — вертикаль V=2, от 50 до 200 кПа.",
+        "При неизменном n: у А pV=200 кПа·л и T постоянна — изотерма; Б — изобара, В — изохора. На Б и В pV, а значит T, меняется. Линии различаются не просто наклоном, а постоянной величиной.",
+        "Все три кривые проходят через общую точку (2 л; 100 кПа); она отмечена на редакторской схеме. Остальные подписи показывают границы участков, а не ограничения существования изопроцесса в целом."
+      ],
+      "editorial_answer_figure": {
+        "file": "physics-grade10-basic-written-2652-models/three-isoprocess-curves.svg",
+        "sha256": "fb2bb5dcaf21ac77256df0689139a1dd2ca3f2971c2244d2ceed240299b74aa8",
+        "rendered_png_sha256_independent": "ab2ccd8183634ae1fb0508d02da1121568609b51bafc38053aa8c9f470f5e268",
+        "visibility": "private-editorial-answer-not-learner-attachment"
+      }
+    },
+    {
+      "artifact": "g10-physics-practice-2652-five-neutral-phase-journal-notes",
+      "artifact_sha256": "bbd7c96c873024cbde6776e1749b51fb9ffb3eb6dbed02ec897c66d259657de7",
+      "section": "115.8.4",
+      "requirement": "g10-physics-results-explain-phase-transitions",
+      "physical_pdf_pages": [
+        2606
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2606",
+      "review_notes": "A now explicitly is a surface liquid-to-gas transition with no leak/absorption; B vapour forms in volume. All five phase directions checked: L→G, L→G, G→L, S→L, L→S.",
+      "editorial_model_sha256": "5f44d47476b078c5ad748a1053378914811f4518e727c9ec5caf48f67e1d15a4",
+      "worked_solution": [
+        "А — испарение, Б — кипение; в обеих жидкость → газ, но А идёт с поверхности (задан переход жидкость → газ, не просто уменьшение уровня), а при Б пар образуется во всём объёме. Признаки не сводятся просто к наличию пузырей вне контекста.",
+        "В — конденсация газ → жидкость; Г — плавление твёрдое → жидкость; Д — кристаллизация жидкость → твёрдое. Все фазы указаны в правильном направлении; требуются только чтение и классификация."
+      ]
     }
   ]
 }
