@@ -65,7 +65,7 @@
       "section": "125.5.3",
       "physical_pdf_page": 3077,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
-      "artifact_sha256": "fde1f2754d44bd396cefaea891d9067c8e45c54eedb1ebd5e187ee6c79516a1f"
+      "artifact_sha256": "4149acd39b787d17791aa7fa5b710faa00c5d8b6bf5b2d84bcffa85b5a13081d"
     },
     {
       "artifact": "g11-geography-next-short-result-urbanisation-terms",
@@ -91,7 +91,7 @@
       "section": "125.5.4",
       "physical_pdf_page": 3080,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3080",
-      "artifact_sha256": "a27efb1cb965cdbc330bbe16d1b573da9f4ebdeba98da4747a09bec9f1d9941a"
+      "artifact_sha256": "ec265bf56e8be46056f8313a1c66951983922595245a1956933fbcc8564b044a"
     },
     {
       "artifact": "g11-geography-next-short-content-global-problem-family-classification",
@@ -104,7 +104,7 @@
       "section": "125.4.3",
       "physical_pdf_page": 3069,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3069",
-      "artifact_sha256": "18588171c28061f20af6de78b485e40967fb0a3bca42f30d15f48d169153775a"
+      "artifact_sha256": "2d886943db9ae5c07c116dedafae3dfdc0f2094363959145efd8d56c45337241"
     },
     {
       "artifact": "g10-geography-practice-next-short-result-environment-settlement-relationship",
@@ -117,7 +117,7 @@
       "section": "125.5.3",
       "physical_pdf_page": 3077,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
-      "artifact_sha256": "34d0601fc4bb97e51022b3c976cbb9a4941bbeb6a189a1bcac5ae8a438a413fd"
+      "artifact_sha256": "24df5a8622cd626e3f764a0faeb2be70c219b4bee91b0e40752f68f8c89a2b07"
     },
     {
       "artifact": "g10-geography-practice-next-short-result-economy-settlement-change",
@@ -156,7 +156,7 @@
       "section": "125.4.1.1",
       "physical_pdf_page": 3068,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3068",
-      "artifact_sha256": "0b81ab64c8bfc0184e626d15642d9207e4be01347c4d4d1d216bc629f1e7e5f5"
+      "artifact_sha256": "4bd3c6eebae3558f73a881cbd72cc0e02fd3da1d6fe6e118a1a599a839b0e5e4"
     },
     {
       "artifact": "g11-geography-practice-next-short-result-geography-and-sdgs",
@@ -208,7 +208,7 @@
       "section": "125.5.4",
       "physical_pdf_page": 3082,
       "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3082",
-      "artifact_sha256": "22326217e38671b6663f26c174afe1a48941f439742aa3bbc163e2c326838eb5"
+      "artifact_sha256": "826cc3a8bb3e3efcea39815fe5e39f8597859f9be2c87e34cceb62923a457673"
     }
   ]
 }
