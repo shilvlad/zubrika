@@ -19,6 +19,7 @@ MEDIA_TYPES = {
     "physical-hemispheres.png": "image/png",
     "south-america-srtm-nasa-pia03388.jpg": "image/jpeg",
     "math-grade6-reading-line-chart.svg": "image/svg+xml",
+    "grade9-broken-line-domain-range.svg": "image/svg+xml",
     "senior-physics-equilibrium-support.svg": "image/svg+xml",
     "senior-physics-acoustics-graphs.svg": "image/svg+xml",
     "senior-physics-thin-film-paths.svg": "image/svg+xml",

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="515" height="340" viewBox="0 0 515 340" role="img" aria-labelledby="graph-title graph-desc">
+<title id="graph-title">График функции из двух отрезков</title><desc id="graph-desc">Первый отрезок: заполненная точка (−3;0), пустая (0;4). Второй: заполненные точки (1;1) и (4;2).</desc>
+<rect width="515" height="340" fill="#fff"/>
+<path d="M 98 43 V 304" stroke="#d8e0ea"/>
+<text x="98" y="296" text-anchor="middle">-4</text>
+<path d="M 143 43 V 304" stroke="#d8e0ea"/>
+<text x="143" y="296" text-anchor="middle">-3</text>
+<path d="M 188 43 V 304" stroke="#d8e0ea"/>
+<text x="188" y="296" text-anchor="middle">-2</text>
+<path d="M 233 43 V 304" stroke="#d8e0ea"/>
+<text x="233" y="296" text-anchor="middle">-1</text>
+<path d="M 278 43 V 304" stroke="#d8e0ea"/>
+<path d="M 323 43 V 304" stroke="#d8e0ea"/>
+<text x="323" y="296" text-anchor="middle">1</text>
+<path d="M 368 43 V 304" stroke="#d8e0ea"/>
+<text x="368" y="296" text-anchor="middle">2</text>
+<path d="M 413 43 V 304" stroke="#d8e0ea"/>
+<text x="413" y="296" text-anchor="middle">3</text>
+<path d="M 458 43 V 304" stroke="#d8e0ea"/>
+<text x="458" y="296" text-anchor="middle">4</text>
+<path d="M 503 43 V 304" stroke="#d8e0ea"/>
+<text x="503" y="296" text-anchor="middle">5</text>
+<path d="M 75 274 H 505" stroke="#d8e0ea"/>
+<path d="M 75 229 H 505" stroke="#d8e0ea"/>
+<text x="268" y="233" text-anchor="end">1</text>
+<path d="M 75 184 H 505" stroke="#d8e0ea"/>
+<text x="268" y="188" text-anchor="end">2</text>
+<path d="M 75 139 H 505" stroke="#d8e0ea"/>
+<text x="268" y="143" text-anchor="end">3</text>
+<path d="M 75 94 H 505" stroke="#d8e0ea"/>
+<text x="268" y="98" text-anchor="end">4</text>
+<path d="M 75 49 H 505" stroke="#d8e0ea"/>
+<text x="268" y="53" text-anchor="end">5</text>
+<path d="M75 274H504m-9 -5 9 5 -9 5 M278 309V30m-5 9 5 -9 5 9" fill="none" stroke="#202832" stroke-width="1.7"/>
+<text x="493" y="264">x</text><text x="287" y="34">y</text><text x="264" y="293">0</text>
+<path d="M143 274L278 94 M323 229L458 184" fill="none" stroke="#164b88" stroke-width="3"/>
+<circle cx="143" cy="274" r="5" stroke="#164b88" stroke-width="2.5" fill="#164b88"/>
+<circle cx="278" cy="94" r="5" stroke="#164b88" stroke-width="2.5" fill="white"/>
+<circle cx="323" cy="229" r="5" stroke="#164b88" stroke-width="2.5" fill="#164b88"/>
+<circle cx="458" cy="184" r="5" stroke="#164b88" stroke-width="2.5" fill="#164b88"/>
+</svg>
