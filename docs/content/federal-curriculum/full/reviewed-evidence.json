@@ -31070,5 +31070,47 @@
     "artifact_sha256": "0658deb489e573a26acaea4042cd39b40fea442312d6128907fff88efaa707ef",
     "review_notes": "PDF34 физ. 38, §19.8.6.2. Явно разведены целая подлежащная группа и опорное слово. Те → предупредили, каждый [из участников] → получил; полный ответ «каждый из участников» больше не штрафуется, «участников» не управляет числом.",
     "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "116.8.4",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g10-physics-advanced-practice-2115-counterforce-segment-work",
+    "requirement": "g10-physics-advanced-result-mechanical-work-power",
+    "artifact_sha256": "82a7ffb1b7943e629c01cc053ed35a01d0735c5528a2b3c1d50ac8d173b68ec6",
+    "review_notes": "Явно разделены сила тяжести на коробку, вес коробки на опору и реакция опоры на коробку. Проверены работы 12 и −3,6 Дж, суммарно 8,4 Дж; средние мощности 4,0 и −1,2 Вт, суммарно 2,8 Вт; вертикальные силы работы не совершают.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-advanced-practice-2115-critical-angle-two-boundaries",
+    "requirement": "g11-physics-advanced-result-total-internal-reflection",
+    "artifact_sha256": "91016c39679308d9beaa400dc09442bf6b0bd4141d47ba0d83a8ff1bf7d12982",
+    "review_notes": "Проверена оптическая схема, создаваемая самим учащимся: направленные лучи, маркировка сред, нормаль и равенство углов отражения и падения. Sin iкр=0,80; ниже порога sin r=0,9375 (>0,75, поэтому луч дальше от нормали, но между нормалью и границей); выше порога 1,125 для формулы прошедшего луча невозможно. В обратном направлении полное внутреннее отражение невозможно. Активы и оборудование не нужны.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-advanced-practice-2115-dimension-check-sound-delay",
+    "requirement": "g11-physics-advanced-result-check-adjust-calculation",
+    "artifact_sha256": "8593a6d7a7a9a841c784835b8a0f5303ad7326d78f5fe5e8f42bdd3c656b05ec",
+    "review_notes": "Точки совмещены, прямая задержка нулевая, луч по нормали возвращается по прежней прямой. 340/0,24 имеет размерность м/с²; 340·0,24=81,6 м для полного пути, 40,8 м до стены, независимые границы 34–51 м по отметкам 0,2 и 0,3 с. Вымышленная запись, а не проведённый опыт.",
+    "revision": 1
   }
 ]
