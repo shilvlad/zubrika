@@ -1,0 +1,1406 @@
+{
+  "schema_version": 1,
+  "stage": "partial-editorial-mapping",
+  "school_year": "2026/27",
+  "subject": "russian",
+  "level": "basic",
+  "official_documents": {
+    "ooo": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "soo": "https://static.edsoo.ru/projects/upload/FOP_SOO.pdf#page=24"
+  },
+  "baseline": "722c92dc589653206bde50436b127d98c5d9595e",
+  "grade_inventory": {
+    "5": {
+      "official_grade_section": "19.6",
+      "official_outcome_section": "19.11.4",
+      "blocks": [
+        {
+          "section": "19.6",
+          "title": "Содержание обучения в 5 классе",
+          "existing_reference_ids": [
+            "g5-russian-t001",
+            "g5-russian-t002",
+            "g5-russian-t003",
+            "g5-russian-t004",
+            "g5-russian-t005",
+            "g5-russian-t006",
+            "g5-russian-t007",
+            "g5-russian-t008",
+            "g5-russian-t009",
+            "g5-russian-t010",
+            "g5-russian-t011",
+            "g5-russian-t012",
+            "g5-russian-t013",
+            "g5-russian-t014",
+            "g5-russian-t015",
+            "g5-russian-t016"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-linguistics-branch",
+            "g5-russian-fop-search-reading",
+            "g5-russian-fop-narrative-sequence",
+            "g5-russian-fop-formal-request",
+            "g5-russian-fop-letter-sounds-yu",
+            "g5-russian-fop-checking-vowel",
+            "g5-russian-fop-figurative-quiet",
+            "g5-russian-fop-zero-ending",
+            "g5-russian-fop-independent-class",
+            "g5-russian-fop-noun-indeclinable",
+            "g5-russian-fop-adjective-ending",
+            "g5-russian-fop-verb-second-person",
+            "g5-russian-fop-single-and"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.1",
+          "title": "Общие сведения о языке",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-linguistics-branch"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.2",
+          "title": "Язык и речь",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-search-reading"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.3",
+          "title": "Текст",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-narrative-sequence"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.4",
+          "title": "Функциональные разновидности языка",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-formal-request"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5",
+          "title": "Система языка",
+          "existing_reference_ids": [
+            "g5-russian-t001",
+            "g5-russian-t002",
+            "g5-russian-t003",
+            "g5-russian-t004",
+            "g5-russian-t005",
+            "g5-russian-t006",
+            "g5-russian-t007",
+            "g5-russian-t008",
+            "g5-russian-t009",
+            "g5-russian-t010",
+            "g5-russian-t011",
+            "g5-russian-t012",
+            "g5-russian-t013",
+            "g5-russian-t014",
+            "g5-russian-t015",
+            "g5-russian-t016"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-letter-sounds-yu",
+            "g5-russian-fop-checking-vowel",
+            "g5-russian-fop-figurative-quiet",
+            "g5-russian-fop-zero-ending",
+            "g5-russian-fop-independent-class",
+            "g5-russian-fop-noun-indeclinable",
+            "g5-russian-fop-adjective-ending",
+            "g5-russian-fop-verb-second-person",
+            "g5-russian-fop-single-and"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.1",
+          "title": "Фонетика. Графика. Орфоэпия",
+          "existing_reference_ids": [
+            "g5-russian-t001",
+            "g5-russian-t002",
+            "g5-russian-t003",
+            "g5-russian-t004",
+            "g5-russian-t005"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-letter-sounds-yu"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.2",
+          "title": "Орфография",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-checking-vowel"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.3",
+          "title": "Лексикология",
+          "existing_reference_ids": [
+            "g5-russian-t006",
+            "g5-russian-t007",
+            "g5-russian-t008"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-figurative-quiet"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.4",
+          "title": "Морфемика. Орфография",
+          "existing_reference_ids": [
+            "g5-russian-t009",
+            "g5-russian-t010",
+            "g5-russian-t011",
+            "g5-russian-t012"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-zero-ending"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.5",
+          "title": "Морфология. Культура речи. Орфография",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g5-russian-fop-independent-class"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.6",
+          "title": "Имя существительное",
+          "existing_reference_ids": [
+            "g5-russian-t013"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-noun-indeclinable"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.7",
+          "title": "Имя прилагательное",
+          "existing_reference_ids": [
+            "g5-russian-t014"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-adjective-ending"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.8",
+          "title": "Глагол",
+          "existing_reference_ids": [
+            "g5-russian-t015"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-verb-second-person"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5.9",
+          "title": "Синтаксис. Культура речи. Пунктуация",
+          "existing_reference_ids": [
+            "g5-russian-t016"
+          ],
+          "new_example_ids": [
+            "g5-russian-fop-single-and"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "6": {
+      "official_grade_section": "19.7",
+      "official_outcome_section": "19.11.5",
+      "blocks": [
+        {
+          "section": "19.7",
+          "title": "Содержание обучения в 6 классе",
+          "existing_reference_ids": [
+            "g6-russian-t001",
+            "g6-russian-t002",
+            "g6-russian-t003",
+            "g6-russian-t004",
+            "g6-russian-t005",
+            "g6-russian-t006",
+            "g6-russian-t007",
+            "g6-russian-t008",
+            "g6-russian-t009",
+            "g6-russian-t010",
+            "g6-russian-t011",
+            "g6-russian-t012",
+            "g6-russian-t013",
+            "g6-russian-t014",
+            "g6-russian-t015",
+            "g6-russian-t016"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-literary-language",
+            "g6-russian-fop-dialogue-suggestion",
+            "g6-russian-fop-chain-link",
+            "g6-russian-fop-scientific-feature",
+            "g6-russian-fop-phrase-in-context",
+            "g6-russian-fop-pri-approach",
+            "g6-russian-fop-different-declension",
+            "g6-russian-fop-comparative-no-double",
+            "g6-russian-fop-numeral-oblique",
+            "g6-russian-fop-negative-pronoun",
+            "g6-russian-fop-imperative"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.1",
+          "title": "Общие сведения о языке",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g6-russian-fop-literary-language"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.2",
+          "title": "Язык и речь",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g6-russian-fop-dialogue-suggestion"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.3",
+          "title": "Текст",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g6-russian-fop-chain-link"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.4",
+          "title": "Функциональные разновидности языка",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g6-russian-fop-scientific-feature"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5",
+          "title": "Система языка",
+          "existing_reference_ids": [
+            "g6-russian-t001",
+            "g6-russian-t002",
+            "g6-russian-t003",
+            "g6-russian-t004",
+            "g6-russian-t005",
+            "g6-russian-t006",
+            "g6-russian-t007",
+            "g6-russian-t008",
+            "g6-russian-t009",
+            "g6-russian-t010",
+            "g6-russian-t011",
+            "g6-russian-t012",
+            "g6-russian-t013",
+            "g6-russian-t014",
+            "g6-russian-t015",
+            "g6-russian-t016"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-phrase-in-context",
+            "g6-russian-fop-pri-approach",
+            "g6-russian-fop-different-declension",
+            "g6-russian-fop-comparative-no-double",
+            "g6-russian-fop-numeral-oblique",
+            "g6-russian-fop-negative-pronoun",
+            "g6-russian-fop-imperative"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.1",
+          "title": "Лексикология. Культура речи",
+          "existing_reference_ids": [
+            "g6-russian-t001",
+            "g6-russian-t002",
+            "g6-russian-t003",
+            "g6-russian-t004",
+            "g6-russian-t005",
+            "g6-russian-t006"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-phrase-in-context"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.2",
+          "title": "Словообразование. Культура речи. Орфография",
+          "existing_reference_ids": [
+            "g6-russian-t007",
+            "g6-russian-t008"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-pri-approach"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3",
+          "title": "Морфология. Культура речи. Орфография",
+          "existing_reference_ids": [
+            "g6-russian-t009",
+            "g6-russian-t010",
+            "g6-russian-t011",
+            "g6-russian-t012",
+            "g6-russian-t013",
+            "g6-russian-t014",
+            "g6-russian-t015",
+            "g6-russian-t016"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-different-declension",
+            "g6-russian-fop-comparative-no-double",
+            "g6-russian-fop-numeral-oblique",
+            "g6-russian-fop-negative-pronoun",
+            "g6-russian-fop-imperative"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3.1",
+          "title": "Имя существительное",
+          "existing_reference_ids": [
+            "g6-russian-t009"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-different-declension"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3.2",
+          "title": "Имя прилагательное",
+          "existing_reference_ids": [
+            "g6-russian-t010"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-comparative-no-double"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3.3",
+          "title": "Имя числительное",
+          "existing_reference_ids": [
+            "g6-russian-t011",
+            "g6-russian-t012",
+            "g6-russian-t013"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-numeral-oblique"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3.4",
+          "title": "Местоимение",
+          "existing_reference_ids": [
+            "g6-russian-t014"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-negative-pronoun"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5.3.5",
+          "title": "Глагол",
+          "existing_reference_ids": [
+            "g6-russian-t015",
+            "g6-russian-t016"
+          ],
+          "new_example_ids": [
+            "g6-russian-fop-imperative"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "7": {
+      "official_grade_section": "19.8",
+      "official_outcome_section": "19.11.6",
+      "blocks": [
+        {
+          "section": "19.8",
+          "title": "Содержание обучения в 7 классе",
+          "existing_reference_ids": [
+            "g7-russian-participles-participle",
+            "g7-russian-participles-active",
+            "g7-russian-participles-passive",
+            "g7-russian-participles-phrase",
+            "g7-russian-participles-comma",
+            "g7-russian-participles-short-n",
+            "g7-russian-gerunds-gerund",
+            "g7-russian-gerunds-phrase",
+            "g7-russian-gerunds-subject",
+            "g7-russian-gerunds-comma",
+            "g7-russian-gerunds-ne",
+            "g7-russian-adverbs-adverb",
+            "g7-russian-adverbs-comparative",
+            "g7-russian-adverbs-hyphen",
+            "g7-russian-adverbs-state",
+            "g7-russian-function-words-preposition",
+            "g7-russian-function-words-conjunction",
+            "g7-russian-function-words-particle",
+            "g7-russian-function-words-during",
+            "g7-russian-function-words-also",
+            "g7-russian-function-words-interjection"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-language-change",
+            "g7-russian-fop-information-request",
+            "g7-russian-fop-argument-link",
+            "g7-russian-fop-instruction-feature",
+            "g7-russian-fop-speech-classes",
+            "g7-russian-fop-participle-suffix",
+            "g7-russian-fop-gerund-aspect",
+            "g7-russian-fop-adverb-nn",
+            "g7-russian-fop-state-vs-adverb",
+            "g7-russian-fop-particle-vs-adv",
+            "g7-russian-fop-despite-preposition",
+            "g7-russian-fop-conjunction-vs-word",
+            "g7-russian-fop-modal-particle",
+            "g7-russian-fop-onomatopoeia"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.1",
+          "title": "Общие сведения о языке",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-language-change"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.2",
+          "title": "Язык и речь",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-information-request"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.3",
+          "title": "Текст",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-argument-link"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.4",
+          "title": "Функциональные разновидности языка",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-instruction-feature"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5",
+          "title": "Система языка",
+          "existing_reference_ids": [
+            "g7-russian-participles-participle",
+            "g7-russian-participles-active",
+            "g7-russian-participles-passive",
+            "g7-russian-participles-phrase",
+            "g7-russian-participles-comma",
+            "g7-russian-participles-short-n",
+            "g7-russian-gerunds-gerund",
+            "g7-russian-gerunds-phrase",
+            "g7-russian-gerunds-subject",
+            "g7-russian-gerunds-comma",
+            "g7-russian-gerunds-ne",
+            "g7-russian-adverbs-adverb",
+            "g7-russian-adverbs-comparative",
+            "g7-russian-adverbs-hyphen",
+            "g7-russian-adverbs-state",
+            "g7-russian-function-words-preposition",
+            "g7-russian-function-words-conjunction",
+            "g7-russian-function-words-particle",
+            "g7-russian-function-words-during",
+            "g7-russian-function-words-also",
+            "g7-russian-function-words-interjection"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-speech-classes",
+            "g7-russian-fop-participle-suffix",
+            "g7-russian-fop-gerund-aspect",
+            "g7-russian-fop-adverb-nn",
+            "g7-russian-fop-state-vs-adverb",
+            "g7-russian-fop-particle-vs-adv",
+            "g7-russian-fop-despite-preposition",
+            "g7-russian-fop-conjunction-vs-word",
+            "g7-russian-fop-modal-particle",
+            "g7-russian-fop-onomatopoeia"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.1",
+          "title": "Морфология. Культура речи. Орфография",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-speech-classes"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.2",
+          "title": "Причастие",
+          "existing_reference_ids": [
+            "g7-russian-participles-participle",
+            "g7-russian-participles-active",
+            "g7-russian-participles-passive",
+            "g7-russian-participles-phrase",
+            "g7-russian-participles-comma",
+            "g7-russian-participles-short-n"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-participle-suffix"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.3",
+          "title": "Деепричастие",
+          "existing_reference_ids": [
+            "g7-russian-gerunds-gerund",
+            "g7-russian-gerunds-phrase",
+            "g7-russian-gerunds-subject",
+            "g7-russian-gerunds-comma",
+            "g7-russian-gerunds-ne"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-gerund-aspect"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.4",
+          "title": "Наречие",
+          "existing_reference_ids": [
+            "g7-russian-adverbs-adverb",
+            "g7-russian-adverbs-comparative",
+            "g7-russian-adverbs-hyphen"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-adverb-nn"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.5",
+          "title": "Слова категории состояния",
+          "existing_reference_ids": [
+            "g7-russian-adverbs-state"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-state-vs-adverb"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.6",
+          "title": "Служебные части речи",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g7-russian-fop-particle-vs-adv"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.7",
+          "title": "Предлог",
+          "existing_reference_ids": [
+            "g7-russian-function-words-preposition",
+            "g7-russian-function-words-during"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-despite-preposition"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.8",
+          "title": "Союз",
+          "existing_reference_ids": [
+            "g7-russian-function-words-conjunction",
+            "g7-russian-function-words-also"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-conjunction-vs-word"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.9",
+          "title": "Частица",
+          "existing_reference_ids": [
+            "g7-russian-function-words-particle"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-modal-particle"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.8.5.10",
+          "title": "Междометия и звукоподражательные слова",
+          "existing_reference_ids": [
+            "g7-russian-function-words-interjection"
+          ],
+          "new_example_ids": [
+            "g7-russian-fop-onomatopoeia"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "8": {
+      "official_grade_section": "19.9",
+      "official_outcome_section": "19.11.7",
+      "blocks": [
+        {
+          "section": "19.9",
+          "title": "Содержание обучения в 8 классе",
+          "existing_reference_ids": [
+            "g8-russian-t001",
+            "g8-russian-t002",
+            "g8-russian-t003",
+            "g8-russian-t004",
+            "g8-russian-t005",
+            "g8-russian-t006",
+            "g8-russian-t007",
+            "g8-russian-t008",
+            "g8-russian-t009",
+            "g8-russian-t010",
+            "g8-russian-t011",
+            "g8-russian-t012",
+            "g8-russian-t013",
+            "g8-russian-t014",
+            "g8-russian-t015",
+            "g8-russian-t016"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-slavic-branches",
+            "g8-russian-fop-oral-science",
+            "g8-russian-fop-mixed-text",
+            "g8-russian-fop-official-statement",
+            "g8-russian-fop-adjacency",
+            "g8-russian-fop-nominal-sentence",
+            "g8-russian-fop-compound-verb",
+            "g8-russian-fop-indirect-object",
+            "g8-russian-fop-indefinite-personal",
+            "g8-russian-fop-list-before-generalization",
+            "g8-russian-fop-clarification-place",
+            "g8-russian-fop-address-comma",
+            "g8-russian-fop-syntax-analysis"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.1",
+          "title": "Общие сведения о языке",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-slavic-branches"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.2",
+          "title": "Язык и речь",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-oral-science"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.3",
+          "title": "Текст",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-mixed-text"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.4",
+          "title": "Функциональные разновидности языка",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-official-statement"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5",
+          "title": "Система языка",
+          "existing_reference_ids": [
+            "g8-russian-t001",
+            "g8-russian-t002",
+            "g8-russian-t003",
+            "g8-russian-t004",
+            "g8-russian-t005",
+            "g8-russian-t006",
+            "g8-russian-t007",
+            "g8-russian-t008",
+            "g8-russian-t009",
+            "g8-russian-t010",
+            "g8-russian-t011",
+            "g8-russian-t012",
+            "g8-russian-t013",
+            "g8-russian-t014",
+            "g8-russian-t015",
+            "g8-russian-t016"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-adjacency",
+            "g8-russian-fop-nominal-sentence",
+            "g8-russian-fop-compound-verb",
+            "g8-russian-fop-indirect-object",
+            "g8-russian-fop-indefinite-personal",
+            "g8-russian-fop-list-before-generalization",
+            "g8-russian-fop-clarification-place",
+            "g8-russian-fop-address-comma",
+            "g8-russian-fop-syntax-analysis"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.1",
+          "title": "Синтаксис. Культура речи. Пунктуация",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-syntax-analysis"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.2",
+          "title": "Словосочетание",
+          "existing_reference_ids": [
+            "g8-russian-t001",
+            "g8-russian-t002",
+            "g8-russian-t003",
+            "g8-russian-t004"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-adjacency"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.3",
+          "title": "Предложение",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g8-russian-fop-nominal-sentence"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.4",
+          "title": "Двусоставное предложение",
+          "existing_reference_ids": [
+            "g8-russian-t005",
+            "g8-russian-t006",
+            "g8-russian-t007",
+            "g8-russian-t008",
+            "g8-russian-t009",
+            "g8-russian-t010",
+            "g8-russian-t011"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-compound-verb",
+            "g8-russian-fop-indirect-object"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.4.1",
+          "title": "Главные члены предложения",
+          "existing_reference_ids": [
+            "g8-russian-t005",
+            "g8-russian-t006",
+            "g8-russian-t007",
+            "g8-russian-t008"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-compound-verb"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.4.2",
+          "title": "Второстепенные члены предложения",
+          "existing_reference_ids": [
+            "g8-russian-t009",
+            "g8-russian-t010",
+            "g8-russian-t011"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-indirect-object"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.5",
+          "title": "Односоставные предложения",
+          "existing_reference_ids": [
+            "g8-russian-t012"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-indefinite-personal"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.6",
+          "title": "Простое осложненное предложение",
+          "existing_reference_ids": [
+            "g8-russian-t013",
+            "g8-russian-t014",
+            "g8-russian-t015",
+            "g8-russian-t016"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-list-before-generalization",
+            "g8-russian-fop-clarification-place",
+            "g8-russian-fop-address-comma"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.6.1",
+          "title": "Предложения с однородными членами",
+          "existing_reference_ids": [
+            "g8-russian-t013"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-list-before-generalization"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.6.2",
+          "title": "Предложения с обособленными членами",
+          "existing_reference_ids": [
+            "g8-russian-t014"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-clarification-place"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.9.5.6.3",
+          "title": "Предложения с обращениями, вводными и вставными конструкциями",
+          "existing_reference_ids": [
+            "g8-russian-t015",
+            "g8-russian-t016"
+          ],
+          "new_example_ids": [
+            "g8-russian-fop-address-comma"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "9": {
+      "official_grade_section": "19.10",
+      "official_outcome_section": "19.11.8",
+      "blocks": [
+        {
+          "section": "19.10",
+          "title": "Содержание обучения в 9 классе",
+          "existing_reference_ids": [
+            "g9-russian-t001",
+            "g9-russian-t002",
+            "g9-russian-t003",
+            "g9-russian-t004",
+            "g9-russian-t005",
+            "g9-russian-t006",
+            "g9-russian-t007",
+            "g9-russian-t008",
+            "g9-russian-t009",
+            "g9-russian-t010",
+            "g9-russian-t011",
+            "g9-russian-t012",
+            "g9-russian-t013",
+            "g9-russian-t014",
+            "g9-russian-t015",
+            "g9-russian-t016"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-world-language-function",
+            "g9-russian-fop-reasoned-speaking",
+            "g9-russian-fop-microtheme-change",
+            "g9-russian-fop-review-genre",
+            "g9-russian-fop-sentence-bases",
+            "g9-russian-fop-coordinate-contrast",
+            "g9-russian-fop-subordinate-purpose",
+            "g9-russian-fop-subordination-parallel",
+            "g9-russian-fop-bsp-explanation",
+            "g9-russian-fop-mixed-types",
+            "g9-russian-fop-direct-to-indirect"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.1",
+          "title": "Общие сведения о языке",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g9-russian-fop-world-language-function"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.2",
+          "title": "Язык и речь",
+          "existing_reference_ids": [
+            "g9-russian-t016"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-reasoned-speaking"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.3",
+          "title": "Текст",
+          "existing_reference_ids": [
+            "g9-russian-t014",
+            "g9-russian-t015"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-microtheme-change"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.4",
+          "title": "Функциональные разновидности языка",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g9-russian-fop-review-genre"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5",
+          "title": "Синтаксис. Культура речи. Пунктуация",
+          "existing_reference_ids": [
+            "g9-russian-t001",
+            "g9-russian-t002",
+            "g9-russian-t003",
+            "g9-russian-t004",
+            "g9-russian-t005",
+            "g9-russian-t006",
+            "g9-russian-t007",
+            "g9-russian-t008",
+            "g9-russian-t009",
+            "g9-russian-t010",
+            "g9-russian-t011",
+            "g9-russian-t012",
+            "g9-russian-t013"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-sentence-bases",
+            "g9-russian-fop-coordinate-contrast",
+            "g9-russian-fop-subordinate-purpose",
+            "g9-russian-fop-subordination-parallel",
+            "g9-russian-fop-bsp-explanation",
+            "g9-russian-fop-mixed-types",
+            "g9-russian-fop-direct-to-indirect"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.1",
+          "title": "Сложное предложение",
+          "existing_reference_ids": [
+            "g9-russian-t001"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-sentence-bases"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.2",
+          "title": "Сложносочиненное предложение",
+          "existing_reference_ids": [
+            "g9-russian-t002"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-coordinate-contrast"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.3",
+          "title": "Сложноподчиненное предложение",
+          "existing_reference_ids": [
+            "g9-russian-t003",
+            "g9-russian-t005",
+            "g9-russian-t006",
+            "g9-russian-t007",
+            "g9-russian-t008",
+            "g9-russian-t009",
+            "g9-russian-t010"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-subordinate-purpose",
+            "g9-russian-fop-subordination-parallel"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.4",
+          "title": "Бессоюзное сложное предложение",
+          "existing_reference_ids": [
+            "g9-russian-t004"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-bsp-explanation"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.5",
+          "title": "Сложные предложения с разными видами союзной и бессоюзной связи",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g9-russian-fop-mixed-types"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.10.5.6",
+          "title": "Прямая и косвенная речь",
+          "existing_reference_ids": [
+            "g9-russian-t011",
+            "g9-russian-t012",
+            "g9-russian-t013"
+          ],
+          "new_example_ids": [
+            "g9-russian-fop-direct-to-indirect"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "10": {
+      "official_grade_section": "19.6",
+      "official_outcome_section": "19.8.5",
+      "blocks": [
+        {
+          "section": "19.6.1",
+          "title": "Язык, функции и разновидности",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-language-function",
+            "g10-russian-fop-language-types"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.2",
+          "title": "Языковая система, нормы и словари",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-identify-norm",
+            "g10-russian-fop-dictionary-choice"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.3",
+          "title": "Фонетика и произношение",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-normative-stress"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.4",
+          "title": "Лексика и фразеология",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-paronyms",
+            "g10-russian-fop-pleonasm",
+            "g10-russian-fop-neutral-style",
+            "g10-russian-fop-idiom-context"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.5",
+          "title": "Морфемика и словообразование",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-word-formation-step"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.6",
+          "title": "Морфология и нормы",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-noun-genitive-pl",
+            "g10-russian-fop-compare-forms",
+            "g10-russian-fop-collective-numeral",
+            "g10-russian-fop-pronoun-after-preposition",
+            "g10-russian-fop-verb-imperative-go"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.7",
+          "title": "Орфография",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-root-alternation",
+            "g10-russian-fop-spelling-prefix"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.8",
+          "title": "Речевое общение",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g10-russian-fop-communication-situation",
+            "g10-russian-fop-public-talk"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.6.9",
+          "title": "Текст и переработка информации",
+          "existing_reference_ids": [
+            "g10-russian-text-topic",
+            "g10-russian-text-main-idea",
+            "g10-russian-text-cause-effect",
+            "g10-russian-text-contrast",
+            "g10-russian-text-key-information",
+            "g10-russian-text-implicit-information",
+            "g10-russian-text-data-interpretation",
+            "g10-russian-text-outline",
+            "g10-russian-text-thesis",
+            "g10-russian-text-study-notes",
+            "g10-russian-text-annotation",
+            "g10-russian-text-reasoned-review"
+          ],
+          "new_example_ids": [],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    },
+    "11": {
+      "official_grade_section": "19.7",
+      "official_outcome_section": "19.8.6",
+      "blocks": [
+        {
+          "section": "19.7.1",
+          "title": "Язык и экология речи",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g11-russian-fop-borrowings-context"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.2",
+          "title": "Речь и её культура",
+          "existing_reference_ids": [],
+          "new_example_ids": [],
+          "status": "unmapped"
+        },
+        {
+          "section": "19.7.3",
+          "title": "Синтаксис и нормы",
+          "existing_reference_ids": [
+            "g11-russian-numeral-one",
+            "g11-russian-po-zavershenii",
+            "g11-russian-participle-agreement",
+            "g11-russian-gerund-subject"
+          ],
+          "new_example_ids": [
+            "g11-russian-fop-word-group-structure",
+            "g11-russian-fop-homogeneous-governance"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.4",
+          "title": "Пунктуация",
+          "existing_reference_ids": [
+            "g11-russian-dash-eto",
+            "g11-russian-correlative",
+            "g11-russian-relative-clause",
+            "g11-russian-participle-punctuation",
+            "g11-russian-introductory",
+            "g11-russian-common-modifier",
+            "g11-russian-joint-conjunctions",
+            "g11-russian-direct-speech"
+          ],
+          "new_example_ids": [
+            "g11-russian-fop-punctuation-function",
+            "g11-russian-fop-colon-before-explanation"
+          ],
+          "status": "represented-partially-not-verified"
+        },
+        {
+          "section": "19.7.5",
+          "title": "Функциональные стили",
+          "existing_reference_ids": [],
+          "new_example_ids": [
+            "g11-russian-fop-stylistic-resources",
+            "g11-russian-fop-colloquial-dialogue",
+            "g11-russian-fop-scientific-abstract",
+            "g11-russian-fop-official-reference",
+            "g11-russian-fop-publicistic-report",
+            "g11-russian-fop-literary-image"
+          ],
+          "status": "represented-partially-not-verified"
+        }
+      ]
+    }
+  },
+  "item_to_exact_section": {
+    "g5-russian-fop-linguistics-branch": "19.6.1",
+    "g5-russian-fop-search-reading": "19.6.2",
+    "g5-russian-fop-narrative-sequence": "19.6.3",
+    "g5-russian-fop-formal-request": "19.6.4",
+    "g5-russian-fop-letter-sounds-yu": "19.6.5.1",
+    "g5-russian-fop-checking-vowel": "19.6.5.2",
+    "g5-russian-fop-figurative-quiet": "19.6.5.3",
+    "g5-russian-fop-zero-ending": "19.6.5.4",
+    "g5-russian-fop-independent-class": "19.6.5.5",
+    "g5-russian-fop-noun-indeclinable": "19.6.5.6",
+    "g5-russian-fop-adjective-ending": "19.6.5.7",
+    "g5-russian-fop-verb-second-person": "19.6.5.8",
+    "g5-russian-fop-single-and": "19.6.5.9",
+    "g6-russian-fop-literary-language": "19.7.1",
+    "g6-russian-fop-dialogue-suggestion": "19.7.2",
+    "g6-russian-fop-chain-link": "19.7.3",
+    "g6-russian-fop-scientific-feature": "19.7.4",
+    "g6-russian-fop-phrase-in-context": "19.7.5.1",
+    "g6-russian-fop-pri-approach": "19.7.5.2",
+    "g6-russian-fop-different-declension": "19.7.5.3.1",
+    "g6-russian-fop-comparative-no-double": "19.7.5.3.2",
+    "g6-russian-fop-numeral-oblique": "19.7.5.3.3",
+    "g6-russian-fop-negative-pronoun": "19.7.5.3.4",
+    "g6-russian-fop-imperative": "19.7.5.3.5",
+    "g7-russian-fop-language-change": "19.8.1",
+    "g7-russian-fop-information-request": "19.8.2",
+    "g7-russian-fop-argument-link": "19.8.3",
+    "g7-russian-fop-instruction-feature": "19.8.4",
+    "g7-russian-fop-speech-classes": "19.8.5.1",
+    "g7-russian-fop-participle-suffix": "19.8.5.2",
+    "g7-russian-fop-gerund-aspect": "19.8.5.3",
+    "g7-russian-fop-adverb-nn": "19.8.5.4",
+    "g7-russian-fop-state-vs-adverb": "19.8.5.5",
+    "g7-russian-fop-particle-vs-adv": "19.8.5.6",
+    "g7-russian-fop-despite-preposition": "19.8.5.7",
+    "g7-russian-fop-conjunction-vs-word": "19.8.5.8",
+    "g7-russian-fop-modal-particle": "19.8.5.9",
+    "g7-russian-fop-onomatopoeia": "19.8.5.10",
+    "g8-russian-fop-slavic-branches": "19.9.1",
+    "g8-russian-fop-oral-science": "19.9.2",
+    "g8-russian-fop-mixed-text": "19.9.3",
+    "g8-russian-fop-official-statement": "19.9.4",
+    "g8-russian-fop-adjacency": "19.9.5.2",
+    "g8-russian-fop-nominal-sentence": "19.9.5.3",
+    "g8-russian-fop-compound-verb": "19.9.5.4.1",
+    "g8-russian-fop-indirect-object": "19.9.5.4.2",
+    "g8-russian-fop-indefinite-personal": "19.9.5.5",
+    "g8-russian-fop-list-before-generalization": "19.9.5.6.1",
+    "g8-russian-fop-clarification-place": "19.9.5.6.2",
+    "g8-russian-fop-address-comma": "19.9.5.6.3",
+    "g9-russian-fop-world-language-function": "19.10.1",
+    "g9-russian-fop-reasoned-speaking": "19.10.2",
+    "g9-russian-fop-microtheme-change": "19.10.3",
+    "g9-russian-fop-review-genre": "19.10.4",
+    "g9-russian-fop-sentence-bases": "19.10.5.1",
+    "g9-russian-fop-coordinate-contrast": "19.10.5.2",
+    "g9-russian-fop-subordinate-purpose": "19.10.5.3",
+    "g9-russian-fop-subordination-parallel": "19.10.5.3",
+    "g9-russian-fop-bsp-explanation": "19.10.5.4",
+    "g9-russian-fop-mixed-types": "19.10.5.5",
+    "g9-russian-fop-direct-to-indirect": "19.10.5.6",
+    "g8-russian-fop-syntax-analysis": "19.9.5.1",
+    "g10-russian-fop-language-function": "19.6.1.1",
+    "g10-russian-fop-language-types": "19.6.1.5",
+    "g10-russian-fop-identify-norm": "19.6.2.5",
+    "g10-russian-fop-dictionary-choice": "19.6.2.7",
+    "g10-russian-fop-normative-stress": "19.6.3.2",
+    "g10-russian-fop-paronyms": "19.6.4.2",
+    "g10-russian-fop-pleonasm": "19.6.4.2",
+    "g10-russian-fop-neutral-style": "19.6.4.3",
+    "g10-russian-fop-idiom-context": "19.6.4.5",
+    "g10-russian-fop-word-formation-step": "19.6.5",
+    "g10-russian-fop-noun-genitive-pl": "19.6.6.3",
+    "g10-russian-fop-compare-forms": "19.6.6.4",
+    "g10-russian-fop-collective-numeral": "19.6.6.5",
+    "g10-russian-fop-pronoun-after-preposition": "19.6.6.6",
+    "g10-russian-fop-verb-imperative-go": "19.6.6.7",
+    "g10-russian-fop-root-alternation": "19.6.7.2",
+    "g10-russian-fop-spelling-prefix": "19.6.7.2",
+    "g10-russian-fop-communication-situation": "19.6.8.2",
+    "g10-russian-fop-public-talk": "19.6.8.4",
+    "g11-russian-fop-borrowings-context": "19.7.1",
+    "g11-russian-fop-word-group-structure": "19.7.3.1",
+    "g11-russian-fop-homogeneous-governance": "19.7.3.2",
+    "g11-russian-fop-punctuation-function": "19.7.4.1",
+    "g11-russian-fop-colon-before-explanation": "19.7.4.2",
+    "g11-russian-fop-stylistic-resources": "19.7.5.1",
+    "g11-russian-fop-colloquial-dialogue": "19.7.5.2",
+    "g11-russian-fop-scientific-abstract": "19.7.5.3",
+    "g11-russian-fop-official-reference": "19.7.5.4",
+    "g11-russian-fop-publicistic-report": "19.7.5.5",
+    "g11-russian-fop-literary-image": "19.7.5.6"
+  },
+  "remaining": "Atomic skills and distinct individual rules require additional authoring and validation. All assignments requiring human assessment are excluded from automated coverage."
+}

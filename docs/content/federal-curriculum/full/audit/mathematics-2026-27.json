@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "subject": "mathematics",
+  "school_year": "2026/27",
+  "status": "crosswalk-only-not-content-acceptance",
+  "scope": "Basic courses 5–11 plus distinct applicable advanced branches for 7–11; sections mapped but requirement-level completeness has not been certified.",
+  "authority": {
+    "ooo": {
+      "order": "Минпросвещения №370 от 18.05.2023, ред. 19.08.2026",
+      "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+      "basicFRP": "https://edsoo.ru/wp-content/uploads/2025/06/05_frp_matematika-5-9-klassy_baza_17062025_itog-na-sajt.pdf",
+      "advancedFRP": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_matematika-5-9_ugl.pdf"
+    },
+    "soo": {
+      "order": "Минпросвещения №371 от 18.05.2023, ред. 19.08.2026",
+      "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+      "basicFRP": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_baz.pdf",
+      "advancedFRP": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_ugl.pdf"
+    }
+  },
+  "base_repository": {
+    "ref": "main baseline (before extended PR #64)",
+    "counts_by_grade": {
+      "5": 16,
+      "6": 16,
+      "7": 29,
+      "8": 16,
+      "9": 16,
+      "10": 0,
+      "11": 0
+    },
+    "note": "Counts of CSV terms, not approved/released coverage. PR #64 already includes basic 10 trigonometry and 11 derivatives."
+  },
+  "basic": [
+    {
+      "grade": 5,
+      "strand": "mathematics",
+      "content_section": "146.4.2",
+      "result_section": "146.4.4.1",
+      "baseline_csv_terms": 16,
+      "editorial_pack": "mathematics-grade5-fractions-measurement.json",
+      "remaining_work": "Натуральные числа, делимость, округление, зависимости и задачи, интерпретация данных, построения, пространственные фигуры; дроби и измерения покрыты выборочно.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 6,
+      "strand": "mathematics",
+      "content_section": "146.4.3",
+      "result_section": "146.4.4.2",
+      "baseline_csv_terms": 16,
+      "editorial_pack": "mathematics-grade6-rates-signed-arithmetic.json",
+      "remaining_work": "НОД/НОК, координатная прямая, буквенные выражения и равенства, обратная пропорциональность, статистические представления, симметрия, геометрические измерения.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 7,
+      "strand": "algebra",
+      "content_section": "146.5.2",
+      "result_section": "146.5.5.1",
+      "baseline_csv_terms": 13,
+      "editorial_pack": "mathematics-grade7-algebraic-models.json",
+      "remaining_work": "Рациональная арифметика, преобразования и разложения, неравенства, графики функций и системы разными способами.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 7,
+      "strand": "geometry",
+      "content_section": "146.6.2",
+      "result_section": "146.6.5.1",
+      "baseline_csv_terms": 10,
+      "editorial_pack": null,
+      "remaining_work": "Параллельность, перпендикулярность, окружность, свойства и доказательства, построения циркулем и линейкой.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 7,
+      "strand": "probability-and-statistics",
+      "content_section": "146.7.2",
+      "result_section": "146.7.5.1",
+      "baseline_csv_terms": 6,
+      "editorial_pack": null,
+      "remaining_work": "Графы и маршруты, круговые диаграммы и графики реальных процессов, статистическая устойчивость.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 8,
+      "strand": "algebra",
+      "content_section": "146.5.3",
+      "result_section": "146.5.5.2",
+      "baseline_csv_terms": 8,
+      "editorial_pack": null,
+      "remaining_work": "Рациональные дроби и ОДЗ, корни и действительные числа, уравнения и неравенства, функции и чтение графиков.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 8,
+      "strand": "geometry",
+      "content_section": "146.6.3",
+      "result_section": "146.6.5.2",
+      "baseline_csv_terms": 8,
+      "editorial_pack": null,
+      "remaining_work": "Признаки фигур, площади, подобие, окружность и практические построения, доказательства.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 8,
+      "strand": "probability-and-statistics",
+      "content_section": "146.7.3",
+      "result_section": "146.7.5.2",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "mathematics-grade8-data-events.json",
+      "remaining_work": "Условная вероятность и деревья, операции и диаграммы множеств, графики и анализ набора; форматы построений требуют отдельной проверки.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 9,
+      "strand": "algebra",
+      "content_section": "146.5.4",
+      "result_section": "146.5.5.3",
+      "baseline_csv_terms": 9,
+      "editorial_pack": null,
+      "remaining_work": "Числовые выражения, уравнения и системы, неравенства, функции, суммы прогрессий и прикладные модели.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 9,
+      "strand": "geometry",
+      "content_section": "146.6.4",
+      "result_section": "146.6.5.3",
+      "baseline_csv_terms": 6,
+      "editorial_pack": null,
+      "remaining_work": "Координаты, векторы, преобразования, углы и соотношения, многоугольники, измерения, доказательства и чертежи.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 9,
+      "strand": "probability-and-statistics",
+      "content_section": "146.7.4",
+      "result_section": "146.7.5.3",
+      "baseline_csv_terms": 1,
+      "editorial_pack": "mathematics-grade9-combinatorics-probability.json",
+      "remaining_work": "Закон больших чисел, дисперсия распределения и числа успехов, построение диаграмм по реальным данным, расширение количества задач.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 10,
+      "strand": "algebra-and-analysis",
+      "content_section": "111.7.2",
+      "result_section": "111.7.4.1",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "PR-64:mathematics-grade10-trigonometry.json",
+      "remaining_work": "Рациональная и иррациональная арифметика, многошаговые уравнения и неравенства, функции, прогрессии, множества и логика.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 10,
+      "strand": "geometry",
+      "content_section": "111.8.2",
+      "result_section": "111.8.4.1",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "mathematics-grade10-solid-geometry.json",
+      "remaining_work": "Сечения методом следов, перпендикулярность и параллельность плоскостей, пространственная симметрия, многогранники и доказательства.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 10,
+      "strand": "probability-and-statistics",
+      "content_section": "111.9.2",
+      "result_section": "111.9.4.1",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "mathematics-grade10-conditional-probability.json",
+      "remaining_work": "Таблицы и диаграммы, дисперсия и стандартное отклонение наборов, дополнительные задачи на сочетания, геометрическое/биномиальное распределения и независимая проверка главы в продукте.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 11,
+      "strand": "algebra-and-analysis",
+      "content_section": "111.7.3",
+      "result_section": "111.7.4.2",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "PR-64:mathematics-grade11-derivatives.json",
+      "remaining_work": "Логарифмы и степени, показатели, уравнения и системы, графики и периодичность, оптимизация, первообразная и интеграл.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 11,
+      "strand": "geometry",
+      "content_section": "111.8.3",
+      "result_section": "111.8.4.2",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "mathematics-grade11-body-rotation-vectors.json",
+      "remaining_work": "Чертежи/сечения тел вращения, шаровые сегменты, координатные уравнения плоскости, доказательства и сложные задачи.",
+      "coverage_percent": null
+    },
+    {
+      "grade": 11,
+      "strand": "probability-and-statistics",
+      "content_section": "111.9.3",
+      "result_section": "111.9.4.2",
+      "baseline_csv_terms": 0,
+      "editorial_pack": "mathematics-grade11-random-variables.json",
+      "remaining_work": "Анализ реальных статистических данных, моделирование плотности и изменение параметров нормального закона, дисперсия геометрического распределения, независимая проверка главы в продукте.",
+      "coverage_percent": null
+    }
+  ],
+  "advanced": [
+    {
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "order": 370,
+      "sections": {
+        "algebra": "147.4",
+        "geometry": "147.5",
+        "probability-and-statistics": "147.6"
+      },
+      "status": "official crosswalk, material not yet authored",
+      "rule": "Do not present as covered by basic. Evidence and chapter exams must be separate."
+    },
+    {
+      "grades": [
+        10,
+        11
+      ],
+      "order": 371,
+      "sections": {
+        "algebra-and-analysis": "112.7",
+        "geometry": "112.8",
+        "probability-and-statistics": "112.9"
+      },
+      "status": "official crosswalk, material not yet authored",
+      "rule": "Level-specific strands; current draft imports for basic alone are not coverage for advanced."
+    }
+  ],
+  "open_formats": [
+    {
+      "kind": "proof",
+      "sample": "Из равенства двух сторон треугольника выведите равенство прилежащих к основанию углов, записав основания каждого шага.",
+      "acceptance": "Открытый ответ: выбор вспомогательного построения; корректный признак равенства; явный вывод об углах. MCQ может проверять отдельный шаг, но не полноценное доказательство."
+    },
+    {
+      "kind": "construction",
+      "sample": "Постройте серединный перпендикуляр к отрезку циркулем и линейкой и объясните, почему он проходит через его середину.",
+      "acceptance": "Проверяются построение и обоснование. Без рисунка и ручной/специализированной оценки результат не закрыт."
+    },
+    {
+      "kind": "graphing",
+      "sample": "Постройте на координатной сетке y=−2x+3 и снимите координаты пересечения с осями.",
+      "acceptance": "Наличие правильного выбора координат не заменяет построение и проверку масштаба/осей."
+    },
+    {
+      "kind": "stereometry",
+      "sample": "Постройте сечение тетраэдра плоскостью через три точки на разных рёбрах методом следов.",
+      "acceptance": "Проверяются корректные пересечения с гранями и обоснование всех сторон сечения."
+    },
+    {
+      "kind": "data-research",
+      "sample": "Соберите измерения, обоснуйте единицы и представьте распределение в таблице и диаграмме.",
+      "acceptance": "Подлинный сбор данных и построение диаграммы требуют отдельного задания. Синтетические MCQ закрывают только отдельные навыки."
+    }
+  ],
+  "validation": {
+    "authoring_note": "All newly generated examples original; keys manually reasoned and calculations independently recomputed. Selected 10 self-contained MCQ per pack; chapter exams not run against product.",
+    "validator": "repository validate_curriculum_editorial.py",
+    "local_result": "9 batches / 90 items structurally accepted",
+    "production": "no import or deployment",
+    "database": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 9,
+  "subject": "physics",
+  "strand": "practice-gaps",
+  "topic_title": "Физика: задачи по разделам",
+  "level": "advanced",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "154.5.1",
+      "154.5.4"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g9-physics-fop-energy-balance-friction",
+      "card": {
+        "title": "Механическая энергия при трении",
+        "definition": "В модели скольжения по горизонтали уменьшение механической энергии равно модулю работы силы сопротивления, если остальные силы работы не совершают."
+      },
+      "question": {
+        "prompt": "Начальная кинетическая энергия скользящего бруска — 18 Дж. На горизонтальном участке длиной 4 м действует неизменная сила трения 3 Н. Какова кинетическая энергия в конце участка?",
+        "options": [
+          "3 Дж",
+          "6 Дж",
+          "12 Дж",
+          "30 Дж"
+        ],
+        "correct_index": 1,
+        "explanation": "Трение совершает работу −3 × 4 = −12 Дж. Кинетическая энергия становится 18 − 12 = 6 Дж."
+      }
+    },
+    {
+      "external_id": "g9-physics-fop-refraction-angle-matching",
+      "card": {
+        "title": "Преломление на границе",
+        "definition": "Для лучей, отсчитанных от нормали, n₁ sin i = n₂ sin r; удобно вычислять неизвестный показатель по измеренным углам."
+      },
+      "question": {
+        "prompt": "Луч идёт из воздуха (n = 1) в прозрачный образец. sin i = 0,60 и sin r = 0,40. Каков показатель преломления образца?",
+        "options": [
+          "0,67",
+          "1,0",
+          "1,5",
+          "2,0"
+        ],
+        "correct_index": 2,
+        "explanation": "n = sin i/sin r = 0,60/0,40 = 1,5."
+      }
+    }
+  ]
+}

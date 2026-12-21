@@ -152,6 +152,32 @@ def validate_drafts(index, numbered, directory, baseline=()):
     return dict(counts)
 
 
+def validate_practice(index, numbered, bundle):
+    require(bundle["schema_version"] == 1 and bundle["school_year"] == index["school_year"]
+            and bundle["stage"] == "draft-practice-not-a-completion-record", "incorrect practice stage")
+    tracks = {(r["subject"], r["grade"], r["level"]): r for r in numbered["tracks"]}
+    ids = set()
+    for row in bundle["items"]:
+        subject, grade, level = row["subject"], row["grade"], row["level"]
+        track = tracks.get((subject, grade, level))
+        uid = row["id"]
+        require(track and re.fullmatch(rf"g{grade}-{subject}-practice-[a-z0-9-]+", uid)
+                and uid not in ids, f"invalid practice ID or track: {uid}")
+        ids.add(uid)
+        kind, section = row["kind"], row["section"]
+        require(kind in KINDS - {"knowledge"} and section in set(track["content"]) | set(track["results"]),
+                f"invalid practice category or source: {uid}")
+        require(row["verification"] == ("teacher-observation" if kind in PRACTICAL else "rubric"),
+                f"incorrect practice verification: {uid}")
+        require(row["requires_regional_edition"] is (kind == "local-study")
+                and (kind != "local-study" or section in track["regional"]), f"incorrect regional practice: {uid}")
+        require(isinstance(row["prompt"], str) and row["prompt"].strip()
+                and isinstance(row["rubric"], list) and len(row["rubric"]) >= 2
+                and all(isinstance(item, str) and item.strip() for item in row["rubric"])
+                and len(set(row["rubric"])) == len(row["rubric"]), f"incomplete practice rubric: {uid}")
+    return len(ids)
+
+
 def baseline_ids():
     ids = set()
     for path in (ROOT / "data").rglob("*.csv"):
@@ -176,6 +202,10 @@ def main(argv=None):
         stats = report(index, reviews)
         stats["numbered_sections"] = validate_numbered(index, numbered)
         stats.update(validate_drafts(index, numbered, args.scope / "drafts", baseline_ids()))
+        practice_path = args.scope / "practice-drafts.json"
+        if practice_path.is_file():
+            practice = json.loads(practice_path.read_text(encoding="utf-8"))
+            stats["draft_practice"] = validate_practice(index, numbered, practice)
         print(json.dumps(stats, sort_keys=True))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
         print(str(error), file=sys.stderr)
