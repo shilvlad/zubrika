@@ -29,7 +29,8 @@ class ScopeTests(unittest.TestCase):
         row = dict(self.example(), subject="mathematics", grade=9, section="146.6.4")
         report(self.scope, [row])
         result = validate_atomic(numbered, inventory, [row])
-        self.assertEqual(result["indexed_requirements"], 33)
+        self.assertEqual(result["indexed_requirements"], sum(len(r["requirements"]) for r in inventory["sections"]))
+        self.assertGreaterEqual(result["indexed_requirements"], 33)
         self.assertEqual(result["requirements_with_reviewed_links"], 0)
 
     def test_review_only_counts_for_exact_requirement_and_skill_type(self):
