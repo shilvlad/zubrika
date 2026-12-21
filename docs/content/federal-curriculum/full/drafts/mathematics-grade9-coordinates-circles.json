@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 9,
+  "subject": "mathematics",
+  "strand": "geometry",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.6.4",
+      "146.6.5.3"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g9-mathematics-coordinates-circles-vector-from-points",
+      "card": {
+        "title": "Координаты вектора",
+        "definition": "Из координат конца вычитают координаты начала."
+      },
+      "question": {
+        "prompt": "A=(−2; 3), B=(4; 1). Найдите координаты AB.",
+        "options": [
+          "(6; −2)",
+          "(−6; 2)",
+          "(2; 4)",
+          "(6; 2)"
+        ],
+        "correct_index": 0,
+        "explanation": "B−A=(4−(−2); 1−3)=(6; −2)."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-vector-length",
+      "card": {
+        "title": "Длина вектора на плоскости",
+        "definition": "Для координат (x; y) длина равна √(x²+y²)."
+      },
+      "question": {
+        "prompt": "Найдите длину вектора (−5; 12).",
+        "options": [
+          "169",
+          "13",
+          "7",
+          "17"
+        ],
+        "correct_index": 1,
+        "explanation": "√(25+144)=13."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-scalar-product",
+      "card": {
+        "title": "Скалярное произведение",
+        "definition": "Суммируют попарные произведения координат."
+      },
+      "question": {
+        "prompt": "Найдите скалярное произведение (3; 4) и (2; −1).",
+        "options": [
+          "−2",
+          "14",
+          "2",
+          "10"
+        ],
+        "correct_index": 2,
+        "explanation": "3·2+4·(−1)=2."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-midpoint",
+      "card": {
+        "title": "Координаты середины отрезка",
+        "definition": "Каждая координата середины — среднее арифметическое соответствующих координат концов."
+      },
+      "question": {
+        "prompt": "Найдите середину отрезка с концами (2; −4) и (8; 6).",
+        "options": [
+          "(10; 2)",
+          "(3; 5)",
+          "(5; −1)",
+          "(5; 1)"
+        ],
+        "correct_index": 3,
+        "explanation": "Получаем ((2+8)/2; (−4+6)/2)=(5; 1)."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-circle-equation",
+      "card": {
+        "title": "Уравнение окружности",
+        "definition": "У окружности с центром (a; b) и радиусом R уравнение (x−a)²+(y−b)²=R²."
+      },
+      "question": {
+        "prompt": "Какой центр у окружности (x−2)²+(y+3)²=25?",
+        "options": [
+          "(2; −3)",
+          "(−2; 3)",
+          "(2; 3)",
+          "(−2; −3)"
+        ],
+        "correct_index": 0,
+        "explanation": "Запишем y+3 как y−(−3), получаем центр (2; −3)."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-cosine-theorem",
+      "card": {
+        "title": "Теорема косинусов",
+        "definition": "Если C — угол между сторонами a,b, то c²=a²+b²−2ab·cos C."
+      },
+      "question": {
+        "prompt": "Две стороны треугольника равны 5 и 7 см, угол между ними 60°. Найдите третью сторону.",
+        "options": [
+          "6 см",
+          "√39 см",
+          "√74 см",
+          "√109 см"
+        ],
+        "correct_index": 1,
+        "explanation": "c²=25+49−70·(1/2)=39."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-arc-length",
+      "card": {
+        "title": "Длина дуги окружности",
+        "definition": "Длина дуги равна длине окружности, умноженной на долю полного оборота."
+      },
+      "question": {
+        "prompt": "Радиус равен 12 см. Найдите длину дуги, соответствующей центральному углу 60°.",
+        "options": [
+          "6π см",
+          "24π см",
+          "4π см",
+          "2π см"
+        ],
+        "correct_index": 2,
+        "explanation": "Доля 60/360=1/6, поэтому 24π/6=4π см."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-sector-area",
+      "card": {
+        "title": "Площадь сектора",
+        "definition": "Площадь сектора равна площади круга, умноженной на долю полного оборота."
+      },
+      "question": {
+        "prompt": "Радиус круга 6 см. Найдите площадь сектора с центральным углом 90°.",
+        "options": [
+          "18π см²",
+          "36π см²",
+          "3π см²",
+          "9π см²"
+        ],
+        "correct_index": 3,
+        "explanation": "Сектор составляет четверть площади круга: 36π/4=9π."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-hexagon",
+      "card": {
+        "title": "Центральный угол правильного многоугольника",
+        "definition": "Соседние вершины правильного n-угольника делят полный угол у центра на n равных частей."
+      },
+      "question": {
+        "prompt": "Найдите угол между радиусами к соседним вершинам правильного шестиугольника.",
+        "options": [
+          "60°",
+          "120°",
+          "30°",
+          "90°"
+        ],
+        "correct_index": 0,
+        "explanation": "Полный оборот 360° делим на 6."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-coordinates-circles-translation",
+      "card": {
+        "title": "Параллельный перенос",
+        "definition": "Перенос на вектор (a; b) преобразует точку (x; y) в (x+a; y+b)."
+      },
+      "question": {
+        "prompt": "Куда переносится точка (−2; 4) при переносе на вектор (5; −3)?",
+        "options": [
+          "(3; 7)",
+          "(3; 1)",
+          "(−7; 7)",
+          "(7; 1)"
+        ],
+        "correct_index": 1,
+        "explanation": "Сложение соответствующих координат даёт (−2+5; 4−3)=(3; 1)."
+      }
+    }
+  ]
+}

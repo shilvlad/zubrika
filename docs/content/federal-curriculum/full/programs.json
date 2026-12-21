@@ -1,0 +1,1128 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "verification": "official-numbered-section-index",
+  "sources": {
+    "33": {
+      "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+      "order": 370,
+      "revision": "2026-08-19",
+      "sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93"
+    },
+    "34": {
+      "url": "https://fgosreestr.edsoo.ru/api/files/foop/34",
+      "order": 371,
+      "revision": "2026-08-19",
+      "sha256": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab"
+    }
+  },
+  "tracks": [
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "152.3",
+          "page": 4862
+        }
+      ],
+      "results": [
+        {
+          "section": "152.8.3",
+          "page": 4881
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "150.3",
+          "page": 4699
+        }
+      ],
+      "results": [
+        {
+          "section": "150.8.3.2",
+          "page": 4734
+        }
+      ],
+      "regional": [
+        {
+          "section": "150.3.4",
+          "page": 4704
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "146.4.2",
+          "page": 4558
+        }
+      ],
+      "results": [
+        {
+          "section": "146.4.4.1",
+          "page": 4561
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "19.6",
+          "page": 23
+        }
+      ],
+      "results": [
+        {
+          "section": "19.11.4",
+          "page": 51
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "152.4",
+          "page": 4864
+        }
+      ],
+      "results": [
+        {
+          "section": "152.8.4",
+          "page": 4883
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "150.4",
+          "page": 4704
+        }
+      ],
+      "results": [
+        {
+          "section": "150.8.3.3",
+          "page": 4736
+        }
+      ],
+      "regional": [
+        {
+          "section": "150.4.3",
+          "page": 4709
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "146.4.3",
+          "page": 4559
+        }
+      ],
+      "results": [
+        {
+          "section": "146.4.4.2",
+          "page": 4563
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "19.7",
+          "page": 30
+        }
+      ],
+      "results": [
+        {
+          "section": "19.11.5",
+          "page": 56
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "152.5",
+          "page": 4866
+        }
+      ],
+      "results": [
+        {
+          "section": "152.8.5",
+          "page": 4885
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "150.5",
+          "page": 4709
+        }
+      ],
+      "results": [
+        {
+          "section": "150.8.3.4",
+          "page": 4738
+        }
+      ],
+      "regional": [
+        {
+          "section": "150.5.3",
+          "page": 4714
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "146.5.2",
+          "page": 4566
+        },
+        {
+          "section": "146.6.2",
+          "page": 4574
+        },
+        {
+          "section": "146.7.2",
+          "page": 4580
+        }
+      ],
+      "results": [
+        {
+          "section": "146.5.5.1",
+          "page": 4569
+        },
+        {
+          "section": "146.6.5.1",
+          "page": 4576
+        },
+        {
+          "section": "146.7.5.1",
+          "page": 4581
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "147.4.2",
+          "page": 4622
+        },
+        {
+          "section": "147.5.2",
+          "page": 4634
+        },
+        {
+          "section": "147.6.2",
+          "page": 4642
+        }
+      ],
+      "results": [
+        {
+          "section": "147.4.5.1",
+          "page": 4627
+        },
+        {
+          "section": "147.5.5.1",
+          "page": 4637
+        },
+        {
+          "section": "147.6.5.1",
+          "page": 4644
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "153.3",
+          "page": 4949
+        }
+      ],
+      "results": [
+        {
+          "section": "153.6.4.1",
+          "page": 4967
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 7,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "154.3",
+          "page": 5007
+        }
+      ],
+      "results": [
+        {
+          "section": "154.6.4.1",
+          "page": 5026
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "19.8",
+          "page": 33
+        }
+      ],
+      "results": [
+        {
+          "section": "19.11.6",
+          "page": 60
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "152.6",
+          "page": 4869
+        }
+      ],
+      "results": [
+        {
+          "section": "152.8.6",
+          "page": 4887
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "150.6",
+          "page": 4715
+        }
+      ],
+      "results": [
+        {
+          "section": "150.8.3.5",
+          "page": 4740
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "146.5.3",
+          "page": 4567
+        },
+        {
+          "section": "146.6.3",
+          "page": 4575
+        },
+        {
+          "section": "146.7.3",
+          "page": 4580
+        }
+      ],
+      "results": [
+        {
+          "section": "146.5.5.2",
+          "page": 4571
+        },
+        {
+          "section": "146.6.5.2",
+          "page": 4577
+        },
+        {
+          "section": "146.7.5.2",
+          "page": 4581
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 8,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "147.4.3",
+          "page": 4624
+        },
+        {
+          "section": "147.5.3",
+          "page": 4635
+        },
+        {
+          "section": "147.6.3",
+          "page": 4643
+        }
+      ],
+      "results": [
+        {
+          "section": "147.4.5.2",
+          "page": 4629
+        },
+        {
+          "section": "147.5.5.2",
+          "page": 4639
+        },
+        {
+          "section": "147.6.5.2",
+          "page": 4644
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "153.4",
+          "page": 4952
+        }
+      ],
+      "results": [
+        {
+          "section": "153.6.4.2",
+          "page": 4969
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 8,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "154.4",
+          "page": 5011
+        }
+      ],
+      "results": [
+        {
+          "section": "154.6.4.2",
+          "page": 5029
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "19.9",
+          "page": 37
+        }
+      ],
+      "results": [
+        {
+          "section": "19.11.7",
+          "page": 66
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "152.7",
+          "page": 4873
+        }
+      ],
+      "results": [
+        {
+          "section": "152.8.7",
+          "page": 4889
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 9,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "150.7",
+          "page": 4722
+        }
+      ],
+      "results": [
+        {
+          "section": "150.8.3.6",
+          "page": 4741
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "146.5.4",
+          "page": 4568
+        },
+        {
+          "section": "146.6.4",
+          "page": 4575
+        },
+        {
+          "section": "146.7.4",
+          "page": 4580
+        }
+      ],
+      "results": [
+        {
+          "section": "146.5.5.3",
+          "page": 4572
+        },
+        {
+          "section": "146.6.5.3",
+          "page": 4577
+        },
+        {
+          "section": "146.7.5.3",
+          "page": 4582
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 9,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "147.4.4",
+          "page": 4625
+        },
+        {
+          "section": "147.5.4",
+          "page": 4636
+        },
+        {
+          "section": "147.6.4",
+          "page": 4643
+        }
+      ],
+      "results": [
+        {
+          "section": "147.4.5.3",
+          "page": 4631
+        },
+        {
+          "section": "147.5.5.3",
+          "page": 4639
+        },
+        {
+          "section": "147.6.5.3",
+          "page": 4645
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "153.5",
+          "page": 4957
+        }
+      ],
+      "results": [
+        {
+          "section": "153.6.4.3",
+          "page": 4971
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 9,
+      "level": "advanced",
+      "source": "33",
+      "content": [
+        {
+          "section": "154.5",
+          "page": 5016
+        }
+      ],
+      "results": [
+        {
+          "section": "154.6.4.3",
+          "page": 5032
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "source": "33",
+      "content": [
+        {
+          "section": "19.10",
+          "page": 41
+        }
+      ],
+      "results": [
+        {
+          "section": "19.11.8",
+          "page": 69
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "125.3",
+          "page": 3064
+        }
+      ],
+      "results": [
+        {
+          "section": "125.5.3",
+          "page": 3076
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 10,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "126.4",
+          "page": 3122
+        }
+      ],
+      "results": [
+        {
+          "section": "126.3.3.1",
+          "page": 3111
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "121.3",
+          "page": 2835
+        }
+      ],
+      "results": [
+        {
+          "section": "121.5.5",
+          "page": 2851
+        }
+      ],
+      "regional": [
+        {
+          "section": "121.3.3",
+          "page": 2838
+        },
+        {
+          "section": "121.3.4.3",
+          "page": 2839
+        },
+        {
+          "section": "121.3.5.5",
+          "page": 2840
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 10,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "122.6",
+          "page": 2908
+        }
+      ],
+      "results": [
+        {
+          "section": "122.9.6",
+          "page": 2940
+        }
+      ],
+      "regional": [
+        {
+          "section": "122.6.2.2.6",
+          "page": 2914
+        },
+        {
+          "section": "122.6.2.3.5",
+          "page": 2917
+        },
+        {
+          "section": "122.6.2.4.5",
+          "page": 2919
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "111.7.2",
+          "page": 2467
+        },
+        {
+          "section": "111.8.2",
+          "page": 2474
+        },
+        {
+          "section": "111.9.2",
+          "page": 2480
+        }
+      ],
+      "results": [
+        {
+          "section": "111.7.4.1",
+          "page": 2469
+        },
+        {
+          "section": "111.8.4.1",
+          "page": 2476
+        },
+        {
+          "section": "111.9.4.1",
+          "page": 2481
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "112.7.2",
+          "page": 2511
+        },
+        {
+          "section": "112.8.2",
+          "page": 2520
+        },
+        {
+          "section": "112.9.2",
+          "page": 2526
+        }
+      ],
+      "results": [
+        {
+          "section": "112.7.4.1",
+          "page": 2515
+        },
+        {
+          "section": "112.8.4",
+          "page": 2522
+        },
+        {
+          "section": "112.9.4",
+          "page": 2527
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 10,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "115.6",
+          "page": 2585
+        }
+      ],
+      "results": [
+        {
+          "section": "115.8.4",
+          "page": 2606
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "116.6",
+          "page": 2631
+        }
+      ],
+      "results": [
+        {
+          "section": "116.8.4",
+          "page": 2661
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "19.6",
+          "page": 23
+        }
+      ],
+      "results": [
+        {
+          "section": "19.8.5",
+          "page": 34
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "125.4",
+          "page": 3068
+        }
+      ],
+      "results": [
+        {
+          "section": "125.5.4",
+          "page": 3079
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "geography",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "126.5",
+          "page": 3141
+        }
+      ],
+      "results": [
+        {
+          "section": "126.3.3.2",
+          "page": 3118
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "121.4",
+          "page": 2840
+        }
+      ],
+      "results": [
+        {
+          "section": "121.5.6",
+          "page": 2858
+        }
+      ],
+      "regional": [
+        {
+          "section": "121.4.2.2.2",
+          "page": 2845
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "122.7",
+          "page": 2919
+        },
+        {
+          "section": "122.8",
+          "page": 2930
+        }
+      ],
+      "results": [
+        {
+          "section": "122.9.7",
+          "page": 2943
+        },
+        {
+          "section": "122.9.8",
+          "page": 2947
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "111.7.3",
+          "page": 2468
+        },
+        {
+          "section": "111.8.3",
+          "page": 2475
+        },
+        {
+          "section": "111.9.3",
+          "page": 2480
+        }
+      ],
+      "results": [
+        {
+          "section": "111.7.4.2",
+          "page": 2471
+        },
+        {
+          "section": "111.8.4.2",
+          "page": 2478
+        },
+        {
+          "section": "111.9.4.2",
+          "page": 2481
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "mathematics",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "112.7.3",
+          "page": 2513
+        },
+        {
+          "section": "112.8.3",
+          "page": 2522
+        },
+        {
+          "section": "112.9.3",
+          "page": 2527
+        }
+      ],
+      "results": [
+        {
+          "section": "112.7.4.2",
+          "page": 2517
+        },
+        {
+          "section": "112.8.5",
+          "page": 2523
+        },
+        {
+          "section": "112.9.5",
+          "page": 2528
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 11,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "115.7",
+          "page": 2593
+        }
+      ],
+      "results": [
+        {
+          "section": "115.8.5",
+          "page": 2608
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "physics",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "content": [
+        {
+          "section": "116.7",
+          "page": 2645
+        }
+      ],
+      "results": [
+        {
+          "section": "116.8.5",
+          "page": 2663
+        }
+      ],
+      "regional": []
+    },
+    {
+      "subject": "russian",
+      "grade": 11,
+      "level": "basic",
+      "source": "34",
+      "content": [
+        {
+          "section": "19.7",
+          "page": 26
+        }
+      ],
+      "results": [
+        {
+          "section": "19.8.6",
+          "page": 38
+        }
+      ],
+      "regional": []
+    }
+  ]
+}

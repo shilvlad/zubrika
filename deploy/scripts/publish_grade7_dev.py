@@ -5,6 +5,7 @@ from sqlalchemy import select, delete, text
 from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.import_csv import load_bundle, apply
+from app.modules.content.scope import BASIC_SCOPE
 from app.modules.content.models import Curriculum, Topic, TopicCurriculum, Subject
 from app.modules.content.service import catalog_items, catalog_topics
 
@@ -38,6 +39,7 @@ try:
         detached = 0
         if old:
             detached = db.execute(delete(TopicCurriculum).where(TopicCurriculum.topic_id.in_(old),
+                TopicCurriculum.scope_code==BASIC_SCOPE,
                 TopicCurriculum.curriculum_id == curriculum.id, TopicCurriculum.grade_id == 7)).rowcount
         visible = {r["external_id"] for r in catalog_items(db,"history",7,None,None,0)}
         visible_topics = {r["code"] for r in catalog_topics(db,"history",7)["topics"]}

@@ -142,9 +142,34 @@ jobs:
             -e POSTGRES_PASSWORD -e PYTHONPATH=/app -e MVP_RUNTIME_DIR=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
               alembic upgrade head
               python /repo/deploy/scripts/validate_curriculum_editorial.py
+              python /repo/deploy/scripts/validate_fop_scope.py
+              python /repo/deploy/scripts/sync_open_practice_sections.py --check
+              python -m unittest discover -s /repo/deploy/scripts -p test_fop_scope.py
               python -m unittest discover -s /repo/deploy/scripts -p test_curriculum_editorial.py
               python /repo/deploy/scripts/smoke_curriculum_editorial_db.py
               python /repo/deploy/scripts/smoke_curriculum_mvp.py
+            '
+      - name: Test additive approved curriculum publication on clean PostgreSQL
+        run: |
+          set -euo pipefail
+          db_id="$(docker compose ps -q db)"
+          docker compose exec -T db createdb -U zubrika zubrika_editorial_approved_ci
+          docker run --rm --network "container:$db_id" -e APP_ENV=local \
+            -e DB_HOST=127.0.0.1 -e DB_USER=zubrika -e DB_NAME=zubrika_editorial_approved_ci \
+            -e POSTGRES_PASSWORD -e PYTHONPATH=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
+              alembic upgrade head
+              python /repo/deploy/scripts/test_curriculum_approved_db.py
+            '
+      - name: Test the approved open practice catalog on clean PostgreSQL
+        run: |
+          set -euo pipefail
+          db_id="$(docker compose ps -q db)"
+          docker compose exec -T db createdb -U zubrika zubrika_editorial_practice_ci
+          docker run --rm --network "container:$db_id" -e APP_ENV=local \
+            -e DB_HOST=127.0.0.1 -e DB_USER=zubrika -e DB_NAME=zubrika_editorial_practice_ci \
+            -e POSTGRES_PASSWORD -e PYTHONPATH=/app -v "$PWD:/repo:ro" "$BACKEND_IMAGE" sh -euc '
+              alembic upgrade head
+              python /repo/deploy/scripts/test_open_practice_db.py
             '
       - name: Test transactional CSV import on isolated DB
         run: docker compose run --rm --no-deps -T backend python - < deploy/scripts/test_content_import.py

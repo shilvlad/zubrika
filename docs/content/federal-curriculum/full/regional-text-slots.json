@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "unnumbered-regional-slots",
+  "entries": [
+    {
+      "id": "g11-history-advanced-local-1",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.2.1",
+      "page": 2923,
+      "period": "1945 – начало 1950-х"
+    },
+    {
+      "id": "g11-history-advanced-local-2",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.2.2",
+      "page": 2924,
+      "period": "1953–1964"
+    },
+    {
+      "id": "g11-history-advanced-local-3",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.2.3",
+      "page": 2925,
+      "period": "1964–1985"
+    },
+    {
+      "id": "g11-history-advanced-local-4",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.2.4",
+      "page": 2926,
+      "period": "1985–1991"
+    },
+    {
+      "id": "g11-history-advanced-local-5",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.3.1",
+      "page": 2928,
+      "period": "1992–1999"
+    },
+    {
+      "id": "g11-history-advanced-local-6",
+      "subject": "history",
+      "grade": 11,
+      "level": "advanced",
+      "source": "34",
+      "parent_section": "122.7.2.3.2",
+      "page": 2930,
+      "period": "2000 – начало 2020-х"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 11,
+  "subject": "mathematics",
+  "strand": "geometry",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "111.8.3.1",
+      "111.8.3.2"
+    ],
+    "supporting_pages": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_baz.pdf#page=33"
+  },
+  "items": [
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-cylinder-volume",
+      "card": {
+        "title": "Объём цилиндра",
+        "definition": "У прямого цилиндра объём равен πr²h, где r — радиус основания, h — высота."
+      },
+      "question": {
+        "prompt": "Радиус основания цилиндра 3 см, высота 5 см. Найдите объём.",
+        "options": [
+          "45π см³",
+          "15π см³",
+          "30π см³",
+          "25π см³"
+        ],
+        "correct_index": 0,
+        "explanation": "9π·5=45π см³."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-cylinder-lateral",
+      "card": {
+        "title": "Боковая площадь цилиндра",
+        "definition": "Развёртка боковой поверхности прямого цилиндра — прямоугольник со сторонами 2πr и h."
+      },
+      "question": {
+        "prompt": "Радиус цилиндра 4 см, высота 7 см. Найдите боковую площадь.",
+        "options": [
+          "88π см²",
+          "56π см²",
+          "28π см²",
+          "112π см²"
+        ],
+        "correct_index": 1,
+        "explanation": "Длина окружности основания 8π см; умножаем на 7 см. Основания не включаем."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-cone-volume",
+      "card": {
+        "title": "Объём конуса",
+        "definition": "Объём — треть произведения площади круглого основания на перпендикулярную высоту."
+      },
+      "question": {
+        "prompt": "У конуса радиус 4 см и высота 9 см. Каков его объём?",
+        "options": [
+          "36π см³",
+          "12π см³",
+          "48π см³",
+          "144π см³"
+        ],
+        "correct_index": 2,
+        "explanation": "π·4²·9/3=48π см³."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-cone-slant",
+      "card": {
+        "title": "Образующая прямого конуса",
+        "definition": "Образующая соединяет вершину с точкой окружности основания. Её длина равна √(r²+h²)."
+      },
+      "question": {
+        "prompt": "Радиус прямого конуса 3 см, высота 4 см. Найдите длину образующей.",
+        "options": [
+          "7 см",
+          "1 см",
+          "25 см",
+          "5 см"
+        ],
+        "correct_index": 3,
+        "explanation": "Радиус и высота — перпендикулярные катеты: √(9+16)=5 см."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-sphere-area",
+      "card": {
+        "title": "Площадь сферы",
+        "definition": "Площадь поверхности сферы радиуса R равна 4πR²."
+      },
+      "question": {
+        "prompt": "Радиус сферы 3 см. Найдите её площадь.",
+        "options": [
+          "36π см²",
+          "9π см²",
+          "12π см²",
+          "27π см²"
+        ],
+        "correct_index": 0,
+        "explanation": "4π·9=36π см²."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-ball-volume",
+      "card": {
+        "title": "Объём шара",
+        "definition": "У шара радиуса R объём равен 4πR³/3."
+      },
+      "question": {
+        "prompt": "Радиус шара 6 см. Найдите объём.",
+        "options": [
+          "72π см³",
+          "288π см³",
+          "216π см³",
+          "144π см³"
+        ],
+        "correct_index": 1,
+        "explanation": "4π·216/3=288π см³."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-sphere-section",
+      "card": {
+        "title": "Плоское сечение шара",
+        "definition": "Если плоскость находится на расстоянии d<R от центра шара, радиус круга сечения равен √(R²−d²)."
+      },
+      "question": {
+        "prompt": "Радиус шара 13 см. Плоскость проходит на расстоянии 5 см от центра. Каков радиус сечения?",
+        "options": [
+          "13 см",
+          "18 см",
+          "12 см",
+          "8 см"
+        ],
+        "correct_index": 2,
+        "explanation": "Радиус шара — гипотенуза: √(169−25)=12 см."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-vector-norm",
+      "card": {
+        "title": "Длина вектора в пространстве",
+        "definition": "Для вектора (x; y; z) длина равна √(x²+y²+z²)."
+      },
+      "question": {
+        "prompt": "Найдите длину вектора (1; −2; 2).",
+        "options": [
+          "5",
+          "9",
+          "1",
+          "3"
+        ],
+        "correct_index": 3,
+        "explanation": "Квадраты координат 1, 4 и 4 дают 9; √9=3."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-vector-dot",
+      "card": {
+        "title": "Скалярное произведение в пространстве",
+        "definition": "Скалярное произведение равно сумме попарных произведений координат."
+      },
+      "question": {
+        "prompt": "Посчитайте скалярное произведение (2; −3; 0) и (3; 2; 8).",
+        "options": [
+          "0",
+          "12",
+          "−12",
+          "16"
+        ],
+        "correct_index": 0,
+        "explanation": "2·3+(−3)·2+0·8=0."
+      }
+    },
+    {
+      "external_id": "g11-mathematics-body-rotation-vectors-vector-points",
+      "card": {
+        "title": "Координаты вектора по двум точкам",
+        "definition": "Чтобы получить координаты вектора AB, из координат конца B вычитают координаты начала A."
+      },
+      "question": {
+        "prompt": "A=(1; 1; 4), B=(5; 3; 1). Найдите координаты AB.",
+        "options": [
+          "(4; 2; 3)",
+          "(4; 2; −3)",
+          "(−4; −2; 3)",
+          "(6; 4; 5)"
+        ],
+        "correct_index": 1,
+        "explanation": "B−A=(5−1; 3−1; 1−4)."
+      }
+    }
+  ]
+}

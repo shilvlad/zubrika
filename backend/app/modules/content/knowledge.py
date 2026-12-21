@@ -4,6 +4,7 @@ from sqlalchemy import (Table, Column, Uuid, String, Text, SmallInteger, Integer
     DateTime, ForeignKey, ForeignKeyConstraint, UniqueConstraint, CheckConstraint, Index, func)
 from sqlalchemy.dialects.postgresql import JSONB
 from app.db import Base
+from app.modules.content.scope import BASIC_SCOPE, SCOPE_CHECK_SQL, SCOPE_LENGTH
 
 m = Base.metadata
 schema = "content"
@@ -53,7 +54,9 @@ item_topics = table("knowledge_item_topics",
 Index("ix_item_topics_topic",item_topics.c.topic_id)
 item_grades = table("knowledge_item_grades",fk("knowledge_item_id","knowledge_items.id",True),
     fk("curriculum_id","curricula.id",True),
-    Column("grade_id",SmallInteger,ForeignKey("content.grades.id"),primary_key=True))
+    Column("grade_id",SmallInteger,ForeignKey("content.grades.id"),primary_key=True),
+    Column("scope_code",String(SCOPE_LENGTH),primary_key=True,server_default=BASIC_SCOPE),
+    CheckConstraint(SCOPE_CHECK_SQL,name="ck_item_grades_scope_code"))
 Index("ix_item_grades_curriculum_grade",item_grades.c.curriculum_id,item_grades.c.grade_id)
 item_sources = table("knowledge_item_sources",fk("knowledge_item_id","knowledge_items.id",True),
     fk("source_id","sources.id",True),Column("locator",Text,nullable=False))

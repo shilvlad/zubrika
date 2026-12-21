@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 10,
+  "subject": "mathematics",
+  "strand": "probability-and-statistics",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/34",
+    "sections": [
+      "111.9.2",
+      "111.9.4.1"
+    ],
+    "supporting_pages": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_matematika_10_11_baz.pdf#page=57"
+  },
+  "items": [
+    {
+      "external_id": "g10-mathematics-conditional-probability-conditional",
+      "card": {
+        "title": "Условная вероятность",
+        "definition": "Если известно событие B с положительной вероятностью, P(A при B)=P(A∩B)/P(B)."
+      },
+      "question": {
+        "prompt": "Среди 10 журналов шесть новые, и среди новых два посвящены науке. Выбранный журнал оказался новым. Какова вероятность, что он о науке, если выбор внутри новых равномерен?",
+        "options": [
+          "1/3",
+          "1/5",
+          "3/5",
+          "2/5"
+        ],
+        "correct_index": 0,
+        "explanation": "После получения условия остаётся шесть новых журналов, два из них подходят."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-tree-product",
+      "card": {
+        "title": "Вероятность пути дерева",
+        "definition": "Вероятность пути равна произведению вероятностей его шагов с учётом уже пройденных ветвей."
+      },
+      "question": {
+        "prompt": "В коробке три красных и два синих карандаша. Случайно берут два без возвращения. Какова вероятность сначала красного, затем синего?",
+        "options": [
+          "2/5",
+          "3/10",
+          "6/25",
+          "1/2"
+        ],
+        "correct_index": 1,
+        "explanation": "Вероятности шагов 3/5 и 2/4; произведение 3/10."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-total-probability",
+      "card": {
+        "title": "Формула полной вероятности",
+        "definition": "Сложите вероятности взаимно исключающих путей к одному событию."
+      },
+      "question": {
+        "prompt": "Поставщик A даёт 3/4 деталей, из них брак 1%; поставщик B даёт остальные, из них брак 5%. Найдите вероятность брака случайной детали.",
+        "options": [
+          "3%",
+          "5%",
+          "2%",
+          "1%"
+        ],
+        "correct_index": 2,
+        "explanation": "0,75·0,01+0,25·0,05=0,02."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-independent",
+      "card": {
+        "title": "Независимые события",
+        "definition": "Для независимых A и B вероятность их совместного наступления равна P(A)·P(B)."
+      },
+      "question": {
+        "prompt": "Два прибора независимы. Вероятности их сбоев 0,1 и 0,2. Какова вероятность одновременного сбоя?",
+        "options": [
+          "0,3",
+          "0,1",
+          "0,28",
+          "0,02"
+        ],
+        "correct_index": 3,
+        "explanation": "Перемножаем: 0,1·0,2=0,02."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-union",
+      "card": {
+        "title": "Сложение вероятностей",
+        "definition": "Вероятность объединения равна сумме вероятностей минус вероятность пересечения."
+      },
+      "question": {
+        "prompt": "P(A)=0,4; P(B)=0,5; P(A∩B)=0,2. Найдите P(A∪B).",
+        "options": [
+          "0,7",
+          "0,9",
+          "0,2",
+          "0,1"
+        ],
+        "correct_index": 0,
+        "explanation": "0,4+0,5−0,2=0,7."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-choose",
+      "card": {
+        "title": "Число сочетаний",
+        "definition": "C(n,k) считает неупорядоченные выборы k элементов из n различных элементов."
+      },
+      "question": {
+        "prompt": "В зале 5 разных мест. Два отмечают для резерва без назначения ролей. Сколько вариантов?",
+        "options": [
+          "25",
+          "10",
+          "20",
+          "5"
+        ],
+        "correct_index": 1,
+        "explanation": "5·4/2=10."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-binomial",
+      "card": {
+        "title": "Бином Ньютона",
+        "definition": "Коэффициент при a²b² в (a+b)⁴ равен C(4,2)."
+      },
+      "question": {
+        "prompt": "Сколько раз возникает произведение a²b², когда раскрывают (a+b)⁴ выбором по одному слагаемому из каждой скобки?",
+        "options": [
+          "8",
+          "16",
+          "6",
+          "4"
+        ],
+        "correct_index": 2,
+        "explanation": "Выбираем две скобки для a из четырёх: 4·3/2=6."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-first-success",
+      "card": {
+        "title": "Серия до первого успеха",
+        "definition": "До первого успеха в k-м испытании должны произойти k−1 неудач, затем успех."
+      },
+      "question": {
+        "prompt": "В независимых испытаниях шанс успеха 0,2. Найдите вероятность первого успеха на второй попытке.",
+        "options": [
+          "0,2",
+          "0,04",
+          "0,8",
+          "0,16"
+        ],
+        "correct_index": 3,
+        "explanation": "Сначала неудача 0,8, затем успех 0,2; произведение 0,16."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-bernoulli",
+      "card": {
+        "title": "Успехи в серии Бернулли",
+        "definition": "Для ровно k успехов умножьте вероятность одного расположения на число возможных расположений."
+      },
+      "question": {
+        "prompt": "Три независимых опыта имеют шанс успеха 0,2 каждый. Найдите вероятность ровно одного успеха.",
+        "options": [
+          "0,384",
+          "0,128",
+          "0,096",
+          "0,488"
+        ],
+        "correct_index": 0,
+        "explanation": "Три позиции первого и единственного успеха: 3·0,2·0,8²=0,384."
+      }
+    },
+    {
+      "external_id": "g10-mathematics-conditional-probability-distribution",
+      "card": {
+        "title": "Распределение дискретной величины",
+        "definition": "Перечень всех значений и их вероятностей должен давать суммарную вероятность 1."
+      },
+      "question": {
+        "prompt": "Величина X принимает только значения 0, 1, 2. P(X=0)=0,25; P(X=1)=0,5. Найдите P(X=2).",
+        "options": [
+          "0,125",
+          "0,25",
+          "0,5",
+          "0,75"
+        ],
+        "correct_index": 1,
+        "explanation": "1−0,25−0,5=0,25."
+      }
+    }
+  ]
+}

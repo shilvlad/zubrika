@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 9,
+  "subject": "mathematics",
+  "strand": "probability-and-statistics",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.7.4",
+      "146.7.5.3"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-factorial",
+      "card": {
+        "title": "Факториал",
+        "definition": "n! для натурального n — произведение целых чисел от 1 до n, причём 0! = 1."
+      },
+      "question": {
+        "prompt": "Вычислите 4! / 2!.",
+        "options": [
+          "12",
+          "2",
+          "8",
+          "24"
+        ],
+        "correct_index": 0,
+        "explanation": "Сократив общие множители, получаем 4·3=12."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-permutations",
+      "card": {
+        "title": "Перестановки различных объектов",
+        "definition": "n различных объектов можно упорядочить n! способами."
+      },
+      "question": {
+        "prompt": "Сколькими способами можно расставить 5 разных книг на полке?",
+        "options": [
+          "10",
+          "120",
+          "25",
+          "60"
+        ],
+        "correct_index": 1,
+        "explanation": "Вариантов последовательно 5, 4, 3, 2, 1; произведение 120."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-combinations",
+      "card": {
+        "title": "Сочетания",
+        "definition": "Число выборов k разных элементов из n без учёта порядка обозначают C(n,k)."
+      },
+      "question": {
+        "prompt": "Из четырёх игроков выбирают двух в одну команду без распределения ролей. Сколько пар?",
+        "options": [
+          "4",
+          "8",
+          "6",
+          "12"
+        ],
+        "correct_index": 2,
+        "explanation": "Упорядоченных выборов 4·3, каждую пару посчитали дважды."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-pascal",
+      "card": {
+        "title": "Правило треугольника Паскаля",
+        "definition": "Внутреннее число равно сумме двух чисел предыдущей строки непосредственно над ним."
+      },
+      "question": {
+        "prompt": "Какое третье число слева в строке после 1, 4, 6, 4, 1?",
+        "options": [
+          "6",
+          "8",
+          "15",
+          "10"
+        ],
+        "correct_index": 3,
+        "explanation": "Третьему числу новой строки соответствуют 4 и 6."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-geometric-length",
+      "card": {
+        "title": "Геометрическая вероятность на отрезке",
+        "definition": "При равномерном выборе вероятность попасть в часть отрезка равна отношению длин."
+      },
+      "question": {
+        "prompt": "Равномерно выбирают число на отрезке от 0 до 20. Какова вероятность попасть между 4 и 9?",
+        "options": [
+          "1/4",
+          "1/5",
+          "9/20",
+          "3/4"
+        ],
+        "correct_index": 0,
+        "explanation": "Длина части 9−4=5, общая длина 20; 5/20=1/4."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-geometric-area",
+      "card": {
+        "title": "Геометрическая вероятность по площади",
+        "definition": "При равномерном выборе точки вероятность попасть в часть фигуры равна отношению площадей."
+      },
+      "question": {
+        "prompt": "Из квадрата 8×8 см равномерно выбирают точку. Какова вероятность попасть во внутренний прямоугольник 2×4 см?",
+        "options": [
+          "7/8",
+          "1/8",
+          "1/4",
+          "1/2"
+        ],
+        "correct_index": 1,
+        "explanation": "Площади 8 и 64 см² дают отношение 1/8."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-first-success",
+      "card": {
+        "title": "Первый успех",
+        "definition": "В независимых испытаниях первый успех на k-м шаге означает k−1 неудач, затем успех."
+      },
+      "question": {
+        "prompt": "Какова вероятность, что первый орёл появится на третьем независимом броске правильной монеты?",
+        "options": [
+          "3/8",
+          "1/4",
+          "1/8",
+          "1/2"
+        ],
+        "correct_index": 2,
+        "explanation": "Нужна цепочка РРО: произведение вероятностей равно 1/8."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-bernoulli-count",
+      "card": {
+        "title": "Ровно k успехов",
+        "definition": "Учитывают число способов расставить успехи и вероятность каждой такой последовательности."
+      },
+      "question": {
+        "prompt": "В трёх независимых испытаниях вероятность успеха 1/2. Какова вероятность ровно двух успехов?",
+        "options": [
+          "1/8",
+          "1/2",
+          "3/4",
+          "3/8"
+        ],
+        "correct_index": 3,
+        "explanation": "Три позиции единственной неудачи, каждая цепочка имеет вероятность 1/8."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-expectation",
+      "card": {
+        "title": "Математическое ожидание",
+        "definition": "Для конечного распределения это сумма произведений значений на их вероятности."
+      },
+      "question": {
+        "prompt": "Величина равна 0 с вероятностью 3/4 и 8 с вероятностью 1/4. Найдите математическое ожидание.",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correct_index": 0,
+        "explanation": "0·(3/4)+8·(1/4)=2."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-combinatorics-probability-expected-count",
+      "card": {
+        "title": "Ожидание числа успехов",
+        "definition": "При n независимых испытаниях с вероятностью успеха p среднее теоретическое число успехов равно np."
+      },
+      "question": {
+        "prompt": "Повторяют опыт 20 раз. Вероятность успеха 0,3 в каждом испытании. Каково ожидаемое число успехов?",
+        "options": [
+          "20",
+          "6",
+          "3",
+          "14"
+        ],
+        "correct_index": 1,
+        "explanation": "20·0,3=6. Это не гарантия ровно шести."
+      }
+    }
+  ]
+}

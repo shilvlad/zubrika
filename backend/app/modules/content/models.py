@@ -4,6 +4,7 @@ from uuid import UUID, uuid4
 from sqlalchemy import Boolean, CheckConstraint, DateTime, ForeignKey, ForeignKeyConstraint, Integer, SmallInteger, String, Text, UniqueConstraint, func, text, Index
 from sqlalchemy.orm import Mapped, mapped_column
 from app.db import Base
+from app.modules.content.scope import BASIC_SCOPE, SCOPE_CHECK_SQL, SCOPE_LENGTH
 
 
 class Subject(Base):
@@ -69,7 +70,12 @@ class Topic(Base):
 
 class TopicCurriculum(Base):
     __tablename__ = "topic_curricula"
-    __table_args__ = (Index("ix_topic_curriculum_grade", "curriculum_id", "grade_id"), {"schema": "content"})
+    __table_args__ = (
+        CheckConstraint(SCOPE_CHECK_SQL, name="ck_topic_curricula_scope_code"),
+        Index("ix_topic_curriculum_grade", "curriculum_id", "grade_id"),
+        {"schema": "content"},
+    )
     topic_id: Mapped[UUID] = mapped_column(ForeignKey("content.topics.id", ondelete="CASCADE"), primary_key=True)
     curriculum_id: Mapped[UUID] = mapped_column(ForeignKey("content.curricula.id"), primary_key=True)
     grade_id: Mapped[int] = mapped_column(SmallInteger, ForeignKey("content.grades.id"), primary_key=True)
+    scope_code: Mapped[str] = mapped_column(String(SCOPE_LENGTH), primary_key=True, server_default=BASIC_SCOPE)

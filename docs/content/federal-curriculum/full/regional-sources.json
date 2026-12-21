@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_year": "2026/27",
+  "stage": "regional-reference-inventory-not-publication",
+  "entries": [
+    {
+      "id": "ru-sve-iro-2025-g5",
+      "scope": "region-ru-sve",
+      "name": "Свердловская область",
+      "grade": 5,
+      "section": "150.3.4",
+      "edition_year": 2025,
+      "source_type": "local-teacher-guide",
+      "authority": "Институт развития образования Свердловской области",
+      "index_url": "https://www.irro.ru/iro/dep/kaf/ond/metodmat/",
+      "edition_url": "https://www.irro.ru/up/kaf-ond/metmat/istoriya-kraya-5.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "ru-sve-iro-2025-g6",
+      "scope": "region-ru-sve",
+      "name": "Свердловская область",
+      "grade": 6,
+      "section": "150.4.3",
+      "edition_year": 2025,
+      "source_type": "local-teacher-guide",
+      "authority": "Институт развития образования Свердловской области",
+      "index_url": "https://www.irro.ru/iro/dep/kaf/ond/metodmat/",
+      "edition_url": "https://www.irro.ru/up/kaf-ond/metmat/istoriya-kraya-6.pdf",
+      "status": "editorial-reference"
+    },
+    {
+      "id": "ru-sve-iro-2025-g7",
+      "scope": "region-ru-sve",
+      "name": "Свердловская область",
+      "grade": 7,
+      "section": "150.5.3",
+      "edition_year": 2025,
+      "source_type": "local-teacher-guide",
+      "authority": "Институт развития образования Свердловской области",
+      "index_url": "https://www.irro.ru/iro/dep/kaf/ond/metodmat/",
+      "edition_url": "https://www.irro.ru/up/kaf-ond/metmat/istoriya-kraya-7.pdf",
+      "status": "editorial-reference"
+    }
+  ]
+}

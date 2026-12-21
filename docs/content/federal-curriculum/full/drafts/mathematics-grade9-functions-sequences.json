@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 9,
+  "subject": "mathematics",
+  "strand": "algebra",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.5.4",
+      "146.5.5.3"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g9-mathematics-functions-sequences-quadratic-axis",
+      "card": {
+        "title": "Ось симметрии параболы",
+        "definition": "Для y=ax²+bx+c, a≠0, ось симметрии задаётся x=−b/(2a)."
+      },
+      "question": {
+        "prompt": "Найдите ось симметрии графика y=2x²−8x+3.",
+        "options": [
+          "x=2",
+          "x=−2",
+          "x=4",
+          "x=−4"
+        ],
+        "correct_index": 0,
+        "explanation": "−(−8)/(2·2)=2."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-quadratic-minimum",
+      "card": {
+        "title": "Минимум квадратичной функции",
+        "definition": "Если a>0, минимум квадратичной функции достигается в вершине параболы."
+      },
+      "question": {
+        "prompt": "У функции y=(x−4)²−5 найдите наименьшее значение.",
+        "options": [
+          "5",
+          "−5",
+          "0",
+          "4"
+        ],
+        "correct_index": 1,
+        "explanation": "Квадрат наименьший при x=4, тогда y=−5."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-quadratic-sign",
+      "card": {
+        "title": "Знак квадратичного трёхчлена",
+        "definition": "Для двух различных корней и положительного старшего коэффициента трёхчлен отрицателен только между корнями."
+      },
+      "question": {
+        "prompt": "Где (x−1)(x−4)<0?",
+        "options": [
+          "1≤x≤4",
+          "x>4",
+          "1<x<4",
+          "x<1 или x>4"
+        ],
+        "correct_index": 2,
+        "explanation": "Между корнями один множитель положителен, другой отрицателен."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-inequality-system",
+      "card": {
+        "title": "Система неравенств",
+        "definition": "Решение системы — пересечение множеств решений каждого неравенства."
+      },
+      "question": {
+        "prompt": "Найдите все x, для которых x>−2 и x≤5.",
+        "options": [
+          "−2≤x<5",
+          "x≤−2 или x>5",
+          "−2≤x≤5",
+          "−2<x≤5"
+        ],
+        "correct_index": 3,
+        "explanation": "−2 не включается, 5 включается."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-arith-term",
+      "card": {
+        "title": "Член арифметической прогрессии",
+        "definition": "aₙ=a₁+(n−1)d, где d — постоянная разность."
+      },
+      "question": {
+        "prompt": "a₁=4, d=3. Найдите a₆.",
+        "options": [
+          "19",
+          "22",
+          "15",
+          "18"
+        ],
+        "correct_index": 0,
+        "explanation": "4+5·3=19."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-arith-sum",
+      "card": {
+        "title": "Сумма арифметической прогрессии",
+        "definition": "Sₙ равна n, умноженному на полусумму первого и последнего члена."
+      },
+      "question": {
+        "prompt": "Найдите сумму 2+5+8+11+14.",
+        "options": [
+          "45",
+          "40",
+          "35",
+          "30"
+        ],
+        "correct_index": 1,
+        "explanation": "(2+14)/2·5=40."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-geometric-term",
+      "card": {
+        "title": "Член геометрической прогрессии",
+        "definition": "bₙ=b₁qⁿ⁻¹, где q — постоянный знаменатель."
+      },
+      "question": {
+        "prompt": "b₁=3, q=2. Найдите b₅.",
+        "options": [
+          "30",
+          "32",
+          "48",
+          "96"
+        ],
+        "correct_index": 2,
+        "explanation": "3·2⁴=48."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-geometric-sum",
+      "card": {
+        "title": "Сумма геометрической прогрессии",
+        "definition": "При q≠1 сумма первых n членов равна b₁(qⁿ−1)/(q−1)."
+      },
+      "question": {
+        "prompt": "Найдите сумму первых пяти членов 1, 2, 4, 8, 16, …",
+        "options": [
+          "32",
+          "30",
+          "16",
+          "31"
+        ],
+        "correct_index": 3,
+        "explanation": "2⁵−1=31."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-successive-percent",
+      "card": {
+        "title": "Последовательные процентные изменения",
+        "definition": "Каждое изменение применяется к новому значению; коэффициенты изменений умножаются."
+      },
+      "question": {
+        "prompt": "Цена 100 рублей дважды выросла на 10%. Какова итоговая цена?",
+        "options": [
+          "121 руб.",
+          "120 руб.",
+          "110 руб.",
+          "122 руб."
+        ],
+        "correct_index": 0,
+        "explanation": "100·1,1·1,1=121 руб."
+      }
+    },
+    {
+      "external_id": "g9-mathematics-functions-sequences-quadratic-model",
+      "card": {
+        "title": "Произведение неизвестных размеров",
+        "definition": "Условие о площади прямоугольника позволяет составить квадратное уравнение для его сторон."
+      },
+      "question": {
+        "prompt": "Стороны прямоугольника равны x и x+3, площадь 40. Найдите меньшую сторону.",
+        "options": [
+          "10",
+          "5",
+          "8",
+          "4"
+        ],
+        "correct_index": 1,
+        "explanation": "x(x+3)=40 даёт корни 5 и −8. Длина положительна, подходит 5."
+      }
+    }
+  ]
+}

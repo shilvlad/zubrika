@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 5,
+  "subject": "mathematics",
+  "strand": "arithmetic-and-visual-geometry",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.4.2"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g5-mathematics-fractions-measurement-subtract",
+      "card": {
+        "title": "Вычитание дробей",
+        "definition": "Приведите дроби к общему знаменателю, затем вычтите числители."
+      },
+      "question": {
+        "prompt": "Вычислите 5/6 − 1/4.",
+        "options": [
+          "7/12",
+          "1/2",
+          "2/3",
+          "4/12"
+        ],
+        "correct_index": 0,
+        "explanation": "10/12−3/12=7/12."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-part",
+      "card": {
+        "title": "Доля количества",
+        "definition": "Чтобы найти дробь от количества, умножьте это количество на дробь."
+      },
+      "question": {
+        "prompt": "Из 21 страницы прочитано 4/7. Сколько страниц прочитано?",
+        "options": [
+          "14",
+          "12",
+          "9",
+          "16"
+        ],
+        "correct_index": 1,
+        "explanation": "21÷7·4=12."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-whole",
+      "card": {
+        "title": "Целое по известной части",
+        "definition": "Чтобы найти целое по его доле, разделите число, соответствующее доле, на дробь."
+      },
+      "question": {
+        "prompt": "12 л составляют 3/5 объёма бака. Найдите полный объём.",
+        "options": [
+          "18 л",
+          "25 л",
+          "20 л",
+          "7,2 л"
+        ],
+        "correct_index": 2,
+        "explanation": "Одна пятая равна 12÷3=4 л; пять пятых — 20 л."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-decimal-division",
+      "card": {
+        "title": "Деление на десятичную дробь",
+        "definition": "Умножьте делимое и делитель на одинаковую степень 10, чтобы делитель стал целым."
+      },
+      "question": {
+        "prompt": "Сколько бутылок по 0,5 л заполнит 2,5 л воды?",
+        "options": [
+          "2",
+          "10",
+          "12",
+          "5"
+        ],
+        "correct_index": 3,
+        "explanation": "2,5÷0,5=25÷5=5."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-decimal-product",
+      "card": {
+        "title": "Умножение десятичных дробей",
+        "definition": "Перемножьте числа без запятых и отделите в результате суммарное число десятичных знаков множителей."
+      },
+      "question": {
+        "prompt": "Вычислите 1,2·0,4.",
+        "options": [
+          "0,48",
+          "4,8",
+          "0,048",
+          "48"
+        ],
+        "correct_index": 0,
+        "explanation": "12·4=48; вместе два десятичных знака."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-add-fractions",
+      "card": {
+        "title": "Сложение дробей с одинаковыми знаменателями",
+        "definition": "Сложите числители и сохраните знаменатель."
+      },
+      "question": {
+        "prompt": "Вычислите 3/5 + 2/5.",
+        "options": [
+          "2/5",
+          "1",
+          "1/2",
+          "5"
+        ],
+        "correct_index": 1,
+        "explanation": "Числитель 3+2=5, получаем 5/5=1."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-area-units",
+      "card": {
+        "title": "Квадратные метры и сантиметры",
+        "definition": "Квадрат со стороной 1 м содержит 100×100 квадратных сантиметров."
+      },
+      "question": {
+        "prompt": "Сколько квадратных сантиметров в 4 м²?",
+        "options": [
+          "4 000 см²",
+          "400 000 см²",
+          "40 000 см²",
+          "400 см²"
+        ],
+        "correct_index": 2,
+        "explanation": "4·100·100=40 000 см²."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-composite-area",
+      "card": {
+        "title": "Площадь с вырезом",
+        "definition": "Из площади целой фигуры вычтите площадь выреза."
+      },
+      "question": {
+        "prompt": "Из прямоугольника 8×6 см вырезали прямоугольник 2×3 см. Найдите оставшуюся площадь.",
+        "options": [
+          "48 см²",
+          "54 см²",
+          "30 см²",
+          "42 см²"
+        ],
+        "correct_index": 3,
+        "explanation": "8·6−2·3=42 см²."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-angle-parts",
+      "card": {
+        "title": "Разбиение угла",
+        "definition": "Внутренний луч делит угол на части, меры которых в сумме дают исходный угол."
+      },
+      "question": {
+        "prompt": "Внутри угла 120° проведён луч, отсекающий угол 90°. Найдите второй угол.",
+        "options": [
+          "30°",
+          "60°",
+          "90°",
+          "210°"
+        ],
+        "correct_index": 0,
+        "explanation": "120°−90°=30°."
+      }
+    },
+    {
+      "external_id": "g5-mathematics-fractions-measurement-polyline",
+      "card": {
+        "title": "Длина ломаной",
+        "definition": "Длина ломаной равна сумме длин её звеньев."
+      },
+      "question": {
+        "prompt": "У ломаной три звена длинами 3, 3 и 8 см. Найдите её длину.",
+        "options": [
+          "8 см",
+          "14 см",
+          "11 см",
+          "24 см"
+        ],
+        "correct_index": 1,
+        "explanation": "3+3+8=14 см."
+      }
+    }
+  ]
+}

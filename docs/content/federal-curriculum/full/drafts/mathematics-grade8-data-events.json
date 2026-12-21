@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "probability-and-statistics",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.7.3",
+      "146.7.5.2"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-data-events-variance",
+      "card": {
+        "title": "Дисперсия набора",
+        "definition": "Дисперсия — средний квадрат отклонения от общего среднего."
+      },
+      "question": {
+        "prompt": "Найдите дисперсию набора 2, 4, 6, деля сумму квадратов на число значений.",
+        "options": [
+          "8/3",
+          "4",
+          "8",
+          "2"
+        ],
+        "correct_index": 0,
+        "explanation": "Среднее 4, сумма квадратов отклонений 4+0+4=8; делим на 3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-stddev",
+      "card": {
+        "title": "Стандартное отклонение",
+        "definition": "Стандартное отклонение — неотрицательный квадратный корень из дисперсии."
+      },
+      "question": {
+        "prompt": "Дисперсия равна 9. Чему равно стандартное отклонение?",
+        "options": [
+          "−3",
+          "3",
+          "9",
+          "81"
+        ],
+        "correct_index": 1,
+        "explanation": "Арифметический квадратный корень из 9 равен 3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-relative-frequency",
+      "card": {
+        "title": "Относительная частота",
+        "definition": "Разделите число наблюдений с нужным исходом на общее число наблюдений."
+      },
+      "question": {
+        "prompt": "Красный сигнал наблюдали 18 раз из 60. Какова частота в процентах?",
+        "options": [
+          "42%",
+          "60%",
+          "30%",
+          "18%"
+        ],
+        "correct_index": 2,
+        "explanation": "18/60=0,3, то есть 30%."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-disjoint",
+      "card": {
+        "title": "Несовместные события",
+        "definition": "Несовместные события не могут произойти в одном опыте одновременно."
+      },
+      "question": {
+        "prompt": "Правильный кубик бросают один раз. Какова вероятность выпадения единицы или шестёрки?",
+        "options": [
+          "1/6",
+          "1/36",
+          "2/3",
+          "1/3"
+        ],
+        "correct_index": 3,
+        "explanation": "Два разных исхода из шести равновозможных: 2/6=1/3."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-complement",
+      "card": {
+        "title": "Противоположное событие",
+        "definition": "Вероятность того, что A не произойдёт, равна 1−P(A)."
+      },
+      "question": {
+        "prompt": "Вероятность включения резервной лампы при тесте равна 0,85. Какова вероятность, что она не включится?",
+        "options": [
+          "0,15",
+          "0,85",
+          "0,05",
+          "0,25"
+        ],
+        "correct_index": 0,
+        "explanation": "1−0,85=0,15."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-union",
+      "card": {
+        "title": "Объединение множеств",
+        "definition": "Объединение содержит элементы хотя бы одного из двух множеств."
+      },
+      "question": {
+        "prompt": "A={2; 4; 6}, B={4; 8}. Сколько элементов в A∪B?",
+        "options": [
+          "5",
+          "4",
+          "2",
+          "3"
+        ],
+        "correct_index": 1,
+        "explanation": "{2; 4; 6; 8}; число 4 учитываем один раз."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-intersection",
+      "card": {
+        "title": "Пересечение множеств",
+        "definition": "Пересечение содержит только общие для двух множеств элементы."
+      },
+      "question": {
+        "prompt": "A={1; 3; 5; 7}, B={2; 3; 6; 7}. Чему равно A∩B?",
+        "options": [
+          "{2; 6}",
+          "{1; 2; 3; 5; 6; 7}",
+          "{3; 7}",
+          "{1; 5}"
+        ],
+        "correct_index": 2,
+        "explanation": "Оба списка содержат 3 и 7."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-union-count",
+      "card": {
+        "title": "Число участников хотя бы одной группы",
+        "definition": "Сложите размеры групп и вычтите число участвующих в обеих группах."
+      },
+      "question": {
+        "prompt": "В шахматном кружке 17 учеников, в хоре 13, в обоих 5. Сколько человек ходят хотя бы в одну из этих групп?",
+        "options": [
+          "30",
+          "35",
+          "20",
+          "25"
+        ],
+        "correct_index": 3,
+        "explanation": "17+13−5=25."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-tree-count",
+      "card": {
+        "title": "Дерево равновозможных исходов",
+        "definition": "Каждый путь от корня до листа дерева задаёт составной исход."
+      },
+      "question": {
+        "prompt": "Правильную монету бросают два раза независимо. Найдите вероятность ровно одного орла.",
+        "options": [
+          "1/2",
+          "1/4",
+          "3/4",
+          "1/3"
+        ],
+        "correct_index": 0,
+        "explanation": "Подходят ОР и РО из четырёх равновозможных результатов."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-data-events-sample-space",
+      "card": {
+        "title": "Сумма вероятностей исходов",
+        "definition": "Вероятности всех возможных элементарных исходов в сумме дают 1."
+      },
+      "question": {
+        "prompt": "В опыте возможны только исходы X, Y, Z. Вероятности X и Y равны 0,2 и 0,35. Какова вероятность Z?",
+        "options": [
+          "0,65",
+          "0,45",
+          "0,55",
+          "0,15"
+        ],
+        "correct_index": 1,
+        "explanation": "1−0,2−0,35=0,45."
+      }
+    }
+  ]
+}

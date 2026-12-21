@@ -1,0 +1,154 @@
+import copy
+import json
+import unittest
+
+from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, validate_regional_sources, validate_regional_text_slots
+
+
+class ScopeTests(unittest.TestCase):
+    def setUp(self):
+        self.scope = json.loads((SCOPE / "programs.json").read_text(encoding="utf-8"))
+
+    def example(self, **kwargs):
+        return dict(subject="history", grade=7, level="basic", area="content", section="150.5.2",
+                    kind="knowledge", verification="independent-check", artifact="history-g7:one", revision=1,
+                    **kwargs)
+
+    def test_denominator_is_not_coverage(self):
+        result = report(self.scope, [])
+        self.assertEqual((result["basic_tracks"], result["advanced_tracks"]), (33, 14))
+        self.assertEqual(result["reviewed_links"], 0)
+
+    def atomic_example(self):
+        numbered = json.loads((SCOPE / "numbered-sections.json").read_text(encoding="utf-8"))
+        inventory = json.loads((SCOPE / "atomic-requirements.json").read_text(encoding="utf-8"))
+        return numbered, inventory
+
+    def test_atomic_inventory_does_not_assert_completion(self):
+        numbered, inventory = self.atomic_example()
+        row = dict(self.example(), subject="mathematics", grade=9, section="146.6.4")
+        report(self.scope, [row])
+        result = validate_atomic(numbered, inventory, [row])
+        self.assertEqual(result["indexed_requirements"], sum(len(r["requirements"]) for r in inventory["sections"]))
+        self.assertGreaterEqual(result["indexed_requirements"], 33)
+        self.assertEqual(result["requirements_with_reviewed_links"], 0)
+
+    def test_review_only_counts_for_exact_requirement_and_skill_type(self):
+        numbered, inventory = self.atomic_example()
+        row = dict(self.example(), subject="mathematics", grade=9, section="146.6.4",
+                   requirement="g9-math-geometry-trig-extended")
+        report(self.scope, [row])
+        self.assertEqual(validate_atomic(numbered, inventory, [row])["requirements_with_reviewed_links"], 1)
+        for override in ({"section": "146.6.5.3"}, {"level": "advanced"}, {"kind": "written"}):
+            with self.assertRaisesRegex(InvalidScope, "mismatched reviewed requirement"):
+                validate_atomic(numbered, inventory, [dict(row, **override)])
+
+    def test_duplicate_atomic_ids_are_invalid(self):
+        numbered, inventory = self.atomic_example()
+        inventory["sections"][0]["requirements"].append(inventory["sections"][0]["requirements"][0])
+        with self.assertRaisesRegex(InvalidScope, "duplicate or invalid requirement ID"):
+            validate_atomic(numbered, inventory, [])
+
+    def test_embedded_requirement_locator_and_method_match(self):
+        numbered, inventory = self.atomic_example()
+        atom = next(a for block in inventory["sections"] for a in block["requirements"]
+                    if a.get("locator") and a["kind"] == "lab")
+        original = atom["locator"]["reference"]
+        atom["locator"]["reference"] = "153.6.4.1"
+        with self.assertRaisesRegex(InvalidScope, "invalid requirement locator"):
+            validate_atomic(numbered, inventory, [])
+        atom["locator"]["reference"] = original
+        atom["verification_method"] = "rubric"
+        with self.assertRaisesRegex(InvalidScope, "invalid proposed requirement verification"):
+            validate_atomic(numbered, inventory, [])
+
+    def test_practice_candidate_must_match_its_scope_and_skill(self):
+        numbered, inventory = self.atomic_example()
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        references = json.loads((SCOPE / "regional-sources.json").read_text(encoding="utf-8"))
+        regional = validate_regional_sources(numbered, references)
+        self.assertGreater(validate_practice(self.scope, numbered, practice, inventory, regional), 7)
+        row = next(item for item in practice["items"] if item.get("candidate_requirements"))
+        row["candidate_requirements"] = ["g9-math-geometry-trig-extended"]
+        with self.assertRaisesRegex(InvalidScope, "invalid practice candidate"):
+            validate_practice(self.scope, numbered, practice, inventory, regional)
+
+    def test_local_practice_cannot_use_another_grade_or_unchecked_reference(self):
+        numbered, inventory = self.atomic_example()
+        sources = json.loads((SCOPE / "regional-sources.json").read_text(encoding="utf-8"))
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        regional = validate_regional_sources(numbered, sources)
+        item = next(row for row in practice["items"] if row.get("regional_reference"))
+        regional[item["regional_reference"]]["status"] = "listed-only"
+        with self.assertRaisesRegex(InvalidScope, "invalid regional practice reference"):
+            validate_practice(self.scope, numbered, practice, inventory, regional)
+        regional[item["regional_reference"]]["status"] = "editorial-reference"
+        regional[item["regional_reference"]]["grade"] = 10
+        with self.assertRaisesRegex(InvalidScope, "invalid regional practice reference"):
+            validate_practice(self.scope, numbered, practice, inventory, regional)
+
+    def test_gap_report_keeps_drafts_and_reviews_distinct(self):
+        numbered, inventory = self.atomic_example()
+        practice = json.loads((SCOPE / "practice-drafts.json").read_text(encoding="utf-8"))
+        gap = gap_report(numbered, inventory, [], practice)
+        self.assertEqual(len(gap["tracks"]), 47)
+        track = next(t for t in gap["tracks"] if (t["subject"], t["grade"], t["level"])
+                     == ("mathematics", 9, "basic"))
+        geometry = [r for r in track["unverified_requirements"] if r["id"].startswith("g9-math-geometry-")]
+        self.assertEqual(len(geometry), 33)
+        self.assertEqual(track["requirements_with_reviewed_links"], 0)
+        self.assertTrue(any(x["candidate_practice_ids"] for x in geometry))
+        self.assertTrue(track["references_not_atomized"]["content"])
+        self.assertNotIn("146.6.4", {e["section"] for e in track["references_not_atomized"]["content"]})
+
+    def test_advanced_history_regional_slots_retain_parent_scope(self):
+        numbered, inventory = self.atomic_example()
+        slots = json.loads((SCOPE / "regional-text-slots.json").read_text(encoding="utf-8"))
+        local = validate_regional_text_slots(numbered, slots)
+        self.assertEqual(len(local[("history", 11, "advanced")]), 6)
+        gap = gap_report(numbered, inventory, [], None, local)
+        tracks = {(r["subject"], r["grade"], r["level"]): r for r in gap["tracks"]}
+        ten, eleven = (tracks[("history", grade, "advanced")] for grade in (10, 11))
+        self.assertEqual(len(ten["references_not_atomized"]["regional"]), 3)
+        self.assertEqual(len(eleven["unnumbered_regional_slots"]), 6)
+        self.assertIn("122.7.2.2.1", {r["section"] for r in eleven["references_not_atomized"]["content"]})
+        slots["entries"][0]["parent_section"] = "122.6.2.2.6"
+        with self.assertRaisesRegex(InvalidScope, "invalid regional text slot"):
+            validate_regional_text_slots(numbered, slots)
+
+    def test_missing_advanced_track_is_not_complete_inventory(self):
+        self.scope["tracks"].pop()
+        with self.assertRaisesRegex(InvalidScope, "all 47"):
+            report(self.scope, [])
+
+    def test_all_numbered_roots_must_be_present(self):
+        numbered = json.loads((SCOPE / "numbered-sections.json").read_text(encoding="utf-8"))
+        self.assertGreater(validate_numbered(self.scope, numbered), 300)
+        numbered["tracks"][0]["content"].pop(self.scope["tracks"][0]["content"][0]["section"])
+        with self.assertRaisesRegex(InvalidScope, "missing official root"):
+            validate_numbered(self.scope, numbered)
+
+    def test_local_scope_requires_edition_and_observation(self):
+        row = dict(self.example(), area="regional", section="150.5.3",
+                   kind="local-study", verification="teacher-observation")
+        with self.assertRaisesRegex(InvalidScope, "official local edition"):
+            report(self.scope, [row])
+        row["regional_edition"] = "https://example.org/program"
+        self.assertEqual(report(self.scope, [row])["reviewed_links"], 1)
+
+    def test_lab_cannot_be_marked_verified_by_a_question(self):
+        row = dict(self.example(), subject="physics", section="153.3",
+                   kind="lab", verification="rubric")
+        with self.assertRaisesRegex(InvalidScope, "practical observation"):
+            report(self.scope, [row])
+
+    def test_wrong_grade_and_duplicates_rejected(self):
+        row = self.example()
+        with self.assertRaisesRegex(InvalidScope, "outside track"):
+            report(self.scope, [dict(row, grade=8)])
+        with self.assertRaisesRegex(InvalidScope, "duplicate evidence"):
+            report(self.scope, [row, copy.deepcopy(row)])
+
+
+if __name__ == "__main__":
+    unittest.main()

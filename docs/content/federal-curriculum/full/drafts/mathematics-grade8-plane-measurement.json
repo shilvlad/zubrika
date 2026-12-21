@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 8,
+  "subject": "mathematics",
+  "strand": "geometry",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "146.6.3",
+      "146.6.5.2"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33"
+  },
+  "items": [
+    {
+      "external_id": "g8-mathematics-plane-measurement-parallelogram-angle",
+      "card": {
+        "title": "Соседние углы параллелограмма",
+        "definition": "Два соседних угла параллелограмма в сумме дают 180°."
+      },
+      "question": {
+        "prompt": "Один угол параллелограмма равен 72°. Найдите соседний.",
+        "options": [
+          "108°",
+          "72°",
+          "18°",
+          "144°"
+        ],
+        "correct_index": 0,
+        "explanation": "180°−72°=108°."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-rectangle-diag",
+      "card": {
+        "title": "Диагонали прямоугольника",
+        "definition": "Диагонали прямоугольника равны и делятся точкой пересечения пополам."
+      },
+      "question": {
+        "prompt": "Диагонали прямоугольника пересекаются в O. Если AO=6 см и A — вершина, чему равна длина другой диагонали?",
+        "options": [
+          "18 см",
+          "12 см",
+          "6 см",
+          "3 см"
+        ],
+        "correct_index": 1,
+        "explanation": "Диагональ через A равна 12 см, другая равна ей."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-trapezoid-midline",
+      "card": {
+        "title": "Средняя линия трапеции",
+        "definition": "Её длина равна полусумме длин параллельных оснований."
+      },
+      "question": {
+        "prompt": "Основания трапеции равны 7 и 13 см. Какова длина средней линии?",
+        "options": [
+          "20 см",
+          "8 см",
+          "10 см",
+          "6 см"
+        ],
+        "correct_index": 2,
+        "explanation": "Среднее арифметическое 7 и 13 равно 10."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-triangle-area",
+      "card": {
+        "title": "Площадь треугольника",
+        "definition": "Площадь равна половине произведения стороны на перпендикулярную к ней высоту."
+      },
+      "question": {
+        "prompt": "Сторона треугольника 10 см, высота к ней 7 см. Найдите площадь.",
+        "options": [
+          "70 см²",
+          "17 см²",
+          "70/3 см²",
+          "35 см²"
+        ],
+        "correct_index": 3,
+        "explanation": "10·7/2=35 см²."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-rhombus-area",
+      "card": {
+        "title": "Площадь ромба по диагоналям",
+        "definition": "Площадь ромба равна половине произведения его диагоналей."
+      },
+      "question": {
+        "prompt": "Диагонали ромба 6 и 8 см. Найдите площадь.",
+        "options": [
+          "24 см²",
+          "48 см²",
+          "14 см²",
+          "28 см²"
+        ],
+        "correct_index": 0,
+        "explanation": "6·8/2=24 см²."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-trapezoid-area",
+      "card": {
+        "title": "Площадь трапеции",
+        "definition": "Площадь равна высоте, умноженной на среднее арифметическое оснований."
+      },
+      "question": {
+        "prompt": "Основания трапеции 6 и 10 см, а высота 5 см. Найдите площадь.",
+        "options": [
+          "30 см²",
+          "40 см²",
+          "80 см²",
+          "20 см²"
+        ],
+        "correct_index": 1,
+        "explanation": "(6+10)·5/2=40 см²."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-pythagoras-leg",
+      "card": {
+        "title": "Катет по теореме Пифагора",
+        "definition": "Квадрат неизвестного катета равен квадрату гипотенузы минус квадрат известного катета."
+      },
+      "question": {
+        "prompt": "Гипотенуза 13 см, один катет 5 см. Найдите второй.",
+        "options": [
+          "18 см",
+          "10 см",
+          "12 см",
+          "8 см"
+        ],
+        "correct_index": 2,
+        "explanation": "√(13²−5²)=√144=12 см."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-similarity-ratio",
+      "card": {
+        "title": "Отношение сходственных сторон",
+        "definition": "В подобных треугольниках соответствующие стороны имеют один коэффициент подобия."
+      },
+      "question": {
+        "prompt": "У большего подобного треугольника сторона 12 см соответствует стороне 8 см меньшего. Какой стороне большего соответствует сторона 6 см меньшего?",
+        "options": [
+          "10 см",
+          "4 см",
+          "18 см",
+          "9 см"
+        ],
+        "correct_index": 3,
+        "explanation": "Коэффициент 12/8=1,5, поэтому 6·1,5=9 см."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-thirty-degrees",
+      "card": {
+        "title": "Катет напротив угла 30°",
+        "definition": "В прямоугольном треугольнике катет напротив 30° равен половине гипотенузы."
+      },
+      "question": {
+        "prompt": "Гипотенуза 18 см. Найдите катет напротив угла 30°.",
+        "options": [
+          "9 см",
+          "6 см",
+          "12 см",
+          "36 см"
+        ],
+        "correct_index": 0,
+        "explanation": "18/2=9 см."
+      }
+    },
+    {
+      "external_id": "g8-mathematics-plane-measurement-circle-inscribed",
+      "card": {
+        "title": "Вписанный угол",
+        "definition": "Мера вписанного угла равна половине меры дуги, на которую он опирается."
+      },
+      "question": {
+        "prompt": "Вписанный угол опирается на дугу 110°. Найдите его меру.",
+        "options": [
+          "220°",
+          "55°",
+          "110°",
+          "70°"
+        ],
+        "correct_index": 1,
+        "explanation": "110°/2=55°."
+      }
+    }
+  ]
+}

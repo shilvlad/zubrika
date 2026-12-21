@@ -12,6 +12,7 @@ from app.modules.identity.roles import has_permission,log_action
 from app.modules.learning.models import progress,history
 from app.modules.learning.scheduler import configuration
 from app.modules.content.knowledge import items
+from app.modules.content.scope import BASIC_SCOPE,SCOPE_LENGTH
 from app.modules.content.service import catalog_items
 from random import SystemRandom
 from app.modules.learning.scheduler import review,VERSION
@@ -211,10 +212,11 @@ class CopyOfficial(BaseModel):
     knowledge_item_id:UUID
     subject:Annotated[str,Field(min_length=1,max_length=64)]
     grade:Annotated[int,Field(ge=5,le=11,strict=True)]
+    scope:Annotated[str,Field(max_length=SCOPE_LENGTH)]=BASIC_SCOPE
 @router.post("/personal/decks/{did}/copy-official")
 def copy_official(did:UUID,data:CopyOfficial,request:Request,response:Response,db=Depends(database)):
     uid=require_account(request,db).id;lock(db);owner(db,uid,did)
-    row=next((r for r in (catalog_items(db,data.subject,data.grade,None,None,0,internal=True) or []) if r["id"]==data.knowledge_item_id),None)
+    row=next((r for r in (catalog_items(db,data.subject,data.grade,None,None,0,internal=True,scope=data.scope) or []) if r["id"]==data.knowledge_item_id),None)
     if not row:raise HTTPException(404,"Material unavailable")
     if count(db,cards,cards.c.deck_id==did)>=500:raise HTTPException(409,"Card limit reached")
     year=row["attributes"].get("year")
