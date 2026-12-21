@@ -1,0 +1,53 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли независимую проверку; это не подтверждает публикацию или оценивание ученика.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-reciprocal-product",
+      "requirement": "g5-math-content-fraction-reciprocal",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.2.2",
+      "area": "content",
+      "kind": "knowledge",
+      "objective": "Распознать пару взаимно обратных ненулевых дробей по произведению.",
+      "physical_pdf_page": 4558,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4558",
+      "artifact_sha256": "b35e9b7d9f838999deea19a5f6209c8f803934fb06af1b5fd1527cdb7f638a50",
+      "physical_pdf_pages": [
+        4558
+      ],
+      "verification": "independent-check",
+      "review_notes": "Независимо вычислено: 1/3, 1, 15/64 и 1/2. Ровно одна взаимно обратная пара. Самостоятельная карточка формулирует правило и использует другой пример.",
+      "independent_solution": "Независимо вычислено: 1/3, 1, 15/64 и 1/2. Ровно одна взаимно обратная пара. Самостоятельная карточка формулирует правило и использует другой пример.",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "runtime_status": "text-only-no-figure; not-deployed"
+    },
+    {
+      "artifact": "g5-mathematics-basic-knowledge-2712-natural-result-terms",
+      "requirement": "g5-math-result-natural-number-vocabulary",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.1",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Выбрать верный числовой или арифметический термин для натурального числа и записи действия.",
+      "physical_pdf_page": 4561,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "artifact_sha256": "a6573b00d52f05f24b8de34a7a313e14f833d48076a8069b611cc4e51deadc97",
+      "physical_pdf_pages": [
+        4561
+      ],
+      "verification": "independent-check",
+      "review_notes": "28+16=44; 44 — сумма и натуральное число, 16 — слагаемое. Другие термины у результатов неверны, карточка использует вычитание и деление, не повторяя ответ.",
+      "independent_solution": "28+16=44; 44 — сумма и натуральное число, 16 — слагаемое. Другие термины у результатов неверны, карточка использует вычитание и деление, не повторяя ответ.",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "PASS",
+      "runtime_status": "text-only-no-figure; not-deployed"
+    }
+  ]
+}

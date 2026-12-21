@@ -1,0 +1,129 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли независимую проверку; это не подтверждает публикацию или оценивание ученика.",
+  "items": [
+    {
+      "requirement": "g8-russian-result-6-001",
+      "artifact": "g8-russian-result-closed-2715-syntax-scope",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "clause_search_phrase": "Иметь представление о синтаксисе как разделе лингвистики",
+      "objective": "Охарактеризовать предмет синтаксиса как раздела лингвистики.",
+      "artifact_sha256": "50c84b26da0c8e825d63751c81392c9f38eada698147c7a79c447aa93ced61cb",
+      "candidate_hash": "50c84b26da0c8e825d63751c81392c9f38eada698147c7a79c447aa93ced61cb",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Контекст согласования «к дальней станции» описывает подчинительную связь; остальные варианты описывают морфемику, словообразование или ударение. Карточка верно различает уровни анализа.",
+      "submitted_correct_index": 2,
+      "independent_correct_index": 2,
+      "independent_correct_text": "В записи «к дальней станции» форма определения зависит от существительного.",
+      "evidence_kind": "editorial"
+    },
+    {
+      "requirement": "g8-russian-result-7-004",
+      "artifact": "g8-russian-result-closed-2715-agreement-changing-case",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "определять типы подчинительной связи слов в словосочетании",
+      "objective": "Определить согласование как вид подчинительной связи слов.",
+      "artifact_sha256": "4b885d0fea762d98130a8ef8abe8f01de97df9fe99d48ccb7b849c7cd1fde8f6",
+      "candidate_hash": "4b885d0fea762d98130a8ef8abe8f01de97df9fe99d48ccb7b849c7cd1fde8f6",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/predlozhenie"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Новая карта → новой картой: прилагательное и существительное меняют падеж согласованно. В остальных зависимая форма сохраняется; других правильных ответов нет.",
+      "submitted_correct_index": 1,
+      "independent_correct_index": 1,
+      "independent_correct_text": "Новая карта → новой картой",
+      "evidence_kind": "editorial"
+    },
+    {
+      "requirement": "g8-russian-result-8-009",
+      "artifact": "g8-russian-result-closed-2715-basis-count",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "Распознавать предложения по количеству грамматических основ",
+      "objective": "Определить вид предложения по числу грамматических основ.",
+      "artifact_sha256": "cd51d6a27a95f9c0ba58c583c597216fdcb9bb2612b5393e0fab962bc34bb10e",
+      "candidate_hash": "cd51d6a27a95f9c0ba58c583c597216fdcb9bb2612b5393e0fab962bc34bb10e",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/chleny-predlozheniya-grammaticheskaya-osnova-klassifikatsiya-predlozheniy-po-kolichestvu-grammaticheskikh-osnov"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Единственные две основы в варианте 1: «тучи рассеялись» и «луна показалась». Остальные примеры имеют по одной основе, включая однородные члены. Карточка правильно говорит, что при двух основах предложение сложное (не утверждает, что только при двух).",
+      "submitted_correct_index": 1,
+      "independent_correct_index": 1,
+      "independent_correct_text": "Тучи рассеялись, и показалась луна.",
+      "evidence_kind": "editorial"
+    },
+    {
+      "requirement": "g8-russian-result-8-035",
+      "artifact": "g8-russian-result-closed-2715-generalizing-word",
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "section": "19.11.7.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "находить обобщающие слова при однородных членах",
+      "objective": "Найти обобщающее слово при ряде однородных членов.",
+      "artifact_sha256": "01d8ec0e753a6e0e33caa935b573e3a014efcdc1817a4065de642101515f54f9",
+      "candidate_hash": "01d8ec0e753a6e0e33caa935b573e3a014efcdc1817a4065de642101515f54f9",
+      "verification": "independent-check",
+      "file": "batches/russian-grade8-basic-knowledge-2715.json",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "«Инструменты» обозначает общую категорию; ряд «линейка, циркуль и угольник» раскрывает её. Остальные ответы не могут быть обобщающим словом.",
+      "submitted_correct_index": 1,
+      "independent_correct_index": 1,
+      "independent_correct_text": "Инструменты",
+      "evidence_kind": "editorial"
+    }
+  ]
+}

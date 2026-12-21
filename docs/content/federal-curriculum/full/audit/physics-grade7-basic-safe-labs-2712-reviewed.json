@@ -1,0 +1,31 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли проверку. Памятка не выдаётся ученику; наблюдение не проводилось.",
+  "items": [
+    {
+      "artifact": "g7-physics-practice-2712-equal-volume-two-materials-and-two-depths",
+      "requirement": "g7-physics-results-dependency-buoyancy-controls",
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "section": "153.6.4.1",
+      "area": "results",
+      "kind": "lab",
+      "verification": "teacher-observation",
+      "objective": "Измерениями проверить, что при неизменных жидкости и вытесняемом объёме выталкивающая сила не меняется от плотности тела и глубины.",
+      "physical_pdf_page": 4968,
+      "physical_pdf_pages": [
+        4967,
+        4968
+      ],
+      "pdf_page_numbered_index": 4967,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4968",
+      "artifact_sha256": "90f66e8fb24107357a1bdd2e7c23436ba63d3a2a4346b32523567d0ad91343e5",
+      "teacher_script_sha256": "640485059e1b1cca3ab89e4e7647ad823ab0c606c87056b9f691f12410a790bd",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Полное погружение обеих сплошных моделей одной формы и объёма в одной воде контролируется с запасом, отдельно измерены воздушные отсчёты, проверены отличающиеся массы и две глубины. При сравнении меняется плотность тела при общей глубине, затем глубина для того же тела; подвеска, пузырьки, ориентация и накопление погрешности учтены. При заданных пределах F_A≈ρ_воды g V одинаковая, но результат не предзаписан: допускаются неразличимость или наблюдаемое расхождение. Прямое наблюдение и реальные отсчёты обязательны; выполнение не проверялось.",
+      "evidence_kind": "practice",
+      "runtime_status": "paper-review-only-no-lab-execution"
+    }
+  ]
+}

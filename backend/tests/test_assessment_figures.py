@@ -40,6 +40,31 @@ class FiguresTest(unittest.TestCase):
     def route(self, qid=None):
         return api.assessment_figure(self.sid,qid or self.qid,self.request,Mock())
 
+    def test_bind_grade_five_only_for_exact_basic_math_pin(self):
+        item_id = uuid4()
+        external_id = "g5-math-figure-fixture"
+        pin = {**self.pin, "external_id": external_id, "grade": 5}
+        figures.approved.return_value = {("mathematics", 5, "basic", external_id): (pin, self.blob)}
+        figures.catalog_items.return_value = [{**self.catalog_row, "external_id": external_id}]
+        q = {k: v for k, v in self.q.items() if k != "closed_figure"}
+        q["knowledge_item_id"] = str(item_id)
+        targets = [{"id": item_id, "external_id": external_id}]
+        for subject, grade, scope in (("geography", 5, "basic"), ("mathematics", 5, "advanced"),
+                                      ("mathematics", 4, "basic"), ("mathematics", 9, "basic"),
+                                      ("mathematics", 6, "basic")):
+            with self.subTest(subject=subject, grade=grade, scope=scope):
+                figures.bind_figures(Mock(), [q], targets, subject, grade, scope)
+                self.assertNotIn("closed_figure", q)
+        figures.catalog_items.assert_not_called()
+        figures.bind_figures(Mock(), [q], targets, "mathematics", 5, "basic")
+        self.assertEqual(q["closed_figure"], {"external_id": external_id, "asset_sha256": pin["asset_sha256"]})
+        figures.catalog_items.assert_called_once_with(unittest.mock.ANY,"mathematics",5,None,1,0,
+                                                      internal=True,scope="basic",require_scope=True,item_id=item_id)
+        current = {**self.row, "grade": 5, "questions": [q]}
+        self.assertEqual(figures.figure_response(Mock(), current, str(q["id"])).body, self.blob)
+        figures.catalog_items.return_value = []
+        self.assertEqual(figures.figure_response(Mock(), current, str(q["id"])).status_code, 404)
+
     def test_owner_current_only_no_keys_or_internal_metadata(self):
         data = api.view(self.row)
         self.assertIn("figure",data["question"])

@@ -110,7 +110,7 @@ def catalog_binding(db, q, subject, grade, scope, external_id):
 
 
 def bind_figures(db, questions, targets, subject, grade, scope):
-    if (subject, scope) != ("mathematics", BASIC_SCOPE) or grade not in {6, 7, 8}:
+    if (subject, scope) != ("mathematics", BASIC_SCOPE) or grade not in {5, 6, 7, 8}:
         return
     by_id = {str(r["id"]): r["external_id"] for r in targets if "external_id" in r}
     for q in questions:
