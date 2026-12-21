@@ -1,0 +1,133 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed knowledge drafts, not publication or permission to redistribute source material.",
+  "items": [
+    {
+      "artifact": "g10-geography-practice-senior2039-sustainable-goal-geographic-indicator",
+      "sha256": "bde08ef03dd0ce34630ad3158b69ad7ffa6d2dfad92920230285644d3b7a386d",
+      "requirement": "g10-geo-content-sustainable-goal-geographic-indicator",
+      "section": "125.3.2.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3065",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-agroclimatic-recreation-resource-use",
+      "sha256": "ebab0c6890f6f9766ddeb728147b577a82a117e2eebbe2e1e34ee8dcecc135b6",
+      "requirement": "g10-geo-content-agroclimatic-recreation-resource-use",
+      "section": "125.3.2.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3065",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-classify-country-development",
+      "sha256": "db0f9010e86a8978ad6319917c2a4e44c0d9b6a5d0a40d7e981bdb50445d44b0",
+      "requirement": "g10-geo-result-classify-country-development",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-technology-risk-relationship",
+      "sha256": "a8e74d48f77a7a5efc07b48afa3f244697a11c9b12043fa2a6286966bcf347dd",
+      "requirement": "g10-geo-result-technology-risk-relationship",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3077",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-presentation-graph",
+      "sha256": "8c2d43f0d06940c09ea9ebe58a35b08237fac00262865e894d5b27a9a86a13f9",
+      "requirement": "g10-geo-result-presentation-graph",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3078",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-multi-source-application",
+      "sha256": "33a52823cac9d7a9121f5b99f810721a2429b40ab1769773ee0d19917ffff346",
+      "requirement": "g10-geo-result-multi-source-application",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3078",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-practice-senior2039-climate-ocean-risk-evaluation",
+      "sha256": "dcaf4e4a5b1f83b94b00b0933f6148a0f5051889370099eac0cd9fdce1e69026",
+      "requirement": "g10-geo-result-climate-ocean-risk-evaluation",
+      "section": "125.5.3",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3079",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-land-fund-change-across-regions",
+      "sha256": "99e49b12e24c931b796cc566c096f5c3b97dd6e5203850a5e139ac22d2c3322a",
+      "requirement": "g10-geo-advanced-content-land-fund-change-across-regions",
+      "section": "126.4.4.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3130",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-urbanisation-rate-level",
+      "sha256": "c1f289e33f746024ac822d454aafa8e96fb93e70c45cf430e687c24fa7edded1",
+      "requirement": "g10-geo-advanced-result-urbanisation-rate-level",
+      "section": "126.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3113",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-research-plan",
+      "sha256": "342374b42344fe4bfdc1fd61d48708e00109bf1b5348c92c5bb3ea8c1905ee8c",
+      "requirement": "g10-geo-advanced-result-research-plan",
+      "section": "126.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3115",
+      "source_urls": []
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-compare-sector-roles",
+      "sha256": "f541e799308258638e9971d734932f2f4f833998ea18b5b36a5cf2600f737a89",
+      "requirement": "g10-geo-advanced-result-compare-sector-roles",
+      "section": "126.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3116",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-practice-senior2039-present-economic-schema",
+      "sha256": "fe2ca4625f6f5694ef9f18e2ee0ca905937b4bab935d99a032e28804d1fe6243",
+      "requirement": "g11-geo-result-present-economic-schema",
+      "section": "125.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3081",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-practice-senior2039-present-sector-diagram",
+      "sha256": "f89c16acbd3a215612005e9c7b2ffa4e86709e2d17e5c2976b8dbdefca82fb6f",
+      "requirement": "g11-geo-result-present-sector-diagram",
+      "section": "125.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3081",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-senior2039-presentation-graphs",
+      "sha256": "ba246cefeeecef895ab58e467c95b53f5078ca92c44149cf937427d01249052f",
+      "requirement": "g11-geo-advanced-result-presentation-graphs",
+      "section": "126.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3121",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-senior2039-solutions-competitive-advantages",
+      "sha256": "83653bbf317d141ca7fa4e2032a8ce11e7e7d4e39ab1a3f2e6c6ae45f1e7a643",
+      "requirement": "g11-geo-advanced-result-solutions-competitive-advantages",
+      "section": "126.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3121",
+      "source_urls": []
+    },
+    {
+      "artifact": "g11-geography-advanced-practice-senior2039-compare-global-problem-severity",
+      "sha256": "03750d022fa1c3072b46bdccca677e2cc4f611b9a15e7c5022121b88ff3e3e7c",
+      "requirement": "g11-geo-advanced-result-compare-global-problem-severity",
+      "section": "126.3.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3122",
+      "source_urls": []
+    }
+  ]
+}
