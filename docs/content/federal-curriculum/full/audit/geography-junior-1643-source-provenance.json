@@ -1,0 +1,227 @@
+{
+  "scope": "Exact independent source verification for 8 junior Geography practice artifacts with real source values or geography. Conditional method-only tasks are not reported here.",
+  "check_date_utc": "2026-12-21",
+  "items": [
+    {
+      "artifact": "g7-geography-practice-junior1643-compare-density",
+      "requirement": "g7-geo-result-compare-density",
+      "section": "152.8.5",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "artifact_sha256": "68f1f15e25f787c8f31aae790bd1024fb1abbb882e0cbb76242aabfb86402b5e",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/CAN;AUS/indicator/EN.POP.DNST?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    },
+    {
+      "artifact": "g7-geography-practice-junior1643-represent-graph",
+      "requirement": "g7-geo-result-represent-graph",
+      "section": "152.8.5",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "artifact_sha256": "34c0059660656237890d24a121f014fac038025e4912b759cbc71d47ba87c39c",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/CAN/indicator/EN.POP.DNST?date=2021:2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    },
+    {
+      "artifact": "g8-geography-practice-junior1643-position-nature",
+      "requirement": "g8-geo-result-position-nature",
+      "section": "152.8.6",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4887",
+      "artifact_sha256": "1f78f0d4b58bcc2633cd3043cf0c47ae5b676c83da9454c1405d304c9190e228",
+      "primary_sources": [
+        "https://whc.unesco.org/en/list/1023/"
+      ],
+      "data_provenance": "UNESCO official site description, checked 2026-12-21; no measurement dates claimed"
+    },
+    {
+      "artifact": "g8-geography-practice-junior1643-population-reproduction-comparison",
+      "requirement": "g8-geo-result-population-reproduction-comparison",
+      "section": "152.8.6",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "artifact_sha256": "dfdfedb52b08242f0bd0d068c96db497ee8c1aebbd6cd8aae99b1c535a2521c9",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/RUS;WLD;CAN/indicator/SP.DYN.TFRT.IN?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    },
+    {
+      "artifact": "g8-geography-practice-junior1643-population-quality-comparison",
+      "requirement": "g8-geo-result-population-quality-comparison",
+      "section": "152.8.6",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "artifact_sha256": "87f3c346c7bfcdb628a7708c936bbf65073f9cb560f4ea838a054525962e5055",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/RUS;WLD;CAN/indicator/SP.DYN.LE00.IN?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    },
+    {
+      "artifact": "g9-geography-practice-junior1643-russia-heritage-meaning",
+      "requirement": "g9-geo-content-russia-heritage-meaning",
+      "section": "152.7.3",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4877",
+      "artifact_sha256": "bffd35392981df8e80e198d0f91b47a43432a2ac31e2078395197e42bddf7e72",
+      "primary_sources": [
+        "https://whc.unesco.org/en/list/754/"
+      ],
+      "data_provenance": "UNESCO official site description, checked 2026-12-21; no measurement dates claimed"
+    },
+    {
+      "artifact": "g9-geography-practice-junior1643-extract-branch-structure",
+      "requirement": "g9-geo-result-extract-branch-structure",
+      "section": "152.8.7",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4889",
+      "artifact_sha256": "cdaffaeb8218a471b9758e2600d92f2d91102a9e073c87cd35c5253509aa7b04",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/RUS/indicator/NV.SRV.TOTL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/RUS/indicator/NV.IND.TOTL.ZS?date=2023&format=json",
+        "https://api.worldbank.org/v2/country/RUS/indicator/NV.AGR.TOTL.ZS?date=2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    },
+    {
+      "artifact": "g9-geography-practice-junior1643-evaluate-development-dynamics",
+      "requirement": "g9-geo-result-evaluate-development-dynamics",
+      "section": "152.8.7",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4891",
+      "artifact_sha256": "ff34f2c9fd248df56a7001a9c1910866f416633ecf21741f340dc317b69b615b",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.KD.ZG?date=2021:2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference years in task, rounded to 3 decimals; values can be revised"
+    }
+  ],
+  "wdi": {
+    "https://api.worldbank.org/v2/country/CAN;AUS/indicator/EN.POP.DNST?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "AUS",
+          "2023",
+          3.466
+        ],
+        [
+          "CAN",
+          "2023",
+          4.557
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.KD.ZG?date=2021:2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "RUS",
+          "2023",
+          4.067
+        ],
+        [
+          "RUS",
+          "2022",
+          -1.435
+        ],
+        [
+          "RUS",
+          "2021",
+          5.866
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/CAN/indicator/EN.POP.DNST?date=2021:2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "CAN",
+          "2023",
+          4.557
+        ],
+        [
+          "CAN",
+          "2022",
+          4.432
+        ],
+        [
+          "CAN",
+          "2021",
+          4.351
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS;WLD;CAN/indicator/SP.DYN.LE00.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "CAN",
+          "2023",
+          81.626
+        ],
+        [
+          "RUS",
+          "2023",
+          73.255
+        ],
+        [
+          "WLD",
+          "2023",
+          73.331
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS;WLD;CAN/indicator/SP.DYN.TFRT.IN?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "CAN",
+          "2023",
+          1.27
+        ],
+        [
+          "RUS",
+          "2023",
+          1.41
+        ],
+        [
+          "WLD",
+          "2023",
+          2.196
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS/indicator/NV.IND.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "RUS",
+          "2023",
+          30.798
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS/indicator/NV.SRV.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "RUS",
+          "2023",
+          57.439
+        ]
+      ]
+    },
+    "https://api.worldbank.org/v2/country/RUS/indicator/NV.AGR.TOTL.ZS?date=2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        [
+          "RUS",
+          "2023",
+          3.019
+        ]
+      ]
+    }
+  },
+  "unesco": [
+    "https://whc.unesco.org/en/list/1023/",
+    "https://whc.unesco.org/en/list/754/"
+  ]
+}
