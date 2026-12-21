@@ -1,0 +1,48 @@
+[
+  {
+    "subject": "geography",
+    "grade": 10,
+    "level": "advanced",
+    "artifact": "g10-geography-advanced-practice-unctad-seaborne-growth",
+    "requirement": "g10-geo-advanced-content-transport-mode-trend-statistics",
+    "section": "126.4.6.8",
+    "area": "content",
+    "kind": "written",
+    "verification": "rubric",
+    "physical_pdf_page": 3140,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3140",
+    "source_url": "https://unctad.org/system/files/official-document/rmt2026ch1_en.pdf#page=4",
+    "source_locator": "UNCTAD Review of Maritime Transport 2026, ch. I, subsection A.1, text p. 3 (physical PDF p. 4); section A.2 confirms both growth pairs. Same edition for both years.",
+    "artifact_sha256": "13288ae6519466f49217247d4c63887cd7f256f13ea838a6149b861ff9866292",
+    "author_note": "Новая формулировка вместо учебной модели железных дорог для exact evidence; старый draft не изменён. Уровни массы и тонно-миль с различными контекстами не делятся друг на друга; прогноз за 2026 не использован."
+  },
+  {
+    "subject": "geography",
+    "grade": 11,
+    "level": "advanced",
+    "artifact": "g11-geography-advanced-practice-pm25-four-scales",
+    "requirement": "g11-geo-advanced-content-global-problem-four-level-framework",
+    "section": "126.5.8.1",
+    "area": "content",
+    "kind": "written",
+    "verification": "rubric",
+    "physical_pdf_page": 3166,
+    "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3166",
+    "sources": [
+      {
+        "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-%28outdoor%29-air-quality-and-health",
+        "locator": "Key facts, published 24.10.2024, observations 2019."
+      },
+      {
+        "url": "https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-2024",
+        "locator": "Status 2024, key messages and Table 1, estimation 2022 EU-27."
+      },
+      {
+        "url": "https://www.berlin.de/sen/uvk/_assets/umwelt/luft/luftqualitaet/luftdaten-archiv/monats-und-jahresberichte/jahresbericht2022.pdf#page=25",
+        "locator": "Berlin environmental authority BLUME Jahresbericht 2022, Tabelle 7: national 10.0, Berlin 12.3 rolling three-year averages in the 2022 row."
+      }
+    ],
+    "artifact_sha256": "0a1f46914607bd8c84c70c3329b66457a61c009b18538326f7895e2aff33d066",
+    "author_note": "Новая формулировка с реальными источниками вместо учебных вымышленных рядов паводков; старый draft не изменён. Не приложение, все входы в условии."
+  }
+]
