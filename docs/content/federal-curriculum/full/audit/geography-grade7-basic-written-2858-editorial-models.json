@@ -168,6 +168,82 @@
       ],
       "editorial_model_sha256": "45c9b86a3e60d94485e89f95d445ab794a3af7d95718df640353f12eac06b985",
       "model_answer": "Озеро и риск затопления ограничивали использование низины людьми. Осушение изменило водный режим, и на месте озера появились поля и поселения. Но низкое положение никуда не исчезло: дамба и каналы по-прежнему нужны, чтобы управлять водой и сохранять сухие участки."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-content-biotope-conservation-study",
+      "artifact_sha256": "8dd27d8d989972f4444eef89841fb5a893f31a2e1522b4e9d57422a92d0be35b",
+      "section": "152.5.1.1",
+      "requirement": "g7-geo-content-biotope-conservation-study",
+      "physical_pdf_pages": [
+        4866,
+        4866
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4866",
+      "review_notes": "В модели прямо назван охраняемый биотоп — коралловый риф у побережья Флориды. Наблюдавшиеся перегрев и обесцвечивание отделены от предполагаемой эффективности, а сравнение остаётся концептуальной письменной оценкой с контролем условий, не указанием проводить опыт. Содержание NOAA ранее подтверждено и не изменено.",
+      "independent_source_urls": [
+        "https://www.nesdis.noaa.gov/news/noaa-satellites-assist-scientists-studying-mass-bleaching-event-of-florida-corals",
+        "https://www.fisheries.noaa.gov/national/habitat-conservation/transformational-habitat-restoration-and-coastal-resilience-projects",
+        "https://www.fisheries.noaa.gov/feature-story/noaa-and-partners-launch-next-generation-coral-restoration-following-florida-coral",
+        "https://repository.library.noaa.gov/view/noaa/77635"
+      ],
+      "editorial_model_sha256": "06a70606d75524b8165cff000b74b9a33d38b8629b06dd03de7ff1b207daf49f",
+      "model_answer": "Сохраняют коралловый риф у побережья Флориды, которому угрожает длительный перегрев. Сравнил бы восстановленные кораллы одного вида из двух групп: потомство переживших жару и восстановленные кораллы без такого отбора. При одинаковой температуре воды, глубине и сроке смотрел бы долю живых после жары. Это проверка предложенной меры, её успех ещё не показан."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-content-temperate-same-latitude-case",
+      "artifact_sha256": "2db966536a87f2624b5a3525d82b9f97a25c5cc816c4087a5955a525f7d63960",
+      "section": "152.5.3.2",
+      "requirement": "g7-geo-content-temperate-same-latitude-case",
+      "physical_pdf_pages": [
+        4868,
+        4868
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "review_notes": "Модель дополнила объяснение обеих сторон тепловой инерции: зимой океан медленнее остывает, летом медленнее нагревается. Зима названа явно; по 1991–2020 ECCC точные разности 14,1 и 35,8 °C; между станциями 20,4 °C в январе и 1,3 °C в июле. Близость, не тождество широт и ограниченный вывод сохранены.",
+      "independent_source_urls": [
+        "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1108395&dispBack=0&lstProvince=BC&searchType=stnProv",
+        "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=5023222&dispBack=0&lstProvince=MB&searchType=stnProv"
+      ],
+      "editorial_model_sha256": "74ecae531107a62f713bc2bef1c0b07d3b465c13c33f52882c95663bdf386513",
+      "model_answer": "Ванкувер: 18,2 − 4,1 = 14,1 °C; Виннипег: 19,5 − (−16,3) = 35,8 °C. В январе разница между станциями 20,4 °C, в июле 1,3 °C: контраст больше зимой. Океан зимой остывает медленнее суши и смягчает зимний холод, а летом медленнее нагревается и сдерживает прогрев прибрежного воздуха. При близкой широте разное положение относительно океана существенно."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-compare-nature-population",
+      "artifact_sha256": "01cb249c9c0bbd345df0bf3659b947a074073d09bb46bce68f9874f910acdc15",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-compare-nature-population",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "Теперь модель отделяет оставшуюся четверть страны (Южный и другие острова) от населения только Южного острова; явно различает долю жителей и плотность с учётом площади. Рельеф назван по единым признакам, а сравнительная численность не выдана за природную причинность.",
+      "independent_source_urls": [
+        "https://www.stats.govt.nz/assets/Uploads/2023-Census-Your-Place-Your-Data-Online-session-presentation.pdf#page=10",
+        "https://teara.govt.nz/en/natural-environment/page-1",
+        "https://www.stats.govt.nz/information-releases/2023-census-population-counts-by-ethnic-group-age-and-maori-descent-and-dwelling-counts/"
+      ],
+      "editorial_model_sha256": "bc6675fdf83cd0a24d7c86273604eb6af3d67b974bef734bd51b07ca9f2858c0",
+      "model_answer": "На Северном острове в центре заметно вулканическое плато, а на Южном вытянута горная цепь Южных Альп. Северный остров намного населённее: на него приходится около трёх четвертей населения всей страны. В оставшуюся примерно четверть входят жители Южного и других островов, не только Южного. Из доли населения нельзя определить плотность: для неё нужна площадь. Причину лучше проверять по расположению крупных городов и рабочих мест."
+    },
+    {
+      "artifact": "g7-geography-practice-written2858-result-explain-territory-population",
+      "artifact_sha256": "fd7cc18fac72d9bb9cab35b46d3261694909bbafe8d9e9017131714a3f54b8ed",
+      "section": "152.8.5",
+      "requirement": "g7-geo-result-explain-territory-population",
+      "physical_pdf_pages": [
+        4886,
+        4886
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4886",
+      "review_notes": "Модель прямо сообщает национальную долю региона Окленд по переписи 2023 года, отдельно объясняет связь гаваней с портом, торговлей и работой и указывает послевоенную иммиграцию. Не выводит вклад факторов численно из единой доли.",
+      "independent_source_urls": [
+        "https://www.stats.govt.nz/assets/Uploads/2023-Census-Your-Place-Your-Data-Online-session-presentation.pdf#page=10",
+        "https://teara.govt.nz/en/auckland-region/print",
+        "https://www.stats.govt.nz/information-releases/2023-census-population-counts-by-ethnic-group-age-and-maori-descent-and-dwelling-counts/"
+      ],
+      "editorial_model_sha256": "50ef367e97bdc17d0b9eca8f093e2e88e6f7a422599029f668841d5d652664f7",
+      "model_answer": "По переписи 2023 года около трети населения страны жило в регионе Окленд. Гавани облегчали развитие порта и торговли; растущий коммерческий центр мог привлекать людей рабочими местами. Послевоенная иммиграция тоже поддерживала рост. Из самой доли нельзя вычислить вклад каждого фактора."
     }
   ]
 }

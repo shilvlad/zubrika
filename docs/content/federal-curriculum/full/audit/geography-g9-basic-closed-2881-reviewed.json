@@ -1,0 +1,214 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g9-geography-knowledge-next2881-content-machine-building-substitution-and-efficiency",
+      "requirement": "g9-geo-content-machine-building-substitution-and-efficiency",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.7.1.4",
+      "physical_pdf_page": 4874,
+      "physical_pdf_pages": [
+        4874,
+        4874
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4874",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://www.rostec.ru/media/news/predpriyatie-tekhmasha-razrabotalo-novuyu-model-kultivatora-rusich/",
+        "https://rostec.ru/media/news/elektrofiltry-rostekha-ochistyat-vozdukh-stolitsy-buryatii-ot-ugolnoy-pyli/"
+      ],
+      "artifact_sha256": "990b678229a1f53137915b63cf2eb8346ad5812134e1313adb1d35b5acc2f50d",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4874",
+      "locator": {
+        "reference": "152.7.1.4",
+        "pdf_pages": [
+          4874,
+          4874
+        ]
+      },
+      "verification": "independent-check",
+      "revision": 1,
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "Подтверждены отдельные гражданские примеры: Ростех прямо относит собственные рабочие органы нового «Русича» к программе импортозамещения; другое сообщение Ростеха подтверждает улов твёрдых частиц электрофильтрами на двух угольных котельных Улан-Удэ. Это не заявление о доле ранее закупавшихся деталей или гарантируемом проценте очистки. Ключ различает назначение обеих технологий.",
+      "objective": "На изученных примерах различить роль машиностроения в замещении импортной техники и в выпуске экологически эффективного оборудования.",
+      "clause_search_phrase": "Роль машиностроения в реализации целей политики импортозамещения. Машиностроение и охрана окружающей среды",
+      "independent_correct_index": 0,
+      "independent_correct_text": "А показывает замещение импортной детали; Б — выпуск оборудования для защиты воздуха.",
+      "independent_additional_sources": [
+        "https://rostec.ru/media/news/tekhnodinamika-podvela-itogi-proizvodstva-selkhoztekhniki-rusich-za-pyat-let/"
+      ]
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-content-clusters-sez-tor-distinction",
+      "requirement": "g9-geo-content-clusters-sez-tor-distinction",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.7.1.8",
+      "physical_pdf_page": 4876,
+      "physical_pdf_pages": [
+        4876,
+        4876
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://gisp.gov.ru/nmp/measure/8123904",
+        "https://invest.tatarstan.ru/upload/iblock/23d/investitsionnyy_potentsial_elabuzhskogo_munitsipalnogo_rayona.pdf#page=6",
+        "https://erdc.ru/about-tor/"
+      ],
+      "artifact_sha256": "cee7542ea8dca37b200508b50eaa706ef9d077da34b3bebfc53e55b7f7d04d2e",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876",
+      "locator": {
+        "reference": "152.7.1.8",
+        "pdf_pages": [
+          4876,
+          4876
+        ]
+      },
+      "verification": "independent-check",
+      "revision": 1,
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "Кластер определяется по кооперации, «Алабуга» создана ПП №784 как ОЭЗ промпроизводственного типа в рамках №116-ФЗ, «Большой Камень» создан ПП №43 как режим ТОР в рамках №473-ФЗ. Из кейса А не выводится официальный статус; однозначны все три сопоставления.",
+      "objective": "Различить промышленный кластер, особую экономическую зону и территорию опережающего развития по способу организации и статусу.",
+      "clause_search_phrase": "Кластеры. Особые экономические зоны",
+      "independent_correct_index": 1,
+      "independent_correct_text": "А — промышленный кластер; Б — ОЭЗ; В — ТОР.",
+      "independent_additional_sources": [
+        "https://erdc.ru/tors/bolshoy-kamen.html",
+        "https://alabuga.ru/file.php?IBLOCK_ID=161&ID=56364#page=1"
+      ]
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-content-federal-and-regional-programmes",
+      "requirement": "g9-geo-content-federal-and-regional-programmes",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.7.2.3",
+      "physical_pdf_page": 4876,
+      "physical_pdf_pages": [
+        4876,
+        4876
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://rosstat.gov.ru/storage/mediabank/postanovlenie484-30032021.pdf#page=3",
+        "https://minzdrav.gov-murman.ru/files/551_pp_passport.pdf#page=1",
+        "https://minzdrav.gov-murman.ru/documents/programs/gosproject/gp-report/2019/poyasnitelnaya-zapiska.pdf#page=1"
+      ],
+      "artifact_sha256": "a5d5e9f0d45fc53fe3f8fb4cea58fb163764c4d0cf3c326a81b645f810f9dfc6",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876",
+      "locator": {
+        "reference": "152.7.2.3",
+        "pdf_pages": [
+          4876,
+          4876
+        ]
+      },
+      "verification": "independent-check",
+      "revision": 1,
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "Постановление РФ №484 и его показатели подтверждают арктическую область действия, рабочие места и инвестиции. Паспорт областной программы №551-ПП подтверждает доступность помощи; не утверждается, что это сегодняшняя редакция или фактический результат. Ключ требует орган, охват и цель обоих примеров.",
+      "objective": "По двум примерам отличить федеральную и региональную целевые программы по органу, охвату и ожидаемому результату.",
+      "clause_search_phrase": "Федеральные и региональные целевые программы.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "А — федеральная, охватывает Арктическую зону и направлена на инвестиции и работу; Б — региональная, касается доступа жителей Мурманской области к медпомощи.",
+      "independent_additional_sources": [
+        "https://mchs.gov.ru/dokumenty/bazovye-normativnye-pravovye-akty/postanovleniya-pravitelstva-rf/8174",
+        "https://minzdrav.gov-murman.ru/files/551_pp_passport.pdf#page=13"
+      ]
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-result-advanced-development-territory",
+      "requirement": "g9-geo-result-advanced-development-territory",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.7",
+      "physical_pdf_page": 4890,
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://erdc.ru/about-tor/"
+      ],
+      "artifact_sha256": "549d6000a56117026ad634bd407de64865daee0d760e9025884be801380d7049",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "locator": {
+        "reference": "152.8.7",
+        "pdf_pages": [
+          4890,
+          4890
+        ]
+      },
+      "verification": "independent-check",
+      "revision": 1,
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "КРДВ подтверждает особый правовой режим, резидентство и поддержку проектов. Допустимость конкретного проекта оставлена условной («претендовать»), гарантий льгот, запуска или прибыли нет; знание назначения ТОР нужно для выбора.",
+      "objective": "Применить понятие территории опережающего развития к описанию её назначения.",
+      "clause_search_phrase": "территория опережающего развития",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Дать проекту возможность претендовать на статус резидента и предусмотренные режимом льготы и инфраструктуру, чтобы облегчить запуск предприятия.",
+      "independent_additional_sources": []
+    },
+    {
+      "artifact": "g9-geography-knowledge-next2881-result-industrial-location-forms",
+      "requirement": "g9-geo-result-industrial-location-forms",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.7",
+      "physical_pdf_page": 4890,
+      "physical_pdf_pages": [
+        4890,
+        4890
+      ],
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "file": "editorial/geography-grade9-knowledge-next-2881.json",
+      "primary_sources": [
+        "https://gisp.gov.ru/nmp/measure/8123904",
+        "https://gisp.gov.ru/nmp/measure/12449151/stage"
+      ],
+      "artifact_sha256": "3a9f02a872b9ca18d08daab0f0ef1d980fade0abff8470eec55d3143452da9e7",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
+      "locator": {
+        "reference": "152.8.7",
+        "pdf_pages": [
+          4890,
+          4890
+        ]
+      },
+      "verification": "independent-check",
+      "revision": 1,
+      "verdict": "PASS",
+      "review_status": "PASS",
+      "review_notes": "Условная производственная цепочка самостоятельных предприятий даёт не просто соседство, а распределение операций и совместные испытания. Верная строка требует распознать форму по реальным признакам, прямо не заявляет официального статуса.",
+      "objective": "Распознать современную форму размещения производства по структуре связей предприятий.",
+      "clause_search_phrase": "современные формы размещения производства",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Это пример связей промышленного кластера: предприятия кооперируются ради общего изделия; официальный статус из условия не следует.",
+      "independent_additional_sources": []
+    }
+  ]
+}
