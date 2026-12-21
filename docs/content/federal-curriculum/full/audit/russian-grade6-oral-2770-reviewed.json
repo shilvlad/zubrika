@@ -1,0 +1,269 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли независимую проверку. Педагог наблюдает устную работу; фактическое проведение и публикация не подтверждались.",
+  "items": [
+    {
+      "artifact": "g6-russian-practice-oral-2770-pencil-case-observation",
+      "requirement": "g6-russian-result-2-001",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "88ff4d71fafcf2533c7006bccf9d1d036c27c002862fa3bbc5423cccc93a3b01",
+      "teacher_script": "russian-g6-oral-2770-a.md",
+      "teacher_script_sha256": "ee8cf4f22d657d5b173145d5007ba8e294063bb50597e7c9a8be33434b0b8e86",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Реально наблюдаемая коробка даёт конкретное содержание описательного монолога; целевой порог — шесть произнесённых предложений, взаимное положение и ещё два видимых признака. Параметры оцениваются по фактически выложенному.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-misplaced-object-narrative",
+      "requirement": "g6-russian-result-2-002",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "ba968bf43aa29a344c371a62ebb9944e0b46aae6935a70c2c94697c5e34d5cdc",
+      "teacher_script": "russian-g6-oral-2770-a.md",
+      "teacher_script_sha256": "ee8cf4f22d657d5b173145d5007ba8e294063bb50597e7c9a8be33434b0b8e86",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Устный рассказ о наблюдавшемся случае включает начало, поиск и исход в шести предложениях. Учитель вправе показать немую последовательность вместо требования личной истории, не давая готовых формулировок.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-label-on-box-reasoning",
+      "requirement": "g6-russian-result-2-003",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "9f6d389b0bea14bccce4708ff9791c62a370838e0bc4528a47c036ddcd9c723d",
+      "teacher_script": "russian-g6-oral-2770-a.md",
+      "teacher_script_sha256": "ee8cf4f22d657d5b173145d5007ba8e294063bb50597e7c9a8be33434b0b8e86",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Наблюдавшийся выбор места хранения служит основанием устного монолога из шести предложений: тезис, два различных аргумента, деталь и вывод. Противоположная аргументированная позиция допустима.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-root-versus-ending-report",
+      "requirement": "g6-russian-result-2-004",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "4da55225d7774390548f776e05d69e3a70da11f121eb5c8f9137c55e3a1342b5",
+      "teacher_script": "russian-g6-oral-2770-a.md",
+      "teacher_script_sha256": "ee8cf4f22d657d5b173145d5007ba8e294063bb50597e7c9a8be33434b0b8e86",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Наблюдается выступление о морфемике: «сад» и «садовый» — разные однокоренные слова; «сады» и «садами» — формы существительного с окончаниями -ы и -ами. Примеры учителя скрыты; проверяется собственный пример изменения формы.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-invite-to-sort-cards",
+      "requirement": "g6-russian-result-2-005",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "8a56cdcd7ab6d5b5a7717a3295ecee04f4136d77fc650e82574fd119cbe1b542",
+      "teacher_script": "russian-g6-oral-2770-b.md",
+      "teacher_script_sha256": "e7140036a008984c753fc675343798527ccbe325fe32a18852e99d923d48f5e8",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Живой диалог с реальным затруднением собеседника требует инициативы и адаптации просьбы; четыре собственные реплики ученика. Учитель не читает за ученика вторую сторону.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-swap-shelf-opinion",
+      "requirement": "g6-russian-result-2-006",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "035071b0ceb411b43aafae5585cdcfc1cfa0386709f39e048ab278b4e258d342",
+      "teacher_script": "russian-g6-oral-2770-b.md",
+      "teacher_script_sha256": "e7140036a008984c753fc675343798527ccbe325fe32a18852e99d923d48f5e8",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Живой обмен мнениями требует собственной позиции, запроса чужой и ответа на реально высказываемый довод, минимум четыре реплики ученика. Разные мнения и мотивированный смешанный подход допустимы.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-forgotten-book-retell",
+      "requirement": "g6-russian-result-2-010",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "5742886bbf597a97ee0faef14e6c88bb852e27b34eac1d6aa965af0a358cc51f",
+      "teacher_script": "russian-g6-oral-2770-b.md",
+      "teacher_script_sha256": "e7140036a008984c753fc675343798527ccbe325fe32a18852e99d923d48f5e8",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Только аудирование: один прочитанный учителем без показа рассказ, затем устный пересказ с причинно связанной последовательностью. Независимый подсчёт исходника: 122 слова при минимуме 110.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-raincoat-theme-and-thought",
+      "requirement": "g6-russian-result-2-011",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "09563d7302b53595504302d17ce467961f45204423d5eb7acdcf86eef703a193",
+      "teacher_script": "russian-g6-oral-2770-c.md",
+      "teacher_script_sha256": "d7eeeca3e1426e94cee0faaee5e5d07c5f4a2a71f05e0bd0f1b37e70b2d69673",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Только аудирование, затем отдельные устные формулировки темы и основной мысли с обоснованием услышанным. Источник не показывается. Независимый подсчёт: 200 слов при минимуме 180.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-raincoat-question-and-answer",
+      "requirement": "g6-russian-result-2-012",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "ebe59aba35c742bc9d17835a1ff98a3f69e74c44fea58fa2a00f8748a82e4c81",
+      "teacher_script": "russian-g6-oral-2770-c.md",
+      "teacher_script_sha256": "d7eeeca3e1426e94cee0faaee5e5d07c5f4a2a71f05e0bd0f1b37e70b2d69673",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Ученик сам задаёт устный вопрос и отвечает с опорой на услышанное, без предъявления примера. Тот же рассказ не объединён с заданиями на тему в одну сессию; независимый подсчёт: 200 слов при минимуме 180.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-paper-pocket-detailed-retell",
+      "requirement": "g6-russian-result-2-013",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "64a596fbb6623a83d0fdc9a07bb628f63705c1cb6994c2975a0e4c2be080ca52",
+      "teacher_script": "russian-g6-oral-2770-d.md",
+      "teacher_script_sha256": "d5d75b630e373f5c0ab297bf21d1e6bdfc74fc1df3e08a995f26127800b261be",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Учитель отдельно выдаёт только художественный текст для самостоятельного чтения; без ключа и замены аудированием. Подробный устный пересказ требует причин и деталей всех частей. Независимый подсчёт: 178 слов при минимуме 160.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-reading-cards-condensed-retell",
+      "requirement": "g6-russian-result-2-014",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "4652118c792e13f20d4777b2154fbe7232f7974b9205f8818997632aa153262e",
+      "teacher_script": "russian-g6-oral-2770-d.md",
+      "teacher_script_sha256": "d5d75b630e373f5c0ab297bf21d1e6bdfc74fc1df3e08a995f26127800b261be",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Только раздаточный исходный рассказ, чтение про себя, затем сжатый устный пересказ: проблема, решение с причиной и итог; четыре-пять предложений и обобщение деталей не сводятся к простому счёту. Независимый подсчёт: 172 слова при минимуме 165.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    },
+    {
+      "artifact": "g6-russian-practice-oral-2770-chairs-and-tables-oral-norm",
+      "requirement": "g6-russian-result-2-015",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.2",
+      "kind": "oral",
+      "area": "results",
+      "verification": "teacher-observation",
+      "artifact_sha256": "dc6633745c7d6793e78b4010b7c256bcbd7d0bfb43caa4b34e15a7f6d9f9bfc6",
+      "teacher_script": "russian-g6-oral-2770-e.md",
+      "teacher_script_sha256": "1aed90ec4dbfbf619c8df05f702f07e82fc939b6e5d32d71184d7e8184b7c4e2",
+      "physical_pdf_pages": [
+        57,
+        57
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=57",
+      "review_notes": "ФОП ООО №370, §19.11.5.2, физ. с. 57. Ученик, не видя и не слыша ключа, преобразует числа и именительные ярлыки в самостоятельные устные фразы: два стула, три стола, пять стульев. Точные формы наблюдает учитель; допустимо самоисправление.",
+      "verdict": "PASS",
+      "review_status": "content-pass-teacher-observation-required"
+    }
+  ]
+}
