@@ -291,5 +291,43 @@
       "prompt_sha256": "1bc925a595247271fae09d17be6251e47f2e805fdccff6f0559f6736ea717ce5",
       "editorial_asset_review_required": true
     }
+  ],
+  "australia-oceania-physical-worksheet.jpg": [
+    {
+      "id": "g5-geography-practice-next-map-measure-alice-sydney",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "0dda7ad23346b70deab971b5b18adad7b581710fe4e1da79ce301305a3ef4f28",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-map-draw-two-australian-relief-regions",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "99cf640140df42b012dc94ab1ca427c63e2f18339d6c906fda392d38844adec6",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g6-geography-practice-next-map-locate-tasman-sea-chart",
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "section": "152.8.4",
+      "prompt_sha256": "7e5dc0c0c59b70a8b815afc762686c69ff991d7ac89c99f789836000bf6c36ce",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g7-geography-practice-next-map-mainland-versus-oceania",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.5.1.2",
+      "prompt_sha256": "494dfdaa01bdaf2132cc96aa907d6c40e37ccc914a350f93a31f97facbc44f87",
+      "editorial_asset_review_required": true
+    }
   ]
 }

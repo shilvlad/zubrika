@@ -30,6 +30,7 @@ MEDIA_TYPES = {
     "senior-physics-wien-normalised.svg": "image/svg+xml",
     "vermeer-milkmaid-sk-a-2344.jpg": "image/jpeg",
     "siberia-rivers-lakes-relief.jpg": "image/jpeg",
+    "australia-oceania-physical-worksheet.jpg": "image/jpeg",
     "south-america-relief.jpg": "image/jpeg",
     "south-atlantic-10s-profile.jpg": "image/jpeg",
     "chelsa-russia-climate-five-panels.jpg": "image/jpeg",

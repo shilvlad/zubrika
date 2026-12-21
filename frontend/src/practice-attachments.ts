@@ -33,6 +33,10 @@ const files=[
   ["siberia-rivers-lakes-relief.jpg", "g7-geography-practice-next-map-compare-siberian-river-courses", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
   ["siberia-rivers-lakes-relief.jpg", "g8-geography-practice-next-map-point-to-ob-and-yenisey", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
   ["siberia-rivers-lakes-relief.jpg", "g8-geography-practice-next-map-point-to-baikal-and-taymyr", "Скачать физическую карту рек и озёр Сибири (JPEG)"],
+  ["australia-oceania-physical-worksheet.jpg", "g5-geography-practice-next-map-measure-alice-sydney", "Скачать физическую карту Австралии и Океании (JPEG)"],
+  ["australia-oceania-physical-worksheet.jpg", "g5-geography-practice-next-map-draw-two-australian-relief-regions", "Скачать физическую карту Австралии и Океании (JPEG)"],
+  ["australia-oceania-physical-worksheet.jpg", "g6-geography-practice-next-map-locate-tasman-sea-chart", "Скачать физическую карту Австралии и Океании (JPEG)"],
+  ["australia-oceania-physical-worksheet.jpg", "g7-geography-practice-next-map-mainland-versus-oceania", "Скачать физическую карту Австралии и Океании (JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

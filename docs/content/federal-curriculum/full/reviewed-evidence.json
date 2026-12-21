@@ -36274,5 +36274,73 @@
     "artifact_sha256": "cecea4e88b1ca97edd96acdb584c90c1df6d5f8823740c097618bbf23a6656fc",
     "review_notes": "7/10=0,7; 197/250=0,788; отклонения 0,1 и 0,012. Близость частоты при большом числе независимых повторов вероятностная, отдельный день не предопределён.",
     "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.8.3",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-geography-practice-next-map-measure-alice-sydney",
+    "requirement": "g5-geo-result-map-distance",
+    "artifact_sha256": "cb96cb9094dd0297856b26e8cca6f6414fd1b9b7e8ae7563aa4d61b9089b4d2a",
+    "review_notes": "Правильный масштаб врезки Б, а не обзорной градусной карты; радиальное расстояние от центра равноудалённой проекции независимо пересчитано как 2027,969 км. Приближённое измерение по реальным пикселям даёт 2019 км; четыре секции по 500 км соответствуют рубрике. Подписи городов и шкала читаются.",
+    "revision": 1,
+    "asset_sha256": {
+      "australia-oceania-physical-worksheet.jpg": "c152375db5f264344402b47246e768ea91ec32480165120a4af13f09cf548323"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.8.3",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-geography-practice-next-map-draw-two-australian-relief-regions",
+    "requirement": "g5-geo-result-outline-major-relief",
+    "artifact_sha256": "f950b7b41111aad466224d562fad32ce26686ec51e7e6e9b81371958a9ae205e",
+    "review_notes": "Сопоставлены живой рельеф на карте А и действительно незаполненный контур В. Проверяются самостоятельное нанесение/подписи восточного нагорья и внутренней низменности, не простое перечисление. Цель требует работы с листом, но не заявляет совершённой или принятой школьной работы. Масштабная грубость допущена; контрольные узлы 30° ю. ш., 140° в. д. +27 м и 151° в. д. +676 м. Geoscience Australia подтверждает относительное положение областей.",
+    "revision": 1,
+    "asset_sha256": {
+      "australia-oceania-physical-worksheet.jpg": "c152375db5f264344402b47246e768ea91ec32480165120a4af13f09cf548323"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.8.4",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g6-geography-practice-next-map-locate-tasman-sea-chart",
+    "requirement": "g6-geo-result-ocean-location",
+    "artifact_sha256": "55501a7be763bcd0f4fb3ae1895b9c06b56ad5d8d4c4511ac8476ec262ac1121",
+    "review_notes": "Метка у 37,5° ю. ш., 162,5° в. д. действительно в клетке 35–40° ю. ш., 160–170° в. д. и в Тасмановом море; источник NOAA NCEI подтверждает положение. Восточнее юго-востока Австралии, западнее островов Новой Зеландии; в подписи есть океан и суша. Реальный узел Т −3312 м, но чтение точной глубины не требуется.",
+    "revision": 1,
+    "asset_sha256": {
+      "australia-oceania-physical-worksheet.jpg": "c152375db5f264344402b47246e768ea91ec32480165120a4af13f09cf548323"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.5.1.2",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-geography-practice-next-map-mainland-versus-oceania",
+    "requirement": "g7-geo-content-continents-parts-world",
+    "artifact_sha256": "1c1a7547aec57f5b3fd487bf3dee0df3822050c4c174000947a09f199bac18a8",
+    "review_notes": "PDF33 физ. 4866 §152.5.1.2: прямо названа часть света именно в принятой здесь школьной классификации, с оговоркой о вариативности. Учащийся показывает две разные формы суши на реальном листе и приводит доказательство (острова отдельно, Тасманово море и восток/юго-восток). Рубрика проверяет отличие от материка и не требует границ всей части света. JPEG, оставшиеся три объекта и их пины неизменны. Проверена редакционная редакция, не прохождение учеником или выдача.",
+    "revision": 1,
+    "asset_sha256": {
+      "australia-oceania-physical-worksheet.jpg": "c152375db5f264344402b47246e768ea91ec32480165120a4af13f09cf548323"
+    }
   }
 ]

@@ -1,0 +1,27 @@
+{
+  "spherical_haversine_km": 2027.968694670469,
+  "render_pixel_centres": [
+    [
+      555,
+      1511
+    ],
+    [
+      756,
+      1667
+    ]
+  ],
+  "render_1500km_scale_bar_pixel_ends": [
+    228,
+    417
+  ],
+  "estimated_by_pixels_km": 2019.3227575335673,
+  "source_terms": [
+    "https://www.ncei.noaa.gov/sites/default/files/2023-01/Frequently%20Asked%20Questions.pdf#page=1",
+    "https://www.naturalearthdata.com/about/terms-of-use/"
+  ],
+  "corroborating": [
+    "https://www.ga.gov.au/scientific-topics/national-location-information/geography/largest-longest-highest",
+    "https://www.ncei.noaa.gov/archive/archive-management-system/OAS/bin/prd/jquery/seaname/details/112",
+    "https://pubs.usgs.gov/publication/pp1395"
+  ]
+}
