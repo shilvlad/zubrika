@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 7,
+  "subject": "mathematics",
+  "strand": "mathematics",
+  "topic_title": "Понятия и распознавание",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+    "sections": [
+      "146.6.2"
+    ]
+  },
+  "items": [
+    {
+      "external_id": "g7-mathematics-basic-content-1179-crossing-angle-roles",
+      "card": {
+        "title": "Смежные и вертикальные углы",
+        "definition": "Смежные углы имеют общую сторону, а две другие образуют прямую; их сумма 180°. Вертикальные углы лежат напротив друг друга при пересечении прямых и равны."
+      },
+      "question": {
+        "prompt": "Прямые AB и CD пересекаются в O. Точка O лежит между A и B и между C и D. Сравни ∠AOC с ∠COB и ∠BOD. Какое утверждение верно?",
+        "options": [
+          "∠AOC и ∠COB смежные, их сумма 180°; ∠AOC и ∠BOD вертикальные и равны.",
+          "∠AOC и ∠COB вертикальные и равны; ∠AOC и ∠BOD смежные.",
+          "Обе пары смежные и имеют сумму 90°.",
+          "Обе пары вертикальные, так как имеют общую вершину."
+        ],
+        "correct_index": 0,
+        "explanation": "У ∠AOC и ∠COB общая сторона OC, а OA и OB — противоположные лучи: эти углы смежные и в сумме дают 180°. У ∠AOC и ∠BOD обе стороны попарно противоположны (OA и OB, OC и OD), поэтому углы вертикальные и равны."
+      }
+    }
+  ]
+}
