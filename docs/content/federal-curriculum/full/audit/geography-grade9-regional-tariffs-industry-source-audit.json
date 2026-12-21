@@ -1,0 +1,67 @@
+{
+  "stage": "author-replacements-no-independent-review",
+  "base": "35362f9",
+  "links": [
+    {
+      "artifact": "g9-geography-practice-household-tariff-step-comparison",
+      "requirement": "g9-geo-content-regional-household-electricity-prices",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "written",
+      "area": "content",
+      "section": "152.7.1.2",
+      "physical_pdf_page": 4873,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4873",
+      "artifact_sha256": "c727fd3a8875a7c639cf17ea07267a296b171bf543ded740f5b948319c6fbaff",
+      "old_artifact_sha256": "6c686188c50c41ef5c70a21289eb50c521dd27a32c3270d92cc58eb9332564bc",
+      "primary_sources": [
+        "https://mosreg.ru/sobytiya/novosti/news-submoscow/zhitelyam-podmoskovya-rasskazali-kak-izmenyatsya-tarify-na-elektroenergiyu-s-1-iyulya",
+        "https://ktc.mosreg.ru/download/document/13880661",
+        "https://sazd.lenoblzaks.ru/SAZD/%D1%84%D0%B0%D0%B9%D0%BB/2508537/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82_%D0%9E%D0%97__4394_1_25_06_0-PDF#page=16",
+        "https://t.me/s/lenrtk47?before=672",
+        "https://77.rosstat.gov.ru/storage/mediabank/%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%98%20%D0%9E%D0%A1%D0%9E%D0%91%D0%9E%D0%99%20%D0%92%D0%90%D0%96%D0%9D%D0%9E%D0%A1%D0%A2%D0%98.pdf#page=4"
+      ]
+    },
+    {
+      "artifact": "g9-geography-practice-metallurgy-comparable-unit-cost",
+      "requirement": "g9-geo-content-metallurgy-cost-factors",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "written",
+      "area": "content",
+      "section": "152.7.1.3",
+      "physical_pdf_page": 4874,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4874",
+      "artifact_sha256": "ed17cbfbe0da5e91a15494ef79426f1020ac126122b1b5178dbdd471b8d7150e",
+      "old_artifact_sha256": "a86113a9b2c1a1c87ef9ee22823945390c9080e7f68eb4b85fdf6bfb610ce435",
+      "primary_sources": [
+        "https://mmk.ru/upload/iblock/828/josvcu5q91uc9rb47wsug9ikwn94i76j/MMK_Integrated_Annual_Report_2023_RUS.pdf#page=16",
+        "https://reportcollection.inion.ru/reports/download/?reportId=4707#page=93",
+        "https://reportcollection.inion.ru/reports/download/?reportId=4707#page=94"
+      ]
+    },
+    {
+      "artifact": "g9-geography-practice-far-east-cluster-railway-ports",
+      "requirement": "g9-geo-content-far-east-industrial-cluster-siting",
+      "subject": "geography",
+      "grade": 9,
+      "level": "basic",
+      "kind": "map",
+      "area": "content",
+      "section": "152.7.2.2",
+      "physical_pdf_page": 4876,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4876",
+      "artifact_sha256": "b3f216b94352667174ac3d57b6b32a8acf5521825d8bca0c7bd0a209a6c6056b",
+      "old_artifact_sha256": "3ee7961371ab4484f3bee71266d56ecb47d779120f90929818bab294ca40772e",
+      "primary_sources": [
+        "https://www.sibur.ru/ru/press-center/news-and-press/amurskiy-gkhk-prinyal-osnovnoe-syre-s-amurskogo-gpz/",
+        "https://www.sibur.ru/ru/press-center/news-and-press/Obshchestvennost-Svobodnogo-i-Svobodnenskogo-rayona-podderzhala-proekt-stroitelstva-Amurskogo-GKHK/",
+        "https://www.sibur.ru/ru/press-center/news-and-press/SIBUR-i-Gazprom-dogovorilis-o-sovmestnom-ispolzovanii-infrastruktury-Amurskogo-GPZ-i-Amurskogo-GKHK-/"
+      ],
+      "asset": "amur-cluster-grade9.svg",
+      "asset_sha256": "4c303fc3cbdeaf52dbd7762ed2160a352615f20fa6d44bfa0919f37bccb0de61"
+    }
+  ]
+}

@@ -179,5 +179,14 @@
     "section": "147.4.5.3.4",
     "prompt_sha256": "55ccc52d408438af8be41a9274ce8e05e05bd6660e4b9d11f3c515b695cfddf1",
     "editorial_asset_review_required": true
+  },
+  "amur-cluster-grade9.svg": {
+    "id": "g9-geography-practice-far-east-cluster-railway-ports",
+    "subject": "geography",
+    "grade": 9,
+    "level": "basic",
+    "section": "152.7.2.2",
+    "prompt_sha256": "aa39e761811de7e3a5e520b7af086d7baa54b1c6c280dace9250fdafa69e7ec5",
+    "editorial_asset_review_required": true
   }
 }
