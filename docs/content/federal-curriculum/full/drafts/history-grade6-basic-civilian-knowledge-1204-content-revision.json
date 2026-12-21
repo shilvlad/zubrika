@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "stage": "editorial-draft-not-an-import-package",
+  "grade": 6,
+  "subject": "history",
+  "strand": "civilian-knowledge-1204",
+  "topic_title": "История: общество, культура и учреждения",
+  "level": "basic",
+  "school_year": "2026/27",
+  "source": {
+    "url": "https://fgosreestr.edsoo.ru/educational-program/33",
+    "sections": [
+      "150.8.3.3.1"
+    ],
+    "supporting_pages": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704"
+  },
+  "items": [
+    {
+      "external_id": "g6-history-fop-1204-magna-carta-issue-first-year",
+      "card": {
+        "title": "Две даты Средневековья: Москва и Великая хартия",
+        "definition": "Первое известное летописное упоминание Москвы относится к 1147 году. Первоначальную Великую хартию вольностей в Англии оформили в 1215 году при короле Иоанне, а 1225 год относится к последующей редакции."
+      },
+      "question": {
+        "prompt": "Укажи даты в том же порядке: первое летописное упоминание Москвы; первоначальная Великая хартия вольностей.",
+        "options": [
+          "1147 и 1225.",
+          "1215 и 1147.",
+          "1147 и 1215.",
+          "1225 и 1215."
+        ],
+        "correct_index": 2,
+        "explanation": "В Ипатьевской летописи Москва упомянута под 1147 годом; оригинальная Великая хартия — 1215. Это дата упоминания, не установленный год основания города."
+      }
+    }
+  ]
+}
