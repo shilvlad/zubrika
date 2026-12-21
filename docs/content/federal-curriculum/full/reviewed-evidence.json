@@ -33896,5 +33896,61 @@
     "artifact_sha256": "8e1f60d7e6269da3ed6f6d9057d751f1eede4fae9a0d742055c30f072be7e57b",
     "review_notes": "Применимость приближения прямо задана и оценивается.",
     "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 9,
+    "level": "basic",
+    "section": "19.11.8.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-russian-practice-written-2380-museum-labels-three-materials-table",
+    "requirement": "g9-russian-result-3-020",
+    "artifact_sha256": "a8119ed6ea7b02a896980b09f4bb412ea4205ad520caceb875f8b07b988c2014",
+    "review_notes": "PDF33 физ. 71, §19.11.8.3. Модель реально содержит заголовок и три отдельные строки, в каждой три ячейки с разделителями |. Бумага — легко заменить/временная выставка; пластик — легче протереть/у раковины; металл — сложнее заменить/постоянный раздел. Факты и требования соблюдены.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 9,
+    "level": "basic",
+    "section": "19.11.8.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-russian-practice-written-2380-school-index-card-flowchart",
+    "requirement": "g9-russian-result-3-021",
+    "artifact_sha256": "ca997a84a3143e34608b8282dd946082333deb4089e06a5b233e6ddbe099955e",
+    "review_notes": "PDF33 физ. 71, §19.11.8.3. Модель тремя строками связывает вход с проверкой автора. От проверки явно выходят две подписанные стрелки: «да» через шифр к полке, «нет» обратно к шагу поиска исходной карточки. Нет вымышленного действия или разорванной ветви.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 9,
+    "level": "basic",
+    "section": "19.11.8.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-russian-practice-written-2380-delivery-record-table-description",
+    "requirement": "g9-russian-result-3-022",
+    "artifact_sha256": "2dbbdcccad213f5617065734c06dcf45d17817c7c2feb25332525ff990ffe03a",
+    "review_notes": "PDF33 физ. 71, §19.11.8.3. Условие теперь даёт реальные разделённые строки и три колонки «День | Принято | Передано», с отдельным заголовком про папки и архив. В проверенном фронтенде открытый prompt отображается как текст с white-space: pre-wrap, сохраняя переносы строк и символы |. Модель передаёт 12/8, 10/10, 14/11; максимум 14 в среду, четыре предложения, без домысла.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "116.6.4.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g10-physics-advanced-practice-2380-paper-three-resistor-records",
+    "requirement": "g10-phy-advanced-c-116-6-4-2-ohm-material-geometry",
+    "artifact_sha256": "8e639c204693f0114c3c46a387e3f30785c1f5ede0c9c9d57f217c97f0395235",
+    "review_notes": "Оба сравнения при прочих равных теперь явно запрошены, как и граница вывода по двум отсчётам. Рубрика совпадает с заданием: у А и Б меняется только длина, у А и В только площадь, одинаковое ρ для всех трёх поддерживает модель одного материала. Исходный критерий HOLD закрыт. Чисто условные данные; никаких инструкций по подключению.",
+    "revision": 1
   }
 ]

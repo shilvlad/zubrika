@@ -169,6 +169,45 @@
       "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
       "editorial_model_sha256": "5999b9d64b7724ee95d39efe5f09e7475ac95607c92eb68f027ee960914c40a9",
       "editorial_model": "«Где хранится папка?» — спросила посетительница. Вопросительный знак завершает реплику внутри кавычек, тире отделяет слова автора."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-museum-labels-three-materials-table",
+      "artifact_sha256": "a8119ed6ea7b02a896980b09f4bb412ea4205ad520caceb875f8b07b988c2014",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-020",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "2db7b33d42ca058ec064c28cc294481fedf4e7e94c329bd973e810ab326e09ce",
+      "editorial_model": "Материал | Свойство | Применение\nБумага | Легко заменить | Временная выставка\nПластик | Проще протереть после брызг | Рядом с раковиной\nМеталл | Сложнее заменить | Постоянный раздел"
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-school-index-card-flowchart",
+      "artifact_sha256": "ca997a84a3143e34608b8282dd946082333deb4089e06a5b233e6ddbe099955e",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-021",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "09b3f687b28e56aa002e45f6419c1ed12ba30a4693a82ae324cb44def824da09",
+      "editorial_model": "Найти карточку по названию → Автор совпадает?\nАвтор совпадает? → да → записать шифр → перейти к полке.\nАвтор совпадает? → нет → вернуться к шагу «Найти карточку по названию»."
+    },
+    {
+      "artifact": "g9-russian-practice-written-2380-delivery-record-table-description",
+      "artifact_sha256": "2dbbdcccad213f5617065734c06dcf45d17817c7c2feb25332525ff990ffe03a",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-022",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "editorial_model_sha256": "749f77dddd2bc191bae15ed873965512d0117bd5a771c2575bced3f75ffe48ca",
+      "editorial_model": "В понедельник приняли 12 папок, а передали в архив 8. Во вторник оба показателя составили 10. В среду приняли 14 папок и передали 11. Больше всего папок приняли в среду."
     }
   ]
 }
