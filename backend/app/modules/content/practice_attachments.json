@@ -215,5 +215,43 @@
     "section": "152.6.2.3",
     "editorial_asset_review_required": true,
     "prompt_sha256": "2ee124bb394a6ccbd4dac1f7ef461bf5f0eeedad47fa8bd4ac2cd73a4858cc17"
+  },
+  "south-america-relief.jpg": [
+    {
+      "id": "g5-geography-practice-next-map-andes-elevation-bands",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.3.4.1",
+      "prompt_sha256": "5532195a25feab5adf0e593ae3df3b3f366a9653c64c03ff2b2afded620f6417",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g5-geography-practice-next-map-point-to-large-relief-areas",
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "section": "152.8.3",
+      "prompt_sha256": "6586d9603294abd55a31d7668d67a7c078293501057e1b5239de63038e94b13d",
+      "editorial_asset_review_required": true
+    },
+    {
+      "id": "g7-geography-practice-next-map-place-lake-titicaca-on-continent",
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "section": "152.8.5",
+      "prompt_sha256": "0316137b59cd59f77be83e5aad41522a42de42af9ae7fa1f23029ed2af0c5e96",
+      "editorial_asset_review_required": true
+    }
+  ],
+  "south-atlantic-10s-profile.jpg": {
+    "id": "g5-geography-practice-next-map-read-south-atlantic-seafloor-profile",
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.3.4.1",
+    "prompt_sha256": "8f53aaaaa68d52e1896e999b66b29c2e060e4f37f1bf1e6c3b9ec84a9ad23fe2",
+    "editorial_asset_review_required": true
   }
 }

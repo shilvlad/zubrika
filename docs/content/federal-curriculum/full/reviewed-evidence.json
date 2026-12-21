@@ -32400,5 +32400,73 @@
     "artifact_sha256": "27ae9dae8898851798c3c4d8bc7383a2bb4ebe2fb5e3b6b4bef946ce8cbbfc2c",
     "review_notes": "По §150.8.3.6.6 p4743 теперь систематизируются аргументированные предпосылка и последствие одного события, с подписью источников и фактами. Президентская библиотека подтверждает связь массовой стачки с уступками, текст манифеста устанавливает законодательную роль Думы, справка об открытии I Думы подтверждает её реализацию в 1906 г. Рубрика и модель фиксируют пределы выводов.",
     "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.3.4.1",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g5-geography-practice-next-map-andes-elevation-bands",
+    "requirement": "g5-geo-content-mountain-or-plain-profile",
+    "artifact_sha256": "c2153bf979ff39cac7b6a1e594bf14e449aa5ba56a7cd9d2e656a0696ffdcd22",
+    "review_notes": "На реальном физическом растре видна вытянутая с севера на юг западная полоса Анд; сетка даёт ориентиры около 10° с. ш. и 50–55° ю. ш. с допуском. На 10–30° ю. ш. визуально различимы соседние классы 1500–2999 и от 3000 м. Не требуется высота вершины. PDF33 физ. 4864: описание горной системы по физической карте.",
+    "revision": 1,
+    "asset_sha256": {
+      "south-america-relief.jpg": "ae05542c628f065230c67e07c0b3409a8bbadc65ffc3d4f0c9bd70033ec6e3e5"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.8.3",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-geography-practice-next-map-point-to-large-relief-areas",
+    "requirement": "g5-geo-result-locate-major-relief",
+    "artifact_sha256": "bc24a3473af0ee8e42422272a36a86e2ef1dea775d6f0c719267e08c2de5985d",
+    "review_notes": "Две области нужно показать, а не только назвать. Сверены независимые узлы: 5° ю. ш., 65° з. д. = 87 м (зелёный в JPEG); 19° ю. ш., 45° з. д. = 678 м (жёлтый). Сетка позволяет дать клетку с опорой на её возвышенную часть и принять другие верные точки. PDF33 физ. 4882: показать крупные формы.",
+    "revision": 1,
+    "asset_sha256": {
+      "south-america-relief.jpg": "ae05542c628f065230c67e07c0b3409a8bbadc65ffc3d4f0c9bd70033ec6e3e5"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.3.4.1",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g5-geography-practice-next-map-read-south-atlantic-seafloor-profile",
+    "requirement": "g5-geo-content-ocean-floor-profile",
+    "artifact_sha256": "76a5da5f37dd473ab9d10467e24433c84691c97887f8c3950d5009d7fd6a149e",
+    "review_notes": "Независимо проверены узлы на 10° ю. ш.: А 35° з. д. −3462 м, Б 26° з. д. −5842 м, В 13° з. д. −2305 м. Видимы склон, глубокое ложе и Срединно-Атлантическое поднятие, а не точная ось рифта. Линия нуля, подписи сторон и шкала дают сравнение глубин, −5,8 км и −2,3 км как отметки; профиль не маркирован ответными словами. PDF33 физ. 4864.",
+    "revision": 1,
+    "asset_sha256": {
+      "south-atlantic-10s-profile.jpg": "38b673403fcdf18eb30dd320e36b3e3cc9f6938cba5a8c2fae7649c22337274e"
+    }
+  },
+  {
+    "subject": "geography",
+    "grade": 7,
+    "level": "basic",
+    "section": "152.8.5",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-geography-practice-next-map-place-lake-titicaca-on-continent",
+    "requirement": "g7-geo-result-objects-card-location",
+    "artifact_sha256": "72bc5288c8bdd60e871f6a31e5f81e16e6209d54d7d5b45bf90d81a5cdeab96b",
+    "review_notes": "Стрелка Т целится в читаемый тёмно-синий контур озера в клетке 10–20° ю. ш., 60–70° з. д.; запад Южной Америки, ближе Тихий океан, не побережье. Тёмно-коричневый фон соседнего Андского высокогорья ≥3000 м не превращён в измерение отметки озера. NASA Earth Observatory подтверждает Андское плато. PDF33 физ. 4885.",
+    "revision": 1,
+    "asset_sha256": {
+      "south-america-relief.jpg": "ae05542c628f065230c67e07c0b3409a8bbadc65ffc3d4f0c9bd70033ec6e3e5"
+    }
   }
 ]

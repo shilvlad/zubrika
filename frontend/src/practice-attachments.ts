@@ -25,6 +25,10 @@ const files=[
   ["grade8-minitest-score-scatter.svg", "g8-mathematics-advanced-practice-1129-reading-score-scatter", "Скачать диаграмму рассеивания (SVG)"],
   ["vermeer-milkmaid-sk-a-2344.jpg", "g7-history-practice-written1542-vermeer-search-pouring", "Скачать репродукцию «Молочница» (Rijksmuseum, JPEG)"],
   ["chelsa-russia-climate-five-panels.jpg", "g8-geography-practice-russia-five-climate-layers", "Скачать пять климатических карт России (CHELSA, JPEG)"],
+  ["south-america-relief.jpg", "g5-geography-practice-next-map-andes-elevation-bands", "Скачать карту рельефа Южной Америки (NOAA ETOPO1, JPEG)"],
+  ["south-america-relief.jpg", "g5-geography-practice-next-map-point-to-large-relief-areas", "Скачать карту рельефа Южной Америки (NOAA ETOPO1, JPEG)"],
+  ["south-america-relief.jpg", "g7-geography-practice-next-map-place-lake-titicaca-on-continent", "Скачать карту рельефа Южной Америки (NOAA ETOPO1, JPEG)"],
+  ["south-atlantic-10s-profile.jpg", "g5-geography-practice-next-map-read-south-atlantic-seafloor-profile", "Скачать профиль дна Южной Атлантики (NOAA ETOPO1, JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
