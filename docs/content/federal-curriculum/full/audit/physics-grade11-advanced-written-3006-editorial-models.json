@@ -1,0 +1,81 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g11-physics-advanced-practice-3006-matched-period-records",
+      "artifact_sha256": "fb13034b2f93df3cc45c9dde75910b9434a686aec9c8d4ac8eda88d305644422",
+      "section": "116.7.2.1",
+      "requirement": "g11-phy-advanced-c-116-7-2-1-period-two-models",
+      "physical_pdf_pages": [
+        2647,
+        2647
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2647",
+      "review_notes": "Образец и критерии полны, только данные и модель.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2647"
+      ],
+      "editorial_model_sha256": "31511646593f216176bd9164f654e11ee483577db43004d15ed7d29f6cbfe51a",
+      "worked_solution": [
+        "Н: √(1/0,25)=2. П: √(0,40/0,10)=2 при том же k, √(20/80)=1/2 при той же m. В записях 0,89/0,44≈2,02 и 0,44/0,89≈0,49; отличаются от расчётных отношений за счёт округления. Для нитяной модели малы углы; для пружинной — линейный отклик и пренебрежимо слабое затухание."
+      ]
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-3006-two-theory-roles",
+      "artifact_sha256": "ecc67679658eacd49af93a5dd58a44a0fc88b7216631b3349a3501a45e48ba12",
+      "section": "116.7.7",
+      "requirement": "g11-phy-advanced-c-116-7-7-compare-physical-models",
+      "physical_pdf_pages": [
+        2655,
+        2655
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2655",
+      "review_notes": "Все четыре роли представлены для каждого примера, прогноз маятника верен по √l.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2655"
+      ],
+      "editorial_model_sha256": "93117f2ec40edab099d0612b2d4218c23f7a3c888443c7d36020cae2546f0794",
+      "worked_solution": [
+        "Маятник: описательный итог — длительность повторения; при большей длине угловое возвращающее ускорение меньше для того же малого угла; одинаковое l/g объединяет результаты; l=2,25 м предсказывает около 3 с при том же g. Нужны малые углы и несущественное затухание. Атом: описывает линии, объясняет дискретными уровнями; прямая и обратная линии группируются одной разностью; новый разрешённый переход с разностью 2 эВ предсказывает фотон 2 эВ. Модель не задаёт интенсивности всех линий."
+      ]
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-3006-museum-reading-acoustics-choices",
+      "artifact_sha256": "b6bceeef6271d601a4715f234e22b601347ecd685b405508780611695fef4aa7",
+      "section": "116.7.7",
+      "requirement": "g11-phy-advanced-c-116-7-7-society-and-ethics",
+      "physical_pdf_pages": [
+        2655,
+        2655
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2655",
+      "review_notes": "Предел данных и ценностный критерий ясно отделены от физики; нет непроверенной эффективности пола или указаний к опасным действиям.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2655"
+      ],
+      "editorial_model_sha256": "116c2c833c9e7650a33bb8d7d3bc123567545bb6cad1b386b121c96a7e7238be",
+      "worked_solution": [
+        "Модель предсказывает уменьшение фона только у двери. Опрос говорит о предпочтении 16/25=64% опрошенных, не всех посетителей. Можно предварительно предпочесть перегородку, но сперва проверить доступность маршрута и недостаток данных у окна; это ценностный компромисс, а не физический закон."
+      ]
+    },
+    {
+      "artifact": "g11-physics-advanced-practice-3006-two-visible-photon-packets",
+      "artifact_sha256": "79d68b848677aac04a88f87d5afade2b213b06375999c05e99bd23ce0b79f4a0",
+      "section": "116.8.5",
+      "requirement": "g11-physics-advanced-result-photon-energy-momentum",
+      "physical_pdf_pages": [
+        2664,
+        2664
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664",
+      "review_notes": "Математика верна; ученический stem говорит просто «световые», без неверного обещания, что оба пакета видимы (1,5 эВ ≈827 нм). Слово visible во внутреннем ID не содержательный критерий.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2664"
+      ],
+      "editorial_model_sha256": "beb53521968d797fe72a359f0a669d8c02afa6aebb0d6868e90c2f720b706055",
+      "worked_solution": [
+        "В Б E=1,5 эВ. N_A=6/3=2, N_Б=6/1,5=4, p_A/p_Б=2. В данном направлении p_total=ΣE/c=6,0 эВ/c. При противоположно направленных фотонах компоненты могут взаимно компенсироваться."
+      ]
+    }
+  ]
+}

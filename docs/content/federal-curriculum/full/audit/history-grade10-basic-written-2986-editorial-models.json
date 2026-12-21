@@ -320,6 +320,160 @@
       ],
       "editorial_model_sha256": "2c7e656ee3a9c6a950353842e7a5804982c39a35097b3a2c7b679b581ee560aa",
       "model_answer": "I. Состав Союза: РСФСР, УССР, БССР, Закавказская федерация. II. Ведение Союза: единый государственный бюджет (также подходят внешние сношения). III. Представительство территорий: Совет Национальностей включал представителей республик и автономий. План отделяет членство, компетенцию и механизм представительства."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-mukhina-significance",
+      "artifact_sha256": "3f4ba7f95a5a1b2002f779b8b48fc6acf51c5b7d33d7b6edaa79a07bba2c8a06",
+      "section": "121.5.5.2",
+      "requirement": "g10-hist-res-person-action-significance",
+      "physical_pdf_pages": [
+        2852,
+        2852
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "review_notes": "Указаны листы нержавеющей стали на каркасе как способ представить современную советскую монументальную скульптуру на Парижской выставке 1937 года. Роли Мухиной, Иофана и изготовителей разведены; нет домысла о реакции публики.",
+      "verified_fact_sources": [
+        {
+          "title": "Музей ВДНХ: паспорт скульптуры",
+          "url": "https://media.vdnh.ru/works/3361",
+          "locator": "Авторство, парижское назначение и московская установка по музейному описанию",
+          "source_kind": "museum-collection"
+        },
+        {
+          "title": "ВДНХ: Экспо мечты",
+          "url": "https://vdnh.ru/expo-dream/",
+          "locator": "Иофан — замысел; Мухина — пластическое воплощение; Париж, 1937",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: московский реставрационный альбом",
+          "url": "https://www.mos.ru/upload/documents/files/105/MOSKVAKOTORAYaEST%282013god%29.pdf#page=122",
+          "locator": "Сваренная листовая оболочка на каркасе, исторический контекст",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: акт экспертизы скульптурной группы «Хлеб»",
+          "url": "https://www.mos.ru/upload/documents/oiv/akt-gike-skulpturnaya-kompozitsiya-khleb_-1963-g.pdf#page=6",
+          "locator": "Физ. 6: модель 1939 г.; тонированный гипс, ГТГ; оформление планировавшегося ансамбля",
+          "source_kind": "institutional-expert"
+        }
+      ],
+      "editorial_model_sha256": "5e40db270a12b79b3fed03171359d3cbe251befe3369d7bd5f846cbc78597a37",
+      "model_answer": "Скульптура Мухиной из листов нержавеющей стали на каркасе показала советское монументальное искусство в современном материале на международной выставке 1937 года в Париже. Мухина создала пластическую композицию; павильон спроектировал Иофан, а изготовление и сборка были коллективной работой. О реакции всех посетителей эти сведения не говорят."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-mukhina-portrait",
+      "artifact_sha256": "87f99e837b8b1a9ceac33b761a833d67c4555d54239a61a0d8d55a0b8c25cdbe",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-person-description-and-estimate",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "В явно названной композиции «Рабочий и колхозница» авторство Мухиной и павильон Иофана соотнесены с Парижем 1937. Отдельная модель «Хлеб» точно названа тонированным гипсом 1939 года, а не поздней отливкой; оценка аргументирована обоими примерами.",
+      "verified_fact_sources": [
+        {
+          "title": "Музей ВДНХ: паспорт скульптуры",
+          "url": "https://media.vdnh.ru/works/3361",
+          "locator": "Авторство, парижское назначение и московская установка по музейному описанию",
+          "source_kind": "museum-collection"
+        },
+        {
+          "title": "ВДНХ: Экспо мечты",
+          "url": "https://vdnh.ru/expo-dream/",
+          "locator": "Иофан — замысел; Мухина — пластическое воплощение; Париж, 1937",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: московский реставрационный альбом",
+          "url": "https://www.mos.ru/upload/documents/files/105/MOSKVAKOTORAYaEST%282013god%29.pdf#page=122",
+          "locator": "Сваренная листовая оболочка на каркасе, исторический контекст",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: акт экспертизы скульптурной группы «Хлеб»",
+          "url": "https://www.mos.ru/upload/documents/oiv/akt-gike-skulpturnaya-kompozitsiya-khleb_-1963-g.pdf#page=6",
+          "locator": "Физ. 6: модель 1939 г.; тонированный гипс, ГТГ; оформление планировавшегося ансамбля",
+          "source_kind": "institutional-expert"
+        }
+      ],
+      "editorial_model_sha256": "12efc343debc0b0f5157bdc873599b7e457181eb3b2dca09ecaa9eeda345fc29",
+      "model_answer": "Мухина работала в советской монументальной скульптуре. Для павильона Иофана на выставке в Париже в 1937 году она создала композицию «Рабочий и колхозница». В 1939 году для Москвы она выполнила гипсовую тонированную модель группы «Хлеб». Считаю её вклад значимым для публичного искусства: это и скульптура для международной экспозиции, и модель для городского пространства."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-mukhina-shell-technique",
+      "artifact_sha256": "ba96af9a22b3b4f63b7895d8fb73d0ba6ea75f3d970228a19b7ab181e15b83f6",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-monument-craft-art",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "В модели явно названы сваренные листы нержавеющей стали и несущий каркас; художественное направление фигур объяснено отдельно. Муниципальный источник подтверждает технологию; практических указаний нет.",
+      "verified_fact_sources": [
+        {
+          "title": "Музей ВДНХ: паспорт скульптуры",
+          "url": "https://media.vdnh.ru/works/3361",
+          "locator": "Авторство, парижское назначение и московская установка по музейному описанию",
+          "source_kind": "museum-collection"
+        },
+        {
+          "title": "ВДНХ: Экспо мечты",
+          "url": "https://vdnh.ru/expo-dream/",
+          "locator": "Иофан — замысел; Мухина — пластическое воплощение; Париж, 1937",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: московский реставрационный альбом",
+          "url": "https://www.mos.ru/upload/documents/files/105/MOSKVAKOTORAYaEST%282013god%29.pdf#page=122",
+          "locator": "Сваренная листовая оболочка на каркасе, исторический контекст",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: акт экспертизы скульптурной группы «Хлеб»",
+          "url": "https://www.mos.ru/upload/documents/oiv/akt-gike-skulpturnaya-kompozitsiya-khleb_-1963-g.pdf#page=6",
+          "locator": "Физ. 6: модель 1939 г.; тонированный гипс, ГТГ; оформление планировавшегося ансамбля",
+          "source_kind": "institutional-expert"
+        }
+      ],
+      "editorial_model_sha256": "d0774e800a05599fe55da48b7323a1cd02e65a40066a487deebc17e508858506",
+      "model_answer": "Технический приём — собрать оболочку из сваренных листов нержавеющей стали и поместить её на стальной каркас: он несёт конструкцию, а оболочка образует поверхность фигур. Художественный приём — общий вектор движения двух фигур: они читаются как единая направленная группа, поднятая над павильоном. Это не цельная металлическая отливка."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-uk-us-enfranchisement",
+      "artifact_sha256": "a41fe3343e46b1999cede7ecb6f11d683d0e445ab694ea6e36a4b05d390bd98a",
+      "section": "121.5.5.4",
+      "requirement": "g10-hist-res-conclude-from-comparison",
+      "physical_pdf_pages": [
+        2854,
+        2854
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "review_notes": "Сравниваются возраст 30 лет и дополнительные условия Британии в 1918, одинаковые условия с 21 года в 1928, запрет отказа по полу в США в 1920. Юридическое регулирование не выдано за равную явку или исчезновение иных препятствий.",
+      "verified_fact_sources": [
+        {
+          "title": "Парламент Великобритании: Representation of the People Act 1918",
+          "url": "https://www.parliament.uk/globalassets/documents/upload/1918-rep-people-act.pdf#page=1",
+          "locator": "Ст. 4(1): парламентские неуниверситетские округа, 30 лет, отсутствие правовых препятствий, собственное или супружеское право на местную регистрацию по условиям имущества/жилья; ст. 4(2) отдельно университетские округа, ст. 4(3) отдельно местные выборы.",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Парламент Великобритании: Equal Franchise Act 1928",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/unesco/equal-franchise-act-1928/index/",
+          "locator": "Документ 1928 года; равенство избирательных условий",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "National Archives: 19th Amendment",
+          "url": "https://www.archives.gov/milestone-documents/19th-amendment",
+          "locator": "Оригинальный акт, ратификация 18.08.1920; запрещённый критерий — пол",
+          "source_kind": "primary-archive"
+        }
+      ],
+      "editorial_model_sha256": "f7fb903b5024cb8d5e8bcc5549351996e4baeed66555e876c56e8a999a0a5f0a",
+      "model_answer": "Оба государства расширили участие женщин. В Британии в 1918 году часть женщин не моложе 30 лет получила право на парламентское голосование при дополнительных условиях; в 1928 году правила уравняли с мужскими с 21 года. В США поправка 1920 года запретила отказ в голосе по признаку пола, не устанавливая британский возрастной порог. Эти акты не доказывают исчезновение иных препятствий или одинаковую явку."
     }
   ]
 }

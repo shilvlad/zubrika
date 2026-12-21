@@ -1,0 +1,172 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-news-geographic-scale-coding",
+      "artifact_sha256": "3bad160ea4fae495891fbcd51d588a83d1015412de572395866c2bac4c3fb727",
+      "section": "126.4.1.1",
+      "requirement": "g10-geo-advanced-content-news-geographic-scale-coding",
+      "physical_pdf_pages": [
+        3123,
+        3123
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3123",
+      "review_notes": "ВМО 10.01.2025 и шесть исходных наборов; NOAA 02.06.2026 прямо ограничивает тепловой стресс ареалами рифов мира; NOAA NCCOS рассматривает именно западный бассейн Эри. Модель раздельно кодирует заголовок и фактическую область и обосновывает вложенность; не выдаёт спутниковую оценку стресса за обследование всех вод океана.",
+      "independent_source_urls": [
+        "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level",
+        "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php",
+        "https://cdn.coastalscience.noaa.gov/hab-data/bulletins/lake-erie/2024/FinalAssessment_2024_9.pdf#page=1",
+        "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025",
+        "https://coastalscience.noaa.gov/news/2024-lake-erie-harmful-algal-bloom-seasonal-assessment/"
+      ],
+      "editorial_model_sha256": "20ebeb4347af1b44a0288e286ae45136204827047aae3dbfa2163df984022006",
+      "model_answer": "А: глобальный заголовок и планетарная средняя. Б: глобальный заголовок и глобальный охват сети рифов, но только в ареалах рифов. В: заголовок об озере Эри, фактически оценён его западный бассейн. Б озаглавлен глобально оправданно, хотя речь не о воде всего океана. В — трансграничный регион, но наблюдение относится только к части водоёма."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-resource-availability-dynamics-sources",
+      "artifact_sha256": "d730ba487a7f0aa633e5558221b9d67ed40c6b675f4a3dab4f6af563ae4f0168",
+      "section": "126.4.4.2",
+      "requirement": "g10-geo-advanced-content-resource-availability-dynamics-sources",
+      "physical_pdf_pages": [
+        3127,
+        3127
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3127",
+      "review_notes": "Сверены исходные таблицы USGS MCS 2024/25 p69 и литий 2024 standalone p2/2025 p115. Перу 120000/2600=46,1538 и 100000/2600=38,4615; Чили 9300/44=211,3636 и 9300/49=189,7959. Сопоставляются опубликованные срезы: в выпуске 2025 ранее опубликованная добыча за 2023 сама пересмотрена до 2760 у Перу и 41,4 тыс. т у Чили. Нельзя считать разницу запасов физическим расходом или календарным прогнозом.",
+      "independent_source_urls": [
+        "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024.pdf#page=69",
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=69",
+        "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-lithium.pdf#page=2",
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf#page=115"
+      ],
+      "editorial_model_sha256": "f66d0d9be4f3b5febd36f2ac7d6740ebba4a8202e02923f4243c77817ae25e7c",
+      "model_answer": "Медь Перу: 120 000 ÷ 2600 ≈ 46,2 года, 100 000 ÷ 2600 ≈ 38,5; изменился числитель. Литий Чили: 9300 ÷ 44 ≈ 211,4, 9300 ÷ 49 ≈ 189,8; вырос знаменатель. Запасы пересматривают по новым данным и при изменении условий извлечения, поэтому такой сдвиг не измеряет чистое истощение."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-water-quality-public-message",
+      "artifact_sha256": "e1432f368f3410593220604419b31c69547c8ce37b1d0b0576c7362461c2cc79",
+      "section": "126.4.4.5",
+      "requirement": "g10-geo-advanced-content-water-quality-public-message",
+      "physical_pdf_pages": [
+        3129,
+        3129
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3129",
+      "review_notes": "NOAA NCCOS итог сезона прямо даёт 5,3 (2023) и 6,6 (2024); это Severity Index для западного Эри. NOAA и EPA подтверждают роль весеннего поступления фосфора с водосбора; модель не переводит индекс в токсичность, даёт выполнимую буферную меру и связывает её только с уменьшением смыва почвы. Четыре предложения и обе атрибуции есть.",
+      "independent_source_urls": [
+        "https://cdn.coastalscience.noaa.gov/hab-data/bulletins/lake-erie/2024/FinalAssessment_2024_9.pdf#page=1",
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100Y61P.TXT",
+        "https://coastalscience.noaa.gov/news/2024-lake-erie-harmful-algal-bloom-seasonal-assessment/",
+        "https://www.epa.gov/glwqa/lake-erie-water-quality-data",
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100SP65.txt"
+      ],
+      "editorial_model_sha256": "8541e7a0847f0306c797065a906599745bf17966e8587aac1cbb53ad722f19c7",
+      "model_answer": "Западному Эри нужна помощь не только у берега. По NOAA, индекс цветения вырос с 5,3 в 2023 до 6,6 в 2024 году. Как объясняет EPA, фосфор со стоком помогает цианобактериям разрастаться; индекс при этом не измеряет концентрацию токсина. Сохраняйте растительную полосу между полем и ручьём, чтобы уменьшать смыв почвы с фосфором в озеро."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-environment-security-strategy-historical",
+      "artifact_sha256": "6fe3e0a2983b1480f7b18ad2640a943703ff3ac978c1eff22558a2d3770dc261",
+      "section": "126.4.4.10",
+      "requirement": "g10-geo-advanced-content-environment-security-strategy-historical",
+      "physical_pdf_pages": [
+        3132,
+        3132
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3132",
+      "review_notes": "Президентская библиотека удостоверяет исходный архивный Указ от 19.04.2017 № 176 и горизонт до 2025; п.25(б) говорит о предотвращении и уменьшении загрязнения воздуха населённых пунктов, п.27(ж) о пространственных сводных оценках с двумя видами источников. В задаче это историческая постановка задачи, а не действующее предписание или доказанное состояние. Сравнение концентрации PM₂.₅ в мкг/м³ при сопоставимых точках/времени, с учётом ветра и инвентаризации, не выводит причину из двух значений.",
+      "independent_source_urls": [
+        "https://publication.pravo.gov.ru/Document/View/0001201704200016",
+        "https://www.prlib.ru/item/681511",
+        "https://www.garant.ru/products/ipo/prime/doc/71559074/",
+        "https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-19042017-n-176-o-strategii/"
+      ],
+      "editorial_model_sha256": "ed1e49d66ef960fb8f0b0cb5656631d74975fc4348c1c635bea43b968a31a845",
+      "model_answer": "В 2017 году государство поставило задачу снижать городское загрязнение. Сравнил бы PM₂.₅ в мкг/м³ на одинаковой высоте и в сопоставимые часы одного сезона в двух районах. Чтобы проверить роль дороги и предприятий, сопоставил бы концентрации с инвентаризацией источников и направлением ветра. Указ не сообщает нынешние концентрации и не доказывает выполнения цели."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-health-life-expectancy-interregional",
+      "artifact_sha256": "12d486dab4952a05a64ab6f0b770d80b704bf7a217c50fe96d853e2a4db06328",
+      "section": "126.4.5.2",
+      "requirement": "g10-geo-advanced-content-health-life-expectancy-interregional",
+      "physical_pdf_pages": [
+        3133,
+        3133
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3133",
+      "review_notes": "WHO World Health Statistics 2023, Annex 1-1 Part 1, строки China и United States, столбцы Both sexes с годом 2019, дают 77,4/68,5 и 78,5/66,1. Разности 8,9 и 12,4; ранги меняются. HALE — популяционная действительная метрика с пересчётом эквивалента полного здоровья, не индивидуальные годы болезни.",
+      "independent_source_urls": [
+        "https://www.who.int/docs/default-source/gho-documents/world-health-statistic-reports/2023/world-health-statistics-2023_20230519_.pdf",
+        "https://cdn.who.int/media/docs/default-source/gho-documents/global-health-estimates/ghe2021_lifetable_methods.pdf?download=true#page=10",
+        "https://www.who.int/docs/default-source/gho-documents/world-health-statistic-reports/2023/world-health-statistics-2023_20230519_.pdf#page=94",
+        "https://www.who.int/docs/default-source/gho-documents/world-health-statistic-reports/2023/world-health-statistics-2023_20230519_.pdf#page=100"
+      ],
+      "editorial_model_sha256": "bffa62035e8ce56a4f320007f798e392daaee2a106815da39516a172c6284bee",
+      "model_answer": "ОПЖ выше в США: 78,5 против 77,4. HALE выше в Китае: 68,5 против 66,1. Разрыв ОПЖ–HALE составляет 12,4 года в США и 8,9 в Китае. Тезис не выдерживает этого сравнения. HALE учитывает тяжесть разных состояний, сводя их к эквиваленту лет полного здоровья; разрыв не измеряет буквально годы болезни отдельного человека."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-resource-availability-calculation",
+      "artifact_sha256": "e4aed9fc6a45d2be7f681e6c6b7ba57750af20841391f304055260b48807f88a",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-resource-availability-calculation",
+      "physical_pdf_pages": [
+        3115,
+        3115
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3115",
+      "review_notes": "В прозрачной учебной модели 150/6=25 лет, 180/9=20 лет, Δ=−5 лет. +20% к оценке запасов против +50% к темпу, условие постоянства и отсутствия переоценок и новых запасов действительно дано; это не наблюдения реальной территории.",
+      "independent_source_urls": [],
+      "editorial_model_sha256": "3023050a82e094b798b145c9f4bef79a4bf14d2d31252dde8af441b359ea298d",
+      "model_answer": "150 ÷ 6 = 25 лет; 180 ÷ 9 = 20 лет, на 5 лет меньше. Запас вырос в 1,2 раза, а темп его расходования — в 1,5 раза. Отношение было бы буквальным сроком только при неизменной добыче и отсутствии новых запасов, переоценок и изменения извлекаемости."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-tnc-value-chain",
+      "artifact_sha256": "820a9ed7ebc78a850d713161c01ca1f93430eba91cae86e16511fbc8a470dab8",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-tnc-value-chain",
+      "physical_pdf_pages": [
+        3116,
+        3116
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3116",
+      "review_notes": "Простая добавленная стоимость при данных допущениях: 30−0, 80−30, 120−80; ТНК действует на двух явно показанных этапах Б и В и даёт 90/120=75%. Объяснены двойной счёт при сумме продаж и различие между добавленной стоимостью и прибылью. Ряд вымышленный; исследование World Bank описывает концепцию, не подтверждает условные цены.",
+      "independent_source_urls": [
+        "https://thedocs.worldbank.org/en/doc/c9af0143184de77cb58ddd5adf024508-0350012021/original/Chapter-1-An-Investment-Perspective-on-Global-Value-Chains.pdf#page=4"
+      ],
+      "editorial_model_sha256": "d43270c495ed758984bd89b1707065416a9c83fe34319b3b3a63b9b5cf396457",
+      "model_answer": "А (поставщик, +30) → Б (завод ТНК, 80−30=50) → В (филиал ТНК, 120−80=40). Этапы ТНК создают 90 из 120, или 75%, при принятых допущениях. Сумма 30+80+120 была бы двойным счётом. В добавленной стоимости остаются, например, затраты на труд, поэтому она не равна прибыли."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-current-environment-assessment",
+      "artifact_sha256": "d57d6f6812954deb0858bc6fca91f0ec01704fdf583009690b2c93113f9bba30",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-current-environment-assessment",
+      "physical_pdf_pages": [
+        3117,
+        3117
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3117",
+      "review_notes": "DNR 20.11.2024 точно описывает наблюдаемую главную часть залива MD+VA, порог <2 мг/л, большинство лета около/ниже среднего, пять пропущенных станций позднего июля и риск занижения объёма. Первичный VIMS p1 отдельно моделирует более короткую продолжительность в 2024, одновременно допускает более высокий годовой суммарный объём. Это не противоречит выводам за лето по другому показателю; модель не заявляет улучшение за весь год.",
+      "independent_source_urls": [
+        "https://news.maryland.gov/dnr/2024/11/20/chesapeake-bay-hypoxia-report-2024-year-end-summary/",
+        "https://www.vims.edu/newsandevents/topstories/2024/_docs/2024_vims_hypoxia_report_2024_final.pdf#page=1"
+      ],
+      "editorial_model_sha256": "77797dcf7bb8d85696ff765e0c58e9c6f0c4192ecc8949ef2c0d8fb43f7ecba3",
+      "model_answer": "Гипоксия сохранялась: по рейсам объём вод ниже 2 мг/л большую часть лета был около или ниже исторического среднего, а модель VIMS даёт длительность меньше средней. В июле часть станций пропущена, и объём мог быть недооценён. Сверил бы июльские оценки по одинаковому набору станций или сопоставил с независимой моделью, не выдавая её за измерения."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-result-landscape-classification",
+      "artifact_sha256": "f95763377196e8176e7e59cc24ee92415f4a978d36f006dabcef8e8c73759dd4",
+      "section": "126.3.3.1",
+      "requirement": "g10-geo-advanced-result-landscape-classification",
+      "physical_pdf_pages": [
+        3112,
+        3112
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3112",
+      "review_notes": "Учебные площадки явно вымышлены. Наносы разделяют речную группу А и Б и водораздел В; современное затопление установлено у А, опровергнуто для Б, не указано как измеренный факт для В. Плоскость не разделяет А/Б без высоты и наблюдений о паводках; оценка не требует полевого посещения или карты.",
+      "independent_source_urls": [],
+      "editorial_model_sha256": "a5fe0bceac8271e44b842bfb575c217183bc3fd749d6868398ba7c175401edbd",
+      "model_answer": "По происхождению А и Б речные: на обеих есть речные наносы; В на водоразделе сложена коренными породами. А затапливается сейчас, Б — нет, у В нет прямого наблюдения, хотя по положению речное затопление маловероятно. Плоскость общая, для разделения нужны положение относительно реки, возраст наносов и факты паводков."
+    }
+  ]
+}
