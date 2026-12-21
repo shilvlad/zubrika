@@ -2564,6 +2564,3993 @@
           "objective": "Распределить обязанности в исследовательской группе, отслеживать план, оценить личный вклад и взаимодействовать с учётом мнений участников."
         }
       ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.1.1",
+      "requirements": [
+        {
+          "id": "g5-math-result-natural-number-vocabulary",
+          "kind": "knowledge",
+          "objective": "Выбрать верный числовой или арифметический термин для натурального числа и записи действия."
+        },
+        {
+          "id": "g5-math-result-common-fraction-vocabulary",
+          "kind": "knowledge",
+          "objective": "Указать числитель и знаменатель обыкновенной дроби и объяснить роль каждого в записи."
+        },
+        {
+          "id": "g5-math-result-decimal-fraction-vocabulary",
+          "kind": "knowledge",
+          "objective": "Правильно назвать разряды десятичной дроби и использовать термин «десятичная дробь»."
+        },
+        {
+          "id": "g5-math-result-compare-natural-numbers",
+          "kind": "written",
+          "objective": "Установить отношение порядка между двумя натуральными числами."
+        },
+        {
+          "id": "g5-math-result-order-natural-numbers",
+          "kind": "written",
+          "objective": "Расположить данный набор натуральных чисел по возрастанию или убыванию."
+        },
+        {
+          "id": "g5-math-result-compare-simple-fractions",
+          "kind": "written",
+          "objective": "Сравнить две обыкновенные дроби в простом случае, обосновав сравнение."
+        },
+        {
+          "id": "g5-math-result-compare-decimals",
+          "kind": "written",
+          "objective": "Сравнить две десятичные дроби по разрядам или с приведением записей к одному числу знаков после запятой."
+        },
+        {
+          "id": "g5-math-result-read-number-line",
+          "kind": "written",
+          "objective": "Установить координату заданной точки по разметке числовой прямой."
+        },
+        {
+          "id": "g5-math-result-plot-natural-number",
+          "kind": "written",
+          "objective": "Отметить заданное натуральное число на размеченной числовой прямой."
+        },
+        {
+          "id": "g5-math-result-add-natural-numbers",
+          "kind": "written",
+          "objective": "Найти сумму натуральных чисел."
+        },
+        {
+          "id": "g5-math-result-subtract-natural-numbers",
+          "kind": "written",
+          "objective": "Найти разность натуральных чисел в пределах изученных случаев."
+        },
+        {
+          "id": "g5-math-result-multiply-natural-numbers",
+          "kind": "written",
+          "objective": "Найти произведение натуральных чисел."
+        },
+        {
+          "id": "g5-math-result-divide-natural-numbers",
+          "kind": "written",
+          "objective": "Выполнить деление натуральных чисел и, если нужно, записать остаток."
+        },
+        {
+          "id": "g5-math-result-add-simple-common-fractions",
+          "kind": "written",
+          "objective": "Сложить обыкновенные дроби в простом случае."
+        },
+        {
+          "id": "g5-math-result-subtract-simple-common-fractions",
+          "kind": "written",
+          "objective": "Вычесть обыкновенные дроби в простом случае."
+        },
+        {
+          "id": "g5-math-result-multiply-simple-common-fractions",
+          "kind": "written",
+          "objective": "Перемножить обыкновенные дроби в простом случае."
+        },
+        {
+          "id": "g5-math-result-divide-simple-common-fractions",
+          "kind": "written",
+          "objective": "Разделить обыкновенные дроби в простом случае."
+        },
+        {
+          "id": "g5-math-result-check-computation",
+          "kind": "written",
+          "objective": "Проверить найденный результат независимым вычислением или обратным действием."
+        },
+        {
+          "id": "g5-math-result-estimate-computation",
+          "kind": "written",
+          "objective": "Сделать прикидку до вычисления либо оценить правдоподобность полученного результата."
+        },
+        {
+          "id": "g5-math-result-round-natural-number",
+          "kind": "written",
+          "objective": "Округлить натуральное число до указанного разряда."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.1.2",
+      "requirements": [
+        {
+          "id": "g5-math-result-arithmetic-word-problem",
+          "kind": "written",
+          "objective": "Решить текстовую задачу арифметическими действиями и пояснить смысл результата."
+        },
+        {
+          "id": "g5-math-result-finite-organized-search",
+          "kind": "written",
+          "objective": "Организовать конечный перебор по явному правилу и обосновать, что не пропущен ни один вариант."
+        },
+        {
+          "id": "g5-math-result-speed-time-distance",
+          "kind": "written",
+          "objective": "Найти неизвестную скорость, время или расстояние по двум известным величинам."
+        },
+        {
+          "id": "g5-math-result-price-quantity-cost",
+          "kind": "written",
+          "objective": "Найти неизвестную цену, количество или стоимость по двум известным величинам."
+        },
+        {
+          "id": "g5-math-result-short-record",
+          "kind": "written",
+          "objective": "Преобразовать текст условия в краткую запись с данными и неизвестными."
+        },
+        {
+          "id": "g5-math-result-problem-diagram",
+          "kind": "written",
+          "objective": "Выбрать и составить схему, отражающую связи величин в задаче."
+        },
+        {
+          "id": "g5-math-result-problem-table",
+          "kind": "written",
+          "objective": "Организовать данные задачи в таблицу, пригодную для решения."
+        },
+        {
+          "id": "g5-math-result-problem-notation",
+          "kind": "written",
+          "objective": "Ввести и последовательно использовать понятные обозначения величин в задаче."
+        },
+        {
+          "id": "g5-math-result-price-units",
+          "kind": "written",
+          "objective": "Пользоваться денежными единицами для записи цены, согласуя их при расчёте."
+        },
+        {
+          "id": "g5-math-result-mass-units",
+          "kind": "written",
+          "objective": "Выбрать и преобразовать единицы массы в практической задаче."
+        },
+        {
+          "id": "g5-math-result-distance-units",
+          "kind": "written",
+          "objective": "Согласовать единицы длины или пройденного расстояния."
+        },
+        {
+          "id": "g5-math-result-time-units",
+          "kind": "written",
+          "objective": "Выразить продолжительность в указанных единицах времени."
+        },
+        {
+          "id": "g5-math-result-speed-units",
+          "kind": "written",
+          "objective": "Привести скорость к единицам, согласованным с расстоянием и временем."
+        },
+        {
+          "id": "g5-math-result-read-table",
+          "kind": "written",
+          "objective": "Извлечь нужное значение или данные из таблицы, учитывая заголовки и единицы."
+        },
+        {
+          "id": "g5-math-result-read-bar-chart",
+          "kind": "written",
+          "objective": "Извлечь данные со столбчатой диаграммы с учётом шкалы и подписи."
+        },
+        {
+          "id": "g5-math-result-analyze-represented-data",
+          "kind": "written",
+          "objective": "Сопоставить или оценить представленные данные и объяснить вывод в контексте."
+        },
+        {
+          "id": "g5-math-result-calculate-from-represented-data",
+          "kind": "written",
+          "objective": "Выбрать данные из таблицы или диаграммы и применить их в расчёте."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.1.3",
+      "requirements": [
+        {
+          "id": "g5-math-result-recognize-point-line-segment-ray",
+          "kind": "knowledge",
+          "objective": "Распознать и различить точку, прямую, отрезок и луч на рисунке."
+        },
+        {
+          "id": "g5-math-result-recognize-angle-polygon",
+          "kind": "knowledge",
+          "objective": "Распознать угол и многоугольник на рисунке."
+        },
+        {
+          "id": "g5-math-result-distinguish-circle-disk",
+          "kind": "knowledge",
+          "objective": "Различить окружность как границу и круг как фигуру с внутренней областью."
+        },
+        {
+          "id": "g5-math-result-real-shape-example",
+          "kind": "written",
+          "objective": "Подобрать объект из окружающего мира, форму которого разумно моделировать изученной фигурой, и обосновать выбор."
+        },
+        {
+          "id": "g5-math-result-angle-elements",
+          "kind": "knowledge",
+          "objective": "Указать вершину и стороны данного угла."
+        },
+        {
+          "id": "g5-math-result-polygon-elements",
+          "kind": "knowledge",
+          "objective": "Указать угол, вершину, сторону и диагональ многоугольника, не смешивая сторону с диагональю."
+        },
+        {
+          "id": "g5-math-result-circle-elements",
+          "kind": "knowledge",
+          "objective": "Указать центр, радиус и диаметр окружности, различая эти элементы."
+        },
+        {
+          "id": "g5-math-result-draw-learned-shapes-grid",
+          "kind": "written",
+          "objective": "Изобразить изученную плоскую фигуру на клетчатой бумаге с помощью нужных инструментов."
+        },
+        {
+          "id": "g5-math-result-draw-learned-shapes-plain",
+          "kind": "written",
+          "objective": "Изобразить изученную плоскую фигуру на нелинованной бумаге с циркулем и линейкой по условию."
+        },
+        {
+          "id": "g5-math-result-measure-segment",
+          "kind": "written",
+          "objective": "Измерить длину отрезка линейкой и записать результат в корректной единице."
+        },
+        {
+          "id": "g5-math-result-construct-given-segment",
+          "kind": "written",
+          "objective": "Построить отрезок указанной длины."
+        },
+        {
+          "id": "g5-math-result-construct-given-circle",
+          "kind": "written",
+          "objective": "Построить циркулем окружность заданного радиуса."
+        },
+        {
+          "id": "g5-math-result-construct-rectangle",
+          "kind": "written",
+          "objective": "Построить прямоугольник, используя свойства его сторон и углов."
+        },
+        {
+          "id": "g5-math-result-construct-square",
+          "kind": "written",
+          "objective": "Построить квадрат, используя равенство сторон и прямые углы."
+        },
+        {
+          "id": "g5-math-result-rectangle-perimeter",
+          "kind": "written",
+          "objective": "Найти периметр прямоугольника по заданным или измеренным сторонам."
+        },
+        {
+          "id": "g5-math-result-rectangle-area",
+          "kind": "written",
+          "objective": "Найти площадь прямоугольника по заданным или измеренным сторонам."
+        },
+        {
+          "id": "g5-math-result-square-perimeter",
+          "kind": "written",
+          "objective": "Найти периметр квадрата по заданной или измеренной стороне."
+        },
+        {
+          "id": "g5-math-result-square-area",
+          "kind": "written",
+          "objective": "Найти площадь квадрата по заданной или измеренной стороне."
+        },
+        {
+          "id": "g5-math-result-composite-rectangles-perimeter",
+          "kind": "written",
+          "objective": "Найти длину внешней границы фигуры из прямоугольников, не прибавляя общие внутренние стороны, в том числе на клетчатом рисунке."
+        },
+        {
+          "id": "g5-math-result-composite-rectangles-area",
+          "kind": "written",
+          "objective": "Найти площадь фигуры из прямоугольников, в том числе представленной на сетке."
+        },
+        {
+          "id": "g5-math-result-geometry-length-units",
+          "kind": "written",
+          "objective": "Выбрать и преобразовать метрические единицы длины в геометрическом задании."
+        },
+        {
+          "id": "g5-math-result-geometry-area-units",
+          "kind": "written",
+          "objective": "Выбрать и преобразовать единицы площади, учитывая квадрат масштаба."
+        },
+        {
+          "id": "g5-math-result-identify-box-cube",
+          "kind": "knowledge",
+          "objective": "Распознать прямоугольный параллелепипед и куб на модели или изображении."
+        },
+        {
+          "id": "g5-math-result-solid-elements",
+          "kind": "knowledge",
+          "objective": "Указать вершины, рёбра, грани и измерения параллелепипеда или куба."
+        },
+        {
+          "id": "g5-math-result-measure-box-dimensions",
+          "kind": "written",
+          "objective": "Определить длину, ширину и высоту параллелепипеда или длину ребра куба по подходящему изображению либо модели."
+        },
+        {
+          "id": "g5-math-result-box-volume",
+          "kind": "written",
+          "objective": "Вычислить объём прямоугольного параллелепипеда по его трём измерениям."
+        },
+        {
+          "id": "g5-math-result-cube-volume",
+          "kind": "written",
+          "objective": "Вычислить объём куба по длине ребра."
+        },
+        {
+          "id": "g5-math-result-geometry-volume-units",
+          "kind": "written",
+          "objective": "Выбрать подходящие единицы объёма и корректно записать в них найденный результат."
+        },
+        {
+          "id": "g5-math-result-applied-geometric-measurement",
+          "kind": "written",
+          "objective": "Смоделировать простую практическую ситуацию геометрической фигурой и обосновать измерение или расчёт."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.2.1",
+      "requirements": [
+        {
+          "id": "g6-math-result-number-type-terms",
+          "kind": "knowledge",
+          "objective": "Правильно употребить обозначения и названия изученных видов чисел и форм записи."
+        },
+        {
+          "id": "g6-math-result-convert-fraction-forms",
+          "kind": "written",
+          "objective": "Перевести число между обыкновенной и десятичной записью, когда требуемая запись возможна."
+        },
+        {
+          "id": "g6-math-result-convert-mixed-improper",
+          "kind": "written",
+          "objective": "Преобразовать смешанную запись и неправильную дробь с сохранением значения числа."
+        },
+        {
+          "id": "g6-math-result-compare-integers",
+          "kind": "written",
+          "objective": "Сравнить два целых числа, включая отрицательные."
+        },
+        {
+          "id": "g6-math-result-order-integers",
+          "kind": "written",
+          "objective": "Упорядочить набор целых чисел."
+        },
+        {
+          "id": "g6-math-result-compare-common-fractions",
+          "kind": "written",
+          "objective": "Сравнить две обыкновенные дроби."
+        },
+        {
+          "id": "g6-math-result-order-common-fractions",
+          "kind": "written",
+          "objective": "Упорядочить набор обыкновенных дробей."
+        },
+        {
+          "id": "g6-math-result-compare-decimals",
+          "kind": "written",
+          "objective": "Сравнить две десятичные дроби."
+        },
+        {
+          "id": "g6-math-result-order-decimals",
+          "kind": "written",
+          "objective": "Упорядочить набор десятичных дробей."
+        },
+        {
+          "id": "g6-math-result-compare-signed-numbers",
+          "kind": "written",
+          "objective": "Обосновать сравнение чисел одного и разных знаков."
+        },
+        {
+          "id": "g6-math-result-compute-natural",
+          "kind": "written",
+          "objective": "Выполнить арифметические действия с натуральными числами, выбирая разумный способ счёта."
+        },
+        {
+          "id": "g6-math-result-compute-integers",
+          "kind": "written",
+          "objective": "Выполнить требуемые арифметические действия с целыми числами, включая отрицательные."
+        },
+        {
+          "id": "g6-math-result-compute-common-fractions",
+          "kind": "written",
+          "objective": "Выполнить требуемые арифметические действия с обыкновенными дробями."
+        },
+        {
+          "id": "g6-math-result-compute-decimals",
+          "kind": "written",
+          "objective": "Выполнить требуемые арифметические действия с десятичными дробями."
+        },
+        {
+          "id": "g6-math-result-compute-signed-values",
+          "kind": "written",
+          "objective": "Применить правила знаков при арифметических действиях с положительными и отрицательными дробными числами."
+        },
+        {
+          "id": "g6-math-result-choose-mental-written",
+          "kind": "written",
+          "objective": "Выбрать уместный устный приём и записать ход проверки либо применить письменный приём там, где он надёжнее."
+        },
+        {
+          "id": "g6-math-result-evaluate-numeric-expression",
+          "kind": "written",
+          "objective": "Вычислить значение числового выражения с соблюдением порядка действий."
+        },
+        {
+          "id": "g6-math-result-estimate-before-calculating",
+          "kind": "written",
+          "objective": "Сделать прикидку значения выражения без полного точного расчёта."
+        },
+        {
+          "id": "g6-math-result-evaluate-result-sense",
+          "kind": "written",
+          "objective": "Оценить правдоподобность найденного результата и объяснить расхождение, если оно есть."
+        },
+        {
+          "id": "g6-math-result-transform-by-properties",
+          "kind": "written",
+          "objective": "Переписать числовое выражение, применив свойства арифметических действий без изменения значения."
+        },
+        {
+          "id": "g6-math-result-read-number-line",
+          "kind": "written",
+          "objective": "Прочитать координату точки на числовой прямой с выбранным масштабом."
+        },
+        {
+          "id": "g6-math-result-plot-on-number-line",
+          "kind": "written",
+          "objective": "Отметить заданные числа, включая отрицательные и дробные, на числовой прямой."
+        },
+        {
+          "id": "g6-math-result-number-absolute-value",
+          "kind": "written",
+          "objective": "Найти модуль числа, в том числе отрицательного."
+        },
+        {
+          "id": "g6-math-result-read-plane-coordinate",
+          "kind": "written",
+          "objective": "Записать координаты указанной точки в прямоугольной системе координат."
+        },
+        {
+          "id": "g6-math-result-plot-plane-coordinate",
+          "kind": "written",
+          "objective": "Указать точку, соответствующую заданной паре координат, не меняя порядок координат."
+        },
+        {
+          "id": "g6-math-result-round-integer",
+          "kind": "written",
+          "objective": "Округлить целое число до указанного разряда."
+        },
+        {
+          "id": "g6-math-result-round-decimal",
+          "kind": "written",
+          "objective": "Округлить десятичную дробь до указанного разряда."
+        },
+        {
+          "id": "g6-math-result-find-approximation",
+          "kind": "written",
+          "objective": "Представить число подходящим приближённым значением с заданным или обоснованным уровнем точности."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.2.2",
+      "requirements": [
+        {
+          "id": "g6-math-result-power-vocabulary",
+          "kind": "knowledge",
+          "objective": "Правильно назвать основание и показатель степени и прочитать запись."
+        },
+        {
+          "id": "g6-math-result-square-number",
+          "kind": "written",
+          "objective": "Вычислить квадрат числа."
+        },
+        {
+          "id": "g6-math-result-cube-number",
+          "kind": "written",
+          "objective": "Вычислить куб числа."
+        },
+        {
+          "id": "g6-math-result-numeric-expression-powers",
+          "kind": "written",
+          "objective": "Вычислить числовое выражение, содержащее степени."
+        },
+        {
+          "id": "g6-math-result-divisibility-test",
+          "kind": "written",
+          "objective": "Выбрать и применить изученный признак делимости с пояснением."
+        },
+        {
+          "id": "g6-math-result-prime-factorization",
+          "kind": "written",
+          "objective": "Разложить заданное натуральное число на простые множители."
+        },
+        {
+          "id": "g6-math-result-apply-scale",
+          "kind": "written",
+          "objective": "Перевести расстояние с плана или карты в действительное либо выполнить обратный перевод, приведя единицы."
+        },
+        {
+          "id": "g6-math-result-form-ratio",
+          "kind": "written",
+          "objective": "Составить отношение двух величин в согласованных единицах."
+        },
+        {
+          "id": "g6-math-result-form-proportion",
+          "kind": "written",
+          "objective": "Составить пропорцию как равенство двух отношений."
+        },
+        {
+          "id": "g6-math-result-use-letters",
+          "kind": "written",
+          "objective": "Обозначить неизвестное или переменное число буквой, сохранив смысл величины."
+        },
+        {
+          "id": "g6-math-result-form-algebraic-expression",
+          "kind": "written",
+          "objective": "Составить буквенное выражение для указанных операций или связи величин."
+        },
+        {
+          "id": "g6-math-result-form-formula",
+          "kind": "written",
+          "objective": "Записать зависимость между величинами в виде формулы и пояснить обозначения."
+        },
+        {
+          "id": "g6-math-result-substitute-in-expression",
+          "kind": "written",
+          "objective": "Найти значение буквенного выражения подстановкой данных значений."
+        },
+        {
+          "id": "g6-math-result-transform-algebraic-expression",
+          "kind": "written",
+          "objective": "Выполнить необходимое простое преобразование буквенного выражения перед подстановкой или проверкой."
+        },
+        {
+          "id": "g6-math-result-unknown-equality-component",
+          "kind": "written",
+          "objective": "Определить неизвестный компонент равенства и проверить результат подстановкой."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.2.3",
+      "requirements": [
+        {
+          "id": "g6-math-result-multistep-arithmetic",
+          "kind": "written",
+          "objective": "Решить многошаговую текстовую задачу арифметическим способом и связать шаги с условием."
+        },
+        {
+          "id": "g6-math-result-word-problem-ratio",
+          "kind": "written",
+          "objective": "Решить текстовую задачу на отношение, в том числе найти величины по отношению и сумме, если это следует из условия."
+        },
+        {
+          "id": "g6-math-result-word-problem-proportionality",
+          "kind": "written",
+          "objective": "Решить задачу на пропорциональную зависимость и обосновать использованное отношение."
+        },
+        {
+          "id": "g6-math-result-fraction-part",
+          "kind": "written",
+          "objective": "Найти часть целого по заданной обыкновенной дроби."
+        },
+        {
+          "id": "g6-math-result-fraction-whole",
+          "kind": "written",
+          "objective": "Восстановить целое по известной части и её дробной доле."
+        },
+        {
+          "id": "g6-math-result-fraction-ratio",
+          "kind": "written",
+          "objective": "Найти, какую долю одно количество составляет от другого."
+        },
+        {
+          "id": "g6-math-result-percent-part",
+          "kind": "written",
+          "objective": "Найти указанное процентом количество от известного целого."
+        },
+        {
+          "id": "g6-math-result-percent-whole",
+          "kind": "written",
+          "objective": "Восстановить исходное количество по известной процентной части."
+        },
+        {
+          "id": "g6-math-result-percentage-ratio",
+          "kind": "written",
+          "objective": "Определить, сколько процентов одно количество составляет от другого."
+        },
+        {
+          "id": "g6-math-result-speed-time-distance",
+          "kind": "written",
+          "objective": "Решить текстовую задачу о скорости, длительности и расстоянии с согласованием единиц."
+        },
+        {
+          "id": "g6-math-result-price-quantity-cost",
+          "kind": "written",
+          "objective": "Решить текстовую задачу о цене, количестве и стоимости, проверив единицы."
+        },
+        {
+          "id": "g6-math-result-work-volume-rate-time",
+          "kind": "written",
+          "objective": "Решить задачу, связывающую производительность, время и выполненный объём работы."
+        },
+        {
+          "id": "g6-math-result-check-contextual-estimate",
+          "kind": "written",
+          "objective": "Обосновать реалистичность ответа к прикладной задаче с помощью оценки или прикидки."
+        },
+        {
+          "id": "g6-math-result-problem-algebra-expression",
+          "kind": "written",
+          "objective": "Преобразовать условие текстовой задачи в буквенное выражение и пояснить смысл переменной."
+        },
+        {
+          "id": "g6-math-result-read-table",
+          "kind": "written",
+          "objective": "Считать из таблицы данные, нужные для ответа, с учётом заголовков и единиц."
+        },
+        {
+          "id": "g6-math-result-read-line-chart",
+          "kind": "written",
+          "objective": "Извлечь значение или сравнить изменения по линейной диаграмме."
+        },
+        {
+          "id": "g6-math-result-read-bar-chart",
+          "kind": "written",
+          "objective": "Извлечь данные со столбчатой диаграммы по выбранной шкале."
+        },
+        {
+          "id": "g6-math-result-read-pie-chart",
+          "kind": "written",
+          "objective": "Определить долю либо сравнить категории по круговой диаграмме."
+        },
+        {
+          "id": "g6-math-result-interpret-data",
+          "kind": "written",
+          "objective": "Объяснить смысл извлечённой информации в контексте исходного сюжета и сформулировать вывод."
+        },
+        {
+          "id": "g6-math-result-solve-using-data",
+          "kind": "written",
+          "objective": "Использовать данные из таблицы или диаграммы в расчёте для практической задачи."
+        },
+        {
+          "id": "g6-math-result-create-table",
+          "kind": "written",
+          "objective": "Представить набор исходных данных в корректно подписанной таблице."
+        },
+        {
+          "id": "g6-math-result-create-line-chart",
+          "kind": "written",
+          "objective": "Построить линейную диаграмму для данных с подходящими шкалами и подписями."
+        },
+        {
+          "id": "g6-math-result-create-bar-chart",
+          "kind": "written",
+          "objective": "Построить столбчатую диаграмму, используя общий масштаб и подписи категорий."
+        }
+      ]
+    },
+    {
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "146.4.4.2.4",
+      "requirements": [
+        {
+          "id": "g6-math-result-flat-shapes-in-world",
+          "kind": "written",
+          "objective": "Назвать объект или контур, служащий примером изученной плоской фигуры, и объяснить соответствие."
+        },
+        {
+          "id": "g6-math-result-solid-shapes-in-world",
+          "kind": "written",
+          "objective": "Назвать реальный объект, форму которого приближённо описывает изученное геометрическое тело."
+        },
+        {
+          "id": "g6-math-result-equal-shape-example",
+          "kind": "written",
+          "objective": "Привести и объяснить пример двух равных фигур."
+        },
+        {
+          "id": "g6-math-result-symmetric-shape-example",
+          "kind": "written",
+          "objective": "Привести и объяснить пример симметричной фигуры или пары фигур."
+        },
+        {
+          "id": "g6-math-result-draw-config-grid",
+          "kind": "written",
+          "objective": "Изобразить изученную плоскую фигуру или конфигурацию на клетчатой бумаге с нужными инструментами."
+        },
+        {
+          "id": "g6-math-result-draw-config-plain",
+          "kind": "written",
+          "objective": "Построить изученную плоскую фигуру или конфигурацию на нелинованной бумаге с нужными инструментами."
+        },
+        {
+          "id": "g6-math-result-draw-symmetric-image",
+          "kind": "written",
+          "objective": "Построить симметричное изображение фигуры относительно заданного элемента симметрии."
+        },
+        {
+          "id": "g6-math-result-equal-geometry-figures",
+          "kind": "knowledge",
+          "objective": "Распознать равные фигуры, отличив равенство формы и размеров от совпадения положения."
+        },
+        {
+          "id": "g6-math-result-axis-of-symmetry",
+          "kind": "knowledge",
+          "objective": "Распознать либо указать ось симметрии в данном изображении."
+        },
+        {
+          "id": "g6-math-result-center-of-symmetry",
+          "kind": "knowledge",
+          "objective": "Распознать либо указать центр симметрии в данном изображении."
+        },
+        {
+          "id": "g6-math-result-measure-angle",
+          "kind": "written",
+          "objective": "Измерить данный угол транспортиром и записать его градусную меру."
+        },
+        {
+          "id": "g6-math-result-construct-angle",
+          "kind": "written",
+          "objective": "Построить транспортиром угол заданной градусной меры."
+        },
+        {
+          "id": "g6-math-result-calculate-angle",
+          "kind": "written",
+          "objective": "Использовать градусные меры углов для вычисления неизвестной меры в задаче."
+        },
+        {
+          "id": "g6-math-result-classify-angle",
+          "kind": "knowledge",
+          "objective": "Классифицировать угол на данном чертеже как острый, прямой, тупой или развёрнутый."
+        },
+        {
+          "id": "g6-math-result-polyline-length",
+          "kind": "written",
+          "objective": "Найти длину ломаной по длинам её звеньев."
+        },
+        {
+          "id": "g6-math-result-polygon-perimeter",
+          "kind": "written",
+          "objective": "Найти периметр многоугольника, учитывая все стороны."
+        },
+        {
+          "id": "g6-math-result-length-units",
+          "kind": "written",
+          "objective": "Использовать единицы длины и переводить между ними в геометрических задачах."
+        },
+        {
+          "id": "g6-math-result-distance-two-points",
+          "kind": "written",
+          "objective": "Определить расстояние между двумя данными точками чертёжным инструментом."
+        },
+        {
+          "id": "g6-math-result-distance-point-line",
+          "kind": "written",
+          "objective": "Провести перпендикуляр из точки к прямой и измерить расстояние по нему."
+        },
+        {
+          "id": "g6-math-result-grid-path-length",
+          "kind": "written",
+          "objective": "Определить длину показанного пути на квадратной сетке по её масштабу."
+        },
+        {
+          "id": "g6-math-result-area-rectangular-decomposition",
+          "kind": "written",
+          "objective": "Вычислить площадь сложной фигуры, разбив её на прямоугольники."
+        },
+        {
+          "id": "g6-math-result-area-equal-pieces",
+          "kind": "written",
+          "objective": "Вычислить площадь, разбив фигуру на равные части и обосновав пересчёт."
+        },
+        {
+          "id": "g6-math-result-area-complement",
+          "kind": "written",
+          "objective": "Найти площадь достраиванием до прямоугольника и вычитанием лишней части."
+        },
+        {
+          "id": "g6-math-result-area-units",
+          "kind": "written",
+          "objective": "Использовать единицы площади и корректно выражать их друг через друга."
+        },
+        {
+          "id": "g6-math-result-recognize-pyramid",
+          "kind": "knowledge",
+          "objective": "Распознать пирамиду по модели или изображению."
+        },
+        {
+          "id": "g6-math-result-recognize-cone",
+          "kind": "knowledge",
+          "objective": "Распознать конус по модели или изображению."
+        },
+        {
+          "id": "g6-math-result-recognize-cylinder",
+          "kind": "knowledge",
+          "objective": "Распознать цилиндр по модели или изображению."
+        },
+        {
+          "id": "g6-math-result-solid-vocabulary",
+          "kind": "knowledge",
+          "objective": "Корректно употребить применимые к данному телу термины: вершина, ребро, грань, основание."
+        },
+        {
+          "id": "g6-math-result-recognize-net",
+          "kind": "knowledge",
+          "objective": "Распознать развёртку и соотнести её с моделью геометрического тела."
+        },
+        {
+          "id": "g6-math-result-draw-box-on-grid",
+          "kind": "written",
+          "objective": "Изобразить прямоугольный параллелепипед на клетчатой бумаге и корректно обозначить его элементы."
+        },
+        {
+          "id": "g6-math-result-box-volume",
+          "kind": "written",
+          "objective": "Вычислить объём прямоугольного параллелепипеда по его измерениям."
+        },
+        {
+          "id": "g6-math-result-cube-volume",
+          "kind": "written",
+          "objective": "Вычислить объём куба по длине ребра."
+        },
+        {
+          "id": "g6-math-result-geometry-volume-units",
+          "kind": "written",
+          "objective": "Использовать подходящие единицы объёма при записи и интерпретации ответа."
+        },
+        {
+          "id": "g6-math-result-applied-geometric-quantity",
+          "kind": "written",
+          "objective": "Найти нужную геометрическую величину в простой практической задаче и обосновать применённую модель."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.1",
+      "requirements": [
+        {
+          "id": "g7-russian-result-1-001",
+          "kind": "knowledge",
+          "objective": "Объяснить, почему язык меняется со временем."
+        },
+        {
+          "id": "g7-russian-result-1-002",
+          "kind": "oral",
+          "objective": "Показать на конкретном примере связь языкового явления с культурой народа."
+        },
+        {
+          "id": "g7-russian-result-1-003",
+          "kind": "oral",
+          "objective": "Показать на конкретном примере связь изменения языка с историей народа."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.2",
+      "requirements": [
+        {
+          "id": "g7-russian-result-2-001",
+          "kind": "oral",
+          "objective": "Построить устное описание от семи предложений по наблюдению, личному впечатлению или прочитанному."
+        },
+        {
+          "id": "g7-russian-result-2-002",
+          "kind": "oral",
+          "objective": "Построить устное рассуждение от семи предложений по наблюдению, личному впечатлению или прочитанному."
+        },
+        {
+          "id": "g7-russian-result-2-003",
+          "kind": "oral",
+          "objective": "Построить устное повествование от семи предложений по наблюдению, личному впечатлению или прочитанному."
+        },
+        {
+          "id": "g7-russian-result-2-004",
+          "kind": "oral",
+          "objective": "Выступить с научным сообщением."
+        },
+        {
+          "id": "g7-russian-result-2-005",
+          "kind": "oral",
+          "objective": "Участвовать в учебном диалоге о языке объёмом от пяти реплик."
+        },
+        {
+          "id": "g7-russian-result-2-006",
+          "kind": "oral",
+          "objective": "Участвовать в диалоге о жизненных наблюдениях объёмом от пяти реплик."
+        },
+        {
+          "id": "g7-russian-result-2-007",
+          "kind": "oral",
+          "objective": "Запросить нужные сведения в диалоге."
+        },
+        {
+          "id": "g7-russian-result-2-008",
+          "kind": "oral",
+          "objective": "Сообщить нужные сведения в диалоге."
+        },
+        {
+          "id": "g7-russian-result-2-009",
+          "kind": "oral",
+          "objective": "Извлечь заданные сведения при выборочном аудировании публицистического текста."
+        },
+        {
+          "id": "g7-russian-result-2-010",
+          "kind": "oral",
+          "objective": "Установить основное содержание при ознакомительном аудировании публицистического текста."
+        },
+        {
+          "id": "g7-russian-result-2-011",
+          "kind": "oral",
+          "objective": "Восстановить существенные детали при детальном аудировании публицистического текста."
+        },
+        {
+          "id": "g7-russian-result-2-012",
+          "kind": "oral",
+          "objective": "Пересказать устно прослушанный либо прочитанный исходный текст объёмом от ста двадцати слов."
+        },
+        {
+          "id": "g7-russian-result-2-013",
+          "kind": "oral",
+          "objective": "Устно сформулировать тему и главную мысль воспринятого публицистического текста объёмом от двухсот тридцати слов."
+        },
+        {
+          "id": "g7-russian-result-2-014",
+          "kind": "oral",
+          "objective": "Устно поставить вопрос к такому тексту и ответить на него по содержанию."
+        },
+        {
+          "id": "g7-russian-result-2-015",
+          "kind": "oral",
+          "objective": "Подробно передать содержание прослушанного публицистического текста устно: исходник от ста восьмидесяти слов."
+        },
+        {
+          "id": "g7-russian-result-2-016",
+          "kind": "oral",
+          "objective": "Сжато передать содержание прослушанного публицистического текста устно: исходник от двухсот слов."
+        },
+        {
+          "id": "g7-russian-result-2-017",
+          "kind": "oral",
+          "objective": "Избирательно передать содержание прослушанного публицистического текста устно: исходник от двухсот слов."
+        },
+        {
+          "id": "g7-russian-result-2-018",
+          "kind": "oral",
+          "objective": "Соблюсти нормы литературного языка в устной речи."
+        },
+        {
+          "id": "g7-russian-result-2-019",
+          "kind": "knowledge",
+          "objective": "Наметить общее содержание при просмотровом чтении."
+        },
+        {
+          "id": "g7-russian-result-2-020",
+          "kind": "knowledge",
+          "objective": "Понять основное содержание при ознакомительном чтении."
+        },
+        {
+          "id": "g7-russian-result-2-021",
+          "kind": "knowledge",
+          "objective": "Понять значимые подробности при изучающем чтении."
+        },
+        {
+          "id": "g7-russian-result-2-022",
+          "kind": "knowledge",
+          "objective": "Отыскать нужное сведение при поисковом чтении."
+        },
+        {
+          "id": "g7-russian-result-2-023",
+          "kind": "written",
+          "objective": "Письменно сформулировать тему и главную мысль воспринятого публицистического текста объёмом от двухсот тридцати слов."
+        },
+        {
+          "id": "g7-russian-result-2-024",
+          "kind": "written",
+          "objective": "Письменно поставить вопрос к такому тексту и ответить на него по содержанию."
+        },
+        {
+          "id": "g7-russian-result-2-025",
+          "kind": "written",
+          "objective": "Подробно изложить прослушанный публицистический текст: исходник от ста восьмидесяти слов."
+        },
+        {
+          "id": "g7-russian-result-2-026",
+          "kind": "written",
+          "objective": "Сжато изложить прослушанный публицистический текст: исходник от двухсот слов."
+        },
+        {
+          "id": "g7-russian-result-2-027",
+          "kind": "written",
+          "objective": "Выборочно изложить прослушанный публицистический текст: исходник от двухсот слов."
+        },
+        {
+          "id": "g7-russian-result-2-028",
+          "kind": "written",
+          "objective": "Подобрать языковые средства под тему, цель и коммуникативный замысел высказывания."
+        },
+        {
+          "id": "g7-russian-result-2-029",
+          "kind": "written",
+          "objective": "Списать текст объёмом сто десять – сто двадцать слов по нормам письменной речи."
+        },
+        {
+          "id": "g7-russian-result-2-030",
+          "kind": "written",
+          "objective": "Записать словарный диктант объёмом двадцать пять – тридцать слов."
+        },
+        {
+          "id": "g7-russian-result-2-031",
+          "kind": "written",
+          "objective": "Записать связный диктант объёмом сто десять – сто двадцать слов с изученными написаниями и знаками."
+        },
+        {
+          "id": "g7-russian-result-2-032",
+          "kind": "written",
+          "objective": "Соблюсти русский речевой этикет при письме."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.3",
+      "requirements": [
+        {
+          "id": "g7-russian-result-3-001",
+          "kind": "knowledge",
+          "objective": "Проверить наличие основных признаков текста."
+        },
+        {
+          "id": "g7-russian-result-3-002",
+          "kind": "knowledge",
+          "objective": "Определить структуру текста."
+        },
+        {
+          "id": "g7-russian-result-3-003",
+          "kind": "knowledge",
+          "objective": "Объяснить границы абзацев."
+        },
+        {
+          "id": "g7-russian-result-3-004",
+          "kind": "knowledge",
+          "objective": "Найти фонетический приём выразительности, включая звукопись."
+        },
+        {
+          "id": "g7-russian-result-3-005",
+          "kind": "knowledge",
+          "objective": "Найти словообразовательный приём выразительности."
+        },
+        {
+          "id": "g7-russian-result-3-006",
+          "kind": "knowledge",
+          "objective": "Найти лексический приём выразительности."
+        },
+        {
+          "id": "g7-russian-result-3-007",
+          "kind": "knowledge",
+          "objective": "Установить количество микротем."
+        },
+        {
+          "id": "g7-russian-result-3-008",
+          "kind": "knowledge",
+          "objective": "Установить количество абзацев."
+        },
+        {
+          "id": "g7-russian-result-3-009",
+          "kind": "knowledge",
+          "objective": "Распознать лексическое средство связи предложений и частей текста."
+        },
+        {
+          "id": "g7-russian-result-3-010",
+          "kind": "knowledge",
+          "objective": "Распознать грамматическое средство связи предложений и частей текста."
+        },
+        {
+          "id": "g7-russian-result-3-011",
+          "kind": "knowledge",
+          "objective": "Разграничить главную и второстепенную информацию в тексте."
+        },
+        {
+          "id": "g7-russian-result-3-012",
+          "kind": "written",
+          "objective": "Выполнить смысловой и композиционный анализ текста."
+        },
+        {
+          "id": "g7-russian-result-3-013",
+          "kind": "written",
+          "objective": "Создать текст заданного функционально-смыслового типа на основе опыта, чтения или произведения искусства."
+        },
+        {
+          "id": "g7-russian-result-3-014",
+          "kind": "written",
+          "objective": "Написать сочинение-миниатюру объёмом от шести предложений."
+        },
+        {
+          "id": "g7-russian-result-3-015",
+          "kind": "written",
+          "objective": "Написать сочинение от ста пятидесяти слов с учётом темы, жанра и стиля."
+        },
+        {
+          "id": "g7-russian-result-3-016",
+          "kind": "written",
+          "objective": "Составить простой план прочитанного."
+        },
+        {
+          "id": "g7-russian-result-3-017",
+          "kind": "written",
+          "objective": "Составить сложный план прочитанного."
+        },
+        {
+          "id": "g7-russian-result-3-018",
+          "kind": "written",
+          "objective": "Составить назывной план прочитанного."
+        },
+        {
+          "id": "g7-russian-result-3-019",
+          "kind": "written",
+          "objective": "Составить вопросный план прочитанного."
+        },
+        {
+          "id": "g7-russian-result-3-020",
+          "kind": "written",
+          "objective": "Составить тезисный план прочитанного."
+        },
+        {
+          "id": "g7-russian-result-3-021",
+          "kind": "written",
+          "objective": "Передать содержание текста от другого лица, не исказив событий."
+        },
+        {
+          "id": "g7-russian-result-3-022",
+          "kind": "written",
+          "objective": "Применить способ информационной переработки текста по поставленной задаче."
+        },
+        {
+          "id": "g7-russian-result-3-023",
+          "kind": "written",
+          "objective": "Извлечь сведения из нескольких источников, включая словарь или справочник, для учебной работы."
+        },
+        {
+          "id": "g7-russian-result-3-024",
+          "kind": "written",
+          "objective": "Представить сведения учебно-научного текста таблицей."
+        },
+        {
+          "id": "g7-russian-result-3-025",
+          "kind": "written",
+          "objective": "Представить сведения учебно-научного текста схемой."
+        },
+        {
+          "id": "g7-russian-result-3-026",
+          "kind": "written",
+          "objective": "Изложить сведения таблицы связным текстом."
+        },
+        {
+          "id": "g7-russian-result-3-027",
+          "kind": "written",
+          "objective": "Изложить сведения схемы связным текстом."
+        },
+        {
+          "id": "g7-russian-result-3-028",
+          "kind": "written",
+          "objective": "Сопоставить первоначальную и отредактированную версии текста."
+        },
+        {
+          "id": "g7-russian-result-3-029",
+          "kind": "written",
+          "objective": "Исправить содержание собственного текста."
+        },
+        {
+          "id": "g7-russian-result-3-030",
+          "kind": "written",
+          "objective": "Улучшить языковое оформление собственного текста по литературным нормам."
+        },
+        {
+          "id": "g7-russian-result-3-031",
+          "kind": "oral",
+          "objective": "Представить сообщение на заданную тему с помощью презентации."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.4",
+      "requirements": [
+        {
+          "id": "g7-russian-result-4-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки разговорной речи."
+        },
+        {
+          "id": "g7-russian-result-4-002",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки научного стиля."
+        },
+        {
+          "id": "g7-russian-result-4-003",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки языка художественной литературы."
+        },
+        {
+          "id": "g7-russian-result-4-004",
+          "kind": "knowledge",
+          "objective": "Установить сферу употребления и функции публицистической речи."
+        },
+        {
+          "id": "g7-russian-result-4-005",
+          "kind": "knowledge",
+          "objective": "Распознать выразительные языковые средства публицистического текста."
+        },
+        {
+          "id": "g7-russian-result-4-006",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать строение интервью."
+        },
+        {
+          "id": "g7-russian-result-4-007",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать строение репортажа."
+        },
+        {
+          "id": "g7-russian-result-4-008",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать строение заметки."
+        },
+        {
+          "id": "g7-russian-result-4-009",
+          "kind": "knowledge",
+          "objective": "Установить сферу применения, функции и языковые особенности официально-деловой речи."
+        },
+        {
+          "id": "g7-russian-result-4-010",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки инструкции как жанра."
+        },
+        {
+          "id": "g7-russian-result-4-011",
+          "kind": "written",
+          "objective": "Написать публицистическую заметку по жанровым нормам."
+        },
+        {
+          "id": "g7-russian-result-4-012",
+          "kind": "written",
+          "objective": "Написать репортаж по жанровым нормам."
+        },
+        {
+          "id": "g7-russian-result-4-013",
+          "kind": "written",
+          "objective": "Подготовить текст интервью по жанровым нормам."
+        },
+        {
+          "id": "g7-russian-result-4-014",
+          "kind": "written",
+          "objective": "Оформить инструкцию с ясным порядком действий."
+        },
+        {
+          "id": "g7-russian-result-4-015",
+          "kind": "written",
+          "objective": "Использовать признаки функциональных разновидностей языка при анализе текста."
+        },
+        {
+          "id": "g7-russian-result-4-016",
+          "kind": "written",
+          "objective": "Подобрать функциональную разновидность языка по речевой задаче."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.5",
+      "requirements": [
+        {
+          "id": "g7-russian-result-5-001",
+          "kind": "knowledge",
+          "objective": "Распознать изученную орфограмму."
+        },
+        {
+          "id": "g7-russian-result-5-002",
+          "kind": "knowledge",
+          "objective": "Объяснить значение изученного фразеологизма."
+        },
+        {
+          "id": "g7-russian-result-5-003",
+          "kind": "knowledge",
+          "objective": "Объяснить смысл изученной пословицы."
+        },
+        {
+          "id": "g7-russian-result-5-004",
+          "kind": "knowledge",
+          "objective": "Объяснить значение изученной поговорки."
+        },
+        {
+          "id": "g7-russian-result-5-005",
+          "kind": "knowledge",
+          "objective": "Объяснить смысл изученного афоризма."
+        },
+        {
+          "id": "g7-russian-result-5-006",
+          "kind": "knowledge",
+          "objective": "Объяснить значение изученного крылатого выражения."
+        },
+        {
+          "id": "g7-russian-result-5-007",
+          "kind": "knowledge",
+          "objective": "Распознать метафору в художественном фрагменте и установить её функцию."
+        },
+        {
+          "id": "g7-russian-result-5-008",
+          "kind": "knowledge",
+          "objective": "Распознать олицетворение в художественном фрагменте и установить его функцию."
+        },
+        {
+          "id": "g7-russian-result-5-009",
+          "kind": "knowledge",
+          "objective": "Распознать эпитет в художественном фрагменте и установить его функцию."
+        },
+        {
+          "id": "g7-russian-result-5-010",
+          "kind": "knowledge",
+          "objective": "Распознать гиперболу в художественном фрагменте и установить её функцию."
+        },
+        {
+          "id": "g7-russian-result-5-011",
+          "kind": "knowledge",
+          "objective": "Распознать литоту в художественном фрагменте и установить её функцию."
+        },
+        {
+          "id": "g7-russian-result-5-012",
+          "kind": "knowledge",
+          "objective": "Определить сферу употребления слова."
+        },
+        {
+          "id": "g7-russian-result-5-013",
+          "kind": "knowledge",
+          "objective": "Определить происхождение изученного слова."
+        },
+        {
+          "id": "g7-russian-result-5-014",
+          "kind": "knowledge",
+          "objective": "Определить принадлежность слова к активному или пассивному запасу."
+        },
+        {
+          "id": "g7-russian-result-5-015",
+          "kind": "knowledge",
+          "objective": "Определить стилистическую окраску слова."
+        },
+        {
+          "id": "g7-russian-result-5-016",
+          "kind": "knowledge",
+          "objective": "Распознать совпадающие формы слов разных частей речи."
+        },
+        {
+          "id": "g7-russian-result-5-017",
+          "kind": "knowledge",
+          "objective": "Разграничить лексическую и грамматическую омонимию."
+        },
+        {
+          "id": "g7-russian-result-5-018",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать употребление омонима в речевой ситуации."
+        },
+        {
+          "id": "g7-russian-result-5-019",
+          "kind": "written",
+          "objective": "Выполнить орфографический разбор изученного слова."
+        },
+        {
+          "id": "g7-russian-result-5-020",
+          "kind": "written",
+          "objective": "Выбрать орфограмму в собственном письме и обосновать написание."
+        },
+        {
+          "id": "g7-russian-result-5-021",
+          "kind": "written",
+          "objective": "Обосновать анализ и написание слова его морфемным составом."
+        },
+        {
+          "id": "g7-russian-result-5-022",
+          "kind": "written",
+          "objective": "Обосновать анализ и написание слова его способом образования."
+        },
+        {
+          "id": "g7-russian-result-5-023",
+          "kind": "written",
+          "objective": "Уточнить значение устойчивого выражения по фразеологическому словарю."
+        },
+        {
+          "id": "g7-russian-result-5-024",
+          "kind": "written",
+          "objective": "Уместно применить изученный образный приём в собственном высказывании."
+        },
+        {
+          "id": "g7-russian-result-5-025",
+          "kind": "written",
+          "objective": "Выполнить лексический разбор слова."
+        },
+        {
+          "id": "g7-russian-result-5-026",
+          "kind": "written",
+          "objective": "Применить знания о словах и устойчивых выражениях при анализе высказывания."
+        },
+        {
+          "id": "g7-russian-result-5-027",
+          "kind": "written",
+          "objective": "Употребить подходящую лексику или фразеологизм по речевой ситуации."
+        },
+        {
+          "id": "g7-russian-result-5-028",
+          "kind": "written",
+          "objective": "Найти ответ о нормативной форме в грамматическом словаре."
+        },
+        {
+          "id": "g7-russian-result-5-029",
+          "kind": "written",
+          "objective": "Найти нужное нормативное правило в грамматическом справочнике."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.6",
+      "requirements": [
+        {
+          "id": "g7-russian-result-6-001",
+          "kind": "knowledge",
+          "objective": "Распознать причастие в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-002",
+          "kind": "knowledge",
+          "objective": "Распознать деепричастие в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-003",
+          "kind": "knowledge",
+          "objective": "Распознать наречие в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-004",
+          "kind": "knowledge",
+          "objective": "Распознать предлог в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-005",
+          "kind": "knowledge",
+          "objective": "Распознать союз в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-006",
+          "kind": "knowledge",
+          "objective": "Распознать частицу в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-007",
+          "kind": "knowledge",
+          "objective": "Распознать междометие в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-008",
+          "kind": "knowledge",
+          "objective": "Распознать звукоподражательное слово в связной речи."
+        },
+        {
+          "id": "g7-russian-result-6-009",
+          "kind": "written",
+          "objective": "Охарактеризовать значение, грамматические признаки и синтаксическую функцию изученной формы или части речи в морфологическом анализе."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.7",
+      "requirements": [
+        {
+          "id": "g7-russian-result-7-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать причастие как особую форму глагола."
+        },
+        {
+          "id": "g7-russian-result-7-002",
+          "kind": "knowledge",
+          "objective": "Установить глагольные признаки причастия."
+        },
+        {
+          "id": "g7-russian-result-7-003",
+          "kind": "knowledge",
+          "objective": "Установить признаки прилагательного у причастия."
+        },
+        {
+          "id": "g7-russian-result-7-004",
+          "kind": "knowledge",
+          "objective": "Определить его синтаксическую функцию."
+        },
+        {
+          "id": "g7-russian-result-7-005",
+          "kind": "knowledge",
+          "objective": "Различить причастия настоящего и прошедшего времени."
+        },
+        {
+          "id": "g7-russian-result-7-006",
+          "kind": "knowledge",
+          "objective": "Различить действительное и страдательное причастия."
+        },
+        {
+          "id": "g7-russian-result-7-007",
+          "kind": "knowledge",
+          "objective": "Различить полную и краткую формы страдательного причастия по признакам."
+        },
+        {
+          "id": "g7-russian-result-7-008",
+          "kind": "knowledge",
+          "objective": "Различить созвучные причастие и прилагательное в контексте."
+        },
+        {
+          "id": "g7-russian-result-7-009",
+          "kind": "written",
+          "objective": "Просклонять полное причастие."
+        },
+        {
+          "id": "g7-russian-result-7-010",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор причастия."
+        },
+        {
+          "id": "g7-russian-result-7-011",
+          "kind": "written",
+          "objective": "Выполнить орфографический разбор причастия."
+        },
+        {
+          "id": "g7-russian-result-7-012",
+          "kind": "written",
+          "objective": "Составить словосочетание с зависимым причастием."
+        },
+        {
+          "id": "g7-russian-result-7-013",
+          "kind": "written",
+          "objective": "Построить причастный оборот."
+        },
+        {
+          "id": "g7-russian-result-7-014",
+          "kind": "written",
+          "objective": "Уместно употребить причастие в собственной речи."
+        },
+        {
+          "id": "g7-russian-result-7-015",
+          "kind": "written",
+          "objective": "Выбрать падежное окончание причастия."
+        },
+        {
+          "id": "g7-russian-result-7-016",
+          "kind": "written",
+          "objective": "Выбрать суффикс причастия по изученной норме."
+        },
+        {
+          "id": "g7-russian-result-7-017",
+          "kind": "written",
+          "objective": "Выбрать н или нн в причастии."
+        },
+        {
+          "id": "g7-russian-result-7-018",
+          "kind": "written",
+          "objective": "Выбрать н или нн в отглагольном прилагательном."
+        },
+        {
+          "id": "g7-russian-result-7-019",
+          "kind": "written",
+          "objective": "Выбрать гласную перед -вш- в действительном причастии прошедшего времени."
+        },
+        {
+          "id": "g7-russian-result-7-020",
+          "kind": "written",
+          "objective": "Выбрать гласную перед -нн- в страдательном причастии прошедшего времени."
+        },
+        {
+          "id": "g7-russian-result-7-021",
+          "kind": "written",
+          "objective": "Написать не с причастием слитно или раздельно по контексту."
+        },
+        {
+          "id": "g7-russian-result-7-022",
+          "kind": "written",
+          "objective": "Расставить знаки при причастном обороте."
+        },
+        {
+          "id": "g7-russian-result-7-023",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор предложения с причастным оборотом."
+        },
+        {
+          "id": "g7-russian-result-7-024",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор предложения с причастным оборотом."
+        },
+        {
+          "id": "g7-russian-result-7-025",
+          "kind": "oral",
+          "objective": "Произнести изученную форму причастия с нормативным ударением."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.8",
+      "requirements": [
+        {
+          "id": "g7-russian-result-8-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать деепричастие как особую форму глагола."
+        },
+        {
+          "id": "g7-russian-result-8-002",
+          "kind": "knowledge",
+          "objective": "Определить глагольные признаки деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-003",
+          "kind": "knowledge",
+          "objective": "Определить признаки наречия у деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-004",
+          "kind": "knowledge",
+          "objective": "Определить синтаксическую функцию деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-005",
+          "kind": "knowledge",
+          "objective": "Различить деепричастия совершенного и несовершенного вида."
+        },
+        {
+          "id": "g7-russian-result-8-006",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-007",
+          "kind": "written",
+          "objective": "Выполнить орфографический разбор деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-008",
+          "kind": "written",
+          "objective": "Построить деепричастный оборот."
+        },
+        {
+          "id": "g7-russian-result-8-009",
+          "kind": "written",
+          "objective": "Уместно употребить деепричастие в собственной речи."
+        },
+        {
+          "id": "g7-russian-result-8-010",
+          "kind": "written",
+          "objective": "Выбрать гласную в суффиксе деепричастия."
+        },
+        {
+          "id": "g7-russian-result-8-011",
+          "kind": "written",
+          "objective": "Выбрать слитное либо раздельное написание не с деепричастием."
+        },
+        {
+          "id": "g7-russian-result-8-012",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с одиночным деепричастием."
+        },
+        {
+          "id": "g7-russian-result-8-013",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с деепричастным оборотом."
+        },
+        {
+          "id": "g7-russian-result-8-014",
+          "kind": "written",
+          "objective": "Расставить знаки при одиночном деепричастии."
+        },
+        {
+          "id": "g7-russian-result-8-015",
+          "kind": "written",
+          "objective": "Расставить знаки при деепричастном обороте."
+        },
+        {
+          "id": "g7-russian-result-8-016",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор предложения с одиночным деепричастием."
+        },
+        {
+          "id": "g7-russian-result-8-017",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор предложения с деепричастным оборотом."
+        },
+        {
+          "id": "g7-russian-result-8-018",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор предложения с одиночным деепричастием."
+        },
+        {
+          "id": "g7-russian-result-8-019",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор предложения с деепричастным оборотом."
+        },
+        {
+          "id": "g7-russian-result-8-020",
+          "kind": "oral",
+          "objective": "Произнести изученное деепричастие с нормативным ударением."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.9",
+      "requirements": [
+        {
+          "id": "g7-russian-result-9-001",
+          "kind": "knowledge",
+          "objective": "Определить грамматическое значение наречия."
+        },
+        {
+          "id": "g7-russian-result-9-002",
+          "kind": "knowledge",
+          "objective": "Определить смысловой разряд наречия."
+        },
+        {
+          "id": "g7-russian-result-9-003",
+          "kind": "knowledge",
+          "objective": "Установить способ образования наречия."
+        },
+        {
+          "id": "g7-russian-result-9-004",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать синтаксическую функцию наречия."
+        },
+        {
+          "id": "g7-russian-result-9-005",
+          "kind": "knowledge",
+          "objective": "Объяснить роль наречия в высказывании."
+        },
+        {
+          "id": "g7-russian-result-9-006",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор наречия."
+        },
+        {
+          "id": "g7-russian-result-9-007",
+          "kind": "written",
+          "objective": "Выполнить орфографический разбор наречия."
+        },
+        {
+          "id": "g7-russian-result-9-008",
+          "kind": "written",
+          "objective": "Нормативно образовать степень сравнения наречия."
+        },
+        {
+          "id": "g7-russian-result-9-009",
+          "kind": "written",
+          "objective": "Выбрать слитное, раздельное или дефисное написание наречия."
+        },
+        {
+          "id": "g7-russian-result-9-010",
+          "kind": "written",
+          "objective": "Выбрать н или нн в наречии на -о или -е."
+        },
+        {
+          "id": "g7-russian-result-9-011",
+          "kind": "written",
+          "objective": "Выбрать суффикс -а или -о наречия с изученной приставкой."
+        },
+        {
+          "id": "g7-russian-result-9-012",
+          "kind": "written",
+          "objective": "Выбрать написание ь после конечной шипящей в наречии."
+        },
+        {
+          "id": "g7-russian-result-9-013",
+          "kind": "written",
+          "objective": "Выбрать суффикс -о либо -е после шипящей в наречии."
+        },
+        {
+          "id": "g7-russian-result-9-014",
+          "kind": "written",
+          "objective": "Выбрать е или и в отрицательной приставке наречия."
+        },
+        {
+          "id": "g7-russian-result-9-015",
+          "kind": "written",
+          "objective": "Выбрать слитное либо раздельное написание не с наречием."
+        },
+        {
+          "id": "g7-russian-result-9-016",
+          "kind": "written",
+          "objective": "Нормативно использовать изученное наречие в речевой задаче."
+        },
+        {
+          "id": "g7-russian-result-9-017",
+          "kind": "oral",
+          "objective": "Произнести изученное наречие с нормативным звуковым оформлением."
+        },
+        {
+          "id": "g7-russian-result-9-018",
+          "kind": "oral",
+          "objective": "Поставить нормативное ударение в произнесённом наречии."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.10",
+      "requirements": [
+        {
+          "id": "g7-russian-result-10-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать грамматическое значение слова категории состояния."
+        },
+        {
+          "id": "g7-russian-result-10-002",
+          "kind": "knowledge",
+          "objective": "Установить морфологические признаки слова категории состояния."
+        },
+        {
+          "id": "g7-russian-result-10-003",
+          "kind": "knowledge",
+          "objective": "Определить синтаксическую функцию слова категории состояния."
+        },
+        {
+          "id": "g7-russian-result-10-004",
+          "kind": "knowledge",
+          "objective": "Объяснить роль слова категории состояния в речи."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.11",
+      "requirements": [
+        {
+          "id": "g7-russian-result-11-001",
+          "kind": "knowledge",
+          "objective": "Дать обобщённую характеристику служебных частей речи."
+        },
+        {
+          "id": "g7-russian-result-11-002",
+          "kind": "knowledge",
+          "objective": "Разграничить самостоятельные и служебные части речи по их функции."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.12",
+      "requirements": [
+        {
+          "id": "g7-russian-result-12-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать предлог как служебную часть речи."
+        },
+        {
+          "id": "g7-russian-result-12-002",
+          "kind": "knowledge",
+          "objective": "Различить производный и непроизводный предлоги."
+        },
+        {
+          "id": "g7-russian-result-12-003",
+          "kind": "knowledge",
+          "objective": "Различить простой и составной предлоги."
+        },
+        {
+          "id": "g7-russian-result-12-004",
+          "kind": "written",
+          "objective": "Подобрать предлог по смыслу и стилю высказывания."
+        },
+        {
+          "id": "g7-russian-result-12-005",
+          "kind": "written",
+          "objective": "Применить правило написания производного предлога."
+        },
+        {
+          "id": "g7-russian-result-12-006",
+          "kind": "written",
+          "objective": "Нормативно употребить существительное с предлогом."
+        },
+        {
+          "id": "g7-russian-result-12-007",
+          "kind": "written",
+          "objective": "Нормативно употребить местоимение с предлогом."
+        },
+        {
+          "id": "g7-russian-result-12-008",
+          "kind": "written",
+          "objective": "Нормативно выбрать предлог из пары из/с."
+        },
+        {
+          "id": "g7-russian-result-12-009",
+          "kind": "written",
+          "objective": "Нормативно выбрать предлог из пары в/на."
+        },
+        {
+          "id": "g7-russian-result-12-010",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор предлога."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.13",
+      "requirements": [
+        {
+          "id": "g7-russian-result-13-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать союз как служебную часть речи."
+        },
+        {
+          "id": "g7-russian-result-13-002",
+          "kind": "knowledge",
+          "objective": "Определить смысловой разряд союза."
+        },
+        {
+          "id": "g7-russian-result-13-003",
+          "kind": "knowledge",
+          "objective": "Определить разряд союза по строению."
+        },
+        {
+          "id": "g7-russian-result-13-004",
+          "kind": "knowledge",
+          "objective": "Выявить союзную связь однородных членов."
+        },
+        {
+          "id": "g7-russian-result-13-005",
+          "kind": "knowledge",
+          "objective": "Выявить союзную связь между частями сложного предложения."
+        },
+        {
+          "id": "g7-russian-result-13-006",
+          "kind": "knowledge",
+          "objective": "Объяснить функцию союза в тексте."
+        },
+        {
+          "id": "g7-russian-result-13-007",
+          "kind": "written",
+          "objective": "Подобрать союз по смыслу и стилю высказывания."
+        },
+        {
+          "id": "g7-russian-result-13-008",
+          "kind": "written",
+          "objective": "Нормативно написать изученный союз."
+        },
+        {
+          "id": "g7-russian-result-13-009",
+          "kind": "written",
+          "objective": "Расставить знаки в изученном сложном союзном предложении."
+        },
+        {
+          "id": "g7-russian-result-13-010",
+          "kind": "written",
+          "objective": "Выбрать знак в предложении с союзом и по типу связи."
+        },
+        {
+          "id": "g7-russian-result-13-011",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор союза."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.14",
+      "requirements": [
+        {
+          "id": "g7-russian-result-14-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать частицу как служебную часть речи."
+        },
+        {
+          "id": "g7-russian-result-14-002",
+          "kind": "knowledge",
+          "objective": "Определить разряд частицы по значению."
+        },
+        {
+          "id": "g7-russian-result-14-003",
+          "kind": "knowledge",
+          "objective": "Определить состав частицы."
+        },
+        {
+          "id": "g7-russian-result-14-004",
+          "kind": "knowledge",
+          "objective": "Объяснить оттенок смысла, вносимый частицей."
+        },
+        {
+          "id": "g7-russian-result-14-005",
+          "kind": "knowledge",
+          "objective": "Распознать участие частицы в образовании формы глагола."
+        },
+        {
+          "id": "g7-russian-result-14-006",
+          "kind": "knowledge",
+          "objective": "Описать интонационную функцию частицы в примере."
+        },
+        {
+          "id": "g7-russian-result-14-007",
+          "kind": "written",
+          "objective": "Подобрать частицу по значению и стилистической окраске."
+        },
+        {
+          "id": "g7-russian-result-14-008",
+          "kind": "written",
+          "objective": "Нормативно написать изученную частицу."
+        },
+        {
+          "id": "g7-russian-result-14-009",
+          "kind": "written",
+          "objective": "Выполнить морфологический разбор частицы."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.6.15",
+      "requirements": [
+        {
+          "id": "g7-russian-result-15-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать междометие как особую группу слов."
+        },
+        {
+          "id": "g7-russian-result-15-002",
+          "kind": "knowledge",
+          "objective": "Определить смысловую группу междометия."
+        },
+        {
+          "id": "g7-russian-result-15-003",
+          "kind": "knowledge",
+          "objective": "Объяснить функцию междометия в высказывании."
+        },
+        {
+          "id": "g7-russian-result-15-004",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки звукоподражательных слов."
+        },
+        {
+          "id": "g7-russian-result-15-005",
+          "kind": "knowledge",
+          "objective": "Распознать употребление звукоподражания в разговорной речи."
+        },
+        {
+          "id": "g7-russian-result-15-006",
+          "kind": "knowledge",
+          "objective": "Объяснить функцию звукоподражания в художественном тексте."
+        },
+        {
+          "id": "g7-russian-result-15-007",
+          "kind": "knowledge",
+          "objective": "Разграничить грамматические омонимы в контексте."
+        },
+        {
+          "id": "g7-russian-result-15-008",
+          "kind": "written",
+          "objective": "Выполнить морфологический анализ междометия."
+        },
+        {
+          "id": "g7-russian-result-15-009",
+          "kind": "written",
+          "objective": "Расставить знаки в предложении с междометием."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.1",
+      "requirements": [
+        {
+          "id": "g8-russian-result-1-001",
+          "kind": "knowledge",
+          "objective": "Отнести русский язык к славянским языкам."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.2",
+      "requirements": [
+        {
+          "id": "g8-russian-result-2-001",
+          "kind": "oral",
+          "objective": "Построить устное описание от восьми предложений по наблюдению, впечатлению или прочитанному."
+        },
+        {
+          "id": "g8-russian-result-2-002",
+          "kind": "oral",
+          "objective": "Построить устное рассуждение от восьми предложений по наблюдению, впечатлению или прочитанному."
+        },
+        {
+          "id": "g8-russian-result-2-003",
+          "kind": "oral",
+          "objective": "Построить устное повествование от восьми предложений по наблюдению, впечатлению или прочитанному."
+        },
+        {
+          "id": "g8-russian-result-2-004",
+          "kind": "oral",
+          "objective": "Выступить с научным сообщением."
+        },
+        {
+          "id": "g8-russian-result-2-005",
+          "kind": "oral",
+          "objective": "Участвовать в учебном диалоге о языке объёмом от шести реплик."
+        },
+        {
+          "id": "g8-russian-result-2-006",
+          "kind": "oral",
+          "objective": "Участвовать в диалоге о жизненных наблюдениях объёмом от шести реплик."
+        },
+        {
+          "id": "g8-russian-result-2-007",
+          "kind": "oral",
+          "objective": "Найти нужные сведения при выборочном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g8-russian-result-2-008",
+          "kind": "oral",
+          "objective": "Понять основное содержание при ознакомительном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g8-russian-result-2-009",
+          "kind": "oral",
+          "objective": "Восстановить подробности при детальном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g8-russian-result-2-010",
+          "kind": "oral",
+          "objective": "Устно пересказать прочитанный или прослушанный исходный текст объёмом от ста сорока слов."
+        },
+        {
+          "id": "g8-russian-result-2-011",
+          "kind": "oral",
+          "objective": "Подробно передать воспринятый текст устно: исходник от двухсот тридцати слов."
+        },
+        {
+          "id": "g8-russian-result-2-012",
+          "kind": "oral",
+          "objective": "Сжато передать воспринятый текст устно: исходник от двухсот шестидесяти слов."
+        },
+        {
+          "id": "g8-russian-result-2-013",
+          "kind": "oral",
+          "objective": "Избирательно передать воспринятый текст устно: исходник от двухсот шестидесяти слов."
+        },
+        {
+          "id": "g8-russian-result-2-014",
+          "kind": "oral",
+          "objective": "Соблюсти нормы литературного языка в устной речи."
+        },
+        {
+          "id": "g8-russian-result-2-015",
+          "kind": "oral",
+          "objective": "Соблюсти нормы русского речевого этикета в устной ситуации."
+        },
+        {
+          "id": "g8-russian-result-2-016",
+          "kind": "knowledge",
+          "objective": "Оценить общую тему при просмотровом чтении."
+        },
+        {
+          "id": "g8-russian-result-2-017",
+          "kind": "knowledge",
+          "objective": "Понять основное содержание при ознакомительном чтении."
+        },
+        {
+          "id": "g8-russian-result-2-018",
+          "kind": "knowledge",
+          "objective": "Установить подробности при изучающем чтении."
+        },
+        {
+          "id": "g8-russian-result-2-019",
+          "kind": "knowledge",
+          "objective": "Найти нужную информацию при поисковом чтении."
+        },
+        {
+          "id": "g8-russian-result-2-020",
+          "kind": "knowledge",
+          "objective": "Понять содержание воспринятого учебно-научного, художественного или публицистического текста от двухсот восьмидесяти слов."
+        },
+        {
+          "id": "g8-russian-result-2-021",
+          "kind": "knowledge",
+          "objective": "Распознать коммуникативную роль мимики в разговоре."
+        },
+        {
+          "id": "g8-russian-result-2-022",
+          "kind": "knowledge",
+          "objective": "Распознать коммуникативную роль жеста в разговоре."
+        },
+        {
+          "id": "g8-russian-result-2-023",
+          "kind": "knowledge",
+          "objective": "Объяснить зависимость нормы речевого этикета от национальной традиции на изученном примере."
+        },
+        {
+          "id": "g8-russian-result-2-024",
+          "kind": "written",
+          "objective": "Подробно изложить воспринятый текст письменно: исходник от двухсот тридцати слов."
+        },
+        {
+          "id": "g8-russian-result-2-025",
+          "kind": "written",
+          "objective": "Сжато изложить воспринятый текст письменно: исходник от двухсот шестидесяти слов."
+        },
+        {
+          "id": "g8-russian-result-2-026",
+          "kind": "written",
+          "objective": "Выборочно изложить воспринятый текст письменно: исходник от двухсот шестидесяти слов."
+        },
+        {
+          "id": "g8-russian-result-2-027",
+          "kind": "written",
+          "objective": "Подобрать языковые средства под тему, цель и речевой замысел высказывания."
+        },
+        {
+          "id": "g8-russian-result-2-028",
+          "kind": "written",
+          "objective": "Списать текст объёмом сто двадцать – сто сорок слов по нормам письменной речи."
+        },
+        {
+          "id": "g8-russian-result-2-029",
+          "kind": "written",
+          "objective": "Записать словарный диктант объёмом тридцать – тридцать пять слов."
+        },
+        {
+          "id": "g8-russian-result-2-030",
+          "kind": "written",
+          "objective": "Записать связный диктант объёмом сто двадцать – сто сорок слов с изученными написаниями и знаками."
+        },
+        {
+          "id": "g8-russian-result-2-031",
+          "kind": "written",
+          "objective": "Соблюсти нормы русского речевого этикета на письме."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.3",
+      "requirements": [
+        {
+          "id": "g8-russian-result-3-001",
+          "kind": "knowledge",
+          "objective": "Определить тему текста."
+        },
+        {
+          "id": "g8-russian-result-3-002",
+          "kind": "knowledge",
+          "objective": "Определить главную мысль текста."
+        },
+        {
+          "id": "g8-russian-result-3-003",
+          "kind": "knowledge",
+          "objective": "Найти грамматические связи между предложениями."
+        },
+        {
+          "id": "g8-russian-result-3-004",
+          "kind": "knowledge",
+          "objective": "Оценить цельность и относительную завершённость текста."
+        },
+        {
+          "id": "g8-russian-result-3-005",
+          "kind": "knowledge",
+          "objective": "Указать способ связи между предложениями."
+        },
+        {
+          "id": "g8-russian-result-3-006",
+          "kind": "knowledge",
+          "objective": "Назвать конкретное языковое средство связи предложений."
+        },
+        {
+          "id": "g8-russian-result-3-007",
+          "kind": "knowledge",
+          "objective": "Определить функционально-смысловой тип текста."
+        },
+        {
+          "id": "g8-russian-result-3-008",
+          "kind": "knowledge",
+          "objective": "Определить функциональную разновидность языка по фрагменту."
+        },
+        {
+          "id": "g8-russian-result-3-009",
+          "kind": "knowledge",
+          "objective": "Установить жанр текста по изученным признакам."
+        },
+        {
+          "id": "g8-russian-result-3-010",
+          "kind": "written",
+          "objective": "Проанализировать роль фонетических средств выразительности."
+        },
+        {
+          "id": "g8-russian-result-3-011",
+          "kind": "written",
+          "objective": "Проанализировать роль словообразовательных средств выразительности."
+        },
+        {
+          "id": "g8-russian-result-3-012",
+          "kind": "written",
+          "objective": "Проанализировать роль лексических средств выразительности."
+        },
+        {
+          "id": "g8-russian-result-3-013",
+          "kind": "written",
+          "objective": "Проанализировать роль морфологических средств выразительности."
+        },
+        {
+          "id": "g8-russian-result-3-014",
+          "kind": "written",
+          "objective": "Применить результаты анализа разных типов и жанров в речевой задаче."
+        },
+        {
+          "id": "g8-russian-result-3-015",
+          "kind": "written",
+          "objective": "Создать текст заданного типа по жизненному опыту или прочитанному."
+        },
+        {
+          "id": "g8-russian-result-3-016",
+          "kind": "written",
+          "objective": "Создать текст по произведению искусства."
+        },
+        {
+          "id": "g8-russian-result-3-017",
+          "kind": "written",
+          "objective": "Написать сочинение-миниатюру объёмом от семи предложений."
+        },
+        {
+          "id": "g8-russian-result-3-018",
+          "kind": "written",
+          "objective": "Написать сочинение объёмом от двухсот слов с учётом темы, жанра и стиля."
+        },
+        {
+          "id": "g8-russian-result-3-019",
+          "kind": "written",
+          "objective": "Сформулировать тезисы на основе текста."
+        },
+        {
+          "id": "g8-russian-result-3-020",
+          "kind": "written",
+          "objective": "Составить конспект текста."
+        },
+        {
+          "id": "g8-russian-result-3-021",
+          "kind": "written",
+          "objective": "Извлечь сведения из нескольких источников, включая словарь или справочник, для учебной работы."
+        },
+        {
+          "id": "g8-russian-result-3-022",
+          "kind": "written",
+          "objective": "Представить сведения воспринятого учебно-научного текста таблицей."
+        },
+        {
+          "id": "g8-russian-result-3-023",
+          "kind": "written",
+          "objective": "Представить сведения воспринятого учебно-научного текста схемой."
+        },
+        {
+          "id": "g8-russian-result-3-024",
+          "kind": "written",
+          "objective": "Изложить сведения таблицы связным текстом."
+        },
+        {
+          "id": "g8-russian-result-3-025",
+          "kind": "written",
+          "objective": "Изложить сведения схемы связным текстом."
+        },
+        {
+          "id": "g8-russian-result-3-026",
+          "kind": "written",
+          "objective": "Исправить содержание исходного собственного или чужого текста."
+        },
+        {
+          "id": "g8-russian-result-3-027",
+          "kind": "written",
+          "objective": "Улучшить форму исходного собственного или чужого текста."
+        },
+        {
+          "id": "g8-russian-result-3-028",
+          "kind": "written",
+          "objective": "Сопоставить первоначальную и отредактированную версии."
+        },
+        {
+          "id": "g8-russian-result-3-029",
+          "kind": "oral",
+          "objective": "Представить сообщение на заданную тему с помощью презентации."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.4",
+      "requirements": [
+        {
+          "id": "g8-russian-result-4-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки официально-делового стиля."
+        },
+        {
+          "id": "g8-russian-result-4-002",
+          "kind": "knowledge",
+          "objective": "Распознать заявление, объяснительную, автобиографию или характеристику по жанровым признакам."
+        },
+        {
+          "id": "g8-russian-result-4-003",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать признаки научного стиля."
+        },
+        {
+          "id": "g8-russian-result-4-004",
+          "kind": "knowledge",
+          "objective": "Разграничить реферат и научный доклад по жанровым признакам."
+        },
+        {
+          "id": "g8-russian-result-4-005",
+          "kind": "knowledge",
+          "objective": "Выявить сочетание функциональных разновидностей языка в одном тексте."
+        },
+        {
+          "id": "g8-russian-result-4-006",
+          "kind": "knowledge",
+          "objective": "Определить средство межфразовой связи в жанровом тексте."
+        },
+        {
+          "id": "g8-russian-result-4-007",
+          "kind": "written",
+          "objective": "Написать заявление по жанровым нормам."
+        },
+        {
+          "id": "g8-russian-result-4-008",
+          "kind": "written",
+          "objective": "Написать объяснительную записку по жанровым нормам."
+        },
+        {
+          "id": "g8-russian-result-4-009",
+          "kind": "written",
+          "objective": "Написать автобиографию по жанровым нормам."
+        },
+        {
+          "id": "g8-russian-result-4-010",
+          "kind": "written",
+          "objective": "Написать характеристику по жанровым нормам."
+        },
+        {
+          "id": "g8-russian-result-4-011",
+          "kind": "written",
+          "objective": "Создать текст изученного публицистического жанра."
+        },
+        {
+          "id": "g8-russian-result-4-012",
+          "kind": "written",
+          "objective": "Оформить деловой документ с нужными реквизитами."
+        },
+        {
+          "id": "g8-russian-result-4-013",
+          "kind": "written",
+          "objective": "Подобрать языковые средства под цель, тему и речевой замысел."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.6",
+      "requirements": [
+        {
+          "id": "g8-russian-result-6-001",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать предмет синтаксиса как раздела лингвистики."
+        },
+        {
+          "id": "g8-russian-result-6-002",
+          "kind": "knowledge",
+          "objective": "Распознать словосочетание как синтаксическую единицу."
+        },
+        {
+          "id": "g8-russian-result-6-003",
+          "kind": "knowledge",
+          "objective": "Распознать предложение как синтаксическую единицу."
+        },
+        {
+          "id": "g8-russian-result-6-004",
+          "kind": "knowledge",
+          "objective": "Различить функции знаков препинания в изученных случаях."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.7",
+      "requirements": [
+        {
+          "id": "g8-russian-result-7-001",
+          "kind": "knowledge",
+          "objective": "Распознать именное словосочетание по главному слову."
+        },
+        {
+          "id": "g8-russian-result-7-002",
+          "kind": "knowledge",
+          "objective": "Распознать глагольное словосочетание по главному слову."
+        },
+        {
+          "id": "g8-russian-result-7-003",
+          "kind": "knowledge",
+          "objective": "Распознать наречное словосочетание по главному слову."
+        },
+        {
+          "id": "g8-russian-result-7-004",
+          "kind": "knowledge",
+          "objective": "Определить согласование как вид подчинительной связи слов."
+        },
+        {
+          "id": "g8-russian-result-7-005",
+          "kind": "knowledge",
+          "objective": "Определить управление как вид подчинительной связи слов."
+        },
+        {
+          "id": "g8-russian-result-7-006",
+          "kind": "knowledge",
+          "objective": "Определить примыкание как вид подчинительной связи слов."
+        },
+        {
+          "id": "g8-russian-result-7-007",
+          "kind": "knowledge",
+          "objective": "Выявить грамматическую синонимию словосочетаний."
+        },
+        {
+          "id": "g8-russian-result-7-008",
+          "kind": "written",
+          "objective": "Построить словосочетание с нормативной связью слов."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 8,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.7.8",
+      "requirements": [
+        {
+          "id": "g8-russian-result-8-001",
+          "kind": "knowledge",
+          "objective": "Назвать основные признаки предложения."
+        },
+        {
+          "id": "g8-russian-result-8-002",
+          "kind": "knowledge",
+          "objective": "Назвать средства оформления предложения в устной речи."
+        },
+        {
+          "id": "g8-russian-result-8-003",
+          "kind": "knowledge",
+          "objective": "Назвать средства оформления предложения в письменной речи."
+        },
+        {
+          "id": "g8-russian-result-8-004",
+          "kind": "knowledge",
+          "objective": "Разграничить функции знаков препинания в примере."
+        },
+        {
+          "id": "g8-russian-result-8-005",
+          "kind": "knowledge",
+          "objective": "Классифицировать предложение по цели высказывания."
+        },
+        {
+          "id": "g8-russian-result-8-006",
+          "kind": "knowledge",
+          "objective": "Классифицировать предложение по эмоциональной окраске."
+        },
+        {
+          "id": "g8-russian-result-8-007",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать смысловую и интонационную особенность высказывания."
+        },
+        {
+          "id": "g8-russian-result-8-008",
+          "kind": "knowledge",
+          "objective": "Распознать языковое оформление побуждения."
+        },
+        {
+          "id": "g8-russian-result-8-009",
+          "kind": "knowledge",
+          "objective": "Определить вид предложения по числу грамматических основ."
+        },
+        {
+          "id": "g8-russian-result-8-010",
+          "kind": "knowledge",
+          "objective": "Определить способ выражения подлежащего."
+        },
+        {
+          "id": "g8-russian-result-8-011",
+          "kind": "knowledge",
+          "objective": "Определить вид сказуемого."
+        },
+        {
+          "id": "g8-russian-result-8-012",
+          "kind": "knowledge",
+          "objective": "Определить способ выражения сказуемого."
+        },
+        {
+          "id": "g8-russian-result-8-013",
+          "kind": "knowledge",
+          "objective": "Классифицировать предложение по составу главных и второстепенных членов."
+        },
+        {
+          "id": "g8-russian-result-8-014",
+          "kind": "knowledge",
+          "objective": "Отличить полное предложение от неполного."
+        },
+        {
+          "id": "g8-russian-result-8-015",
+          "kind": "knowledge",
+          "objective": "Объяснить, почему неполное предложение уместно в конкретном диалоге."
+        },
+        {
+          "id": "g8-russian-result-8-016",
+          "kind": "knowledge",
+          "objective": "Различить согласованное и несогласованное определения."
+        },
+        {
+          "id": "g8-russian-result-8-017",
+          "kind": "knowledge",
+          "objective": "Распознать приложение как разновидность определения."
+        },
+        {
+          "id": "g8-russian-result-8-018",
+          "kind": "knowledge",
+          "objective": "Различить прямое и косвенное дополнения."
+        },
+        {
+          "id": "g8-russian-result-8-019",
+          "kind": "knowledge",
+          "objective": "Определить смысловой вид обстоятельства."
+        },
+        {
+          "id": "g8-russian-result-8-020",
+          "kind": "knowledge",
+          "objective": "Распознать односоставное предложение по грамматической основе."
+        },
+        {
+          "id": "g8-russian-result-8-021",
+          "kind": "knowledge",
+          "objective": "Определить морфологическое выражение главного члена односоставного предложения."
+        },
+        {
+          "id": "g8-russian-result-8-022",
+          "kind": "knowledge",
+          "objective": "Распознать назывное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-023",
+          "kind": "knowledge",
+          "objective": "Распознать определённо-личное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-024",
+          "kind": "knowledge",
+          "objective": "Распознать неопределённо-личное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-025",
+          "kind": "knowledge",
+          "objective": "Распознать обобщённо-личное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-026",
+          "kind": "knowledge",
+          "objective": "Распознать безличное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-027",
+          "kind": "knowledge",
+          "objective": "Разграничить односоставное и двусоставное неполное предложения."
+        },
+        {
+          "id": "g8-russian-result-8-028",
+          "kind": "knowledge",
+          "objective": "Найти синонимичные по смыслу односоставную и двусоставную конструкции."
+        },
+        {
+          "id": "g8-russian-result-8-029",
+          "kind": "knowledge",
+          "objective": "Объяснить уместность односоставной конструкции в контексте."
+        },
+        {
+          "id": "g8-russian-result-8-030",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать грамматическую роль слов да и нет в самостоятельных репликах."
+        },
+        {
+          "id": "g8-russian-result-8-031",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать интонацию реплик со словами да и нет."
+        },
+        {
+          "id": "g8-russian-result-8-032",
+          "kind": "knowledge",
+          "objective": "Распознать признаки однородных членов предложения."
+        },
+        {
+          "id": "g8-russian-result-8-033",
+          "kind": "knowledge",
+          "objective": "Определить союзную либо бессоюзную связь однородных членов."
+        },
+        {
+          "id": "g8-russian-result-8-034",
+          "kind": "knowledge",
+          "objective": "Отличить однородные определения от неоднородных."
+        },
+        {
+          "id": "g8-russian-result-8-035",
+          "kind": "knowledge",
+          "objective": "Найти обобщающее слово при ряде однородных членов."
+        },
+        {
+          "id": "g8-russian-result-8-036",
+          "kind": "knowledge",
+          "objective": "Объяснить уместность ряда однородных членов разных типов в высказывании."
+        },
+        {
+          "id": "g8-russian-result-8-037",
+          "kind": "knowledge",
+          "objective": "Распознать неосложнённое простое предложение, в том числе с неоднородными определениями."
+        },
+        {
+          "id": "g8-russian-result-8-038",
+          "kind": "knowledge",
+          "objective": "Распознать осложнение простого предложения однородным рядом, в том числе с обобщающим словом."
+        },
+        {
+          "id": "g8-russian-result-8-039",
+          "kind": "knowledge",
+          "objective": "Выявить обособленный член как средство осложнения простого предложения."
+        },
+        {
+          "id": "g8-russian-result-8-040",
+          "kind": "knowledge",
+          "objective": "Разграничить виды обособленных членов предложения."
+        },
+        {
+          "id": "g8-russian-result-8-041",
+          "kind": "knowledge",
+          "objective": "Выявить обращение, включая распространённое."
+        },
+        {
+          "id": "g8-russian-result-8-042",
+          "kind": "knowledge",
+          "objective": "Выявить вводное слово."
+        },
+        {
+          "id": "g8-russian-result-8-043",
+          "kind": "knowledge",
+          "objective": "Выявить вводное предложение."
+        },
+        {
+          "id": "g8-russian-result-8-044",
+          "kind": "knowledge",
+          "objective": "Выявить вставную конструкцию."
+        },
+        {
+          "id": "g8-russian-result-8-045",
+          "kind": "knowledge",
+          "objective": "Выявить междометие в осложнённом предложении."
+        },
+        {
+          "id": "g8-russian-result-8-046",
+          "kind": "knowledge",
+          "objective": "Определить смысловую группу вводного слова."
+        },
+        {
+          "id": "g8-russian-result-8-047",
+          "kind": "knowledge",
+          "objective": "Разграничить вводное предложение и вставную конструкцию."
+        },
+        {
+          "id": "g8-russian-result-8-048",
+          "kind": "knowledge",
+          "objective": "Объяснить функции вводных и вставных конструкций в высказывании."
+        },
+        {
+          "id": "g8-russian-result-8-049",
+          "kind": "knowledge",
+          "objective": "Объяснить функции обращения и междометия в высказывании."
+        },
+        {
+          "id": "g8-russian-result-8-050",
+          "kind": "knowledge",
+          "objective": "Отличить омонимичные вводные конструкции от членов предложения."
+        },
+        {
+          "id": "g8-russian-result-8-051",
+          "kind": "knowledge",
+          "objective": "Распознать изученную сложную конструкцию."
+        },
+        {
+          "id": "g8-russian-result-8-052",
+          "kind": "knowledge",
+          "objective": "Распознать изученную форму передачи чужой речи."
+        },
+        {
+          "id": "g8-russian-result-8-053",
+          "kind": "written",
+          "objective": "Оформить риторическое восклицание в уместном публицистическом контексте."
+        },
+        {
+          "id": "g8-russian-result-8-054",
+          "kind": "written",
+          "objective": "Оформить вопросно-ответную форму изложения в публицистическом тексте."
+        },
+        {
+          "id": "g8-russian-result-8-055",
+          "kind": "written",
+          "objective": "Нормативно построить простое предложение."
+        },
+        {
+          "id": "g8-russian-result-8-056",
+          "kind": "written",
+          "objective": "Уместно применить инверсию."
+        },
+        {
+          "id": "g8-russian-result-8-057",
+          "kind": "written",
+          "objective": "Согласовать сказуемое с подлежащим-словосочетанием."
+        },
+        {
+          "id": "g8-russian-result-8-058",
+          "kind": "written",
+          "objective": "Согласовать сказуемое с подлежащим-аббревиатурой."
+        },
+        {
+          "id": "g8-russian-result-8-059",
+          "kind": "written",
+          "objective": "Согласовать сказуемое с подлежащим, включающим большинство или меньшинство."
+        },
+        {
+          "id": "g8-russian-result-8-060",
+          "kind": "written",
+          "objective": "Согласовать сказуемое с количественно-именным сочетанием."
+        },
+        {
+          "id": "g8-russian-result-8-061",
+          "kind": "written",
+          "objective": "Определить условия и расставить тире между подлежащим и сказуемым."
+        },
+        {
+          "id": "g8-russian-result-8-062",
+          "kind": "written",
+          "objective": "Расставить знаки при словах да и нет."
+        },
+        {
+          "id": "g8-russian-result-8-063",
+          "kind": "written",
+          "objective": "Нормативно построить ряд с союзом не только… но и."
+        },
+        {
+          "id": "g8-russian-result-8-064",
+          "kind": "written",
+          "objective": "Нормативно построить ряд с союзом как… так и."
+        },
+        {
+          "id": "g8-russian-result-8-065",
+          "kind": "written",
+          "objective": "Расставить знаки при попарно соединённых однородных членах."
+        },
+        {
+          "id": "g8-russian-result-8-066",
+          "kind": "written",
+          "objective": "Расставить знаки при однородных членах с повторяющимися союзами."
+        },
+        {
+          "id": "g8-russian-result-8-067",
+          "kind": "written",
+          "objective": "Расставить знаки при обобщающем слове и однородном ряде."
+        },
+        {
+          "id": "g8-russian-result-8-068",
+          "kind": "written",
+          "objective": "Обособить согласованное определение по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-069",
+          "kind": "written",
+          "objective": "Обособить несогласованное определение по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-070",
+          "kind": "written",
+          "objective": "Обособить приложение по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-071",
+          "kind": "written",
+          "objective": "Обособить дополнение по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-072",
+          "kind": "written",
+          "objective": "Обособить обстоятельство по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-073",
+          "kind": "written",
+          "objective": "Обособить уточняющий член по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-074",
+          "kind": "written",
+          "objective": "Обособить пояснительную конструкцию по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-075",
+          "kind": "written",
+          "objective": "Обособить присоединительную конструкцию по изученному правилу."
+        },
+        {
+          "id": "g8-russian-result-8-076",
+          "kind": "written",
+          "objective": "Определить необходимость обособления сравнительного оборота."
+        },
+        {
+          "id": "g8-russian-result-8-077",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с вводным словом либо предложением и расставить знаки."
+        },
+        {
+          "id": "g8-russian-result-8-078",
+          "kind": "written",
+          "objective": "Нормативно построить предложение со вставной конструкцией и расставить знаки."
+        },
+        {
+          "id": "g8-russian-result-8-079",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с обращением и расставить знаки."
+        },
+        {
+          "id": "g8-russian-result-8-080",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с междометием и расставить знаки."
+        },
+        {
+          "id": "g8-russian-result-8-081",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор словосочетания."
+        },
+        {
+          "id": "g8-russian-result-8-082",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор предложения."
+        },
+        {
+          "id": "g8-russian-result-8-083",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор предложения."
+        },
+        {
+          "id": "g8-russian-result-8-084",
+          "kind": "written",
+          "objective": "Применить изученные синтаксические конструкции и знаки препинания в речевой задаче."
+        },
+        {
+          "id": "g8-russian-result-8-085",
+          "kind": "oral",
+          "objective": "Соблюсти интонацию неполного предложения в устном диалоге."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.1",
+      "requirements": [
+        {
+          "id": "g9-russian-result-1-001",
+          "kind": "knowledge",
+          "objective": "Объяснить роль русского языка в жизни отдельного человека."
+        },
+        {
+          "id": "g9-russian-result-1-002",
+          "kind": "knowledge",
+          "objective": "Объяснить роль русского языка в обществе."
+        },
+        {
+          "id": "g9-russian-result-1-003",
+          "kind": "knowledge",
+          "objective": "Объяснить роль русского языка для государства."
+        },
+        {
+          "id": "g9-russian-result-1-004",
+          "kind": "knowledge",
+          "objective": "Разграничить внутренние и внешние функции русского языка на изученных примерах."
+        },
+        {
+          "id": "g9-russian-result-1-005",
+          "kind": "oral",
+          "objective": "Связно рассказать о внутренних и внешних функциях русского языка."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.2",
+      "requirements": [
+        {
+          "id": "g9-russian-result-2-001",
+          "kind": "oral",
+          "objective": "Построить устный монолог-сообщение от восьмидесяти слов на основе опыта, наблюдения или прочитанного."
+        },
+        {
+          "id": "g9-russian-result-2-002",
+          "kind": "oral",
+          "objective": "Построить устный монолог-описание от восьмидесяти слов на основе опыта, наблюдения или прочитанного."
+        },
+        {
+          "id": "g9-russian-result-2-003",
+          "kind": "oral",
+          "objective": "Построить устный монолог-рассуждение от восьмидесяти слов на основе опыта, наблюдения или прочитанного."
+        },
+        {
+          "id": "g9-russian-result-2-004",
+          "kind": "oral",
+          "objective": "Построить устный монолог-повествование от восьмидесяти слов на основе опыта, наблюдения или прочитанного."
+        },
+        {
+          "id": "g9-russian-result-2-005",
+          "kind": "oral",
+          "objective": "Выступить с научным сообщением."
+        },
+        {
+          "id": "g9-russian-result-2-006",
+          "kind": "oral",
+          "objective": "Участвовать в диалоге объёмом от шести реплик на бытовую или учебно-научную тему."
+        },
+        {
+          "id": "g9-russian-result-2-007",
+          "kind": "oral",
+          "objective": "Участвовать в полилоге объёмом от шести реплик на бытовую или учебно-научную тему."
+        },
+        {
+          "id": "g9-russian-result-2-008",
+          "kind": "oral",
+          "objective": "Побудить собеседника к действию уместной репликой в диалоге."
+        },
+        {
+          "id": "g9-russian-result-2-009",
+          "kind": "oral",
+          "objective": "Обменяться мнениями в диалоге по заданной теме."
+        },
+        {
+          "id": "g9-russian-result-2-010",
+          "kind": "oral",
+          "objective": "Запросить конкретные сведения в диалоге."
+        },
+        {
+          "id": "g9-russian-result-2-011",
+          "kind": "oral",
+          "objective": "Сообщить конкретные сведения в диалоге."
+        },
+        {
+          "id": "g9-russian-result-2-012",
+          "kind": "oral",
+          "objective": "Найти требуемые сведения при выборочном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g9-russian-result-2-013",
+          "kind": "oral",
+          "objective": "Установить основное содержание при ознакомительном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g9-russian-result-2-014",
+          "kind": "oral",
+          "objective": "Восстановить существенные подробности при детальном аудировании учебно-научного, художественного либо публицистического текста."
+        },
+        {
+          "id": "g9-russian-result-2-015",
+          "kind": "oral",
+          "objective": "Пересказать устно прослушанный или прочитанный исходный текст объёмом от ста пятидесяти слов."
+        },
+        {
+          "id": "g9-russian-result-2-016",
+          "kind": "oral",
+          "objective": "Соблюсти нормы литературного языка в устной речи."
+        },
+        {
+          "id": "g9-russian-result-2-017",
+          "kind": "knowledge",
+          "objective": "Оценить общую тему при просмотровом чтении."
+        },
+        {
+          "id": "g9-russian-result-2-018",
+          "kind": "knowledge",
+          "objective": "Понять основное содержание при ознакомительном чтении."
+        },
+        {
+          "id": "g9-russian-result-2-019",
+          "kind": "knowledge",
+          "objective": "Установить значимые подробности при изучающем чтении."
+        },
+        {
+          "id": "g9-russian-result-2-020",
+          "kind": "knowledge",
+          "objective": "Найти нужное сведение при поисковом чтении."
+        },
+        {
+          "id": "g9-russian-result-2-021",
+          "kind": "written",
+          "objective": "Подобрать языковые средства под тему, цель и коммуникативный замысел высказывания."
+        },
+        {
+          "id": "g9-russian-result-2-022",
+          "kind": "written",
+          "objective": "Списать текст объёмом сто сорок – сто шестьдесят слов по нормам письменной речи."
+        },
+        {
+          "id": "g9-russian-result-2-023",
+          "kind": "written",
+          "objective": "Записать словарный диктант объёмом тридцать пять – сорок слов."
+        },
+        {
+          "id": "g9-russian-result-2-024",
+          "kind": "written",
+          "objective": "Записать связный диктант объёмом сто сорок – сто шестьдесят слов с изученными написаниями и знаками."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.3",
+      "requirements": [
+        {
+          "id": "g9-russian-result-3-001",
+          "kind": "knowledge",
+          "objective": "Определить тему текста."
+        },
+        {
+          "id": "g9-russian-result-3-002",
+          "kind": "knowledge",
+          "objective": "Определить главную мысль текста."
+        },
+        {
+          "id": "g9-russian-result-3-003",
+          "kind": "knowledge",
+          "objective": "Определить функционально-смысловой тип текста."
+        },
+        {
+          "id": "g9-russian-result-3-004",
+          "kind": "knowledge",
+          "objective": "Найти фрагмент описания в разнородном тексте."
+        },
+        {
+          "id": "g9-russian-result-3-005",
+          "kind": "knowledge",
+          "objective": "Найти фрагмент повествования в разнородном тексте."
+        },
+        {
+          "id": "g9-russian-result-3-006",
+          "kind": "knowledge",
+          "objective": "Найти фрагмент рассуждения-доказательства в разнородном тексте."
+        },
+        {
+          "id": "g9-russian-result-3-007",
+          "kind": "knowledge",
+          "objective": "Найти оценочное высказывание в разнородном тексте."
+        },
+        {
+          "id": "g9-russian-result-3-008",
+          "kind": "knowledge",
+          "objective": "Спрогнозировать содержание по заголовку."
+        },
+        {
+          "id": "g9-russian-result-3-009",
+          "kind": "knowledge",
+          "objective": "Спрогнозировать содержание по ключевым словам."
+        },
+        {
+          "id": "g9-russian-result-3-010",
+          "kind": "knowledge",
+          "objective": "Спрогнозировать содержание по зачину."
+        },
+        {
+          "id": "g9-russian-result-3-011",
+          "kind": "knowledge",
+          "objective": "Спрогнозировать содержание по концовке."
+        },
+        {
+          "id": "g9-russian-result-3-012",
+          "kind": "knowledge",
+          "objective": "Выявить отличительный признак жанра в тексте."
+        },
+        {
+          "id": "g9-russian-result-3-013",
+          "kind": "knowledge",
+          "objective": "Отделить главную информацию от второстепенной."
+        },
+        {
+          "id": "g9-russian-result-3-014",
+          "kind": "written",
+          "objective": "Подобрать заголовок, передающий тему либо главную мысль."
+        },
+        {
+          "id": "g9-russian-result-3-015",
+          "kind": "written",
+          "objective": "Письменно выразить отношение к воспринятому тексту."
+        },
+        {
+          "id": "g9-russian-result-3-016",
+          "kind": "written",
+          "objective": "Создать текст с опорой на жизненный либо читательский опыт или произведение искусства."
+        },
+        {
+          "id": "g9-russian-result-3-017",
+          "kind": "written",
+          "objective": "Написать сочинение-миниатюру от восьми предложений либо из шести-семи сложных по структуре предложений, если тема и мысль раскрыты."
+        },
+        {
+          "id": "g9-russian-result-3-018",
+          "kind": "written",
+          "objective": "Написать сочинение от двухсот пятидесяти слов с учётом темы, жанра и стиля."
+        },
+        {
+          "id": "g9-russian-result-3-019",
+          "kind": "written",
+          "objective": "Извлечь сведения из нескольких источников, включая словарь или справочник, для учебной работы."
+        },
+        {
+          "id": "g9-russian-result-3-020",
+          "kind": "written",
+          "objective": "Представить сведения воспринятого учебно-научного текста таблицей."
+        },
+        {
+          "id": "g9-russian-result-3-021",
+          "kind": "written",
+          "objective": "Представить сведения воспринятого учебно-научного текста схемой."
+        },
+        {
+          "id": "g9-russian-result-3-022",
+          "kind": "written",
+          "objective": "Изложить сведения таблицы связным текстом."
+        },
+        {
+          "id": "g9-russian-result-3-023",
+          "kind": "written",
+          "objective": "Изложить сведения схемы связным текстом."
+        },
+        {
+          "id": "g9-russian-result-3-024",
+          "kind": "written",
+          "objective": "Подробно изложить воспринятый текст письменно: исходник от двухсот восьмидесяти слов."
+        },
+        {
+          "id": "g9-russian-result-3-025",
+          "kind": "written",
+          "objective": "Сжато изложить воспринятый текст письменно: исходник от трёхсот слов."
+        },
+        {
+          "id": "g9-russian-result-3-026",
+          "kind": "written",
+          "objective": "Избирательно изложить воспринятый текст письменно: исходник от трёхсот слов."
+        },
+        {
+          "id": "g9-russian-result-3-027",
+          "kind": "written",
+          "objective": "Выявить и исправить фактическую ошибку в собственном или чужом тексте."
+        },
+        {
+          "id": "g9-russian-result-3-028",
+          "kind": "written",
+          "objective": "Исправить нарушение логической целостности собственного или чужого текста."
+        },
+        {
+          "id": "g9-russian-result-3-029",
+          "kind": "written",
+          "objective": "Исправить нарушение связности собственного или чужого текста."
+        },
+        {
+          "id": "g9-russian-result-3-030",
+          "kind": "written",
+          "objective": "Обеспечить информативность при правке собственного или чужого текста."
+        },
+        {
+          "id": "g9-russian-result-3-031",
+          "kind": "oral",
+          "objective": "Устно выразить отношение к воспринятому тексту."
+        },
+        {
+          "id": "g9-russian-result-3-032",
+          "kind": "oral",
+          "objective": "Представить сообщение на заданную тему с помощью презентации."
+        },
+        {
+          "id": "g9-russian-result-3-033",
+          "kind": "oral",
+          "objective": "Подробно передать воспринятый текст устно: исходник от двухсот восьмидесяти слов."
+        },
+        {
+          "id": "g9-russian-result-3-034",
+          "kind": "oral",
+          "objective": "Сжато передать воспринятый текст устно: исходник от трёхсот слов."
+        },
+        {
+          "id": "g9-russian-result-3-035",
+          "kind": "oral",
+          "objective": "Избирательно передать воспринятый текст устно: исходник от трёхсот слов."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.4",
+      "requirements": [
+        {
+          "id": "g9-russian-result-4-001",
+          "kind": "knowledge",
+          "objective": "Определить сферу употребления научного стиля."
+        },
+        {
+          "id": "g9-russian-result-4-002",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать функции и задачи научной речи."
+        },
+        {
+          "id": "g9-russian-result-4-003",
+          "kind": "knowledge",
+          "objective": "Распознать типичную ситуацию научного речевого общения."
+        },
+        {
+          "id": "g9-russian-result-4-004",
+          "kind": "knowledge",
+          "objective": "Найти характерные языковые средства научного стиля."
+        },
+        {
+          "id": "g9-russian-result-4-005",
+          "kind": "knowledge",
+          "objective": "Выявить свойства языка художественной литературы относительно других функциональных разновидностей."
+        },
+        {
+          "id": "g9-russian-result-4-006",
+          "kind": "knowledge",
+          "objective": "Выявить элементы разговорной речи в художественном произведении."
+        },
+        {
+          "id": "g9-russian-result-4-007",
+          "kind": "knowledge",
+          "objective": "Выявить сочетание элементов разных функциональных стилей в художественном произведении."
+        },
+        {
+          "id": "g9-russian-result-4-008",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать изученные типы речи."
+        },
+        {
+          "id": "g9-russian-result-4-009",
+          "kind": "knowledge",
+          "objective": "Объяснить сочетание разных типов речи в одном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-010",
+          "kind": "knowledge",
+          "objective": "Пояснить уместность выразительных средств в заданном типе речи."
+        },
+        {
+          "id": "g9-russian-result-4-011",
+          "kind": "knowledge",
+          "objective": "Пояснить уместность выразительных средств в заданной функциональной разновидности языка."
+        },
+        {
+          "id": "g9-russian-result-4-012",
+          "kind": "knowledge",
+          "objective": "Распознать метафору в художественном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-013",
+          "kind": "knowledge",
+          "objective": "Распознать олицетворение в художественном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-014",
+          "kind": "knowledge",
+          "objective": "Распознать эпитет в художественном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-015",
+          "kind": "knowledge",
+          "objective": "Распознать гиперболу в художественном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-016",
+          "kind": "knowledge",
+          "objective": "Распознать сравнение в художественном тексте."
+        },
+        {
+          "id": "g9-russian-result-4-017",
+          "kind": "written",
+          "objective": "Написать текст по нормам заданного функционально-смыслового типа."
+        },
+        {
+          "id": "g9-russian-result-4-018",
+          "kind": "written",
+          "objective": "Написать текст по нормам заданной функциональной разновидности языка."
+        },
+        {
+          "id": "g9-russian-result-4-019",
+          "kind": "written",
+          "objective": "Составить тезисы с соблюдением жанровых норм."
+        },
+        {
+          "id": "g9-russian-result-4-020",
+          "kind": "written",
+          "objective": "Составить конспект с соблюдением жанровых норм."
+        },
+        {
+          "id": "g9-russian-result-4-021",
+          "kind": "written",
+          "objective": "Написать реферат с соблюдением жанровых норм."
+        },
+        {
+          "id": "g9-russian-result-4-022",
+          "kind": "written",
+          "objective": "Написать рецензию с обоснованной оценкой."
+        },
+        {
+          "id": "g9-russian-result-4-023",
+          "kind": "written",
+          "objective": "Оценить соответствие собственного высказывания коммуникативной задаче."
+        },
+        {
+          "id": "g9-russian-result-4-024",
+          "kind": "written",
+          "objective": "Оценить соответствие чужого высказывания коммуникативной задаче."
+        },
+        {
+          "id": "g9-russian-result-4-025",
+          "kind": "written",
+          "objective": "Оценить языковую правильность собственного высказывания."
+        },
+        {
+          "id": "g9-russian-result-4-026",
+          "kind": "written",
+          "objective": "Оценить языковую правильность чужого высказывания."
+        },
+        {
+          "id": "g9-russian-result-4-027",
+          "kind": "written",
+          "objective": "Исправить речевой недостаток при редактировании текста."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.6",
+      "requirements": [
+        {
+          "id": "g9-russian-result-6-001",
+          "kind": "knowledge",
+          "objective": "Определить синтаксическое средство связи частей сложного предложения."
+        },
+        {
+          "id": "g9-russian-result-6-002",
+          "kind": "knowledge",
+          "objective": "Разграничить союзную и бессоюзную связь между частями."
+        },
+        {
+          "id": "g9-russian-result-6-003",
+          "kind": "knowledge",
+          "objective": "Разграничить сочинение и подчинение между частями."
+        },
+        {
+          "id": "g9-russian-result-6-004",
+          "kind": "knowledge",
+          "objective": "Описать строение сложносочинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-6-005",
+          "kind": "knowledge",
+          "objective": "Объяснить смысловое и структурное единство его частей."
+        },
+        {
+          "id": "g9-russian-result-6-006",
+          "kind": "knowledge",
+          "objective": "Охарактеризовать интонационное единство сложносочинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-6-007",
+          "kind": "knowledge",
+          "objective": "Определить смысловое отношение между частями сложносочинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-6-008",
+          "kind": "knowledge",
+          "objective": "Связать интонационное оформление с типом смыслового отношения в сложносочинённом предложении."
+        },
+        {
+          "id": "g9-russian-result-6-009",
+          "kind": "knowledge",
+          "objective": "Объяснить уместность сложносочинённой конструкции в контексте."
+        },
+        {
+          "id": "g9-russian-result-6-010",
+          "kind": "knowledge",
+          "objective": "Различить синонимичные сложносочинённую конструкцию и простое предложение с однородными членами."
+        },
+        {
+          "id": "g9-russian-result-6-011",
+          "kind": "written",
+          "objective": "Нормативно построить сложносочинённое предложение."
+        },
+        {
+          "id": "g9-russian-result-6-012",
+          "kind": "written",
+          "objective": "Заменить простое предложение с однородным рядом синонимичной сложносочинённой конструкцией без искажения смысла."
+        },
+        {
+          "id": "g9-russian-result-6-013",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор сложносочинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-6-014",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор сложносочинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-6-015",
+          "kind": "written",
+          "objective": "Расставить знаки между частями сложносочинённого предложения."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.7",
+      "requirements": [
+        {
+          "id": "g9-russian-result-7-001",
+          "kind": "knowledge",
+          "objective": "Распознать сложноподчинённое предложение."
+        },
+        {
+          "id": "g9-russian-result-7-002",
+          "kind": "knowledge",
+          "objective": "Выделить главную часть."
+        },
+        {
+          "id": "g9-russian-result-7-003",
+          "kind": "knowledge",
+          "objective": "Выделить придаточную часть."
+        },
+        {
+          "id": "g9-russian-result-7-004",
+          "kind": "knowledge",
+          "objective": "Найти средство связи главной и придаточной частей."
+        },
+        {
+          "id": "g9-russian-result-7-005",
+          "kind": "knowledge",
+          "objective": "Отличить подчинительный союз от союзного слова."
+        },
+        {
+          "id": "g9-russian-result-7-006",
+          "kind": "knowledge",
+          "objective": "Определить тип сложноподчинённого предложения по смысловым отношениям частей."
+        },
+        {
+          "id": "g9-russian-result-7-007",
+          "kind": "knowledge",
+          "objective": "Определить тип сложноподчинённого предложения по строению и средствам связи."
+        },
+        {
+          "id": "g9-russian-result-7-008",
+          "kind": "knowledge",
+          "objective": "Распознать сложноподчинённое предложение с несколькими придаточными."
+        },
+        {
+          "id": "g9-russian-result-7-009",
+          "kind": "knowledge",
+          "objective": "Распознать определительную придаточную часть."
+        },
+        {
+          "id": "g9-russian-result-7-010",
+          "kind": "knowledge",
+          "objective": "Распознать изъяснительную придаточную часть."
+        },
+        {
+          "id": "g9-russian-result-7-011",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть места."
+        },
+        {
+          "id": "g9-russian-result-7-012",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть времени."
+        },
+        {
+          "id": "g9-russian-result-7-013",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть причины."
+        },
+        {
+          "id": "g9-russian-result-7-014",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть образа действия."
+        },
+        {
+          "id": "g9-russian-result-7-015",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть меры и степени."
+        },
+        {
+          "id": "g9-russian-result-7-016",
+          "kind": "knowledge",
+          "objective": "Распознать сравнительную придаточную часть."
+        },
+        {
+          "id": "g9-russian-result-7-017",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть условия."
+        },
+        {
+          "id": "g9-russian-result-7-018",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть уступки."
+        },
+        {
+          "id": "g9-russian-result-7-019",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть следствия."
+        },
+        {
+          "id": "g9-russian-result-7-020",
+          "kind": "knowledge",
+          "objective": "Распознать придаточную часть цели."
+        },
+        {
+          "id": "g9-russian-result-7-021",
+          "kind": "knowledge",
+          "objective": "Распознать однородное подчинение придаточных."
+        },
+        {
+          "id": "g9-russian-result-7-022",
+          "kind": "knowledge",
+          "objective": "Распознать неоднородное подчинение придаточных."
+        },
+        {
+          "id": "g9-russian-result-7-023",
+          "kind": "knowledge",
+          "objective": "Распознать последовательное подчинение придаточных."
+        },
+        {
+          "id": "g9-russian-result-7-024",
+          "kind": "knowledge",
+          "objective": "Найти синонимичные сложноподчинённое предложение и простое с обособленным членом."
+        },
+        {
+          "id": "g9-russian-result-7-025",
+          "kind": "knowledge",
+          "objective": "Объяснить уместность сложноподчинённой конструкции в контексте."
+        },
+        {
+          "id": "g9-russian-result-7-026",
+          "kind": "written",
+          "objective": "Нормативно построить изученное сложноподчинённое предложение."
+        },
+        {
+          "id": "g9-russian-result-7-027",
+          "kind": "written",
+          "objective": "Преобразовать простое предложение с обособленным членом в синонимичную сложноподчинённую конструкцию."
+        },
+        {
+          "id": "g9-russian-result-7-028",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор сложноподчинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-7-029",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор сложноподчинённого предложения."
+        },
+        {
+          "id": "g9-russian-result-7-030",
+          "kind": "written",
+          "objective": "Расставить знаки препинания в сложноподчинённом предложении."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.8",
+      "requirements": [
+        {
+          "id": "g9-russian-result-8-001",
+          "kind": "knowledge",
+          "objective": "Определить смысловое отношение между частями бессоюзного сложного предложения."
+        },
+        {
+          "id": "g9-russian-result-8-002",
+          "kind": "knowledge",
+          "objective": "Объяснить, как интонация передаёт смысловое отношение между частями."
+        },
+        {
+          "id": "g9-russian-result-8-003",
+          "kind": "knowledge",
+          "objective": "Сопоставить пунктуационные знаки с изученными смысловыми отношениями между частями."
+        },
+        {
+          "id": "g9-russian-result-8-004",
+          "kind": "knowledge",
+          "objective": "Объяснить уместность бессоюзной конструкции в контексте."
+        },
+        {
+          "id": "g9-russian-result-8-005",
+          "kind": "knowledge",
+          "objective": "Найти синонимичные бессоюзное и союзное сложные предложения."
+        },
+        {
+          "id": "g9-russian-result-8-006",
+          "kind": "written",
+          "objective": "Нормативно построить бессоюзное сложное предложение."
+        },
+        {
+          "id": "g9-russian-result-8-007",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор бессоюзного сложного предложения."
+        },
+        {
+          "id": "g9-russian-result-8-008",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор бессоюзного сложного предложения."
+        },
+        {
+          "id": "g9-russian-result-8-009",
+          "kind": "written",
+          "objective": "Заменить бессоюзную конструкцию союзной или наоборот без потери исходного смысла."
+        },
+        {
+          "id": "g9-russian-result-8-010",
+          "kind": "written",
+          "objective": "Расставить знаки между частями бессоюзного сложного предложения."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.9",
+      "requirements": [
+        {
+          "id": "g9-russian-result-9-001",
+          "kind": "knowledge",
+          "objective": "Распознать сочетание разных видов синтаксической связи в сложном предложении."
+        },
+        {
+          "id": "g9-russian-result-9-002",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с несколькими видами связи."
+        },
+        {
+          "id": "g9-russian-result-9-003",
+          "kind": "written",
+          "objective": "Уместно употребить предложение с несколькими видами связи в собственном тексте."
+        },
+        {
+          "id": "g9-russian-result-9-004",
+          "kind": "written",
+          "objective": "Выполнить синтаксический разбор предложения с несколькими видами связи."
+        },
+        {
+          "id": "g9-russian-result-9-005",
+          "kind": "written",
+          "objective": "Выполнить пунктуационный разбор предложения с несколькими видами связи."
+        },
+        {
+          "id": "g9-russian-result-9-006",
+          "kind": "written",
+          "objective": "Расставить знаки на границах частей предложения с несколькими видами связи."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "area": "results",
+      "section": "19.11.8.10",
+      "requirements": [
+        {
+          "id": "g9-russian-result-10-001",
+          "kind": "knowledge",
+          "objective": "Распознать прямую речь."
+        },
+        {
+          "id": "g9-russian-result-10-002",
+          "kind": "knowledge",
+          "objective": "Распознать косвенную речь."
+        },
+        {
+          "id": "g9-russian-result-10-003",
+          "kind": "knowledge",
+          "objective": "Установить смысловое соответствие высказываний с прямой и косвенной речью."
+        },
+        {
+          "id": "g9-russian-result-10-004",
+          "kind": "written",
+          "objective": "Дословно и уместно процитировать заданный фрагмент."
+        },
+        {
+          "id": "g9-russian-result-10-005",
+          "kind": "written",
+          "objective": "Включить цитату в своё предложение как часть авторской конструкции."
+        },
+        {
+          "id": "g9-russian-result-10-006",
+          "kind": "written",
+          "objective": "Включить цитату как самостоятельно оформленное высказывание."
+        },
+        {
+          "id": "g9-russian-result-10-007",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с прямой речью."
+        },
+        {
+          "id": "g9-russian-result-10-008",
+          "kind": "written",
+          "objective": "Нормативно построить предложение с косвенной речью, сохранив смысл."
+        },
+        {
+          "id": "g9-russian-result-10-009",
+          "kind": "written",
+          "objective": "Соблюсти нормы построения высказывания с цитатой."
+        },
+        {
+          "id": "g9-russian-result-10-010",
+          "kind": "written",
+          "objective": "Расставить знаки препинания при прямой речи."
+        },
+        {
+          "id": "g9-russian-result-10-011",
+          "kind": "written",
+          "objective": "Расставить знаки препинания при косвенной речи."
+        },
+        {
+          "id": "g9-russian-result-10-012",
+          "kind": "written",
+          "objective": "Расставить знаки препинания при цитировании."
+        }
+      ]
     }
   ]
 }

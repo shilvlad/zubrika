@@ -65,7 +65,7 @@ def report(index, reviews):
         by_track[key] = {area: [source_locator(ref) for ref in track[area]]
                          for area in ("content", "results", "regional")}
         for section in by_track[key]["regional"]:
-            require(key[0] == "history" and key[2] == "basic"
+            require(key[0] == "history" and (key[2] == "basic" or key[1] >= 10)
                     and any(related(section, root) for root in by_track[key]["content"]),
                     f"incorrect regional scope: {key}/{section}")
         require(all(len(v) == len(set(v)) for v in by_track[key].values()), f"duplicate locator: {key}")
@@ -188,6 +188,31 @@ def validate_atomic(numbered, inventory, reviews):
             "requirements_with_reviewed_links": len(reviewed)}
 
 
+def validate_regional_text_slots(numbered, slots):
+    """Unnumbered local inserts do not turn their parent into a wholly local section."""
+    require(slots["schema_version"] == 1 and slots["school_year"] == numbered["school_year"]
+            and slots["stage"] == "unnumbered-regional-slots", "incorrect regional text slot edition")
+    tracks = {(r["subject"], r["grade"], r["level"]): r for r in numbered["tracks"]}
+    by_track = {}
+    seen = set()
+    locations = set()
+    for row in slots["entries"]:
+        key = (row["subject"], row["grade"], row["level"])
+        uid, section, page = (row[k] for k in ("id", "parent_section", "page"))
+        track = tracks.get(key, {})
+        start = track.get("content", {}).get(section)
+        require(key == ("history", 11, "advanced") and row["source"] == track.get("source")
+                and isinstance(uid, str) and ARTIFACT.fullmatch(uid) and uid not in seen
+                and start is not None and section not in track["regional"]
+                and type(page) is int and start <= page <= start + 3
+                and (key, section) not in locations and isinstance(row["period"], str) and row["period"].strip(),
+                f"invalid regional text slot: {uid}")
+        seen.add(uid)
+        locations.add((key, section))
+        by_track.setdefault(key, []).append(row)
+    return by_track
+
+
 def validate_regional_sources(numbered, inventory):
     require(inventory["schema_version"] == 1 and inventory["school_year"] == numbered["school_year"]
             and inventory["stage"] == "regional-reference-inventory-not-publication",
@@ -257,7 +282,7 @@ def validate_practice(index, numbered, bundle, inventory=None, regional_sources=
     return len(ids)
 
 
-def gap_report(numbered, inventory, reviews, practice):
+def gap_report(numbered, inventory, reviews, practice, regional_slots=None):
     """Distinguish undecomposed official references from known but unverified skills."""
     tracked = {(b["subject"], b["grade"], b["level"], b["area"], b["section"]): b
                for b in inventory["sections"]}
@@ -288,6 +313,7 @@ def gap_report(numbered, inventory, reviews, practice):
                                                   "candidate_practice_ids": practice_by_atom.get(uid, [])})
         tracks.append(dict(subject=key[0], grade=key[1], level=key[2],
                            references_not_atomized=missing, unverified_requirements=open_requirements,
+                           unnumbered_regional_slots=(regional_slots or {}).get(key, []),
                            requirements_with_reviewed_links=verified_count))
     return dict(school_year=numbered["school_year"], inventory_stage=inventory["stage"], tracks=tracks)
 
@@ -322,12 +348,15 @@ def main(argv=None):
         regional = json.loads((args.scope / "regional-sources.json").read_text(encoding="utf-8"))
         regional_sources = validate_regional_sources(numbered, regional)
         stats["regional_source_references"] = len(regional_sources)
+        regional_slots = validate_regional_text_slots(
+            numbered, json.loads((args.scope / "regional-text-slots.json").read_text(encoding="utf-8")))
+        stats["unnumbered_regional_slots"] = sum(map(len, regional_slots.values()))
         practice = None
         practice_path = args.scope / "practice-drafts.json"
         if practice_path.is_file():
             practice = json.loads(practice_path.read_text(encoding="utf-8"))
             stats["draft_practice"] = validate_practice(index, numbered, practice, inventory, regional_sources)
-        output = gap_report(numbered, inventory, reviews, practice) if args.gaps else stats
+        output = gap_report(numbered, inventory, reviews, practice, regional_slots) if args.gaps else stats
         print(json.dumps(output, sort_keys=True, ensure_ascii=False))
     except (OSError, InvalidScope, ValidationError, KeyError, TypeError, json.JSONDecodeError) as error:
         print(str(error), file=sys.stderr)

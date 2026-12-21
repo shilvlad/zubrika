@@ -766,7 +766,20 @@
           "page": 2940
         }
       ],
-      "regional": []
+      "regional": [
+        {
+          "section": "122.6.2.2.6",
+          "page": 2914
+        },
+        {
+          "section": "122.6.2.3.5",
+          "page": 2917
+        },
+        {
+          "section": "122.6.2.4.5",
+          "page": 2919
+        }
+      ]
     },
     {
       "subject": "mathematics",

@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 
-from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, validate_regional_sources
+from validate_fop_scope import InvalidScope, SCOPE, gap_report, report, validate_atomic, validate_numbered, validate_practice, validate_regional_sources, validate_regional_text_slots
 
 
 class ScopeTests(unittest.TestCase):
@@ -86,6 +86,21 @@ class ScopeTests(unittest.TestCase):
         self.assertTrue(any(x["candidate_practice_ids"] for x in track["unverified_requirements"]))
         self.assertTrue(track["references_not_atomized"]["content"])
         self.assertNotIn("146.6.4", {e["section"] for e in track["references_not_atomized"]["content"]})
+
+    def test_advanced_history_regional_slots_retain_parent_scope(self):
+        numbered, inventory = self.atomic_example()
+        slots = json.loads((SCOPE / "regional-text-slots.json").read_text(encoding="utf-8"))
+        local = validate_regional_text_slots(numbered, slots)
+        self.assertEqual(len(local[("history", 11, "advanced")]), 6)
+        gap = gap_report(numbered, inventory, [], None, local)
+        tracks = {(r["subject"], r["grade"], r["level"]): r for r in gap["tracks"]}
+        ten, eleven = (tracks[("history", grade, "advanced")] for grade in (10, 11))
+        self.assertEqual(len(ten["references_not_atomized"]["regional"]), 3)
+        self.assertEqual(len(eleven["unnumbered_regional_slots"]), 6)
+        self.assertIn("122.7.2.2.1", {r["section"] for r in eleven["references_not_atomized"]["content"]})
+        slots["entries"][0]["parent_section"] = "122.6.2.2.6"
+        with self.assertRaisesRegex(InvalidScope, "invalid regional text slot"):
+            validate_regional_text_slots(numbered, slots)
 
     def test_missing_advanced_track_is_not_complete_inventory(self):
         self.scope["tracks"].pop()
