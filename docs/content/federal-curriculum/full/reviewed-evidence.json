@@ -26293,5 +26293,61 @@
     "artifact_sha256": "e32beea023dec6582da0e032033909ffcaf77405a0cbae1b30734f2c0a67be78",
     "review_notes": "UN Agenda 2030 и цели 11.1, 11.2, 11.6 связывают доступное жильё, транспорт и качество воздуха; демографический рост не равен этим показателям. Эффект транспорта сформулирован как возможный. Необязательная вычитка дистрактора: «друг от друга» вместо «от друг друга».",
     "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 10,
+    "level": "advanced",
+    "section": "116.8.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g10-physics-fop-advanced-concept-1800-energy-against-hooke",
+    "requirement": "g10-physics-advanced-result-fundamental-versus-particular-laws",
+    "artifact_sha256": "ceac9eb06e011cc1e59fb68d48b67e89dc7acf3bb17efbb6b5a2577e2715ea0c",
+    "review_notes": "Явно изолированная суммарная система, включая взаимодействующие тела, не обменивается энергией с окружением. Отсутствие пропорциональности отвергает линейную формулу Гука, не сохранение полной энергии. Внутреннюю энергию нельзя исключать. Только школьная концептуальная модель, без инструкций по устройству или опыту.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.8.5",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g11-physics-fop-advanced-concept-1800-magnetic-probe-vector",
+    "requirement": "g11-physics-advanced-result-uniform-magnetic-field-model",
+    "artifact_sha256": "56628dcba16368e7441a40b69fd6a90ea19e7f6f406f0eb639373e924b8d5013",
+    "review_notes": "Неизменны примерный модуль и направление только в центральной области. Поворот у края на существенные 40° исключает однородность всего векторного поля, даже при постоянном модуле. Исправлен ключ на индекс 0. Только школьная концептуальная модель, без инструкций по устройству или опыту.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "advanced",
+    "section": "116.8.5",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g11-physics-fop-advanced-concept-1800-ohm-limit-charge-kept",
+    "requirement": "g11-physics-advanced-result-fundamental-versus-particular-laws",
+    "artifact_sha256": "d2aecefe90b5cb41d4e045fac67e44d75d844b65af69be0f37897c393e1a5dc9",
+    "review_notes": "Явно исключён перенос заряда через границу всей цепи с источником; сохраняется её полный заряд даже при внутренних переносах. Непропорциональность U и I исключает один постоянный R на всём диапазоне. Только школьная концептуальная модель, без инструкций по устройству или опыту.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 8,
+    "level": "advanced",
+    "section": "154.6.4.2",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g8-physics-fop-advanced-concept-1800-heat-emf-resistivity-three-columns",
+    "requirement": "g8-phy-adv-r-04-quantities-units",
+    "artifact_sha256": "c11b552d3f96d93af2f88657cc768205131855cf816f342c611eec69d046e8dd",
+    "review_notes": "СИ: c — Дж/(кг·К), ℰ — Дж/Кл=В, ρ — Ом·м. Карточка объясняет все три величины, а каждый дистрактор неверен по одной из трёх ячеек; ключ охватывает теплотехнику и обе явно требуемые электрические величины. Только чтение условного журнала.",
+    "revision": 1
   }
 ]
