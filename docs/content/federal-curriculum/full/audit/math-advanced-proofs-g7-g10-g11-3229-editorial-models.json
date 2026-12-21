@@ -1,0 +1,85 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-mathematics-advanced-practice-3229-natural-integer-rational-nesting",
+      "artifact_sha256": "6855d9cc71bd7ac1bddf195fc613c5deee7cacb7e3eeb60423f0191208a02caf",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-natural-integer-rational-sets",
+      "physical_pdf_pages": [
+        4627,
+        4627
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4627",
+      "review_notes": "−14/7=−2, √49=7, 0 не натурально по соглашению, 0,125=1/8. Все множества названы; целое n=n/1, контрпример 1/8.",
+      "editorial_model_sha256": "e6142e16a3c46d4eb233f2e527f340195725a80cdc556b1914a5462d8a155a75",
+      "worked_solution": [
+        "−14/7=−2 — целое и рациональное, но не натуральное. √49=7 — натуральное, целое и рациональное. 0 — целое и рациональное, но по соглашению здесь не натуральное. 0,125=1/8 — рациональное, но не целое. Для любого целого n имеем n=n/1, поэтому оно рационально, а 1/8 опровергает обратное включение."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-3229-decimal-divisibility-small-four",
+      "artifact_sha256": "832107ad51bfcab6ecc5cd1ca5560cc1f7586d6a5727885b9a20dcede4561a3f",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-divisibility-proof",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "n=100q+r: сумма и разность кратных дают оба направления, 36 делится на 4, 42 не делится.",
+      "editorial_model_sha256": "2705b250ceac4363db48c834ea73f375b8bb34e6de6a8deba60f5ec694fb76af",
+      "worked_solution": [
+        "Пусть n=100q+r, где r от 0 до 99. Так как 100q кратно 4, при кратном r сумма n кратна 4. И наоборот, если n кратно 4, то r=n−100q тоже кратно 4. Для 736 последние цифры дают 36, кратное 4; для 742 они дают 42, не кратное 4."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-advanced-practice-3229-simple-multiples-both-claims",
+      "artifact_sha256": "a64f2bf9c3cb12bb680aaf6d08619249f38adfc61edaf77e80ab7e00ebe04a55",
+      "section": "147.4.5.1.1",
+      "requirement": "g7-math-advanced-algebra-result-sum-product-divisibility",
+      "physical_pdf_pages": [
+        4628,
+        4628
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4628",
+      "review_notes": "6(m+n) и 6(mb) обосновывают оба правила; 2·3=6, но ни одно из чисел не кратно 6.",
+      "editorial_model_sha256": "bfceb91795e8dff6b5e3e6489015a167bb279334528852d168c8eac46348a391",
+      "worked_solution": [
+        "При a=6m и b=6n сумма 6(m+n) кратна 6. Если a=6m, произведение 6(mb) кратно 6; для b кратного рассуждение симметрично. Обратное неверно: 2·3=6, но ни 2, ни 3 не кратны 6."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-advanced-practice-3229-classroom-integer-root-factor",
+      "artifact_sha256": "7b6d96e63165a5842256fec23c52533eca19ed53d0ad0a4379527fda5a96c4ce",
+      "section": "112.7.2.2",
+      "requirement": "g10-math-advanced-content-polynomial-rational-root-integer-coefficients",
+      "physical_pdf_pages": [
+        2512,
+        2512
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2512",
+      "review_notes": "Из r≠0 и P(r)=0 следует r делит 6; перечислены ±1, ±2, ±3, ±6. Тождество (x−1)(x−3)(x+2)=x³−2x²−5x+6 независимо раскрыто; корни −2, 1, 3 исчерпывают список. Цель именно целые, не произвольные рациональные корни; небольшой школьный пример.",
+      "editorial_model_sha256": "c5e142617cbc0c126b6f5818e45389eef57013b5605a93f2872ac8f770bc0785",
+      "worked_solution": [
+        "P(0)=6. Для целого ненулевого r из P(r)=0 следует 6=−r(r²−2r−5), где второй множитель целый. Кандидаты ±1, ±2, ±3, ±6. Разложение P(x)=(x−1)(x−3)(x+2) получается раскрытием скобок в обратную сторону или делением после подстановки x=1; исчерпывающий список корней: −2, 1, 3."
+      ]
+    },
+    {
+      "artifact": "g11-mathematics-advanced-practice-3229-median-area-via-two-tetrahedra",
+      "artifact_sha256": "633cd8cf461a5ee00c8f312c9482da237850e9afcd960b6c923e526367c96dc7",
+      "section": "112.8.3.1",
+      "requirement": "g11-math-advanced-content-stereometric-planar-problem",
+      "physical_pdf_pages": [
+        2522,
+        2522
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2522",
+      "review_notes": "Симметрия в D переводит B в C, сохраняет плоскость SAD и расстояние до неё, откуда равны высоты. Смена основания даёт единую положительную высоту к ABC, поэтому равны площади оснований. Оба тетраэдра невырожденные.",
+      "editorial_model_sha256": "2b34b9a374ebe0ea8fc0053de401ae73a033170f0e5f6375a58c496d0e899e34",
+      "worked_solution": [
+        "Поскольку S не лежит в плоскости ABC, B и C не лежат на AD и основания ABD и ACD невырождены, оба тетраэдра имеют положительный объём. Оба тетраэдра имеют общую грань SAD. Центральная симметрия относительно D переводит B в C, сохраняет плоскость SAD (она проходит через D) и сохраняет расстояния, поэтому высоты из B и C к SAD равны. Объёмы равны как 1/3 произведения одной площади основания на одинаковые высоты. Теперь берём основания ABD и ACD в одной плоскости ABC. Оба тетраэдра имеют одну высоту — расстояние от S до этой плоскости, оно положительно. Сравнение равных объёмов поэтому даёт S(ABD)=S(ACD)."
+      ]
+    }
+  ]
+}
