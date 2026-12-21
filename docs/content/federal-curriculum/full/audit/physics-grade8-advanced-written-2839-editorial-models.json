@@ -1,0 +1,55 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g8-physics-advanced-practice-2839-mirror-angles-editor",
+      "artifact_sha256": "678e112b0690b8394f00965c5e527a6a98119cf3a86423c635bef505fc1bd5a8",
+      "section": "154.6.4.2",
+      "requirement": "g8-phy-adv-r-17-source-screen",
+      "physical_pdf_pages": [
+        5031
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5031",
+      "review_notes": "OpenStax §1.2 and independent Georgia State University HyperPhysics genuinely provide two publications. They provide the shared basis for angles to the normal without confusing the law of reflection with refraction. Condition and model correctly diagnose 25° to the surface vs 65° to the normal, and the query is observable as written; no claim of executed search needed for the exact comparison atom.",
+      "editorial_model_sha256": "6ace9ba003412522b1716a7798a367f67a03b5ee2f353be92975df76bc49bf9d",
+      "worked_solution": [
+        "Подходящий запрос: «закон отражения угол отражения от нормали или от поверхности зеркала».",
+        "Нормаль, от которой HyperPhysics (Б) отсчитывает углы преломления и падения, перпендикулярна поверхности; OpenStax (А) использует тот же отсчёт и даёт именно для отражения равенство углов. Поэтому из 25° к поверхности следует 90°−25°=65° к нормали, а для итоговой подписи применимо правило А, не зависимость для преломления.",
+        "Правильная подпись: 65° к нормали, 25° к поверхности. Число 25° в блоге подходит лишь как угол к поверхности."
+      ]
+    },
+    {
+      "artifact": "g8-physics-advanced-practice-2839-kinetic-energy-reference-table",
+      "artifact_sha256": "b308a57c5ad3b3975faa7425015f931198e1f4ed2d8d42b6aa9a6b043732b8e5",
+      "section": "154.6.4.2",
+      "requirement": "g8-phy-adv-r-18-source-transform",
+      "physical_pdf_pages": [
+        5032
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5032",
+      "review_notes": "The model now actually has a marked table with header, four columns, units, and three separate rows. Verified 400 g=0.40 kg; 0.90, 1.80 and 3.60 J, and factors 2 and 4. No changes to the learner task. The supplied OpenStax statement is accurately used.",
+      "editorial_model_sha256": "a6133e1786ed1534bf125d2d09ab91042efd75d3e167bfc13c874ced58ce7a50",
+      "worked_solution": [
+        "| Фишка | Масса m, кг | Модуль скорости v, м/с | Кинетическая энергия Eₖ, Дж |\n|:-----|------------:|-----------------------:|--------------------------:|\n| А | 0,20 | 3 | 0,90 |\n| Б | 0,40 | 3 | 1,80 |\n| В | 0,20 | 6 | 3,60 |",
+        "Eₖ=mv²/2: Б/А=2 при фиксированной скорости; В/А=4 при фиксированной массе.",
+        "Для Б переведено 400 г = 0,40 кг. По Eₖ=mv²/2: А: 0,20·3²/2=0,90 Дж; Б: 0,40·3²/2=1,80 Дж; В: 0,20·6²/2=3,60 Дж."
+      ]
+    },
+    {
+      "artifact": "g8-physics-advanced-practice-2839-paper-optics-model-report",
+      "artifact_sha256": "6c91391621ff0cbd2c2754f28e0f4a78783e194b4b95375db9574764a57f6ca2",
+      "section": "154.6.4.2",
+      "requirement": "g8-phy-adv-r-19-write-report",
+      "physical_pdf_pages": [
+        5032
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=5032",
+      "review_notes": "OpenStax §1.2 and Georgia State HyperPhysics independently cover the two mechanisms and are each named and linked to both model rows. Snell calculation confirms the rounded transmitted 22°/30°, with reflection 30°/22°. Example has five sentences and explicitly excludes physical measurement of angle, brightness and refractive index. Non-operational paper exercise only.",
+      "editorial_model_sha256": "ae28b0707279b9b0756f0193f584ddebc693787144302e603506856de7c4682b",
+      "worked_solution": [
+        "Пример отчёта: Цель бумажной модели — сравнить отражённый и прошедший лучи на границе воздуха и воды. При падении из воздуха под 30° отражённый в воздухе луч имеет угол 30°, а прошедший в воду — 22°. В обратном направлении углы равны 22° для отражения в воде и 30° для преломления в воздухе при падении под 22°. Обе пары для отражения согласуются с правилом отражения из OpenStax (А), а уменьшение угла при входе в воду и увеличение при обратном переходе согласуются с правилом преломления из HyperPhysics (Б). Округлённые расчёты для выбранных углов иллюстрируют правила, но не измеряют ни углы реального луча, ни его яркость, ни показатель преломления реального образца.",
+        "Контроль чисел для редактора: при n воды 1,33 и n воздуха 1,00 угол преломления для 30° ≈22,08°, для 22° на обратном переходе ≈29,88°; оба округления корректны."
+      ]
+    }
+  ]
+}

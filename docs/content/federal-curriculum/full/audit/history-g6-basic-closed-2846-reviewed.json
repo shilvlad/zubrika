@@ -1,0 +1,740 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g6-history-fop-2846-byzantine-stages",
+      "requirement": "g6-hist-content-byzantine-centuries",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Византийская империя в VI - XI вв.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "The Met, Byzantium",
+          "url": "https://www.metmuseum.org/de/essays/byzantium-ca-330-1453",
+          "locator": "Justinian and Middle Byzantine rise; Greek-speaking empire"
+        },
+        {
+          "title": "The Met, Byzantine teacher resource",
+          "url": "https://www.metmuseum.org/ko/-/media/files/learn/for-educators/publications-for-educators/byzantine.pdf#page=8",
+          "locator": "Justinian and territorial losses in later sixth and seventh centuries"
+        }
+      ],
+      "candidate_hash": "06fc1cd7c3a6b7e9cab12f4ba3ae2b73ca480735636c92698e934cb76f1f4f65",
+      "artifact_sha256": "06fc1cd7c3a6b7e9cab12f4ba3ae2b73ca480735636c92698e934cb76f1f4f65",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Характеризовать этапы развития Византии в VI–XI веках.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Три этапа различены: расширение VI, заметные потери VII, новый политико-культурный подъём Македонской эпохи в пределах IX–XI; не объявляется непрерывный рост.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Расширение при Юстиниане → утрата ряда восточных и южных владений → новый подъём в эпоху Македонской династии.",
+      "independently_consulted_reference": "https://www.metmuseum.org/de/essays/byzantium-ca-330-1453",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-byzantine-slavic-links",
+      "requirement": "g6-hist-content-byzantine-contacts",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Византия и славяне.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "The Met, Balkan Peninsula 500–1000",
+          "url": "https://www.metmuseum.org/de/toah/ht/06/eusb",
+          "locator": "Trade and court links with Bulgaria"
+        },
+        {
+          "title": "The Met, The Glory of Byzantium",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Glory_of_Byzantium_Art_and_Culture_of_the_Middle_Byzantine_Era_AD_843_1261.pdf#page=48",
+          "locator": "Church and literary influence in the Slavic world and Rus"
+        }
+      ],
+      "candidate_hash": "311217ff896dda2aea4c4fe25aaac791219929a1c0855a68c64a1159534846d6",
+      "artifact_sha256": "311217ff896dda2aea4c4fe25aaac791219929a1c0855a68c64a1159534846d6",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Различать внешние связи Византии со славянами и культурное влияние на Русь.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Внешние торговые и политические связи с Болгарией и освоение византийских книжных и храмовых форм на Руси разделены. В прочих парах либо порядок обратный, либо второй пример не про культурное влияние.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Торговля и отношения правителей с Болгарией → освоение византийских образцов христианской книжности и храмового искусства на Руси.",
+      "independently_consulted_reference": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Glory_of_Byzantium_Art_and_Culture_of_the_Middle_Byzantine_Era_AD_843_1261.pdf#page=48",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-clovis-church-and-crown",
+      "requirement": "g6-hist-content-clovis",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Усиление королевской власти. Салическая правда.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "Gregory of Tours, History of the Franks II, Fordham sourcebook",
+          "url": "https://sourcebooks.web.fordham.edu/source/gregtours1.asp",
+          "locator": "II, sections about Clovis and conversion"
+        },
+        {
+          "title": "Musée Saint-Remi dossier, The Baptism",
+          "url": "https://www.renaissancedesaintremi.fr/wp-content/uploads/2021/09/3-THE-BAPTISM-OF-CLOVIS.pdf#page=2",
+          "locator": "Dossier of the baptism and conversion, date intentionally not tested"
+        }
+      ],
+      "candidate_hash": "8716d8fa3a52a6b50d6006a0e5102fa5a682e245316ce6b76170fe7c30092fa4",
+      "artifact_sha256": "8716d8fa3a52a6b50d6006a0e5102fa5a682e245316ce6b76170fe7c30092fa4",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Связывать политику Хлодвига, христианизацию франков и укрепление королевской власти.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Григорий Турский свидетельствует о принятии христианства; сотрудничество с епископатом дано как правдоподобный политический механизм, не как передача короны церкви или установленный частный мотив.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Общая вера с местными епископами облегчала сотрудничество с церковью и управление недавно объединёнными землями.",
+      "independently_consulted_reference": "https://sourcebooks.web.fordham.edu/source/gregtours1.asp",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-mayor-versus-emperor",
+      "requirement": "g6-hist-content-carolingians",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Усиление власти майордомов.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "Einhard, Life of Charlemagne, Fordham",
+          "url": "https://sourcebooks.web.fordham.edu/basis/einhard.asp",
+          "locator": "§2 Charles Martel mayor; §28 imperial title of Charlemagne"
+        }
+      ],
+      "candidate_hash": "dd46afd32921556133e7f6217f6d4225d50eabc41a4db3c1573f34b0c2f9d4ed",
+      "artifact_sha256": "dd46afd32921556133e7f6217f6d4225d50eabc41a4db3c1573f34b0c2f9d4ed",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Различать усиление майордомов при Карле Мартелле и имперское правление Карла Великого.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Отличаются майордом Карл Мартелл и франкский король, император с 800 года Карл Великий. Формула «при франкских королях» характеризует должность, не заявляет непрерывности королевского присутствия во все его годы.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Карл Мартелл усилил власть майордома при франкских королях; Карл Великий сам был королём и получил императорский титул.",
+      "independently_consulted_reference": "https://sourcebooks.web.fordham.edu/basis/einhard.asp",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-verdun-inheritance",
+      "requirement": "g6-hist-content-verdun",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.2",
+      "locator": {
+        "reference": "150.4.1.2",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4704,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4704,
+        4704
+      ],
+      "clause_search_phrase": "Верденский раздел, его причины и значение.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4704",
+      "fact_sources": [
+        {
+          "title": "Cambridge University Press, From abbey to cathedral and court",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8F643DC11843E5BAC62EA2DC453E60B0/9780511843242c1_p3-20_CBO.pdf/from_abbey_to_cathedral_and_court_music_under_the_merovingian_carolingian_and_capetian_kings_in_france_until_louis_ix.pdf#page=5",
+          "locator": "Dynastic inheritance and Verdun agreement in 843"
+        }
+      ],
+      "candidate_hash": "b712bca833471525be8fea3f956e83ac62c13969633fe503e0bc9ecf66ee22cc",
+      "artifact_sha256": "b712bca833471525be8fea3f956e83ac62c13969633fe503e0bc9ecf66ee22cc",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Объяснять причины и политические последствия Верденского раздела.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Спор наследников Людовика Благочестивого и раздел 843 года между Лотарем, Людовиком Немецким и Карлом Лысым; не современные государства. Причина и следствие не переставлены.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Спор наследников Людовика Благочестивого → три части державы закрепились за тремя братьями.",
+      "independently_consulted_reference": "https://academic.oup.com/reference/62384/reference-article-abstract/555061229",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-hijra-and-quran",
+      "requirement": "g6-hist-content-islam-origins",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.3",
+      "locator": {
+        "reference": "150.4.1.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "physical_pdf_pages": [
+        4705,
+        4705
+      ],
+      "clause_search_phrase": "новой веры. Коран.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "fact_sources": [
+        {
+          "title": "The Met, The Prophet Muhammad and the Origins of Islam",
+          "url": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-prophet-muhammad-and-the-origins-of-islam",
+          "locator": "Monotheism contrasted with earlier Arabian polytheism; Hijra"
+        },
+        {
+          "title": "The Met, Early Qurans",
+          "url": "https://www.metmuseum.org/de/essays/early-qurans-8thearly-13th-centuries",
+          "locator": "Scripture and Hijra in 622"
+        }
+      ],
+      "candidate_hash": "cd58fe1125d72d1d638a1dbcac42af563bdd843f630d17d760afed26cf662619",
+      "artifact_sha256": "cd58fe1125d72d1d638a1dbcac42af563bdd843f630d17d760afed26cf662619",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Связывать возникновение ислама с Мухаммадом, хиджрой и Кораном; отличать новую религию от предшествующих верований.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Мухаммад проповедовал единобожие, хиджра — переселение Мекка→Медина в 622, Коран — священная книга. Сведения о происхождении откровений ясно атрибутированы мусульманской традиции и не оценочны.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Мухаммад проповедовал единобожие; хиджра стала его переселением в Медину; Коран является священной книгой ислама.",
+      "independently_consulted_reference": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-prophet-muhammad-and-the-origins-of-islam",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-caliphate-three-stages",
+      "requirement": "g6-hist-content-caliphate",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.3",
+      "locator": {
+        "reference": "150.4.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "physical_pdf_pages": [
+        4705,
+        4705
+      ],
+      "clause_search_phrase": "Арабский халифат, его расцвет и распад.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "fact_sources": [
+        {
+          "title": "The Met, Arabian Peninsula 500–1000",
+          "url": "https://www.metmuseum.org/toah/ht/06/wap.html",
+          "locator": "First caliphs and Umayyad transfer to Syria"
+        },
+        {
+          "title": "The Met, Iraq (Mesopotamia) 500–1000",
+          "url": "https://www.metmuseum.org/ja/toah/ht/06/wam",
+          "locator": "Abbasid translations and early prosperity; division and Buyid authority"
+        }
+      ],
+      "candidate_hash": "767dc6ec0bba2cb90207c1f8885ee330ea4f60e9cf8a5b8612efb797882aeb64",
+      "artifact_sha256": "767dc6ec0bba2cb90207c1f8885ee330ea4f60e9cf8a5b8612efb797882aeb64",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Различать этапы возникновения, расцвета и распада халифата.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Первые халифы следуют за Мухаммадом, Дамаск омейядский, подъём Багдада аббасидский; автономия династий ослабляет единую политическую власть, а не мгновенно уничтожает все институты.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Первые халифы после Мухаммада → подъём Багдада при Аббасидах → рост самостоятельности областей.",
+      "independently_consulted_reference": "https://www.metmuseum.org/ja/toah/ht/06/wam",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-arabic-texts-and-monuments",
+      "requirement": "g6-hist-content-islamic-culture",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.3",
+      "locator": {
+        "reference": "150.4.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "physical_pdf_pages": [
+        4705,
+        4705
+      ],
+      "clause_search_phrase": "Культура исламского мира. Образование и наука.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "fact_sources": [
+        {
+          "title": "The Met, Arabic and Islam",
+          "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-two/arabic-and-islam",
+          "locator": "Arabic as common language; literary/educational reach and calligraphy"
+        },
+        {
+          "title": "The Met, Iraq (Mesopotamia) 500–1000",
+          "url": "https://www.metmuseum.org/ja/toah/ht/06/wam",
+          "locator": "Abbasid translations and early prosperity; division and Buyid authority"
+        },
+        {
+          "title": "The Met, Dome of the Rock",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/dome-of-the-rock",
+          "locator": "Architecture and Qur'anic inscriptions"
+        }
+      ],
+      "candidate_hash": "01b5488b3f2ee358c38cc457cf521d862e9e93461d7da0dbeda297bc6bf519bf",
+      "artifact_sha256": "01b5488b3f2ee358c38cc457cf521d862e9e93461d7da0dbeda297bc6bf519bf",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Объяснять роль арабского языка в образовании, науке и литературе и отличать памятники искусства и архитектуры исламского мира.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Роль арабского в образовании, науке и литературе и арабские надписи как художественное оформление Купола Скалы сопоставлены. Только одна строка верна целиком.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Арабский служил языком обучения, переводов научных книг и литературы; Купол Скалы — памятник с арабской каллиграфией.",
+      "independently_consulted_reference": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-two/arabic-and-islam",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-king-and-estates",
+      "requirement": "g6-hist-content-estates-monarchy",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.5",
+      "locator": {
+        "reference": "150.4.1.5",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4705,
+          4705
+        ]
+      },
+      "physical_pdf_pages": [
+        4705,
+        4705
+      ],
+      "clause_search_phrase": "Сословно-представительная",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4705",
+      "fact_sources": [
+        {
+          "title": "UK Parliament, Changes under Edward I",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/edward/",
+          "locator": "Representation and assent to requested taxes"
+        }
+      ],
+      "candidate_hash": "d1cddf39adf0133fae882f9bff0fe5f19bb9cffc6205367f8a752bc6341c433a",
+      "artifact_sha256": "d1cddf39adf0133fae882f9bff0fe5f19bb9cffc6205367f8a752bc6341c433a",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Объяснять, как сословное представительство сочеталось с усилением монархии.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Парламентский первичный институциональный источник подтверждает расширение представительства и согласие на запрашиваемые чрезвычайные налоги; ответ не утверждает самостоятельное правление парламента или автоматическое утверждение всех налогов.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Король созывал представителей и добивался средств для управления; на обсуждении налогов представители могли дать или не дать согласие.",
+      "independently_consulted_reference": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/edward/",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-song-yuan-offices",
+      "requirement": "g6-hist-content-medieval-china",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.6",
+      "locator": {
+        "reference": "150.4.1.6",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "physical_pdf_pages": [
+        4706,
+        4706
+      ],
+      "clause_search_phrase": "Китай: империи, правители и подданные, борьба против завоевателей.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "fact_sources": [
+        {
+          "title": "The Met, The Yuan Revolution",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2010/yuan-revolution",
+          "locator": "Song–Yuan shift and inequitable quotas at restored examinations"
+        },
+        {
+          "title": "The Met, Northern Song Dynasty",
+          "url": "https://www.metmuseum.org/ko/essays/northern-song-dynasty-960-1127",
+          "locator": "Imperial institutions of Northern Song"
+        }
+      ],
+      "candidate_hash": "5342a31aee424609b57edb0efb1e2ddc467f25b5af5b8279cced595e09372c76",
+      "artifact_sha256": "5342a31aee424609b57edb0efb1e2ddc467f25b5af5b8279cced595e09372c76",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Характеризовать управление средневековыми китайскими империями и смену власти под воздействием завоеваний.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Политическая смена Сун монгольской Юань и более позднее восстановление экзаменов с неравными условиями отражены точно; нет заявления о мгновенной или всеобщей равной доступности.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Монголы установили династию Юань вместо Сун; восстановленный отбор на должности экзаменами не давал всем группам равных условий.",
+      "independently_consulted_reference": "https://www.metmuseum.org/exhibitions/listings/2010/yuan-revolution",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-two-study-scrolls",
+      "requirement": "g6-hist-content-china-japan-culture",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.6",
+      "locator": {
+        "reference": "150.4.1.6",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "physical_pdf_pages": [
+        4706,
+        4706
+      ],
+      "clause_search_phrase": "средневекового Китая и Японии.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "fact_sources": [
+        {
+          "title": "The Met, Finches and bamboo",
+          "url": "https://www.metmuseum.org/art/collection/search/39936",
+          "locator": "Northern Song flower-and-bird handscroll"
+        },
+        {
+          "title": "The Met, Illustrated Legends of the Kitano Tenjin Shrine",
+          "url": "https://www.metmuseum.org/art/collection/search/45428",
+          "locator": "Kamakura-period narrative handscroll"
+        }
+      ],
+      "candidate_hash": "b2ddbb062142a75db88030a758508c1fc5a55167decb134ffce7f1fea7d011d5",
+      "artifact_sha256": "b2ddbb062142a75db88030a758508c1fc5a55167decb134ffce7f1fea7d011d5",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Сопоставлять примеры памятников средневековых Китая и Японии.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Обе коллекционные карточки Met подтверждают ручные свитки: Сун, придворная живопись птиц и растений; Камакура, иллюстрации повествования о Китанo. Навык сравнивает предоставленные характеристики, не требует невидимой картинки.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Китайский свиток Сун показывает птиц и растения; японский свиток Камакура иллюстрирует легенду святилища; работы сходны по формату.",
+      "independently_consulted_reference": "https://www.metmuseum.org/art/collection/search/45428",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-delhi-and-principalities",
+      "requirement": "g6-hist-content-delhi-sultanate",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.6",
+      "locator": {
+        "reference": "150.4.1.6",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "physical_pdf_pages": [
+        4706,
+        4706
+      ],
+      "clause_search_phrase": "Делийский султанат.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "fact_sources": [
+        {
+          "title": "The Met, South Asia: North 1000–1400",
+          "url": "https://artistproject.metmuseum.org/toah/ht/07/ssn.html",
+          "locator": "Regional Indian kingdoms, Qutb al-Din and Sultanate territorial extent"
+        },
+        {
+          "title": "UNESCO, Qutb Minar and its Monuments, Delhi",
+          "url": "https://whc.unesco.org/en/list/233",
+          "locator": "Aibak and early institutional/architectural centre at Delhi"
+        }
+      ],
+      "candidate_hash": "51e823206531fbc5e4ca181e8088682fcc301cae8c902f96dd913e5fe724e901",
+      "artifact_sha256": "51e823206531fbc5e4ca181e8088682fcc301cae8c902f96dd913e5fe724e901",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Различать раздробленный порядок индийских княжеств и власть Делийского султаната.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Делийские султаны сменили ряд региональных правителей на значительной части севера; более дальний охват менялся. Карточка не подменяет север всей Индией и не объявляет все княжества полностью исчезнувшими.",
+      "independent_correct_index": 3,
+      "independent_correct_text": "Вместо множества раздельных владений на значительной части севера сложилась власть султанов с центром в Дели; вся Индия не стала одним государством.",
+      "independently_consulted_reference": "https://artistproject.metmuseum.org/toah/ht/07/ssn.html",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-humanism-and-botticelli",
+      "requirement": "g6-hist-content-humanism",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.1.7",
+      "locator": {
+        "reference": "150.4.1.7",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4706,
+          4706
+        ]
+      },
+      "physical_pdf_pages": [
+        4706,
+        4706
+      ],
+      "clause_search_phrase": "Гуманизм. Раннее Возрождение: художники",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4706",
+      "fact_sources": [
+        {
+          "title": "Uffizi, The Birth of Venus",
+          "url": "https://www.uffizi.it/en/artworks/birth-of-venus",
+          "locator": "Botticelli adapts classical models"
+        },
+        {
+          "title": "The Met, Medieval Art: Resource for Educators",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf",
+          "locator": "Medieval stained glass as comparison; not an either/or break in chronology"
+        },
+        {
+          "title": "Library of Congress/Vatican Library, Humanism",
+          "url": "https://www.loc.gov/exhibits/vatican/humanism.html",
+          "locator": "Humanist interest in classical texts, language, and moral education, with original manuscripts"
+        }
+      ],
+      "candidate_hash": "f01231c03e6d68bd8605315ae79e9b692713e3523638fa722f54a97b6b417781",
+      "artifact_sha256": "f01231c03e6d68bd8605315ae79e9b692713e3523638fa722f54a97b6b417781",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Отличать идеи гуманизма и произведения раннего Возрождения от характерных явлений зрелого Средневековья.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Уффици подтверждает античный миф и классический пластический образец. Гуманизм связывается с чтением античных текстов; сравнение с характерным христианским витражом не утверждает исчезновение религиозного искусства.",
+      "independent_correct_index": 0,
+      "independent_correct_text": "Обращение гуманистов к античным текстам и человеку, а Боттичелли — к мифу и древней пластике; средневековый соборный витраж чаще пояснял христианский сюжет.",
+      "independently_consulted_reference": "https://www.uffizi.it/en/artworks/birth-of-venus",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-ivan-iii-three-signs",
+      "requirement": "g6-hist-content-ivan-iii-court-symbols",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "physical_pdf_pages": [
+        4709,
+        4709
+      ],
+      "clause_search_phrase": "Принятие общерусского Судебника.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "fact_sources": [
+        {
+          "title": "Presidential Library, Ivan III collection",
+          "url": "https://www.prlib.ru/collections/2022614",
+          "locator": "Ivan III, unification and court symbolism"
+        },
+        {
+          "title": "Presidential Library, electronic collection of Ivan III",
+          "url": "https://www.prlib.ru/news/2022890",
+          "locator": "1497 common law code and state symbolism"
+        },
+        {
+          "title": "Moscow Kremlin Museums, Icon painters and architects",
+          "url": "https://kreml.ru/ru/education/educators/facts/ikonopiscy-i-zodcie",
+          "locator": "Fioravanti and named painters, architecture of Ivan III"
+        }
+      ],
+      "candidate_hash": "ec5a4c631472d6af42582a6edec33a0ae825baaaa3a557707b9a071043c976da",
+      "artifact_sha256": "ec5a4c631472d6af42582a6edec33a0ae825baaaa3a557707b9a071043c976da",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Соотносить Судебник, государственную символику и новое строительство Московского Кремля с централизацией при Иване III.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Судебник 1497 — общие нормы, двуглавый орёл на великокняжеской печати — символ власти, строительство в Кремле — обустройство столичного центра. Не заявляется современное юридическое понимание герба.",
+      "independent_correct_index": 2,
+      "independent_correct_text": "Судебник — общие нормы суда; двуглавый орёл — государственная символика; строительство в Кремле — укрепление облика столицы.",
+      "independently_consulted_reference": "https://www.prlib.ru/news/2022890",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    },
+    {
+      "artifact": "g6-history-fop-2846-three-painters-one-architect",
+      "requirement": "g6-hist-content-moscow-painters-builders",
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.4.2.5",
+      "locator": {
+        "reference": "150.4.2.5",
+        "paragraph_index": 6,
+        "pdf_pages": [
+          4709,
+          4709
+        ]
+      },
+      "physical_pdf_pages": [
+        4709,
+        4709
+      ],
+      "clause_search_phrase": "архитекторы в Москве - Аристотель Фиораванти.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4709",
+      "fact_sources": [
+        {
+          "title": "Moscow Kremlin Museums, Icon painters and architects",
+          "url": "https://kreml.ru/ru/education/educators/facts/ikonopiscy-i-zodcie",
+          "locator": "Fioravanti and named painters, architecture of Ivan III"
+        },
+        {
+          "title": "Moscow Kremlin Museums, 6th grade: Masters",
+          "url": "https://for-school.kreml.ru/sixthzodchie",
+          "locator": "Theophanes, Rublev, Dionysius, Fioravanti"
+        }
+      ],
+      "candidate_hash": "eadacf853f26b167c34862a4dfc559ac65973eb0ed3df183bb2ed7190297d598",
+      "artifact_sha256": "eadacf853f26b167c34862a4dfc559ac65973eb0ed3df183bb2ed7190297d598",
+      "file": "drafts/history-grade6-basic-knowledge-2846.json",
+      "objective": "Соотносить Феофана Грека, Андрея Рублёва, Дионисия и Аристотеля Фиораванти с их видами искусства.",
+      "review_status": "PASS",
+      "verdict": "PASS",
+      "review_notes": "Феофан Грек, Андрей Рублёв, Дионисий — мастера церковной живописи; Фиораванти — зодчий Успенского собора. Задание различает направления работы, не приписывает неподтверждённое авторство отдельных икон.",
+      "independent_correct_index": 1,
+      "independent_correct_text": "Феофан Грек, Андрей Рублёв и Дионисий — церковная живопись; Аристотель Фиораванти — зодчество.",
+      "independently_consulted_reference": "https://for-school.kreml.ru/sixthzodchie",
+      "evidence_kind": "editorial",
+      "verification": "independent-check"
+    }
+  ],
+  "source_verification": {
+    "pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+    "physical_pages": [
+      4704,
+      4705,
+      4706,
+      4709
+    ],
+    "count": 16,
+    "passes": 15,
+    "holds": 1,
+    "exact_items_and_keys_verified": true,
+    "approved": false,
+    "git_changed": false
+  }
+}

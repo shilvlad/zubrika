@@ -106,6 +106,14 @@
       "checked_correct_index": 1,
       "solution_rationale": "Кто? — сторож; что сделал? — закрыл. Остальные слова распространяют предложение, но не входят в основу.",
       "artifact_sha256": "38b9f9f0d78d10c0f342731766b237de27a228f6fc48bebb5456a623aa66c034"
+    },
+    {
+      "artifact": "g5-russian-result-closed-2839-wing-polysemy",
+      "checked_correct_text": "«Крыло» многозначное: есть несколько связанных значений; «гипотенуза» однозначное: приведено одно значение.",
+      "checked_correct_index": 2,
+      "solution_rationale": "Два значения крыла связаны с полётом, но обозначают разные части. Для «гипотенузы» в справке есть одно точное геометрическое значение. Возможность употребить слово в разных предложениях сама по себе не означает многозначности.",
+      "artifact_sha256": "5fd9f5eba89a62c150d9f36804222c2bfd8132750ca13b22239b58db120eea18",
+      "previous_artifact_sha256": "8aae4e206cb8e6425b79da842bb0668239fd6f9625018cb621995d8aa69d13c7"
     }
   ],
   "independent_review": [
@@ -542,6 +550,36 @@
       "review_notes": "ФОП ООО №370, физ. с. 56, §19.11.4.14. «Сторож закрыл» — подлежащее и сказуемое. Калитку — дополнение; медленно и за окном — обстоятельства, не главные члены.",
       "checked_correct_index": 1,
       "checked_correct_text": "сторож закрыл"
+    },
+    {
+      "requirement": "g5-russian-result-8-001",
+      "artifact": "g5-russian-result-closed-2839-wing-polysemy",
+      "subject": "russian",
+      "grade": 5,
+      "level": "basic",
+      "section": "19.11.4.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        53,
+        53
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=53",
+      "clause_search_phrase": "Распознавать однозначные и многозначные слова",
+      "objective": "Разграничить однозначное и многозначное слово.",
+      "artifact_sha256": "5fd9f5eba89a62c150d9f36804222c2bfd8132750ca13b22239b58db120eea18",
+      "candidate_hash": "5fd9f5eba89a62c150d9f36804222c2bfd8132750ca13b22239b58db120eea18",
+      "verification": "independent-check",
+      "file": "batches/russian-grade5-basic-knowledge-2839.json",
+      "fact_sources": [
+        "https://gramota.ru/meta/krylo",
+        "https://gramota.ru/meta/gipotenuza"
+      ],
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 2,
+      "checked_correct_text": "«Крыло» многозначное: есть несколько связанных значений; «гипотенуза» однозначное: приведено одно значение.",
+      "review_notes": "Исправление HOLD, ФОП ООО PDF33, физ. с. 53, §19.11.4.8. Карточка теперь определяет однозначность одним лексическим значением и отдельно объясняет, почему одна запись в сокращённой выписке сама её не доказывает. В учебной паре «крыло» имеет связанные значения, «гипотенуза» — однозначный геометрический термин (значение также подтверждено словарной статьёй Грамоты). Вопрос, все варианты, объяснение и ключ (индекс 2) совпадают с исходными объектами; новый только хеш пары из-за правки карточки."
     }
   ]
 }
