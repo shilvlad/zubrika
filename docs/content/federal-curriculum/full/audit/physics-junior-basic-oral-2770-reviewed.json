@@ -1,0 +1,151 @@
+{
+  "scope": "Только нижеперечисленные точные задания прошли независимую проверку. Педагог наблюдает устную работу; выступления и опыты не проводились при проверке сценария.",
+  "items": [
+    {
+      "artifact": "g7-physics-practice-2770-folded-paper-model",
+      "requirement": "g7-physics-results-report-oral",
+      "subject": "physics",
+      "grade": 7,
+      "level": "basic",
+      "section": "153.6.4.1",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "physical_pdf_page": 4969,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4969",
+      "artifact_sha256": "8fe8bb80f8e940e0414e246d02efa0ef87ce7b8deac48f30026a4a0758dfe951",
+      "teacher_script": "physics-g7-g9-oral-presentations-2770-revised.md",
+      "teacher_script_sha256": "bd5772cbfbd0b771a71dfbee471d65b3a14f131ee41cae5d32eea3559a5f2e4b",
+      "supersedes_artifact_sha256": "e8c031c0f65e863d00e17ad935d00c69ab0c9b321dfe4b6b07897f8e1c8b13a8",
+      "instructional_source_sha256": [
+        "02c102f8d436359b17e4251ac2733b8dbe985033df5813231b20c987b2c66b2d",
+        "9134389fca474b8b7485332257fbed73f97686239be2f855969d306f7c2be831"
+      ],
+      "verdict": "PASS",
+      "review_notes": "Физ. с. 1 лекции Ройланса (MIT) связывает центральную нагрузку, геометрию сечения и прогиб при одинаковых опорах. Реальный докладчик обязан объяснить, почему модельные 9–11 против 3–5 мм (или средние 10 и 4 мм) при равной нагрузке свидетельствуют о большей жёсткости; назвать источники недостаточно.",
+      "physical_pdf_pages": [
+        4969,
+        4969
+      ],
+      "clause_search_phrase": "создавать собственные краткие письменные и устные сообщения на основе 2 - 3 источников",
+      "objective": "Сделать краткое устное сообщение о результатах исследования или проекта с презентацией и корректной терминологией.",
+      "verified_instructional_source": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/13534abb67b86d2fb8ee11a1f4f2b8c4_MIT3_11F99_bdisp.pdf#page=1",
+      "actual_observations_performed": false
+    },
+    {
+      "artifact": "g8-physics-practice-2770-cooling-model",
+      "requirement": "g8-physics-results-communication-oral-presentation",
+      "subject": "physics",
+      "grade": 8,
+      "level": "basic",
+      "section": "153.6.4.2",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "physical_pdf_page": 4971,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4971",
+      "artifact_sha256": "248b882d90e51199a84c0db16272209564bf26eee149adb75475dd18f3724024",
+      "teacher_script": "physics-g7-g9-oral-presentations-2770-revised.md",
+      "teacher_script_sha256": "bd5772cbfbd0b771a71dfbee471d65b3a14f131ee41cae5d32eea3559a5f2e4b",
+      "supersedes_artifact_sha256": "ea08b980214e761cf74f168f10e33ba8ff51490a875e9cd3527842b4b1904f8a",
+      "instructional_source_sha256": [
+        "6401693837c549b384e6da014f6da6686d1a8b2f59cc1842ca3fe9a22ea020fc",
+        "75bf7955cd367cb423f8dd2b57336e923e3489136bd99252c0c42956cdcbe26c"
+      ],
+      "verdict": "PASS",
+      "review_notes": "OpenStax II §1.6 Conduction подтверждает направление теплопередачи и влияние теплопроводности/толщины. Журнал независимо даёт 40→30 и 40→36 °C, устно сравниваются падения 10 и 4 °C за 10 мин и их связь с изоляцией. Отдельная реальная группа и слайд, без нагрева.",
+      "physical_pdf_pages": [
+        4971,
+        4971
+      ],
+      "clause_search_phrase": "создавать собственные письменные и краткие устные сообщения, обобщая информацию из нескольких источников",
+      "objective": "Кратко публично представить результаты исследования или проекта с презентацией, используя корректную физическую терминологию.",
+      "verified_instructional_source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+      "actual_observations_performed": false
+    },
+    {
+      "artifact": "g9-physics-practice-2770-motion-two-audiences",
+      "requirement": "g9-physics-results-communication-oral-presentation",
+      "subject": "physics",
+      "grade": 9,
+      "level": "basic",
+      "section": "153.6.4.3",
+      "area": "results",
+      "kind": "oral",
+      "verification": "teacher-observation",
+      "physical_pdf_page": 4974,
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4974",
+      "artifact_sha256": "f8022d48597d98c24bf3b9dd0a801f8b54f88a61e1122d55c2674a929e56a60e",
+      "teacher_script": "physics-g7-g9-oral-presentations-2770-revised.md",
+      "teacher_script_sha256": "bd5772cbfbd0b771a71dfbee471d65b3a14f131ee41cae5d32eea3559a5f2e4b",
+      "supersedes_artifact_sha256": "9be007818f3273edb8ce613aac55c56d8a385fdc9ae53d44e09a5a3c80c30f6a",
+      "instructional_source_sha256": [
+        "e477d3773bb6ab5f70e326eb77e5f483d74552ac2100905f7e9e749c34fe6073",
+        "a6fb59854e65465df08e8a5d8eb8f43aa507542fcbf54ef3564f21aeb1217b96"
+      ],
+      "verdict": "PASS",
+      "review_notes": "OpenStax I §3.1 отличает перемещение от пройденного пути и связывает проекцию средней скорости с секущей на графике x(t). Проекции +2, 0, +2 м/с верны. Два реальных выступления со слайдами: младшим объясняют изменение координаты за время, старшим — наклон и расчёт. Равные отсчёты не доказывают покоя между ними.",
+      "physical_pdf_pages": [
+        4974,
+        4974
+      ],
+      "clause_search_phrase": "с учетом особенностей аудитории обучающихся",
+      "objective": "Публично представить проект или исследование, адаптируя пояснения и презентацию к особенностям аудитории.",
+      "verified_instructional_source": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity",
+      "actual_observations_performed": false
+    }
+  ],
+  "instructional_sources": [
+    {
+      "artifact": "g7-physics-practice-2770-folded-paper-model",
+      "sources": [
+        {
+          "type": "author-generated-model-dataset-not-measurements",
+          "text": "Источник 1— авторский учебный журнал (условия и модельные данные): полосы из одинаковой бумаги лежали над одинаковым промежутком; одинаковую нагрузку приложили посередине, измеряли прогиб в миллиметрах. Одна полоса была плоской, у другой края отогнуты вверх. При одинаковом способе опирания получены следующие значения: плоская — 9, 10 и 11 мм; с отогнутыми краями — 3, 4 и 5 мм.",
+          "sha256": "02c102f8d436359b17e4251ac2733b8dbe985033df5813231b20c987b2c66b2d"
+        },
+        {
+          "type": "independent-authoritative-text-original-local-paraphrase",
+          "title": "David Roylance, MIT OpenCourseWare, Beam Displacements, с. 1",
+          "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/13534abb67b86d2fb8ee11a1f4f2b8c4_MIT3_11F99_bdisp.pdf#page=1",
+          "text": "При одинаковой нагрузке в середине пролёта и одинаковых опорах более жёсткая на изгиб балка прогибается меньше; на жёсткость влияет не только материал, но и форма поперечного сечения.",
+          "sha256": "9134389fca474b8b7485332257fbed73f97686239be2f855969d306f7c2be831"
+        }
+      ]
+    },
+    {
+      "artifact": "g8-physics-practice-2770-cooling-model",
+      "sources": [
+        {
+          "type": "author-generated-model-dataset-not-measurements",
+          "text": "Источник 1— авторский учебный журнал компьютерного моделирования: два одинаковых сосуда с одинаковым количеством воды; температура помещения принята равной 20 °C; у сосуда Б добавлен теплоизолирующий слой, у А его нет. Данные журнала: время, мин: 0 / 5 / 10; температура А, °C: 40 / 34 / 30; Б: 40 / 38 / 36.",
+          "sha256": "6401693837c549b384e6da014f6da6686d1a8b2f59cc1842ca3fe9a22ea020fc"
+        },
+        {
+          "type": "independent-authoritative-text-original-local-paraphrase",
+          "title": "OpenStax, University Physics, том 2, §1.6 «Mechanisms of Heat Transfer», подраздел Conduction",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+          "text": "Теплота передаётся от более тёплой стороны к более холодной. Теплоизоляция уменьшает передачу теплоты через слой материала, но не делает её нулевой.",
+          "sha256": "75bf7955cd367cb423f8dd2b57336e923e3489136bd99252c0c42956cdcbe26c"
+        }
+      ]
+    },
+    {
+      "artifact": "g9-physics-practice-2770-motion-two-audiences",
+      "sources": [
+        {
+          "type": "author-generated-model-dataset-not-measurements",
+          "text": "Источник 1— авторский журнал компьютерной модели перемещения робота по прямой. Начало координат в точке старта, положительное направление — вперёд от старта. Из журнала: время, с: 0 / 2 / 4 / 6 / 8 / 10; координата, м: 0 / 4 / 8 / 8 / 8 / 12.",
+          "sha256": "e477d3773bb6ab5f70e326eb77e5f483d74552ac2100905f7e9e749c34fe6073"
+        },
+        {
+          "type": "independent-authoritative-text-original-local-paraphrase",
+          "title": "OpenStax, University Physics, том 1, §3.1 «Position, Displacement, and Average Velocity»",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity",
+          "text": "Проекция средней скорости на выбранную ось равна изменению координаты со знаком, делённому на длительность интервала (Δx/Δt). На графике это наклон прямой между его крайними точками. Путь между отметками — другая величина.",
+          "sha256": "a6fb59854e65465df08e8a5d8eb8f43aa507542fcbf54ef3564f21aeb1217b96"
+        }
+      ]
+    }
+  ]
+}
