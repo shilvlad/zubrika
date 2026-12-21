@@ -176,6 +176,86 @@
       "worked_solution": [
         "C(298−T)=C(T−288) даёт T=293 K. При 300 и 286 K горячее тело получило бы 2C, холодное отдало бы 2C; сумма та же, но направленность самопроизвольного теплопереноса нарушена."
       ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-exhibit-map-forward-and-inverse",
+      "artifact_sha256": "d4c50910c09538bd196bf1567b45c7dc48903dd23f2887726f41d14ed32c60f7",
+      "section": "116.6.2.1",
+      "requirement": "g10-phy-advanced-c-116-6-2-1-frame-direct-inverse",
+      "physical_pdf_pages": [
+        2631,
+        2631
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2631",
+      "review_notes": "Новая первая строка модели предъявляет формулу радиус-вектора с базисом и единицами; остальные ответы полны.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2631"
+      ],
+      "editorial_model_sha256": "818872d1030d5ebbdd232b8ae0b13eb9aa86f9a14a668d8704905e3da7a0d5d1",
+      "worked_solution": [
+        "Радиус-вектор r(t)=(1+2t)eₓ+(4−t)eᵧ в метрах; eₓ и eᵧ — единичные векторы к положительным направлениям соответствующих осей.",
+        "r(1)=(3;3), r(3)=(7;1), их разность (4;−2) м. Исключаем t=(x−1)/2, получаем y=(9−x)/2, отрезок 1≤x≤9. При x=5 время равно 2 с, тогда y=2, а не 3."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-display-belt-speed-ratio",
+      "artifact_sha256": "ee96dff505aa782efabc88e239eb2eeea7c60f25c69297d1d8286096d99137a1",
+      "section": "116.6.2.1",
+      "requirement": "g10-phy-advanced-c-116-6-2-1-rotation-and-reduction",
+      "physical_pdf_pages": [
+        2632,
+        2632
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2632",
+      "review_notes": "Равномерность сейчас прямо задана. Модель отдельно называет скорости ободов/ленты в точках касания и ограничение равенства при проскальзывании.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2632"
+      ],
+      "editorial_model_sha256": "8f7c4dd574310b13e01c96e0068ada22a3ba4da9ff66a86f4f538da9bbe43356",
+      "worked_solution": [
+        "15/30=0,5 оборота/с, ω₁=2π·0,5=π рад/с. Из ω₁r₁=ω₂r₂ получаем ω₂=π·4/10=0,4π рад/с. За 30 с большое звено проходит 12π рад, то есть 6 оборотов; ω₁/ω₂=2,5.",
+        "Без проскальзывания скорости обоих ободов в местах контакта совпадают по модулю со скоростью ленты: v₁=v₂≈0,126 м/с. При проскальзывании равенство скорости обода и ленты не гарантировано."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-cart-model-force-consistency",
+      "artifact_sha256": "6f015e1e4dac365b35b92f1b41738766aee0d771f259dcf89c17c69bbb4880d2",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-newton-second-law",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Единицы теперь выведены независимо для ускорения и изменения скорости, причины расхождения не объявлены доказанными.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "editorial_model_sha256": "4061cbd0e1e2ca94ee25322d5d98ca738587c492e4a57fdb3a61b38fccd8ecbc",
+      "worked_solution": [
+        "aₓ=(1,8−0,6)/0,60=2,0 м/с²; Δvₓ=aₓΔt=1,50 м/с. |1,50−1,20|=0,30 м/с>0,10 м/с. Данные и модельные предпосылки не согласуются совместно.",
+        "Проверка размерности: Н/кг=(кг·м/с²)/кг=м/с², а (м/с²)·с=м/с для изменения скорости."
+      ]
+    },
+    {
+      "artifact": "g10-physics-advanced-practice-2972-three-monatomic-energy-states",
+      "artifact_sha256": "fe4fc50907b165eb1ea456ed13357d0051b8022c23e176227300cb5c0b573402",
+      "section": "116.8.4",
+      "requirement": "g10-physics-advanced-result-monatomic-internal-energy",
+      "physical_pdf_pages": [
+        2662,
+        2662
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662",
+      "review_notes": "Исправление даёт точную микроскопическую предпосылку, не просто формальное отсутствие объёма из формулы.",
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2662"
+      ],
+      "editorial_model_sha256": "f38d3e7536e63a44b049a38881472364ae1d114040d91100b100195bb30d9124",
+      "worked_solution": [
+        "Для A νT=150 моль·K; для Б и В 300 моль·K. U=1869,75 Дж и по 3739,5 Дж. Объём не входит в эту формулу внутренней энергии идеального одноатомного газа.",
+        "В данной модели энергия межчастичных взаимодействий пренебрежимо мала, а одноатомные частицы обладают только поступательными тепловыми степенями свободы. Поэтому при фиксированных ν и T внутреннюю энергию задаёт сумма поступательных энергий, и объём для расчёта не нужен."
+      ]
     }
   ]
 }

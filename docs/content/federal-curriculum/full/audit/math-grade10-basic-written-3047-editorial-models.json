@@ -1,0 +1,165 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-mathematics-practice-3047-exact-fraction-multistep",
+      "artifact_sha256": "bf528da0c8663ebd1ac050744300b6c884bd67d79d796c061ebe62de578e9815",
+      "section": "111.7.4.1.1",
+      "requirement": "g10-math-algebra-result-rational-arithmetic",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Сумма −1/36, частное 1/4, итог −1/8; знаки, точность и обе запрошенные операции на рациональных числах проверяются.",
+      "editorial_model_sha256": "aa512812f1a15d3ea6722345c2c79a91515da2341bfe2fbf7864beec3daf9b47",
+      "worked_solution": [
+        "−5/12+7/18=−15/36+14/36=−1/36. Деление на −1/9 заменяем умножением на −9; получаем 1/4. Разность 1/4−3/8=2/8−3/8=−1/8."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-radical-product-and-quotient",
+      "artifact_sha256": "e2c31d624e948545f74fa7c15ee8f2f33be0114072f69ffd7fd4a1625fef9362",
+      "section": "111.7.4.1.1",
+      "requirement": "g10-math-algebra-result-real-arithmetic",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Упростив √18=3√2, √8=2√2 и √12=2√3, получаем 1+6=7; √2 положителен.",
+      "editorial_model_sha256": "5e806204152681e1beffbf1e1c431c25d2f2fe53cae058906654e0baff282133",
+      "worked_solution": [
+        "√18=3√2, √8=2√2; деление на √2>0 допустимо, частное равно 1. √12=2√3, поэтому √3·√12=2·3=6. Сумма равна 7."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-sum-round-to-hundredth",
+      "artifact_sha256": "21e93cb032da9b08e0f6b61984b85bf513d55008cd6b5a5c05a2598ad8ef3f5b",
+      "section": "111.7.4.1.1",
+      "requirement": "g10-math-algebra-result-approximation-rounding",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Квадраты 8,3665 и 8,3675 лежат по разные стороны 70; 14/9 между 1,5555 и 1,5565. Следовательно, 9,922<сумма<9,924 внутри интервала округления [9,915;9,925), итог 9,92.",
+      "editorial_model_sha256": "fde1780b441a84491d6ad6ad6f12a2aa259b790b06c9d12164e84ad6b47446d1",
+      "worked_solution": [
+        "√70≈8,367 и 14/9≈1,556 с округлением до тысячных. Ошибка каждого приближения не превосходит 0,0005, поэтому сумма лежит между 9,922 и 9,924. Весь интервал округляется до 9,92. Можно сохранить больше цифр, но всё равно пояснить, что до границы 9,925 есть запас."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-two-directions-scientific-notation",
+      "artifact_sha256": "18d377ef0350b13352dc3d7afb0d3ad9e76a4d5633b7104aa0c4dcf41186b4b0",
+      "section": "111.7.4.1.1",
+      "requirement": "g10-math-algebra-result-scientific-notation",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "7,25·10⁻⁵ и 3 060 000; пять разрядов влево и шесть вправо соответственно; первый коэффициент в [1;10).",
+      "editorial_model_sha256": "8fed40830a8b56b82f97384acd9950579e5c7e7b1a152dd32e50d659bf015702",
+      "worked_solution": [
+        "0,0000725 = 7,25·10⁻⁵: из коэффициента 7,25 смещаем запятую на пять разрядов влево. 3,06·10⁶ = 3 060 000: на шесть разрядов вправо."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-tiny-lengths-representation-ratio",
+      "artifact_sha256": "b63c10a27ff158340783cea907030ead75b09aa08577c818559fa820791086cd",
+      "section": "111.7.4.1.1",
+      "requirement": "g10-math-algebra-result-choose-number-form",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "48 и 120 нм, отношение 5/2, обе записи в метрах соответствуют; выбор общей краткой формы и полезность названы.",
+      "editorial_model_sha256": "4e88aeee777c4651c1e377b095965ee8f80c762c5530b50b23ac8f4208927f56",
+      "worked_solution": [
+        "Можно написать 48 нм и 120 нм: нет длинной цепочки нулей, одинаковые единицы, отношение 120/48=2,5. В метрах также допустимо 4,8·10⁻⁸ м и 1,2·10⁻⁷ м; при делении (1,2/4,8)·10¹=2,5."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-trig-domain-cancellation",
+      "artifact_sha256": "6b93d74c5dd7d08fdb7a1b6ca48f131ab161363d3526b41574a08f8f280a9bc6",
+      "section": "111.7.4.1.2",
+      "requirement": "g10-math-algebra-result-transform-trigonometric-expression",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Тождество и сокращение дают tan x только когда sin x≠0 и cos x≠0, то есть x≠kπ/2. Кратные π исключены только в исходном выражении.",
+      "editorial_model_sha256": "1c1d3ab887c4ebb1cb20e48ab9448b51f3c959f84961c14d2c4fa0ca25f95f1a",
+      "worked_solution": [
+        "1−cos²x=sin²x. Исходная дробь определена при sin x≠0 и cos x≠0 (x≠kπ/2 для целого k). На этом множестве сокращаем sin x и получаем tan x. Значения с sin x=0, хотя отдельная функция tan x там определена, в исходную область включать нельзя."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-polynomial-square-and-product",
+      "artifact_sha256": "834d943165887785f89cda525665292205d55775a9adaff3befe349c012ba39a",
+      "section": "111.7.4.1.2",
+      "requirement": "g10-math-algebra-result-transform-integer-expression",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Раскрытие даёт x²−2x+17. При x=2 обе записи дают 17; отдельная точка является проверкой, но не доказательством тождества.",
+      "editorial_model_sha256": "737563fe0ac4445f1c135d1364ab46ef948758a273b80c17adb10d3e658c8731",
+      "worked_solution": [
+        "(2x−3)²=4x²−12x+9; (x−4)(3x+2)=3x²−10x−8. Вычитая второй многочлен, получаем x²−2x+17. При x=2 исходно 1−(−2)·8=17, итог 4−4+17=17. Совпадение в одной точке может служить проверкой, но тождество обосновывают равносильные алгебраические преобразования."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-rational-identity-with-holes",
+      "artifact_sha256": "55f38a68bb3a3edd043d3bfe40015ea66bfab30c20abb7e202b0efbc08b09e54",
+      "section": "111.7.4.1.2",
+      "requirement": "g10-math-algebra-result-transform-rational-expression",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Все исходные исключения −3,0,3 названы; разложение даёт 1 на исходной области, отдельно заданная константа там может быть определена, но это не исходное выражение.",
+      "editorial_model_sha256": "5a06e41a4cf6fba961eb15fb14785952c113373399e3ee04968ea7c5e69c17fa",
+      "worked_solution": [
+        "x²−3x=x(x−3), поэтому x≠0,3. Второй знаменатель добавляет x≠−3. На исходной области x²−9=(x−3)(x+3), все множители сокращаются и получается 1. Число 1 определено и в исключённых точках как отдельная константа, но не равно там исходной неопределённой записи."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-product-region-weak-sign",
+      "artifact_sha256": "16249bd4b47e3a678162ffce4f99c56744c516937503300edb623349861ab26e",
+      "section": "111.7.4.1.2",
+      "requirement": "g10-math-algebra-result-solve-integer-inequality",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "Слева и справа произведение положительно, внутри отрицательно, точки −4 и 1 включены; решение [−4;1]. Все три интервальных знака и нули обоснованы.",
+      "editorial_model_sha256": "9df6fe11ee78b046b0883ccd51406843c83f86cc37078a7f8ca3ab1adbcb0bf3",
+      "worked_solution": [
+        "Нули −4 и 1. Слева от −4 оба множителя отрицательны, между нулями x−1<0 и x+4>0, справа от 1 оба положительны. В нулях произведение равно нулю; решение [−4;1]."
+      ]
+    },
+    {
+      "artifact": "g10-mathematics-practice-3047-cancellation-excludes-only-root",
+      "artifact_sha256": "ddb300d95ce9a93dac20a4abf9446783b028143ed1593f1ad8ead530856e8106",
+      "section": "111.7.4.1.2",
+      "requirement": "g10-math-algebra-result-solve-rational-equation",
+      "physical_pdf_pages": [
+        2470,
+        2470
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2470",
+      "review_notes": "При x≠2 очистка знаменателя даёт x+3=2x+1, кандидат 2 исключён, решений нет.",
+      "editorial_model_sha256": "35875f052b933b1154a8ed340aee3204ae17411ad8e0b71f472fce0d1fbbe6e0",
+      "worked_solution": [
+        "x≠2. При этом условии умножаем на x−2: x+3=2(x−2)+5=2x+1. Единственный кандидат x=2 не принадлежит исходной области. Решений нет."
+      ]
+    }
+  ]
+}

@@ -39050,6 +39050,456 @@
       "candidate_requirements": [
         "g9-russian-result-10-009"
       ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-2972-exhibit-map-forward-and-inverse",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.1",
+      "kind": "written",
+      "prompt": "На неподвижной карте выставки положение модельного указателя описано уравнениями x=1+2t, y=4−t, координаты в метрах, t от 0 до 4 с. Запиши радиус-вектор через единичные векторы осей, найди положение в 3 с, перемещение от 1 до 3 с и уравнение линии траектории с допустимым диапазоном x. Для положения (5;2) м восстанови время и сверь обе проекции. Достижимо ли (5;3) м?",
+      "rubric": [
+        "Записаны r(t)=(1+2t)eₓ+(4−t)eᵧ, r(3)=(7;1) м и Δr=(4;−2) м из разности радиус-векторов.",
+        "Получены y=(9−x)/2 при 1≤x≤9 и t=2 с для (5;2). Вторая точка исключена проверкой y при x=5."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-1-frame-direct-inverse"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-2972-display-belt-speed-ratio",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.6.2.1",
+      "kind": "written",
+      "prompt": "В условной кинематической схеме выставочного табло две окружности радиусами 4 и 10 см связаны открытой лентой без проскальзывания. Оба звена вращаются равномерно, меньшее делает 15 оборотов за 30 с. Найди угловые скорости обоих звеньев, их отношение и число оборотов большего за тот же интервал. Какие две скорости равны по модулю и когда равенство перестало бы быть гарантировано? Ничего не собирай.",
+      "rubric": [
+        "Для малого звена f=0,5 с⁻¹ и ω=π рад/с; линейные скорости на ободах одинаковы по модулю, v=ωr, при отсутствии проскальзывания.",
+        "Для большого ω=0,4π рад/с, отношение ω малого к ω большого 2,5; 6 оборотов за 30 с. При проскальзывании равенство скорости обода и ленты не гарантировано."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-phy-advanced-c-116-6-2-1-rotation-and-reduction"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-2972-cart-model-force-consistency",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.8.4",
+      "kind": "written",
+      "prompt": "В инерциальной цифровой модели планшетка массы 0,60 кг движется по горизонтальной координатной оси. Вертикальные силы уравновешены. На фиксированном интервале сила вправо 1,8 Н, сопротивление влево 0,6 Н, обе постоянны. Вычисли проекцию ускорения, предскажи изменение скорости за 0,75 с и сравни с записью +1,2 м/с за тот же интервал. Совместима ли запись с моделью при допустимом абсолютном отклонении 0,10 м/с? Покажи проверку единиц.",
+      "rubric": [
+        "Равнодействующая +1,2 Н, закон Ньютона даёт aₓ=+2,0 м/с² при заданной постоянной массе; Н/кг = м/с².",
+        "Предсказано +1,50 м/с; расхождение 0,30 м/с превышает 0,10 м/с. Несовместимость не доказывает конкретную причину."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-physics-advanced-result-newton-second-law"
+      ]
+    },
+    {
+      "id": "g10-physics-advanced-practice-2972-three-monatomic-energy-states",
+      "subject": "physics",
+      "grade": 10,
+      "level": "advanced",
+      "section": "116.8.4",
+      "kind": "written",
+      "prompt": "Три равновесных состояния идеального одноатомного газа заданы количеством вещества и абсолютной температурой: A — 0,50 моль и 300 K, Б — 1,0 моль и 300 K, В — 0,50 моль и 600 K. Используй R=8,31 Дж/(моль·K). Сравни внутренние энергии количественно, объясни, почему у Б и В они равны, хотя температуры различаются, и укажи предпосылку, позволяющую не знать объёмы.",
+      "rubric": [
+        "U=3νRT/2; A ≈1,87 кДж, Б и В ≈3,74 кДж, отношения 1:2:2.",
+        "Полная внутренняя энергия пропорциональна νT в идеальной одноатомной модели: вклад взаимодействий пренебрежимо мал, внутреннюю энергию описывает поступательное тепловое движение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-physics-advanced-result-monatomic-internal-energy"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-written-2922-meeting-with-many-languages",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.8.5.1",
+      "kind": "written",
+      "prompt": "Участники школьной встречи знают русский, но дома в их семьях говорят на разных родных языках. Объясни, зачем выбрать русский для общего обсуждения и почему это не повод отказаться от других языков. Опора: ст. 68 ч. 3 Конституции РФ (https://www.kremlin.ru/acts/constitution/item) гарантирует всем народам России право сохранять родной язык; п. 5 ст. 3 Закона РФ № 1807-1 (https://www.consultant.ru/document/cons_doc_LAW_15524/87d691fc3a1a728928230fb7aa6bbab7e23342fc/) признаёт равные права всех языков народов России на сохранение и развитие. Если ссылки недоступны, пользуйся этим кратким пересказом. Ответь в 3–4 предложениях.",
+      "rubric": [
+        "Русский представлен как общий язык конкретной многоязычной группы, не как язык, превосходящий другие.",
+        "Конкретно связаны ч. 3 ст. 68 Конституции (гарантия всем народам России сохранять родной язык) и п. 5 ст. 3 Закона № 1807-1 (равные права языков на сохранение и развитие). Объяснено, почему выбор общего языка в этой встрече не отменяет этих гарантий."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-result-1-013"
+      ]
+    },
+    {
+      "id": "g10-russian-practice-written-2922-digital-concordance-contexts",
+      "subject": "russian",
+      "grade": 10,
+      "level": "basic",
+      "section": "19.8.5.8",
+      "kind": "written",
+      "prompt": "Исследовательский вопрос: одинаково ли употреблено слово «сад» в двух подлинных литературных отрывках? Скопируй обе строки текста из блока «Мини-корпус» (без строк с названиями) в обычный текстовый редактор. Через функцию поиска по тексту введи сад; учитывай только отдельное слово, а не часть другого слова. Такой поиск работает и без интернета. В ответе запиши название использованного инструмента, запрос и по одному найденному короткому фрагменту с обозначением А или Б. Сравни значение слова в двух результатах и опирайся на контекст. Не заменяй поиск простым чтением.\n\nМини-корпус (два неизменённых отрывка):\nА. А. С. Пушкин, «Капитанская дочка», гл. XIV «Суд», с. 395.\nНа другой день рано утром Марья Ивановна проснулась, оделась и тихонько пошла в сад.\nБ. А. П. Чехов, «Вишневый сад», действие II, реплика Трофимова.\nВся Россия наш сад. Земля велика и прекрасна, есть на ней много чудесных мест.\n\nДля сверки: А — https://rvb.ru/pushkin/01text/06prose/01prose/0869-14.htm; Б — https://feb-web.ru/feb/chekhov/texts/sp0/spd/spd-195-.htm?cmd=2.",
+      "rubric": [
+        "Названы реально использованный цифровой инструмент и воспроизводимый запрос «сад» с учётом границ слова. Извлечены два точных коротких фрагмента, по одному из А и Б, с различимыми ссылками на корпусные записи.",
+        "Сопоставлены буквальное место у Пушкина и переносный образ страны у Чехова; объяснение опирается на конкретные слова каждого результата, а не на название пьесы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-russian-result-8-013"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-exact-fraction-multistep",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Вычисли точно: ((−5/12 + 7/18) ÷ (−1/9)) − 3/8. Запиши промежуточный результат после сложения и поясни, как выполнил деление на отрицательную дробь.",
+      "rubric": [
+        "Сложение сведено к общему знаменателю или выполнено равноценным точным способом.",
+        "При делении соблюдены знак и правило работы с дробями. Итог записан точно, без округления."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-rational-arithmetic"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-radical-product-and-quotient",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Вычисли точно (√18 − √8)/√2 + √3·√12. Покажи, как упростил корни, и объясни, почему выполняемое деление допустимо.",
+      "rubric": [
+        "Действия с корнями выполнены в действительных числах и объяснены; учтено, что знаменатель ненулевой.",
+        "Получен точный итог и записаны промежуточные преобразования."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-real-arithmetic"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-sum-round-to-hundredth",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Найди √70 + 14/9 с округлением до сотых. Можно использовать калькулятор. Сохрани достаточно цифр до окончательного округления и объясни, почему промежуточное округление не меняет ответ.",
+      "rubric": [
+        "Показаны точность промежуточных значений или подходящие верхняя и нижняя оценки.",
+        "Итог округлён до сотых; пояснение позволяет исключить переход через границу округления."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-approximation-rounding"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-two-directions-scientific-notation",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Запиши 0,0000725 в стандартном виде a·10ⁿ с 1 ≤ a < 10. Число 3,06·10⁶, наоборот, запиши обычной десятичной записью. Объясни знаки показателей или сдвиги запятой.",
+      "rubric": [
+        "Коэффициент стандартного вида удовлетворяет заданному интервалу; показатель выбран со знаком.",
+        "Вторая запись точно восстановлена. Направление сдвигов объяснено, а не только указаны ответы."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-scientific-notation"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-tiny-lengths-representation-ratio",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.1",
+      "kind": "written",
+      "prompt": "Два размера равны 0,000000048 м и 0,00000012 м. Выбери удобную общую форму записи для короткой подписи к учебному рисунку и сравни, во сколько раз больший размер больше меньшего. Допустимы метры в стандартном виде или нанометры (1 нм = 10⁻⁹ м); объясни выбор.",
+      "rubric": [
+        "Оба размера представлены в одной согласованной форме, сохранены значения и единицы.",
+        "Обосновано, чем форма помогает чтению или сравнению; отношение рассчитано в согласованных единицах."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-choose-number-form"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-trig-domain-cancellation",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Упрости (1 − cos²x)/(sin x·cos x). Запиши условия, при которых верно преобразование; объясни, можно ли после сокращения включить в исходную область определения все точки, где новая запись имеет смысл.",
+      "rubric": [
+        "Из исходного знаменателя получены все ограничения. Их можно записать через ненулевые множители или эквивалентное множество.",
+        "Использовано подходящее тригонометрическое тождество и допустимое сокращение; отличены области исходной и сокращённой записей."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-transform-trigonometric-expression"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-polynomial-square-and-product",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Преобразуй (2x − 3)² − (x − 4)(3x + 2) в многочлен стандартного вида. Проверь совпадение исходной и новой записей при x = 2. Объясни, почему одна числовая проверка не заменяет преобразование.",
+      "rubric": [
+        "Оба произведения раскрыты с учётом знака вычитания, подобные члены приведены.",
+        "Числовая проверка выполнена в обеих записях, объяснена её роль."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-transform-integer-expression"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-rational-identity-with-holes",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Упрости произведение [(x²−9)/(x²−3x)]·[x/(x+3)]. Найди исходную область определения и объясни, распространяется ли полученная формула на исключённые точки.",
+      "rubric": [
+        "Установлены ограничения обоих знаменателей до сокращений; использовано подходящее разложение.",
+        "Получено упрощённое выражение и сохранена область применимости исходной записи."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-transform-rational-expression"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-product-region-weak-sign",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Реши (x−1)(x+4) ≤ 0. Обоснуй знак произведения на каждом промежутке между нулями и отдельно объясни, что происходит в крайних точках.",
+      "rubric": [
+        "Найдены все нули и верные знаки на областях, разделённых ими. Возможна таблица знаков или другой точный аргумент.",
+        "Нестрогий знак правильно обработан; множество решений записано явно."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-solve-integer-inequality"
+      ]
+    },
+    {
+      "id": "g10-mathematics-practice-3047-cancellation-excludes-only-root",
+      "subject": "mathematics",
+      "grade": 10,
+      "level": "basic",
+      "section": "111.7.4.1.2",
+      "kind": "written",
+      "prompt": "Реши (x+3)/(x−2) = 2 + 5/(x−2). Сначала укажи допустимые значения x. Объясни, как проверка области влияет на ответ.",
+      "rubric": [
+        "Записано ограничение исходного знаменателя; избавление от знаменателя корректно на этой области.",
+        "Кандидат проверен по исходному ограничению; ответ учитывает, существует ли допустимое решение."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g10-math-algebra-result-solve-rational-equation"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-angle-tangent-radius",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.2.5",
+      "kind": "proof",
+      "prompt": "Дан угол AOB величиной 60° и отрезок длины r>0. Опиши построение циркулем и линейкой центра окружности радиуса r внутри угла, касающейся обоих его лучей. Докажи, что окружность действительно касается именно лучей и что внутри угла другого такого центра нет. Выполнять точный чертёж не требуется.",
+      "rubric": [
+        "Дано выполнимое построение с заданным радиусом, включая однозначный выбор точки или линии внутри угла.",
+        "Доказаны касания именно на лучах, а не только на их продолжениях, и единственность центра внутри угла."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-content-inscribed-angle-circle-center"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-reverse-base-correspondence",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "На противоположных сторонах от прямой PQ взяты точки R и S. Известно, что ∠RPQ=∠SQP и ∠RQP=∠SPQ. Докажи равенство треугольников PQR и QPS в нужном порядке. Запиши, какой стороне первого соответствует QR и почему.",
+      "rubric": [
+        "Указаны равные углы и соответствующая сторона между ними; назван применимый признак и соблюдён порядок вершин.",
+        "Соответствие для стороны QR получено из установленного соответствия вершин."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-congruence-triangles"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-median-altitude-converse",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "В треугольнике ABC точка D лежит внутри стороны BC. Известно, что BD=DC и AD⊥BC. Докажи, что треугольник ABC равнобедренный, и укажи равные стороны.",
+      "rubric": [
+        "Использованы обе данные о точке D; промежуточный шаг обоснован подходящим признаком или равносильным фактом.",
+        "Указаны и доказаны равные стороны исходного треугольника, без предположения равнобедренности."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-isosceles-criteria"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-two-right-midpoints",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Точки C и D лежат по разные стороны прямой AB. Углы ACB и ADB прямые, M — середина AB. Докажи, что AC, BC, AD и BD не обязаны быть равны, но все четыре точки A, B, C и D лежат на одной окружности. Для первой части достаточно одного обоснованного примера.",
+      "rubric": [
+        "Равенство расстояний от одного установленного центра до всех четырёх точек получено из данных с опорой на геометрическую теорему.",
+        "Приведён возможный пример с неравными длинами, выполнены условия расположения и прямых углов; окружность обоснована без предположения её существования."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-theorem-reasoning"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-interior-angle-parameter",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Прямые a и b пересекают секущую t в разных точках. Два внутренних односторонних угла между a, b и t равны (3x+15)° и (2x+40)°. При каком x прямые a и b параллельны? Докажи и необходимость, и достаточность найденного значения.",
+      "rubric": [
+        "Применено правильное угловое отношение, уравнение решено и углы допустимы.",
+        "Различены необходимость по свойству параллельных прямых и достаточность по обратному признаку."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-parallel-by-transversal"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-locus-two-shared-centers",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Две окружности с разными центрами P и Q пересекаются в двух разных точках A и B. Докажи, что прямая PQ является серединным перпендикуляром к AB. Затем докажи обратное утверждение: любая точка X прямой PQ может быть центром окружности, проходящей через A и B. Не используй готовую теорему об общей хорде.",
+      "rubric": [
+        "Из равенства подходящих расстояний доказано принадлежание обеих точек P и Q нужному геометрическому месту; обоснован переход от точек к прямой.",
+        "Обратное утверждение получено нужным направлением свойства ГМТ; описана окружность, в том числе оправдан положительный радиус."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-locus-reasoning"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-concurrence-including-obtuse",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Докажи, что у любого невырожденного треугольника ABC три серединных перпендикуляра к сторонам имеют ровно одну общую точку. В доказательстве не ссылайся на готовую теорему об их пересечении и не предполагай, что точка находится внутри треугольника. Сначала обоснуй, что первые две вспомогательные прямые пересекаются.",
+      "rubric": [
+        "Существование единственного пересечения двух выбранных серединных перпендикуляров обосновано для любого невырожденного треугольника.",
+        "Доказано, почему эта же точка принадлежит третьему перпендикуляру; явно объяснена единственность общей точки."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-perpendicular-bisector-concurrence-proof"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-equal-tangent-and-center-line",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "Из внешней точки S проведены две касательные к окружности с центром O, точки касания — A и B. Докажи равенство SA и SB, не пользуясь готовой теоремой об отрезках касательных. Затем докажи, что прямая SO проходит через середину AB.",
+      "rubric": [
+        "Доказано равенство отрезков касательных на основе данных и свойств касания, без ссылки на доказываемую теорему.",
+        "Отдельным аргументом доказано прохождение SO через середину AB; указаны необходимые равенства."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-same-point-tangent-proof"
+      ]
+    },
+    {
+      "id": "g7-mathematics-advanced-practice-3047-strict-and-degenerate-route",
+      "subject": "mathematics",
+      "grade": 7,
+      "level": "advanced",
+      "section": "147.5.5.1",
+      "kind": "proof",
+      "prompt": "В парке путь идёт от A через B к C, где AB=5 м и BC=8 м. Точки считаются расположенными на плоскости, а длины участков — прямыми расстояниями. Точка A не лежит на прямой BC. Докажи 3 м < AC < 13 м. Могло бы AC стать равным 3 м или 13 м, если разрешить коллинеарность? Для каждого случая назови, какая точка тогда между двумя другими, и объясни почему.",
+      "rubric": [
+        "Обе строгие границы доказаны, указано, почему неравенства строгие в данном расположении.",
+        "Для обеих достижимых границ описан и объяснён верный порядок коллинеарных точек; не смешано сложение и вычитание длин."
+      ],
+      "verification": "rubric",
+      "requires_regional_edition": false,
+      "candidate_requirements": [
+        "g7-math-advanced-geometry-result-geometry-inequality-proof"
+      ]
     }
   ]
 }
