@@ -30,6 +30,7 @@ MEDIA_TYPES = {
     "senior-physics-wien-normalised.svg": "image/svg+xml",
     "vermeer-milkmaid-sk-a-2344.jpg": "image/jpeg",
     "siberia-rivers-lakes-relief.jpg": "image/jpeg",
+    "columbus-gama-first-voyages.svg": "image/svg+xml",
     "lugh-school-locality-plan.svg": "image/svg+xml",
     "physics2599-orbit.svg": "image/svg+xml",
     "physics2599-oscillograms.svg": "image/svg+xml",

@@ -1,0 +1,31 @@
+{
+  "artifact": "g5-geography-practice-next-map-compare-first-columbus-gama-voyages",
+  "artifact_sha256": "5aa3af53f0f311d46cecb6ff5c2135f7fce5b81d8bf4415906f9a162ad27bd23",
+  "section": "152.8.3",
+  "requirement": "g5-geo-result-route-compare",
+  "physical_pdf_pages": [
+    4881,
+    4881
+  ],
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+  "review_notes": "PDF33 физ. 4881 §152.8.3: два исторических маршрута действительно читаются и сравниваются по заданному признаку — пересечению экватора. Независимо сверены точный ученический draft, редакторская модель, shipped SVG, prompt-хэш, MIME/manifest pin и фильтр TypeScript в checkout; прямые backend matching/response и TS tests прошли, готовый Vue-бандл содержит точную пару. Реальный HTTP на изолированной локальной PostgreSQL, включая несовпадение назначения и отзыв ссылки, выполнен root и подтверждён переданным точным журналом; это не подтверждение production deployment.",
+  "model_sha256": "dda8d8c24ce7525f340f26610306c5e483fc9a1249730a31e7fa2071ae4b6bbd",
+  "prompt_sha256": "4be3805a22706969824e56ad4a7e09dc190fa638beafc8e90a0f1d44fbadd7fd",
+  "asset_sha256": {
+    "columbus-gama-first-voyages.svg": "9e8f8962f1956a8d49d069b6c1c768dbda4bbd9fd4df9101825c4a739db5a20a"
+  },
+  "model_answer": "По рыжей линии: Палос → Канарские острова → район Багамских островов. Все три ориентира севернее экватора; эта часть плавания Колумба его не пересекала. По синему пунктиру: Лиссабон → острова Зелёного Мыса → мыс Доброй Надежды → Малинди → район Каликута. Острова Зелёного Мыса севернее экватора, а мыс Доброй Надежды южнее. Значит, по одному и тому же признаку маршруты различаются: Колумб не пересёк экватор на показанном отрезке, Васко да Гама пересёк.",
+  "dataset": {
+    "source": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip",
+    "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+    "license": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "independent_rebuild": true
+  },
+  "historical_sources_verified": [
+    "https://exhibits.museogalileo.it/waldseemuller/ewal.php?c%5B%5D=56241",
+    "https://www.floridamuseum.ufl.edu/caribarch/education/columbus/",
+    "https://www.loc.gov/item/2021667835",
+    "https://exploration.marinersmuseum.org/subject/vasco-da-gama/"
+  ],
+  "runtime_status": "exact isolated local staging PASS; no release claimed"
+}

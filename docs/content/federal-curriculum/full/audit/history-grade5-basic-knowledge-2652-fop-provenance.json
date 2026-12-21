@@ -1,0 +1,545 @@
+{
+  "scope": "Независимые проверки точных вопросов и карточек. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-history-fop-2652-disciplines",
+      "requirement": "g5-hist-content-disciplines",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.1",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4699,
+          4699
+        ]
+      },
+      "physical_pdf_pages": [
+        4699,
+        4699
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4699",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Smithsonian Human Origins Program: archaeological remains and human fossils",
+          "url": "https://humanorigins.si.edu/education/introduction-human-evolution",
+          "locator": "древние орудия, ископаемые кости и исследовательские задачи"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "01b766f40a90b41e087d4a03b9105b52e8f35a2d4644038661792f4536019b06",
+      "review_notes": "Орудие как материальный след деятельности и ископаемая челюсть как материал для изучения строения и эволюции — корректное разграничение основной исследовательской задачи, не взаимоисключающих профессий.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 0,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-hearth-everyday",
+      "requirement": "g5-hist-content-fire",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Smithsonian Human Origins Program: Hearths & Shelters",
+          "url": "https://humanorigins.si.edu/evidence/behavior/hearths-shelters",
+          "locator": "бытовые функции очага и укрытий"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "aa855da3e5b2ed4ecd7a359f9a105a59e4981fd666780a9a984a20111be51a0a",
+      "review_notes": "Центральная мысль — приготовление пищи и обогрев, а не только свет; общий очаг мог быть местом совместной трапезы. В вопросе неестественно «в стоянке»; желательно «на стоянке» в следующей правке, смысл и единственный ключ не меняются.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 1,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-shelter-and-scraper",
+      "requirement": "g5-hist-content-households",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Smithsonian Human Origins Program: Hearths & Shelters",
+          "url": "https://humanorigins.si.edu/evidence/behavior/hearths-shelters",
+          "locator": "бытовые функции очага и укрытий"
+        },
+        {
+          "title": "Smithsonian Human Origins Program: Middle Stone Age Tools",
+          "url": "https://humanorigins.si.edu/evidence/behavior/stone-tools/middle-stone-age-tools",
+          "locator": "назначение скребков и обработка шкур"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "293a19b12f8b30ee85c64955e553966afa39cacc0b0b9926b4059f70991ecb32",
+      "review_notes": "Две функции действительно различены: защита от непогоды и обработка шкур. Речь об учебной реконструкции, а не о назначении произвольной отдельной находки.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 2,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-species-emergence",
+      "requirement": "g5-hist-content-homo-sapiens",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.2",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Smithsonian Human Origins Program: Homo sapiens",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+          "locator": "появление нашего вида в Африке около 300 тысяч лет назад"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "40398c9d2fdac102754686a4e84f074add869e0b0e8cb947b270fa3f7844d16c",
+      "review_notes": "Вид Homo sapiens не тождествен всем древнейшим людям; около 300 тыс. лет в Африке по Smithsonian. Ключ корректно сравнивает с более поздними земледелием и городами.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 3,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-wheel-exchange",
+      "requirement": "g5-hist-content-wheel",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.2",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Museo Galileo: The Sumerian Wheel",
+          "url": "https://mostre.museogalileo.it/motus/en/01-ruota-sumeri-2-en",
+          "locator": "колёса и колёсный транспорт по материалам из Ура; хозяйственная связь в задании — условный вывод"
+        },
+        {
+          "title": "Penn Museum: Model, wheel from Ur",
+          "url": "https://collections.penn.museum/collections/object/169614",
+          "locator": "музейный каталог модели колеса как свидетельства технологии, не данные о товарообороте"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "6925de56ef7a70ac0b943ee73b3dcd08f25b8cbaaf70c698669e1fe6ce6906c2",
+      "review_notes": "Музейная модель из Ура подтверждает свидетельство технологии, не размеры торговли. Эффект доставки груза сформулирован как вывод при пригодной дороге. Неверные варианты довольно лёгкие, но ключ однозначен.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 0,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-pharaoh-vizier-scribe",
+      "requirement": "g5-hist-content-egypt-government",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.2",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Australian Museum: New Kingdom Egypt",
+          "url": "https://media.australian.museum/media/dd/documents/New_Kingdom_Egypt_society_during_the_Ramesside_period.dc2bb8f.pdf#page=4",
+          "locator": "роль визиря, ссылки на надпись о должности визиря Рехмира"
+        },
+        {
+          "title": "Bristol Museums: Ancient Egyptian jobs",
+          "url": "https://museums.bristol.gov.uk/narratives.php?irn=4118",
+          "locator": "фараон, визирь, писцы; храмовые обязанности и подношения"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "0e5a73730bc726c5b1efc3d2ae52f1a3351d28729e2da3395eade850792b865b",
+      "review_notes": "Фараон, высший сановник и писец заданы в условной цепочке, а не как исчерпывающая модель всей администрации; роли соответствуют музейным данным.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 1,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-temple-god-priest",
+      "requirement": "g5-hist-content-egypt-religion",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.2",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          4700,
+          4700
+        ]
+      },
+      "physical_pdf_pages": [
+        4700,
+        4700
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4700",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Bristol Museums: Ancient Egyptian jobs",
+          "url": "https://museums.bristol.gov.uk/narratives.php?irn=4118",
+          "locator": "фараон, визирь, писцы; храмовые обязанности и подношения"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "3abd28c35e2736f162b071ac94539cfab07ffb497100b0c07c62fff09d4ca589",
+      "review_notes": "Подношения и обслуживание культового изображения относятся к почитанию божества; связь с жрецами подтверждается Bristol и документированной музейной публикацией UCL о повседневном культе.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 2,
+      "additional_sources": [
+        "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/dailycult.html"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2652-night-fields-diagnosis",
+      "requirement": "g5-hist-content-egypt-knowledge",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.2",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.2",
+        "paragraph_index": 11,
+        "pdf_pages": [
+          4701,
+          4701
+        ]
+      },
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "The Metropolitan Museum of Art: Telling Time in Ancient Egypt",
+          "url": "https://www.metmuseum.org/pt/essays/telling-time-in-ancient-egypt",
+          "locator": "группы звёзд и счёт ночного времени"
+        },
+        {
+          "title": "British Museum: Rhind Mathematical Papyrus",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=144",
+          "locator": "задачи на вычисление площадей, EA10057–58"
+        },
+        {
+          "title": "New York Academy of Medicine: Edwin Smith Surgical Papyrus",
+          "url": "https://nyam.org/library-resources/library-collections/edwin-smith-surgical-papyrus/",
+          "locator": "осмотр, диагноз и медицинская структура записей"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "72789f3e667d3909d217e2e919db87bdf446f71f845d80b58c8ddf6f213c18e1",
+      "review_notes": "Три функции проверяются отдельно в одном выборе: звёзды и ночное время, площадь, осмотр и распознавание повреждений. Карточка не выдаёт исторические сведения за медицинские инструкции.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 3,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-king-status-fee",
+      "requirement": "g5-hist-content-hammurabi",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.3",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.3",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4701,
+          4701
+        ]
+      },
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Musée du Louvre: The Code of Hammurabi",
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+          "locator": "царская стела и сборник правовых решений; пример правовых различий"
+        },
+        {
+          "title": "ISAC, University of Chicago: Laws of Hammurabi",
+          "url": "https://isac-idb-static.uchicago.edu/multimedia/16219/saoc68.pdf#page=238",
+          "locator": "§§215–217, размер платы в зависимости от статуса пациента"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "79e496799ccdf7f587fcd389c8e62edba925a97ec01660cf9c763c08d9028809",
+      "review_notes": "Лувр идентифицирует царскую стелу; ISAC на физ. с. 238 §§215–217 подтверждает различные ставки за успешное сходное лечение. Вывод ограничен конкретными статьями.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 0,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-satrap-tax-center",
+      "requirement": "g5-hist-content-achaemenid-government",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.5",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.5",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4701,
+          4701
+        ]
+      },
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "Encyclopaedia Iranica: Achaemenid Satrapies",
+          "url": "https://www.iranicaonline.org/articles/achaemenid-satrapies/",
+          "locator": "организация территорий, местная бюрократия, сбор и отправка налогов"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "69a06a3efa951257caabb2a5a1eb1dc3c60f5803a2f1d7c8b3ddb30b51ff8dfc",
+      "review_notes": "Региональный наместник и поступление налогов выражают связь центра и территории, а не независимость области; не утверждается одинаковость налоговой практики всех областей.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 1,
+      "additional_sources": [
+        "https://www.iranicaonline.org/articles/achaemenid-dynasty/achaemenid-dynasty-ii-the-empire/"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2652-citadel-palace-tablets",
+      "requirement": "g5-hist-content-mycenaeans",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.7.1",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.7.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4702,
+          4702
+        ]
+      },
+      "physical_pdf_pages": [
+        4702,
+        4702
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "National Archaeological Museum, Athens: Mycenaean Antiquities",
+          "url": "https://www.namuseum.gr/en/collection/syllogi-mykinaikon-archaiotiton/",
+          "locator": "Микены и Тиринф как дворцовые центры, линейное письмо Б, архивы"
+        },
+        {
+          "title": "UNESCO World Heritage Centre: Mycenae and Tiryns",
+          "url": "https://whc.unesco.org/en/list/941/",
+          "locator": "археологические комплексы, дворцовое управление"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "24f7537ddd9d91980916a4885895e5e814c265a100c0a525ca08ab994b8b3a44",
+      "review_notes": "ЮНЕСКО описывает дворцовые центры, профильный музей документирует линейное письмо Б и административный учёт. Пара осторожно относит таблички к культуре и выводит локальные центры, не единое государство.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 3,
+      "additional_sources": []
+    },
+    {
+      "artifact": "g5-history-fop-2652-alexandria-serapis",
+      "requirement": "g5-hist-content-hellenistic-culture",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.7.4",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.7.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          4703,
+          4703
+        ]
+      },
+      "physical_pdf_pages": [
+        4703,
+        4703
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "UCL Petrie Museum: Head of Serapis",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/memphis/uc50470.html",
+          "locator": "греко-египетский культ Сераписа, святилище в Александрии"
+        },
+        {
+          "title": "Bibliotheca Alexandrina, Antiquities Museum: Headless statue of Serapis",
+          "url": "https://antiquities.bibalex.org/collection/Detail.aspx?a=247&lang=en",
+          "locator": "культ эпохи Птолемеев и греческая форма изображения"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "9cb0add6d244686506232eee94aa222a27a81b6527a3a2c5c2e9dd47ac5e74c9",
+      "review_notes": "Египетские религиозные традиции и греческая иконография соединены в одном конкретном культе. Уточнение места подтверждается UCL (Серапеум) и Bibliotheca Alexandrina.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 0,
+      "additional_sources": [
+        "https://www.bibalex.org/alexmed/Projects/Details.aspx?ID=5036d643-6d40-4c7f-a189-e7a2331101ca"
+      ]
+    },
+    {
+      "artifact": "g5-history-fop-2652-etruscan-roman-ties",
+      "requirement": "g5-hist-content-etruscan-heritage",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "section": "150.3.3.8.1",
+      "area": "content",
+      "kind": "knowledge",
+      "locator": {
+        "reference": "150.3.3.8.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4703,
+          4703
+        ]
+      },
+      "physical_pdf_pages": [
+        4703,
+        4703
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+      "file": "drafts/history-grade5-basic-knowledge-2652.json",
+      "fact_sources": [
+        {
+          "title": "The Metropolitan Museum of Art: Roman Art, a Resource for Educators",
+          "url": "https://www.metmuseum.org/zh/-/media/files/learn/for-educators/publications-for-educators/roman.pdf#page=25",
+          "locator": "раздел об этрусском влиянии на храмы и религиозные обряды Рима"
+        }
+      ],
+      "verification": "independent-check",
+      "artifact_sha256": "003d51e29ef995457127d49c9fe827d37acc46d1cf4a35f81f47b3cbca2c2649",
+      "review_notes": "Каталог Met подтверждает оба примера: храмовая архитектура и восприятие отдельных этрусских обрядов. Не утверждается, что это единственные влияния или что этрусским был весь быт.",
+      "verdict": "PASS",
+      "fop_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "checked_correct_index": 1,
+      "additional_sources": []
+    }
+  ]
+}

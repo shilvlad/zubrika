@@ -119,6 +119,159 @@
         "Сумма 8+10+12+6+8=44, делим на 5.",
         "(10+7)/2=8,5 даёт одинаковый вес каждой группе, а не каждому участнику. Взвешивание (3·10+2·7)/5=8,8."
       ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-negative-mixed-values",
+      "artifact_sha256": "395956c90bf48e7c389ad8ebb13f05664cd08b27abded0befdf8f07a634761f2",
+      "section": "147.4.5.2.1",
+      "requirement": "g8-math-advanced-algebra-result-real-compare",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "review_notes": "64/9>7>6,9696. Положительные модули сначала упорядочены, затем отрицательные явно записаны в обратном порядке: −8/3<−√7<−2,64. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "46d5f8824b4470ca4c0ab700f236a32bb1766e2a3c5154163d1c93726afcffa5",
+      "worked_solution": [
+        "У всех модулей положительные значения. Поскольку (8/3)²=64/9>7 и (2,64)²=6,9696<7, имеем 8/3>√7>2,64.",
+        "При смене знаков порядок обращается: −8/3<−√7<−2,64."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-square-root-value-cancellation",
+      "artifact_sha256": "cd5b5cde5ce6a47518e7e29a4138474a2fdd9384207b0d298edfd465d6b91d8e",
+      "section": "147.4.5.2.1",
+      "requirement": "g8-math-advanced-algebra-result-real-computation",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "review_notes": "12=4·3, 27=9·3; для неотрицательных множителей вынесены 2 и 3. После 6√3−3√3−3/2 получено 3√3−3/2. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "ba56e178f7101c9728a4c03ac0109bb4f6a7462c6151abb6fc827a062c429e68",
+      "worked_solution": [
+        "Числа под корнями раскладываются так: 12=4·3, 27=9·3. Для неотрицательных множителей корень произведения равен произведению корней, поэтому √12=2√3, а √27=3√3.",
+        "Так как (√3)²=3, значение выражения равно 3·2√3−3√3−3/2=3√3−3/2."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-missing-normalizing-factor",
+      "artifact_sha256": "0e3f242dd1f4ee96b8f075f63cf66104ae96c1d4956ddba5adbde217cd49a438",
+      "section": "147.4.5.2.2",
+      "requirement": "g8-math-advanced-algebra-result-rational-fraction-property",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "review_notes": "Новая дробь выписана целиком; эквивалентность требует t≠2,−5. При −5 исходное значение 4/7, а новая запись не определена. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "3700c94ebf4431a0f6ae3eb40ca0ae70a72dfd5df1c5766f27e96ad38d7d55b6",
+      "worked_solution": [
+        "Новая дробь: (t+1)(t+5)/[(t−2)(t+5)]. Она равна исходной при t≠2 и t≠−5: домножение допустимо лишь на ненулевой множитель t+5, а исходный знаменатель тоже должен быть ненулевым.",
+        "При t=−5 исходная дробь равна (−4)/(−7)=4/7, но новая дробь не определена, поскольку её знаменатель равен нулю."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-overlapping-factors",
+      "artifact_sha256": "8ea759d196b3691ab4e657b247f34af68cb68904f8397c3e87c0e1bec58545f1",
+      "section": "147.4.5.2.2",
+      "requirement": "g8-math-advanced-algebra-result-fractions-common-denominator",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "review_notes": "Оба знаменателя разложены; минимальный общий x(x−1)(x+1), числители 2x и (x+4)(x−1). В обеих записях ОДЗ ℝ∖{−1,0,1}. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "26f3eefcbead23732b7e326713bb45a3e0aa91645e8c2337198ab439187782f1",
+      "worked_solution": [
+        "Исходные знаменатели: (x−1)(x+1) и x(x+1). ОДЗ исходной пары: x∈ℝ∖{−1, 0, 1}. Наименьший общий знаменатель — x(x−1)(x+1).",
+        "Домножаем первую дробь на x/x, вторую на (x−1)/(x−1). Получаем 2x/[x(x−1)(x+1)] и (x+4)(x−1)/[x(x−1)(x+1)]. ОДЗ преобразованной пары та же: x∈ℝ∖{−1, 0, 1}."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-radical-denominator-strict",
+      "artifact_sha256": "138eb0b9726c24fbb3ff6d2f8fe9a9a64bb5cdfa59ebfcf418b3cf0eecead4b3",
+      "section": "147.4.5.2.2",
+      "requirement": "g8-math-advanced-algebra-result-radical-domain",
+      "physical_pdf_pages": [
+        4630,
+        4630
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4630",
+      "review_notes": "Строгое условие для знаменателя даёт (1;9/2]. При 1 первый корень √7 и знаменатель ноль; при 9/2 первый корень ноль, знаменатель √(7/2)>0. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "b1c8bd510ff0fe290388767c187166eb6b5141034519f9da7de64d4afc101d60",
+      "worked_solution": [
+        "Условия: 9−2x≥0 и x−1>0, потому что √(x−1) находится в знаменателе. Их пересечение — (1;9/2].",
+        "При x=1 первый корень √7 существует, но знаменатель √0=0, поэтому граница исключена. При x=9/2 первый корень √0=0, знаменатель √(7/2)>0, поэтому эта граница входит."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-centroid-two-different-medians",
+      "artifact_sha256": "25b9ba0fda1eb38ba9eae04d9d49853733925c951347ff105ce32aa797bc3b47",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-centroid",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "review_notes": "Соотношение 2 от вершины к 1 от середины явно разобрано на обеих медианах. AG=4,8, AM=7,2, GN=2,8, BN=8,4 см. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "0ccbdb263903677254f7521a29d564ed8551c67fafb1084584f9fd77765d4a9d",
+      "worked_solution": [
+        "Точка пересечения медиан делит каждую медиану на две части: от вершины до G — две доли, от G до середины противоположной стороны — одна. Значит AG:GM=BG:GN=2:1.",
+        "AG=2·2,4=4,8 см, AM=4,8+2,4=7,2 см; GN=5,6/2=2,8 см, BN=5,6+2,8=8,4 см."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-triangle-midline-vs-other-side",
+      "artifact_sha256": "5e3662d44014acc46622d6d582deaa29d5103efc5ba85dc28cf13a6a4d09daae",
+      "section": "147.5.5.2",
+      "requirement": "g8-math-advanced-geometry-result-triangle-midline",
+      "physical_pdf_pages": [
+        4639,
+        4639
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4639",
+      "review_notes": "PQ названа средней линией, параллельной LM. LM=2·4,7=9,4 см, KM=7,4 см, KQ=3,7 см. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "8a23810137d38a412ad04f6168601ebc299d9d6431059245ee203787c9b87245",
+      "worked_solution": [
+        "Точки P и Q — середины KL и KM, поэтому PQ — средняя линия треугольника KLM. Она параллельна LM и равна половине этой стороны; LM=2·4,7=9,4 см.",
+        "Значит, KM=LM−2,0=7,4 см. Точка Q — середина KM, так что KQ=7,4/2=3,7 см."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-two-bookmarks-ordered",
+      "artifact_sha256": "709efa46607b5febb15209d0dedce49749611ddd7b9dc7d849bc0d64f3ec1b94",
+      "section": "147.6.5.2",
+      "requirement": "g8-math-advanced-statistics-result-organized-enumeration",
+      "physical_pdf_pages": [
+        4644,
+        4644
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4644",
+      "review_notes": "Полный перебор по первым буквам: А1, А2, А3; Б1, Б2; В2, В3. Группы не пересекаются; именно Б3 и В1 исключены. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "7a745c534a9dc65d274e00f4af34266e91d20b84d1312de9b595c60d3005914b",
+      "worked_solution": [
+        "А: А1, А2, А3.\nБ: Б1, Б2.\nВ: В2, В3.",
+        "Каждая допустимая пара попадает ровно в одну группу по первой закладке. В каждой группе проверены все три кандидата из второй коробки, исключены только Б3 и В1; внутри групп повторов нет."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-advanced-practice-2652-nonuniform-desk-labels",
+      "artifact_sha256": "d23739597de63ac519834dfa5e61161738bfa3026b6e3118e650b70571da3839",
+      "section": "147.6.5.2",
+      "requirement": "g8-math-advanced-statistics-result-probability-elementary-outcomes",
+      "physical_pdf_pages": [
+        4644,
+        4644
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4644",
+      "review_notes": "P(Г)=1−0,12−0,28−0,35=0,25. Из несовместности P(Б или Г)=0,28+0,25=0,53. Отдельно исключено равновероятное деление двух на четыре. Ученический объект неизменен; перепроверена только модель и её хеш.",
+      "editorial_model_sha256": "b531f830c050e35b5439a7cbdee2fb1e8ba7c2cc398f59b4369bc646752e93f0",
+      "worked_solution": [
+        "Четыре взаимоисключающих выхода образуют полную группу, поэтому P(Г)=1−0,12−0,28−0,35=0,25.",
+        "Б и Г несовместимы, поэтому P(Б или Г)=0,28+0,25=0,53. Исходы не равновозможны, поэтому делить число подходящих выходов на общее число выходов нельзя."
+      ]
     }
   ]
 }

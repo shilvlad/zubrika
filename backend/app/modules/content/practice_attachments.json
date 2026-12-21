@@ -448,5 +448,14 @@
       "prompt_sha256": "35d578ee473e4b5f81645654a11fb3844cbc068ff508799bbef71de8442345ab",
       "editorial_asset_review_required": true
     }
-  ]
+  ],
+  "columbus-gama-first-voyages.svg": {
+    "id": "g5-geography-practice-next-map-compare-first-columbus-gama-voyages",
+    "subject": "geography",
+    "grade": 5,
+    "level": "basic",
+    "section": "152.8.3",
+    "prompt_sha256": "4be3805a22706969824e56ad4a7e09dc190fa638beafc8e90a0f1d44fbadd7fd",
+    "editorial_asset_review_required": true
+  }
 }

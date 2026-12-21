@@ -1,0 +1,274 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-russian-practice-written-2652-signboard-six-endings",
+      "artifact_sha256": "742e6b996a8018b6df8c44c7e91062d14002278b209c21198bd4d15f775382cd",
+      "section": "19.8.5.4",
+      "requirement": "g7-russian-content-adverb-prefix-series",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=36",
+      "review_notes": "Нормативно: издавна (из-, -а), досуха (до-, -а), справа (с-, -а); вправо (в-, -о), налево (на-, -о), заново (за-, -о). Сначала реконструкция, затем две группы и морфемы каждого слова. Утверждение узкое: лишь данные шесть наречий, не универсальная формула для любого слова с приставкой.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "a377a8b74d74779ad29d5b047f735da7170a6cfb39df77dc1b95ce9bec4c723c",
+      "model_answer": "-а: из-давн-а, до-сух-а, с-прав-а. -о: в-прав-о, на-лев-о, за-нов-о. Это конечные суффиксы этих наречий, не окончания."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-map-crossroads-conjunctions",
+      "artifact_sha256": "154ab9ac9867c9313c29418b6a2072641dec722f5540b0a4920415c57dcb64f2",
+      "section": "19.8.5.8",
+      "requirement": "g7-russian-content-compound-conjunction-spelling",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "review_notes": "Все три составных союза распознаны полностью: «потому что», «в то время как», «так как»; пишутся отдельными словами. Прописная в начале второй и третьей цитат допустима или при выписывании нормализуется. Скобки не раскрывают альтернативного значения, знаки не запрашиваются.",
+      "verified_fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/soyuz",
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/znaki-prepinaniya-v-slozhnopodchinennom-predlozhenii"
+      ],
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/soyuz"
+      ],
+      "editorial_model_sha256": "d386f52e780b9e92e5b9bfdb93323c2e69f2884b6ccf9e67fe8700a5458cbfbd",
+      "model_answer": "Потому что; в то время как; так как. Каждый союз состоит из нескольких слов, которые в этих примерах пишутся раздельно."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-locker-note-cross-class-ne",
+      "artifact_sha256": "fabcce301c2e47e37ce2d99518856989745d157c9eeba204b7549a36bcc56e5a",
+      "section": "19.8.5.9",
+      "requirement": "g7-russian-content-particle-ne-cross-class",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "review_notes": "Неширокий — прилагательное со значением «узкий» без противопоставления; не распечатали — глагол с частицей; не подписанный куратором — полное причастие с зависимым словом; не пять, а шесть — отрицание числительного. Все формы восстановлены и объяснены.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "3b8f9fc69c17ec6e5adcf847211ae07513e998b346137aa9f9a705466149ab5c",
+      "model_answer": "Неширокий проход: прилагательное, равно «узкий». Не распечатали: глагол с отрицательной частицей. Не подписанный куратором лист: причастие с зависимым словом «куратором». Не пять, а шесть листов: отрицается числительное и названо другое количество."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-library-swap-faithful-copy",
+      "artifact_sha256": "6b058a7eedb6b188ca2fa6b0215b1bdb4931ee80eab8c0611e75e0fe04e0cc94",
+      "section": "19.11.6.2",
+      "requirement": "g7-russian-result-2-029",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Пересчитан только видимый источник: 111 слов, 9 предложений, прямая реплика в кавычках. Образец побуквенно совпадает. Это собственно списывание с вычиткой, а не диктант или пересказ; требуемые 110–120 соблюдены.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "45572dcf7c102139854c4e867a11d69fd12f3a2bf1a12355046480482c361c8e",
+      "model_answer": "Утром школьный двор был ещё пуст. Ночной дождь оставил на скамейках капли, а возле крыльца темнела неглубокая лужа. Дежурная открыла дверь библиотеки и поставила у окна коробку с книгами для обмена. Рядом она прикрепила записку: «Выберите одну книгу и оставьте другую». К первому уроку в коробке появился сборник рассказов, а возле него лежала новая закладка. На перемене ребята долго рассматривали обложки, тихо спорили о любимых героях и советовали друг другу читать разные книги. После уроков дождь вернулся, но книги не намокли: коробку вовремя перенесли в вестибюль. Вечером дежурная пересчитала книги и записала в журнал, сколько новых изданий принесли. Она оставила на стойке чистый лист, чтобы завтра каждый мог написать короткий отзыв."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-message-to-display-curator",
+      "artifact_sha256": "2748ee1165f115f9f6e792efca38b54b4d19f3de02ccc26cdf81142f982d2372",
+      "section": "19.11.6.2",
+      "requirement": "g7-russian-result-2-032",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Образец из четырёх предложений: приветствие и обращение, сообщение о пропуске, ясный вопрос-разрешение на завтра, благодарность. Придуманных оправданий нет; форма «успел» соответствует сценарию, согласование возможно варьировать.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "1e3f14b0118cea262f47b03fd5ddde06c6997ef51b7eb4e2cc04e13af680715b",
+      "model_answer": "Здравствуйте, Анна Сергеевна! Я не успел забрать макет в назначенное время. Можно ли забрать его завтра? Спасибо!"
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-workbench-text-composition",
+      "artifact_sha256": "24df253d11617837a732b5aa8277a100ecdb785ce0fd6831a45c0bc18e4dac89",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-012",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Главная мысль — порядок экономит время; опоры: коробки с винтами, лотки и быстрый поиск, финальное противопоставление размера и порядка. Предлагаемые три функции не заменяют работу по соотнесению границ и деталей.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "ff30cc9c725b4a6327a5d7b5576908bb9b58d052deb5c4edbe8fe6030b3bceaf",
+      "model_answer": "Главная мысль: понятная организация деталей экономит время. Проблема: Миша перебирает коробки и не находит винты. Действие и результат: детали разложили по подписанным лоткам, винты находились сразу. Вывод: дело не в размере стола, а в порядке."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-six-sentence-courtyard-miniature",
+      "artifact_sha256": "2cea2257bb9f0f7c619254ac6d126b3cc6f525dfa330c42ecd467582ee9119c5",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-014",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Самостоятельная миниатюра из шести предложений: листья у крыльца → уборка во время перемены → проход очищен к звонку. События причинно связаны; модель не превращает заданный сюжет в обязательный ответ.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "d6866f7ca8c0acb3005e9d9b53c7f2cbd53a90b42e1546a3736b64f78159f88e",
+      "model_answer": "В начале перемены у двери лежали мокрые листья. На них скользили подошвы, и ребята обходили крыльцо по краю. Вера принесла метлу из подсобки. Мы смели листья в одну кучу, а дежурный забрал её в садовую тележку. Дорожка у двери стала чистой. Когда прозвенел звонок, класс вернулся по ней, не обходя ступеньки."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-simple-plan-bird-shelter",
+      "artifact_sha256": "0ff6a6e59d433c4b1c023636ea4ff5518dcfe70016de21263c82ebc18bf194ce",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-016",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Три отдельных пункта соответствуют абзацам: поломка, ремонт и корм, возвращение птиц и запись. Эквивалентные вопросительные заголовки равноправны, подпункты не нужны.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "2d727aae7fba945de128b169faac7c5ae09267326c563ba41ce14d4cc2d550de",
+      "model_answer": "1. Кормушка со сломанной крышей.\n2. Ремонт кормушки и подготовка корма.\n3. Возвращение синиц и запись наблюдения."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-cool-mug-step-scheme",
+      "artifact_sha256": "b91348a85a3f472b2490012aef42b595639f0bf16e0b3a3b7ba8069dbbe10bd8",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-025",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Текстовая схема действительно содержит общий начальный шаг и две стрелочные ветви с общим временем измерения. Явное указание «воды» в обеих ветвях сохраняет измеряемую величину, результат не придуман. Допустимо одно общее конечное окно вместо дублирования.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "4cb842696f62e70417f2c049bbdca01ef12e2f0784986520340ca5c978c82ebc",
+      "model_answer": "Одинаковые чашки и равные порции тёплой воды\n→ чашку А накрыли → через 10 минут измерили температуру воды.\n→ чашку Б оставили открытой → через 10 минут измерили температуру воды."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-notebook-exchange-table-report",
+      "artifact_sha256": "7aed1061a7ccbcc23a7d579930282a6a16f77886352effd366d512009bd25006",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-026",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Три строки исходной таблицы имеют явные колонки «принято» и «возвращено»; модель передаёт 8/6, 9/4, 7/7 четырьмя предложениями и выделяет максимум возвратов — среду. Причин нет; двусмысленности строки или столбца нет.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "257681b6fc179f15239fafe7031665a13355354e198f735e3b595ae51ae54e75",
+      "model_answer": "В понедельник приняли восемь тетрадей, а вернули шесть. Во вторник приняли девять и возвратили четыре. В среду приняли и вернули по семь тетрадей. Это наибольшее число возвратов за три дня."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-leather-pouch-morpheme-rule",
+      "artifact_sha256": "5004ccd21975d99da66ca70d6055890796694be6452ab7120983faddbb61ccb2",
+      "section": "19.11.6.5",
+      "requirement": "g7-russian-result-5-021",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Кож-ан-ый, кож-ан-ого — одна н является частью -ан-, не окончания и не корня. Норма отдельно подтверждает «кожаный» именно как отыменное прилагательное с -ан-.",
+      "verified_fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuatsii/dvojnye-soglasnye"
+      ],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "432f4e91f62173bbdb7efbdc7994d6a5886c4e0d409d8d8622f3e6b6c365d6c6",
+      "model_answer": "Кож-ан-ый; ср. кож-ан-ого. Н входит в суффикс -ан-, у которого в этом слове одна н."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-printed-poster-six-cases",
+      "artifact_sha256": "db8105e93025b1465640e6d77b703fa0204d43d75101f868b86d433bace44e65",
+      "section": "19.11.6.7",
+      "requirement": "g7-russian-result-7-009",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "review_notes": "Проверены все шесть форм. И. и В. совпадают у неодушевлённого «плакат»; творительный без предлога, предложный с «о». Согласование полного причастия выдержано во всех падежах.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "9c3d291f84cdfc08f8b808792e871e27b6e994234e6f1ad8d10ef19a07a6b5b2",
+      "model_answer": "И. напечатанный плакат; Р. напечатанного плаката; Д. напечатанному плакату; В. напечатанный плакат; Т. напечатанным плакатом; П. о напечатанном плакате."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-cat-notebook-sound-quote",
+      "artifact_sha256": "a4f2eb28ba6c3480973aa4ea25983d46c331c4278b45d2813af46bc988f3a85c",
+      "section": "19.8.5.10",
+      "requirement": "g7-russian-content-onomatopoeia-punctuation",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=37",
+      "review_notes": "Рубрика теперь нормативно пишет «невосклицательное предложение». Образец по-прежнему оформляет звук через двоеточие и кавычки; точка после закрывающих кавычек, как требуется в подводке к отдельной нейтральной реплике. Точный пункт ФОП33 и предметный атом прежние. Условие не изменилось.",
+      "verified_fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuatsii/znaki-pri-pryamoj-rechi"
+      ],
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoj-orfografii-i-punktuatsii/znaki-pri-pryamoj-rechi"
+      ],
+      "editorial_model_sha256": "84e7028d0ce10855ce56b7a61b26fc08bf5c9373554f975b090c1f8a371f623d",
+      "model_answer": "Кошка негромко мяукнула: «Мяу». Двоеточие вводит отдельно воспроизводимый звук, кавычки очерчивают его границы, обычная точка после кавычек завершает всю запись."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-frozen-window-still-life-description",
+      "artifact_sha256": "0e986bf5690039936a614edfda882b21a94bcc3179a1935677106a87acaa6fd7",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-013",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Ровно четыре предложения; переданы зимний подоконник, кувшин и белая чашка, сложенная синяя ткань слева, свет справа. Единственная добавленная зрительная деталь — освещённый край чашки; «стоят два предмета» повторяет уже заданные кувшин и чашку и не добавляет сведений. Точный пункт ФОП33 и предметный атом прежние. Условие не изменилось.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "234eb1b51915f2d1a940ca3a04c41541ca4d495083ba6030ec99d16484aafdc5",
+      "model_answer": "На зимнем подоконнике стоят два предмета. Один из них — глиняный кувшин, другой — белая чашка. Слева от посуды лежит сложенная синяя ткань. Свет из окна падает справа и выделяет край чашки."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-hallway-metaphor-in-own-text",
+      "artifact_sha256": "5873af7a7febe5c337aa4035a00becb15e99be5a0f16a568f1bdfdce9ff9a5ab",
+      "section": "19.11.6.5",
+      "requirement": "g7-russian-result-5-024",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "«Коридор стал рекой» — самостоятельная метафора; второе предложение буквально называет учеников из трёх кабинетов и их движение к лестнице, без второго переноса. Отдельное пояснение точно называет перенос признака течения на совместное движение. Точный пункт ФОП33 и предметный атом прежние. Условие не изменилось.",
+      "verified_fact_sources": [],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "4c2031be4b96354482dd6e835a83908fc87cf0727580a610b742abe8a5b7ace0",
+      "model_answer": "Коридор стал рекой. Ученики из трёх кабинетов одновременно шли к лестнице, почти не оставляя свободного места. Метафора «коридор стал рекой»: движение множества людей в одном направлении уподоблено течению реки."
+    },
+    {
+      "artifact": "g7-russian-practice-written-2652-note-unnoticed-gerund-spelling",
+      "artifact_sha256": "d4aeb0a2652876c36dc496e87463b2aeaa9abd88ed5e1ec2e386c89cdb503f7d",
+      "section": "19.11.6.8",
+      "requirement": "g7-russian-result-8-007",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "review_notes": "Образец и критерий теперь содержат правило раздельного написания не с деепричастиями с оговоркой «как правило» и применение: «заметив» употребляется самостоятельно, не — отрицательная частица. Верны инфинитив заметить и основа замети- перед -в. Точный пункт ФОП33 и предметный атом прежние. Условие не изменилось.",
+      "verified_fact_sources": [
+        "https://gramota.ru/spravka/vopros/240498"
+      ],
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "17cdc85711fa1dae21adf98dd36815b9355de9525c4288b485b5869f29da8932",
+      "model_answer": "Не заметив. От заметить: замети- + -в, поэтому перед -в пишется и. Не с деепричастиями, как правило, пишется раздельно. «Заметив» употребляется без не; здесь не — отрицательная частица, поэтому пишем её отдельно."
+    }
+  ]
+}

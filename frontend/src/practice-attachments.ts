@@ -50,6 +50,7 @@ const files=[
   ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-determine-clockwise-azimuth-to-k", "Скачать учебный план местности (SVG)"],
   ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-follow-elevation-up-the-hill", "Скачать учебный план местности (SVG)"],
   ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-read-three-plan-symbols", "Скачать учебный план местности (SVG)"],
+  ["columbus-gama-first-voyages.svg", "g5-geography-practice-next-map-compare-first-columbus-gama-voyages", "Скачать карту первых путешествий Колумба и Васко да Гамы (SVG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
