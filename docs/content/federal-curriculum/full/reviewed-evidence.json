@@ -24494,5 +24494,47 @@
     "artifact_sha256": "4b834e063bc94a613a337245b71285d2175ee8319a35f800fc74e7e354ab168f",
     "review_notes": "ФОП PDF34 физ. с. 2863, §121.5.6.8. Официальные статьи UNESCO 4, 6, 11 подтверждают роли, согласие и суверенитет. Ученик выделяет смысловые части и связывает уровни, а не переписывает три фразы.",
     "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 7,
+    "level": "basic",
+    "section": "153.3.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-physics-practice-1643-rolling-lengths-hypothesis",
+    "requirement": "g7-phy-basic-c-153-3-1-method-and-model",
+    "artifact_sha256": "f25cb88d56af7bd5c065ceea5621df306caa76baec850040d537af58291630ee",
+    "review_notes": "Обе траектории начинаются у линии въезда и заканчиваются полной остановкой до края коврика: 32 и 60 см меньше 90 см. Контроли включают скорость, наклон, ту же машинку и длину; гипотеза не выдаётся за установленную причину. Следствие точечной модели названо; только план и готовая запись.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 7,
+    "level": "basic",
+    "section": "153.3.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-physics-practice-1643-shape-volume-water",
+    "requirement": "g7-phy-basic-c-153-3-2-particle-interaction-states",
+    "artifact_sha256": "0fce02d41b0578d2af0a454358f956824382945288488ed0ffd56dbfb7fd649a",
+    "review_notes": "Различены удержание частиц вблизи равновесных положений, близость и подвижность в жидкости и преимущественно столкновительное взаимодействие в разрежённом газе. При неизменной массе лёд имеет 100/109≈0,917 плотности воды, что связано с более открытой структурой, а не изменением размеров молекул.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 8,
+    "level": "basic",
+    "section": "153.4.2.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g8-physics-practice-1643-virtual-input-output",
+    "requirement": "g8-phy-basic-c-153-4-2-1-demo-motor-vs-generator",
+    "artifact_sha256": "1f06e3c75b7a022e55f61fc1b7c6a17d033d0b5d501f1201c04d943c7e1755fb",
+    "review_notes": "В А наличие поля до тока и движение проводников лишь при токе отличают действие поля на проводник от одного присутствия поля; преобразование электрической энергии в механическую. В Б зарегистрированное изменение потока и ток при замкнутой нагрузке связывают индукцию с механической работой привода. Только предоставленные записи, без сборки, режима, настройки или реальных тестов.",
+    "revision": 1
   }
 ]
