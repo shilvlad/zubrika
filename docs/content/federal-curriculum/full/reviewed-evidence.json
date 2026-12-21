@@ -2804,5 +2804,33 @@
     "revision": 1,
     "artifact_sha256": "702b69adcf4cc44f81de0443486fcd906c4420a8c6d93c296561d52821626568",
     "review_notes": "Ключ отвечает по обеим осям: предотвращение конфликтов через коллективную безопасность и зависимость исполнения от государств. Сценарий не выдаётся за датированное событие; ст. 16 пакта подтверждает предусмотренность коллективных мер. Не утверждается, что пакт вообще не накладывал обязательств."
+  },
+  {
+    "subject": "history",
+    "grade": 5,
+    "level": "basic",
+    "section": "150.3.3.3",
+    "area": "content",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g5-history-fop-foundations-evidence-vs-myth",
+    "requirement": "g5-hist-content-sumer-tales",
+    "revision": 1,
+    "artifact_sha256": "c4888844888d122d9a7cbad5f0aeca5309b14aa6426d9aeb74ebf1e48ca0cebb",
+    "review_notes": "B верен. Назван мезопотамский сюжет, отношение дружбы, утраты и смертности выводится прямо из эпизода; альтернативы измеряют различение представлений и невыводимых фактов."
+  },
+  {
+    "subject": "history",
+    "grade": 5,
+    "level": "basic",
+    "section": "150.3.2",
+    "area": "content",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "artifact": "g5-history-fop-foundations-rock-art-observation-vs-belief",
+    "requirement": "g5-hist-content-beliefs-art",
+    "revision": 1,
+    "artifact_sha256": "fd98af37ad2ca37f461f669fa2499ee56d54f5cbcbf531830fd6c614ec159272",
+    "review_notes": "B верен; в одном артефакте ученик классифицирует и видимое раннее изображение, и гипотезу о связи с верованием. Это весь точный атом, не утверждение, что гипотеза истинна."
   }
 ]

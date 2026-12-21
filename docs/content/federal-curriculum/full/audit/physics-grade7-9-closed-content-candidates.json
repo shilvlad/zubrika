@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "stage": "author-audit-not-independent-review",
+  "school_year": "2026/27",
+  "official_source": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "text_locator_mirror": "https://sudact.ru/law/prikaz-minprosveshcheniia-rossii-ot-18052023-n-370/federalnaia-obrazovatelnaia-programma-osnovnogo-obshchego/iii/153/153.6/",
+  "notes": "Сопоставление кандидатское; оно не означает освоения всего атома. Формат приложения четырёх вариантов не заменяет полевой, лабораторной или доказательной работы. Все атомы имеют kind knowledge и точные страницы; авторская проверка ответов не является независимой. Связи вынесены из импортосовместимых черновиков в аудит.",
+  "items": [
+    {
+      "external_id": "g7-physics-fop-knowledge-weightless-contact-vs-gravity",
+      "grade": 7,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.1",
+      "pdf_page_numbered_index": 4967,
+      "candidate_requirement": "g7-physics-results-weightlessness"
+    },
+    {
+      "external_id": "g7-physics-fop-knowledge-connected-reservoirs-levels",
+      "grade": 7,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.1",
+      "pdf_page_numbered_index": 4967,
+      "candidate_requirement": "g7-physics-results-communicating-vessels"
+    },
+    {
+      "external_id": "g7-physics-fop-knowledge-research-four-roles-shadow",
+      "grade": 7,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.1",
+      "pdf_page_numbered_index": 4967,
+      "candidate_requirement": "g7-physics-results-research-terms"
+    },
+    {
+      "external_id": "g8-physics-fop-knowledge-ordered-and-amorphous-patterns",
+      "grade": 8,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "candidate_requirement": "g8-physics-results-crystal-amorphous"
+    },
+    {
+      "external_id": "g8-physics-fop-knowledge-seabreeze-day-energy-steps",
+      "grade": 8,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "candidate_requirement": "g8-physics-results-nature-sun-breeze"
+    },
+    {
+      "external_id": "g8-physics-fop-knowledge-mobile-charge-in-two-materials",
+      "grade": 8,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.2",
+      "pdf_page_numbered_index": 4969,
+      "candidate_requirement": "g8-physics-results-conductors-insulators"
+    },
+    {
+      "external_id": "g9-physics-fop-knowledge-train-model-versus-cart-door",
+      "grade": 9,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "candidate_requirement": "g9-physics-results-model-point-rigid-body"
+    },
+    {
+      "external_id": "g9-physics-fop-knowledge-higher-and-not-louder",
+      "grade": 9,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "candidate_requirement": "g9-physics-results-quantities-waves-sound"
+    },
+    {
+      "external_id": "g9-physics-fop-knowledge-ray-scheme-three-abstractions",
+      "grade": 9,
+      "subject": "physics",
+      "level": "basic",
+      "section": "153.6.4.3",
+      "pdf_page_numbered_index": 4971,
+      "candidate_requirement": "g9-physics-results-model-optical"
+    }
+  ]
+}
