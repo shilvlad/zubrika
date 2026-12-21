@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "stage": "candidate-links-not-reviewed-evidence",
+  "links": [
+    {
+      "item": "g8-history-practice-american-documents",
+      "section": "150.6.1.3",
+      "requirement": "g8-hist-content-us-founding",
+      "locator": {
+        "reference": "150.6.1.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4716,
+          4716
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4716",
+      "historical_sources": [
+        "https://www.archives.gov/founding-docs/declaration-transcript",
+        "https://www.archives.gov/founding-docs/constitution-transcript"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g8-history-practice-petrine-service-cases",
+      "section": "150.6.2.2",
+      "requirement": "g8-hist-content-table-of-ranks",
+      "locator": {
+        "reference": "150.6.2.2",
+        "paragraph_index": 9,
+        "pdf_pages": [
+          4718,
+          4718
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4718",
+      "historical_sources": [
+        "https://www.prlib.ru/node/454265",
+        "https://www.prlib.ru/node/619004"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g8-history-practice-monarchy-three-cases",
+      "section": "150.6.1.2",
+      "requirement": "g8-hist-content-european-monarchies",
+      "locator": {
+        "reference": "150.6.1.2",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          4715,
+          4715
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4715",
+      "historical_sources": [
+        "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+        "https://www.habsburger.net/en/chapter/joseph-ii-reformist-emperor-or-enlightened-despot"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g9-history-practice-charter-and-reform",
+      "section": "150.7.1.2",
+      "requirement": "g9-hist-content-british-reform-chartism",
+      "locator": {
+        "reference": "150.7.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4723,
+          4723
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4723",
+      "historical_sources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseofcommons/reformacts/overview/reformact1832/",
+        "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/the-right-to-vote/the-chartists-and-birmingham/the-chartists/"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g9-history-practice-emancipation-land-and-commune",
+      "section": "150.7.2.4",
+      "requirement": "g9-hist-content-emancipation",
+      "locator": {
+        "reference": "150.7.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4725,
+          4725
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4725",
+      "historical_sources": [
+        "https://www.prlib.ru/collections/467127"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g9-history-practice-witte-policy-mechanism",
+      "section": "150.7.2.9",
+      "requirement": "g9-hist-content-witte-industrial-policy",
+      "locator": {
+        "reference": "150.7.2.9",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4727,
+          4727
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4727",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619325"
+      ],
+      "relationship": "partial",
+      "kind_matches": false,
+      "limitation": "Упражнение проверяет финансовый механизм; не измеряет всю промышленную политику Витте."
+    },
+    {
+      "item": "g10-history-practice-post-imperial-continental-map",
+      "section": "121.3.1.2.1",
+      "requirement": "g10-hist-content-post-imperial-europe-map",
+      "locator": {
+        "reference": "121.3.1.2.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi%3Amap-413",
+        "https://etc.usf.edu/maps/pages/6300/6396/6396.htm"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": true,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g10-history-practice-new-deal-policy-matching",
+      "section": "121.3.1.2.3",
+      "requirement": "g10-hist-content-new-deal",
+      "locator": {
+        "reference": "121.3.1.2.3",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "historical_sources": [
+        "https://www.archives.gov/files/legislative/resources/education/new-deal/worksheets.pdf#page=15",
+        "https://www.fdic.gov/resources/publications/brief-history-of-deposit-insurance/book/brief-history-deposit-insurance.pdf#page=31",
+        "https://www.ssa.gov/history/35act.html"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g10-history-practice-yalta-potsdam-un",
+      "section": "121.3.1.3.2",
+      "requirement": "g10-hist-content-yalta-potsdam",
+      "locator": {
+        "reference": "121.3.1.3.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2836,
+          2836
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2836",
+      "historical_sources": [
+        "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+        "https://history.state.gov/milestones/1937-1945/potsdam-conf"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g11-history-practice-early-bipolarity-explanations",
+      "section": "121.4.1.2",
+      "requirement": "g11-hist-content-bipolarity-origins",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2840,
+          2840
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "historical_sources": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+        "https://history.state.gov/milestones/1945-1952/marshall-plan"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g11-history-practice-twentieth-congress-and-rehabilitation",
+      "section": "121.4.2.1.2",
+      "requirement": "g11-hist-content-destalinization",
+      "locator": {
+        "reference": "121.4.2.1.2",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2843,
+          2843
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2843",
+      "historical_sources": [
+        "https://www.prlib.ru/history/619027"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    },
+    {
+      "item": "g11-history-practice-apartheid-institutions-ending",
+      "section": "121.4.1.4.3",
+      "requirement": "g11-hist-content-apartheid-end",
+      "locator": {
+        "reference": "121.4.1.4.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "historical_sources": [
+        "https://history.state.gov/milestones/1989-1992/apartheid"
+      ],
+      "relationship": "full-candidate",
+      "kind_matches": false,
+      "limitation": "Рубрика охватывает формулировку атома; это не подтверждение независимой проверки или освоения."
+    }
+  ]
+}

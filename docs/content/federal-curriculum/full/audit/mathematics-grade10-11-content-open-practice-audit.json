@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "stage": "author-audit-not-independent-review",
+  "school_year": "2026/27",
+  "baseline_commit": "46649761632911caa6e54309a519c9c7f82f5cf6",
+  "grade_counts": {
+    "10": 6,
+    "11": 6
+  },
+  "candidate_requirements": 12,
+  "existing_practice_count": 215,
+  "merged_practice_count": 227,
+  "prior_reviewed_links_unchanged": 96,
+  "new_reviewed_links": 0,
+  "checks": [
+    "Все условия самодостаточны: параметры моделей и допущения указаны, рисунки обучающийся строит из условий.",
+    "Сопоставлены с прежними базовыми доказательствами о пересечении плоскостей, сечениями куба/шара и углублёнными задачами; не повторяют их постановку. Продвинутые задачи о касательной, комплексных корнях и распределении преобразованной дискретной величины не переносились.",
+    "Хвост периодической дроби, разность членов, площади сечений через плоские модели, дисперсии, экстремумы, нормаль и плотность пересчитаны; рубрики для чертежей и объяснений просмотрены вручную.",
+    "validate_atomic и validate_practice прошли отдельно и при объединении. Каждый кандидат имеет совпадающий класс, уровень, пункт и тип. Три критерия допускают равносильные решения и могут оцениваться по 1 баллу."
+  ],
+  "items": [
+    {
+      "id": "g10-mathematics-practice-periodic-decimal-on-display",
+      "section": "111.7.2.1",
+      "candidate_requirements": [
+        "g10-math-content-algebra-periodic-decimal-to-rational"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-practice-same-output-two-root-graphs",
+      "section": "111.7.2.3",
+      "candidate_requirements": [
+        "g10-math-content-algebra-nth-root-graphs-parity"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-practice-rational-sequence-neighbor-difference",
+      "section": "111.7.2.4",
+      "candidate_requirements": [
+        "g10-math-content-analysis-sequence-monotonicity-from-difference"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-practice-segment-projection-floor",
+      "section": "111.8.2.1",
+      "candidate_requirements": [
+        "g10-math-content-geometry-orthogonal-projection-segment"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-practice-frustum-panel-area",
+      "section": "111.8.2.2",
+      "candidate_requirements": [
+        "g10-math-content-geometry-frustum-surface-slant"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g10-mathematics-practice-same-mean-different-spread",
+      "section": "111.9.2",
+      "candidate_requirements": [
+        "g10-math-content-probability-sample-spread-same-mean"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-scale-with-negative-fractional-exponents",
+      "section": "111.7.3.1",
+      "candidate_requirements": [
+        "g11-math-content-algebra-rational-exponent-root-equivalence"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-exp-log-mirror-base-half",
+      "section": "111.7.3.3",
+      "candidate_requirements": [
+        "g11-math-content-algebra-exp-log-reflected-graphs"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-compare-endpoints-and-stationary-point",
+      "section": "111.7.3.4",
+      "candidate_requirements": [
+        "g11-math-content-analysis-closed-interval-endpoints"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-axis-and-offset-cylinder-cuts",
+      "section": "111.8.3.1",
+      "candidate_requirements": [
+        "g11-math-content-geometry-cylinder-axis-offset-section"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-room-edge-with-plane-angle",
+      "section": "111.8.3.2",
+      "candidate_requirements": [
+        "g11-math-content-geometry-line-plane-normal-complement"
+      ],
+      "verification": "rubric"
+    },
+    {
+      "id": "g11-mathematics-practice-two-step-density-interval",
+      "section": "111.9.3",
+      "candidate_requirements": [
+        "g11-math-content-probability-density-interval-area"
+      ],
+      "verification": "rubric"
+    }
+  ]
+}

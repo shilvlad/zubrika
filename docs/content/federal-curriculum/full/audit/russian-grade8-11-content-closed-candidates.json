@@ -1,0 +1,230 @@
+[
+  {
+    "requirement": "g8-russian-content-formal-style-function",
+    "artifact": "g8-russian-content-closed-hall-permit-function",
+    "subject": "russian",
+    "grade": 8,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.9.4",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        38,
+        38
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38"
+  },
+  {
+    "requirement": "g8-russian-content-science-style-sphere",
+    "artifact": "g8-russian-content-closed-archived-plants-scientific-sphere",
+    "subject": "russian",
+    "grade": 8,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.9.4",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        38,
+        38
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=38"
+  },
+  {
+    "requirement": "g8-russian-content-address-extent",
+    "artifact": "g8-russian-content-closed-two-wharf-addresses",
+    "subject": "russian",
+    "grade": 8,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.9.5.6.3",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        41,
+        41
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41"
+  },
+  {
+    "requirement": "g8-russian-content-introductory-source",
+    "artifact": "g8-russian-content-closed-intro-source-buoys",
+    "subject": "russian",
+    "grade": 8,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.9.5.6.3",
+      "paragraph_index": 3,
+      "pdf_pages": [
+        41,
+        41
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=41"
+  },
+  {
+    "requirement": "g10-russian-content-metonymy",
+    "artifact": "g10-russian-content-closed-workshop-metonymy",
+    "subject": "russian",
+    "grade": 10,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.6.4.1",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        24,
+        24
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24"
+  },
+  {
+    "requirement": "g10-russian-content-norm-function",
+    "artifact": "g10-russian-content-closed-standard-newcomers",
+    "subject": "russian",
+    "grade": 10,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.6.2.4",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        23,
+        23
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=23"
+  },
+  {
+    "requirement": "g10-russian-content-speech-context-components",
+    "artifact": "g10-russian-content-closed-rehearsal-context-elements",
+    "subject": "russian",
+    "grade": 10,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.6.8.2",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        25,
+        25
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25"
+  },
+  {
+    "requirement": "g10-russian-content-speech-etiquette-function",
+    "artifact": "g10-russian-content-closed-visitor-contact-formula",
+    "subject": "russian",
+    "grade": 10,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.6.8.3",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        25,
+        26
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=25"
+  },
+  {
+    "requirement": "g11-russian-content-parcellation",
+    "artifact": "g11-russian-content-closed-after-last-tram",
+    "subject": "russian",
+    "grade": 11,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26"
+  },
+  {
+    "requirement": "g11-russian-content-epiphora",
+    "artifact": "g11-russian-content-closed-chorus-shared-ending",
+    "subject": "russian",
+    "grade": 11,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26"
+  },
+  {
+    "requirement": "g11-russian-content-gradation",
+    "artifact": "g11-russian-content-closed-workshop-increasing-actions",
+    "subject": "russian",
+    "grade": 11,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.7.3.1",
+      "paragraph_index": 2,
+      "pdf_pages": [
+        26,
+        26
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=26"
+  },
+  {
+    "requirement": "g11-russian-content-science-substyles",
+    "artifact": "g11-russian-content-closed-microscope-substyle",
+    "subject": "russian",
+    "grade": 11,
+    "level": "basic",
+    "area": "content",
+    "kind": "knowledge",
+    "relation": "exact-draft-candidate",
+    "locator": {
+      "reference": "19.7.5.3",
+      "paragraph_index": 1,
+      "pdf_pages": [
+        27,
+        28
+      ]
+    },
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=27"
+  }
+]
