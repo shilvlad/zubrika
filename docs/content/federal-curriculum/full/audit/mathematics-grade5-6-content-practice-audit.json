@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "stage": "author-audit-not-independent-review",
+  "school_year": "2026/27",
+  "baseline_commit": "758faf92304603348583d2f385cd0b36c732071c",
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "coverage": {
+    "draft_tasks": 12,
+    "by_grade": {
+      "5": 6,
+      "6": 6
+    },
+    "candidate_requirements": 15,
+    "total_practice_before": 104,
+    "total_practice_after": 116,
+    "new_reviewed_links": 0
+  },
+  "checks": [
+    "Сверка точного пункта и candidate_requirements с numbered-sections.json и atomic-requirements.json через validate_practice; отдельный пакет и объединение с 104 черновиками прошли.",
+    "Повторная ручная проверка постановок, решения и рубрик; независимый пересчёт дробей, разрядов, диаграммы, отношений, координат, симметрий и приближений вспомогательными проверками; куб дополнительно проверен по попарно противоположным нормалям после сгибов.",
+    "Рубрики даны для письменной/графической работы. По каждому из трёх критериев можно ставить 1 балл; равносильные аргументы допустимы. Не требуется наблюдение за изготовлением модели.",
+    "Нет новых reviewed-evidence; авторская проверка не заменяет независимую редакторскую, связи кандидатские и не свидетельствуют об освоении или полноте."
+  ],
+  "items": [
+    {
+      "id": "g5-mathematics-practice-museum-number-labels",
+      "section": "146.4.2.1",
+      "candidate_requirements": [
+        "g5-math-content-positional-versus-roman"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g5-mathematics-practice-repair-place-values",
+      "section": "146.4.2.1",
+      "candidate_requirements": [
+        "g5-math-content-place-value-expanded"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g5-mathematics-practice-same-length-fractions",
+      "section": "146.4.2.2",
+      "candidate_requirements": [
+        "g5-math-content-equivalent-fractions",
+        "g5-math-content-reduce-fraction"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g5-mathematics-practice-fractions-on-track",
+      "section": "146.4.2.2",
+      "candidate_requirements": [
+        "g5-math-content-mixed-fraction-conversion",
+        "g5-math-content-fraction-number-line"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g5-mathematics-practice-library-borrowings-chart",
+      "section": "146.4.2.3",
+      "candidate_requirements": [
+        "g5-math-content-present-data-table",
+        "g5-math-content-present-data-bars"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g5-mathematics-practice-cubical-box-lid",
+      "section": "146.4.2.4",
+      "candidate_requirements": [
+        "g5-math-content-match-box-nets"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-decimal-tiles",
+      "section": "146.4.3.2",
+      "candidate_requirements": [
+        "g6-math-content-terminating-decimal-possibility"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-split-studio-fabric",
+      "section": "146.4.3.2",
+      "candidate_requirements": [
+        "g6-math-content-split-given-ratio"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-coordinate-banner",
+      "section": "146.4.3.3",
+      "candidate_requirements": [
+        "g6-math-content-construct-figure-from-coordinates"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-two-reflections-grid",
+      "section": "146.4.3.6",
+      "candidate_requirements": [
+        "g6-math-content-symmetric-grid-construction"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-choose-surface-parts",
+      "section": "146.4.3.6",
+      "candidate_requirements": [
+        "g6-math-content-nets-cylinder-cone"
+      ],
+      "method": "rubric"
+    },
+    {
+      "id": "g6-mathematics-practice-irregular-pond-grid",
+      "section": "146.4.3.6",
+      "candidate_requirements": [
+        "g6-math-content-approximate-irregular-area"
+      ],
+      "method": "rubric"
+    }
+  ]
+}

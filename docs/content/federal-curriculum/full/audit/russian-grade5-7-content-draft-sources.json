@@ -1,0 +1,353 @@
+[
+  {
+    "external_id": "g5-russian-content-closed-root-ber-bir",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g5-russian-content-root-ber-bir"
+    ],
+    "locators": [
+      {
+        "reference": "19.6.5.8",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          28,
+          28
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/spravka/vopros/267619",
+      "https://gramota.ru/spravka/vopros/251620"
+    ]
+  },
+  {
+    "external_id": "g5-russian-content-closed-root-der-dir",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g5-russian-content-root-der-dir"
+    ],
+    "locators": [
+      {
+        "reference": "19.6.5.8",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          28,
+          28
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/spravka/vopros/267619",
+      "https://gramota.ru/spravka/vopros/251620"
+    ]
+  },
+  {
+    "external_id": "g5-russian-content-closed-root-mer-mir",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g5-russian-content-root-mer-mir"
+    ],
+    "locators": [
+      {
+        "reference": "19.6.5.8",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          28,
+          28
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/spravka/vopros/267619",
+      "https://gramota.ru/spravka/vopros/251620"
+    ]
+  },
+  {
+    "external_id": "g5-russian-content-closed-root-per-pir",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g5-russian-content-root-per-pir"
+    ],
+    "locators": [
+      {
+        "reference": "19.6.5.8",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          28,
+          28
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/spravka/vopros/267619",
+      "https://gramota.ru/spravka/vopros/251620"
+    ]
+  },
+  {
+    "external_id": "g5-russian-content-closed-root-ter-tir",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g5-russian-content-root-ter-tir"
+    ],
+    "locators": [
+      {
+        "reference": "19.6.5.8",
+        "paragraph_index": 8,
+        "pdf_pages": [
+          28,
+          28
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/spravka/vopros/267619",
+      "https://gramota.ru/spravka/vopros/251620"
+    ]
+  },
+  {
+    "external_id": "g6-russian-content-closed-word-history",
+    "alignment": "exact",
+    "candidate_requirements": [
+      "g6-russian-content-etymology-domain"
+    ],
+    "partial_requirements": [],
+    "locators": [
+      {
+        "reference": "19.7.5.2",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          31,
+          31
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/slovari/slovar-russkih-imyon/etimologiya"
+    ]
+  },
+  {
+    "external_id": "g6-russian-content-closed-plural-noun-analysis",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g6-russian-content-noun-morphology"
+    ],
+    "locators": [
+      {
+        "reference": "19.7.5.3.1",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          32,
+          32
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/morfologicheskiy-razbor-sushchestvitelnogo"
+    ]
+  },
+  {
+    "external_id": "g6-russian-content-closed-imperative-context",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g6-russian-content-verb-inflection"
+    ],
+    "locators": [
+      {
+        "reference": "19.7.5.3.5",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          33,
+          33
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/naklonenie-kak-morfologicheskiy-priznak-glagola"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-po-time",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-preposition-po-case"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.7",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/meta/po",
+      "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/po-s-imenem-sushchestvitelnym-v-predlozhnom-padezhe"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-according-and-despite",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-preposition-soglasno-case",
+      "g7-russian-content-preposition-vopreki-case"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.7",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      },
+      {
+        "reference": "19.8.5.7",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/meta/soglasno",
+      "https://gramota.ru/meta/vopreki"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-thanks-and-across",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-preposition-blagodarya-case",
+      "g7-russian-content-preposition-naperez-case"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.7",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      },
+      {
+        "reference": "19.8.5.7",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/meta/blagodarya",
+      "https://gramota.ru/meta/napererez",
+      "https://gramota.ru/poisk?mode=slovari&page=7&query=%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C+%D0%BD%D0%B0+%D1%87%D1%82%D0%BE+%D0%BB"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-particles-separately",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-particle-by-li-zhe"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.9",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-particles-hyphens",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-particle-to-taki-ka"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.9",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-adverb-degrees",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-adverb-degree-forms"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          36,
+          36
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/narechie"
+    ]
+  },
+  {
+    "external_id": "g7-russian-content-closed-ne-or-ni",
+    "alignment": "partial",
+    "candidate_requirements": [],
+    "partial_requirements": [
+      "g7-russian-content-particle-ne-ni-meaning",
+      "g7-russian-content-particle-ne-ni-choice"
+    ],
+    "locators": [
+      {
+        "reference": "19.8.5.9",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      },
+      {
+        "reference": "19.8.5.9",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          37,
+          37
+        ]
+      }
+    ],
+    "norm_sources": [
+      "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/sochetaniya-s-chastitsami"
+    ]
+  }
+]
