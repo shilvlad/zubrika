@@ -1,4 +1,4 @@
-from sqlalchemy import select
+from sqlalchemy import and_, or_, select
 from sqlalchemy.orm import Session
 from app.modules.content.models import Subject, Grade, Curriculum, Topic, TopicCurriculum
 
@@ -13,11 +13,25 @@ def list_grades(db: Session):
         select(Grade).where(Grade.is_active.is_(True)).order_by(Grade.id))]
 
 
+def active_curriculum(db: Session, grade: int):
+    if not 5 <= grade <= 11:
+        return None
+    senior = Curriculum.code == "ru-soo"
+    return db.execute(select(Curriculum).where(Curriculum.status == "active",
+                                             senior if grade >= 10 else ~senior)).scalar_one_or_none()
+
+
+def active_grade_link(grade_column):
+    return and_(Curriculum.status == "active",
+                or_(and_(grade_column.between(5, 9), Curriculum.code != "ru-soo"),
+                    and_(grade_column.between(10, 11), Curriculum.code == "ru-soo")))
+
+
 def catalog_topics(db: Session, subject_code: str, grade: int):
     subject = db.scalar(select(Subject).where(Subject.code == subject_code, Subject.status == "published"))
     if not subject:
         return None
-    curriculum = db.scalar(select(Curriculum).where(Curriculum.status == "active"))
+    curriculum = active_curriculum(db, grade)
     if not curriculum:
         return {"curriculum": None, "topics": []}
     rows = list(db.scalars(select(Topic).where(Topic.subject_id == subject.id).order_by(Topic.sort_order, Topic.code)))
@@ -76,7 +90,8 @@ def catalog_items(db: Session, subject_code: str, grade: int, topic_code: str | 
                    item_topics.c.topic_id.in_([UUID(i) for i in ids])).exists(),
                select(item_grades.c.grade_id).join(Curriculum, item_grades.c.curriculum_id == Curriculum.id)
                    .where(item_grades.c.knowledge_item_id == items.c.id, item_grades.c.grade_id == grade,
-                          Curriculum.status == "active").exists())
+                          Curriculum.status == "active", Curriculum.code == catalog["curriculum"]["code"],
+                          Curriculum.version == catalog["curriculum"]["version"]).exists())
         .order_by(items.c.title, items.c.external_id).limit(limit).offset(offset))
     if ids_only:
         return list(db.scalars(query.with_only_columns(items.c.id).order_by(None)))

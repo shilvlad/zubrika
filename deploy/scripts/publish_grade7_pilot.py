@@ -16,7 +16,7 @@ engine = make_engine()
 with Session(engine) as db:
     db.execute(text("SET LOCAL lock_timeout='30s'"))
     db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-    active = db.scalar(select(Curriculum).where(Curriculum.status=="active"))
+    active = db.scalar(select(Curriculum).where(Curriculum.status=="active", Curriculum.code=="ru-ooo"))
     if active and (active.code,active.version)!=("ru-ooo","2026-08-19"):
         raise RuntimeError("Unexpected active curriculum; refusing global switch")
     report={}

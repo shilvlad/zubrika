@@ -7,6 +7,7 @@ from sqlalchemy import select,text,update,func,insert,delete
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from app.modules.identity.api import database,local_enabled,require_account
 from app.modules.identity.roles import has_permission,log_action
+from app.modules.content.service import active_curriculum, active_grade_link
 from app.modules.content.models import Subject,Curriculum,Topic,TopicCurriculum,Grade
 from app.modules.content.knowledge import items,types,item_topics,item_grades,item_sources,sources,TYPE_NAMES,manual,revisions
 from app.modules.content.import_csv import apply,HEADERS,ImportFailure
@@ -55,7 +56,7 @@ def detail(iid:UUID,request:Request,response:Response,db=Depends(database)):
     if not r:raise HTTPException(404,"Material not found")
     out=dict(r)
     out["topics"]=list(db.scalars(select(Topic.code).join(item_topics,Topic.id==item_topics.c.topic_id).where(item_topics.c.knowledge_item_id==iid)))
-    out["grades"]=list(db.scalars(select(item_grades.c.grade_id).join(Curriculum,Curriculum.id==item_grades.c.curriculum_id).where(item_grades.c.knowledge_item_id==iid,Curriculum.status=="active")))
+    out["grades"]=list(db.scalars(select(item_grades.c.grade_id).join(Curriculum,Curriculum.id==item_grades.c.curriculum_id).where(item_grades.c.knowledge_item_id==iid,active_grade_link(item_grades.c.grade_id))))
     out["sources"]=[dict(x) for x in db.execute(select(sources.c.external_id,item_sources.c.locator).join(item_sources,sources.c.id==item_sources.c.source_id).where(item_sources.c.knowledge_item_id==iid)).mappings()]
     return out
 @router.put("/items/{external_id}")
@@ -65,7 +66,7 @@ def save(external_id:str,data:Edit,request:Request,response:Response,db=Depends(
     if (old["revision"] if old else 0)!=data.revision:raise HTTPException(409,"Material changed; reload")
     if data.year==0 or data.kind!="event" and data.year is not None:raise HTTPException(422,"Invalid year")
     if not all(x.strip() for x in (data.title,data.description,data.reason,data.locator)):raise HTTPException(422,"Empty text")
-    curriculum=db.scalar(select(Curriculum).where(Curriculum.status=="active"))
+    curriculum=active_curriculum(db,data.grade)
     if not curriculum:raise HTTPException(409,"No active curriculum")
     bundle={k:[] for k in HEADERS}
     def add(file,**values):bundle[file].append({**{k:str(v).strip() if v is not None else "" for k,v in values.items()},"_file":file,"_line":2})
@@ -195,11 +196,11 @@ def admin_topics(code:str,request:Request,response:Response,db=Depends(database)
     actor(request,db);cache(response);s=subject_row(db,code)
     rows=list(db.scalars(select(Topic).where(Topic.subject_id==s.id).order_by(Topic.sort_order,Topic.code)))
     by_id={r.id:r.code for r in rows}
-    curriculum=db.scalar(select(Curriculum).where(Curriculum.status=="active"))
     grades={}
-    if curriculum:
-        for tid,grade in db.execute(select(TopicCurriculum.topic_id,TopicCurriculum.grade_id).where(TopicCurriculum.curriculum_id==curriculum.id,TopicCurriculum.topic_id.in_(list(by_id)))):
-            grades.setdefault(tid,[]).append(grade)
+    for tid,grade in db.execute(select(TopicCurriculum.topic_id,TopicCurriculum.grade_id)
+            .join(Curriculum,Curriculum.id==TopicCurriculum.curriculum_id)
+            .where(TopicCurriculum.topic_id.in_(list(by_id)),active_grade_link(TopicCurriculum.grade_id))):
+        grades.setdefault(tid,[]).append(grade)
     return [{"code":r.code,"name":r.name,"description":r.description,"status":r.status,"sort_order":r.sort_order,"parent_code":by_id.get(r.parent_id),"grades":sorted(grades.get(r.id,[]))} for r in rows]
 @router.put("/subjects/{code}/topics/{topic_code}")
 def save_topic(code:str,topic_code:str,data:TopicEdit,request:Request,response:Response,db=Depends(database)):
@@ -207,8 +208,8 @@ def save_topic(code:str,topic_code:str,data:TopicEdit,request:Request,response:R
     if not data.name.strip():raise HTTPException(422,"Name required")
     grades=set(data.grades)
     if grades-set(range(5,12)):raise HTTPException(422,"Invalid grade")
-    curriculum=db.scalar(select(Curriculum).where(Curriculum.status=="active"))
-    if grades and not curriculum:raise HTTPException(409,"No active curriculum")
+    curricula_by_grade={grade:active_curriculum(db,grade) for grade in grades}
+    if any(curriculum is None for curriculum in curricula_by_grade.values()):raise HTTPException(409,"No active curriculum for selected grade")
     if grades!=set(db.scalars(select(Grade.id).where(Grade.id.in_(grades),Grade.is_active.is_(True)))):raise HTTPException(422,"Inactive grade")
     rows=list(db.scalars(select(Topic).where(Topic.subject_id==s.id)))
     by_code={r.code:r for r in rows};by_id={r.id:r for r in rows}
@@ -225,7 +226,8 @@ def save_topic(code:str,topic_code:str,data:TopicEdit,request:Request,response:R
     else:
         current=Topic(id=uuid4(),subject_id=s.id,code=topic_code,**vals);db.add(current)
     db.flush()
-    if curriculum:
-        db.execute(delete(TopicCurriculum).where(TopicCurriculum.topic_id==current.id,TopicCurriculum.curriculum_id==curriculum.id))
-        for grade in grades:db.add(TopicCurriculum(topic_id=current.id,curriculum_id=curriculum.id,grade_id=grade))
+    active_ids=select(Curriculum.id).where(Curriculum.status=="active")
+    db.execute(delete(TopicCurriculum).where(TopicCurriculum.topic_id==current.id,TopicCurriculum.curriculum_id.in_(active_ids)))
+    for grade,curriculum in sorted(curricula_by_grade.items()):
+        db.add(TopicCurriculum(topic_id=current.id,curriculum_id=curriculum.id,grade_id=grade))
     log_action(db,a.id,"content.topic.save",current.id,{"subject":code,"code":topic_code,**data.model_dump()});db.commit();cache(response);return {"code":topic_code}

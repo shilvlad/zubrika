@@ -83,6 +83,10 @@ def check():
         revised_id = next(item[1] for item in changed["content"]
                           if item[0] == first["items"][0]["external_id"])
         assert (revised_id, 2) in changed["revs"]
+    with Session(engine) as db, db.begin():
+        db.execute(update(items).where(items.c.external_id == second["items"][0]["external_id"])
+                   .values(status="draft"))
+    assert main(["--upsert-drafts", *original_args]) == 0
     engine.dispose()
     print(f"PostgreSQL import smoke passed: {len(batches)} drafts, {len(expected)} items.")
 

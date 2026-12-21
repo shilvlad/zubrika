@@ -33,7 +33,7 @@ def main():
         with Session(engine) as db:
             db.execute(text("SET LOCAL lock_timeout='30s'"))
             db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-            active = db.scalar(select(Curriculum).where(Curriculum.status == "active"))
+            active = db.scalar(select(Curriculum).where(Curriculum.status == "active", Curriculum.code == "ru-ooo"))
             require(active is not None and (active.code, active.version) == (curriculum["code"], curriculum["version"]), "Refusing curriculum switch")
             before = {r["external_id"] for r in catalog_items(db, "history", 7, None, None, 0)}
             require(before <= published | archived, "Unexpected existing visible IDs; refusing to overwrite or detach")

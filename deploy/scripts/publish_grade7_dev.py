@@ -26,7 +26,7 @@ try:
     with Session(engine) as db:
         db.execute(text("SET LOCAL lock_timeout='30s'"))
         db.execute(text("SELECT pg_advisory_xact_lock(73501,2)"))
-        active = db.scalar(select(Curriculum).where(Curriculum.status == "active"))
+        active = db.scalar(select(Curriculum).where(Curriculum.status == "active", Curriculum.code == "ru-ooo"))
         if active and (active.code, active.version) != (c["code"], c["version"]):
             raise RuntimeError("Unexpected active curriculum; no global switch")
         counts = apply(db, manifest, data, True)

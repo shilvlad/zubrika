@@ -30,7 +30,10 @@ class Curriculum(Base):
     __table_args__ = (
         UniqueConstraint("code", "version", name="uq_curriculum_code_version"),
         CheckConstraint("status IN ('draft','active','archived')", name="ck_curriculum_status"),
-        Index("uq_curriculum_single_active", "status", unique=True, postgresql_where=text("status = 'active'")),
+        Index("uq_curriculum_active_lower", "status", unique=True,
+              postgresql_where=text("status = 'active' AND code <> 'ru-soo'")),
+        Index("uq_curriculum_active_upper", "status", unique=True,
+              postgresql_where=text("status = 'active' AND code = 'ru-soo'")),
         {"schema": "content"},
     )
     id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
