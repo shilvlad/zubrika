@@ -6551,6 +6551,1885 @@
           "objective": "Расставить знаки препинания при цитировании."
         }
       ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2",
+      "requirements": [
+        {
+          "id": "g5-hist-res-timeline-terms",
+          "kind": "knowledge",
+          "objective": "Объяснить различие между веком и тысячелетием."
+        },
+        {
+          "id": "g5-hist-res-chronological-eras",
+          "kind": "knowledge",
+          "objective": "Пояснить, как соотносятся даты до нашей эры и нашей эры."
+        },
+        {
+          "id": "g5-hist-res-name-dates",
+          "kind": "knowledge",
+          "objective": "Назвать даты ключевых событий Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-date-century",
+          "kind": "written",
+          "objective": "Определить век древнего события по его году."
+        },
+        {
+          "id": "g5-hist-res-date-millennium",
+          "kind": "written",
+          "objective": "Определить тысячелетие древнего события по его дате."
+        },
+        {
+          "id": "g5-hist-res-event-order",
+          "kind": "written",
+          "objective": "Расположить на шкале времени события или периоды древней истории."
+        },
+        {
+          "id": "g5-hist-res-era-year-count",
+          "kind": "written",
+          "objective": "Вести счёт лет по шкале до нашей эры и нашей эры, не вводя нулевой исторический год."
+        },
+        {
+          "id": "g5-hist-res-event-duration",
+          "kind": "written",
+          "objective": "Найти продолжительность периода древней истории по его датированным границам."
+        },
+        {
+          "id": "g5-hist-res-event-location",
+          "kind": "knowledge",
+          "objective": "Назвать место заданного ключевого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-event-context",
+          "kind": "knowledge",
+          "objective": "Назвать обстоятельство заданного ключевого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-event-actors",
+          "kind": "knowledge",
+          "objective": "Назвать участника заданного ключевого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-event-outcome",
+          "kind": "knowledge",
+          "objective": "Указать итог заданного ключевого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-fact-grouping",
+          "kind": "written",
+          "objective": "Распределить древние исторические факты по заданному признаку."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.1",
+      "requirements": [
+        {
+          "id": "g5-hist-res-map-legend-natural",
+          "kind": "map",
+          "objective": "Найти и показать природный объект по условному обозначению на исторической карте."
+        },
+        {
+          "id": "g5-hist-res-map-settlement",
+          "kind": "map",
+          "objective": "Определить по карте области расселения первобытной или древней общности."
+        },
+        {
+          "id": "g5-hist-res-map-states",
+          "kind": "map",
+          "objective": "Показать по легенде территории древних государств и цивилизаций."
+        },
+        {
+          "id": "g5-hist-res-map-event-sites",
+          "kind": "map",
+          "objective": "Найти на исторической карте место значимого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-map-environment-livelihood",
+          "kind": "map",
+          "objective": "Использовать данные карты, чтобы связать природную среду с занятием жителей древней области."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.2",
+      "requirements": [
+        {
+          "id": "g5-hist-res-source-types",
+          "kind": "knowledge",
+          "objective": "Отличить письменные, визуальные и вещественные исторические источники друг от друга."
+        },
+        {
+          "id": "g5-hist-res-source-examples",
+          "kind": "knowledge",
+          "objective": "Привести примеры древних источников разных типов."
+        },
+        {
+          "id": "g5-hist-res-source-contemporary",
+          "kind": "written",
+          "objective": "Различить памятник древней эпохи и более позднее свидетельство о ней, приведя примеры."
+        },
+        {
+          "id": "g5-hist-res-source-text-facts",
+          "kind": "written",
+          "objective": "Найти в письменном источнике запрошенные имена, названия или даты."
+        },
+        {
+          "id": "g5-hist-res-source-visual-symbols",
+          "kind": "written",
+          "objective": "Выделить существенный знак или символ изображения древней эпохи."
+        },
+        {
+          "id": "g5-hist-res-source-meaning",
+          "kind": "written",
+          "objective": "Сформулировать главную мысль данного древнего текста или изображения с опорой на его признаки."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.3",
+      "requirements": [
+        {
+          "id": "g5-hist-res-living-conditions",
+          "kind": "oral",
+          "objective": "Устно охарактеризовать условия жизни людей в древнем обществе."
+        },
+        {
+          "id": "g5-hist-res-event-account",
+          "kind": "oral",
+          "objective": "Устно рассказать о значительном древнем событии, указав его участников."
+        },
+        {
+          "id": "g5-hist-res-biographical-portrait",
+          "kind": "oral",
+          "objective": "Устно охарактеризовать деятеля Древнего мира через ключевые факты биографии и его роль в событиях."
+        },
+        {
+          "id": "g5-hist-res-monument-description",
+          "kind": "written",
+          "objective": "Кратко описать памятник первобытного общества или древней цивилизации."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.4",
+      "requirements": [
+        {
+          "id": "g5-hist-res-government-features",
+          "kind": "written",
+          "objective": "Выделить существенные черты устройства власти в древнем обществе."
+        },
+        {
+          "id": "g5-hist-res-social-groups",
+          "kind": "written",
+          "objective": "Охарактеризовать положение основных групп одного древнего общества."
+        },
+        {
+          "id": "g5-hist-res-religious-beliefs",
+          "kind": "written",
+          "objective": "Объяснить характерную черту древних религиозных представлений."
+        },
+        {
+          "id": "g5-hist-res-common-features",
+          "kind": "written",
+          "objective": "Определить общее у двух древних исторических явлений."
+        },
+        {
+          "id": "g5-hist-res-examples-of-phenomena",
+          "kind": "written",
+          "objective": "Подобрать конкретный факт, показывающий общую черту древних обществ или явлений."
+        },
+        {
+          "id": "g5-hist-res-event-causes",
+          "kind": "written",
+          "objective": "Объяснить причину значимого события Древнего мира."
+        },
+        {
+          "id": "g5-hist-res-event-effects",
+          "kind": "written",
+          "objective": "Объяснить следствие значимого события Древнего мира."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.5",
+      "requirements": [
+        {
+          "id": "g5-hist-res-textbook-evaluation",
+          "kind": "written",
+          "objective": "Передать приведённую в учебном тексте оценку значимого древнего события или деятеля, отделяя её от факта."
+        },
+        {
+          "id": "g5-hist-res-own-response-actions",
+          "kind": "oral",
+          "objective": "Высказать личное отношение к поступку человека древней эпохи."
+        },
+        {
+          "id": "g5-hist-res-own-response-monument",
+          "kind": "oral",
+          "objective": "Пояснить своё отношение к памятнику древней культуры."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.2.6",
+      "requirements": [
+        {
+          "id": "g5-hist-res-heritage-significance",
+          "kind": "written",
+          "objective": "Объяснить, чем памятник древней истории ценен для современного общества."
+        },
+        {
+          "id": "g5-hist-res-heritage-preservation",
+          "kind": "written",
+          "objective": "Обосновать, зачем сохранять древний памятник."
+        },
+        {
+          "id": "g5-hist-res-project-inquiry",
+          "kind": "written",
+          "objective": "Выполнить учебное исследование по Первобытности или Древнему миру, при наличии оснований привлекая региональный материал."
+        },
+        {
+          "id": "g5-hist-res-project-output",
+          "kind": "written",
+          "objective": "Оформить результаты исследования в одном из предусмотренных видов: сообщение, альбом или презентация."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.1",
+      "requirements": [
+        {
+          "id": "g6-hist-res-name-medieval-dates",
+          "kind": "knowledge",
+          "objective": "Назвать даты ключевых событий отечественного и всеобщего Средневековья."
+        },
+        {
+          "id": "g6-hist-res-medieval-date-century",
+          "kind": "written",
+          "objective": "Определить, к какому веку относится датированное средневековое событие."
+        },
+        {
+          "id": "g6-hist-res-medieval-event-period",
+          "kind": "written",
+          "objective": "Отнести средневековое событие к соответствующему историческому периоду."
+        },
+        {
+          "id": "g6-hist-res-world-medieval-stages",
+          "kind": "knowledge",
+          "objective": "Назвать этапы всеобщего Средневековья и их хронологические рамки."
+        },
+        {
+          "id": "g6-hist-res-rus-stages",
+          "kind": "knowledge",
+          "objective": "Назвать основные этапы становления и развития Русского государства и их временные границы."
+        },
+        {
+          "id": "g6-hist-res-medieval-event-duration",
+          "kind": "written",
+          "objective": "Рассчитать продолжительность события или процесса Средневековья по датам его границ."
+        },
+        {
+          "id": "g6-hist-res-medieval-synchrony",
+          "kind": "written",
+          "objective": "Установить, какие события истории Руси и всеобщего Средневековья происходили одновременно."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.2",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-place",
+          "kind": "knowledge",
+          "objective": "Назвать место ключевого события отечественного или всеобщего Средневековья."
+        },
+        {
+          "id": "g6-hist-res-medieval-circumstances",
+          "kind": "knowledge",
+          "objective": "Указать существенное обстоятельство ключевого средневекового события."
+        },
+        {
+          "id": "g6-hist-res-medieval-actors",
+          "kind": "knowledge",
+          "objective": "Назвать участников важного средневекового события."
+        },
+        {
+          "id": "g6-hist-res-medieval-outcome",
+          "kind": "knowledge",
+          "objective": "Указать результат важного средневекового события."
+        },
+        {
+          "id": "g6-hist-res-medieval-systematic-table",
+          "kind": "written",
+          "objective": "Систематизировать средневековые факты в таблице по заданному признаку."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.3",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-legend-objects",
+          "kind": "map",
+          "objective": "Показать средневековый исторический объект на карте, пользуясь легендой."
+        },
+        {
+          "id": "g6-hist-res-medieval-place-in-words",
+          "kind": "map",
+          "objective": "Дать словесное описание местоположения объекта относительно других обозначенных на карте объектов."
+        },
+        {
+          "id": "g6-hist-res-medieval-map-territory",
+          "kind": "map",
+          "objective": "Извлечь из карты сведения о территории Руси или другого средневекового государства."
+        },
+        {
+          "id": "g6-hist-res-medieval-economic-centres",
+          "kind": "map",
+          "objective": "Определить по карте экономический центр средневековой области."
+        },
+        {
+          "id": "g6-hist-res-medieval-cultural-centres",
+          "kind": "map",
+          "objective": "Определить по карте культурный центр средневековой области."
+        },
+        {
+          "id": "g6-hist-res-medieval-movement-directions",
+          "kind": "map",
+          "objective": "Прочитать обобщённое направление крупного исторического перемещения людей или освоения территорий на карте Средневековья."
+        },
+        {
+          "id": "g6-hist-res-medieval-map-events",
+          "kind": "map",
+          "objective": "Извлечь из учебной карты сведения о ключевом средневековом событии."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.4",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-written-genres",
+          "kind": "knowledge",
+          "objective": "Различить летопись или хронику, правовой акт, духовный текст и источник личного происхождения."
+        },
+        {
+          "id": "g6-hist-res-medieval-source-author",
+          "kind": "written",
+          "objective": "Установить, кто создал средневековый источник, либо указать недостаточность сведений об авторстве."
+        },
+        {
+          "id": "g6-hist-res-medieval-source-date",
+          "kind": "written",
+          "objective": "Установить время создания источника по доступным признакам и метаданным."
+        },
+        {
+          "id": "g6-hist-res-medieval-source-origin",
+          "kind": "written",
+          "objective": "Установить место создания источника по доступным признакам и метаданным."
+        },
+        {
+          "id": "g6-hist-res-medieval-description-explanation",
+          "kind": "written",
+          "objective": "Различить в письменном источнике рассказ о ходе событий и попытку автора объяснить их причины или значение."
+        },
+        {
+          "id": "g6-hist-res-medieval-visual-symbols",
+          "kind": "written",
+          "objective": "Выделить ключевой образ или символ средневекового визуального источника."
+        },
+        {
+          "id": "g6-hist-res-medieval-material-symbols",
+          "kind": "written",
+          "objective": "Выделить ключевой образ или символ средневекового вещественного памятника."
+        },
+        {
+          "id": "g6-hist-res-medieval-written-position",
+          "kind": "written",
+          "objective": "Охарактеризовать позицию автора средневекового письменного исторического источника."
+        },
+        {
+          "id": "g6-hist-res-medieval-visual-position",
+          "kind": "written",
+          "objective": "Охарактеризовать позицию автора визуального источника по выбору сюжета и элементов изображения."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.5",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-event-account",
+          "kind": "oral",
+          "objective": "Рассказать о ключевом событии Руси или другой страны Средневековья с указанием участников."
+        },
+        {
+          "id": "g6-hist-res-medieval-person-portrait",
+          "kind": "written",
+          "objective": "Составить портрет средневекового деятеля с биографическими сведениями, качествами и значимыми действиями."
+        },
+        {
+          "id": "g6-hist-res-medieval-social-life",
+          "kind": "oral",
+          "objective": "Рассказать об образе жизни разных социальных групп Руси и других средневековых обществ."
+        },
+        {
+          "id": "g6-hist-res-medieval-material-monument",
+          "kind": "written",
+          "objective": "Описать памятник материальной культуры Средневековья."
+        },
+        {
+          "id": "g6-hist-res-medieval-art-monument",
+          "kind": "written",
+          "objective": "Описать памятник средневековой художественной культуры."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.6",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-economy-relations",
+          "kind": "written",
+          "objective": "Выделить характерные черты хозяйственных отношений на Руси или в другом средневековом государстве."
+        },
+        {
+          "id": "g6-hist-res-medieval-social-relations",
+          "kind": "written",
+          "objective": "Выделить характерные черты социальных отношений средневекового общества."
+        },
+        {
+          "id": "g6-hist-res-medieval-polity",
+          "kind": "written",
+          "objective": "Объяснить устройство власти на Руси или в другом средневековом государстве."
+        },
+        {
+          "id": "g6-hist-res-medieval-values",
+          "kind": "written",
+          "objective": "Охарактеризовать ценности и представления о мире, характерные для средневековой общности."
+        },
+        {
+          "id": "g6-hist-res-medieval-concept-meaning",
+          "kind": "knowledge",
+          "objective": "Объяснить смысл ключевого понятия отечественного или всеобщего Средневековья."
+        },
+        {
+          "id": "g6-hist-res-medieval-concept-case",
+          "kind": "written",
+          "objective": "Показать действие средневекового исторического понятия на конкретном событии или ситуации."
+        },
+        {
+          "id": "g6-hist-res-medieval-causes-text",
+          "kind": "written",
+          "objective": "Найти и изложить в учебном тексте аргумент о причине средневекового события."
+        },
+        {
+          "id": "g6-hist-res-medieval-effects-text",
+          "kind": "written",
+          "objective": "Найти и изложить в учебном тексте аргумент о последствии средневекового события."
+        },
+        {
+          "id": "g6-hist-res-medieval-explanations-compare",
+          "kind": "written",
+          "objective": "Соотнести объяснения причин и последствий одного события, приведённые в нескольких текстах."
+        },
+        {
+          "id": "g6-hist-res-medieval-parallel-processes",
+          "kind": "written",
+          "objective": "По плану синхронизировать однотипные процессы Руси и всеобщей истории и выделить их сходство и различия."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.7",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-published-assessment",
+          "kind": "written",
+          "objective": "Изложить оценку средневекового события или личности из учебной либо научно-популярной литературы."
+        },
+        {
+          "id": "g6-hist-res-medieval-assessment-evidence",
+          "kind": "written",
+          "objective": "Назвать факты, которыми автор обосновал опубликованную историческую оценку."
+        },
+        {
+          "id": "g6-hist-res-medieval-own-position",
+          "kind": "written",
+          "objective": "Оценить поступки или качества средневекового человека, различая контекст эпохи и современное восприятие."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.3.8",
+      "requirements": [
+        {
+          "id": "g6-hist-res-medieval-heritage-importance",
+          "kind": "written",
+          "objective": "Объяснить значение конкретного памятника истории и культуры Руси или другого средневекового общества."
+        },
+        {
+          "id": "g6-hist-res-medieval-heritage-protection",
+          "kind": "written",
+          "objective": "Аргументировать необходимость сохранения средневекового наследия сегодня."
+        },
+        {
+          "id": "g6-hist-res-medieval-project",
+          "kind": "written",
+          "objective": "Выполнить учебное исследование по отечественному или всеобщему Средневековью, в том числе с региональными материалами при их наличии."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.1",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-stages",
+          "kind": "knowledge",
+          "objective": "Назвать этапы отечественной и всеобщей истории Нового времени и указать их хронологические границы."
+        },
+        {
+          "id": "g7-hist-res-early-modern-event-time",
+          "kind": "knowledge",
+          "objective": "Установить время заданного ключевого события отечественной или всеобщей истории XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-century-part",
+          "kind": "written",
+          "objective": "Определить, к какой по счёту половине, трети или четверти века относится датированное событие XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-synchrony",
+          "kind": "written",
+          "objective": "Определить, какие процессы и события отечественной и всеобщей истории XVI–XVII веков совпадали по времени."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.2",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-place",
+          "kind": "knowledge",
+          "objective": "Назвать место важнейшего события отечественной или всеобщей истории XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-context",
+          "kind": "knowledge",
+          "objective": "Указать обстоятельство ключевого события XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-actors",
+          "kind": "knowledge",
+          "objective": "Назвать участников ключевого события XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-outcome",
+          "kind": "knowledge",
+          "objective": "Указать итог важнейшего события XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-process-grouping",
+          "kind": "written",
+          "objective": "Сгруппировать факты XVI–XVII веков по их связи с данными историческими процессами."
+        },
+        {
+          "id": "g7-hist-res-early-modern-fact-visualisation",
+          "kind": "written",
+          "objective": "Представить заданные факты XVI–XVII веков в связной таблице или схеме."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.3",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-map-borders",
+          "kind": "map",
+          "objective": "Определить по исторической карте границы России или другого государства в XVI–XVII веках."
+        },
+        {
+          "id": "g7-hist-res-early-modern-map-events-processes",
+          "kind": "map",
+          "objective": "Извлечь из карты сведения о важном событии или процессе XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-map-economy",
+          "kind": "map",
+          "objective": "По карте объяснить связь географического положения страны с чертой её хозяйственного развития."
+        },
+        {
+          "id": "g7-hist-res-early-modern-map-society",
+          "kind": "map",
+          "objective": "По данным карты и контекста объяснить связь положения страны с социальным развитием."
+        },
+        {
+          "id": "g7-hist-res-early-modern-map-politics",
+          "kind": "map",
+          "objective": "По данным карты и контекста объяснить связь положения страны с политическим развитием."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.4",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-written-genres",
+          "kind": "knowledge",
+          "objective": "Отличить официальный, личный и литературный письменный источник XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-source-context",
+          "kind": "written",
+          "objective": "Восстановить обстоятельства создания исторического источника по тексту и сопроводительным данным."
+        },
+        {
+          "id": "g7-hist-res-early-modern-source-purpose",
+          "kind": "written",
+          "objective": "Определить цель создания источника, опираясь на адресата, сюжет и формулировки."
+        },
+        {
+          "id": "g7-hist-res-early-modern-source-value",
+          "kind": "written",
+          "objective": "Пояснить, на какой исторический вопрос отвечает источник и какие выводы он не поддерживает."
+        },
+        {
+          "id": "g7-hist-res-early-modern-written-search",
+          "kind": "written",
+          "objective": "Найти запрошенное историческое свидетельство в тексте источника XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-visual-search",
+          "kind": "written",
+          "objective": "Найти запрошенное свидетельство в визуальном памятнике XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-material-search",
+          "kind": "written",
+          "objective": "Извлечь запрошенное свидетельство из вещественного памятника, его изображения или описания."
+        },
+        {
+          "id": "g7-hist-res-early-modern-source-compare",
+          "kind": "written",
+          "objective": "Сопоставить свидетельства нескольких источников одного типа по общему критерию."
+        },
+        {
+          "id": "g7-hist-res-early-modern-source-synthesis",
+          "kind": "written",
+          "objective": "Систематизировать сведения нескольких однотипных источников, сохраняя различия между ними."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.5",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-event-narrative",
+          "kind": "oral",
+          "objective": "Рассказать о ключевом событии XVI–XVII веков в России или за её пределами и назвать участников."
+        },
+        {
+          "id": "g7-hist-res-early-modern-person-portrait",
+          "kind": "written",
+          "objective": "Составить краткий портрет деятеля XVI–XVII веков, соединив биографию, качества и деятельность."
+        },
+        {
+          "id": "g7-hist-res-early-modern-social-life",
+          "kind": "oral",
+          "objective": "Рассказать об образе жизни разных групп населения в России и других странах раннего Нового времени."
+        },
+        {
+          "id": "g7-hist-res-early-modern-material-monument",
+          "kind": "written",
+          "objective": "Дать описание материального памятника XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-art-monument",
+          "kind": "written",
+          "objective": "Описать памятник художественной культуры XVI–XVII веков."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.6",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-economy",
+          "kind": "written",
+          "objective": "Выделить существенную черту экономического развития России или другой страны XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-society",
+          "kind": "written",
+          "objective": "Выделить существенную черту социального развития России или другой страны XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-government",
+          "kind": "written",
+          "objective": "Объяснить существенную черту политического развития России или другой страны XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-reformation",
+          "kind": "written",
+          "objective": "Объяснить существенные черты европейской Реформации на историческом примере."
+        },
+        {
+          "id": "g7-hist-res-early-modern-cultural-change",
+          "kind": "written",
+          "objective": "Объяснить на примере новое явление духовной жизни или культуры XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-european-revolutions",
+          "kind": "written",
+          "objective": "Охарактеризовать общественные и институциональные изменения в ходе европейской революции XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-concept-meaning",
+          "kind": "knowledge",
+          "objective": "Объяснить смысл ключевого понятия отечественной или всеобщей истории XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-concept-case",
+          "kind": "written",
+          "objective": "Применить ключевое понятие XVI–XVII веков к конкретному событию или исторической ситуации."
+        },
+        {
+          "id": "g7-hist-res-early-modern-find-causes",
+          "kind": "written",
+          "objective": "Найти и изложить в историческом тексте объяснение причин события XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-find-effects",
+          "kind": "written",
+          "objective": "Найти и изложить в историческом тексте объяснение последствий события XVI–XVII веков."
+        },
+        {
+          "id": "g7-hist-res-early-modern-explanations-synthesis",
+          "kind": "written",
+          "objective": "Систематизировать объяснения причин и последствий одного события из нескольких текстов."
+        },
+        {
+          "id": "g7-hist-res-early-modern-parallel-comparison",
+          "kind": "written",
+          "objective": "Сопоставить однотипные отечественные и зарубежные процессы, выделяя повторяющиеся черты и различия."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.7",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-alternative-assessments",
+          "kind": "written",
+          "objective": "Изложить две разные оценки события или деятеля XVI–XVII веков, представленные в учебной литературе."
+        },
+        {
+          "id": "g7-hist-res-early-modern-assessment-basis",
+          "kind": "written",
+          "objective": "Объяснить, какие факты или аргументы использованы для каждой исторической оценки."
+        },
+        {
+          "id": "g7-hist-res-early-modern-own-position",
+          "kind": "written",
+          "objective": "Аргументировать своё отношение к деятельности деятеля XVI–XVII веков с учётом обстоятельств эпохи и современных ценностей."
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "150.8.3.4.8",
+      "requirements": [
+        {
+          "id": "g7-hist-res-early-modern-worldview-transition",
+          "kind": "written",
+          "objective": "Объяснить, как при переходе от Средневековья к Новому времени менялись представления о мире."
+        },
+        {
+          "id": "g7-hist-res-early-modern-values-transition",
+          "kind": "written",
+          "objective": "Показать на историческом примере изменение общественных ценностей при переходе к Новому времени."
+        },
+        {
+          "id": "g7-hist-res-early-modern-heritage-contemporary-role",
+          "kind": "written",
+          "objective": "Объяснить значение памятника XVI–XVII веков для создавшего его общества."
+        },
+        {
+          "id": "g7-hist-res-early-modern-heritage-present-role",
+          "kind": "written",
+          "objective": "Объяснить, чем тот же историко-культурный памятник значим сегодня."
+        },
+        {
+          "id": "g7-hist-res-early-modern-project",
+          "kind": "written",
+          "objective": "Выполнить учебное исследование по отечественной или всеобщей истории XVI–XVII веков, включая региональный материал при наличии источников."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 5,
+      "level": "basic",
+      "area": "results",
+      "section": "152.8.3",
+      "requirements": [
+        {
+          "id": "g5-geo-result-objects",
+          "kind": "knowledge",
+          "objective": "Привести географические объекты и отнести их к подходящим направлениям географии."
+        },
+        {
+          "id": "g5-geo-result-processes",
+          "kind": "knowledge",
+          "objective": "Привести изучаемые географией процессы и отличить процесс от объекта."
+        },
+        {
+          "id": "g5-geo-result-phenomena",
+          "kind": "knowledge",
+          "objective": "Привести географические явления и назвать изучающее их направление."
+        },
+        {
+          "id": "g5-geo-result-methods",
+          "kind": "knowledge",
+          "objective": "Назвать географические методы и привести пример их применения."
+        },
+        {
+          "id": "g5-geo-result-discovery-source-select",
+          "kind": "written",
+          "objective": "Подобрать источник для исторического вопроса о географическом открытии."
+        },
+        {
+          "id": "g5-geo-result-modern-source-select",
+          "kind": "written",
+          "objective": "Подобрать источник для вопроса о современном географическом исследовании."
+        },
+        {
+          "id": "g5-geo-result-research-synthesis",
+          "kind": "written",
+          "objective": "Объединить сведения о путешествии или исследовании из нескольких материалов."
+        },
+        {
+          "id": "g5-geo-result-research-interpretation",
+          "kind": "written",
+          "objective": "Пояснить, какой вывод о путешествии или исследовании поддерживают данные источника."
+        },
+        {
+          "id": "g5-geo-result-explorer-contribution",
+          "kind": "knowledge",
+          "objective": "Соотнести путешественника с его конкретным вкладом в изучение Земли."
+        },
+        {
+          "id": "g5-geo-result-route-describe",
+          "kind": "map",
+          "objective": "Описать маршрут путешествия по последовательности мест на карте."
+        },
+        {
+          "id": "g5-geo-result-route-compare",
+          "kind": "map",
+          "objective": "Сравнить два маршрута по одному явно указанному признаку."
+        },
+        {
+          "id": "g5-geo-result-russian-explorer-evidence",
+          "kind": "written",
+          "objective": "Найти в источнике факт и пояснить, что он показывает о вкладе российского исследователя."
+        },
+        {
+          "id": "g5-geo-result-plan-directions",
+          "kind": "map",
+          "objective": "Найти направление на объект по ориентированному плану."
+        },
+        {
+          "id": "g5-geo-result-map-directions",
+          "kind": "map",
+          "objective": "Определить взаимное направление двух объектов на географической карте."
+        },
+        {
+          "id": "g5-geo-result-plan-distance",
+          "kind": "map",
+          "objective": "Определить расстояние на местности по масштабу плана."
+        },
+        {
+          "id": "g5-geo-result-map-distance",
+          "kind": "map",
+          "objective": "Вычислить расстояние по масштабной географической карте."
+        },
+        {
+          "id": "g5-geo-result-latitude",
+          "kind": "map",
+          "objective": "Определить широту объекта по градусной сети."
+        },
+        {
+          "id": "g5-geo-result-longitude",
+          "kind": "map",
+          "objective": "Определить долготу объекта по градусной сети."
+        },
+        {
+          "id": "g5-geo-result-plan-symbols",
+          "kind": "map",
+          "objective": "Извлечь нужные сведения из условных обозначений плана."
+        },
+        {
+          "id": "g5-geo-result-map-symbols",
+          "kind": "map",
+          "objective": "Извлечь сведения из легенды географической карты для конкретной задачи."
+        },
+        {
+          "id": "g5-geo-result-aerial-photo",
+          "kind": "map",
+          "objective": "Распознать объект на аэрофотоснимке и сопоставить его с планом."
+        },
+        {
+          "id": "g5-geo-result-cardinal-points",
+          "kind": "map",
+          "objective": "Использовать стороны горизонта при ориентировании плана или выборе направления."
+        },
+        {
+          "id": "g5-geo-result-azimuth",
+          "kind": "map",
+          "objective": "Определить азимут указанного направления от севера по часовой стрелке."
+        },
+        {
+          "id": "g5-geo-result-contours",
+          "kind": "map",
+          "objective": "По горизонталям определить, в какую сторону повышается или понижается рельеф."
+        },
+        {
+          "id": "g5-geo-result-plan-map-distinction",
+          "kind": "knowledge",
+          "objective": "Различить план и географическую карту по способу представления территории."
+        },
+        {
+          "id": "g5-geo-result-parallel-meridian",
+          "kind": "knowledge",
+          "objective": "Различить параллель и меридиан и указать, какую координату помогает определить каждая линия."
+        },
+        {
+          "id": "g5-geo-result-sun-living",
+          "kind": "knowledge",
+          "objective": "Привести пример воздействия солнечного света или тепла на живой организм."
+        },
+        {
+          "id": "g5-geo-result-sun-nonliving",
+          "kind": "knowledge",
+          "objective": "Привести пример воздействия Солнца на неживую природу."
+        },
+        {
+          "id": "g5-geo-result-day-night-cause",
+          "kind": "knowledge",
+          "objective": "Объяснить чередование дня и ночи осевым вращением Земли."
+        },
+        {
+          "id": "g5-geo-result-seasons-cause",
+          "kind": "knowledge",
+          "objective": "Объяснить смену сезонов наклоном оси и движением Земли вокруг Солнца."
+        },
+        {
+          "id": "g5-geo-result-daylength-latitude",
+          "kind": "written",
+          "objective": "По наблюдениям за одинаковую дату выявить связь длины дня с широтой."
+        },
+        {
+          "id": "g5-geo-result-solar-altitude-latitude",
+          "kind": "written",
+          "objective": "По сопоставимым наблюдениям выявить связь высоты Солнца с широтой."
+        },
+        {
+          "id": "g5-geo-result-earth-structure",
+          "kind": "knowledge",
+          "objective": "Расположить кору, мантию и ядро в порядке от поверхности к центру."
+        },
+        {
+          "id": "g5-geo-result-mineral-rock",
+          "kind": "knowledge",
+          "objective": "Отличить минерал от горной породы по описанию состава."
+        },
+        {
+          "id": "g5-geo-result-continental-oceanic-crust",
+          "kind": "knowledge",
+          "objective": "Различить материковую и океаническую кору по их признакам."
+        },
+        {
+          "id": "g5-geo-result-identify-rocks-minerals",
+          "kind": "knowledge",
+          "objective": "Распознать изученную породу или минерал по образцу, изображению либо набору признаков."
+        },
+        {
+          "id": "g5-geo-result-locate-continents",
+          "kind": "map",
+          "objective": "Показать материки на географической карте."
+        },
+        {
+          "id": "g5-geo-result-locate-oceans",
+          "kind": "map",
+          "objective": "Показать океаны на географической карте."
+        },
+        {
+          "id": "g5-geo-result-locate-major-relief",
+          "kind": "map",
+          "objective": "Показать изученные крупные формы рельефа на физической карте."
+        },
+        {
+          "id": "g5-geo-result-outline-continents-oceans",
+          "kind": "map",
+          "objective": "Нанести названия заданных материков и океанов на контурную карту."
+        },
+        {
+          "id": "g5-geo-result-outline-major-relief",
+          "kind": "map",
+          "objective": "Нанести изученные крупные формы рельефа на контурную карту."
+        },
+        {
+          "id": "g5-geo-result-mountain-plain",
+          "kind": "knowledge",
+          "objective": "Отличить горы от равнин по наблюдаемым признакам."
+        },
+        {
+          "id": "g5-geo-result-landform-height-class",
+          "kind": "knowledge",
+          "objective": "Отнести форму рельефа суши к высотному классу по данным о высоте."
+        },
+        {
+          "id": "g5-geo-result-landform-shape-class",
+          "kind": "knowledge",
+          "objective": "Классифицировать форму рельефа по описанию её облика."
+        },
+        {
+          "id": "g5-geo-result-earthquake-cause",
+          "kind": "knowledge",
+          "objective": "Назвать механизм возникновения землетрясения в типовой ситуации."
+        },
+        {
+          "id": "g5-geo-result-eruption-cause",
+          "kind": "knowledge",
+          "objective": "Объяснить происхождение вулканического извержения подъёмом расплава и газов."
+        },
+        {
+          "id": "g5-geo-result-lithosphere-plate-application",
+          "kind": "knowledge",
+          "objective": "Применить понятия литосферы, плиты, землетрясения и вулкана к описанному случаю."
+        },
+        {
+          "id": "g5-geo-result-quake-focus-epicentre",
+          "kind": "knowledge",
+          "objective": "По схеме отличить подземный очаг землетрясения от его эпицентра на поверхности."
+        },
+        {
+          "id": "g5-geo-result-internal-relief-sign",
+          "kind": "knowledge",
+          "objective": "Распознать проявление вулканизма или сейсмической активности как внутреннего процесса."
+        },
+        {
+          "id": "g5-geo-result-weathering-types",
+          "kind": "knowledge",
+          "objective": "По наблюдаемым признакам различить физическое, химическое и биологическое выветривание."
+        },
+        {
+          "id": "g5-geo-result-island-origin",
+          "kind": "knowledge",
+          "objective": "Отнести остров к группе по данным о его происхождении."
+        },
+        {
+          "id": "g5-geo-result-lithosphere-hazards",
+          "kind": "knowledge",
+          "objective": "Соотнести указанную опасность в литосфере с мерой предупреждения либо снижения риска."
+        },
+        {
+          "id": "g5-geo-result-human-lithosphere-scales",
+          "kind": "written",
+          "objective": "Подобрать примеры изменения литосферы людьми на местном, российском и мировом уровнях."
+        },
+        {
+          "id": "g5-geo-result-local-lithosphere-professions",
+          "kind": "written",
+          "objective": "Объяснить, какая географическая специальность поможет исследовать конкретную местную проблему литосферы."
+        },
+        {
+          "id": "g5-geo-result-local-external-relief",
+          "kind": "written",
+          "objective": "Привести подтверждаемый местный пример работы внешнего процесса рельефообразования."
+        },
+        {
+          "id": "g5-geo-result-local-mineral-resources",
+          "kind": "written",
+          "objective": "Привести подтверждаемый пример полезного ископаемого своей местности."
+        },
+        {
+          "id": "g5-geo-result-phenology-table",
+          "kind": "written",
+          "objective": "Представить фенологические наблюдения в таблице с датами и признаками."
+        },
+        {
+          "id": "g5-geo-result-phenology-graph",
+          "kind": "written",
+          "objective": "Изобразить результаты сезонных наблюдений в подходящей графической форме."
+        },
+        {
+          "id": "g5-geo-result-phenology-description",
+          "kind": "written",
+          "objective": "По собственному или предоставленному дневнику составить географическое описание сезонных изменений."
+        },
+        {
+          "id": "g5-geo-result-weather-table",
+          "kind": "written",
+          "objective": "Представить наблюдения погоды в таблице с единицами и датами."
+        },
+        {
+          "id": "g5-geo-result-weather-graph",
+          "kind": "written",
+          "objective": "Нанести результаты наблюдений погоды на график и подписать оси."
+        },
+        {
+          "id": "g5-geo-result-weather-description",
+          "kind": "written",
+          "objective": "Составить короткое описание изменения погоды по ряду наблюдений."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 6,
+      "level": "basic",
+      "area": "results",
+      "section": "152.8.4",
+      "requirements": [
+        {
+          "id": "g6-geo-result-hemisphere-location",
+          "kind": "map",
+          "objective": "Описать положение изученного объекта по физической карте полушарий."
+        },
+        {
+          "id": "g6-geo-result-russia-location",
+          "kind": "map",
+          "objective": "Описать положение изученного объекта по физической карте России."
+        },
+        {
+          "id": "g6-geo-result-ocean-location",
+          "kind": "map",
+          "objective": "Описать положение объекта по карте океанов."
+        },
+        {
+          "id": "g6-geo-result-globe-location",
+          "kind": "map",
+          "objective": "Установить и описать положение объекта по глобусу."
+        },
+        {
+          "id": "g6-geo-result-nature-source-extract",
+          "kind": "written",
+          "objective": "Выбрать источники и извлечь сведения о заданном компоненте природы Земли."
+        },
+        {
+          "id": "g6-geo-result-local-nature-source",
+          "kind": "written",
+          "objective": "По нескольким доступным источникам извлечь информацию о природе своей местности."
+        },
+        {
+          "id": "g6-geo-result-geosphere-hazards",
+          "kind": "knowledge",
+          "objective": "Соотнести природную опасность в изученной геосфере с подходящей мерой предупреждения или уменьшения ущерба."
+        },
+        {
+          "id": "g6-geo-result-research-tools-time",
+          "kind": "written",
+          "objective": "Сравнить способы сбора географических данных в разные исторические периоды по выбранному критерию."
+        },
+        {
+          "id": "g6-geo-result-ocean-water-properties",
+          "kind": "knowledge",
+          "objective": "Различить свойства вод двух частей океана по данным о температуре и солёности."
+        },
+        {
+          "id": "g6-geo-result-hydrosphere",
+          "kind": "knowledge",
+          "objective": "Применить понятие гидросферы для определения роли указанного водного объекта."
+        },
+        {
+          "id": "g6-geo-result-water-cycle",
+          "kind": "knowledge",
+          "objective": "Восстановить пропущенное звено круговорота воды."
+        },
+        {
+          "id": "g6-geo-result-tsunami",
+          "kind": "knowledge",
+          "objective": "Распознать цунами по условиям возникновения и типичному поведению волны."
+        },
+        {
+          "id": "g6-geo-result-tide-ebb",
+          "kind": "knowledge",
+          "objective": "По изменению уровня у берега определить фазу прилива или отлива."
+        },
+        {
+          "id": "g6-geo-result-hydrosphere-objects",
+          "kind": "knowledge",
+          "objective": "Классифицировать моря, озёра, реки, подземные воды, болота и ледники по заданному признаку."
+        },
+        {
+          "id": "g6-geo-result-river-feeding",
+          "kind": "knowledge",
+          "objective": "Различить источники питания реки по описанию бассейна."
+        },
+        {
+          "id": "g6-geo-result-river-regime",
+          "kind": "written",
+          "objective": "Определить особенности режима реки по данным об уровне или расходе."
+        },
+        {
+          "id": "g6-geo-result-rivers-comparison",
+          "kind": "written",
+          "objective": "Сопоставить две реки по одним и тем же заданным признакам."
+        },
+        {
+          "id": "g6-geo-result-groundwater-types",
+          "kind": "knowledge",
+          "objective": "Различить грунтовые, межпластовые и артезианские воды по положению слоёв и напору."
+        },
+        {
+          "id": "g6-geo-result-groundwater-application",
+          "kind": "written",
+          "objective": "Определить вид подземной воды применительно к заданному геологическому разрезу."
+        },
+        {
+          "id": "g6-geo-result-river-climate-chains",
+          "kind": "written",
+          "objective": "Объяснить цепочку от климата бассейна к питанию и сезонному режиму реки."
+        },
+        {
+          "id": "g6-geo-result-permafrost-regions",
+          "kind": "knowledge",
+          "objective": "Назвать изученные районы распространения многолетней мерзлоты."
+        },
+        {
+          "id": "g6-geo-result-tsunami-cause",
+          "kind": "knowledge",
+          "objective": "Назвать механизм возникновения цунами в приведённом случае."
+        },
+        {
+          "id": "g6-geo-result-tides-cause",
+          "kind": "knowledge",
+          "objective": "Связать морские приливы и отливы с действием Луны и Солнца."
+        },
+        {
+          "id": "g6-geo-result-atmospheric-composition",
+          "kind": "knowledge",
+          "objective": "Описать состав воздуха, различая основные газы и переменные примеси."
+        },
+        {
+          "id": "g6-geo-result-atmospheric-structure",
+          "kind": "knowledge",
+          "objective": "Расположить изученные слои атмосферы и отличить их по высоте и признакам."
+        },
+        {
+          "id": "g6-geo-result-temperature-location-trend",
+          "kind": "written",
+          "objective": "Выявить на сопоставимых данных изменение температуры при изменении географического положения."
+        },
+        {
+          "id": "g6-geo-result-precipitation-location-trend",
+          "kind": "written",
+          "objective": "Выявить зависимость количества осадков от параметров положения на предложенной выборке."
+        },
+        {
+          "id": "g6-geo-result-pressure-location-trend",
+          "kind": "written",
+          "objective": "По сопоставимым данным определить направление изменения атмосферного давления между пунктами."
+        },
+        {
+          "id": "g6-geo-result-temperature-amplitude",
+          "kind": "written",
+          "objective": "Вычислить температурную амплитуду из максимума и минимума за заданный период."
+        },
+        {
+          "id": "g6-geo-result-precipitation-formation",
+          "kind": "knowledge",
+          "objective": "Объяснить образование осадков через охлаждение воздуха и рост водных частиц."
+        },
+        {
+          "id": "g6-geo-result-breeze-day-night",
+          "kind": "knowledge",
+          "objective": "Объяснить противоположные направления дневного и ночного бризов."
+        },
+        {
+          "id": "g6-geo-result-monsoon-directions",
+          "kind": "knowledge",
+          "objective": "Объяснить сезонную смену направления муссонов."
+        },
+        {
+          "id": "g6-geo-result-annual-temperature-cycle",
+          "kind": "written",
+          "objective": "Описать годовой ход температуры по ряду и объяснить его основную причину для территории."
+        },
+        {
+          "id": "g6-geo-result-precipitation-distribution",
+          "kind": "written",
+          "objective": "По ряду осадков объяснить их распределение во времени либо пространстве."
+        },
+        {
+          "id": "g6-geo-result-air-properties",
+          "kind": "knowledge",
+          "objective": "Различить изученные свойства воздуха и их проявления."
+        },
+        {
+          "id": "g6-geo-result-climate-types",
+          "kind": "knowledge",
+          "objective": "Различить изученные типы климата по типичным характеристикам."
+        },
+        {
+          "id": "g6-geo-result-climate-factors",
+          "kind": "knowledge",
+          "objective": "Определить климатообразующий фактор в описанной ситуации."
+        },
+        {
+          "id": "g6-geo-result-sun-angle-heating",
+          "kind": "written",
+          "objective": "По данным опыта или наблюдения установить связь угла освещения и нагрева поверхности."
+        },
+        {
+          "id": "g6-geo-result-temperature-relative-humidity",
+          "kind": "written",
+          "objective": "По данным наблюдений выявить связь температуры и относительной влажности и ограничить вывод условиями наблюдения."
+        },
+        {
+          "id": "g6-geo-result-atmosphere-elevation",
+          "kind": "written",
+          "objective": "Сравнить свойства воздуха в пунктах на разных высотах по их данным."
+        },
+        {
+          "id": "g6-geo-result-received-solar-heat",
+          "kind": "written",
+          "objective": "Сопоставить количество получаемого тепла при разных углах падения солнечных лучей."
+        },
+        {
+          "id": "g6-geo-result-precipitation-types",
+          "kind": "knowledge",
+          "objective": "Распознать вид атмосферных осадков по состоянию и признакам."
+        },
+        {
+          "id": "g6-geo-result-breeze-monsoon",
+          "kind": "knowledge",
+          "objective": "Отличить бриз от муссона по суточному либо сезонному ритму."
+        },
+        {
+          "id": "g6-geo-result-weather-climate",
+          "kind": "knowledge",
+          "objective": "Отличить кратковременное состояние погоды от климатической многолетней характеристики."
+        },
+        {
+          "id": "g6-geo-result-atmospheric-pressure",
+          "kind": "knowledge",
+          "objective": "Применить понятие атмосферного давления в задаче с условиями измерения."
+        },
+        {
+          "id": "g6-geo-result-wind-application",
+          "kind": "knowledge",
+          "objective": "Использовать понятие ветра для объяснения описанного переноса воздуха."
+        },
+        {
+          "id": "g6-geo-result-precipitation-application",
+          "kind": "knowledge",
+          "objective": "Определить роль осадков в предложенной практической ситуации."
+        },
+        {
+          "id": "g6-geo-result-air-mass-application",
+          "kind": "knowledge",
+          "objective": "Использовать понятие воздушной массы для интерпретации изменения погоды."
+        },
+        {
+          "id": "g6-geo-result-climate-change-source-select",
+          "kind": "written",
+          "objective": "Подобрать пригодные источники о глобальном изменении климата с учётом метода и охвата."
+        },
+        {
+          "id": "g6-geo-result-climate-change-source-analysis",
+          "kind": "written",
+          "objective": "Сопоставить сообщения о климатическом изменении по масштабу, периоду и показателю."
+        },
+        {
+          "id": "g6-geo-result-measure-temperature",
+          "kind": "field",
+          "objective": "Измерить температуру воздуха термометром по согласованному протоколу."
+        },
+        {
+          "id": "g6-geo-result-measure-pressure",
+          "kind": "field",
+          "objective": "Снять и записать показание барометра с единицами."
+        },
+        {
+          "id": "g6-geo-result-measure-wind-speed",
+          "kind": "field",
+          "objective": "Измерить скорость ветра анемометром и зафиксировать условия."
+        },
+        {
+          "id": "g6-geo-result-measure-wind-direction",
+          "kind": "field",
+          "objective": "Определить направление, откуда дует ветер, по флюгеру."
+        },
+        {
+          "id": "g6-geo-result-weather-data-table",
+          "kind": "written",
+          "objective": "Свести результаты метеоизмерений в таблицу с датами и единицами."
+        },
+        {
+          "id": "g6-geo-result-weather-data-graph",
+          "kind": "written",
+          "objective": "Построить читаемый график ряда метеоизмерений с подписанными осями."
+        },
+        {
+          "id": "g6-geo-result-biosphere-boundaries",
+          "kind": "knowledge",
+          "objective": "Назвать границы распространения биосферы в водах, воздухе и твёрдой оболочке Земли."
+        },
+        {
+          "id": "g6-geo-result-organism-adaptation",
+          "kind": "knowledge",
+          "objective": "Привести пример адаптации организма к условиям выбранной природной зоны."
+        },
+        {
+          "id": "g6-geo-result-regional-flora-fauna",
+          "kind": "knowledge",
+          "objective": "Различить характерные растения и животных разных территорий по изученным примерам."
+        },
+        {
+          "id": "g6-geo-result-compare-biota-zones",
+          "kind": "written",
+          "objective": "Сравнить флору и фауну двух природных зон по общим критериям."
+        },
+        {
+          "id": "g6-geo-result-natural-complex-links",
+          "kind": "written",
+          "objective": "Объяснить связь компонентов конкретного природно-территориального комплекса."
+        },
+        {
+          "id": "g6-geo-result-soil-fertility-concepts",
+          "kind": "knowledge",
+          "objective": "Применить понятия почвы и плодородия к описанному участку."
+        },
+        {
+          "id": "g6-geo-result-natural-complex-application",
+          "kind": "knowledge",
+          "objective": "Определить природный комплекс или природно-территориальный комплекс в практической ситуации."
+        },
+        {
+          "id": "g6-geo-result-matter-cycle",
+          "kind": "knowledge",
+          "objective": "Восстановить пропущенное звено круговорота вещества в природной системе."
+        },
+        {
+          "id": "g6-geo-result-soil-fertility-zones",
+          "kind": "written",
+          "objective": "Сравнить плодородие изученных почв разных зон по сопоставимым данным."
+        },
+        {
+          "id": "g6-geo-result-human-local-global-geospheres",
+          "kind": "written",
+          "objective": "Подобрать обоснованные примеры антропогенных изменений геосфер в своей местности и мире."
+        },
+        {
+          "id": "g6-geo-result-environmental-solutions",
+          "kind": "written",
+          "objective": "Предложить способ уменьшить описанное антропогенное воздействие и объяснить, что он меняет."
+        }
+      ]
+    },
+    {
+      "subject": "geography",
+      "grade": 7,
+      "level": "basic",
+      "area": "results",
+      "section": "152.8.5",
+      "requirements": [
+        {
+          "id": "g7-geo-result-objects-card-location",
+          "kind": "map",
+          "objective": "Описать положение объекта по тематической или физической карте."
+        },
+        {
+          "id": "g7-geo-result-objects-globe-location",
+          "kind": "map",
+          "objective": "Описать положение объекта на глобусе относительно поясов, материков или океанов."
+        },
+        {
+          "id": "g7-geo-result-geographical-envelope-structure",
+          "kind": "knowledge",
+          "objective": "Описать состав и связь частей географической оболочки."
+        },
+        {
+          "id": "g7-geo-result-geographical-envelope-properties",
+          "kind": "knowledge",
+          "objective": "Объяснить, чем целостность, зональность и ритмичность отличаются как свойства оболочки."
+        },
+        {
+          "id": "g7-geo-result-recognise-zonality",
+          "kind": "knowledge",
+          "objective": "Распознать в примере пространственную зональность."
+        },
+        {
+          "id": "g7-geo-result-recognise-rhythmicity",
+          "kind": "knowledge",
+          "objective": "Распознать регулярность повторения географического явления."
+        },
+        {
+          "id": "g7-geo-result-recognise-integrity",
+          "kind": "knowledge",
+          "objective": "Распознать пример взаимного влияния компонентов как проявление целостности оболочки."
+        },
+        {
+          "id": "g7-geo-result-diagnose-natural-zones",
+          "kind": "written",
+          "objective": "Определить природную зону, объединив климатические и биологические признаки из материалов."
+        },
+        {
+          "id": "g7-geo-result-envelope-processes",
+          "kind": "knowledge",
+          "objective": "Различить изученные процессы и явления по их характерным проявлениям."
+        },
+        {
+          "id": "g7-geo-result-anthropogenic-geosphere-change",
+          "kind": "knowledge",
+          "objective": "Привести пример изменения конкретной геосферы человеком."
+        },
+        {
+          "id": "g7-geo-result-spatial-relief-patterns",
+          "kind": "map",
+          "objective": "Описать закономерность размещения крупных форм рельефа по карте."
+        },
+        {
+          "id": "g7-geo-result-spatial-climate-patterns",
+          "kind": "map",
+          "objective": "Выделить закономерность изменения климата по серии карт или профилю."
+        },
+        {
+          "id": "g7-geo-result-spatial-inland-water-patterns",
+          "kind": "map",
+          "objective": "Описать закономерность размещения внутренних вод по карте."
+        },
+        {
+          "id": "g7-geo-result-spatial-biota-patterns",
+          "kind": "map",
+          "objective": "Выделить закономерность пространственного изменения органического мира."
+        },
+        {
+          "id": "g7-geo-result-nature-components-sources",
+          "kind": "written",
+          "objective": "Установить одну причинно обоснованную связь компонентов природы территории по нескольким источникам."
+        },
+        {
+          "id": "g7-geo-result-plate-boundary-processes",
+          "kind": "knowledge",
+          "objective": "Назвать географические процессы для заданного типа контакта плит с учётом типов коры."
+        },
+        {
+          "id": "g7-geo-result-plates-relief-overlay",
+          "kind": "map",
+          "objective": "Сопоставить карты движений плит и крупных форм рельефа и объяснить обнаруженную связь."
+        },
+        {
+          "id": "g7-geo-result-classify-air-masses",
+          "kind": "knowledge",
+          "objective": "Классифицировать воздушную массу по температуре, влажности и району формирования."
+        },
+        {
+          "id": "g7-geo-result-classify-climate",
+          "kind": "written",
+          "objective": "Классифицировать климат по заданным числовым показателям."
+        },
+        {
+          "id": "g7-geo-result-tropical-monsoon-origin",
+          "kind": "knowledge",
+          "objective": "Объяснить образование тропических муссонов через сезонные изменения нагрева и циркуляции."
+        },
+        {
+          "id": "g7-geo-result-trade-wind-origin",
+          "kind": "knowledge",
+          "objective": "Связать возникновение пассатов с тропической циркуляцией атмосферы."
+        },
+        {
+          "id": "g7-geo-result-westerly-wind-origin",
+          "kind": "knowledge",
+          "objective": "Объяснить преобладающее направление ветров умеренных широт."
+        },
+        {
+          "id": "g7-geo-result-circulation-terms-use",
+          "kind": "knowledge",
+          "objective": "Использовать понятия воздушной массы, муссона, пассата и западного ветра для решения прикладных ситуаций."
+        },
+        {
+          "id": "g7-geo-result-climate-diagram-description",
+          "kind": "written",
+          "objective": "По климатограмме описать температурный режим и сезонность осадков."
+        },
+        {
+          "id": "g7-geo-result-climate-factors-explain",
+          "kind": "written",
+          "objective": "Объяснить климат территории действием конкретных климатообразующих факторов."
+        },
+        {
+          "id": "g7-geo-result-environmental-impact-evaluation",
+          "kind": "written",
+          "objective": "По разным источникам обосновать оценку последствий воздействия человека на природный компонент."
+        },
+        {
+          "id": "g7-geo-result-ocean-current-types",
+          "kind": "knowledge",
+          "objective": "Различить изученные океанические течения по относительной температуре и другим заданным признакам."
+        },
+        {
+          "id": "g7-geo-result-surface-water-temperature-latitude",
+          "kind": "written",
+          "objective": "Сопоставить температуру поверхности океана на разных широтах по нескольким источникам."
+        },
+        {
+          "id": "g7-geo-result-surface-salinity-latitude",
+          "kind": "written",
+          "objective": "Сопоставить солёность поверхности океана на разных широтах по нескольким источникам."
+        },
+        {
+          "id": "g7-geo-result-ocean-temperature-profile",
+          "kind": "written",
+          "objective": "Объяснить изменения температуры воды с широтой и глубиной по данным профилей."
+        },
+        {
+          "id": "g7-geo-result-ocean-salinity-profile",
+          "kind": "written",
+          "objective": "Объяснить изменение солёности с широтой и глубиной по сопоставимым данным."
+        },
+        {
+          "id": "g7-geo-result-ocean-biota-profile",
+          "kind": "written",
+          "objective": "Объяснить пространственные и глубинные различия органического мира океана по данным."
+        },
+        {
+          "id": "g7-geo-result-settlement-stages",
+          "kind": "written",
+          "objective": "Реконструировать последовательность освоения и заселения территории по нескольким источникам."
+        },
+        {
+          "id": "g7-geo-result-compare-country-population",
+          "kind": "written",
+          "objective": "Сравнить численность крупных стран по датированному сопоставимому набору данных."
+        },
+        {
+          "id": "g7-geo-result-compare-density",
+          "kind": "written",
+          "objective": "Сопоставить плотность населения разных территорий по одному масштабу и единицам."
+        },
+        {
+          "id": "g7-geo-result-calculate-density",
+          "kind": "written",
+          "objective": "Рассчитать плотность населения из численности и площади и истолковать величину."
+        },
+        {
+          "id": "g7-geo-result-urban-rural-settlements",
+          "kind": "knowledge",
+          "objective": "Различить городские и сельские поселения по признакам изученного примера."
+        },
+        {
+          "id": "g7-geo-result-major-world-cities",
+          "kind": "knowledge",
+          "objective": "Назвать примеры крупных городов мира из изученного перечня."
+        },
+        {
+          "id": "g7-geo-result-world-religions",
+          "kind": "knowledge",
+          "objective": "Привести примеры мировых религий и отличить их от национальных."
+        },
+        {
+          "id": "g7-geo-result-national-religions",
+          "kind": "knowledge",
+          "objective": "Привести примеры национальных религий в рамках изученных классификаций."
+        },
+        {
+          "id": "g7-geo-result-language-classification",
+          "kind": "knowledge",
+          "objective": "Классифицировать народы по языкам, не подменяя язык гражданством."
+        },
+        {
+          "id": "g7-geo-result-economic-activity-types",
+          "kind": "knowledge",
+          "objective": "Распознать основной вид хозяйственной деятельности по описанию территории."
+        },
+        {
+          "id": "g7-geo-result-country-identification",
+          "kind": "knowledge",
+          "objective": "Определить страну по набору существенных географических признаков."
+        },
+        {
+          "id": "g7-geo-result-compare-nature-population",
+          "kind": "written",
+          "objective": "Сравнить природу и население регионов или стран по общим признакам."
+        },
+        {
+          "id": "g7-geo-result-compare-material-culture",
+          "kind": "written",
+          "objective": "Сопоставить элементы материальной культуры двух территорий по источникам."
+        },
+        {
+          "id": "g7-geo-result-compare-spiritual-culture",
+          "kind": "written",
+          "objective": "Сопоставить элементы духовной культуры двух территорий по источникам."
+        },
+        {
+          "id": "g7-geo-result-compare-human-adaptation",
+          "kind": "written",
+          "objective": "Сравнить способы адаптации людей к различным природным условиям."
+        },
+        {
+          "id": "g7-geo-result-explain-territory-nature",
+          "kind": "written",
+          "objective": "Объяснить выбранную особенность природы отдельной территории."
+        },
+        {
+          "id": "g7-geo-result-explain-territory-population",
+          "kind": "written",
+          "objective": "Объяснить выбранную особенность населения отдельной территории."
+        },
+        {
+          "id": "g7-geo-result-explain-territory-economy",
+          "kind": "written",
+          "objective": "Объяснить особенность хозяйства отдельной территории через релевантные факторы."
+        },
+        {
+          "id": "g7-geo-result-population-use-case",
+          "kind": "written",
+          "objective": "Использовать сведения о населении страны или материка в практической задаче."
+        },
+        {
+          "id": "g7-geo-result-territorial-source-selection",
+          "kind": "written",
+          "objective": "Выбрать подходящие карты, статистику, тексты или изображения для поставленного вопроса о территории."
+        },
+        {
+          "id": "g7-geo-result-represent-map",
+          "kind": "map",
+          "objective": "Нанести нужные сведения на понятную схему или карту с легендой."
+        },
+        {
+          "id": "g7-geo-result-represent-table",
+          "kind": "written",
+          "objective": "Представить географические сведения в таблице с подписями и единицами."
+        },
+        {
+          "id": "g7-geo-result-represent-graph",
+          "kind": "written",
+          "objective": "Изобразить географический ряд графиком с подписанными осями."
+        },
+        {
+          "id": "g7-geo-result-represent-description",
+          "kind": "written",
+          "objective": "Передать географические сведения связным описанием территории."
+        },
+        {
+          "id": "g7-geo-result-territorial-source-integration",
+          "kind": "written",
+          "objective": "Объединить и истолковать сведения о природе, населении и хозяйстве для решения одной задачи."
+        },
+        {
+          "id": "g7-geo-result-nature-society-local",
+          "kind": "written",
+          "objective": "Показать на конкретном территориальном примере взаимное влияние природы и общества."
+        },
+        {
+          "id": "g7-geo-result-global-problems-local-regional",
+          "kind": "knowledge",
+          "objective": "Распознать местное и региональное проявление экологической, ресурсной, энергетической, продовольственной проблемы или неравномерности развития."
+        },
+        {
+          "id": "g7-geo-result-international-cooperation",
+          "kind": "knowledge",
+          "objective": "Привести конкретный пример международного сотрудничества по соответствующей глобальной проблеме."
+        }
+      ]
     }
   ]
 }
