@@ -23,6 +23,7 @@ const files=[
   ["physical-hemispheres.png", "g6-geography-practice-next-source-hemisphere-location", "Скачать физическую карту полушарий (PNG)"],
   ["south-america-srtm-nasa-pia03388.jpg", "g7-geography-practice-next-source-spatial-relief-patterns", "Скачать карту рельефа Южной Америки (JPEG)"],
   ["grade8-minitest-score-scatter.svg", "g8-mathematics-advanced-practice-1129-reading-score-scatter", "Скачать диаграмму рассеивания (SVG)"],
+  ["vermeer-milkmaid-sk-a-2344.jpg", "g7-history-practice-written1542-vermeer-search-pouring", "Скачать репродукцию «Молочница» (Rijksmuseum, JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

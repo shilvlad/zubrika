@@ -28,6 +28,7 @@ MEDIA_TYPES = {
     "senior-physics-grating-readout.svg": "image/svg+xml",
     "senior-physics-polarisation-readings.svg": "image/svg+xml",
     "senior-physics-wien-normalised.svg": "image/svg+xml",
+    "vermeer-milkmaid-sk-a-2344.jpg": "image/jpeg",
 }
 ASSET_DIR = Path(__file__).with_name("practice_assets")
 

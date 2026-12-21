@@ -1,0 +1,30 @@
+{
+  "object_id": "SK-A-2344",
+  "persistent_object_uri": "https://id.rijksmuseum.nl/200108369",
+  "object_url": "https://www.rijksmuseum.nl/en/collection/object/The-Milkmaid--42dd0e658c2979aec8e144d2357c55c0",
+  "provider_image_id": "QkOGy",
+  "rights_label": "Public domain",
+  "rights_uri": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "reuse_policy": "https://data.rijksmuseum.nl/about",
+  "provider_iiif_info_url": "https://iiif.micr.io/QkOGy/info.json",
+  "normal_color_only": true,
+  "credit": "Ян Вермеер. «Молочница», около 1660 г. Rijksmuseum, Амстердам, SK-A-2344. Public domain.",
+  "narrative_alt_ru": "Вертикальная цветная репродукция: женщина в жёлто-синей одежде стоит у окна в комнате с белой стеной.",
+  "official_download": {
+    "file": "SK-A-2344-rijksmuseum-original.jpg",
+    "url": "https://iiif.micr.io/QkOGy/full/max/0/default.jpg",
+    "sha256": "cfbda18087b0a5ef1d404da40095bcbd6b94c87f1338cbb6ae4a5466f57147d4",
+    "width": 4649,
+    "height": 5177,
+    "bytes": 5026944
+  },
+  "teaching_attachment": {
+    "file": "vermeer-milkmaid-sk-a-2344.jpg",
+    "mime": "image/jpeg",
+    "sha256": "e40ea7ecfbacc778b214724f92efc68f46a4de318500375dde94edd9ce239489",
+    "width": 1300,
+    "height": 1448,
+    "bytes": 603968,
+    "transform": "Uncropped Lanczos proportional downsample, RGB JPEG quality 90, no color edits. Preserve provider ICC profile if present; provider supplied none."
+  }
+}
