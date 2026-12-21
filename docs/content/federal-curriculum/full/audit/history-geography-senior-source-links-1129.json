@@ -324,6 +324,17 @@
         "https://www.canpotex.com/sites/default/files/2025-08/Canpotex_Stakeholder%20Report_2025.pdf#page=17"
       ],
       "scope": "see exact prompt and independently reviewed key"
+    },
+    {
+      "artifact": "g10-history-advanced-practice-source3-paid-holidays-text-extraction",
+      "sha256": "20be6137f9737db4c3610e21d850c5fe3d079f7ce6372dc3c40189a3d29e47f7",
+      "requirement": "g10-hist-adv-res-authentic-source-information",
+      "section": "122.9.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2942",
+      "source_urls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%2040/volume-40-I-631-English.pdf#page=4"
+      ],
+      "scope": "see exact prompt and independently reviewed key"
     }
   ]
 }
