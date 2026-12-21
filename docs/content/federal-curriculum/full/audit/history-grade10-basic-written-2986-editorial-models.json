@@ -1,0 +1,325 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-history-practice-written2986-nep-assessment",
+      "artifact_sha256": "dac0904a2d807b02c68fa99049db8c18a2dab890f411795ad8a9487d259bd1af",
+      "section": "121.5.5.1",
+      "requirement": "g10-hist-res-argue-event-assessment",
+      "physical_pdf_pages": [
+        2852,
+        2852
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "review_notes": "Декрет 21.03.1921 предусматривает налог меньший, чем обложение по развёрстке, и распоряжение остатком с местным обменом. В образце это две фактические опоры собственной оценки, а фактические урожаи или сделки прямо не выводятся.",
+      "verified_fact_sources": [
+        {
+          "title": "Декрет ВЦИК от 21 марта 1921 г.",
+          "url": "https://docs.historyrussia.org/ru/nodes/354761",
+          "locator": "Пп. 1–3, 8, цифровая архивная копия; налог и его размер, свободное распоряжение остатками, предел местного оборота",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Президентская библиотека: декрет о продразверстке",
+          "url": "https://www.prlib.ru/history/618934",
+          "locator": "11.01.1919, декрет СНК и порядок разверстки по губерниям; первичный документ в коллекции",
+          "source_kind": "institutional-archive"
+        }
+      ],
+      "editorial_model_sha256": "f8026af5cfd1bab4f4ead41860ada4b143a100bd78c6e3df749652239ca58dc2",
+      "model_answer": "Считаю, что самостоятельность расширялась, хотя обязательства сохранялись. Налог должен был быть ниже разверстки, а остатком разрешалось распоряжаться и пользоваться для местного обмена. Это меняло правила производства и обмена, но декрет не даёт размера реальных урожаев или количества состоявшихся сделок."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-requisition-institutions",
+      "artifact_sha256": "2bf6f4fd5e1f62211d4e69883e2c8dbe8d9fdebf8c5f3b33a1b6b03404de2c24",
+      "section": "121.5.5.1",
+      "requirement": "g10-hist-res-civil-war-social-meaning",
+      "physical_pdf_pages": [
+        2852,
+        2852
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2852",
+      "review_notes": "Показано централизованное распределение обязательных поставок по губерниям и ограничение распоряжения охваченными продуктами; смена на налог не отменяет обязанности, но меняет пользование остатком. Никаких тактических подробностей или обобщённого хозяйственного успеха.",
+      "verified_fact_sources": [
+        {
+          "title": "Декрет ВЦИК от 21 марта 1921 г.",
+          "url": "https://docs.historyrussia.org/ru/nodes/354761",
+          "locator": "Пп. 1–3, 8, цифровая архивная копия; налог и его размер, свободное распоряжение остатками, предел местного оборота",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Президентская библиотека: декрет о продразверстке",
+          "url": "https://www.prlib.ru/history/618934",
+          "locator": "11.01.1919, декрет СНК и порядок разверстки по губерниям; первичный документ в коллекции",
+          "source_kind": "institutional-archive"
+        }
+      ],
+      "editorial_model_sha256": "601a3a66668f14dc67e802f8b2a234b2a8e965ec6b150668be0c1b762489ff7a",
+      "model_answer": "Разверстка сделала централизованное распределение обязательных поставок частью отношений государства и деревни, ограничив распоряжение охваченными продуктами. Замена меньшим налогом сохранила обязанность сдачи, но закрепила за хозяйством распоряжение остатком. Это институциональный сдвиг, не доказательство одинакового улучшения жизни всех семей."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-union-constitution-multinational",
+      "artifact_sha256": "9a525c222ef536cd1b4b8edb6803e77d9a5a7a34fe4b9d1b65dd6b9d40c9094e",
+      "section": "121.5.5.9",
+      "requirement": "g10-hist-res-multinational-state-development",
+      "physical_pdf_pages": [
+        2857,
+        2857
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2857",
+      "review_notes": "Ст. 1 отводит внешние сношения и общий бюджет Союзу; ст. 15 устанавливает представительство союзных и автономных республик, а также указанных автономных областей. Образец отличает юридическую модель от фактического влияния и не утверждает равенство групп или всеобщую автономию.",
+      "verified_fact_sources": [
+        {
+          "title": "Конституция СССР 1924 г., цифровая копия",
+          "url": "https://www.prlib.ru/item/420935",
+          "locator": "Договор, гл. I и IV, издание Наркомюста 1925",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Конституция СССР 1924 г., текст ст. 1",
+          "url": "https://constitution.garant.ru/history/ussr-rsfsr/1924/red_1924/5508661/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+          "locator": "Редакция 31.01.1924, Союзное ведение: пункты а и л",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Конституция СССР 1924 г., текст ст. 15",
+          "url": "https://constitution.garant.ru/history/ussr-rsfsr/1924/red_1924/5508661/chapter/36bfb7176e3e8bfebe718035887e4efc/",
+          "locator": "Редакция 31.01.1924, территориальное представительство",
+          "source_kind": "primary-transcription"
+        }
+      ],
+      "editorial_model_sha256": "44110fed41abeca0b1105cb0ef993dc24cdbfd8b49f2fd3116d152a027191fe9",
+      "model_answer": "Общее государство сочетало общесоюзные полномочия, например бюджет и внешние отношения, с представительством республик и автономий в одной из палат ЦИК. Иначе говоря, различия территориальных единиц были учтены в органе Союза, но наличие нормы о представительстве не показывает, насколько участники могли влиять на решения."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-mukhina-credits",
+      "artifact_sha256": "7b4239332434a12abf6dd05965e39eedb93401ae18612e64400684232bc41892",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-monument-author-context",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "Официальное описание памятника и городской альбом подтверждают: автор пластики Мухина, архитектор/инициатор Иофан; первоначально над советским павильоном Париж-1937, позже Москва. Этикетка отвечает на все части запроса без выдуманной реакции аудитории.",
+      "verified_fact_sources": [
+        {
+          "title": "Музей ВДНХ: паспорт скульптуры",
+          "url": "https://media.vdnh.ru/works/3361",
+          "locator": "Авторство, парижское назначение и московская установка по музейному описанию",
+          "source_kind": "museum-collection"
+        },
+        {
+          "title": "ВДНХ: Экспо мечты",
+          "url": "https://vdnh.ru/expo-dream/",
+          "locator": "Иофан — замысел; Мухина — пластическое воплощение; Париж, 1937",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: московский реставрационный альбом",
+          "url": "https://www.mos.ru/upload/documents/files/105/MOSKVAKOTORAYaEST%282013god%29.pdf#page=122",
+          "locator": "Сваренная листовая оболочка на каркасе, исторический контекст",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "Мосгорнаследие: акт экспертизы скульптурной группы «Хлеб»",
+          "url": "https://www.mos.ru/upload/documents/oiv/akt-gike-skulpturnaya-kompozitsiya-khleb_-1963-g.pdf#page=6",
+          "locator": "Физ. 6: модель 1939 г.; тонированный гипс, ГТГ; оформление планировавшегося ансамбля",
+          "source_kind": "institutional-expert"
+        }
+      ],
+      "editorial_model_sha256": "ed35828152a93b7745a4992b101b15a4653613913fadd5f181a8d899f88a28e8",
+      "model_answer": "Вера Мухина. «Рабочий и колхозница»: монументальная скульптура для советского павильона Всемирной выставки 1937 года в Париже. Борису Иофану принадлежали архитектурный проект и композиционный замысел, а не пластическое исполнение. Московская установка относится к последующей истории произведения."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-perkins-voices",
+      "artifact_sha256": "9e60c101f1729a9fd8604bae8ed4233c8eb34de17b4b2d319fc48768caa9cad4",
+      "section": "121.5.5.6",
+      "requirement": "g10-hist-res-written-author-participants-position",
+      "physical_pdf_pages": [
+        2855,
+        2855
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2855",
+      "review_notes": "Архивы SSA подтверждают инициативу Рузвельта, работу Комитета и радиообращение Перкинс 25.02.1935 о сочетании федеральной и штатной мер. Образец отличает участников и не принимает слушания за утверждённое мнение Конгресса.",
+      "verified_fact_sources": [
+        {
+          "title": "US National Archives: Social Security Act",
+          "url": "https://www.archives.gov/milestone-documents/social-security-act",
+          "locator": "Подписанный акт 14.08.1935; разд. II, §§202, 210",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: стенограмма показаний Перкинс",
+          "url": "https://www.ssa.gov/history/pdf/hr35perkins1.pdf#page=1",
+          "locator": "Слушания 1935 года, показания о послании президента и поручении комитету",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: радиообращение Фрэнсис Перкинс",
+          "url": "https://www.ssa.gov/history/perkinsradio.html",
+          "locator": "25.02.1935: объяснение подхода, взаимоотношений федерации и штатов",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "SSA: payroll and first benefit check Ida May Fuller",
+          "url": "https://www.ssa.gov/history/idapayroll.html",
+          "locator": "Карточка перечислений и первый чек, дата и сумма",
+          "source_kind": "primary-record-and-context"
+        },
+        {
+          "title": "SSA: Brief History of Social Security",
+          "url": "https://www.ssa.gov/history/briefhistory3.html",
+          "locator": "Раздел First Payments: единовременные выплаты, переход к ежемесячным; границы выводов по одной биографии",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "SSA: Administering Social Security: Challenges Yesterday and Today",
+          "url": "https://www.ssa.gov/policy/docs/ssb/v70n3/v70n3p27.html",
+          "locator": "Поправки от 10.08.1939 перенесли начало регулярных выплат 1942→1940",
+          "source_kind": "research-authority"
+        }
+      ],
+      "editorial_model_sha256": "e821cd5ce8c015548cd400706b2a7eaa20f8d42e1aaee6da200115b076f0016c",
+      "model_answer": "Перкинс объясняет и защищает американское сочетание федеральных и штатных мер. Рузвельту она приписывает общую инициативу разработки программы, группе — подготовку предложений. Ни её свидетельство на слушаниях, ни радиообращение не означают, что Конгресс уже поддержал каждую предложенную меру. Это разные голоса и разные институциональные роли."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-retirement-life-change",
+      "artifact_sha256": "a4751677d7cf944f01d366b60c2cb925e481144b0ce7007fc6ae57ee168b76f8",
+      "section": "121.5.5.3",
+      "requirement": "g10-hist-res-daily-life-over-time",
+      "physical_pdf_pages": [
+        2853,
+        2853
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2853",
+      "review_notes": "SSA подтверждает единовременные выплаты в 1937–1939 и первый ежемесячный чек Фуллер 31.01.1940 на 22,54 доллара. Образец объясняет эффект регулярности для правомочной группы, не выводит фактические траты или средний чек по конкретному случаю.",
+      "verified_fact_sources": [
+        {
+          "title": "US National Archives: Social Security Act",
+          "url": "https://www.archives.gov/milestone-documents/social-security-act",
+          "locator": "Подписанный акт 14.08.1935; разд. II, §§202, 210",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: стенограмма показаний Перкинс",
+          "url": "https://www.ssa.gov/history/pdf/hr35perkins1.pdf#page=1",
+          "locator": "Слушания 1935 года, показания о послании президента и поручении комитету",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: радиообращение Фрэнсис Перкинс",
+          "url": "https://www.ssa.gov/history/perkinsradio.html",
+          "locator": "25.02.1935: объяснение подхода, взаимоотношений федерации и штатов",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "SSA: payroll and first benefit check Ida May Fuller",
+          "url": "https://www.ssa.gov/history/idapayroll.html",
+          "locator": "Карточка перечислений и первый чек, дата и сумма",
+          "source_kind": "primary-record-and-context"
+        },
+        {
+          "title": "SSA: Brief History of Social Security",
+          "url": "https://www.ssa.gov/history/briefhistory3.html",
+          "locator": "Раздел First Payments: единовременные выплаты, переход к ежемесячным; границы выводов по одной биографии",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "SSA: Administering Social Security: Challenges Yesterday and Today",
+          "url": "https://www.ssa.gov/policy/docs/ssb/v70n3/v70n3p27.html",
+          "locator": "Поправки от 10.08.1939 перенесли начало регулярных выплат 1942→1940",
+          "source_kind": "research-authority"
+        }
+      ],
+      "editorial_model_sha256": "178f2d7396ba8d60abddd2408c233c2492a6affb63faa1984050082e5cd15531",
+      "model_answer": "Вместо разового поступления подходящие под правила пенсионеры могли рассчитывать на повторяющийся платёж, поэтому появилась возможность учитывать его в ежемесячном бюджете. Первый чек Фуллер подтверждает начало такого механизма, но не показывает средний размер выплат, бедность всех пенсионеров или фактические расходы самой Фуллер."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-social-security-result-consequence",
+      "artifact_sha256": "19e5936bde12d1867e8f37b91060c4715c21d135167ca11e9c58a133fe240720",
+      "section": "121.5.5.5",
+      "requirement": "g10-hist-res-result-consequence-significance",
+      "physical_pdf_pages": [
+        2854,
+        2854
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "review_notes": "Закон 1935 учредил механизм, в 1939 дата начала ежемесячных выплат перенесена с 1942 на 1940, первый чек январь 1940. Образец перечисляет опорные годы, различает норму, реализацию и долгосрочный механизм, не заявляя универсальный охват.",
+      "verified_fact_sources": [
+        {
+          "title": "US National Archives: Social Security Act",
+          "url": "https://www.archives.gov/milestone-documents/social-security-act",
+          "locator": "Подписанный акт 14.08.1935; разд. II, §§202, 210",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: стенограмма показаний Перкинс",
+          "url": "https://www.ssa.gov/history/pdf/hr35perkins1.pdf#page=1",
+          "locator": "Слушания 1935 года, показания о послании президента и поручении комитету",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "SSA: радиообращение Фрэнсис Перкинс",
+          "url": "https://www.ssa.gov/history/perkinsradio.html",
+          "locator": "25.02.1935: объяснение подхода, взаимоотношений федерации и штатов",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "SSA: payroll and first benefit check Ida May Fuller",
+          "url": "https://www.ssa.gov/history/idapayroll.html",
+          "locator": "Карточка перечислений и первый чек, дата и сумма",
+          "source_kind": "primary-record-and-context"
+        },
+        {
+          "title": "SSA: Brief History of Social Security",
+          "url": "https://www.ssa.gov/history/briefhistory3.html",
+          "locator": "Раздел First Payments: единовременные выплаты, переход к ежемесячным; границы выводов по одной биографии",
+          "source_kind": "institutional"
+        },
+        {
+          "title": "SSA: Administering Social Security: Challenges Yesterday and Today",
+          "url": "https://www.ssa.gov/policy/docs/ssb/v70n3/v70n3p27.html",
+          "locator": "Поправки от 10.08.1939 перенесли начало регулярных выплат 1942→1940",
+          "source_kind": "research-authority"
+        }
+      ],
+      "editorial_model_sha256": "922cec16d0ed7d826a7218acc3609e86432b9d7b3fb15856d4e25629ba418a2f",
+      "model_answer": "В 1935 г. появился федеральный правовой механизм обеспечения по старости. В 1939 г. поправки ускорили начало, и с 1940 г. появились ежемесячные выплаты. Историческое значение — возник регулярный федеральный источник дохода для тех застрахованных работников, которые отвечали требованиям; это не равная пенсия для каждого жителя."
+    },
+    {
+      "artifact": "g10-history-practice-written2986-ussr-text-plan",
+      "artifact_sha256": "9071d51073dbcbb6dc03c02c3284de1c47a9bf7642b7776b4c7bf342cfaef057",
+      "section": "121.5.5.8",
+      "requirement": "g10-hist-res-text-to-plan-or-table",
+      "physical_pdf_pages": [
+        2856,
+        2856
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2856",
+      "review_notes": "Три обозначенных смысловых раздела имеют отдельные фактические подпункты: состав, бюджет/внешние сношения, представительство. Основание в Конституции подтверждается, власть и представительство не подменяют друг друга.",
+      "verified_fact_sources": [
+        {
+          "title": "Конституция СССР 1924 г., цифровая копия",
+          "url": "https://www.prlib.ru/item/420935",
+          "locator": "Договор, гл. I и IV, издание Наркомюста 1925",
+          "source_kind": "primary-archive"
+        },
+        {
+          "title": "Конституция СССР 1924 г., текст ст. 1",
+          "url": "https://constitution.garant.ru/history/ussr-rsfsr/1924/red_1924/5508661/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+          "locator": "Редакция 31.01.1924, Союзное ведение: пункты а и л",
+          "source_kind": "primary-transcription"
+        },
+        {
+          "title": "Конституция СССР 1924 г., текст ст. 15",
+          "url": "https://constitution.garant.ru/history/ussr-rsfsr/1924/red_1924/5508661/chapter/36bfb7176e3e8bfebe718035887e4efc/",
+          "locator": "Редакция 31.01.1924, территориальное представительство",
+          "source_kind": "primary-transcription"
+        }
+      ],
+      "editorial_model_sha256": "2c7e656ee3a9c6a950353842e7a5804982c39a35097b3a2c7b679b581ee560aa",
+      "model_answer": "I. Состав Союза: РСФСР, УССР, БССР, Закавказская федерация. II. Ведение Союза: единый государственный бюджет (также подходят внешние сношения). III. Представительство территорий: Совет Национальностей включал представителей республик и автономий. План отделяет членство, компетенцию и механизм представительства."
+    }
+  ]
+}
