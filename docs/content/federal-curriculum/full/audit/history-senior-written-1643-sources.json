@@ -198,6 +198,30 @@
       "source_urls": [
         "https://whc.unesco.org/en/conventiontext"
       ]
+    },
+    {
+      "artifact": "g10-history-practice-written1643-census-1926-measurement-limit",
+      "sha256": "3ffb4f1ab01ba17689b353446079c1b3dba1e4d09aa9f9b73a8df9b71dfa7250",
+      "requirement": "g10-hist-res-testable-cause-hypothesis",
+      "section": "121.5.5.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2854",
+      "source_urls": [
+        "https://docs.historyrussia.org/ru/nodes/399431",
+        "https://55.rosstat.gov.ru/news_vpn-2020/document/71050",
+        "https://static.statmuseum.ru/ebook/censuses_2022_rosstat.pdf#page=173"
+      ]
+    },
+    {
+      "artifact": "g11-history-practice-written1643-who-stages-on-timeline",
+      "sha256": "cf512f06aa4ad0a91a957cbf5bd4535700876a621e5d97486da8babd01a36545",
+      "requirement": "g11-hist-res-time-links",
+      "section": "121.5.6.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2861",
+      "source_urls": [
+        "https://www.who.int/about/history/",
+        "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv004/lltreaties-ustbv004.pdf#page=117",
+        "https://treaties.un.org/pages/ViewDetails.aspx?chapter=9&mtdsg_no=IX-1&src=TREATY"
+      ]
     }
   ]
 }
