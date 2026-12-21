@@ -662,6 +662,121 @@
       "checked_correct_index": 1,
       "checked_correct_text": "«Шемякин суд» — сатира на суд; «Житие» Аввакума — автобиографическое житие; «Вертоград» Полоцкого — придворная и наставительная поэзия.",
       "independent_supplemental_sources": []
+    },
+    {
+      "artifact": "g7-history-fop-3172-gobelins-specialized-workshops",
+      "requirement": "g7-hist-content-manufactures",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "мануфактур",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "The Met, French Decorative Arts during the Reign of Louis XIV",
+          "url": "https://www.metmuseum.org/pt/essays/french-decorative-arts-during-the-reign-of-louis-xiv-1654-1715",
+          "locator": "Gobelins specialists under common supervision"
+        },
+        {
+          "title": "The Met, Sébastien Leclerc I, Colbert Visiting the Gobelins",
+          "url": "https://www.metmuseum.org/art/collection/search/362146",
+          "locator": "Contemporary print and art object documentation"
+        },
+        {
+          "title": "Getty, Woven Gold: Tapestries of Louis XIV",
+          "url": "https://www.getty.edu/art/exhibitions/french_tapestries/FINAL_WOVEN_GOLD_EXHIBITION_PDF.pdf#page=16",
+          "locator": "PDF p16: Colbert united workshops; Le Brun appointed director of entire production chain"
+        }
+      ],
+      "candidate_hash": "dd79aee04fff556c9bab7e5e087a6132e1bbd195b1f2ced2be1a149ef71581e8",
+      "artifact_sha256": "dd79aee04fff556c9bab7e5e087a6132e1bbd195b1f2ced2be1a149ef71581e8",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Различать мануфактуру и цеховое производство и объяснять изменения в социальной структуре.",
+      "previous_artifact_sha256": "b42fd5d06302528b9c7300627ea207402093fbbc9856e7814f6c9f8f70dc7621",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с.4710. Карточка, вопрос и ключ теперь прямо требуют различить полномочия организатора и непосредственную работу специалистов. Это конкретный случай королевского заказа: Met подтверждает объединение нескольких мастерских и роль директора Лебрена; обобщение об исчезновении независимых ремесленников и недоказанная форма найма исключены.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Цех устанавливал правила для мастеров одного ремесла; на Гобеленах руководство координировало заказ для двора, а специалисты выполняли отдельные этапы.",
+      "independent_supplemental_sources": [
+        "https://www.metmuseum.org/ru/essays/european-tapestry-production-and-patronage-1600-1800"
+      ]
+    },
+    {
+      "artifact": "g7-history-fop-3172-fronde-within-louis-reign",
+      "requirement": "g7-hist-content-france-edict-fronde",
+      "subject": "history",
+      "grade": 7,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.5.1.3",
+      "locator": {
+        "reference": "150.5.1.3",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4710,
+          4710
+        ]
+      },
+      "physical_pdf_pages": [
+        4710,
+        4710
+      ],
+      "clause_search_phrase": "Фронда",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4710",
+      "fact_sources": [
+        {
+          "title": "Archives nationales, Édit de Nantes historical authority",
+          "url": "https://rdf.archives-nationales.culture.gouv.fr/garance/entities/place/FRAN_RI_025-d3nza8wi03-1do2qvdqoo0gk/",
+          "locator": "1598 settlement by Henri IV and guarantees for Protestants"
+        },
+        {
+          "title": "Château de Versailles, Louis XIV",
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+          "locator": "Centralized monarchical state, regency and personal rule"
+        },
+        {
+          "title": "Château de Versailles, Gouverner c’est paraître",
+          "url": "https://www.chateauversailles.fr/sites/default/files/presse/documents/epi_gouverner_c_est_paraitre.pdf#page=7",
+          "locator": "Richelieu/Louis XIII, regency and Fronde"
+        },
+        {
+          "title": "Château de Versailles, Louis XIV chronology",
+          "url": "https://en.chateauversailles.fr/resources/pdf/en/presse/dp_louisxiv_en.pdf#page=31",
+          "locator": "PDF p31: majority 1651; end of Fronde 1653; personal reign 1661"
+        }
+      ],
+      "candidate_hash": "f290b0ccc98b5f8820523ec3b0a4d5a9cb7dcf3b193b97a6262c99d01cee35c6",
+      "artifact_sha256": "f290b0ccc98b5f8820523ec3b0a4d5a9cb7dcf3b193b97a6262c99d01cee35c6",
+      "file": "drafts/history-grade7-basic-knowledge-3172.json",
+      "objective": "Расположить Нантский эдикт, политику Людовика XIII и Ришелье, Фронду и правление Людовика XIV в политической хронологии.",
+      "previous_artifact_sha256": "3cd7b2551912168a1611311881a18052e6f16ff7136583ba564ca3f2173dbb0a",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП ООО PDF33, физ. с.4710. Версаль выделяет формальное регентство Анны до 1651, окончание Фронды в 1653 и начало личного правления после Мазарини в 1661. Теперь карточка и ключ правильно говорят о начале при регентстве и завершении после него, не смешивая начало царствования и личного правления. У архивного Нантского эдикта правильное место в последовательности.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Нантский эдикт → политика Людовика XIII и Ришелье → Фронда, начавшаяся при регентстве и завершившаяся после него → личное правление Людовика XIV.",
+      "independent_supplemental_sources": [
+        "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv"
+      ]
     }
   ]
 }
