@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="310" viewBox="0 0 360 310" role="img" aria-labelledby="title desc">
+<title id="title">Условный план пруда на квадратной сетке</title>
+<desc id="desc">Граница пруда отмечена синим контуром; одна клетка соответствует одному квадратному метру.</desc>
+<rect width="360" height="310" fill="white"/>
+<polygon points="30,255 55,280 280,280 280,230 305,205 280,180 305,155 280,130 280,80 255,55 230,80 205,55 180,80 155,55 130,80 105,55 80,80 55,55 30,80" fill="#b9ddf5"/>
+<g fill="none" stroke="#718493" stroke-width="1"><path d="M 30 30 V 280"/><path d="M 80 30 V 280"/><path d="M 130 30 V 280"/><path d="M 180 30 V 280"/><path d="M 230 30 V 280"/><path d="M 280 30 V 280"/><path d="M 330 30 V 280"/><path d="M 30 30 H 330"/><path d="M 30 80 H 330"/><path d="M 30 130 H 330"/><path d="M 30 180 H 330"/><path d="M 30 230 H 330"/><path d="M 30 280 H 330"/></g>
+<polygon points="30,255 55,280 280,280 280,230 305,205 280,180 305,155 280,130 280,80 255,55 230,80 205,55 180,80 155,55 130,80 105,55 80,80 55,55 30,80" fill="none" stroke="#00548b" stroke-width="2.5"/>
+</svg>
