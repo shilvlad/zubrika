@@ -13892,5 +13892,61 @@
     "revision": 1,
     "artifact_sha256": "a9ed3636ac7f53921e693e26451a1eea517bf6bdeb7633ae4380cf6f49865b7f",
     "review_notes": "Расстояния от оси заданы как радиусы дуг, вертикальные силы и начальная горизонтальность определены. Равновесие 3 Н; вертикальные перемещения относятся как 3:1 и противоположны по знаку. Вертикальная входная сила среднего по перемещению 3,6 Н на спуске 0,06 м даёт 0,216 Дж; 0,18/0,216=5/6≈83,3%. Поперечное перемещение не даёт работы."
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "section": "121.5.5.4",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g10-history-practice-source2-ilo-hours-with-exceptions",
+    "requirement": "g10-hist-res-summarise-evidence",
+    "revision": 1,
+    "artifact_sha256": "9bbe6c62eb7326afabd20962a91381cd786af2085fe16db6582e93d6a39a14c6",
+    "review_notes": "C001 ст. 2 теперь верно описана как предел, а не добровольный ориентир. Учтены охват, оба предела и различие между исключёнными категориями и средним для сменной работы до трёх недель."
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "section": "121.5.5.6",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g10-history-practice-source2-weimar-signed-copy-date-place",
+    "requirement": "g10-hist-res-written-date-place",
+    "revision": 1,
+    "artifact_sha256": "cec6ebffffc6104e157acbf4f3b523948e512cfb0678384d65cb3832d9c2c30c",
+    "review_notes": "Дата 11 августа 1919 и Шварцбург относятся к подписанию архивного оригинала. Отдельно проверены принятие 31 июля и вступление в силу через три дня; работа над черновиками не датируется по подписи."
+  },
+  {
+    "subject": "history",
+    "grade": 10,
+    "level": "basic",
+    "section": "121.5.5.6",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g10-history-practice-source2-ekco-streamlined-radio-object",
+    "requirement": "g10-hist-res-object-function-and-date",
+    "revision": 1,
+    "artifact_sha256": "be4d5aeb0fe3a0915828226b4c19b3cc80fc2c5904073d7fce97f8b5d74f6e9d",
+    "review_notes": "Ключ различает модель 1932/1934 и каталогизированный интервал экземпляра 1934–1945, не придумывает точный год. Радиоприём выводится из конкретных признаков."
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "section": "121.5.6.6",
+    "area": "results",
+    "kind": "written",
+    "verification": "rubric",
+    "artifact": "g11-history-practice-source2-early-bird-civilian-object",
+    "requirement": "g11-hist-res-object-function-and-date",
+    "revision": 1,
+    "artifact_sha256": "6b38e418b03e6dffe9e175115d4e55db88cd47f9271d24483ec4b334d391f7b7",
+    "review_notes": "Весь стимул теперь использует один ID A19750767000. Smithsonian подтверждает модель 1:24, передачу Hughes в 1975 и начало трансатлантической эксплуатации аппарата в 1965. Различены назначение модели, полноразмерного аппарата и обе даты; точный год изготовления модели не утверждается."
   }
 ]
