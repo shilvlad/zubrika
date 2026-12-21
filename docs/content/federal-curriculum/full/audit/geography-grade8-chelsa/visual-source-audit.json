@@ -1,0 +1,562 @@
+{
+  "pixels": [
+    {
+      "field": "solar",
+      "city": "А",
+      "centre_xy": [
+        195,
+        1049
+      ],
+      "centre_rgb": [
+        247,
+        230,
+        148
+      ],
+      "legend_rgb": [
+        247,
+        230,
+        148
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 49.73932046178355,
+      "class_index": 1,
+      "legend_class": "2400–<2900"
+    },
+    {
+      "field": "solar",
+      "city": "Б",
+      "centre_xy": [
+        376,
+        1049
+      ],
+      "centre_rgb": [
+        220,
+        107,
+        49
+      ],
+      "legend_rgb": [
+        220,
+        107,
+        49
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 64.42049363362563,
+      "class_index": 4,
+      "legend_class": "3900–<4400"
+    },
+    {
+      "field": "solar",
+      "city": "В",
+      "centre_xy": [
+        557,
+        1049
+      ],
+      "centre_rgb": [
+        246,
+        164,
+        64
+      ],
+      "legend_rgb": [
+        246,
+        164,
+        64
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 60.83584469702052,
+      "class_index": 3,
+      "legend_class": "3400–<3900"
+    },
+    {
+      "field": "solar",
+      "city": "Г",
+      "centre_xy": [
+        738,
+        1049
+      ],
+      "centre_rgb": [
+        254,
+        210,
+        103
+      ],
+      "legend_rgb": [
+        254,
+        210,
+        103
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 49.73932046178355,
+      "class_index": 2,
+      "legend_class": "2900–<3400"
+    },
+    {
+      "field": "solar",
+      "city": "Д",
+      "centre_xy": [
+        919,
+        1049
+      ],
+      "centre_rgb": [
+        247,
+        230,
+        148
+      ],
+      "legend_rgb": [
+        247,
+        230,
+        148
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 49.73932046178355,
+      "class_index": 1,
+      "legend_class": "2400–<2900"
+    },
+    {
+      "field": "jan",
+      "city": "А",
+      "centre_xy": [
+        1157,
+        1049
+      ],
+      "centre_rgb": [
+        182,
+        221,
+        238
+      ],
+      "legend_rgb": [
+        182,
+        221,
+        238
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 85.14105942493316,
+      "class_index": 4,
+      "legend_class": "-10–<0"
+    },
+    {
+      "field": "jan",
+      "city": "Б",
+      "centre_xy": [
+        1338,
+        1049
+      ],
+      "centre_rgb": [
+        182,
+        221,
+        238
+      ],
+      "legend_rgb": [
+        182,
+        221,
+        238
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 85.14105942493316,
+      "class_index": 4,
+      "legend_class": "-10–<0"
+    },
+    {
+      "field": "jan",
+      "city": "В",
+      "centre_xy": [
+        1518,
+        1049
+      ],
+      "centre_rgb": [
+        112,
+        176,
+        220
+      ],
+      "legend_rgb": [
+        112,
+        176,
+        220
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 64.5600495662759,
+      "class_index": 3,
+      "legend_class": "-20–<-10"
+    },
+    {
+      "field": "jan",
+      "city": "Г",
+      "centre_xy": [
+        1699,
+        1049
+      ],
+      "centre_rgb": [
+        88,
+        70,
+        154
+      ],
+      "legend_rgb": [
+        88,
+        70,
+        154
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 65.60487786742691,
+      "class_index": 1,
+      "legend_class": "-40–<-30"
+    },
+    {
+      "field": "jan",
+      "city": "Д",
+      "centre_xy": [
+        1880,
+        1049
+      ],
+      "centre_rgb": [
+        88,
+        122,
+        194
+      ],
+      "legend_rgb": [
+        88,
+        122,
+        194
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 64.5600495662759,
+      "class_index": 2,
+      "legend_class": "-30–<-20"
+    },
+    {
+      "field": "jul",
+      "city": "А",
+      "centre_xy": [
+        2118,
+        1049
+      ],
+      "centre_rgb": [
+        248,
+        198,
+        99
+      ],
+      "legend_rgb": [
+        248,
+        198,
+        99
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 68.33739825307956,
+      "class_index": 6,
+      "legend_class": "10–<20"
+    },
+    {
+      "field": "jul",
+      "city": "Б",
+      "centre_xy": [
+        2299,
+        1049
+      ],
+      "centre_rgb": [
+        234,
+        141,
+        64
+      ],
+      "legend_rgb": [
+        234,
+        141,
+        64
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 68.33739825307956,
+      "class_index": 7,
+      "legend_class": "20–<30"
+    },
+    {
+      "field": "jul",
+      "city": "В",
+      "centre_xy": [
+        2480,
+        1049
+      ],
+      "centre_rgb": [
+        248,
+        198,
+        99
+      ],
+      "legend_rgb": [
+        248,
+        198,
+        99
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 68.33739825307956,
+      "class_index": 6,
+      "legend_class": "10–<20"
+    },
+    {
+      "field": "jul",
+      "city": "Г",
+      "centre_xy": [
+        2661,
+        1049
+      ],
+      "centre_rgb": [
+        248,
+        198,
+        99
+      ],
+      "legend_rgb": [
+        248,
+        198,
+        99
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 68.33739825307956,
+      "class_index": 6,
+      "legend_class": "10–<20"
+    },
+    {
+      "field": "jul",
+      "city": "Д",
+      "centre_xy": [
+        2841,
+        1049
+      ],
+      "centre_rgb": [
+        248,
+        198,
+        99
+      ],
+      "legend_rgb": [
+        248,
+        198,
+        99
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 68.33739825307956,
+      "class_index": 6,
+      "legend_class": "10–<20"
+    },
+    {
+      "field": "pr",
+      "city": "А",
+      "centre_xy": [
+        195,
+        1950
+      ],
+      "centre_rgb": [
+        110,
+        186,
+        199
+      ],
+      "legend_rgb": [
+        110,
+        186,
+        199
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 71.79832867135558,
+      "class_index": 3,
+      "legend_class": "600–<800"
+    },
+    {
+      "field": "pr",
+      "city": "Б",
+      "centre_xy": [
+        376,
+        1950
+      ],
+      "centre_rgb": [
+        246,
+        238,
+        219
+      ],
+      "legend_rgb": [
+        246,
+        238,
+        219
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 34.56877203488721,
+      "class_index": 0,
+      "legend_class": "<250"
+    },
+    {
+      "field": "pr",
+      "city": "В",
+      "centre_xy": [
+        557,
+        1950
+      ],
+      "centre_rgb": [
+        173,
+        217,
+        184
+      ],
+      "legend_rgb": [
+        173,
+        217,
+        184
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 50.67543783727971,
+      "class_index": 2,
+      "legend_class": "400–<600"
+    },
+    {
+      "field": "pr",
+      "city": "Г",
+      "centre_xy": [
+        738,
+        1950
+      ],
+      "centre_rgb": [
+        219,
+        233,
+        198
+      ],
+      "legend_rgb": [
+        219,
+        233,
+        198
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 34.56877203488721,
+      "class_index": 1,
+      "legend_class": "250–<400"
+    },
+    {
+      "field": "pr",
+      "city": "Д",
+      "centre_xy": [
+        919,
+        1950
+      ],
+      "centre_rgb": [
+        173,
+        217,
+        184
+      ],
+      "legend_rgb": [
+        173,
+        217,
+        184
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 50.67543783727971,
+      "class_index": 2,
+      "legend_class": "400–<600"
+    },
+    {
+      "field": "pet",
+      "city": "А",
+      "centre_xy": [
+        1157,
+        1950
+      ],
+      "centre_rgb": [
+        227,
+        181,
+        132
+      ],
+      "legend_rgb": [
+        227,
+        181,
+        132
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 57.07889277132134,
+      "class_index": 2,
+      "legend_class": "500–<650"
+    },
+    {
+      "field": "pet",
+      "city": "Б",
+      "centre_xy": [
+        1338,
+        1950
+      ],
+      "centre_rgb": [
+        135,
+        55,
+        68
+      ],
+      "legend_rgb": [
+        135,
+        55,
+        68
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 65.83312236253116,
+      "class_index": 5,
+      "legend_class": "1000 и выше"
+    },
+    {
+      "field": "pet",
+      "city": "В",
+      "centre_xy": [
+        1518,
+        1950
+      ],
+      "centre_rgb": [
+        227,
+        181,
+        132
+      ],
+      "legend_rgb": [
+        227,
+        181,
+        132
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 57.07889277132134,
+      "class_index": 2,
+      "legend_class": "500–<650"
+    },
+    {
+      "field": "pet",
+      "city": "Г",
+      "centre_xy": [
+        1699,
+        1950
+      ],
+      "centre_rgb": [
+        227,
+        181,
+        132
+      ],
+      "legend_rgb": [
+        227,
+        181,
+        132
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 57.07889277132134,
+      "class_index": 2,
+      "legend_class": "500–<650"
+    },
+    {
+      "field": "pet",
+      "city": "Д",
+      "centre_xy": [
+        1880,
+        1950
+      ],
+      "centre_rgb": [
+        238,
+        217,
+        186
+      ],
+      "legend_rgb": [
+        238,
+        217,
+        186
+      ],
+      "nearest_distance": 0.0,
+      "next_color_distance": 40.24922359499622,
+      "class_index": 1,
+      "legend_class": "350–<500"
+    }
+  ],
+  "unchanged_inputs": {
+    "climate-chelsa-1981-2010-grade8.tif": "7d4eb0dd9359a8b3e537706f25f67622a16512bd482431f14cc4ef16415666c8",
+    "display-cell-values.json": "def5149c79395b69826a947f1368406baf5a473d5c3386acb8bed238ce3191c1",
+    "source-manifest.json": "ad4d477a46651139eaf20ba886279bf1ba3479501a00be7d06281b9ee29b9da6",
+    "ne_50m_coastline.geojson": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+    "ne_50m_lakes.geojson": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52",
+    "ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+  }
+}

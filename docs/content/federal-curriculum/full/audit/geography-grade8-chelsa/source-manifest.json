@@ -1,0 +1,2703 @@
+{
+  "period": "1981-2010",
+  "points_lon_lat": {
+    "Moscow": [
+      37.62,
+      55.75
+    ],
+    "Astrakhan": [
+      48.04,
+      46.35
+    ],
+    "Yakutsk": [
+      129.73,
+      62.03
+    ],
+    "Anadyr": [
+      177.51,
+      64.73
+    ]
+  },
+  "annual_radiation_days": [
+    31,
+    28.233333333333334,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+  ],
+  "samples": {
+    "Moscow": {
+      "t_jan_C": -7.349999999999966,
+      "t_jul_C": 18.950000000000045,
+      "pr_mm_per_year": 690.5,
+      "pet_mm_per_year": 627.8,
+      "rsds_MJ_per_m2_per_year": 3131.84448
+    },
+    "Astrakhan": {
+      "t_jan_C": -3.749999999999943,
+      "t_jul_C": 25.650000000000034,
+      "pr_mm_per_year": 236.5,
+      "pet_mm_per_year": 903.16,
+      "rsds_MJ_per_m2_per_year": 4200.14016
+    },
+    "Yakutsk": {
+      "t_jan_C": -38.64999999999998,
+      "t_jul_C": 19.250000000000057,
+      "pr_mm_per_year": 276.40000000000003,
+      "pet_mm_per_year": 521.08,
+      "rsds_MJ_per_m2_per_year": 3361.06944
+    },
+    "Anadyr": {
+      "t_jan_C": -20.94999999999996,
+      "t_jul_C": 4.9500000000000455,
+      "pr_mm_per_year": 646.6,
+      "pet_mm_per_year": 429.39,
+      "rsds_MJ_per_m2_per_year": 2971.728
+    }
+  },
+  "source_files": [
+    {
+      "variable": "tas",
+      "month": 1,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_01_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_01_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/149078236",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"59604dff853037d4a52f43d19a832007\"",
+        "LastModified": "2026-10-27T15:29:39.377Z",
+        "Size": "149078236"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "air_temperature",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "tas",
+        "variable_long_name": "Daily Mean Near-Surface Air Temperature",
+        "variable_unit": "K",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 2658.0,
+        "Astrakhan": 2694.0,
+        "Yakutsk": 2345.0,
+        "Anadyr": 2522.0
+      },
+      "physical": {
+        "Moscow": 265.8,
+        "Astrakhan": 269.40000000000003,
+        "Yakutsk": 234.5,
+        "Anadyr": 252.20000000000002
+      }
+    },
+    {
+      "variable": "tas",
+      "month": 7,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_07_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_07_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/164914648",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"bbc5c7340aeaa425a248516d77001433\"",
+        "LastModified": "2026-10-27T15:29:45.847Z",
+        "Size": "164914648"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "air_temperature",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "tas",
+        "variable_long_name": "Daily Mean Near-Surface Air Temperature",
+        "variable_unit": "K",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 2921.0,
+        "Astrakhan": 2988.0,
+        "Yakutsk": 2924.0,
+        "Anadyr": 2781.0
+      },
+      "physical": {
+        "Moscow": 292.1,
+        "Astrakhan": 298.8,
+        "Yakutsk": 292.40000000000003,
+        "Anadyr": 278.1
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 1,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_01_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_01_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/346942826",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"4f4bcff8b6693818a979e3adc6729727-42\"",
+        "LastModified": "2026-10-27T15:30:50.266Z",
+        "Size": "346942826"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 501.0,
+        "Astrakhan": 166.0,
+        "Yakutsk": 100.0,
+        "Anadyr": 772.0
+      },
+      "physical": {
+        "Moscow": 50.1,
+        "Astrakhan": 16.6,
+        "Yakutsk": 10.0,
+        "Anadyr": 77.2
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 2,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_02_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_02_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/339601774",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"0f65799ec052ffca5ea7e28ac2ff3d20-41\"",
+        "LastModified": "2026-10-27T15:30:51.240Z",
+        "Size": "339601774"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 390.0,
+        "Astrakhan": 121.0,
+        "Yakutsk": 91.0,
+        "Anadyr": 678.0
+      },
+      "physical": {
+        "Moscow": 39.0,
+        "Astrakhan": 12.100000000000001,
+        "Yakutsk": 9.1,
+        "Anadyr": 67.8
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 3,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_03_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_03_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/354216394",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"c15b512a3919dfa4a8f40adfe54a1e66-43\"",
+        "LastModified": "2026-10-27T15:30:51.991Z",
+        "Size": "354216394"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 341.0,
+        "Astrakhan": 162.0,
+        "Yakutsk": 77.0,
+        "Anadyr": 556.0
+      },
+      "physical": {
+        "Moscow": 34.1,
+        "Astrakhan": 16.2,
+        "Yakutsk": 7.7,
+        "Anadyr": 55.6
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 4,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_04_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_04_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/355984276",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"689dd700307c75462e6c413560a8ebd1-43\"",
+        "LastModified": "2026-10-27T15:30:52.286Z",
+        "Size": "355984276"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 357.0,
+        "Astrakhan": 231.0,
+        "Yakutsk": 89.0,
+        "Anadyr": 389.0
+      },
+      "physical": {
+        "Moscow": 35.7,
+        "Astrakhan": 23.1,
+        "Yakutsk": 8.9,
+        "Anadyr": 38.900000000000006
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 5,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_05_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_05_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/365712838",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"e46c2c61e4b140f2400f115ed1d61a01-44\"",
+        "LastModified": "2026-10-27T15:31:04.405Z",
+        "Size": "365712838"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 468.0,
+        "Astrakhan": 292.0,
+        "Yakutsk": 222.0,
+        "Anadyr": 221.0
+      },
+      "physical": {
+        "Moscow": 46.800000000000004,
+        "Astrakhan": 29.200000000000003,
+        "Yakutsk": 22.200000000000003,
+        "Anadyr": 22.1
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 6,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_06_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_06_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/372652111",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"4247392c0b0b55d017d89dad8a00d1bb-45\"",
+        "LastModified": "2026-10-27T15:31:05.876Z",
+        "Size": "372652111"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 794.0,
+        "Astrakhan": 251.0,
+        "Yakutsk": 413.0,
+        "Anadyr": 302.0
+      },
+      "physical": {
+        "Moscow": 79.4,
+        "Astrakhan": 25.1,
+        "Yakutsk": 41.300000000000004,
+        "Anadyr": 30.200000000000003
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 7,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_07_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_07_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/384971425",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"d212288f646bd1fe516443e19f7216be-46\"",
+        "LastModified": "2026-10-27T15:31:06.695Z",
+        "Size": "384971425"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 832.0,
+        "Astrakhan": 232.0,
+        "Yakutsk": 444.0,
+        "Anadyr": 572.0
+      },
+      "physical": {
+        "Moscow": 83.2,
+        "Astrakhan": 23.200000000000003,
+        "Yakutsk": 44.400000000000006,
+        "Anadyr": 57.2
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 8,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_08_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_08_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/384394279",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"dc1e1839dbfbb1fe324632b98398c392-46\"",
+        "LastModified": "2026-10-27T15:31:07.433Z",
+        "Size": "384394279"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 796.0,
+        "Astrakhan": 208.0,
+        "Yakutsk": 448.0,
+        "Anadyr": 751.0
+      },
+      "physical": {
+        "Moscow": 79.60000000000001,
+        "Astrakhan": 20.8,
+        "Yakutsk": 44.800000000000004,
+        "Anadyr": 75.10000000000001
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 9,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_09_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_09_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/375349612",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"4c11c92fb56da14b33ebab42b8a26502-45\"",
+        "LastModified": "2026-10-27T15:31:18.779Z",
+        "Size": "375349612"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 690.0,
+        "Astrakhan": 165.0,
+        "Yakutsk": 352.0,
+        "Anadyr": 515.0
+      },
+      "physical": {
+        "Moscow": 69.0,
+        "Astrakhan": 16.5,
+        "Yakutsk": 35.2,
+        "Anadyr": 51.5
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 10,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_10_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_10_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/370435995",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"79a65be4186a78cc404c8cadb832b3ec-45\"",
+        "LastModified": "2026-10-27T15:31:20.090Z",
+        "Size": "370435995"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 687.0,
+        "Astrakhan": 182.0,
+        "Yakutsk": 216.0,
+        "Anadyr": 448.0
+      },
+      "physical": {
+        "Moscow": 68.7,
+        "Astrakhan": 18.2,
+        "Yakutsk": 21.6,
+        "Anadyr": 44.800000000000004
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 11,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_11_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_11_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/354232642",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"4d2559b3ba6938f30c01375dc9bd7d30-43\"",
+        "LastModified": "2026-10-27T15:31:20.313Z",
+        "Size": "354232642"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 532.0,
+        "Astrakhan": 189.0,
+        "Yakutsk": 192.0,
+        "Anadyr": 538.0
+      },
+      "physical": {
+        "Moscow": 53.2,
+        "Astrakhan": 18.900000000000002,
+        "Yakutsk": 19.200000000000003,
+        "Anadyr": 53.800000000000004
+      }
+    },
+    {
+      "variable": "pr",
+      "month": 12,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_12_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pr/1981-2010/CHELSA_pr_12_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/349117178",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"a18edfc9846d769817ce1b05539545de-42\"",
+        "LastModified": "2026-10-27T15:31:20.938Z",
+        "Size": "349117178"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "precipitation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "pr of the refrerence period (1981-2010) for the delta change method (Karger et al., 2023) was bias corrected using the Global Precipitation Climatology Centre (GPCC) Full Data Monthly Product Version 2018 dataset (Schneider et al., 2018, DOI: 10.5676/DWD_GPCC/FD_M_V2018_025)",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pr",
+        "variable_long_name": "Precipitation",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 517.0,
+        "Astrakhan": 166.0,
+        "Yakutsk": 120.0,
+        "Anadyr": 724.0
+      },
+      "physical": {
+        "Moscow": 51.7,
+        "Astrakhan": 16.6,
+        "Yakutsk": 12.0,
+        "Anadyr": 72.4
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 1,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_01_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_01_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/395404615",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"ee2aaad7ca18e913af0dc7d26f9b6c9a-48\"",
+        "LastModified": "2026-10-27T15:34:53.885Z",
+        "Size": "395404615"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 865.0,
+        "Astrakhan": 1453.0,
+        "Yakutsk": 16.0,
+        "Anadyr": 540.0
+      },
+      "physical": {
+        "Moscow": 8.65,
+        "Astrakhan": 14.530000000000001,
+        "Yakutsk": 0.16,
+        "Anadyr": 5.4
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 2,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_02_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_02_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/394001276",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"e21cd12ccffcd6188e6f0b95081bb3c4-47\"",
+        "LastModified": "2026-10-27T15:34:55.635Z",
+        "Size": "394001276"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 1352.0,
+        "Astrakhan": 2188.0,
+        "Yakutsk": 97.0,
+        "Anadyr": 588.0
+      },
+      "physical": {
+        "Moscow": 13.52,
+        "Astrakhan": 21.88,
+        "Yakutsk": 0.97,
+        "Anadyr": 5.88
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 3,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_03_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_03_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/406609117",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"7c65ed10fc0d10c0c5dfc1f3a20b577b-49\"",
+        "LastModified": "2026-10-27T15:34:56.744Z",
+        "Size": "406609117"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 3419.0,
+        "Astrakhan": 4919.0,
+        "Yakutsk": 1027.0,
+        "Anadyr": 1309.0
+      },
+      "physical": {
+        "Moscow": 34.19,
+        "Astrakhan": 49.19,
+        "Yakutsk": 10.27,
+        "Anadyr": 13.09
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 4,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_04_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_04_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/419253375",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"132fbeb800313e475e16540cf6f13abe-50\"",
+        "LastModified": "2026-10-27T15:34:59.323Z",
+        "Size": "419253375"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 6287.0,
+        "Astrakhan": 8760.0,
+        "Yakutsk": 4308.0,
+        "Anadyr": 3131.0
+      },
+      "physical": {
+        "Moscow": 62.870000000000005,
+        "Astrakhan": 87.60000000000001,
+        "Yakutsk": 43.08,
+        "Anadyr": 31.310000000000002
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 5,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_05_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_05_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/437699415",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"a9acce0dca0bfe162a39ba4eed7dd572-53\"",
+        "LastModified": "2026-10-27T15:35:10.487Z",
+        "Size": "437699415"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 10184.0,
+        "Astrakhan": 12628.0,
+        "Yakutsk": 8953.0,
+        "Anadyr": 6706.0
+      },
+      "physical": {
+        "Moscow": 101.84,
+        "Astrakhan": 126.28,
+        "Yakutsk": 89.53,
+        "Anadyr": 67.06
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 6,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_06_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_06_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/444227839",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"929cc1359b2d67efe63108533f7971c7-53\"",
+        "LastModified": "2026-10-27T15:35:12.362Z",
+        "Size": "444227839"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 11202.0,
+        "Astrakhan": 14979.0,
+        "Yakutsk": 12301.0,
+        "Anadyr": 7469.0
+      },
+      "physical": {
+        "Moscow": 112.02,
+        "Astrakhan": 149.79,
+        "Yakutsk": 123.01,
+        "Anadyr": 74.69
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 7,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_07_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_07_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/451541902",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"891dfda4eb440dc6c4cb4e013f6f2033-54\"",
+        "LastModified": "2026-10-27T15:35:14.022Z",
+        "Size": "451541902"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 11647.0,
+        "Astrakhan": 15857.0,
+        "Yakutsk": 12623.0,
+        "Anadyr": 7597.0
+      },
+      "physical": {
+        "Moscow": 116.47,
+        "Astrakhan": 158.57,
+        "Yakutsk": 126.23,
+        "Anadyr": 75.97
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 8,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_08_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_08_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/450842036",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"a643553bf4f5447da837eb5b7f2fd98f-54\"",
+        "LastModified": "2026-10-27T15:35:17.296Z",
+        "Size": "450842036"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 8731.0,
+        "Astrakhan": 13499.0,
+        "Yakutsk": 8349.0,
+        "Anadyr": 6713.0
+      },
+      "physical": {
+        "Moscow": 87.31,
+        "Astrakhan": 134.99,
+        "Yakutsk": 83.49,
+        "Anadyr": 67.13
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 9,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_09_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_09_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/445983517",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"c88712b7a3c00ebfdbb1ae592a31cf7d-54\"",
+        "LastModified": "2026-10-27T15:35:28.050Z",
+        "Size": "445983517"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 4713.0,
+        "Astrakhan": 8319.0,
+        "Yakutsk": 3464.0,
+        "Anadyr": 4446.0
+      },
+      "physical": {
+        "Moscow": 47.13,
+        "Astrakhan": 83.19,
+        "Yakutsk": 34.64,
+        "Anadyr": 44.46
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 10,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_10_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_10_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/438125130",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"90809141e3af674b63d15fdc5150a9c1-53\"",
+        "LastModified": "2026-10-27T15:35:29.654Z",
+        "Size": "438125130"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 2383.0,
+        "Astrakhan": 4506.0,
+        "Yakutsk": 866.0,
+        "Anadyr": 2318.0
+      },
+      "physical": {
+        "Moscow": 23.830000000000002,
+        "Astrakhan": 45.06,
+        "Yakutsk": 8.66,
+        "Anadyr": 23.18
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 11,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_11_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_11_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/416646017",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"e7c6ee57bf99a4d0ad7d641b5d88aaa8-50\"",
+        "LastModified": "2026-10-27T15:35:30.199Z",
+        "Size": "416646017"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 1119.0,
+        "Astrakhan": 1962.0,
+        "Yakutsk": 91.0,
+        "Anadyr": 1334.0
+      },
+      "physical": {
+        "Moscow": 11.19,
+        "Astrakhan": 19.62,
+        "Yakutsk": 0.91,
+        "Anadyr": 13.34
+      }
+    },
+    {
+      "variable": "pet",
+      "month": 12,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_12_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/pet/1981-2010/CHELSA_pet_12_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/402578981",
+        "verified_tiff_magic": "49492b0008000000",
+        "ETag": "\"ea5bdcc29700e0fb15e48324aad82811-48\"",
+        "LastModified": "2026-10-27T15:35:32.476Z",
+        "Size": "402578981"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515001,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "water_potential_evaporation_flux",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "calculated with the Penman-Monteith equation",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "pet",
+        "variable_long_name": "Monthly Potential Evapotranspiration",
+        "variable_unit": "kg m-2 month-1",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0,
+        "scale": 0.01,
+        "offset": 0.0
+      },
+      "raw": {
+        "Moscow": 878.0,
+        "Astrakhan": 1246.0,
+        "Yakutsk": 13.0,
+        "Anadyr": 788.0
+      },
+      "physical": {
+        "Moscow": 8.78,
+        "Astrakhan": 12.46,
+        "Yakutsk": 0.13,
+        "Anadyr": 7.88
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 1,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_01_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_01_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/114711516",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"305d799a2b1fdee87aba000338998b79\"",
+        "LastModified": "2026-10-27T15:35:33.394Z",
+        "Size": "114711516"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 20.0,
+        "Astrakhan": 42.0,
+        "Yakutsk": 12.0,
+        "Anadyr": 6.0
+      },
+      "physical": {
+        "Moscow": 20.0,
+        "Astrakhan": 42.0,
+        "Yakutsk": 12.0,
+        "Anadyr": 6.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 2,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_02_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_02_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/125822117",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"f7ad32f5b75c1a7f1fb1339f616fc3b7\"",
+        "LastModified": "2026-10-27T15:35:34.925Z",
+        "Size": "125822117"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 48.0,
+        "Astrakhan": 76.0,
+        "Yakutsk": 44.0,
+        "Anadyr": 30.0
+      },
+      "physical": {
+        "Moscow": 48.0,
+        "Astrakhan": 76.0,
+        "Yakutsk": 44.0,
+        "Anadyr": 30.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 3,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_03_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_03_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/129708936",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"0af132982dfd36d52f132be864f14bd6\"",
+        "LastModified": "2026-10-27T15:35:35.372Z",
+        "Size": "129708936"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 98.0,
+        "Astrakhan": 130.0,
+        "Yakutsk": 106.0,
+        "Anadyr": 90.0
+      },
+      "physical": {
+        "Moscow": 98.0,
+        "Astrakhan": 130.0,
+        "Yakutsk": 106.0,
+        "Anadyr": 90.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 4,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_04_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_04_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/120630466",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"e32b2e00529ac9540b55094c1d62f296\"",
+        "LastModified": "2026-10-27T15:35:37.190Z",
+        "Size": "120630466"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 143.0,
+        "Astrakhan": 174.0,
+        "Yakutsk": 172.0,
+        "Anadyr": 167.0
+      },
+      "physical": {
+        "Moscow": 143.0,
+        "Astrakhan": 174.0,
+        "Yakutsk": 172.0,
+        "Anadyr": 167.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 5,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_05_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_05_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/109764763",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"ec3217a622f91086d9ec58719b80eba6\"",
+        "LastModified": "2026-10-27T15:35:37.758Z",
+        "Size": "109764763"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 186.0,
+        "Astrakhan": 205.0,
+        "Yakutsk": 200.0,
+        "Anadyr": 212.0
+      },
+      "physical": {
+        "Moscow": 186.0,
+        "Astrakhan": 205.0,
+        "Yakutsk": 200.0,
+        "Anadyr": 212.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 6,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_06_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_06_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/102869666",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"43f8534c53f8f9318bd8c68d67157994\"",
+        "LastModified": "2026-10-27T15:35:38.938Z",
+        "Size": "102869666"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 190.0,
+        "Astrakhan": 225.0,
+        "Yakutsk": 221.0,
+        "Anadyr": 207.0
+      },
+      "physical": {
+        "Moscow": 190.0,
+        "Astrakhan": 225.0,
+        "Yakutsk": 221.0,
+        "Anadyr": 207.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 7,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_07_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_07_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/103626489",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"42d938cd7961e6ebe624c59e0b830d6c\"",
+        "LastModified": "2026-10-27T15:35:39.457Z",
+        "Size": "103626489"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 183.0,
+        "Astrakhan": 227.0,
+        "Yakutsk": 205.0,
+        "Anadyr": 173.0
+      },
+      "physical": {
+        "Moscow": 183.0,
+        "Astrakhan": 227.0,
+        "Yakutsk": 205.0,
+        "Anadyr": 173.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 8,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_08_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_08_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/110028626",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"8457c9b223f5da8cc3a8d016011a2ab5\"",
+        "LastModified": "2026-10-27T15:35:41.485Z",
+        "Size": "110028626"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 145.0,
+        "Astrakhan": 201.0,
+        "Yakutsk": 153.0,
+        "Anadyr": 120.0
+      },
+      "physical": {
+        "Moscow": 145.0,
+        "Astrakhan": 201.0,
+        "Yakutsk": 153.0,
+        "Anadyr": 120.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 9,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_09_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_09_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/117992496",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"d376f81b631c658d08ee5909f6421bfc\"",
+        "LastModified": "2026-10-27T15:35:42.318Z",
+        "Size": "117992496"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 93.0,
+        "Astrakhan": 145.0,
+        "Yakutsk": 92.0,
+        "Anadyr": 77.0
+      },
+      "physical": {
+        "Moscow": 93.0,
+        "Astrakhan": 145.0,
+        "Yakutsk": 92.0,
+        "Anadyr": 77.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 10,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_10_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_10_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/120561052",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"e4cb14df5abbb6d595c6ccac4ab01e56\"",
+        "LastModified": "2026-10-27T15:35:43.648Z",
+        "Size": "120561052"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 48.0,
+        "Astrakhan": 90.0,
+        "Yakutsk": 47.0,
+        "Anadyr": 35.0
+      },
+      "physical": {
+        "Moscow": 48.0,
+        "Astrakhan": 90.0,
+        "Yakutsk": 47.0,
+        "Anadyr": 35.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 11,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_11_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_11_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/115348546",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"07d8a82dcc17866cff2abf230c22ac31\"",
+        "LastModified": "2026-10-27T15:35:44.033Z",
+        "Size": "115348546"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 21.0,
+        "Astrakhan": 47.0,
+        "Yakutsk": 17.0,
+        "Anadyr": 8.0
+      },
+      "physical": {
+        "Moscow": 21.0,
+        "Astrakhan": 47.0,
+        "Yakutsk": 17.0,
+        "Anadyr": 8.0
+      }
+    },
+    {
+      "variable": "rsds",
+      "month": 12,
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_12_1981-2010_V.2.1.tif",
+      "key": "chelsa/global/climatologies/rsds/1981-2010/CHELSA_rsds_12_1981-2010_V.2.1.tif",
+      "asset_metadata": {
+        "content_range": "bytes 0-63/110050986",
+        "verified_tiff_magic": "49492a00c0000000",
+        "ETag": "\"440210f9314fb29ab09466e000bf06dc\"",
+        "LastModified": "2026-10-27T15:35:45.763Z",
+        "Size": "110050986"
+      },
+      "bytes_gdal_has_decoded": true,
+      "grid": {
+        "width_height": [
+          43200,
+          20880
+        ],
+        "wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    ID[\"EPSG\",4326]]",
+        "affine": [
+          -180.00013888885002,
+          0.0083333333,
+          0.0,
+          83.99986041515,
+          0.0,
+          -0.0083333333
+        ]
+      },
+      "source_metadata": {
+        "cf_standard_name": "surface_downwelling_shortwave_flux_in_air",
+        "citation1": "Karger, D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E., Linder, P., Kessler, M. (2017). Climatologies at high resolution for the Earth land surface areas. Scientific Data. 4 170122. https://doi.org/10.1038/sdata.2017.122",
+        "contact": "dirk.karger@wsl.ch",
+        "data_cite": "Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E,, Linder, H.P., Kessler, M. (2021) Climatologies at high resolution for the earth’s land surface areas, Version 2.1. EnviDat. https://dx.doi.org/10.16904/envidat.228.v2.1 ",
+        "datetime": "1981-2010",
+        "forcing_activity_id": "Reanalysis",
+        "forcing_citation": "https://doi.org/10.24381/cds.adbb2d47",
+        "forcing_experiment_id": "Observation",
+        "forcing_institution_id": "Copernicus Climate Change Service at ECMWF",
+        "forcing_source_id": "ERA5",
+        "frequency": "climatologies",
+        "institution_id": "WSL",
+        "note": "-",
+        "product": "model-output",
+        "project": "CHELSA",
+        "source_id": "CHELSA_V2.1",
+        "variable": "rsds",
+        "variable_long_name": "Surface Downwelling Shortwave Flux in Air",
+        "variable_unit": "W m-2",
+        "version": "2.1",
+        "AREA_OR_POINT": "Area"
+      },
+      "band": {
+        "type": "UInt16",
+        "noDataValue": 65535.0
+      },
+      "raw": {
+        "Moscow": 13.0,
+        "Astrakhan": 32.0,
+        "Yakutsk": 6.0,
+        "Anadyr": 2.0
+      },
+      "physical": {
+        "Moscow": 13.0,
+        "Astrakhan": 32.0,
+        "Yakutsk": 6.0,
+        "Anadyr": 2.0
+      }
+    }
+  ]
+}

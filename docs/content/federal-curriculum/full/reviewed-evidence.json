@@ -27987,5 +27987,22 @@
     "artifact_sha256": "a14f37eaf78069d272e63a74a681028791cf1a1ae225bd82e1e57f27e9c82524",
     "review_notes": "«Все точки» гарантируют полные ветви: x≠0, y=−12/x; x<0 даёт y>0 (II), x>0 даёт y<0 (IV). Ни точки на осях, ни иных четвертей; обе ветви существуют.",
     "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 8,
+    "level": "basic",
+    "section": "152.6.2.3",
+    "kind": "map",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g8-geography-practice-russia-five-climate-layers",
+    "requirement": "g8-geo-content-russia-five-climate-fields",
+    "artifact_sha256": "d538b48e422b6844f8efac8ba23004fec5a1deec10dd6d3fa71e3467acc34ac9",
+    "review_notes": "Exact editorial PASS §152.6.2.3 PDF33 физ. с.4870. Previous two HOLD defects resolved: real 5×5 excerpts for all five places on all five maps, an outlined centre with transparent interior and separate legible city label; exact-class colors compared in the final JPEG against its own legend (25/25, full sample index). Mixed adjacent cells at January A and precipitation Б/Д no longer obscure the target. Prompt directs specifically to central cells and now requires a possible physical explanation of higher PET at Б; rubric keeps more energy/warmer air or other Penman–Monteith mechanisms explicitly hypothetical, not observed causal attribution, and distinguishes moisture constraint from actual loss. TIFF, cell JSON, source manifest and all three geographic inputs byte-identical to earlier 38-COG, 25-cell independent verification. Shared extent, 1981–2010, units, provenance and CC0 intact. Artifact, prompt and asset exact SHA independently recomputed. Editorial PASS is not runtime publication; before release verify authenticated attachment and expected MIME/hash in product fixture.",
+    "revision": 1,
+    "asset_sha256": {
+      "chelsa-russia-climate-five-panels.jpg": "4f8ffc3e6c3e717467cb83ba7e970be4de93623e3c8b7dccf4a5549f627d0a86"
+    }
   }
 ]

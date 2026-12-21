@@ -206,5 +206,14 @@
     "section": "150.8.3.4.4",
     "editorial_asset_review_required": true,
     "prompt_sha256": "4666ce4d68b1a0cfbae7f248707b57d8109feca5ed007a96d3cc98e3749a3385"
+  },
+  "chelsa-russia-climate-five-panels.jpg": {
+    "id": "g8-geography-practice-russia-five-climate-layers",
+    "subject": "geography",
+    "grade": 8,
+    "level": "basic",
+    "section": "152.6.2.3",
+    "editorial_asset_review_required": true,
+    "prompt_sha256": "2ee124bb394a6ccbd4dac1f7ef461bf5f0eeedad47fa8bd4ac2cd73a4858cc17"
   }
 }
