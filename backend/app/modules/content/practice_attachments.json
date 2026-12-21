@@ -188,5 +188,14 @@
     "section": "152.7.2.2",
     "prompt_sha256": "aa39e761811de7e3a5e520b7af086d7baa54b1c6c280dace9250fdafa69e7ec5",
     "editorial_asset_review_required": true
+  },
+  "grade8-minitest-score-scatter.svg": {
+    "id": "g8-mathematics-advanced-practice-1129-reading-score-scatter",
+    "subject": "mathematics",
+    "grade": 8,
+    "level": "advanced",
+    "section": "147.6.5.2",
+    "prompt_sha256": "93b3aea3a2404dd666800d97075f5f062e73f30df2bd23a5839ef7bdc144cbee",
+    "editorial_asset_review_required": true
   }
 }

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="340" viewBox="0 0 510 340" role="img" aria-labelledby="graph-title graph-desc">
+<title id="graph-title">Число мини-тестов и итоговый балл</title><desc id="graph-desc">Шесть точек: (1;2), (2;4), (3;3), (4;6), (5;5), (6;7).</desc>
+<rect width="510" height="340" fill="#fff"/><text x="66" y="24" font-size="16">Итоговый балл</text>
+<path d="M 133 43 V 275" stroke="#dbe4ed"/><text x="133" y="294" text-anchor="middle">1</text>
+<path d="M 191 43 V 275" stroke="#dbe4ed"/><text x="191" y="294" text-anchor="middle">2</text>
+<path d="M 249 43 V 275" stroke="#dbe4ed"/><text x="249" y="294" text-anchor="middle">3</text>
+<path d="M 307 43 V 275" stroke="#dbe4ed"/><text x="307" y="294" text-anchor="middle">4</text>
+<path d="M 365 43 V 275" stroke="#dbe4ed"/><text x="365" y="294" text-anchor="middle">5</text>
+<path d="M 423 43 V 275" stroke="#dbe4ed"/><text x="423" y="294" text-anchor="middle">6</text>
+<path d="M 75 243 H 450" stroke="#dbe4ed"/><text x="64" y="247" text-anchor="end">1</text>
+<path d="M 75 211 H 450" stroke="#dbe4ed"/><text x="64" y="215" text-anchor="end">2</text>
+<path d="M 75 179 H 450" stroke="#dbe4ed"/><text x="64" y="183" text-anchor="end">3</text>
+<path d="M 75 147 H 450" stroke="#dbe4ed"/><text x="64" y="151" text-anchor="end">4</text>
+<path d="M 75 115 H 450" stroke="#dbe4ed"/><text x="64" y="119" text-anchor="end">5</text>
+<path d="M 75 83 H 450" stroke="#dbe4ed"/><text x="64" y="87" text-anchor="end">6</text>
+<path d="M 75 51 H 450" stroke="#dbe4ed"/><text x="64" y="55" text-anchor="end">7</text>
+<path d="M75 275H454m-9 -5 9 5 -9 5 M75 275V38m-5 9 5 -9 5 9" fill="none" stroke="#202832" stroke-width="1.7"/>
+<text x="66" y="294">0</text><text x="455" y="321" text-anchor="end">Число тренировочных мини-тестов</text>
+<circle cx="133" cy="211" r="5.5" fill="#164b88"/>
+<circle cx="191" cy="147" r="5.5" fill="#164b88"/>
+<circle cx="249" cy="179" r="5.5" fill="#164b88"/>
+<circle cx="307" cy="83" r="5.5" fill="#164b88"/>
+<circle cx="365" cy="115" r="5.5" fill="#164b88"/>
+<circle cx="423" cy="51" r="5.5" fill="#164b88"/>
+</svg>
