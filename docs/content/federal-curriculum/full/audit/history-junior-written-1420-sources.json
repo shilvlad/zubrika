@@ -1,0 +1,192 @@
+{
+  "scope": "Editorial provenance for exact independently reviewed History written practice for grades 5–9. Source links are not a claim of publication or redistribution rights.",
+  "items": [
+    {
+      "artifact": "g5-history-practice-written1420-ros-set-century",
+      "sha256": "e773b1243e202af28d3040c579249a0bd977ed191720c27d00c7ea2cdc09897c",
+      "requirement": "g5-hist-res-date-century",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1420-parthenon-and-rosetta-sequence",
+      "sha256": "e5dc767af9a31ee0c8ac7942afe9eacfdbfc7a6e4127d08652eaa0eba32c31cd",
+      "requirement": "g5-hist-res-event-order",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43",
+        "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Greece_Parthenon_KS2.pdf#page=4"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1420-parthenon-duration",
+      "sha256": "cbae11117c2759d29a4d26ac4f44a46fff7fef6d2091f1c7a4bd75630e16085e",
+      "requirement": "g5-hist-res-event-duration",
+      "section": "150.8.3.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4734",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Greece_Parthenon_KS2.pdf#page=4"
+      ]
+    },
+    {
+      "artifact": "g5-history-practice-written1420-rosetta-present-day-heritage",
+      "sha256": "195590dc397de04dc6a60733ba1483664dee7e6bea451c119898c5f38e1638be",
+      "requirement": "g5-hist-res-heritage-significance",
+      "section": "150.8.3.2.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1420-magna-century-and-medieval-stage",
+      "sha256": "dc351c9b72c95bddfef1760b4ea7f3e858ca09f966929f0ce0247e20e4c42134",
+      "requirement": "g6-hist-res-medieval-event-period",
+      "section": "150.8.3.3.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4736",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1420-magna-why-1215",
+      "sha256": "5e1c66a3348e0d6d42e8594c85ed860bdba70058037a985d1361f45d96304bfd",
+      "requirement": "g6-hist-res-medieval-causes-text",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1420-magna-constraint-case",
+      "sha256": "5e9a3932289abf24ed53a18d87e813cc3d815ee91445b14381fb5d86985c245a",
+      "requirement": "g6-hist-res-medieval-concept-case",
+      "section": "150.8.3.3.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4737",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/ruth-ewan/1215-magna-carta-gallery/"
+      ]
+    },
+    {
+      "artifact": "g6-history-practice-written1420-ostromir-preservation-proposal",
+      "sha256": "0cc7af56bf98a66a73b4342134a591256864df5cebaaa431aef7416589b19107",
+      "requirement": "g6-hist-res-medieval-heritage-protection",
+      "section": "150.8.3.3.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4738",
+      "source_urls": [
+        "https://www.prlib.ru/item/355487"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1420-pet-right-monarch-evaluation",
+      "sha256": "7834c9156cb4cdc3dadc3cac47cd8083c4ec975e64309b38794b01c68870a2ad",
+      "requirement": "g7-hist-res-early-modern-own-position",
+      "section": "150.8.3.4.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/collections/petition-of-right/",
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/petition-of-right/"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1420-rights-parliament-institutions",
+      "sha256": "ac9234751f4e04e4a29ab7d6ace38eb83cd210da68a66b1759ba56e156b101a0",
+      "requirement": "g7-hist-res-early-modern-european-revolutions",
+      "section": "150.8.3.4.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1420-nuremberg-fischer-cup-description",
+      "sha256": "39a46771dffd6b9b8fefa157a9abf01a2ccdc732483a0035c70083498c639efb",
+      "requirement": "g7-hist-res-early-modern-material-monument",
+      "section": "150.8.3.4.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/193566"
+      ]
+    },
+    {
+      "artifact": "g7-history-practice-written1420-nuremberg-fischer-cup-today",
+      "sha256": "3947af5a4017d92ffb4b4950d58375151ca41c03bf913b4e346099b41fccbab1",
+      "requirement": "g7-hist-res-early-modern-heritage-present-role",
+      "section": "150.8.3.4.8",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4739",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/193566"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1420-assembly-articles-claims",
+      "sha256": "c8912881b737966a6cb0b87797c0d3b6371406b26201eb728771168a4f3d96b1",
+      "requirement": "g8-hist-res-extract-written-evidence",
+      "section": "150.8.3.5.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://qpc360.conseil-constitutionnel.fr/constitutional-block"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1420-constitutional-powers-change",
+      "sha256": "2efe2f5c664ef160b774159c8ad3a14db608c005fda3e14520e285ca6dcbc5a0",
+      "requirement": "g8-hist-res-political-development",
+      "section": "150.8.3.5.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/constitution-transcript"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1420-civic-documents-comparison-table",
+      "sha256": "672bb784c3a2fca5ee0b551b1aff404eecbb7558c1ba54c5a1e534d7c6e88b1f",
+      "requirement": "g8-hist-res-fact-table-or-chart",
+      "section": "150.8.3.5.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/constitution-transcript",
+        "https://qpc360.conseil-constitutionnel.fr/constitutional-block"
+      ]
+    },
+    {
+      "artifact": "g8-history-practice-written1420-french-tax-capacity-values",
+      "sha256": "0f794cd9194bc48e8b74fc449672c4f9fdf76c2320dd3463e1e70575d001b0cb",
+      "requirement": "g8-hist-res-historical-values-groups",
+      "section": "150.8.3.5.7",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4741",
+      "source_urls": [
+        "https://qpc360.conseil-constitutionnel.fr/constitutional-block"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1420-us-emancipation-fact-judgment",
+      "sha256": "e92b215be29931feebf6f2c095228fbb7731d886bbf84ccb307058e3464330fa",
+      "requirement": "g9-hist-res-distinguish-fact-interpretation",
+      "section": "150.8.3.6.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1420-emancipation-synchrony",
+      "sha256": "6503e06fbd8f94286a7f7f66f65641a4e0627c940ec55dd454e1fc8d7e56ae07",
+      "requirement": "g9-hist-res-domestic-world-synchrony",
+      "section": "150.8.3.6.1",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html",
+        "https://www.archives.gov/milestone-documents/13th-amendment",
+        "https://www.prlib.ru/history/619069",
+        "https://www.prlib.ru/item/1753539?mode=rusmarc"
+      ]
+    }
+  ]
+}
