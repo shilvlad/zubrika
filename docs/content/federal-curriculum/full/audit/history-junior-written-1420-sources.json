@@ -416,6 +416,19 @@
         "https://nav.shm.ru/en/exhibits/1410/",
         "https://www.liverpool.ac.uk/victoria-gallery-and-museum/blog/2020/liverpool-and-manchester-railway/"
       ]
+    },
+    {
+      "artifact": "g8-history-practice-written1542-muscovy-university-lomonosov-portrait",
+      "sha256": "6ad52eb78a665f443ebe8e213484c2e8e47e7afaa2ebc2f666e59af9f0430ddc",
+      "requirement": "g8-hist-res-person-portrait",
+      "section": "150.8.3.5.5",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "source_urls": [
+        "https://www.prlib.ru/item/425516",
+        "https://djvu.online/file/Gwivm4ISCg003#:~:text=%D0%9F%D0%BE%20%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8",
+        "https://letopis.msu.ru/node/264",
+        "https://www.prlib.ru/history/618970"
+      ]
     }
   ]
 }
