@@ -51,6 +51,9 @@ const files=[
   ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-follow-elevation-up-the-hill", "Скачать учебный план местности (SVG)"],
   ["lugh-school-locality-plan.svg", "g5-geography-practice-next-plan-read-three-plan-symbols", "Скачать учебный план местности (SVG)"],
   ["columbus-gama-first-voyages.svg", "g5-geography-practice-next-map-compare-first-columbus-gama-voyages", "Скачать карту первых путешествий Колумба и Васко да Гамы (SVG)"],
+  ["history-g8-hogarth-looms-met.jpg", "g8-history-practice-visual3047-hogarth-workshop", "Скачать: Гравюра Уильяма Хогарта, лист 1 серии о двух учениках, 1747. (The Met, JPEG)"],
+  ["history-g8-rowlandson-tea-met.jpg", "g8-history-practice-visual3047-three-tea-source-types", "Скачать: А. Офорт Томаса Роулендсона по Сэмюэлу Коллингсу, 1786. (The Met, JPEG)"],
+  ["history-g8-export-teacup-met.jpg", "g8-history-practice-visual3047-three-tea-source-types", "Скачать: Б. Музейная фотография фарфоровой чашки, 1785–1800. (The Met, JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

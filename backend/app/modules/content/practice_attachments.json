@@ -457,5 +457,32 @@
     "section": "152.8.3",
     "prompt_sha256": "4be3805a22706969824e56ad4a7e09dc190fa638beafc8e90a0f1d44fbadd7fd",
     "editorial_asset_review_required": true
+  },
+  "history-g8-hogarth-looms-met.jpg": {
+    "id": "g8-history-practice-visual3047-hogarth-workshop",
+    "subject": "history",
+    "grade": 8,
+    "level": "basic",
+    "section": "150.8.3.5.4",
+    "prompt_sha256": "d3411c254305240f4207bba0139b6109c233913abce9a3310ebb00cfbfd90f74",
+    "editorial_asset_review_required": true
+  },
+  "history-g8-rowlandson-tea-met.jpg": {
+    "id": "g8-history-practice-visual3047-three-tea-source-types",
+    "subject": "history",
+    "grade": 8,
+    "level": "basic",
+    "section": "150.8.3.5.4",
+    "prompt_sha256": "0963cbb0ed28f3e49bdf21d495d07d7055d0d24791e97d701d832c0a9e509e39",
+    "editorial_asset_review_required": true
+  },
+  "history-g8-export-teacup-met.jpg": {
+    "id": "g8-history-practice-visual3047-three-tea-source-types",
+    "subject": "history",
+    "grade": 8,
+    "level": "basic",
+    "section": "150.8.3.5.4",
+    "prompt_sha256": "0963cbb0ed28f3e49bdf21d495d07d7055d0d24791e97d701d832c0a9e509e39",
+    "editorial_asset_review_required": true
   }
 }

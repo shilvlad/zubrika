@@ -1,0 +1,252 @@
+{
+  "scope": "Точные модели ответов, происхождение материалов и тесты локальной выдачи. Не означает публикацию, реальный зачёт или выпуск.",
+  "sources": {
+    "assets": {
+      "history-g8-hogarth-looms-met.jpg": {
+        "filename": "history-g8-hogarth-looms-met.jpg",
+        "mime": "image/jpeg",
+        "provider": "The Metropolitan Museum of Art",
+        "institution_object_url": "https://www.metmuseum.org/art/collection/search/398601",
+        "provider_image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP824992.jpg",
+        "provider_api_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/398601",
+        "license": "CC0 1.0 via Met Open Access/public-domain item",
+        "license_url": "https://www.metmuseum.org/hubs/open-access",
+        "accession": "32.35(36)",
+        "title": "The Fellow 'Prentices at their Looms: Industry and Idleness, plate 1",
+        "date": "September 30, 1747",
+        "artist": "William Hogarth",
+        "credit": "Harris Brisbane Dick Fund, 1932",
+        "alt": "Гравюра Уильяма Хогарта, лист 1 серии о двух учениках, 1747.",
+        "original_sha256": "9a5804c38569cc30b94853bb2e5534a7e8b91fe2a2de27d56ce7dc70c0ee7b44",
+        "original_dimensions": [
+          3650,
+          2779
+        ],
+        "sha256": "f144f56ac09b37e3a5cb05f3f44ea571e2e2db6bbf8fbaff2a94e1a2e0acb1af",
+        "dimensions": [
+          1600,
+          1218
+        ],
+        "bytes": 1102312,
+        "transform": "full image, no crop, aspect-preserving Pillow LANCZOS ≤1600 px, JPEG RGB quality 92"
+      },
+      "history-g8-rowlandson-tea-met.jpg": {
+        "filename": "history-g8-rowlandson-tea-met.jpg",
+        "mime": "image/jpeg",
+        "provider": "The Metropolitan Museum of Art",
+        "institution_object_url": "https://www.metmuseum.org/art/collection/search/811874",
+        "provider_image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP881462.jpg",
+        "provider_api_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/811874",
+        "license": "CC0 1.0 via Met Open Access/public-domain item",
+        "license_url": "https://www.metmuseum.org/hubs/open-access",
+        "accession": "24.63.2054",
+        "title": "Tea (Picturesque Beauties of Boswell, Part the First)",
+        "date": "May 15, 1786",
+        "artist": "Thomas Rowlandson",
+        "credit": "Gift of Georgiana W. Sargent, in memory of John Osborne Sargent, 1924",
+        "alt": "А. Офорт Томаса Роулендсона по Сэмюэлу Коллингсу, 1786.",
+        "original_sha256": "d0ed27ef650f28a47141f17cea09cefd8260131541cd2f57e9ddaf0df36e07ac",
+        "original_dimensions": [
+          3337,
+          3072
+        ],
+        "sha256": "fe2a81960ebb0496d9e24c1fb000e5806f2ed8dbae7df3c1268053a361a39f23",
+        "dimensions": [
+          1600,
+          1473
+        ],
+        "bytes": 1131278,
+        "transform": "full image, no crop, aspect-preserving Pillow LANCZOS ≤1600 px, JPEG RGB quality 92"
+      },
+      "history-g8-export-teacup-met.jpg": {
+        "filename": "history-g8-export-teacup-met.jpg",
+        "mime": "image/jpeg",
+        "provider": "The Metropolitan Museum of Art",
+        "institution_object_url": "https://www.metmuseum.org/art/collection/search/201166",
+        "provider_image_url": "https://images.metmuseum.org/CRDImages/es/original/151010.jpg",
+        "provider_api_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/201166",
+        "license": "CC0 1.0 via Met Open Access/public-domain item",
+        "license_url": "https://www.metmuseum.org/hubs/open-access",
+        "accession": "51.86.213",
+        "title": "Tea cup (part of a service)",
+        "date": "1785–1800",
+        "artist": "",
+        "credit": "Helena Woolworth McCann Collection, Gift of Winfield Foundation, 1951",
+        "alt": "Б. Музейная фотография фарфоровой чашки, 1785–1800.",
+        "original_sha256": "3557cee7bedb6cf11fbcc8cdae7c9106122f077b0874d9530fda4d2ec5ea7c61",
+        "original_dimensions": [
+          680,
+          489
+        ],
+        "sha256": "3557cee7bedb6cf11fbcc8cdae7c9106122f077b0874d9530fda4d2ec5ea7c61",
+        "dimensions": [
+          680,
+          489
+        ],
+        "bytes": 41721,
+        "transform": "original bytes"
+      }
+    },
+    "written_primary": {
+      "url": "https://deriv.nls.uk/dcn23/7736/77364287.23.pdf#page=139",
+      "archive": "National Library of Scotland, digitized book, p139",
+      "locator": "Glenmoriston entry of 31 August 1773, tea prepared by landlord’s daughter; own Russian short paraphrase of public domain text, no legal issue from reusing facsimile as it is not redistributed"
+    },
+    "pdf33_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93"
+  },
+  "items": [
+    {
+      "artifact": "g8-history-practice-visual3047-hogarth-workshop",
+      "requirement": "g8-hist-res-extract-visual-evidence",
+      "artifact_sha256": "d16d60f371271f62519f719905e80866dc4c1a59d7485a803e90948c4927e1eb",
+      "model_answer": "В одной комнате видны две высокие рамы станков. Слева ученик откинул голову и не смотрит на нити; справа другой наклонился к станку и держит руку возле рабочей части. Возможно, художник противопоставляет невнимательность и сосредоточенность. Это авторская сцена; из неё нельзя установить, как обычно работали все ученики.",
+      "model_sha256": "481f03dd8de21d9ef69b2a7e49abe4469cc72351cc1aee52eda10370dd5844f5"
+    },
+    {
+      "artifact": "g8-history-practice-visual3047-three-tea-source-types",
+      "requirement": "g8-hist-res-compare-complementary-sources",
+      "artifact_sha256": "8b125fe54c41d25700110e05d4b801411a8cae1a070eaaed7dc05d2e3a4e45e2",
+      "model_answer": "А: люди собрались у стола с чашками, справа человек держит чашку с блюдцем. В: в другом месте дочь хозяина приготовила гостям чай. Это разные свидетельства о чаепитии как форме гостеприимства. Б: у чашки гербовый рисунок и орнамент по краю; музей относит её к китайскому фарфору для британского рынка. Это свидетельствует об изготовлении посуды для другого рынка, но не доказывает, что именно эту чашку использовали в описанном или изображённом эпизоде.",
+      "model_sha256": "f6cea75fa86ca118f10ac4abddb70ca5c543f716c244297317c21320148cc879"
+    }
+  ],
+  "independent_review": [
+    {
+      "artifact": "g8-history-practice-visual3047-hogarth-workshop",
+      "requirement": "g8-hist-res-extract-visual-evidence",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.4",
+      "locator": {
+        "reference": "150.8.3.5.4",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "clause_search_phrase": "из взаимодополняющих письменных, визуальных и вещественных источников",
+      "objective": "Извлечь относящиеся к вопросу сведения из визуального источника, отличая изображённое от интерпретации.",
+      "artifact_sha256": "d16d60f371271f62519f719905e80866dc4c1a59d7485a803e90948c4927e1eb",
+      "model_sha256": "481f03dd8de21d9ef69b2a7e49abe4469cc72351cc1aee52eda10370dd5844f5",
+      "prompt_sha256": "d3411c254305240f4207bba0139b6109c233913abce9a3310ebb00cfbfd90f74",
+      "asset_sha256": {
+        "history-g8-hogarth-looms-met.jpg": "f144f56ac09b37e3a5cb05f3f44ea571e2e2db6bbf8fbaff2a94e1a2e0acb1af"
+      },
+      "attachment_state": "Exact reviewed bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/398601"
+      ],
+      "verdict": "PASS",
+      "verification": "rubric",
+      "review_notes": "Две рамы станков, положение головы фигуры слева и рука работающей фигуры справа действительно различимы на JPEG. Подпись сохранённой серии и музейная атрибуция подтверждают рамку, но учебный критерий отделяет наблюдаемую позу от авторского противопоставления. Вывод ограничен одним художественным листом; о распорядке реальных мастерских он не свидетельствует. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точные JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "editorial_model_sha256": "481f03dd8de21d9ef69b2a7e49abe4469cc72351cc1aee52eda10370dd5844f5",
+      "editorial_model_utf8_sha256": "15c53980a7a79d4c349b6477c509fa470f0fe28bb461ac929fca20fa7beaac99",
+      "editorial_models_file_sha256": "5c550d3f077a57ba11ecb758ac9e17151775e0a9570ea422d022fe267f88a95a",
+      "reviewed_asset_metadata": {
+        "history-g8-hogarth-looms-met.jpg": {
+          "sha256": "f144f56ac09b37e3a5cb05f3f44ea571e2e2db6bbf8fbaff2a94e1a2e0acb1af",
+          "mime": "image/jpeg",
+          "dimensions": [
+            1600,
+            1218
+          ],
+          "bytes": 1102312,
+          "alt": "Гравюра Уильяма Хогарта, лист 1 серии о двух учениках, 1747.",
+          "accession": "32.35(36)",
+          "institution_object_url": "https://www.metmuseum.org/art/collection/search/398601",
+          "license": "CC0 1.0 via Met Open Access/public-domain item",
+          "license_url": "https://www.metmuseum.org/hubs/open-access"
+        }
+      },
+      "content_review_attachment_state": "exact draft bytes visually reviewed; runtime checks not performed"
+    },
+    {
+      "artifact": "g8-history-practice-visual3047-three-tea-source-types",
+      "requirement": "g8-hist-res-compare-complementary-sources",
+      "subject": "history",
+      "grade": 8,
+      "level": "basic",
+      "kind": "written",
+      "area": "results",
+      "section": "150.8.3.5.4",
+      "locator": {
+        "reference": "150.8.3.5.4",
+        "pdf_pages": [
+          4740,
+          4740
+        ]
+      },
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4740",
+      "physical_pdf_pages": [
+        4740,
+        4740
+      ],
+      "clause_search_phrase": "из взаимодополняющих письменных, визуальных и вещественных источников",
+      "objective": "Сопоставить сведения взаимодополняющих письменных, визуальных и вещественных источников по одному вопросу.",
+      "artifact_sha256": "8b125fe54c41d25700110e05d4b801411a8cae1a070eaaed7dc05d2e3a4e45e2",
+      "model_sha256": "f6cea75fa86ca118f10ac4abddb70ca5c543f716c244297317c21320148cc879",
+      "prompt_sha256": "0963cbb0ed28f3e49bdf21d495d07d7055d0d24791e97d701d832c0a9e509e39",
+      "asset_sha256": {
+        "history-g8-rowlandson-tea-met.jpg": "fe2a81960ebb0496d9e24c1fb000e5806f2ed8dbae7df3c1268053a361a39f23",
+        "history-g8-export-teacup-met.jpg": "3557cee7bedb6cf11fbcc8cdae7c9106122f077b0874d9530fda4d2ec5ea7c61"
+      },
+      "attachment_state": "Exact reviewed bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval.",
+      "fact_sources": [
+        "https://www.metmuseum.org/art/collection/search/811874",
+        "https://www.metmuseum.org/art/collection/search/201166",
+        "https://deriv.nls.uk/dcn23/7736/77364287.23.pdf#page=139"
+      ],
+      "verdict": "PASS",
+      "verification": "rubric",
+      "review_notes": "В А видны посуда на столе и человек справа с чашкой и блюдцем; печатная подпись говорит об угощении, подготовленном женой рассказчика. В дневниковой записи 31 августа 1773, Анок (Гленмористон) чай приготовила дочь хозяина: NLS физ. 139 / печ. 103, это не тот же эпизод. У Б различимы гербовый рисунок и орнамент; происхождение «Китай, для британского рынка» доказано музейной атрибуцией Met, не фотографией самой по себе. Рубрика и модель синтезируют три источника, не приписывая угощению эту чашку. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точные JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "editorial_model_sha256": "f6cea75fa86ca118f10ac4abddb70ca5c543f716c244297317c21320148cc879",
+      "editorial_model_utf8_sha256": "37d60b52baf87c68c8343b8ceb06f9cf439cb22ed71168a3f19371da1457c36d",
+      "editorial_models_file_sha256": "5c550d3f077a57ba11ecb758ac9e17151775e0a9570ea422d022fe267f88a95a",
+      "reviewed_asset_metadata": {
+        "history-g8-rowlandson-tea-met.jpg": {
+          "sha256": "fe2a81960ebb0496d9e24c1fb000e5806f2ed8dbae7df3c1268053a361a39f23",
+          "mime": "image/jpeg",
+          "dimensions": [
+            1600,
+            1473
+          ],
+          "bytes": 1131278,
+          "alt": "А. Офорт Томаса Роулендсона по Сэмюэлу Коллингсу, 1786.",
+          "accession": "24.63.2054",
+          "institution_object_url": "https://www.metmuseum.org/art/collection/search/811874",
+          "license": "CC0 1.0 via Met Open Access/public-domain item",
+          "license_url": "https://www.metmuseum.org/hubs/open-access"
+        },
+        "history-g8-export-teacup-met.jpg": {
+          "sha256": "3557cee7bedb6cf11fbcc8cdae7c9106122f077b0874d9530fda4d2ec5ea7c61",
+          "mime": "image/jpeg",
+          "dimensions": [
+            680,
+            489
+          ],
+          "bytes": 41721,
+          "alt": "Б. Музейная фотография фарфоровой чашки, 1785–1800.",
+          "accession": "51.86.213",
+          "institution_object_url": "https://www.metmuseum.org/art/collection/search/201166",
+          "license": "CC0 1.0 via Met Open Access/public-domain item",
+          "license_url": "https://www.metmuseum.org/hubs/open-access"
+        }
+      },
+      "content_review_attachment_state": "exact draft bytes visually reviewed; runtime checks not performed"
+    }
+  ],
+  "runtime_smoke": [
+    "anonymous 401; no approved or withdraw 404",
+    "wrong grade, section, prompt or another task never unlocks the image",
+    "each approved fixture object returns exact SHA, MIME and safe attachment headers",
+    "production Vue build served locally; desktop and mobile downloaded all three JPEGs, no horizontal overflow"
+  ]
+}
