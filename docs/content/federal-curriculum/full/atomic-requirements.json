@@ -55520,6 +55520,87 @@
           }
         }
       ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.2",
+      "requirements": [
+        {
+          "id": "g7-russian-content-dialogue-induce-action",
+          "kind": "oral",
+          "objective": "Вести диалог-побуждение: сформулировать понятную просьбу или предложение о действии и отреагировать на ответ собеседника.",
+          "locator": {
+            "reference": "19.8.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              34,
+              34
+            ]
+          },
+          "verification_method": "teacher-observation"
+        },
+        {
+          "id": "g7-russian-content-dialogue-exchange-views",
+          "kind": "oral",
+          "objective": "Участвовать в диалоге по обмену мнениями: изложить свою позицию и содержательно ответить на мнение собеседника.",
+          "locator": {
+            "reference": "19.8.2",
+            "paragraph_index": 2,
+            "pdf_pages": [
+              34,
+              34
+            ]
+          },
+          "verification_method": "teacher-observation"
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.4",
+      "requirements": [
+        {
+          "id": "g7-russian-content-publicistic-expressive-means-application",
+          "kind": "written",
+          "objective": "Уместно использовать изученное языковое средство выразительности в собственном кратком публицистическом тексте, соблюдая его цель и адресата.",
+          "locator": {
+            "reference": "19.8.4",
+            "paragraph_index": 4,
+            "pdf_pages": [
+              34,
+              34
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.5",
+      "requirements": [
+        {
+          "id": "g7-russian-content-state-words-grammatical-status",
+          "kind": "knowledge",
+          "objective": "На изученном примере объяснить, почему слова категории состояния выделяют в особую группу и почему их статус в системе частей речи трактуется по-разному.",
+          "locator": {
+            "reference": "19.8.5.5",
+            "paragraph_index": 1,
+            "pdf_pages": [
+              36,
+              36
+            ]
+          }
+        }
+      ]
     }
   ]
 }

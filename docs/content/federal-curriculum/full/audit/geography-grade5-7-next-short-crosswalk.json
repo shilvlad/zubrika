@@ -1,0 +1,214 @@
+{
+  "stage": "exact-draft-candidates-not-reviewed",
+  "links": [
+    {
+      "artifact": "g5-geography-next-short-result-seasons-cause",
+      "requirement": "g5-geo-result-seasons-cause",
+      "grade": 5,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "417f5fb40f4cade9521b5628deac09ae72b1f56f1ac384a5a2ea1d1263d71797"
+    },
+    {
+      "artifact": "g5-geography-next-short-result-earth-structure",
+      "requirement": "g5-geo-result-earth-structure",
+      "grade": 5,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "25574fb13ae2d283cc45da2481aba787c61098d75861bc33ebcec9210acdfb76"
+    },
+    {
+      "artifact": "g5-geography-next-short-result-mineral-rock",
+      "requirement": "g5-geo-result-mineral-rock",
+      "grade": 5,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "4cc5448aff0b5e839d68050424706fa5a590a82beeda72d60c9ff8996b124236"
+    },
+    {
+      "artifact": "g5-geography-next-short-content-magnitude-intensity",
+      "requirement": "g5-geo-content-magnitude-intensity",
+      "grade": 5,
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.3.4.1",
+      "physical_pdf_page": 4863,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863",
+      "artifact_sha256": "94cf065e507d51c0c35cc8c289634d5baf03474c4eecac24e54881bf37b6677c"
+    },
+    {
+      "artifact": "g5-geography-next-short-result-weathering-types",
+      "requirement": "g5-geo-result-weathering-types",
+      "grade": 5,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "d3ec43f8470bb36d9b9ea794064383c1537015c0ddf52f8b5d1ba979c9a2b713"
+    },
+    {
+      "artifact": "g6-geography-next-short-result-tide-ebb",
+      "requirement": "g6-geo-result-tide-ebb",
+      "grade": 6,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.4",
+      "physical_pdf_page": 4883,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "artifact_sha256": "4ebe08bdc9b9a4850274ff25be4f3fc97293443aa0abbe632fe61fb22b629a86"
+    },
+    {
+      "artifact": "g6-geography-next-short-result-groundwater-types",
+      "requirement": "g6-geo-result-groundwater-types",
+      "grade": 6,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.4",
+      "physical_pdf_page": 4883,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "artifact_sha256": "06b0b18d092335bf1948b919d5e43a601688d9f58ab09666400e48fd2856fde4"
+    },
+    {
+      "artifact": "g6-geography-next-short-result-weather-climate",
+      "requirement": "g6-geo-result-weather-climate",
+      "grade": 6,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.4",
+      "physical_pdf_page": 4883,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "artifact_sha256": "4da0020949fc1ea1468af566196fd97535e7cc45c1c148f2321f474d6c9d6a03"
+    },
+    {
+      "artifact": "g6-geography-next-short-result-breeze-day-night",
+      "requirement": "g6-geo-result-breeze-day-night",
+      "grade": 6,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.4",
+      "physical_pdf_page": 4883,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "artifact_sha256": "db161eb6ce5b35eeb25b0d18ba5302ef546b998ae16912f8cb101bdaefdf33ed"
+    },
+    {
+      "artifact": "g6-geography-next-short-result-tides-cause",
+      "requirement": "g6-geo-result-tides-cause",
+      "grade": 6,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.4",
+      "physical_pdf_page": 4883,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4883",
+      "artifact_sha256": "8e326e4089d81b21acca51ddd1600f685d45de51077efc1e1f924b0d02e5b3c6"
+    },
+    {
+      "artifact": "g7-geography-next-short-result-plate-boundary-processes",
+      "requirement": "g7-geo-result-plate-boundary-processes",
+      "grade": 7,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.5",
+      "physical_pdf_page": 4885,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "artifact_sha256": "97b6d5795dd50a6e569b05b807081c63139fc95b1543efeedf042fa8b9047d69"
+    },
+    {
+      "artifact": "g7-geography-next-short-result-classify-air-masses",
+      "requirement": "g7-geo-result-classify-air-masses",
+      "grade": 7,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.5",
+      "physical_pdf_page": 4885,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "artifact_sha256": "4e25386023e9094fdd6eaf3a830e7576844204e8c9dba442c5ba56017c7675c5"
+    },
+    {
+      "artifact": "g7-geography-next-short-content-population-census-methods",
+      "requirement": "g7-geo-content-population-census-methods",
+      "grade": 7,
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.5.2.1",
+      "physical_pdf_page": 4867,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "artifact_sha256": "6b7891d9dd85a1aba392b17896e21510710007abb1be47978d42961ba76d8fb5"
+    },
+    {
+      "artifact": "g7-geography-next-short-content-ocean-ice-and-sea-level",
+      "requirement": "g7-geo-content-ocean-ice-and-sea-level",
+      "grade": 7,
+      "kind": "knowledge",
+      "area": "content",
+      "section": "152.5.1.4",
+      "physical_pdf_page": 4867,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4867",
+      "artifact_sha256": "249c99a08bbd3f6a8cfa78339410f8fcc3a24e314190058999b7556d401f345e"
+    },
+    {
+      "artifact": "g7-geography-next-short-result-economic-activity-types",
+      "requirement": "g7-geo-result-economic-activity-types",
+      "grade": 7,
+      "kind": "knowledge",
+      "area": "results",
+      "section": "152.8.5",
+      "physical_pdf_page": 4885,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "artifact_sha256": "2af6ee6a3d3ad81d080f5559fafbb5e9fa318e26faa41c337043fdcb9cb99232"
+    },
+    {
+      "artifact": "g5-geography-practice-next-short-graticule",
+      "requirement": "g5-geo-result-latitude",
+      "grade": 5,
+      "kind": "map",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "8b8174715173d66568f92f75ac46177887023d3999b8e97b374e87021919139a"
+    },
+    {
+      "artifact": "g5-geography-practice-next-short-graticule",
+      "requirement": "g5-geo-result-longitude",
+      "grade": 5,
+      "kind": "map",
+      "area": "results",
+      "section": "152.8.3",
+      "physical_pdf_page": 4881,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "artifact_sha256": "8b8174715173d66568f92f75ac46177887023d3999b8e97b374e87021919139a"
+    },
+    {
+      "artifact": "g6-geography-practice-next-short-weather-chart",
+      "requirement": "g6-geo-content-weather-chart-symbols",
+      "grade": 6,
+      "kind": "map",
+      "area": "content",
+      "section": "152.4.1.2",
+      "physical_pdf_page": 4865,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4865",
+      "artifact_sha256": "af4e166ab9190c3603283039afab924249c73947f353915ee9ddb5793d23346b"
+    },
+    {
+      "artifact": "g7-geography-practice-next-short-southern-continents",
+      "requirement": "g7-geo-content-southern-continents-position-comparison",
+      "grade": 7,
+      "kind": "map",
+      "area": "content",
+      "section": "152.5.3.1",
+      "physical_pdf_page": 4868,
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4868",
+      "artifact_sha256": "02628d309f65e848b827bed4b4e77d71f5b8eff1f4c91c2c6852b88ec561f562"
+    }
+  ]
+}

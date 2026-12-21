@@ -1,0 +1,1101 @@
+{
+  "snapshot": "2070e8bbbcd28a4ab37ac1fba8efd93c54bc8148",
+  "primary_document": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "edition": "19.08.2026",
+  "school_year": "2026/27",
+  "scope": "All 9 remaining substantive pointers in grades 6–7; no review/coverage status",
+  "excluded_first12": [
+    "19.7.1",
+    "19.7.2",
+    "19.7.3",
+    "19.7.4",
+    "19.7.5.3.2",
+    "19.7.5.3.3"
+  ],
+  "selected_pointers": [
+    {
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "area": "content",
+      "section": "19.7.5.3.4",
+      "pdf_pages": [
+        33,
+        33
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=33",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Грамматическое значение и синтаксическая функция местоимения, роль в тексте",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-009",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-013",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-014",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Разряды местоимений: личные, возвратное, вопросительные, относительные, указательные, притяжательные, неопределённые, отрицательные, определительные",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-010",
+              "section": "19.11.5.8"
+            }
+          ],
+          "reason": "Перечисление конкретизирует область результата «определить разряд», но не создаёт девять различных умений."
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Склонение местоимений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-011",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-034",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Словообразование местоимений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-012",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Морфологический анализ местоимений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-043",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 6,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Речевой этикет и местоимения третьего лица без двусмысленности и неточности",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-035",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-036",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 6,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Притяжательные и указательные местоимения как средства связи предложений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-3-004",
+              "section": "19.11.5.3"
+            },
+            {
+              "id": "g6-russian-result-3-005",
+              "section": "19.11.5.3"
+            },
+            {
+              "id": "g6-russian-result-8-014",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 7,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Правописание не и ни с местоимениями; слитное, раздельное и дефисное написание",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-037",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-038",
+              "section": "19.11.5.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 8,
+          "pdf_pages": [
+            33,
+            33
+          ],
+          "topic": "Орфографический анализ местоимений",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g6-russian-result-8-048",
+              "section": "19.11.5.8"
+            },
+            {
+              "id": "g6-russian-result-8-049",
+              "section": "19.11.5.8"
+            }
+          ],
+          "reason": "Местоимения входят в изученную область орфографического разбора; отдельная копия операции не вводится."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.1",
+      "pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Русский язык как развивающееся явление",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-1-001",
+              "section": "19.11.6.1"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Взаимосвязь языка, культуры и истории народа",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-1-002",
+              "section": "19.11.6.1"
+            },
+            {
+              "id": "g7-russian-result-1-003",
+              "section": "19.11.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.2",
+      "pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Монолог-описание, монолог-рассуждение и монолог-повествование",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-2-001",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-002",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-003",
+              "section": "19.11.6.2"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Диалог — побуждение к действию",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-2-005",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-006",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-028",
+              "section": "19.11.6.2"
+            }
+          ],
+          "reason": "Учебный или жизненный сюжет не требует именно побудить собеседника к действию. Навык из 6 класса уже есть (g6-russian-result-2-005); это повторно названный тип в области другого класса, не смысловой дубль результата 7 класса.",
+          "new_atom": "g7-russian-content-dialogue-induce-action"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Диалог — обмен мнениями",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-2-005",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-006",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-028",
+              "section": "19.11.6.2"
+            }
+          ],
+          "reason": "Предмет разговора не требует встречного обмена позициями. g6-russian-result-2-006 относится к другому классу.",
+          "new_atom": "g7-russian-content-dialogue-exchange-views"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Диалог — запрос и сообщение информации",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-2-007",
+              "section": "19.11.6.2"
+            },
+            {
+              "id": "g7-russian-result-2-008",
+              "section": "19.11.6.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.4",
+      "pdf_pages": [
+        34,
+        34
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Функциональные разновидности: разговорная, научная, публицистическая, официально-деловая и язык художественной литературы",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-4-001",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-002",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-003",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-004",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-005",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-009",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-015",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-016",
+              "section": "19.11.6.4"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Сфера, функции и языковые особенности публицистической речи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-4-004",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-005",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-015",
+              "section": "19.11.6.4"
+            }
+          ],
+          "reason": "Признаки языка в рамках темы проверяются выявлением выразительных средств вместе с анализом разновидностей; официальный лист не вводит дополнительного списка конкретных признаков."
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Репортаж, заметка и интервью",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-4-006",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-007",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-008",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-011",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-012",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-013",
+              "section": "19.11.6.4"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Употребление языковых средств выразительности в публицистическом тексте",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-4-005",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-011",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-012",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-013",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-015",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-2-028",
+              "section": "19.11.6.2"
+            }
+          ],
+          "reason": "Распознать выразительность или написать текст по жанровым нормам недостаточно: рубрика жанра может не требовать ни одного средства выразительности.",
+          "new_atom": "g7-russian-content-publicistic-expressive-means-application"
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "topic": "Официально-деловой стиль и инструкция",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-4-009",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-010",
+              "section": "19.11.6.4"
+            },
+            {
+              "id": "g7-russian-result-4-014",
+              "section": "19.11.6.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.1",
+      "pdf_pages": [
+        34,
+        35
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=34",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Морфология как раздел науки о языке (обобщение)",
+          "relation": "review-no-new-scope",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-6-001",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-002",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-003",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-004",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-005",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-006",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-007",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-008",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-6-009",
+              "section": "19.11.6.6"
+            }
+          ],
+          "reason": "Заголовок на с. 34, содержательный абзац на с. 35. Прямо помечено «обобщение», нет самостоятельной новой классификации или правила."
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.2",
+      "pdf_pages": [
+        35,
+        35
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=35",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Особая форма глагола, её признаки, синтаксические функции и роль в речи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-6-001",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-7-001",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-002",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-003",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-004",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-012",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-014",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Причастный оборот и его пунктуация",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-013",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-022",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Действительные и страдательные причастия",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-006",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Полные и краткие страдательные причастия",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-007",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Время причастий, склонение и орфография падежных окончаний",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-005",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-009",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-015",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Созвучные причастия и прилагательные, ударение",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-008",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-025",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 6,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Морфологический анализ причастия",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-010",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 7,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Гласные в суффиксах причастий; н/нн в причастиях и отглагольных прилагательных",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-016",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-017",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-018",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-019",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-020",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 8,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Слитное и раздельное написание не с причастиями",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-021",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 9,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Орфографический анализ причастий",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-011",
+              "section": "19.11.6.7"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 10,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Синтаксический и пунктуационный анализ предложений с причастным оборотом",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-7-023",
+              "section": "19.11.6.7"
+            },
+            {
+              "id": "g7-russian-result-7-024",
+              "section": "19.11.6.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.3",
+      "pdf_pages": [
+        35,
+        35
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=35",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Деепричастие как особая форма, глагольные и наречные признаки, функция и роль",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-6-002",
+              "section": "19.11.6.6"
+            },
+            {
+              "id": "g7-russian-result-8-001",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-002",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-003",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-004",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-009",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Деепричастный оборот; пунктуация и построение предложений с оборотом и одиночным деепричастием",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-008",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-012",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-013",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-014",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-015",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 3,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Совершенный и несовершенный вид; ударение",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-005",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-020",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 4,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Морфологический анализ",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-006",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 5,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Гласные в суффиксах; слитное и раздельное написание не",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-010",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-011",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 6,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Орфографический анализ",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-007",
+              "section": "19.11.6.8"
+            }
+          ]
+        },
+        {
+          "paragraph_index": 7,
+          "pdf_pages": [
+            35,
+            35
+          ],
+          "topic": "Синтаксический и пунктуационный анализ деепричастного оборота в предложении",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-8-017",
+              "section": "19.11.6.8"
+            },
+            {
+              "id": "g7-russian-result-8-019",
+              "section": "19.11.6.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.5",
+      "pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=36",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            36,
+            36
+          ],
+          "topic": "Вопрос о словах категории состояния в системе частей речи",
+          "relation": "related-not-equivalent",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-10-001",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-002",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-003",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-004",
+              "section": "19.11.6.10"
+            }
+          ],
+          "reason": "Значение, признаки и функция описывают сами слова, не научный вопрос об их месте в системе. Не предписывать единственно верного школьного ответа об их таксономическом статусе.",
+          "new_atom": "g7-russian-content-state-words-grammatical-status"
+        },
+        {
+          "paragraph_index": 2,
+          "pdf_pages": [
+            36,
+            36
+          ],
+          "topic": "Общее грамматическое значение, морфологические признаки и синтаксическая функция; роль в речи",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-10-001",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-002",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-003",
+              "section": "19.11.6.10"
+            },
+            {
+              "id": "g7-russian-result-10-004",
+              "section": "19.11.6.10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "russian",
+      "grade": 7,
+      "level": "basic",
+      "area": "content",
+      "section": "19.8.5.6",
+      "pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=36",
+      "scope_items": [
+        {
+          "paragraph_index": 1,
+          "pdf_pages": [
+            36,
+            36
+          ],
+          "topic": "Общая характеристика служебных частей речи и отличие от самостоятельных",
+          "relation": "semantic-duplicate",
+          "existing_results": [
+            {
+              "id": "g7-russian-result-11-001",
+              "section": "19.11.6.11"
+            },
+            {
+              "id": "g7-russian-result-11-002",
+              "section": "19.11.6.11"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
