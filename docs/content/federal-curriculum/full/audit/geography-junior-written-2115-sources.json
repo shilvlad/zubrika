@@ -128,6 +128,22 @@
       "section": "152.8.7",
       "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4890",
       "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-junior2115-climate-change-source-analysis",
+      "sha256": "7b53b1fac4854a0c0386574f407559debc3063cadf9b63a7f3ee33dcdefe0ee6",
+      "requirement": "g6-geo-result-climate-change-source-analysis",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4884",
+      "source_urls": []
+    },
+    {
+      "artifact": "g6-geography-practice-junior2115-environmental-solutions",
+      "sha256": "39d4c76e2bdd98d880dd71b8d384c8a46b03a2ceb633418e25809432fef6cfa9",
+      "requirement": "g6-geo-result-environmental-solutions",
+      "section": "152.8.4",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4885",
+      "source_urls": []
     }
   ]
 }

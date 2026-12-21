@@ -1,0 +1,167 @@
+{
+  "scope": "Reviewed editorial models, retained for audit only; runtime serves practice records and task-specific rubrics, not this file.",
+  "items": [
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-summary",
+        "requirement": "g10-hist-adv-res-summarise-historical-information",
+        "artifact_sha256": "e7ebe03380d0dd87dbeb3a075f12fdd73f4c20397fa8853586cf4d35a4581c39",
+        "model_answer": "Оба текста закрепляли расширение доступа к образованию, но советская Конституция провозгласила общее право и назвала бесплатность вплоть до высшего, а британский закон возложил школьные обязанности на местные власти и запретил плату в содержимых ими школах. Реальный доступ по этим нормам не измерить."
+      },
+      "editorial_model_sha256": "bfc36923c6111165674c8d3a0be532b9cf0f1fc5dbc7967d9b136b2d0c4b1877"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-soviet-school-inquiry-goal",
+        "requirement": "g10-hist-adv-res-inquiry-goal",
+        "artifact_sha256": "3fce53cc338ae7a4eabf8bbf75a129ae7a8ac259980299016fa53e48c562ecf8",
+        "model_answer": "Составить и сверить со ст. 121 схему того, какое право провозглашено и какими прямо названными мерами его предполагали обеспечивать."
+      },
+      "editorial_model_sha256": "c107136c0f2d30c3dcced97de1fdb549146e40eac070d7125ecb12a878f1e145"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-inquiry-expected-result",
+        "requirement": "g10-hist-adv-res-inquiry-expected-result",
+        "artifact_sha256": "ae9d091de8127c4422558f241662de2df08410c2b72939e7ddcc4620677a7a71",
+        "model_answer": "Сравнение даст различие в охвате норм, но не ответит, насколько бесплатные места были доступны фактически, поскольку нужны школьные отчёты или статистика."
+      },
+      "editorial_model_sha256": "d769e31e02951b20bf442898eb97f5b50464d3e55a505083f19ee1844ab0a74d"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-fact-selection",
+        "requirement": "g10-hist-adv-res-select-facts-for-assessment",
+        "artifact_sha256": "ceb2b6c0f286da0f80b11e9fe19f13ff8fcc796203ee0c664d68a3996f4e4596",
+        "model_answer": "Бесплатность подтверждают 1 и 4. О способах создать доступ свидетельствуют 2 и 3, но это разные нормы: обязательное обучение и обязанность обеспечить школы. Даты сами по себе этот тезис не подтверждают."
+      },
+      "editorial_model_sha256": "c197c636a8444ecf5b048fc6a16f14e6f3e519c627db103acd6f92263c8c84db"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-compare",
+        "requirement": "g11-hist-adv-res-independent-comparison",
+        "artifact_sha256": "a8a3a001c54802f728c771500956d8d04a4895eb00232284394384a4432442d2",
+        "model_answer": "По критерию обязательности ст. 45 говорит о среднем образовании, ст. 28 — о начальном. Оба текста предусматривают бесплатность, но советская норма охватывает все виды образования, а конвенция гарантирует бесплатное начальное и перечисляет бесплатность среди мер доступа к среднему."
+      },
+      "editorial_model_sha256": "ba1fde2d72fd48db89a684e334f1e6e44c2380aba4737cbfa000112c179b4d59"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-analogy",
+        "requirement": "g11-hist-adv-res-bounded-historical-analogy",
+        "artifact_sha256": "e4e891ef4f5e432f2111e3eb286b3ea001738f53cf5558a73f9e98d1ea76782f",
+        "model_answer": "Два договора используют одинаковый принцип для начальной школы, но один посвящён образовательной дискриминации, другой — более широким правам ребёнка. По буквальному совпадению одной нормы не следует равенство договоров в целом."
+      },
+      "editorial_model_sha256": "c5465bd7a2a5a3eaffa86d330b58c3a94bae531198e60735ea01d03b8116502e"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-inquiry-problem",
+        "requirement": "g11-hist-adv-res-inquiry-problem",
+        "artifact_sha256": "1e690e6417fb22c2922dbc69d42a73046dd692a36118dd8eb24d26bf2d615d1a",
+        "model_answer": "Какие требования к доступу на начальной и средней ступенях совпали или изменились в формулировках 1960 и 1989 гг.? Ответ проверим по ст. 4(a) и ст. 28(1)(a–b)."
+      },
+      "editorial_model_sha256": "8a5dbc87d07e65e6b464d9e880d09b6a33af22d99f44ee8dcee240ed927e989f"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-method",
+        "requirement": "g11-hist-adv-res-inquiry-method-fit",
+        "artifact_sha256": "c29c171d788a6ba6b0d5441286a2a2b824f6f6597d3b361204d79c81bffeee18",
+        "model_answer": "Я бы выписал положения об одной ступени и отметил отдельно, где сказано об общей доступности, а где названы меры, включая бесплатность. Грамотность может характеризовать положение, но не содержание договора."
+      },
+      "editorial_model_sha256": "160acf16f1f6d4f8e7f59f1bab7f930bf6c4fd72b58e53442dfd8d9ba2dfcba4"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-zemstvo-legal-extract",
+        "requirement": "g11-hist-adv-res-review-authentic-source-information",
+        "artifact_sha256": "1a7ad1f7357bbf273aa1af13aa02a789ac6c08feb9ba2b006df26d848617f37c",
+        "model_answer": "По ст. 2, п. VII земство участвовало в попечении о народном образовании преимущественно хозяйственно и в установленных законом пределах; про полную самостоятельность учебных программ здесь не сказано."
+      },
+      "editorial_model_sha256": "9a7e0cbffccf6d7b5d1eccdd3ebd046392f8fed7976406edb34aebd8b676d5da"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-zemstvo-source-context",
+        "requirement": "g11-hist-adv-res-review-source-context-check",
+        "artifact_sha256": "8da8b6018dcb6eacfda971ee649e4846e52368168809a549966c12143764532b",
+        "model_answer": "Закон учреждает орган и перечисляет, что он может делать; его условия не сообщают заранее, сколько школ конкретное земство реально откроет."
+      },
+      "editorial_model_sha256": "ee6d80e118f38380b2c4c0bd3dcd39ab1adc7324e4aaa6be59616249dcec6b8f"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-comparability",
+        "requirement": "g10-hist-adv-res-comparison-applicability",
+        "artifact_sha256": "6e96cb0d249089e6b23216977556558fcdedee35c1c50800b21f0652cabdbdff",
+        "model_answer": "Первый вопрос можно исследовать по обоим текстам: в СССР бесплатность, включая высшее образование, названа средством обеспечения права граждан, а британский фрагмент запрещает плату за приём и обучение в содержимых местной властью школах. Для вопроса, где училось больше детей, этого недостаточно: понадобятся сопоставимые данные о числе или доле школьников в одной и той же возрастной группе, за сопоставимые годы и с ясными территориальными границами."
+      },
+      "editorial_model_sha256": "4f91976d1dace777a238529b91d175ef7ba50ffd518fcc2f2d0a74b84c4a1a8c"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-independent-comparison",
+        "requirement": "g10-hist-adv-res-independent-comparison",
+        "artifact_sha256": "538ad1219e48e5343c91ff4d71d4ff759ebee22454417c7ce5e5e2fddfbbb00a",
+        "model_answer": "Критерий 1 — ступени: ст. 121 Конституции СССР называет обязательное начальное обучение и бесплатность включая высшее; § 8 британского закона касается достаточного числа начальных и средних школ. Критерий 2 — как закреплена бесплатность: в СССР она названа средством обеспечения общего права, а в данной школьной выжимке § 61 запрет платы за приём и обучение относится к школам, содержимым местной властью. Это сравнение школьной части выжимки: полный § 61(1) содержит также county colleges, а не только школы. Оба текста предусматривают меры доступа, но через разные правовые конструкции и с разным охватом."
+      },
+      "editorial_model_sha256": "cb9258daa4b3faa07eceeffb1941269771a289dbd55e0dc00e40db87f40eb5c5"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-evidence-conclusion",
+        "requirement": "g10-hist-adv-res-comparison-conclusion",
+        "artifact_sha256": "9270220d1946af3e14d5cfebcc927db4ca005b35de9963d06ccd15e0c644a582",
+        "model_answer": "Обе нормы нацелены на юридическое снижение финансового барьера, но регулируют его по-разному: советская статья предусматривает бесплатность включая высшее образование, а британская выжимка показывает запрет платы за приём и обучение в школах, содержимых местной властью. По этим текстам нельзя определить фактическую доступность школ или посещаемость."
+      },
+      "editorial_model_sha256": "e3d88471cad9f5356a562271a232ff064898210b6a642bbdd015801ddfe96496"
+    },
+    {
+      "model": {
+        "artifact": "g10-history-advanced-practice-written2136-school-rights-bounded-analogy",
+        "requirement": "g10-hist-adv-res-bounded-historical-analogy",
+        "artifact_sha256": "37ecce5975117516743c1fe151a591259029a3df8719180ce933ac9923fcfbb7",
+        "model_answer": "А похоже на Б по механизму юридического снижения денежного барьера: в советской Конституции бесплатность названа средством обеспечения права на образование, а британский закон запрещает плату за приём и обучение в школах, содержимых местной властью. Но из школьной нормы британской карточки нельзя вывести бесплатность высшего образования, прямо названную в советской статье; данные о фактическом исполнении отсутствуют в обеих карточках."
+      },
+      "editorial_model_sha256": "1139c18a71ee42f283a7107267d6b3e81e4bc926d4273c9c682693d8889d3ad6"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-compare-conclusion",
+        "requirement": "g11-hist-adv-res-comparison-conclusion",
+        "artifact_sha256": "bd029fd62d1cc4199109efc9857a7cb17fde957b73a67674ddcc53aa30054145",
+        "model_answer": "Обе нормы предусматривают одновременно обязательное и бесплатное начальное образование. Для средней ступени оба текста говорят о доступности, а конвенция 1989 г. дополнительно называет бесплатность и помощь при необходимости среди мер. Из этого не следует, что обе конвенции безусловно гарантировали бесплатность среднего образования."
+      },
+      "editorial_model_sha256": "fc62ef1d94b66eef03db646b9bcb6ea82cd72183e24a7be3189de3cfec7de278"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-inquiry-goal",
+        "requirement": "g11-hist-adv-res-inquiry-goal",
+        "artifact_sha256": "9d3479c8535afebf5b138b594521e9c840b48cef0380c7d4fa3baeaa71ce88c7",
+        "model_answer": "Цель — выявить сходства и различия формулировок о доступности среднего образования в 1960 и 1989 гг. и показать их в таблице с отсылками к ст. 4(a) и ст. 28(1)(b). Такая таблица устанавливает содержание правовых формулировок, но не реальную доступность среднего образования."
+      },
+      "editorial_model_sha256": "ebc492bc2f922ff1b76143660f362b665f942139a85ba2ed0cca9de6cf77192e"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-education-treaties-expected",
+        "requirement": "g11-hist-adv-res-inquiry-expected-result",
+        "artifact_sha256": "9a941d2d68d8120ae558b0f1eb5b15625f2be7913716611bf78dcc9c583aec2c",
+        "model_answer": "Таблица покажет, какие требования повторяются, и где они различаются по ступени или по средствам доступа. Она не покажет, выросла ли доля детей, окончивших среднюю школу: договоры не содержат показателей завершения обучения, поэтому потребуются сопоставимые школьные отчёты или официальная статистика."
+      },
+      "editorial_model_sha256": "2791e42294db82c37a955fce36158d3f3887f8fd70ae7158c38ae828d1e513db"
+    },
+    {
+      "model": {
+        "artifact": "g11-history-advanced-practice-written2136-zemstvo-information-value",
+        "requirement": "g11-hist-adv-res-review-information-value",
+        "artifact_sha256": "bbe927831ffca88ebf4b204fdb90130a1de29a4cb6afeefc03aff8f558f496ad",
+        "model_answer": "Положение особенно ценно для установления правовой роли земств: по ст. 2, п. VII они участвовали в попечении о народном образовании преимущественно в хозяйственном отношении и в законных пределах. Для выяснения фактических затрат нужен отчёт об исполнении расходов соответствующего земства за выбранный год, с отдельной строкой по школам или народному образованию."
+      },
+      "editorial_model_sha256": "45f171c87174fe241967f812c55075406b55873b5e9f7521675b1de3ee4171b5"
+    }
+  ]
+}
