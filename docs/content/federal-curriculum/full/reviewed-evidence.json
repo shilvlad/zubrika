@@ -21647,5 +21647,61 @@
     "artifact_sha256": "bedf1b0084ce53d16137adb05721d2991d78f2b4b7226b8fa76c74ef32f81040",
     "review_notes": "Месячный проездной 1900 руб. проходит при бюджете 3000 руб.; автомобиль 4300 руб., превышение 1300, разница 2400. Теперь все числа явно запрошены. В качестве объяснённого неценового фактора на проездном поездка на 20 минут дольше; допустимы другие объяснённые факторы. ФОП33 §152.8.7, физ. 4891.",
     "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 9,
+    "level": "basic",
+    "section": "150.8.3.6.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-history-practice-written1420-emancipation-norma-table",
+    "requirement": "g9-hist-res-make-systematic-table",
+    "artifact_sha256": "f652f004da3e55ed565c683a832b30a993265b9727497c5ceddc074c7e271212",
+    "review_notes": "NARA, XIII поправка, §1: исключение обусловлено наказанием за преступление с надлежащим осуждением. Теперь это есть и в условии, и в рубрике. Таблица требует три общих основания сравнения и три разные правовые оговорки; российская строка точно названа о помещичьих крепостных.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 9,
+    "level": "basic",
+    "section": "150.8.3.6.6",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-history-practice-written1420-emancipation-common-legal-change",
+    "requirement": "g9-hist-res-compare-recurring-patterns",
+    "artifact_sha256": "cee0e50aa6aac0b08f02bf99d14dc1dc05acdcfbfc59e0dc136043b76c141452",
+    "review_notes": "NARA, XIII поправка, §1: исключение обусловлено наказанием за преступление с надлежащим осуждением. Теперь это есть и в условии, и в рубрике. Требуются общая правовая черта, раздельные подтверждения и отличие без отождествления институтов; переходные повинности и исключение различены.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 7,
+    "level": "basic",
+    "section": "153.3.4.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-physics-practice-1456-same-volume-two-media",
+    "requirement": "g7-phy-basic-c-153-3-4-1-demo-buoyancy-displaced",
+    "artifact_sha256": "7f8e86422d6710ee70b79da2bb3f9968791be47815ed3f51a74e34eb80ba472c",
+    "review_notes": "Первая пара при одинаковой воде, g и V=100 см³=10⁻⁴ м³ даёт по 1,0 Н независимо от массы и веса: они не входят в F_A=ρgV. При смене среды (не объёма) 0,8 Н, при половинном погружении в воде 0,5 Н. Теперь условие отдельно просит объяснение первой пары, рубрика его проверяет. Даны готовые условные записи, никакое погружение реально не выполняется. ФОП33 §153.3.4.1 физ. с.4951.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 9,
+    "level": "basic",
+    "section": "153.6.4.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g9-physics-practice-1456-normal-two-rays",
+    "requirement": "g9-physics-results-law-reflection-refraction",
+    "artifact_sha256": "a1f26f7b10aa07df3bb794c3da78ecd84b5d86c1fc67debff5e26696c70cae98",
+    "review_notes": "Угол падения к нормали 50°, r=i=50°; отношение показателей n₂/n₁=sin50°/sin31°≈1,49 без единицы. В обоих критериях теперь явно проверяются словесные законы, плоскость падения, углы от нормали, общие уравнения r=i и n₁sin i=n₂sin t и их числовое применение. Только заданная лучевая модель, без работы с осветительным оборудованием. ФОП33 §153.6.4.3 физ. с.4972.",
+    "revision": 1
   }
 ]

@@ -187,6 +187,31 @@
         "https://www.prlib.ru/history/619069",
         "https://www.prlib.ru/item/1753539?mode=rusmarc"
       ]
+    },
+    {
+      "artifact": "g9-history-practice-written1420-emancipation-norma-table",
+      "sha256": "f652f004da3e55ed565c683a832b30a993265b9727497c5ceddc074c7e271212",
+      "requirement": "g9-hist-res-make-systematic-table",
+      "section": "150.8.3.6.2",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4742",
+      "source_urls": [
+        "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html",
+        "https://www.archives.gov/milestone-documents/13th-amendment#transcript",
+        "https://www.prlib.ru/history/619069",
+        "https://www.prlib.ru/item/1753539?mode=rusmarc"
+      ]
+    },
+    {
+      "artifact": "g9-history-practice-written1420-emancipation-common-legal-change",
+      "sha256": "cee0e50aa6aac0b08f02bf99d14dc1dc05acdcfbfc59e0dc136043b76c141452",
+      "requirement": "g9-hist-res-compare-recurring-patterns",
+      "section": "150.8.3.6.6",
+      "fop": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4743",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/13th-amendment#transcript",
+        "https://www.prlib.ru/history/619069",
+        "https://www.prlib.ru/item/1753539?mode=rusmarc"
+      ]
     }
   ]
 }
