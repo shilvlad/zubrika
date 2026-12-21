@@ -1,0 +1,131 @@
+{
+  "scope": "Exact FOP source pins and language judgment for independently reviewed original exercises.",
+  "items": [
+    {
+      "artifact": "g6-russian-result-closed-2550-dawn-rooster-variant",
+      "artifact_sha256": "13a281ca8b0f0329a1a00b3f26526af57bcf71871cf83d950c985dff1bb8d582",
+      "section": "19.11.5.6",
+      "requirement": "g6-russian-result-6-004",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "clause_search_phrase": "диалектизмы, термины, профессионализмы, жаргонизмы",
+      "review_notes": "PDF33 физ. 58, §19.11.5.6. Кочет — областное наименование петуха. Обратная классификация и ошибочное рассуждение о смене обозначаемой птицы проверяют разные, правдоподобные ошибки; варианты не дублируются.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g6-russian-result-closed-2550-wind-tries-the-latch",
+      "artifact_sha256": "5a7ebc5eb14898ea5b72769150175a0491294883c44f16ddeb69e38f4b927fe6",
+      "section": "19.11.5.6",
+      "requirement": "g6-russian-result-6-011",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "clause_search_phrase": "Распознавать эпитеты, метафоры, олицетворения",
+      "review_notes": "PDF33 физ. 59, §19.11.5.6. Просился/звал приписывают ветру человеческие действия; функция — оживление непогоды. Сравнение правдоподобно из-за упомянутого в вопросе гостя, гипербола — при смешении оживления с усилением впечатления.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g7-russian-result-closed-2550-sign-out-display-card",
+      "artifact_sha256": "2d0adee4933d26da6de0028816fec76741ecce17668f39f0c9b895f0108f79b4",
+      "section": "19.11.6.4",
+      "requirement": "g7-russian-result-4-010",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "clause_search_phrase": "особенности жанра инструкции",
+      "review_notes": "PDF33 физ. 62, §19.11.6.4. Конкретные шаги выдачи и их последовательность отличают инструкцию от просьбы допустить к выдаче и отчёта о ней; эти два возможных смешения жанров привязаны к той же ситуации.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g7-russian-result-closed-2550-waiting-a-thousand-years",
+      "artifact_sha256": "c7fe52fb54f1640f530737b390432f2c6269d772daf2e0b53b2bb63e6922731a",
+      "section": "19.11.6.5",
+      "requirement": "g7-russian-result-5-010",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "clause_search_phrase": "эпитет, гиперболу, литоту",
+      "review_notes": "PDF33 физ. 62, §19.11.6.5. Тысяча лет противопоставлена пяти минутам, преувеличение передаёт нетерпение. Литота и сравнение — два релевантных альтернативных тропа для проверки различения.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g8-russian-result-closed-2550-four-office-texts-genre",
+      "artifact_sha256": "9a5e87286be7a6bcb4c1157471b0c0d8b3376d9b931b5b5e81cffcfb6f1ad449",
+      "section": "19.11.7.4",
+      "requirement": "g8-russian-result-4-002",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "clause_search_phrase": "заявление, объяснительная записка, автобиография, характеристика",
+      "review_notes": "PDF33 физ. 67, §19.11.7.4. Все четыре жанра имеют свои короткие маркеры. Перестановки дают реальные смешения школьных документов; ни одна не даёт второй правильной комбинации. Это распознавание, не самостоятельное составление.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g8-russian-result-closed-2550-bulletin-and-personal-voice",
+      "artifact_sha256": "91f4d8f72b0c39f91a726e6830b689a272417ddb1a2001aab75fd2edc43a41fa",
+      "section": "19.11.7.4",
+      "requirement": "g8-russian-result-4-005",
+      "physical_pdf_pages": [
+        67,
+        67
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=67",
+      "clause_search_phrase": "выявлять сочетание различных функциональных",
+      "review_notes": "PDF33 физ. 67, §19.11.7.4. Канцелярская формула таблички и частицы/междометие подруги дают два разных регистра внутри прозы; обратное распределение и смешение инструкции с восклицанием диагностируют ошибку определения функциональной разновидности.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g8-russian-result-closed-2550-where-did-the-label-go",
+      "artifact_sha256": "cddf7494a09911925244127421dcf4172d44f58e199e388efbf1a3452ce425c2",
+      "section": "19.11.7.8",
+      "requirement": "g8-russian-result-8-015",
+      "physical_pdf_pages": [
+        68,
+        68
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=68",
+      "clause_search_phrase": "особенности употребления неполных предложений в",
+      "review_notes": "PDF33 физ. 68, §19.11.7.8. «На полке у окна» добавляет место, опущенное легко восстанавливается. Отвлечения про причину и недостаточность ответа без внешнего контекста проверяют ошибки в определении вопроса и роли диалога.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g9-russian-result-closed-2550-readable-signs-not-decoration",
+      "artifact_sha256": "06791e541766c1e31402081fbd18a36422b3622b3da954b5678bdafedbaa258c",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-002",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "clause_search_phrase": "определять тему и главную мысль текста",
+      "review_notes": "PDF33 физ. 70, §19.11.8.3. Главное — практическая читаемость. «Таблички на выставке» выделяет реальную тему вместо мысли; предписание конкретного цвета правдоподобно как абсолютизация одной детали, но активно отвергается сюжетом о смене оформления.",
+      "supporting_sources": []
+    },
+    {
+      "artifact": "g9-russian-result-closed-2550-museum-drawer-judgement",
+      "artifact_sha256": "e3985cb7ce6fd501ec553f27540759ee60832ed23e689c2c8458e93310a2800f",
+      "section": "19.11.8.3",
+      "requirement": "g9-russian-result-3-007",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "clause_search_phrase": "Находить в тексте типовые фрагменты",
+      "review_notes": "PDF33 физ. 70, §19.11.8.3. Первые три варианта — реально данные фоновые сведения о месте, количестве размеров и действиях; последний отмечен «по-моему» и оценочным «удобнее». В ответах текст фрагментов, а не нестабильные индексы в объяснении.",
+      "supporting_sources": []
+    }
+  ]
+}

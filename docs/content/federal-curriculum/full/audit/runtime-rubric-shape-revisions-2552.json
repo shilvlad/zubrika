@@ -1,0 +1,53 @@
+{
+  "scope": "Independently reviewed exact formatting-only revisions. No approval, publication, DEV or PROD.",
+  "items": [
+    {
+      "artifact": "g8-geography-practice-russia-five-climate-layers",
+      "requirement": "g8-geo-content-russia-five-climate-fields",
+      "section": "152.6.2.3",
+      "prior_artifact_sha256": "d538b48e422b6844f8efac8ba23004fec5a1deec10dd6d3fa71e3467acc34ac9",
+      "artifact_sha256": "e5d27bfc4b12f0ae86b57b6df34a0d753dcc2721ed377303e40a2c43dddb0172",
+      "prompt_sha256": "2ee124bb394a6ccbd4dac1f7ef461bf5f0eeedad47fa8bd4ac2cd73a4858cc17",
+      "asset_sha256": {
+        "chelsa-russia-climate-five-panels.jpg": "4f8ffc3e6c3e717467cb83ba7e970be4de93623e3c8b7dccf4a5549f627d0a86"
+      },
+      "original_criterion_lengths": [
+        275,
+        237,
+        410,
+        668,
+        176
+      ],
+      "revised_criterion_lengths": [
+        275,
+        237,
+        410,
+        437,
+        230,
+        176
+      ],
+      "review_notes": "Criterion 4 splits into two consecutive whole sentences: joining with a single space restores the original criterion byte-for-byte, all other criteria and fields identical. Runtime Pydantic Approval accepted new shape and rejected old solely over the 500-character criterion limit. Actual attachment pins and file bytes unchanged. Validation only; no approval call, DB, integration, or publication."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-senior2039-sustainable-development-document-coding",
+      "requirement": "g10-geo-advanced-content-sustainable-development-document-coding",
+      "section": "126.4.2.2",
+      "prior_artifact_sha256": "243736e4c9c5b2c2adf22cc44cd48252e3d33adaafff1ebd856ebe7e4cf830b8",
+      "artifact_sha256": "d453a1d10553d3d2589e3fad0e4eb9b157d404fb4a9253864bb1f597283d8e37",
+      "prompt_sha256": "5b6c920acdc142beadcf7f1426138cb8a044e36f06d73e934fd4355483032f75",
+      "asset_sha256": {},
+      "original_criterion_lengths": [
+        506,
+        271,
+        116
+      ],
+      "revised_criterion_lengths": [
+        324,
+        181,
+        271,
+        116
+      ],
+      "review_notes": "Criterion 1 splits into two consecutive whole sentences: joining with a single space restores the original criterion byte-for-byte, all other criteria and fields identical. Runtime Pydantic Approval accepted new shape and rejected old solely over the 500-character criterion limit. Actual attachment pins and file bytes unchanged. Validation only; no approval call, DB, integration, or publication."
+    }
+  ]
+}
