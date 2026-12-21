@@ -29488,5 +29488,47 @@
     "artifact_sha256": "0ea85e9cad605b11161b673be14a120bf8b0341161828d82174d94efe706e38a",
     "review_notes": "Биномиальная модель с независимыми фиксированными n=16 и p=1/4; Var=16·(1/4)·(3/4)=3, σ=√3≈1,73. Возврат к единице счёта корректен; числа относятся к разным шкалам, прямое сравнение величин не требуется для exact цели.",
     "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 7,
+    "level": "basic",
+    "section": "153.6.4.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-physics-practice-2039-support-pressure-and-water-lift",
+    "requirement": "g7-physics-results-pressure-buoyancy-values",
+    "artifact_sha256": "caecb6c490adcfb273cf9107b7f40806de8a4986d3630f97ef89bbe56e772987",
+    "review_notes": "Сила 24 Н теперь прямо задана перпендикулярно опоре; p=24/0,008=3000 Па, F_A=1000×10×90·10⁻⁶=0,90 Н вверх. Ровно необходимые допущения и разные единицы присутствуют.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 10,
+    "level": "basic",
+    "section": "115.6.3.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g10-physics-practice-2039-three-calorimetry-records",
+    "requirement": "g10-phy-basic-c-115-6-3-2-specific-heat-data",
+    "artifact_sha256": "42d48dc47c35845fcecd5b51f1ff39f79fe7da546cfcc0e47e8f1b7f55827583",
+    "review_notes": "780, 800, 800 Дж/(кг·К), среднее 793⅓. Если внесённое Q включает отвод энергии вовне, значение завышено; теперь условие также явно запрашивает второй источник разброса, например дискретность термометра. Работа с готовыми данными.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "basic",
+    "section": "115.7.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g11-physics-practice-2039-stellar-mass-luminosity-record",
+    "requirement": "g11-phy-basic-c-115-7-5-stellar-evolution",
+    "artifact_sha256": "e70a9529c1287255cb6b383cc70c8d86ab4119c8f59c25b075c224a347ce37ba",
+    "review_notes": "4,0/0,4=10, рост светимости с массой ограничен тремя объектами на одной стадии. Последовательность главная → красный гигант → белый карлик маркирована упрощённой моделью солнечного типа, не наблюдением всей жизни и не всеобщим законом.",
+    "revision": 1
   }
 ]
