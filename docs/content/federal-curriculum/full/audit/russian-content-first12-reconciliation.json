@@ -1,0 +1,320 @@
+{
+  "stage": "author-supplement-no-reviewed",
+  "source": "https://fgosreestr.edsoo.ru/api/files/foop/33",
+  "links": [
+    {
+      "grade": 5,
+      "section": "19.6.4",
+      "section_pdf_pages": [
+        25,
+        25
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-4-001",
+        "g5-russian-result-4-002",
+        "g5-russian-result-4-003"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Три исходных различия распределены по результатам; вводное общее представление не превращаем в дополнительную систематику стилей."
+    },
+    {
+      "grade": 5,
+      "section": "19.6.5.3",
+      "section_pdf_pages": [
+        25,
+        26
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-1-002",
+        "g5-russian-result-8-001",
+        "g5-russian-result-8-002",
+        "g5-russian-result-8-003",
+        "g5-russian-result-8-004",
+        "g5-russian-result-8-005",
+        "g5-russian-result-8-006",
+        "g5-russian-result-8-007",
+        "g5-russian-result-8-008",
+        "g5-russian-result-8-009",
+        "g5-russian-result-8-010",
+        "g5-russian-result-8-011",
+        "g5-russian-result-8-012",
+        "g5-russian-result-8-013",
+        "g5-russian-result-8-014",
+        "g5-russian-result-8-015",
+        "g5-russian-result-8-016",
+        "g5-russian-result-8-017",
+        "g5-russian-result-8-018",
+        "g5-russian-result-8-019"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Семантические различия, способы толкования и работа с названными словарями уже непосредственно разложены."
+    },
+    {
+      "grade": 5,
+      "section": "19.6.5.4",
+      "section_pdf_pages": [
+        26,
+        26
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-1-002",
+        "g5-russian-result-9-001",
+        "g5-russian-result-9-002",
+        "g5-russian-result-9-003",
+        "g5-russian-result-9-004",
+        "g5-russian-result-9-005",
+        "g5-russian-result-9-006",
+        "g5-russian-result-9-007",
+        "g5-russian-result-9-008",
+        "g5-russian-result-9-009",
+        "g5-russian-result-9-010",
+        "g5-russian-result-9-011",
+        "g5-russian-result-9-012",
+        "g5-russian-result-9-013",
+        "g5-russian-result-9-014",
+        "g5-russian-result-9-016",
+        "g5-russian-result-9-017",
+        "g5-russian-result-9-018",
+        "g5-russian-result-9-019",
+        "g5-russian-result-9-020",
+        "g5-russian-result-9-021"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Морфемы и все явно названные случаи орфографии и оценки уже представлены; нет отдельного нового действия."
+    },
+    {
+      "grade": 5,
+      "section": "19.6.5.5",
+      "section_pdf_pages": [
+        26,
+        26
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-1-002",
+        "g5-russian-result-10-001",
+        "g5-russian-result-10-002",
+        "g5-russian-result-10-003",
+        "g5-russian-result-10-004"
+      ],
+      "proposed_specific_content_ids": [
+        "g5-russian-content-independent-vs-service-parts"
+      ],
+      "disposition": "specific-delta-with-results-mapping",
+      "rationale": "Общая идентификация частей речи уже есть; противопоставление самостоятельных и служебных на уровне системы отдельно отсутствует именно у 5 класса."
+    },
+    {
+      "grade": 5,
+      "section": "19.6.5.6",
+      "section_pdf_pages": [
+        26,
+        27
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-10-005",
+        "g5-russian-result-10-008",
+        "g5-russian-result-11-001",
+        "g5-russian-result-11-002",
+        "g5-russian-result-11-003",
+        "g5-russian-result-11-004",
+        "g5-russian-result-11-005",
+        "g5-russian-result-11-006",
+        "g5-russian-result-11-007",
+        "g5-russian-result-11-008",
+        "g5-russian-result-11-009",
+        "g5-russian-result-11-010",
+        "g5-russian-result-11-011",
+        "g5-russian-result-11-012",
+        "g5-russian-result-11-013",
+        "g5-russian-result-11-014",
+        "g5-russian-result-11-015",
+        "g5-russian-result-11-016",
+        "g5-russian-result-11-017",
+        "g5-russian-result-11-018",
+        "g5-russian-result-11-019",
+        "g5-russian-result-11-020",
+        "g5-russian-result-11-021",
+        "g5-russian-result-11-022",
+        "g5-russian-result-11-023",
+        "g5-russian-result-11-024"
+      ],
+      "proposed_specific_content_ids": [
+        "g5-russian-content-recognize-common-gender-noun",
+        "g5-russian-content-noun-singular-plural-only"
+      ],
+      "disposition": "specific-delta-with-results-mapping",
+      "rationale": "Два явно названных класса не проверяются однозначно общей классификацией или определением числа/рода одного токена: общий род и ограниченность всей числовой парадигмы. Остальное сопоставлено."
+    },
+    {
+      "grade": 5,
+      "section": "19.6.5.7",
+      "section_pdf_pages": [
+        27,
+        28
+      ],
+      "existing_result_ids": [
+        "g5-russian-result-10-006",
+        "g5-russian-result-10-009",
+        "g5-russian-result-12-001",
+        "g5-russian-result-12-002",
+        "g5-russian-result-12-003",
+        "g5-russian-result-12-004",
+        "g5-russian-result-12-005",
+        "g5-russian-result-12-006",
+        "g5-russian-result-12-007",
+        "g5-russian-result-12-008",
+        "g5-russian-result-12-009",
+        "g5-russian-result-12-010",
+        "g5-russian-result-12-011"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Форма, функция, анализ, нормы и орфография уже отдельно представлены."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.1",
+      "section_pdf_pages": [
+        30,
+        30
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-1-001",
+        "g6-russian-result-1-002",
+        "g6-russian-result-1-003",
+        "g6-russian-result-1-004",
+        "g6-russian-result-1-005"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Государственная и межнациональная функции и литературная форма прямо отражены."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.2",
+      "section_pdf_pages": [
+        30,
+        30
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-2-001",
+        "g6-russian-result-2-002",
+        "g6-russian-result-2-003",
+        "g6-russian-result-2-004",
+        "g6-russian-result-2-005",
+        "g6-russian-result-2-006"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Три типа монолога, лингвистическое сообщение и два вида диалога разложены."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.3",
+      "section_pdf_pages": [
+        30,
+        30
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-3-001",
+        "g6-russian-result-3-002",
+        "g6-russian-result-3-003",
+        "g6-russian-result-3-004",
+        "g6-russian-result-3-005",
+        "g6-russian-result-3-006",
+        "g6-russian-result-3-007",
+        "g6-russian-result-3-008",
+        "g6-russian-result-3-009",
+        "g6-russian-result-3-010",
+        "g6-russian-result-3-012",
+        "g6-russian-result-3-014",
+        "g6-russian-result-3-015",
+        "g6-russian-result-3-016",
+        "g6-russian-result-3-017",
+        "g6-russian-result-3-018",
+        "g6-russian-result-3-021",
+        "g6-russian-result-3-022",
+        "g6-russian-result-3-023",
+        "g6-russian-result-3-024",
+        "g6-russian-result-2-010",
+        "g6-russian-result-6-016"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Анализ, связи, опорная информация, планы, пересказ, пять объектов описания и продуктивная выразительность сопоставлены существующим результатам."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.4",
+      "section_pdf_pages": [
+        30,
+        30
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-4-001",
+        "g6-russian-result-4-002",
+        "g6-russian-result-4-003",
+        "g6-russian-result-4-004",
+        "g6-russian-result-4-005",
+        "g6-russian-result-4-006",
+        "g6-russian-result-4-007",
+        "g6-russian-result-4-008"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Стили и поименованные жанры уже представлены, из называния жанров здесь не выводится новое требование создавать каждый."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.5.3.2",
+      "section_pdf_pages": [
+        32,
+        32
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-8-002",
+        "g6-russian-result-8-003",
+        "g6-russian-result-8-024",
+        "g6-russian-result-8-025",
+        "g6-russian-result-8-026",
+        "g6-russian-result-8-027",
+        "g6-russian-result-8-041",
+        "g6-russian-result-8-048",
+        "g6-russian-result-8-055"
+      ],
+      "proposed_specific_content_ids": [
+        "g6-russian-content-form-adjective-degree-in-context"
+      ],
+      "disposition": "specific-delta-with-results-mapping",
+      "rationale": "Узкий содержательный остаток: построение формы степени сравнения в контексте, а не только узнавание формы. Образование нового прилагательного (словообразование) не то же самое."
+    },
+    {
+      "grade": 6,
+      "section": "19.7.5.3.3",
+      "section_pdf_pages": [
+        32,
+        33
+      ],
+      "existing_result_ids": [
+        "g6-russian-result-8-004",
+        "g6-russian-result-8-005",
+        "g6-russian-result-8-006",
+        "g6-russian-result-8-007",
+        "g6-russian-result-8-008",
+        "g6-russian-result-8-028",
+        "g6-russian-result-8-029",
+        "g6-russian-result-8-030",
+        "g6-russian-result-8-031",
+        "g6-russian-result-8-032",
+        "g6-russian-result-8-033",
+        "g6-russian-result-8-042",
+        "g6-russian-result-8-048"
+      ],
+      "proposed_specific_content_ids": [],
+      "disposition": "mapped-already-in-results-no-new-atom",
+      "rationale": "Грамматическое значение, синтаксис, формы, классификация и правописание числительных отдельно покрыты инвентарём. Практическое покрытие не проверялось."
+    }
+  ]
+}
