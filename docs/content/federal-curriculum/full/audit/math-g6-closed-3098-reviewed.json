@@ -1,0 +1,277 @@
+{
+  "scope": "Независимо проверенные рисунки и задания. Без публикации или зачёта.",
+  "independent_review": [
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-house-mirror-line",
+      "requirement": "g6-math-result-axis-of-symmetry",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать либо указать ось симметрии в данном изображении.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "терминологию, связанную с симметрией: ось симметрии",
+      "artifact_sha256": "e2bddfc7f0a82faa787442d70cc3a177914cbefdb5e1f49eb255a7c3e6f98908",
+      "artifact_dependencies": {
+        "asset_sha256": "7327e8fc23b42a579077147074db31c47b50c936b76b8dea8df332afee429f71",
+        "manual_sha256": "123840b3ad8bacd1db3f3718d83f12b156ec879b0524d384d248bbf40dc6cfc8",
+        "prompt_sha256": "d9252595bd6b40b6522ef3790acf55bca16b445c01cdf1c55ab3c90a3f7ebe0e"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-house-mirror-line.svg": "7327e8fc23b42a579077147074db31c47b50c936b76b8dea8df332afee429f71"
+      },
+      "manual_sha256": "123840b3ad8bacd1db3f3718d83f12b156ec879b0524d384d248bbf40dc6cfc8",
+      "prompt_sha256": "d9252595bd6b40b6522ef3790acf55bca16b445c01cdf1c55ab3c90a3f7ebe0e",
+      "alt": "Контур домика: вершина крыши над серединой нижней стены. A — вертикаль через обе середины; B — горизонталь; C — наклонная; D — вертикаль правее середины.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Прямая A",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Контур отражается по x=260: 190↔330, 225↔295, верхняя вершина и середина нижнего ребра фиксированы. Только A. Подписи A–D раздельны, alt передаёт одинаковые признаки без прямого названия ответа. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-classify-marked-angle",
+      "requirement": "g6-math-result-classify-angle",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Классифицировать угол на данном чертеже как острый, прямой, тупой или развёрнутый.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "распознавать на чертежах острый, прямой, развернутый и тупой углы",
+      "artifact_sha256": "91396ea4513f87cf2dd6b47ab2e0d550b9dc179dfe5915843bc4ed1cb69fb66b",
+      "artifact_dependencies": {
+        "asset_sha256": "a97d20e652055f8b7033db232377ae2d8e25bfb78b7f3ea63beb75de90d70ce7",
+        "manual_sha256": "e244387934ceb4249a206b0f6018dbb20ea0a9fc41450250d17b39834c251e0d",
+        "prompt_sha256": "efc8a7f996d633544fb7a88918aed75b1d6861b0782d274dcbaee35ab4ee1759"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-classify-marked-angle.svg": "a97d20e652055f8b7033db232377ae2d8e25bfb78b7f3ea63beb75de90d70ce7"
+      },
+      "manual_sha256": "e244387934ceb4249a206b0f6018dbb20ea0a9fc41450250d17b39834c251e0d",
+      "prompt_sha256": "efc8a7f996d633544fb7a88918aed75b1d6861b0782d274dcbaee35ab4ee1759",
+      "alt": "Луч OA направлен горизонтально вправо. Луч OB направлен влево и вверх под наклоном 45° к горизонтали. Дуга отмечает меньшую из двух областей между лучами.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Тупой",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Векторы OA=(127;0), OB=(−89;89) в геометрических координатах дают угол 135°. Нарисованная дуга действительно ограничивает меньшую (не развёрнутую) область; A/O/B ясно видны. Alt даёт исходные направления, не класс угла. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-pyramid",
+      "requirement": "g6-math-result-recognize-pyramid",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать пирамиду по модели или изображению.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "Распознавать на моделях и изображениях пирамиду, конус, цилиндр",
+      "artifact_sha256": "ecc4097ac7f71cb111351bb8ea1d92b24641355311ff88f7a46a6d57321a3e1a",
+      "artifact_dependencies": {
+        "asset_sha256": "4afd8dcf869916801ddb3e1200dec2381d94e0f0ae4db444679bcffa0a9c754b",
+        "manual_sha256": "fe33a0df6ce2896d0533762622a94311a4c4022f3f3acab48284e2fa53845b26",
+        "prompt_sha256": "21266cc3608e4687646a2a0a62279c4e900dd3d9700b00ea93450c7315588f98"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-compare-four-solids-pyramid.svg": "4afd8dcf869916801ddb3e1200dec2381d94e0f0ae4db444679bcffa0a9c754b"
+      },
+      "manual_sha256": "fe33a0df6ce2896d0533762622a94311a4c4022f3f3acab48284e2fa53845b26",
+      "prompt_sha256": "21266cc3608e4687646a2a0a62279c4e900dd3d9700b00ea93450c7315588f98",
+      "alt": "Четыре пронумерованных тела. 1: круглый внешний контур, внутри которого показан один овал. 2: два одинаковых овала, соединённые прямыми боковыми контурами. 3: четырёхугольник, все его вершины соединены с одной общей верхней вершиной. 4: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "На рисунке 3",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер в порядке номеров: шар, цилиндр, четырёхугольная пирамида, конус. В №3 общая вершина связана с четырьмя углами основания; верен индекс 2. Alt описывает именно этот порядок без названий тел. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cone",
+      "requirement": "g6-math-result-recognize-cone",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать конус по модели или изображению.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "Распознавать на моделях и изображениях пирамиду, конус, цилиндр",
+      "artifact_sha256": "e8fa64c7d81bd2d7039239d31128b60894c7356a2cf0fd7bbed1a3ab6268b8b5",
+      "artifact_dependencies": {
+        "asset_sha256": "943d60a9cc9b226d44596cb10d111526a8340e478422da03575849a6c8aec1e6",
+        "manual_sha256": "0e7cf329e282b4d4325e20cc5ae06477d3c14aacc744df919ad97a41aa2ab39e",
+        "prompt_sha256": "c0d836abf3123a97395ba1227af9e0dd656a4bdcd7782bb5a432fdedb92c3a6c"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-compare-four-solids-cone.svg": "943d60a9cc9b226d44596cb10d111526a8340e478422da03575849a6c8aec1e6"
+      },
+      "manual_sha256": "0e7cf329e282b4d4325e20cc5ae06477d3c14aacc744df919ad97a41aa2ab39e",
+      "prompt_sha256": "c0d836abf3123a97395ba1227af9e0dd656a4bdcd7782bb5a432fdedb92c3a6c",
+      "alt": "Четыре пронумерованных тела. 1: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала. 2: круглый внешний контур, внутри которого показан один овал. 3: два одинаковых овала, соединённые прямыми боковыми контурами. 4: четырёхугольник, все его вершины соединены с одной общей верхней вершиной.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "На рисунке 1",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер: конус, шар, цилиндр, пирамида. Один овал и одна вершина в №1 дают правильный индекс 0; alt согласован и не называет ответа. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cylinder",
+      "requirement": "g6-math-result-recognize-cylinder",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать цилиндр по модели или изображению.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "Распознавать на моделях и изображениях пирамиду, конус, цилиндр",
+      "artifact_sha256": "f94d1d458643441c459e3c4fa49be3f8f41b60d773b059f857666038e7d89e8a",
+      "artifact_dependencies": {
+        "asset_sha256": "0937d44cceaef4c71a83a2f8e90afbe79ef1004cefa6fc2fb11eae183acd96d9",
+        "manual_sha256": "03a483dc6eac7a1eb213074e9a8242981eb0a780bbb0a25e90c7eaca3d8e1cf5",
+        "prompt_sha256": "a8528e5ab34085349516dfc7ef0198d11b6ab01bc6726f407e7446f92a8a12c5"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-compare-four-solids-cylinder.svg": "0937d44cceaef4c71a83a2f8e90afbe79ef1004cefa6fc2fb11eae183acd96d9"
+      },
+      "manual_sha256": "03a483dc6eac7a1eb213074e9a8242981eb0a780bbb0a25e90c7eaca3d8e1cf5",
+      "prompt_sha256": "a8528e5ab34085349516dfc7ef0198d11b6ab01bc6726f407e7446f92a8a12c5",
+      "alt": "Четыре пронумерованных тела. 1: четырёхугольник, все его вершины соединены с одной общей верхней вершиной. 2: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала. 3: круглый внешний контур, внутри которого показан один овал. 4: два одинаковых овала, соединённые прямыми боковыми контурами.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "На рисунке 4",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер: пирамида, конус, шар, цилиндр. Два одинаковых разнесённых овала с прямыми боковинами в №4 дают индекс 3; alt согласован. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-net-four-triangles-and-square",
+      "requirement": "g6-math-result-recognize-net",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать развёртку и соотнести её с моделью геометрического тела.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "терминологию: вершина, ребро, грань, основание, развертка",
+      "artifact_sha256": "b31c67cd06b23b5c399989ef6a6fef14f0cacc93167d5116ceba41d35c4ebaa1",
+      "artifact_dependencies": {
+        "asset_sha256": "ec25d5bec3bc0eb98d6a22ba8833ac42a74d0a3068b7cefda86580012a6d4d79",
+        "manual_sha256": "3273c4c7cc1847f9ecf945aae6395f2f1d21281105a11be30d6062b7bebfbbd1",
+        "prompt_sha256": "9c4e651a48c81b0c35accfdf2fec82a8a6f047d1f41ba0ac624d1cfaefc5b09f"
+      },
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-net-four-triangles-and-square.svg": "ec25d5bec3bc0eb98d6a22ba8833ac42a74d0a3068b7cefda86580012a6d4d79"
+      },
+      "manual_sha256": "3273c4c7cc1847f9ecf945aae6395f2f1d21281105a11be30d6062b7bebfbbd1",
+      "prompt_sha256": "9c4e651a48c81b0c35accfdf2fec82a8a6f047d1f41ba0ac624d1cfaefc5b09f",
+      "alt": "В середине квадрат. К каждой из четырёх сторон квадрата снаружи прилегает одним ребром ровно один одинаковый треугольник.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Пирамиды с квадратным основанием",
+      "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Основание — квадрат 70×70; четыре конгруэнтных треугольника высоты 52 присоединены к его четырём сторонам. 52>35 допускает ненулевую высоту квадратной пирамиды при сгибе. Линии сгиба различимы, alt описывает исходные грани, не тело. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    },
+    {
+      "artifact": "g6-mathematics-basic-knowledge-3098-parallelogram-turn-center",
+      "requirement": "g6-math-result-center-of-symmetry",
+      "subject": "mathematics",
+      "grade": 6,
+      "level": "basic",
+      "section": "146.4.4.2.4",
+      "area": "results",
+      "kind": "knowledge",
+      "objective": "Распознать либо указать центр симметрии в данном изображении.",
+      "physical_pdf_page": 4564,
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "clause_search_phrase": "терминологию, связанную с симметрией: ось симметрии, центр симметрии",
+      "artifact_sha256": "1a3e87257816acfb432969f2be7d279e6384f524f100de70d0aeb4599c5f2d3c",
+      "artifact_dependencies": {
+        "asset_sha256": "98a2642a65be52fd651667e0f38d60e309edc6db040190662a3746c354dfcc6b",
+        "manual_sha256": "8b6f77d23d74209845f80b912bc877e16ef24aa0d6d3343b37dcd7a597dd221c",
+        "prompt_sha256": "ad01586aaa1fd0159345084a962345756d4ad0a9ee1d137b086173d97e02ef2e"
+      },
+      "supersedes_asset_sha256": "b21722914a66abf0cc880a67bd618d970ed6375e674a525fe85d005659df4356",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "content_review_status": "PASS",
+      "review_status": "independent-exact-content-and-local-runtime-pass",
+      "runtime_review_status": "Local actual authenticated PG catalog, per-item session SVG and isolated Vue desktop/mobile fixture validated; no live publication.",
+      "assessment_asset_sha256": {
+        "math6-3098-parallelogram-turn-center.svg": "98a2642a65be52fd651667e0f38d60e309edc6db040190662a3746c354dfcc6b"
+      },
+      "manual_sha256": "8b6f77d23d74209845f80b912bc877e16ef24aa0d6d3343b37dcd7a597dd221c",
+      "prompt_sha256": "ad01586aaa1fd0159345084a962345756d4ad0a9ee1d137b086173d97e02ef2e",
+      "alt": "Выделен параллелограмм с проведёнными диагоналями. P отмечена в месте их пересечения; Q, R и S — в других местах внутри контура.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Точка P",
+      "review_notes": "PDF33 физ. с.4564, §146.4.4.2.4. В независимых отрисовках Inkscape 520×210 и 1040×420 R ясно отделена от верхней стороны, диагонали и других меток. R передвинута с (293;69) на (295;83), точка R осталась (286;75). Только P=(260;106,5) — пересечение и середина обеих диагоналей, ключ индекс 2. Alt, вопрос, карточка, ручной ключ и остальная SVG-геометрия неизменны; шесть соседних пар и файлов остались в исходном пакете с прежними проверенными хешами. Выдача не проверялась. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении."
+    }
+  ],
+  "runtime_smoke": [
+    "Seven exact closed figures tested with actual PostgreSQL and HTTP identity sessions",
+    "anonymous cross-account same-site future item quarantine and abandoned denied; current and answered completed allowed",
+    "actual generator and start endpoint; Vue desktop and mobile rendered 520px original without viewport overflow"
+  ]
+}

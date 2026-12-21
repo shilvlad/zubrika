@@ -152,5 +152,82 @@
     "asset_sha256": "cfd1b52266ec4c4a5cef83ebba1a1c6a245b365ec9db0f5689c44b5cd2ea66a0",
     "manual_sha256": "236cc4f19327068aaa0254a01b1e05aefcaf94f6bbc472366df52ca7376ff946",
     "prompt_sha256": "a47c859448b790334205edbea8156be73dd5ae54ac422436121bb5b746c050a8"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-house-mirror-line",
+    "file": "math6-3098-house-mirror-line.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Контур домика: вершина крыши над серединой нижней стены. A — вертикаль через обе середины; B — горизонталь; C — наклонная; D — вертикаль правее середины.",
+    "asset_sha256": "7327e8fc23b42a579077147074db31c47b50c936b76b8dea8df332afee429f71",
+    "manual_sha256": "123840b3ad8bacd1db3f3718d83f12b156ec879b0524d384d248bbf40dc6cfc8",
+    "prompt_sha256": "d9252595bd6b40b6522ef3790acf55bca16b445c01cdf1c55ab3c90a3f7ebe0e"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-classify-marked-angle",
+    "file": "math6-3098-classify-marked-angle.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Луч OA направлен горизонтально вправо. Луч OB направлен влево и вверх под наклоном 45° к горизонтали. Дуга отмечает меньшую из двух областей между лучами.",
+    "asset_sha256": "a97d20e652055f8b7033db232377ae2d8e25bfb78b7f3ea63beb75de90d70ce7",
+    "manual_sha256": "e244387934ceb4249a206b0f6018dbb20ea0a9fc41450250d17b39834c251e0d",
+    "prompt_sha256": "efc8a7f996d633544fb7a88918aed75b1d6861b0782d274dcbaee35ab4ee1759"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-compare-four-solids-pyramid",
+    "file": "math6-3098-compare-four-solids-pyramid.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Четыре пронумерованных тела. 1: круглый внешний контур, внутри которого показан один овал. 2: два одинаковых овала, соединённые прямыми боковыми контурами. 3: четырёхугольник, все его вершины соединены с одной общей верхней вершиной. 4: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала.",
+    "asset_sha256": "4afd8dcf869916801ddb3e1200dec2381d94e0f0ae4db444679bcffa0a9c754b",
+    "manual_sha256": "fe33a0df6ce2896d0533762622a94311a4c4022f3f3acab48284e2fa53845b26",
+    "prompt_sha256": "21266cc3608e4687646a2a0a62279c4e900dd3d9700b00ea93450c7315588f98"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cone",
+    "file": "math6-3098-compare-four-solids-cone.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Четыре пронумерованных тела. 1: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала. 2: круглый внешний контур, внутри которого показан один овал. 3: два одинаковых овала, соединённые прямыми боковыми контурами. 4: четырёхугольник, все его вершины соединены с одной общей верхней вершиной.",
+    "asset_sha256": "943d60a9cc9b226d44596cb10d111526a8340e478422da03575849a6c8aec1e6",
+    "manual_sha256": "0e7cf329e282b4d4325e20cc5ae06477d3c14aacc744df919ad97a41aa2ab39e",
+    "prompt_sha256": "c0d836abf3123a97395ba1227af9e0dd656a4bdcd7782bb5a432fdedb92c3a6c"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cylinder",
+    "file": "math6-3098-compare-four-solids-cylinder.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Четыре пронумерованных тела. 1: четырёхугольник, все его вершины соединены с одной общей верхней вершиной. 2: один овал и одна верхняя точка, соединённая двумя боковыми линиями с краями овала. 3: круглый внешний контур, внутри которого показан один овал. 4: два одинаковых овала, соединённые прямыми боковыми контурами.",
+    "asset_sha256": "0937d44cceaef4c71a83a2f8e90afbe79ef1004cefa6fc2fb11eae183acd96d9",
+    "manual_sha256": "03a483dc6eac7a1eb213074e9a8242981eb0a780bbb0a25e90c7eaca3d8e1cf5",
+    "prompt_sha256": "a8528e5ab34085349516dfc7ef0198d11b6ab01bc6726f407e7446f92a8a12c5"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-net-four-triangles-and-square",
+    "file": "math6-3098-net-four-triangles-and-square.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "В середине квадрат. К каждой из четырёх сторон квадрата снаружи прилегает одним ребром ровно один одинаковый треугольник.",
+    "asset_sha256": "ec25d5bec3bc0eb98d6a22ba8833ac42a74d0a3068b7cefda86580012a6d4d79",
+    "manual_sha256": "3273c4c7cc1847f9ecf945aae6395f2f1d21281105a11be30d6062b7bebfbbd1",
+    "prompt_sha256": "9c4e651a48c81b0c35accfdf2fec82a8a6f047d1f41ba0ac624d1cfaefc5b09f"
+  },
+  {
+    "external_id": "g6-mathematics-basic-knowledge-3098-parallelogram-turn-center",
+    "file": "math6-3098-parallelogram-turn-center.svg",
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "alt": "Выделен параллелограмм с проведёнными диагоналями. P отмечена в месте их пересечения; Q, R и S — в других местах внутри контура.",
+    "asset_sha256": "98a2642a65be52fd651667e0f38d60e309edc6db040190662a3746c354dfcc6b",
+    "manual_sha256": "8b6f77d23d74209845f80b912bc877e16ef24aa0d6d3343b37dcd7a597dd221c",
+    "prompt_sha256": "ad01586aaa1fd0159345084a962345756d4ad0a9ee1d137b086173d97e02ef2e"
   }
 ]

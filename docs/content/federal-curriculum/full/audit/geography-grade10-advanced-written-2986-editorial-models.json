@@ -225,6 +225,28 @@
       ],
       "editorial_model_sha256": "65ea8acb0d317752ec64f198208ed80c04fb9ee8ede587b72348c9980469977a",
       "model_answer": "Сырая сталь: 71,0 ÷ 1885 ≈ 3,8% в 2024 году, Россия пятая; Индия выпустила примерно в 2,1 раза больше. Пшеница: 81,6 ÷ 799,0 ≈ 10,2% в 2024/25, Индия произвела примерно в 1,4 раза больше. Доля России выше в пшенице, но этот ряд относится к местным маркетинговым годам. Числа 70,7 и 71,0 относятся к одному году и разным выпускам. Данные не показывают экспорт."
+    },
+    {
+      "artifact": "g10-geography-advanced-practice-written2986-content-el-nino-environment-economy",
+      "artifact_sha256": "8e15f50094d0161342939198bfaa072bf84c8f9c674f8f4bd217ec470aea943f",
+      "section": "126.4.4.6",
+      "requirement": "g10-geo-advanced-content-el-nino-environment-economy",
+      "physical_pdf_pages": [
+        3130,
+        3130
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3130",
+      "review_notes": "В ученическом тексте, критерии и модели теперь одинаково указаны два года, принадлежность статистики к промыслу анчоуса для рыбной муки/жира и падение примерно вдвое. Первичные BCRP Memoria 2023 p11: 4,0→2,0 млн т и 50,7%; INEI p28: 4,041→1,981 млн т и около 51,0% по промышленному назначению (расхождение процентов несущественно для данного округления и не смешивается); из округлённых чисел 2/4=0,5. NOAA 2023 JFM −0,3, MJJ +0,7, SON +1,7, 2024 DJF +1,8 °C независимо проверены. Экологическое последствие (доступность/структура молоди), хозяйственный результат (годовой вылов) и управленческое решение (PRODUCE не начало первый регулярный сезон после анализа IMARPE) разнесены; речь о местном решении, не об отсутствии предварительного акта об открытии или наблюдательного лова. ONI описывает Niño 3.4, не является местным измерением и не заменяет местные данные.",
+      "independent_source_urls": [
+        "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/",
+        "https://www.bcrp.gob.pe/eng-docs/Publications/Annual-Reports/2023/annual-report-2023.pdf#page=43",
+        "https://www.gob.pe/institucion/produce/noticias/775281-produce-anuncia-que-no-dara-inicio-a-la-primera-temporada-de-anchoveta-en-la-zona-norte-centro",
+        "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1984/libro.pdf#page=28",
+        "https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2023/memoria-bcrp-2023-1.pdf#page=11",
+        "https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2023/memoria-bcrp-2023-1.pdf#page=27"
+      ],
+      "editorial_model_sha256": "54e3c295f888dcb5e2d2c01534595576917714fb5243554071269a8b7946d9b2",
+      "model_answer": "От небольшого отрицательного значения ONI перешёл к положительному и к зиме вырос до +1,8 °C. У Перу прибрежное потепление изменило условия для анчоуса: сократилась доступность, наблюдалась высокая доля молоди. Хозяйственный результат: годовой вылов анчоуса для производства рыбной муки и жира в Перу упал примерно вдвое, с 4,0 млн т в 2022 году до 2,0 млн т в 2023-м. Отдельно министерство не открыло первый сезон в северно-центральной зоне по местным наблюдениям. ONI характеризует Niño 3.4, а не измеряет температуру у перуанского берега."
     }
   ]
 }

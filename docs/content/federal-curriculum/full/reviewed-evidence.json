@@ -44567,5 +44567,166 @@
     "artifact_sha256": "ed2bf2e939de73d824937726a24cced7a1b9e29f5c76b8c3526397e1a106d772",
     "review_notes": "В отдельном «пруд» конечный д читается [т], в «лодка» д перед [к] оглушается до [т], в «сдать» с озвончается перед [д] до [з]. Доброкачественные разные условия применения фонетики/графики, живая речь и объяснение, а не подстановка ключа из текста.",
     "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 6,
+    "level": "basic",
+    "section": "19.11.5.2",
+    "kind": "oral",
+    "verification": "teacher-observation",
+    "area": "results",
+    "artifact": "g6-russian-practice-oral-3114-request-library-extra-day",
+    "requirement": "g6-russian-result-2-016",
+    "artifact_sha256": "f8085368b2455e770794af4e100530bbcdca0ebb0dc033b6c0db6ae6b3b7a135",
+    "review_notes": "Просьба о четверге, встречное предложение среды и подтверждение «в среду … до четырёх» согласованы: соседние календарные дни, живой обмен и уточнение времени. Публичный сценарий не менялся; допускаются иные вежливые реплики.",
+    "revision": 1
+  },
+  {
+    "subject": "russian",
+    "grade": 6,
+    "level": "basic",
+    "section": "19.11.5.8",
+    "kind": "oral",
+    "verification": "teacher-observation",
+    "area": "results",
+    "artifact": "g6-russian-practice-oral-3114-plural-nouns-at-school-fair",
+    "requirement": "g6-russian-result-8-054",
+    "artifact_sha256": "3939005122446dd0ed93228dd0fc98afde171d6c7b576320e620301fab95f839",
+    "review_notes": "Формы то́рты, ба́нты, ша́рфы имеют нормативное ударение на первом слоге. Все шесть акцентированных слов в частной модели исправлены на кириллические буквы с комбинируемым акутом; во фразе все три формы использованы корректно. Проверяется реальная речь, не написание помет.",
+    "revision": 1
+  },
+  {
+    "subject": "geography",
+    "grade": 10,
+    "level": "advanced",
+    "section": "126.4.4.6",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g10-geography-advanced-practice-written2986-content-el-nino-environment-economy",
+    "requirement": "g10-geo-advanced-content-el-nino-environment-economy",
+    "artifact_sha256": "8e15f50094d0161342939198bfaa072bf84c8f9c674f8f4bd217ec470aea943f",
+    "review_notes": "В ученическом тексте, критерии и модели теперь одинаково указаны два года, принадлежность статистики к промыслу анчоуса для рыбной муки/жира и падение примерно вдвое. Первичные BCRP Memoria 2023 p11: 4,0→2,0 млн т и 50,7%; INEI p28: 4,041→1,981 млн т и около 51,0% по промышленному назначению (расхождение процентов несущественно для данного округления и не смешивается); из округлённых чисел 2/4=0,5. NOAA 2023 JFM −0,3, MJJ +0,7, SON +1,7, 2024 DJF +1,8 °C независимо проверены. Экологическое последствие (доступность/структура молоди), хозяйственный результат (годовой вылов) и управленческое решение (PRODUCE не начало первый регулярный сезон после анализа IMARPE) разнесены; речь о местном решении, не об отсутствии предварительного акта об открытии или наблюдательного лова. ONI описывает Niño 3.4, не является местным измерением и не заменяет местные данные.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-house-mirror-line",
+    "requirement": "g6-math-result-axis-of-symmetry",
+    "artifact_sha256": "e2bddfc7f0a82faa787442d70cc3a177914cbefdb5e1f49eb255a7c3e6f98908",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Контур отражается по x=260: 190↔330, 225↔295, верхняя вершина и середина нижнего ребра фиксированы. Только A. Подписи A–D раздельны, alt передаёт одинаковые признаки без прямого названия ответа. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-house-mirror-line.svg": "7327e8fc23b42a579077147074db31c47b50c936b76b8dea8df332afee429f71"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-classify-marked-angle",
+    "requirement": "g6-math-result-classify-angle",
+    "artifact_sha256": "91396ea4513f87cf2dd6b47ab2e0d550b9dc179dfe5915843bc4ed1cb69fb66b",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Векторы OA=(127;0), OB=(−89;89) в геометрических координатах дают угол 135°. Нарисованная дуга действительно ограничивает меньшую (не развёрнутую) область; A/O/B ясно видны. Alt даёт исходные направления, не класс угла. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-classify-marked-angle.svg": "a97d20e652055f8b7033db232377ae2d8e25bfb78b7f3ea63beb75de90d70ce7"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-pyramid",
+    "requirement": "g6-math-result-recognize-pyramid",
+    "artifact_sha256": "ecc4097ac7f71cb111351bb8ea1d92b24641355311ff88f7a46a6d57321a3e1a",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер в порядке номеров: шар, цилиндр, четырёхугольная пирамида, конус. В №3 общая вершина связана с четырьмя углами основания; верен индекс 2. Alt описывает именно этот порядок без названий тел. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-compare-four-solids-pyramid.svg": "4afd8dcf869916801ddb3e1200dec2381d94e0f0ae4db444679bcffa0a9c754b"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cone",
+    "requirement": "g6-math-result-recognize-cone",
+    "artifact_sha256": "e8fa64c7d81bd2d7039239d31128b60894c7356a2cf0fd7bbed1a3ab6268b8b5",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер: конус, шар, цилиндр, пирамида. Один овал и одна вершина в №1 дают правильный индекс 0; alt согласован и не называет ответа. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-compare-four-solids-cone.svg": "943d60a9cc9b226d44596cb10d111526a8340e478422da03575849a6c8aec1e6"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-compare-four-solids-cylinder",
+    "requirement": "g6-math-result-recognize-cylinder",
+    "artifact_sha256": "f94d1d458643441c459e3c4fa49be3f8f41b60d773b059f857666038e7d89e8a",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Независимый рендер: пирамида, конус, шар, цилиндр. Два одинаковых разнесённых овала с прямыми боковинами в №4 дают индекс 3; alt согласован. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-compare-four-solids-cylinder.svg": "0937d44cceaef4c71a83a2f8e90afbe79ef1004cefa6fc2fb11eae183acd96d9"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-net-four-triangles-and-square",
+    "requirement": "g6-math-result-recognize-net",
+    "artifact_sha256": "b31c67cd06b23b5c399989ef6a6fef14f0cacc93167d5116ceba41d35c4ebaa1",
+    "review_notes": "ФОП ООО PDF33, физ. с. 4564, §146.4.4.2.4. Основание — квадрат 70×70; четыре конгруэнтных треугольника высоты 52 присоединены к его четырём сторонам. 52>35 допускает ненулевую высоту квадратной пирамиды при сгибе. Линии сгиба различимы, alt описывает исходные грани, не тело. Контент/стейджинг, не проверка выдачи ученику. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-net-four-triangles-and-square.svg": "ec25d5bec3bc0eb98d6a22ba8833ac42a74d0a3068b7cefda86580012a6d4d79"
+    }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 6,
+    "level": "basic",
+    "section": "146.4.4.2.4",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "results",
+    "artifact": "g6-mathematics-basic-knowledge-3098-parallelogram-turn-center",
+    "requirement": "g6-math-result-center-of-symmetry",
+    "artifact_sha256": "1a3e87257816acfb432969f2be7d279e6384f524f100de70d0aeb4599c5f2d3c",
+    "review_notes": "PDF33 физ. с.4564, §146.4.4.2.4. В независимых отрисовках Inkscape 520×210 и 1040×420 R ясно отделена от верхней стороны, диагонали и других меток. R передвинута с (293;69) на (295;83), точка R осталась (286;75). Только P=(260;106,5) — пересечение и середина обеих диагоналей, ключ индекс 2. Alt, вопрос, карточка, ручной ключ и остальная SVG-геометрия неизменны; шесть соседних пар и файлов остались в исходном пакете с прежними проверенными хешами. Выдача не проверялась. Проверено в изолированных авторизованных сессиях по точному рисунку и состоянию вопросов; без запуска в рабочем окружении.",
+    "revision": 1,
+    "assessment_asset_sha256": {
+      "math6-3098-parallelogram-turn-center.svg": "98a2642a65be52fd651667e0f38d60e309edc6db040190662a3746c354dfcc6b"
+    }
   }
 ]
