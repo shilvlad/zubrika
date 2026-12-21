@@ -123,6 +123,17 @@
         "https://api.worldbank.org/v2/country/PAN;SGP/indicator/NE.TRD.GNFS.ZS?date=2023&format=json"
       ],
       "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
+    },
+    {
+      "artifact": "g10-geography-practice-seniorbasic1740-largest-populations-growth-tempo",
+      "requirement": "g10-geo-content-largest-populations-growth-tempo",
+      "section": "125.3.4.1",
+      "fop_url": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=3066",
+      "artifact_sha256": "b4ae3f5fd085c20538d4a38e0749f146e7c6fa42184fd7419634a3113e79b888",
+      "primary_sources": [
+        "https://api.worldbank.org/v2/country/IND;CHN;USA;WLD/indicator/SP.POP.TOTL?date=2013:2023&format=json"
+      ],
+      "data_provenance": "World Bank WDI API snapshot 2026-12-21; reference period in task; displayed values rounded, historical values can be revised"
     }
   ],
   "responses": {
@@ -550,6 +561,123 @@
       "imports_usd_million": 472898.7,
       "balance_usd_million": -148472.8,
       "period": 2023
+    },
+    "https://api.worldbank.org/v2/country/IND;CHN;USA;WLD/indicator/SP.POP.TOTL?date=2013:2023&format=json": {
+      "lastupdated": "2026-12-16",
+      "series": [
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "CHN",
+          "year": "2023",
+          "value": 1410710000
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "CHN",
+          "year": "2022",
+          "value": 1412175000
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "CHN",
+          "year": "2018",
+          "value": 1402760000
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "CHN",
+          "year": "2013",
+          "value": 1363240000
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "IND",
+          "year": "2023",
+          "value": 1438069596
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "IND",
+          "year": "2022",
+          "value": 1425423212
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "IND",
+          "year": "2018",
+          "value": 1374659064
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "IND",
+          "year": "2013",
+          "value": 1295829511
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "USA",
+          "year": "2023",
+          "value": 336755052
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "USA",
+          "year": "2022",
+          "value": 333996304
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "USA",
+          "year": "2018",
+          "value": 328529577
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "USA",
+          "year": "2013",
+          "value": 316726282
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "WLD",
+          "year": "2023",
+          "value": 8064119179
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "WLD",
+          "year": "2022",
+          "value": 7989371865
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "WLD",
+          "year": "2018",
+          "value": 7696341789
+        },
+        {
+          "indicator": "SP.POP.TOTL",
+          "indicator_name": "Population, total",
+          "iso3": "WLD",
+          "year": "2013",
+          "value": 7265492765
+        }
+      ]
     }
   }
 }
