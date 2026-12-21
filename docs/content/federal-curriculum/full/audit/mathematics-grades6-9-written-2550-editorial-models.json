@@ -1,0 +1,194 @@
+{
+  "scope": "Independently reviewed exact worked examples for editorial audit only.",
+  "items": [
+    {
+      "artifact": "g6-mathematics-practice-2550-gallery-four-fraction-order",
+      "artifact_sha256": "82229b1e4af65ad6253516b7b67822438373f8a0a7b4cf738cea19360c7755b4",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-order-common-fractions",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "editorial_model_sha256": "4bdde3fcb99d3dff9c081dc276cb73f807f1c767b09dc08eeca1798c596fba51",
+      "review_notes": "Числители 105, 108, 100, 110 при знаменателе 180; 5/9<7/12<3/5<11/18, максимум 11/18. Точное попарное сравнение допустимо.",
+      "worked_solution": [
+        "При общем знаменателе 180 числители равны 105,108,100,110 соответственно. Допустимо точное попарное сравнение.",
+        "Порядок 5/9<7/12<3/5<11/18; максимум 11/18."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2550-club-restore-percent-whole",
+      "artifact_sha256": "ffe7f64bd60b389c0d9a486ee841548e9a66ab1a71a2a02614c582a06ada238f",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-percent-whole",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "editorial_model_sha256": "13d5b9f468ea98fa159a28cc6da289d1692d0add1765709814567a2aa616b31f",
+      "review_notes": "54/0,45=120; 120−54=66; 0,45·120=54. Восстановление целого, остаток и проверка.",
+      "worked_solution": [
+        "Если 45% — 54, то 1% равен 54/45=1,2, а 100% равны 120. Допустимо 54:0,45=120.",
+        "Осталось 120−54=66 подписей. Проверка 0,45·120=54."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-2550-club-two-rows-rate-interpretation",
+      "artifact_sha256": "db4f211fbadb145276b70111def299b824bb20683e610ad9d41912a53618f297",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-interpret-data",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "editorial_model_sha256": "d3c2ab1329322a9924f744f461c80f1e2726ee1ba79bf3d53352a1da1eafb9e7",
+      "review_notes": "18/24=3/4 и 14/16=7/8; 7/8 больше, хотя 14<18. Числа и доли своих групп отделены.",
+      "worked_solution": [
+        "Рисунок: 18 человек и 18/24=3/4; анимация: 14 человек и 14/16=7/8. Доля завершивших больше в анимации, абсолютное число — в рисунке.",
+        "Вывод Кати о числе не следует: размеры групп разные. Сравнение называет и единицу «человек», и долю от своей группы."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-2550-club-booklet-linear-price",
+      "artifact_sha256": "544e4c98f3ec3878544ac3f761b57d969e194c4f713ec1e8303a4b6dfcd37493",
+      "section": "146.5.5.1.4",
+      "requirement": "g7-math-algebra-result-model-cost-function",
+      "physical_pdf_pages": [
+        4571,
+        4571
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4571",
+      "editorial_model_sha256": "de9b0618f18710b3496a2fa4431a9006fca28fae839be03c8f962a1978ade6b7",
+      "review_notes": "C(n)=90+18n при целочисленном n≥1; C(15)=360, C(18)=414, Δ=54. Фиксированная плата вычитается.",
+      "worked_solution": [
+        "C(n)=90+18n, n — целое ≥1, значение в рублях. 90 — разовая плата, 18 — цена единицы.",
+        "C(15)=360, C(18)=414, разность 54 руб.=18·3. Одинаковая плата за макет вычитается."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-2550-two-workshop-groups-overall-mean",
+      "artifact_sha256": "b554293536b87a5ae85fc63718c21e078c47c7226a5cfaa9d7de97be2a59e8aa",
+      "section": "146.7.5.1",
+      "requirement": "g7-math-statistics-result-mean",
+      "physical_pdf_pages": [
+        4581,
+        4581
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4581",
+      "editorial_model_sha256": "9eca09b0fcf885ec9df89a277cca8f8cc9bf953acae632d6a6003b158124273e",
+      "review_notes": "64/5=12,8. Средние 10 и 17 с равным весом дали бы 13,5; взвешивание (30+34)/5 корректно.",
+      "worked_solution": [
+        "Сумма 8+11+11+15+19=64, число записанных групповых дней 5; среднее 64/5=12,8 открытки за групповой день.",
+        "Средние групп 10 и 17; простое среднее 13,5 даёт одинаковый вес группам с 3 и 2 днями. Подходит (3·10+2·17)/5."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-2550-school-reading-scatter-outlier",
+      "artifact_sha256": "30d4d78dd0412a47fa75f115eb64c7919dc30a492d616ca672b9cf16cd192c4d",
+      "section": "146.7.3",
+      "requirement": "g8-math-content-probability-scatterplot-variation",
+      "physical_pdf_pages": [
+        4580,
+        4580
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4580",
+      "editorial_model_sha256": "b454bfee53287ae283e67fb4950efb6d25c5c0ea6c5ef92179d650fcedbf9581",
+      "review_notes": "В отдельной моноширинной модели проверил маркеры: y=8 x5; 7 x4; 5 x3; 4 x2; 2 x1 и x5. Ученик строит на бумаге. (5;2) вне восходящего облака; причинность из шести пар не следует.",
+      "worked_solution": [
+        "Оценивается собственная диаграмма с шестью точками, включая обе точки x=5, ось x — встречи, y — взятые книги; ломаная не нужна.",
+        "Пять точек согласуются с ростом числа книг при большем числе встреч; (5;2) существенно ниже остальных с учётом соседних значений. Условные наблюдения не доказывают причину связи.",
+        "Графический образец (моноширинный шрифт):\n```text\nкниги\n8 │                    ●\n7 │                ●\n6 │    \n5 │            ●\n4 │        ●\n3 │    \n2 │    ●               ●\n1 │    \n0 └───┬───┬───┬───┬───┬── встречи\n   0   1   2   3   4   5\n```"
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-2550-paper-training-delivery-complement",
+      "artifact_sha256": "1f34e1015aa566131b2929882fa781a5e7af26ce0e3ff98be698f2c86c96ab04",
+      "section": "146.7.3",
+      "requirement": "g8-math-content-probability-rare-near-certain-complements",
+      "physical_pdf_pages": [
+        4580,
+        4580
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4580",
+      "editorial_model_sha256": "b7711ea3868ffe3aeca2070220ea091704ea2df1749229f2de0d81868e541728",
+      "review_notes": "1−0,006=0,994=99,4%; сбой 0,6%>0. Дополнение относится к той же первой попытке.",
+      "worked_solution": [
+        "Противоположное событие — файл откроется с первой попытки. P=1−0,006=0,994=99,4%, потому что оба события несовместны и исчерпывают случаи.",
+        "Вероятность сбоя 0,6% положительна, поэтому он возможен. Вывод относится только к заданной модели одной попытки."
+      ]
+    },
+    {
+      "artifact": "g8-mathematics-practice-2550-quiet-minute-two-spreads",
+      "artifact_sha256": "ee00eff1b76c53de97ad034ba9bfc343e7cb035b2876a77729eb2e57885cb10a",
+      "section": "146.7.5.2",
+      "requirement": "g8-math-statistics-result-data-standard-deviation",
+      "physical_pdf_pages": [
+        4581,
+        4581
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4581",
+      "editorial_model_sha256": "a77bd2b41ad2128521768ac882ad8d7f2e6d383bc7002fd46a1b933f42348246",
+      "review_notes": "Оба средних 10 с; средние квадраты 4 и 1 с²; стандартные отклонения 2 и 1 с. А более рассеян, знаменатель 4 явно задан.",
+      "worked_solution": [
+        "Средние по 10 с. Дисперсии А: (4+4+4+4)/4=4 с²; Б: (1+1+1+1)/4=1 с².",
+        "Стандартные отклонения 2 с и 1 с, так как берётся квадратный корень из величины в с². Набор А имеет больший разброс при одинаковом среднем."
+      ]
+    },
+    {
+      "artifact": "g9-mathematics-practice-2550-integer-axis-alternating-discrete-points",
+      "artifact_sha256": "08ea2b6739f5d0eeb4baebd578b9643a046134ecf869a473436bf101ac3aca02",
+      "section": "146.5.5.3.4",
+      "requirement": "g9-math-algebra-result-plot-sequence-terms",
+      "physical_pdf_pages": [
+        4573,
+        4573
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4573",
+      "editorial_model_sha256": "11be70e8158f31c67ad7ddeae7a6f8946d454dedb7f2559c1fb6f46bcb6bb8c2",
+      "review_notes": "n=1…5 даёт −2,3,−4,5,−6. В модели независимо сверены позиции точек; ученик строит на бумаге. n целое, линия не требуется.",
+      "worked_solution": [
+        "Пары (1;−2), (2;3), (3;−4), (4;5), (5;−6), показаны на одних координатных осях с читаемой шкалой; аргумент и значение не перепутаны.",
+        "Номер члена — положительное целое, промежуточного номера 1,5 нет, поэтому изображение состоит из отдельных точек.",
+        "Графический образец (моноширинный шрифт):\n```text\naₙ\n 5 │                ●\n 4 │    \n 3 │        ●\n 2 │    \n 1 │    \n 0 ┼───┬───┬───┬───┬───┬── n\n−1 │    \n−2 │    ●\n−3 │    \n−4 │            ●\n−5 │    \n−6 │                    ●\n    0   1   2   3   4   5\n```"
+      ]
+    },
+    {
+      "artifact": "g9-mathematics-practice-2550-tram-log-repeated-frequency",
+      "artifact_sha256": "48f6dea4cb2243434d79679ece60dafff8b4f28820824a0be0aa9debf3fa26f2",
+      "section": "146.7.5.3",
+      "requirement": "g9-math-statistics-result-event-frequency",
+      "physical_pdf_pages": [
+        4582,
+        4582
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4582",
+      "editorial_model_sha256": "fec1e3d4ae48fe534e98aea78eb93ca8b930e6785ebca012f04f3606f54547f9",
+      "review_notes": "12/20=0,60; 23/30≈0,767; 35/50=0,70. Простое среднее даёт 41/60≈0,683; неравные веса объяснены.",
+      "worked_solution": [
+        "Частоты первой 12/20=0,60, второй 23/30≈0,767. В объединённой 35 успехов из 50, частота 35/50=0,70.",
+        "Неравные размеры серий требуют сложить счётчики и знаменатели либо взвесить частоты по 20 и 30. 0,70 — наблюдённая частота, не доказанная вероятность отдельного прибытия."
+      ]
+    },
+    {
+      "artifact": "g9-mathematics-practice-2550-transit-frequency-not-guarantee",
+      "artifact_sha256": "cecea4e88b1ca97edd96acdb584c90c1df6d5f8823740c097618bbf23a6656fc",
+      "section": "146.7.5.3",
+      "requirement": "g9-math-statistics-result-law-of-large-numbers-application",
+      "physical_pdf_pages": [
+        4582,
+        4582
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4582",
+      "editorial_model_sha256": "699e0385415700e8e32a790237b44a4af3772f6534e8366892d9a32dd7688cba",
+      "review_notes": "7/10=0,7; 197/250=0,788; отклонения 0,1 и 0,012. Близость частоты при большом числе независимых повторов вероятностная, отдельный день не предопределён.",
+      "worked_solution": [
+        "7/10=0,70, 197/250=0,788; абсолютные отклонения 0,10 и 0,012. Длинная серия здесь ближе, сами 0,70 и 0,788 — наблюдённые частоты, 0,80 — параметр модели.",
+        "При большом числе независимых повторов с неизменной вероятностью частота с высокой вероятностью близка к 0,80; не обязана равняться ему в каждой серии, следующий день не предопределён прошлым отклонением."
+      ]
+    }
+  ]
+}
