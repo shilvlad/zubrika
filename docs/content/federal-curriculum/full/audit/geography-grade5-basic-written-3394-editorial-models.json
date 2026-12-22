@@ -1,0 +1,104 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-geography-practice-written3394-three-kinds-of-voyage-evidence",
+      "artifact_sha256": "0837523c4626c3847ecec762cea356536a95ff9b008244c016afe3c0311f9d88",
+      "section": "152.3.1.2",
+      "requirement": "g5-geo-content-ancient-voyage-evidence",
+      "physical_pdf_pages": [
+        4862,
+        4862
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862",
+      "review_notes": "Страбон II.4 передаёт свидетельство о Пифее через обсуждение Полибия, не является очевидцем и не локализует Туле в этом задании. Геродот IV.42 (прямой текст сверён по Perseus/Fordham) передаёт сообщение о финикийцах, вернувшихся в Египет. Музей и музейная запись участника подтверждают Ра II, Марокко–Барбадос, 1970. Наглядная проверка возможности не превращена в доказательство конкретного древнего маршрута.",
+      "verified_fact_sources": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/2D%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/4B%2A.html",
+        "https://www.kon-tiki.no/en/heyerdahls-expeditions/ra-1969-ra-ii-1970",
+        "https://fgh.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/4.41.1-4.42.4"
+      ],
+      "editorial_model_sha256": "649c22b1a33d20bf5709848e0fb8a26c226ed70660f97eb7ebb45207567b9b4a",
+      "model_answer": "А — рассказ Пифея известен здесь через более позднего автора Страбона, а точное место Туле карточка не устанавливает. Б — Геродот пересказывает сведения о финикийском плавании, не своё наблюдение. В — описан современный опыт, в котором действительно прошли маршрут на построенном папирусном судне. Он показывает, что такое пересечение океана на «Ра II» оказалось возможным в данных условиях, но не подтверждает, что этим же путём когда-то прошли древние мореходы, и не доказывает рассказы А и Б."
+    },
+    {
+      "artifact": "g5-geography-practice-written3394-southern-land-three-voyages",
+      "artifact_sha256": "c25165b1bae4e5ebe2bb9ce11d318f30957d2dc72234b1ac816205ffd138114c",
+      "section": "152.3.1.2",
+      "requirement": "g5-geo-content-voyage-history-evidence",
+      "physical_pdf_pages": [
+        4862,
+        4862
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4862",
+      "review_notes": "British Library: Кук 1772–1775 пересёк Южный полярный круг и не увидел материк; январь 1820 у Беллинсгаузена описан как обнаружение шельфового льда, не высадка и не безоговорочный приоритет. Президентская библиотека: Кронштадт, Тихий океан, 1803–1806 и первое русское кругосветное плавание. Приведены только годовые диапазоны или месяц, переводы календарных дат не требуются. Критерии не выдают исторические ответы.",
+      "verified_fact_sources": [
+        "https://www.bl.uk/stories/blogs/posts/antarctic-anniversaries",
+        "https://www.prlib.ru/history/619441",
+        "https://www.prlib.ru/item/407322",
+        "https://www.bl.uk/stories/blogs/posts/antarctica-a-brief-history-in-maps"
+      ],
+      "editorial_model_sha256": "dd5c679c4df04f158f194c76237a0affa01b5f17276df30a5f9108bdefe87f58",
+      "model_answer": "Кук в 1772–1775 годах искал Южную Землю и пересёк Южный полярный круг, но Антарктиду не увидел. Первое российское кругосветное плавание к Тихому океану и обратно в Кронштадт совершили Крузенштерн и Лисянский в 1803–1806 годах. Беллинсгаузен и Лазарев проводили другое исследование высоких южных широт в 1819–1821 годах; запись о льдах у Антарктиды относится к январю 1820 года и не означает высадку. В карточках пересечение полярного круга относится к поискам Кука, а первое российское кругосветное — к плаванию Крузенштерна и Лисянского."
+    },
+    {
+      "artifact": "g5-geography-practice-written3394-sochi-moscow-solar-season-grid",
+      "artifact_sha256": "059d08552ca619e90f9f90604263d2b3c03abcbbab6f0a27237f76dab5d2b02d",
+      "section": "152.3.3",
+      "requirement": "g5-geo-content-season-latitude-joint-analysis",
+      "physical_pdf_pages": [
+        4863,
+        4863
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4863",
+      "review_notes": "JMA различает станции Sochi (Adler) 43,43° и Moskva VDNH 55,83°, а не центры городов. NOAA: независимо пересчитаны 70°/925 мин, 58°/1055 мин, 23°/537 мин, 11°/419 мин, расчётный солнечный полдень, не 12:00 по гражданским часам. Длина светового дня использует рассчитанный восход/заход и не означает часы без облаков. По отдельности проверяются сезонность и широтный эффект. Разбивка на две подписанные строки улучшила бы читаемость, но оба города, две даты и формат пар уже явно заданы.",
+      "verified_fact_sources": [
+        "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1",
+        "https://gml.noaa.gov/grad/solcalc/calcdetails.html",
+        "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=1&n=37171&r=0&s=1&y=2026",
+        "https://www.data.jma.go.jp/tcc/tcc/products/climate/climatview/graph_mkhtml_nrm.php?e=6&k=0&m=11&n=27612&r=1&s=1&y=2023"
+      ],
+      "editorial_model_sha256": "e5262ea2e3dcb7f89c13290667d590a94b23698b488528ddf970a08ea0ad4702",
+      "model_answer": "Июнь в каждом городе даёт более высокое Солнце и более длинный день, чем декабрь. При сравнении городов на одну дату в более северной Москве Солнце ниже и в июне, и в декабре. С длительностью дня иначе: в июне день в Москве длиннее, а в декабре короче, чем в Сочи. Длина дня считается от восхода до захода и не сообщает, было ли безоблачно."
+    },
+    {
+      "artifact": "g5-geography-practice-written3394-clark-two-records",
+      "artifact_sha256": "0d8d9494a986144d587928a4e19d3fe545f40e628ca810304eb0a6edfe74aa9f",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-research-synthesis",
+      "physical_pdf_pages": [
+        4881,
+        4881
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "review_notes": "LOC map 1810 и выставка подтверждают личные наблюдения плюс сообщения коренных жителей, участников и других людей, зимнюю доработку карты в Форт-Мандан и рабочие наброски Форт-Клэтсоп. Совмещение нескольких письменных сообщений, а не чтение или создание карты; корректно не присваивает все сведения личным наблюдениям Кларка.",
+      "verified_fact_sources": [
+        "https://www.loc.gov/item/2021668419/",
+        "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html"
+      ],
+      "editorial_model_sha256": "735cde66dff1459b72a0f004e1a1974c367faa8226f3e5d1678bb944f64619ad",
+      "model_answer": "По справке о путешествии, на зимовках в карты добавляли новые сведения из записей и рисунков, сделанных в пути. Описание карты добавляет второй источник знаний: Кларк узнавал о местности от её жителей. Поэтому итоговая карта объединяла собственные наблюдения, собранные материалы экспедиции и сведения других людей, а не только лично увиденные им места."
+    },
+    {
+      "artifact": "g5-geography-practice-written3394-semenov-select-evidence",
+      "artifact_sha256": "9370871c761dff5063f8cf03a564670d736cd24b8649202e8e3d372c4c159c61",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-russian-explorer-evidence",
+      "physical_pdf_pages": [
+        4881,
+        4881
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "review_notes": "РГО подтверждает 1856–1857, исследование Иссык-Куля, схему хребтов, географические работы с рекой Чу и позднейшее руководство Обществом. Ученик выбирает опору из двух кратких справок и объясняет, чем непосредственная исследовательская работа доказывает вклад лучше должности. Критерий не сообщает, какую справку выбрать.",
+      "verified_fact_sources": [
+        "https://www.rgo.ru/sites/default/files/upload/otchet_170_let.pdf#page=111",
+        "https://goldenfund.rgo.ru/",
+        "https://www.prlib.ru/item/901966",
+        "https://rgo.ru/activity/redaction/news/den-rozhdeniya-semyenova-tyan-shanskogo/",
+        "https://rgo.ru/activity/redaction/news/nasledie-na-tsifrovuyu-kartu-uchenye-obnovyat-nauchnye-dannye-ekspeditsiy-semenova-tyan-shanskogo/"
+      ],
+      "editorial_model_sha256": "2365f90206ade3fdde1a9bf69b8cc88d2aea1431b2e071093790a3f7266627c9",
+      "model_answer": "Для подписи подходит А: Семёнов обследовал несколько хребтов и помог составить схему их расположения. Это результат изучения самих гор. Руководство географическим обществом говорит о его дальнейшей работе, но без других сведений не доказывает вклад в описание конкретных хребтов."
+    }
+  ]
+}
