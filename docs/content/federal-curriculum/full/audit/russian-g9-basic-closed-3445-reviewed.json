@@ -1,0 +1,571 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "requirement": "g9-russian-result-3-001",
+      "artifact": "g9-russian-result-closed-3445-faded-postcards-topic",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "определять тему и главную мысль текста",
+      "objective": "Определить тему текста.",
+      "artifact_sha256": "5cd0028efe05a9f33ed7874ca050ff213bb36ff554648954cf66ba1b86088c65",
+      "candidate_hash": "5cd0028efe05a9f33ed7874ca050ff213bb36ff554648954cf66ba1b86088c65",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 0,
+      "correct_index": 2,
+      "correct_option": "Подготовка школьной выставки старых открыток района и восстановление их истории.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "43d56142c7d4874e5aa5aa579545bb10e0ab3dc0f6329b6eb6ebf62a8c92fb69",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Все предложения одного видимого мини-текста объединены подготовкой выставки и выяснением истории открыток. Выцветание — затруднение, постройка улиц и отзывы посетивших выставку не раскрываются. Это выделение темы, а не подмена чтения с заданным общим объёмом.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Подготовка школьной выставки старых открыток района и восстановление их истории.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-003",
+      "artifact": "g9-russian-result-closed-3445-attic-trunk-narrative",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Устанавливать принадлежность текста к функционально-смысловому типу речи",
+      "objective": "Определить функционально-смысловой тип текста.",
+      "artifact_sha256": "c8d1872b1eab8cbe1bdaf38b2c2139c8669ea99efe7821215b93b847a2692764",
+      "candidate_hash": "c8d1872b1eab8cbe1bdaf38b2c2139c8669ea99efe7821215b93b847a2692764",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 1,
+      "correct_index": 1,
+      "correct_option": "Повествование: находка раскрывается через смену действий.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "cb223c3710bbfd06d363925254025565ac3fb893f587999f4506579b2fe56cce",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Предъявлен целый связный эпизод: Лиза открывает, находит, передаёт; предметное описание первого предложения подчинено последовательности событий. Вопрос просит назвать преобладающий тип, и только вариант 1 правильно называет повествование.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Повествование: находка раскрывается через смену действий.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-008",
+      "artifact": "g9-russian-result-closed-3445-heading-winter-bus-shelter",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Прогнозировать содержание текста по заголовку, ключевым словам, зачину или концовке",
+      "objective": "Спрогнозировать содержание по заголовку.",
+      "artifact_sha256": "73752887c98eacca1b66c6a4353847ba9927c2222bcb76c5ff91306bd54bec15",
+      "candidate_hash": "73752887c98eacca1b66c6a4353847ba9927c2222bcb76c5ff91306bd54bec15",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 3,
+      "correct_index": 0,
+      "correct_option": "Автор, вероятно, сравнит условия на двух остановках и объяснит возможные причины различия.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "ab0ef981b6b533816808660ee36fdb4c9d12e8db6a5a6f93d13eee822ff95a84",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Заголовок задаёт сопоставление двух остановок и вопрос о причинах. Ключ прогнозирует именно это и не предполагает обязательного обогревателя, расписания или одинаковой температуры. Точный атом требует прогноза по заголовку, а не последующей проверки длинным текстом.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Автор, вероятно, сравнит условия на двух остановках и объяснит возможные причины различия.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-009",
+      "artifact": "g9-russian-result-closed-3445-keywords-stream-monitoring",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Прогнозировать содержание текста по заголовку, ключевым словам, зачину или концовке",
+      "objective": "Спрогнозировать содержание по ключевым словам.",
+      "artifact_sha256": "8c176e6d246c4cfa0aa8a0667479881cce71158fb37118ffb657c1d65ae20e98",
+      "candidate_hash": "8c176e6d246c4cfa0aa8a0667479881cce71158fb37118ffb657c1d65ae20e98",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 4,
+      "correct_index": 2,
+      "correct_option": "О способе проследить, как меняется уровень ручья после дождей, сравнивая отмеченные по датам снимки.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "a61b784fb6d0b4949dd5f2acb8d1b4f3791bf9b64707320851a87db9abaf36a7",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Только ключ связывает все четыре опоры: уровень ручья, репер на опоре, снимки после дождя и сопоставление дат. Остальные версии теряют хотя бы одну ось или меняют предмет. Оценивается распознавание обоснованного прогноза, не организация наблюдения.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "О способе проследить, как меняется уровень ручья после дождей, сравнивая отмеченные по датам снимки.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-010",
+      "artifact": "g9-russian-result-closed-3445-opening-lost-bench",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Прогнозировать содержание текста по заголовку, ключевым словам, зачину или концовке",
+      "objective": "Спрогнозировать содержание по зачину.",
+      "artifact_sha256": "a7a09550dd2e8b96615e599c64c51022eeabd10292520048914fd8c7504f19fb",
+      "candidate_hash": "a7a09550dd2e8b96615e599c64c51022eeabd10292520048914fd8c7504f19fb",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 5,
+      "correct_index": 1,
+      "correct_option": "Герои выясняют, куда делась скамейка и зачем её переставили.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "87b0fabccea30d29b03e4318066c4a382f7ae0554b706ee4dc0addb3815ccab9",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Из зачина реально следует открытый вопрос о перемещении скамейки; ключ развивает именно его и не утверждает разгадку. Ковёр и дождь не введены, время работы не является поставленной проблемой.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Герои выясняют, куда делась скамейка и зачем её переставили.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-011",
+      "artifact": "g9-russian-result-closed-3445-ending-quiet-audience",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Прогнозировать содержание текста по заголовку, ключевым словам, зачину или концовке",
+      "objective": "Спрогнозировать содержание по концовке.",
+      "artifact_sha256": "a25b6962b85eab018726edb92570fa413445e2bd145af99d4359e29282bd20c9",
+      "candidate_hash": "a25b6962b85eab018726edb92570fa413445e2bd145af99d4359e29282bd20c9",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 6,
+      "correct_index": 3,
+      "correct_option": "О выборе места для вопросов в программе встречи, чтобы сохранить возможность уточнений и не задержать завершение.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "c03cfea3d764d781608cb48e9629c97003cff5b6d980aaf389b81e68a52ab4f1",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Финал прямо противопоставляет два момента для вопросов и объясняет, почему уточнения не мешают уходящим. Только ключ восстанавливает эту проблематику; величина «две минуты» сама по себе не означает сокращения программы.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "О выборе места для вопросов в программе встречи, чтобы сохранить возможность уточнений и не задержать завершение.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-3-013",
+      "artifact": "g9-russian-result-closed-3445-reading-clock-main-information",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "выделять главную и второстепенную информацию в тексте",
+      "objective": "Отделить главную информацию от второстепенной.",
+      "artifact_sha256": "f7a27b17864a3720cc764bd7986bd2b87b36de7a079fbc2937b1327bff7cc501",
+      "candidate_hash": "f7a27b17864a3720cc764bd7986bd2b87b36de7a079fbc2937b1327bff7cc501",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 7,
+      "correct_index": 0,
+      "correct_option": "Заказ выдадут в прежнее время у стойки возле входа, а не в дальнем зале.",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "2cddfd684ae0de2f829cc138e3c565965f0506c938fd3e3a4b7e97a471bbdd83",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Для конкретной цели (получить заказ) существенны новое место и прежнее время. Цвет и шкаф — детали, два других ответа прямо противоречат видимому объявлению. Нет притязания на другой режим длительного чтения.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Заказ выдадут в прежнее время у стойки возле входа, а не в дальнем зале.",
+      "independent_supplemental_sources": [],
+      "locator": {
+        "reference": "19.11.8.3",
+        "pdf_pages": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-4-001",
+      "artifact": "g9-russian-result-closed-3445-science-domain-thermometer",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "сферу употребления, функции, типичные ситуации речевого общения",
+      "objective": "Определить сферу употребления научного стиля.",
+      "artifact_sha256": "47ae2261e2effe965b626e17987f87db0855278c647516c9ccf17cd27f3ab493",
+      "candidate_hash": "47ae2261e2effe965b626e17987f87db0855278c647516c9ccf17cd27f3ab493",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 8,
+      "correct_index": 2,
+      "correct_option": "В методическом описании наблюдения для школьного научного кружка уточняют, как сверяли показания двух приборов.",
+      "fact_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "0ea19a9b6552d7bcd991733f4a5ed0b5d53fe176ae8ce2665900041e78b3c6e0",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Один предмет остаётся во всех примерах, так что ключ приходится определять по сфере: проверяемая методика наблюдения для кружка в учебно-научной сфере. Деловая опись, дружеское обсуждение покупки и художественная деталь выполняют иные задачи.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "В методическом описании наблюдения для школьного научного кружка уточняют, как сверяли показания двух приборов.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ],
+      "locator": {
+        "reference": "19.11.8.4",
+        "pdf_pages": [
+          71,
+          71
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-4-002",
+      "artifact": "g9-russian-result-closed-3445-science-aim-visible-work",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "сферу употребления, функции, типичные ситуации речевого общения",
+      "objective": "Охарактеризовать функции и задачи научной речи.",
+      "artifact_sha256": "877549303adcaffb5eb58884eae90e66aebaf26ef4c1507d5827beb0393d7369",
+      "candidate_hash": "877549303adcaffb5eb58884eae90e66aebaf26ef4c1507d5827beb0393d7369",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 9,
+      "correct_index": 1,
+      "correct_option": "Сообщить способ сравнения и результаты так, чтобы читатель мог оценить обоснованность и пределы вывода.",
+      "fact_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "faac5c7ead48ba699afbf809a663a99c8d9b56827a3b1bd3bc324c35b318084e",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Фрагмент объясняет сопоставимые условия, где представлены средние значения, и границы обобщения; это передача знания с возможностью оценить его основание. Конкретную таблицу не показывают, но её чтения или вычисления вопрос не требует.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Сообщить способ сравнения и результаты так, чтобы читатель мог оценить обоснованность и пределы вывода.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ],
+      "locator": {
+        "reference": "19.11.8.4",
+        "pdf_pages": [
+          71,
+          71
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-4-012",
+      "artifact": "g9-russian-result-closed-3445-metaphor-village-roofs",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "распознавать метафору, олицетворение",
+      "objective": "Распознать метафору в художественном тексте.",
+      "artifact_sha256": "13ea46ae429036b5cb64ebfd4fedc651a7bf31972e834d9f8c7a57c7c2d9766f",
+      "candidate_hash": "13ea46ae429036b5cb64ebfd4fedc651a7bf31972e834d9f8c7a57c7c2d9766f",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 11,
+      "correct_index": 0,
+      "correct_option": "«Крыши были островами в белом море тумана».",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "ef6d8742bb45278b75eb92cfb3ceaee9b5f42599c65643df3c84b0568b36d50d",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Эпизод дан одним видимым художественным текстом. Называние крыш островами — перенос по внешнему сходству; отдельное сравнение с лентой относится к дороге. Вопрос адресован именно крышам, потому в целевой реплике ключ недвусмыслен.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "«Крыши были островами в белом море тумана».",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/nauka/nochevala-tuchka-zolotaya"
+      ],
+      "locator": {
+        "reference": "19.11.8.4",
+        "pdf_pages": [
+          71,
+          71
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-4-013",
+      "artifact": "g9-russian-result-closed-3445-personification-fog",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "распознавать метафору, олицетворение",
+      "objective": "Распознать олицетворение в художественном тексте.",
+      "artifact_sha256": "189689d8f193a4341506432159eacfba8b8eb199227470a321a645f32d5be7d0",
+      "candidate_hash": "189689d8f193a4341506432159eacfba8b8eb199227470a321a645f32d5be7d0",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 12,
+      "correct_index": 2,
+      "correct_option": "«Туман заупрямился и не хотел впускать утро».",
+      "fact_sources": [],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "b8a8ffee8057e2a7c5c8e42919f3d5c32e82327c2613e459a1bd893378426abf",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "В связном фрагменте действие «лёг» само по себе можно употребить о тумане без человеческого намерения; «заупрямился и не хотел впускать» несомненно приписывает ему человеческую волю. Ограничитель «явно» защищает ключ от менее строгих трактовок образности.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "«Туман заупрямился и не хотел впускать утро».",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/nauka/nochevala-tuchka-zolotaya"
+      ],
+      "locator": {
+        "reference": "19.11.8.4",
+        "pdf_pages": [
+          71,
+          71
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-7-013",
+      "artifact": "g9-russian-result-closed-3445-subordinate-cause-hall",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        72,
+        72
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=72",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "места, времени, причины",
+      "objective": "Распознать придаточную часть причины.",
+      "artifact_sha256": "bb695cb8494ad4ac6a7cb22c53e18c4ae2f9dc1798dfe5aa4640d76ffb6899f6",
+      "candidate_hash": "bb695cb8494ad4ac6a7cb22c53e18c4ae2f9dc1798dfe5aa4640d76ffb6899f6",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 14,
+      "correct_index": 3,
+      "correct_option": "«Встречу перенесли в малый зал, потому что в большом чинили свет».",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/slozhnopodchinennye-predlozheniya"
+      ],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "2bc96a639200f86cd5c1b376983ec9299612f2d0207c21dafccecb6276832ef4",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "При причинном «потому что» ремонт уже идёт и объясняет перенос. Остальные варианты предъявляют отдельно условие «если», цель «чтобы» и время «когда»; одинаковая главная часть исключает тематическую подсказку вместо синтаксической.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "«Встречу перенесли в малый зал, потому что в большом чинили свет».",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/slozhnopodchinennye-predlozheniya"
+      ],
+      "locator": {
+        "reference": "19.11.8.7",
+        "pdf_pages": [
+          72,
+          72
+        ]
+      }
+    },
+    {
+      "requirement": "g9-russian-result-10-002",
+      "artifact": "g9-russian-result-closed-3445-indirect-reported-question",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.10",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        73,
+        73
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=73",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Распознавать прямую и косвенную речь",
+      "objective": "Распознать косвенную речь.",
+      "artifact_sha256": "264caf7e9820b30a10318face466ec3a3f48038c2719a21d25c05043f50e8b5c",
+      "candidate_hash": "264caf7e9820b30a10318face466ec3a3f48038c2719a21d25c05043f50e8b5c",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 15,
+      "correct_index": 0,
+      "correct_option": "«Дежурный спросил, успеем ли мы вернуть ключ до звонка».",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "batch_file_sha256": "d722b6dfa05861d1d050a20987c5318c8053204bdb06db8247c2a540e5da15cc",
+      "prompt_sha256": "513f33c81ac8e7fa1f65a6a3bd60673f347e95be5457c14eda4f689ec4e65eab",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "«Успеем ли мы» является переданным общим вопросом как придаточной частью, а не цитатой. Соседние реакции — прямая речь, самостоятельный вопрос без глагола сообщения и сообщение лишь о теме без воспроизведения содержания вопроса. Учебный справочник также допускает косвенную речь в форме второстепенных членов, но расплывчатое «про ключ» не передаёт сформулированный вопрос; ответ уникален именно по условию.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "«Дежурный спросил, успеем ли мы вернуть ключ до звонка».",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/oslozhnennye-predlozheniya"
+      ],
+      "locator": {
+        "reference": "19.11.8.10",
+        "pdf_pages": [
+          73,
+          73
+        ]
+      }
+    }
+  ]
+}
