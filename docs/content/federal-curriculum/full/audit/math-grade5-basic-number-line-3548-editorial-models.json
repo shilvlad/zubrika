@@ -1,0 +1,42 @@
+{
+  "scope": "Редакторская проверка и изолированный прогон выдачи. Не является публикацией или результатом ученика.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-3548-g5-read-number-line-k",
+      "requirement": "g5-math-result-read-number-line",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.1",
+      "area": "results",
+      "kind": "written",
+      "verification": "rubric",
+      "objective": "Установить координату заданной точки по разметке числовой прямой.",
+      "physical_pdf_page": 4561,
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "clause_search_phrase": "Соотносить точку на координатной (числовой) прямой с соответствующим ей числом",
+      "artifact_sha256": "14e28c63af184e78cdd0bd9eea3312e6f3c6a1b50afaf36b545375de35e517c3",
+      "prompt_sha256": "80a53edd43f5bdfe9fef039f08ba3b9ca7ec30688eb6f55e8e5fdb9b623c5f8d",
+      "editorial_model_sha256": "3bc9e2f5e508491c61e6bed14d368638f0854b5c2d184d4fbfb7e013484f90b3",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "editorial_file_sha256": "2db3b94f97dd07dadf034164662f9f9e1ed13fe3d11b9964be539d0797078455",
+      "editorial_models_file_sha256": "b9a8be79334c2e2532330523ba8b65fe12cf304b0edf9fefff934ade5cbd9129",
+      "verdict": "PASS",
+      "review_status": "content-and-local-delivery-pass",
+      "review_notes": "ФОП, физ. 4561. Равноотстоящие штрихи x=86 и 262 с подписями 8 и 20 дают четыре интервала; K в x=394 ещё через три интервала, значит 29. Alt повторяет позиции и подписи, не цену деления и не ответ; критерии требуют прочесть схему. Приложение не проверено. Дополнительно точные байты проверены локально с PostgreSQL, действующим HTTP-каталогом, привязкой к заданию и отзывом, а также скачаны в настольном и мобильном Vue.",
+      "asset_sha256": {
+        "g5-read-number-line-k.svg": "56307db7838def132caa7ba598777fe3d2c22abf4cf03073b31e96c69f4c2718"
+      },
+      "runtime_verified": true,
+      "actual_assessment": false,
+      "digital_only_eligible": true,
+      "worked_solution": [
+        "Между 8 и 20 четыре равных промежутка. Цена деления (20−8)÷4=3. От отметки 20 до K три промежутка вправо; 20+3·3=29. Можно равноценно отсчитывать от отметки 8."
+      ]
+    }
+  ]
+}

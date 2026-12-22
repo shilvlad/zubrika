@@ -61,6 +61,7 @@ const files=[
   ["g6-north-atlantic-water-maps.jpg", "g6-geography-practice-map3445-north-atlantic-three-water-layers", "Скачать карты вод Северной Атлантики (NOAA, JPEG)"],
   ["g8-river-drainage-maps.jpg", "g8-geography-practice-map3505-five-rivers-drainage", "Скачать карту бассейнов рек (Natural Earth, JPEG)"],
   ["math-g5-stacked-cube-model.svg", "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model", "Скачать схему блока из кубиков (SVG)"],
+  ["g5-read-number-line-k.svg", "g5-mathematics-practice-3548-g5-read-number-line-k", "Скачать числовую прямую (SVG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";

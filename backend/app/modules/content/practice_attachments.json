@@ -549,5 +549,14 @@
     "level": "basic",
     "section": "146.4.4.1.3",
     "prompt_sha256": "272922cc24f6990e0da6743bf52dc5f358f2f17b095543120b1f99ec0be65091"
+  },
+  "g5-read-number-line-k.svg": {
+    "id": "g5-mathematics-practice-3548-g5-read-number-line-k",
+    "editorial_asset_review_required": true,
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.4.1.1",
+    "prompt_sha256": "80a53edd43f5bdfe9fef039f08ba3b9ca7ec30688eb6f55e8e5fdb9b623c5f8d"
   }
 }

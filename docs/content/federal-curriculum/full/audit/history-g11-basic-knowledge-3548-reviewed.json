@@ -1,0 +1,182 @@
+{
+  "scope": "Независимо проверенные задания, не публикация.",
+  "items": [
+    {
+      "artifact": "g11-history-fop-3548-hearings-advertising-boycott",
+      "requirement": "g11-hist-content-western-postwar-society",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.1.2",
+      "locator": {
+        "reference": "121.4.1.2",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2840,
+          2841
+        ]
+      },
+      "physical_pdf_pages": [
+        2840,
+        2840
+      ],
+      "clause_search_phrase": "Маккартизм в США.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2840",
+      "fact_sources": [
+        {
+          "title": "U.S. Senate historical office, McCarthy hearings",
+          "url": "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm",
+          "locator": "Official institutional record and releases of hearings on alleged communist influence in government and media"
+        },
+        {
+          "title": "Smithsonian National Museum of American History, Broadcasting",
+          "url": "https://americanhistory.si.edu/explore/exhibitions/american-enterprise/online/consumer-era/broadcasting",
+          "locator": "Actual historic advertising objects and accounts of TV sponsorship and RCA set promotion"
+        },
+        {
+          "title": "Library of Congress, NAACP records exhibition",
+          "url": "https://wwws.loc.gov/exhibits/naacp/the-civil-rights-era.html",
+          "locator": "Montgomery bus boycott and archival civil rights exhibits"
+        }
+      ],
+      "candidate_hash": "39bfa830e8edb35c0369568cc73ff2b4bda54c4ae59a7ab3a2b278d353711dbb",
+      "artifact_sha256": "39bfa830e8edb35c0369568cc73ff2b4bda54c4ae59a7ab3a2b278d353711dbb",
+      "file": "drafts/history-grade11-basic-knowledge-3548.json",
+      "objective": "Сопоставлять маккартизм, общество потребления и движения за гражданские права по их влиянию на публичную сферу.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Маккарти и его подкомитет выносили обвинения в коммунистическом влиянии в публичную политику; реклама обращалась к широкой аудитории покупателей; бойкот делал проблему сегрегации предметом гражданского выступления.",
+      "review_notes": "ФОП, физ. 2840. Сенат подтверждает, что слушания 1953 и начала 1954 под председательством Маккарти касались его обвинений; отдельные более поздние слушания под другим председательством с ними не смешаны. Экспонат Smithsonian прямо подтверждает маркетинг моделей RCA через телеперсонажа, LOC подтверждает направленность бойкота. Только один вариант верно связывает все три разных публичных действия.",
+      "independent_source_urls": [
+        "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm",
+        "https://americanhistory.si.edu/explore/exhibitions/american-enterprise/online/consumer-era/broadcasting",
+        "https://wwws.loc.gov/exhibits/naacp/the-civil-rights-era.html"
+      ],
+      "prompt_sha256": "2155b3e2a79e22a370b9680cd8787040807396c6f8bb0b4e662ea3b1901bfe8d",
+      "reviewed_complete_batch_sha256": "536bd61ef6ec3b99266d93bfd29a10cda1407fc8997780b49ef9c874fc0aecc7"
+    },
+    {
+      "artifact": "g11-history-fop-3548-land-factories-and-export-diversification",
+      "requirement": "g11-hist-content-latin-america-economic-models",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.1.4.4",
+      "locator": {
+        "reference": "121.4.1.4.4",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2842,
+          2842
+        ]
+      },
+      "physical_pdf_pages": [
+        2842,
+        2842
+      ],
+      "clause_search_phrase": "Аграрные реформы и импортозамещающая",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2842",
+      "fact_sources": [
+        {
+          "title": "Biblioteca Nacional de Chile, Ley 16.640",
+          "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A59505",
+          "locator": "Primary reproduced agrarian reform statute of July 1967"
+        },
+        {
+          "title": "ECLAC, History of ECLAC",
+          "url": "https://www.cepal.org/en/history-eclac",
+          "locator": "Institutional account of import substitution, structural reform and later diversification/export promotion"
+        },
+        {
+          "title": "ECLAC, institutional archive 1960s",
+          "url": "https://biblioguias.cepal.org/cepal-75-en/decade-60",
+          "locator": "Agrarian reform and industrial development as distinct policy instruments"
+        }
+      ],
+      "candidate_hash": "43ef2e6819781163d1fd8488333f2eba38f5de9f2dff8cee262c7434133fa931",
+      "artifact_sha256": "43ef2e6819781163d1fd8488333f2eba38f5de9f2dff8cee262c7434133fa931",
+      "file": "drafts/history-grade11-basic-knowledge-3548.json",
+      "objective": "Различать аграрные реформы, импортозамещающую индустриализацию и последующие экономические стратегии региона.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Аграрная реформа меняет отношения по поводу земли; импортозамещение развивает производство взамен ввоза; диверсификация экспорта расширяет набор товаров, продаваемых за рубеж.",
+      "review_notes": "ФОП, физ. 2842. Официальное издание чилийского закона и иллюстрация ECLAC подтверждают содержание реформы земли; история ECLAC различает импортозамещение и более позднюю диверсификацию ради экспорта. Формулировка не превращает периодизацию идей ECLAC в обязательный график всех стран; один ответ собирает корректные назначения всех трёх инструментов.",
+      "independent_source_urls": [
+        "https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A59505",
+        "https://www.cepal.org/en/history-eclac",
+        "https://biblioguias.cepal.org/cepal-75-en/decade-60",
+        "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=28596&idParte=8858111&idVersion=1989-01-07"
+      ],
+      "prompt_sha256": "bd43c9dc2f41af5d213877f3ceecef98978563bd3b92e5e15bdbafb252782c62",
+      "reviewed_complete_batch_sha256": "536bd61ef6ec3b99266d93bfd29a10cda1407fc8997780b49ef9c874fc0aecc7"
+    },
+    {
+      "artifact": "g11-history-fop-3548-congress-election-constitutional-pluralism",
+      "requirement": "g11-hist-content-perestroika-political-institutions",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.2.1.4",
+      "locator": {
+        "reference": "121.4.2.1.4",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2844,
+          2844
+        ]
+      },
+      "physical_pdf_pages": [
+        2844,
+        2844
+      ],
+      "clause_search_phrase": "Становление многопартийности.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2844",
+      "fact_sources": [
+        {
+          "title": "Закон СССР №9853-XI от 01.12.1988",
+          "url": "https://base.garant.ru/185466/",
+          "locator": "Текст первичного закона, новая ст. 108 о Съезде и избрании им Верховного Совета"
+        },
+        {
+          "title": "Президентская библиотека, Б. Н. Ельцин",
+          "url": "https://www.prlib.ru/history/618999",
+          "locator": "Подтверждение фактических выборов народных депутатов СССР в марте 1989, отдельно от выборов РСФСР"
+        },
+        {
+          "title": "Закон СССР №1360-I от 14.03.1990",
+          "url": "https://constitution.garant.ru/history/ussr-rsfsr/1977/zakony/185465/",
+          "locator": "Текст первичного закона: новая редакция ст. 6, другие политические партии, пост Президента"
+        }
+      ],
+      "candidate_hash": "d854fb0c05aff5334a75af9576df06cc67669ffe736be0821463b0e86f2b51c7",
+      "artifact_sha256": "d854fb0c05aff5334a75af9576df06cc67669ffe736be0821463b0e86f2b51c7",
+      "file": "drafts/history-grade11-basic-knowledge-3548.json",
+      "objective": "Связывать конституционные изменения, выборы народных депутатов и многопартийность с трансформацией власти.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 3,
+      "checked_correct_text": "В 1988 году конституционно учредили Съезд; в 1989 году в него избирали народных депутатов; в 1990 году новая статья 6 открыла конституционную возможность участия других партий.",
+      "review_notes": "ФОП, физ. 2844. Сверены ст. 108 в поправках 1 декабря 1988, реально прошедшие 26 марта 1989 выборы по путеводителю ГАРФ и ст. 6 в законе 14 марта 1990. Учреждение органа, избрание депутатов и правовое признание участия других партий не отождествлены. Правильный вариант осторожно говорит о конституционной возможности, а не мгновенном создании многопартийной системы.",
+      "independent_source_urls": [
+        "https://base.garant.ru/185466/",
+        "https://www.prlib.ru/history/618999",
+        "https://constitution.garant.ru/history/ussr-rsfsr/1977/zakony/185465/",
+        "https://constitution.garant.ru/history/ussr-rsfsr/1977/zakony/185466/",
+        "https://statearchive.ru/assets/files/Putevoditel-tom7.pdf#page=396"
+      ],
+      "prompt_sha256": "cb705327b36c2e192627cc74024a218e5a4466c82c1e2680fe4147ef02776413",
+      "reviewed_complete_batch_sha256": "536bd61ef6ec3b99266d93bfd29a10cda1407fc8997780b49ef9c874fc0aecc7"
+    }
+  ]
+}
