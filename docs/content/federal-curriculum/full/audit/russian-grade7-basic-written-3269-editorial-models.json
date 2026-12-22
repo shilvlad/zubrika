@@ -45,6 +45,214 @@
       "supporting_norm_sources": [],
       "editorial_model_sha256": "02165b7e443652b2dde6346ef5d5bb9bc3f198869cd21406bdd04889dfa111b2",
       "model_answer": "Черновик: «В субботу в 12:00 в комнате 4 состоится обмен настольными играми. Каждый участник приносит одну игру».\nПосле правки: «В субботу в 12:30 в комнате 6 состоится обмен настольными играми. Каждый участник приносит одну игру».\nПоменялись время и комната. Суббота, обмен играми и условие принести одну игру остались."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-courtyard-traffic-public-main-thought",
+      "artifact_sha256": "5643c75253f358543c773bc84de1cd2068d23c537f6753a0026a35d3589fef72",
+      "section": "19.11.6.2",
+      "requirement": "g7-russian-result-2-023",
+      "physical_pdf_pages": [
+        61,
+        61
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=61",
+      "review_notes": "Критерии не называют ни тему, ни тезис, оставляют ученический самостоятельный поиск и подтверждение. Тот же исходный публицистический текст: 246 слов без заголовка; модель сохраняет смысл и пределы наблюдения.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "afe28f895bd4753fdcd08d74259863ebe6cd0f0e311da9aaa1dee0a58852791f",
+      "model_answer": "Тема колонки — общий школьный двор и мешающий проходу участок у входа. Главная мысль: улучшать общее пространство полезно по наблюдениям, а не по догадкам о поведении людей. Когда изменили место ожидания и передвинули скамейку, проход чаще оставался свободным, хотя у входа по-прежнему собиралось много людей."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-folder-return-extract-for-volunteer",
+      "artifact_sha256": "4ba3a452f9f24e7be4755d0c50b51aea6b5f7afdf17033d2cecb1c3ff9366fb8",
+      "section": "19.11.6.3",
+      "requirement": "g7-russian-result-3-022",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Нейтральные критерии про порядок, срок и нужность данных больше не сообщают ни кабинет, ни полку, ни цвет тетради, ни время. Модель точно извлекает все четыре элемента.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "afa90f381744be85ce678e8d69c1a393365c1b62e3d4c5885fbee096b20909cf",
+      "model_answer": "1. Принеси папки в кабинет 12.\n2. Поставь их на верхнюю полку.\n3. Отметь число возвращённых папок в синей тетради.\nСрок возврата: до 15:30."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-same-chalk-two-language-settings",
+      "artifact_sha256": "bdffc21df437ecc35abef7e35df84644962d002967f39cc59a509301f26b320d",
+      "section": "19.11.6.4",
+      "requirement": "g7-russian-result-4-015",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Вымышленный утверждённый школьным директором документ убедительно задан; «получение … производится» и «подлежит возврату» включены в модель как наблюдаемые деловые признаки. Рубрика больше не выдаёт классификацию или примеры.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "6b0804071c4049eac0cfb6bdbd1731ed898d2fc6bf789d6e150f00bc8267bd61",
+      "model_answer": "А — разговорная речь: обращение «Лёша» и вопрос «ладно?» звучат естественно в личной просьбе к знакомому. Б — официально-деловой текст: формула «подлежит возврату» закрепляет обязательное действие, а конструкция «получение мела производится» без названного исполнителя устанавливает общий порядок; его пункты отдельно регламентируют получение и возврат."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-near-workshop-dictionary-check",
+      "artifact_sha256": "1d394f5756f98347a22d3ee69e26a392fb1a5bfbc84e783c6229c0ef118a00a2",
+      "section": "19.11.6.5",
+      "requirement": "g7-russian-result-5-023",
+      "physical_pdf_pages": [
+        62,
+        62
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=62",
+      "review_notes": "Точная словарная статья Телии и печатная альтернатива сохранились; публично не сообщены словарное значение и готовая подстановка. Модель воспроизводит нужную степень близости, не добавляя расстояния.",
+      "supporting_norm_sources": [
+        "https://phrase_dictionary.academic.ru/2194/РУКОЙ_ПОДАТЬ"
+      ],
+      "editorial_model_sha256": "e63469084f4dddde7b4e42de82a9c61f87df22aaded22d809fbbac1f1e8d3733",
+      "model_answer": "В «Большом фразеологическом словаре русского языка» под редакцией В. Н. Телии я нашёл статью «Рукой подать». Она объясняет оборот как указание на очень близкое расположение. Нейтральная замена: «Мастерская находится совсем рядом с нашей школой»."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-yellowing-leaves-participle-parse",
+      "artifact_sha256": "20f7752918d96b13ec0165eac470e5b3830b369b88fb29058d2940e0390c0757",
+      "section": "19.11.6.7",
+      "requirement": "g7-russian-result-7-010",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "review_notes": "Согласование теперь явно запрошено и полно в модели: «листья», мн. ч., им. п., без рода в этой форме. Вид, непереходность, невозвратность, действительный разряд и прошедшее время верны; критерии без ключей.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "a5147216446baa47d49ab52b1f681954ffd949a3fb4983b7a0427e2da735ae9c",
+      "model_answer": "«Пожелтевшие» — причастие, признак листьев по действию: листья пожелтели. Начальная форма «пожелтевший», глагол «пожелтеть». Глагол совершенного вида, непереходный и невозвратный. Причастие действительное, прошедшего времени, в полной форме. Употреблено во множественном числе, именительном падеже, род не определяется. В предложении согласованное определение к слову «листья». Форма согласуется со словом «листья» в числе и падеже."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-ticket-pencil-participle-phrase",
+      "artifact_sha256": "5de486ce36c8b2b8f9ae24a3298ff7342e15574789042f296c3788c4f36c8663",
+      "section": "19.11.6.7",
+      "requirement": "g7-russian-result-7-013",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "review_notes": "Публичный критерий не раскрывает готовое предложение, оборот и формы. Приватный ответ корректно сохраняет оба факта, «билеты, подписанные карандашом», связь «чем?».",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "9d7da43f888471097c598101ca541fd9b7413ab7ccb22f9bf7065fd62bf88ebb",
+      "model_answer": "В папке лежали билеты, подписанные карандашом. Причастный оборот — «подписанные карандашом», определяемое слово — «билеты». От причастия задаю вопрос «подписанные чем?», зависимое слово — «карандашом»."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-sown-field-noticed-detail-vowel",
+      "artifact_sha256": "8fc826b27311e0eab0676338af44c751e7f8d3421d51a8a57ab04da0e8282493",
+      "section": "19.11.6.7",
+      "requirement": "g7-russian-result-7-020",
+      "physical_pdf_pages": [
+        63,
+        63
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=63",
+      "review_notes": "Ученик действительно выбирает я/е и объясняет через -ять/-ить; критерии не называют эти буквы и не повторяют решение. Образец правилен.",
+      "supporting_norm_sources": [
+        "https://orthographia.ru/orf.php?paragraph=pp60.php"
+      ],
+      "editorial_model_sha256": "00b6feb0022291c1e02ac90af9e118b1923bed6b4cbcf6c1380f81cded12123a",
+      "model_answer": "Засеянное: перед -нн- ставлю «я», потому что исходный глагол «засеять» оканчивается на -ять. Замеченная: ставлю «е» в -енн-, потому что исходный глагол «заметить» оканчивается на -ить."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-putting-card-away-gerund-parse",
+      "artifact_sha256": "3353c95a95b314a4f33b1ebea62449e8b5011cbacb33d9ae6b3c1982be1ad818",
+      "section": "19.11.6.8",
+      "requirement": "g7-russian-result-8-006",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "review_notes": "Условие и критерии теперь явно требуют переходность (сложить что? карту), главного и общего исполнителя, роль и время; модель разбирает оба действия по порядку и верно называет обстоятельственную роль. Ответов в рубрике нет.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "8306e1b19bb19c91b8e040b7a9c4053fc40d597a30d3298a943b13583e6e76d6",
+      "model_answer": "«Сложив» — деепричастие от глагола «сложить», обозначает дополнительное действие. Вид совершенный, исходный глагол переходный (сложить что? карту) и невозвратный, форма неизменяемая. Главное действие — «включил», оба действия совершил Миша. Оборот «сложив карту» выполняет роль обстоятельства и имеет значение предшествующего действия: Миша сначала сложил карту, потом включил лампу."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-turning-off-projector-gerund-phrase",
+      "artifact_sha256": "79d2c307999e40e850ec65c7710ddaa29f14b586b23a9245301e886a04bd1fcd",
+      "section": "19.11.6.8",
+      "requirement": "g7-russian-result-8-008",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "review_notes": "Рубрика не показывает готовое предложение, зависимое слово или имя исполнителя; образец соблюдает предшествование, одного исполнителя и обособление. Факты исходника не меняются.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "7c50c843441eec9df7f22fafdb531bb1a93880d724d22fa815ba435fd69097f4",
+      "model_answer": "Выключив проектор, ведущая открыла шторы. Оборот — «выключив проектор», зависимое слово — «проектор» (выключив что?). И выключила проектор, и открыла шторы ведущая."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-stage-voice-adverb-endings",
+      "artifact_sha256": "0f585912fc99e2e8453cbe1bd08a9833ab23d0f4fa05fb84e807e651b4051ce2",
+      "section": "19.11.6.9",
+      "requirement": "g7-russian-result-9-013",
+      "physical_pdf_pages": [
+        64,
+        64
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=64",
+      "review_notes": "Оба написания и ударения в модели верны. Критерии называют проверяемые признаки, но не сообщают ни одной из двух гласных или позиций ударения.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/bukvy-o-e-e-posle-shipyashchikh"
+      ],
+      "editorial_model_sha256": "b9990929b9a20f66400ecb9f41b72d882431c1f386a03f3b6b6b166117fa6f37",
+      "model_answer": "Свежо́: после ж пишу -о, суффикс под ударением. Певу́че: после ч пишу -е, суффикс без ударения."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-group-schedule-preposition-case",
+      "artifact_sha256": "7710e8049f9ccc953a7f09f557e8836a35751283b740150f3846e268ad457efd",
+      "section": "19.11.6.12",
+      "requirement": "g7-russian-result-12-006",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "review_notes": "Рубрика не называет готовую форму, вопрос или падеж. Оба управления в приватной модели нормативны; решение действительно нужно записать и объяснить.",
+      "supporting_norm_sources": [
+        "https://gramota.ru/meta/vopreki",
+        "https://gramota.ru/meta/soglasno"
+      ],
+      "editorial_model_sha256": "f99d454b05fd357758905efd9cbfa90e22aacf21a33153e38ec1e5e3a2c189ab",
+      "model_answer": "Согласно графику первая группа войдёт в десять. Вопреки прогнозу дождь так и не начался. Согласно чему? графику, и вопреки чему? прогнозу. Оба предлога требуют дательного падежа."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-read-ka-li-zhe-particles",
+      "artifact_sha256": "3023b7ac83920d42ce393096a3e0bcbe527bbefb680b7843662a4359871b262a",
+      "section": "19.11.6.14",
+      "requirement": "g7-russian-result-14-008",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "review_notes": "Рубрика требует написать и объяснить каждую частицу без готового орфографического выбора; модель верно даёт дефис -ка и раздельные ли/же.",
+      "supporting_norm_sources": [
+        "https://www.orthographia.ru/orfografia.php/orfografia.php?sid=75"
+      ],
+      "editorial_model_sha256": "09dea9fd4abc28ebf5950c77b06adb7c6cb7f0d493bb4cb2114637528e2933e1",
+      "model_answer": "Прочитай-ка подпись. Готов ли рисунок? Покажи же его группе.\nЧастица «-ка» пишется через дефис, а частицы «ли» и «же» здесь пишутся отдельно."
+    },
+    {
+      "artifact": "g7-russian-practice-written-3269-oh-two-intonation-modes",
+      "artifact_sha256": "e9ed9494ac3bbd4682189fa232460a1477053bdf048271e7873bc3802573a4ab",
+      "section": "19.11.6.15",
+      "requirement": "g7-russian-result-15-009",
+      "physical_pdf_pages": [
+        65,
+        65
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=65",
+      "review_notes": "Нейтральные критерии проверяют два заданных условия и границы, не подсказывая два знака. В приватном образце Ах, как красиво! и Ой! Я забыла папку. соответствуют задуманной интонационной самостоятельности.",
+      "supporting_norm_sources": [
+        "https://orthographia.ru/punctuatio.php?sid=130"
+      ],
+      "editorial_model_sha256": "1ec62d00bf53bd89bc6b5b01ac140f9fcaed79bb79dacf759955b9ce66f2b05f",
+      "model_answer": "Ах, как красиво! Ой! Я забыла папку.\nВ первой реплике «ах» входит в одно предложение и отделяется запятой. Во второй «ой» произнесено как самостоятельное восклицание, поэтому после него ставится восклицательный знак, а новое предложение начинается с прописной буквы."
     }
   ]
 }

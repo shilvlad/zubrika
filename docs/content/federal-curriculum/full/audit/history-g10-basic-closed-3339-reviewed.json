@@ -1,0 +1,233 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g10-history-fop-3339-berlin-vienna-separate-republics",
+      "requirement": "g10-hist-content-interwar-revolutions",
+      "subject": "history",
+      "grade": 10,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.3.1.2.1",
+      "locator": {
+        "reference": "121.3.1.2.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2835,
+          2835
+        ]
+      },
+      "physical_pdf_pages": [
+        2835,
+        2835
+      ],
+      "clause_search_phrase": "Ноябрьская революция в Германии",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2835",
+      "fact_sources": [
+        {
+          "title": "Bundestag, November Revolution",
+          "url": "https://www.bundestag.de/resource/blob/189772/november_revolution.pdf#page=1",
+          "locator": "Proclamation, provisional government and constituent elections"
+        },
+        {
+          "title": "Bundestag, parliamentary history exhibition",
+          "url": "https://www.bundestag.de/resource/blob/503968/44a32128e0d53a6b66b96e0a26e77b6d/exhibition_dome_accessible-data.pdf#page=3",
+          "locator": "National Assembly adopts constitution in Weimar July 1919"
+        },
+        {
+          "title": "Austrian Parliament, law on the form of government of German-Austria",
+          "url": "https://www.parlament.gv.at/gegenstand/PN/I-PN/8",
+          "locator": "Official primary catalogue November 12, 1918 and linked scans, distinct assembly act"
+        }
+      ],
+      "candidate_hash": "895ddb9b787e1a8fb0aad0b835e413892f7878e51481d48e062a21237fa87a10",
+      "artifact_sha256": "895ddb9b787e1a8fb0aad0b835e413892f7878e51481d48e062a21237fa87a10",
+      "file": "drafts/history-grade10-basic-knowledge-3339.json",
+      "objective": "Различать Ноябрьскую революцию в Германии и политические преобразования в других странах Европы.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF34, физ. 2835. Bundestag подтверждает отдельное провозглашение республики в Германии в 1918 и принятие конституции Национальным собранием в Веймаре в 1919. Австрийский парламент подтверждает отдельный республиканский закон Временного национального собрания; формула ст. 2 о связи с Германской республикой не означает, что одна уже действующая конституция была принята для обеих стран. Вариант 3 единственный различает институты.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "В Германии провозгласили республику в ходе Ноябрьской революции, затем в Веймаре приняли конституцию; в Австрии собственное Временное национальное собрание приняло отдельный закон о форме государства.",
+      "independent_supplemental_sources": [
+        "https://www.bundestag.de/resource/blob/503968/exhibition_dome_accessible.pdf#page=3",
+        "https://www.parlament.gv.at/fachinfos/rlw/100-Jahre-Bundes-Verfassungsgesetz"
+      ],
+      "official_pdf_sha256": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab",
+      "editorial_file_sha256": "8e0b210c6a1d849fefececeb281ae72449ea533650534f4ed36158a67278fe45"
+    },
+    {
+      "artifact": "g10-history-fop-3339-cabinet-and-petrograd-representation",
+      "requirement": "g10-hist-content-provisional-government",
+      "subject": "history",
+      "grade": 10,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.3.2.4",
+      "locator": {
+        "reference": "121.3.2.4",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          2837,
+          2837
+        ]
+      },
+      "physical_pdf_pages": [
+        2837,
+        2837
+      ],
+      "clause_search_phrase": "Петроградский совет рабочих и солдатских депутатов",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2837",
+      "fact_sources": [
+        {
+          "title": "Президентская библиотека, Временное правительство",
+          "url": "https://www.prlib.ru/node/676419",
+          "locator": "Официальные декларации и положение о выборах в Учредительное собрание"
+        },
+        {
+          "title": "Президентская библиотека, образование органов власти в феврале 1917",
+          "url": "https://www.prlib.ru/history/619088",
+          "locator": "Представительство в Петроградском совете и двоевластие, без военных деталей в учебной адаптации"
+        }
+      ],
+      "candidate_hash": "e791dad261bd69cba3f7132858994a148f92d41c8aa4ea6998adeca438ac7d04",
+      "artifact_sha256": "e791dad261bd69cba3f7132858994a148f92d41c8aa4ea6998adeca438ac7d04",
+      "file": "drafts/history-grade10-basic-knowledge-3339.json",
+      "objective": "Сопоставлять задачи Временного правительства и Петроградского совета.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF34, физ. 2837. Президентская библиотека показывает собственные правительственные декларации и решения по выборам в Учредительное собрание; отдельно подтверждены формирование Совета и его депутатская основа. Ключ не отождествляет представительство в Совете с общенациональным кабинетом и не трактует двоевластие как две палаты.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Временное правительство управляло страной и готовило общенациональные выборы, а Петроградский совет выражал интересы рабочих и солдат и влиял на политические решения.",
+      "independent_supplemental_sources": [],
+      "official_pdf_sha256": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab",
+      "editorial_file_sha256": "8e0b210c6a1d849fefececeb281ae72449ea533650534f4ed36158a67278fe45"
+    },
+    {
+      "artifact": "g10-history-fop-3339-tax-contract-cooperation-currency",
+      "requirement": "g10-hist-content-nep-instruments",
+      "subject": "history",
+      "grade": 10,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.3.4.1",
+      "locator": {
+        "reference": "121.3.4.1",
+        "paragraph_index": 4,
+        "pdf_pages": [
+          2838,
+          2838
+        ]
+      },
+      "physical_pdf_pages": [
+        2838,
+        2838
+      ],
+      "clause_search_phrase": "Иностранные концессии",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2838",
+      "fact_sources": [
+        {
+          "title": "ЭБИД, декрет ВЦИК 21.03.1921",
+          "url": "https://docs.historyrussia.org/ru/nodes/354761",
+          "locator": "Текст о замене развёрстки натуральным налогом"
+        },
+        {
+          "title": "ЭБИД, декрет СНК 23.11.1920",
+          "url": "https://docs.historyrussia.org/nodes/86579",
+          "locator": "Договорные условия концессий, предшествующий НЭПу декрет"
+        },
+        {
+          "title": "ЭБИД, декрет СНК 07.04.1921",
+          "url": "https://docs.historyrussia.org/ru/nodes/13095-7-aprelya-dekret-si-k-o-potrebitelskoy-kooperatsii",
+          "locator": "Потребительская кооперация"
+        },
+        {
+          "title": "Банк России, история",
+          "url": "https://www.cbr.ru/about_br/history/",
+          "locator": "1922–1924, червонец и денежная реформа"
+        }
+      ],
+      "candidate_hash": "111ea5c1e2e31c0c4be0cdcc6bd98d20734ec4316b44661c455e8586d5231d75",
+      "artifact_sha256": "111ea5c1e2e31c0c4be0cdcc6bd98d20734ec4316b44661c455e8586d5231d75",
+      "file": "drafts/history-grade10-basic-knowledge-3339.json",
+      "objective": "Различать продналог, концессии, кооперацию и денежную реформу как инструменты НЭПа.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF34, физ. 2838. Три независимых декрета: ВЦИК 21.03.1921 о натуральном налоге, СНК 23.11.1920 о договорных условиях концессий, СНК 07.04.1921 о потребкооперации. Банк России подтверждает червонец в ходе денежной реформы 1922–1924. Предшествующий НЭПу концессионный декрет не назван изданным при НЭПе; карточка говорит об инструментах, применявшихся в этот период. Опции различают отдельные сферы, одна полная комбинация.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Продналог — натуральный налог вместо развёрстки; концессия — договорное право хозяйственной деятельности; кооперация — объединение для снабжения или сбыта; денежная реформа — изменение обращения денег.",
+      "independent_supplemental_sources": [
+        "https://docs.historyrussia.org/ru/nodes/350236-dekret-vserossiyskogo-tsentralnogo-ispolnitelnogo-komiteta-o-zamene-prodovolstvennoy-i-syrievoy-razverstki-naturalnym-nalogom-21-marta-1921-goda"
+      ],
+      "official_pdf_sha256": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab",
+      "editorial_file_sha256": "8e0b210c6a1d849fefececeb281ae72449ea533650534f4ed36158a67278fe45"
+    },
+    {
+      "artifact": "g10-history-fop-3339-conference-recognition-party-network",
+      "requirement": "g10-hist-content-genoa-recognition",
+      "subject": "history",
+      "grade": 10,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.3.4.1",
+      "locator": {
+        "reference": "121.3.4.1",
+        "paragraph_index": 7,
+        "pdf_pages": [
+          2838,
+          2838
+        ]
+      },
+      "physical_pdf_pages": [
+        2838,
+        2838
+      ],
+      "clause_search_phrase": "Россия на Генуэзской конференции",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2838",
+      "fact_sources": [
+        {
+          "title": "US Department of State, FRUS 1922 v. I, document 104",
+          "url": "https://history.state.gov/historicaldocuments/frus1922v01/d104",
+          "locator": "Переписка о российской делегации в Геную"
+        },
+        {
+          "title": "US Department of State, FRUS 1922 v. II, document 666",
+          "url": "https://history.state.gov/historicaldocuments/frus1922v02/d666",
+          "locator": "Переговоры и вопрос признания, различие между участием и признанием"
+        },
+        {
+          "title": "UK Parliament, Hansard 12 February 1924",
+          "url": "https://hansard.parliament.uk/Commons/1924-02-12/debates/5c967b9b-88b8-4ccd-99fa-efc3c4cbe359/Russia%28RecognitionByGreatBritain%29",
+          "locator": "Макдональд о признании de jure 1 февраля"
+        },
+        {
+          "title": "Library of Congress, Comintern Archives",
+          "url": "https://guides.loc.gov/comintern-archives",
+          "locator": "Происхождение архива организации и документы зарубежных компартий"
+        }
+      ],
+      "candidate_hash": "a0a1fb5aa75231ca58d4fb3fcb0367944498b3c0bcf837a54afdd5447193c25e",
+      "artifact_sha256": "a0a1fb5aa75231ca58d4fb3fcb0367944498b3c0bcf837a54afdd5447193c25e",
+      "file": "drafts/history-grade10-basic-knowledge-3339.json",
+      "objective": "Сопоставлять Генуэзскую конференцию, признание СССР и деятельность Коминтерна как разные формы международных связей.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "review_notes": "ФОП PDF34, физ. 2838. FRUS 104 и 666 различают участие советской делегации, переговоры о долгах и отдельный вопрос признания. Hansard содержит заявление Макдональда о de jure признании 1 февраля 1924; LOC подтверждает международные партийные связи Коминтерна. Не отождествлены РСФСР в Генуе и более позднее признание советского правительства, не заявлено всеобщее автоматическое признание.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Генуя — многосторонние переговоры с участием советской делегации; решение Великобритании 1924 года — официальное признание; Коминтерн — международная организация коммунистических партий.",
+      "independent_supplemental_sources": [
+        "https://guides.loc.gov/comintern-archives/incomka-project"
+      ],
+      "official_pdf_sha256": "ae6eab49a9f53df75439b760ba5512ee34a594002518a1c99354e84c9a8163ab",
+      "editorial_file_sha256": "8e0b210c6a1d849fefececeb281ae72449ea533650534f4ed36158a67278fe45"
+    }
+  ]
+}
