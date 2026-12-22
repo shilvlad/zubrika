@@ -1,0 +1,109 @@
+{
+  "scope": "Точный образец ответа, источник физической карты, условия повторного использования и тест локальной выдачи. Не означает публикацию, реальный зачёт или выпуск.",
+  "sources": {
+    "geometry_license": "Public domain: these are Natural Earth physical vectors, not administrative or geopolitical layers. https://www.naturalearthdata.com/about/terms-of-use/",
+    "downloads": {
+      "ne-50m-land.zip": {
+        "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+        "version": "4.1.0",
+        "dataset": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip"
+      },
+      "ne-50m-lakes.zip": {
+        "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+        "version": "5.0.0",
+        "dataset": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+      },
+      "ne-50m-rivers.zip": {
+        "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+        "version": "5.0.0",
+        "dataset": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+      }
+    },
+    "reference_checks": [
+      {
+        "url": "https://amurbvu.ru/files/SKIOVO_KAMCHATKA.pdf#page=41",
+        "locator": "Амурское БВУ, схема, таблица 1.9: р. Камчатка — Камчатский залив"
+      },
+      {
+        "url": "https://www.ncei.noaa.gov/archive/archive-management-system/OAS/bin/prd/jquery/seaname/details/10",
+        "locator": "NOAA NCEI, Black Sea sea-name record, Azov junction in Kerch Strait"
+      },
+      {
+        "url": "https://www.aoml.noaa.gov/ftp/od/library/spatial-surugiu.pdf#page=2",
+        "locator": "Primary paper, Introduction: Bosphorus/Marmara and Kerch/Azov connections; PDF not copied"
+      },
+      {
+        "url": "https://www.ncei.noaa.gov/archive/archive-management-system/OAS/bin/prd/jquery/seaname/details/82",
+        "locator": "NOAA NCEI, Laptev Sea definition, northern shore"
+      }
+    ],
+    "map_changes": "Selected segments and colored and annotated them. Mouth callouts tied to dataset endpoints; Volga and Lena endpoints in a generalized delta, not precise single outlets. WGS84 latitude-longitude axes with independent scales and no distance claim. Light arrows/line leaders are labels, not flow vectors. Physical land/lakes and selected watercourses only; no whole basin polygon claimed."
+  },
+  "items": [
+    {
+      "artifact": "g8-geography-practice-map3505-five-rivers-drainage",
+      "requirement": "g8-geo-content-ocean-basin-assignment",
+      "artifact_sha256": "0e18991bad54561cc24cfc839a50edd3cc066672aef9cf6354e4a4414821a871",
+      "model_answer": "Дон → Таганрогский залив Азовского моря (принимается Азовское море) → бассейн Атлантического океана. Волга → Каспийское море → внутренний сток. Обь → Обская губа Карского моря (принимается Карское море) → бассейн Северного Ледовитого океана. Лена → море Лаптевых → бассейн Северного Ледовитого океана. Река Камчатка → Камчатский залив → бассейн Тихого океана. Дон и Волга впадают в моря, но у Азовского есть естественная связь с Атлантикой через Керченский пролив, Чёрное и далее Средиземное море; у Каспия естественного выхода в океан нет. Судоходные каналы не меняют классификацию естественного стока."
+    }
+  ],
+  "independent_review": [
+    {
+      "artifact": "g8-geography-practice-map3505-five-rivers-drainage",
+      "requirement": "g8-geo-content-ocean-basin-assignment",
+      "section": "152.6.2.4",
+      "pdf_physical_page": 4871,
+      "source_url": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4871",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "sha256": "0e18991bad54561cc24cfc839a50edd3cc066672aef9cf6354e4a4414821a871",
+      "model_sha256": "5987ec9b496805f403f21cedb2203ae1e370d60ed5bde446959791f89e95c901",
+      "prompt_sha256": "09148864fa4a8ac4cb755e8a35a79fc21e67672ce9f2dbb8b279ca25157bd8ed",
+      "attachment": "g8-river-drainage-maps.jpg",
+      "attachment_sha256": "dfd6f1dd75772efbda60339ed967245d9dfbd7abb82d5127cb3e7261f0ef4761",
+      "source_manifest_sha256": "b4acfc1f5a5b4715c601fc568f4efc01569277031e3558d6207f70d6aade40aa",
+      "verdict": "PASS",
+      "artifact_sha256": "0e18991bad54561cc24cfc839a50edd3cc066672aef9cf6354e4a4414821a871",
+      "asset_sha256": {
+        "g8-river-drainage-maps.jpg": "dfd6f1dd75772efbda60339ed967245d9dfbd7abb82d5127cb3e7261f0ef4761"
+      },
+      "subject": "geography",
+      "grade": 8,
+      "level": "basic",
+      "area": "content",
+      "kind": "map",
+      "verification": "rubric",
+      "physical_pdf_pages": [
+        4871,
+        4871
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4871",
+      "clause_search_phrase": "Распределение рек по бассейнам океанов.",
+      "objective": "Отнести главные речные системы России к океанским бассейнам или внутреннему стоку по физической карте и направлениям стока.",
+      "reviewed_sources": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4871",
+        "https://www.naturalearthdata.com/about/terms-of-use/",
+        "https://amurbvu.ru/files/SKIOVO_KAMCHATKA.pdf#page=41",
+        "https://www.ncei.noaa.gov/archive/archive-management-system/OAS/bin/prd/jquery/seaname/details/10",
+        "https://www.aoml.noaa.gov/ftp/od/library/spatial-surugiu.pdf#page=2",
+        "https://www.ncei.noaa.gov/archive/archive-management-system/OAS/bin/prd/jquery/seaname/details/82",
+        "https://science.nasa.gov/earth/earth-observatory/lena-river-sedimentation-150076/",
+        "https://science.nasa.gov/earth/earth-observatory/volga-river-delta-7047/",
+        "https://www.esa.int/Applications/Observing_the_Earth/Earth_from_Space_Russia_s_24-hour-bite",
+        "https://science.nasa.gov/earth/earth-observatory/river-outflow-to-the-kara-sea-78829/"
+      ],
+      "editorial_model_sha256": "5987ec9b496805f403f21cedb2203ae1e370d60ed5bde446959791f89e95c901",
+      "editorial_models_file_sha256": "accb300f0e532e759c3f0b7c4a7084f9e50e714d0ee67628a1995a81eec3ad42",
+      "practice_drafts_file_sha256": "64e63278e79158e2301e6fa84532489bc9ec8a7e24ccece8643429ddf1df11f4",
+      "attachment_pins_file_sha256": "c92e5fa03f2b9185af42e76eb6ac7893d98e59d09581d1300a3ed3230ad2ea4c",
+      "preview_1024_sha256": "79de0539324f3a02b9434a01ca8ad33ff5d492385a6a958de9f984deee165464",
+      "review_notes": "При 1024 px читаются три карты, русские названия, устьевые выноски и легенда. Независимая выборка OGR из исходного Natural Earth нашла пять реальных концов объектов River, совпадающих с выносками с погрешностью округления <0,000006°. Волга и Лена не сведены к единственному точному устью: обозначен генерализованный вход в дельтовую область, ответ требует моря за дельтой. Дон — Таганрогский залив/Азов — Атлантика через Чёрное и Средиземное; Волга — Каспий, естественного выхода в океан нет; Обь — Обская губа/Карское, Лена — Лаптевых, оба Северный Ледовитый; Камчатка — Камчатский залив в Тихом океане (Амурское БВУ, табл. 1.9, ряд 1). Подсказка даёт связи морей, но не сообщает пары река–море: ученик должен реально читать карту. Три масштаба/растяжения явно оговорены, расстояния и реальные бассейновые контуры не требуются. Natural Earth физические слои 4.1.0/5.0.0/5.0.0, лицензия public domain видна на самом листе; политических границ и вывода о территориях нет. ФОП33 физ.4871 и exact item/prompt/model/attachment/pin/source SHA. Runtime и выполнение учеником не утверждаются. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точную карту JPEG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "attachment_state": "Exact reviewed map bytes served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    }
+  ],
+  "runtime_smoke": [
+    "anonymous 401; no approved or withdraw 404",
+    "wrong grade, section, prompt or another task never unlocks the image",
+    "approved fixture object returns exact SHA, MIME and safe attachment headers",
+    "production Vue build served locally; desktop and mobile downloaded JPEG, no horizontal overflow"
+  ]
+}

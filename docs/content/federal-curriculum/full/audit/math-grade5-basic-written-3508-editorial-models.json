@@ -1,0 +1,117 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-3508-rotated-grid-stickers",
+      "artifact_sha256": "0524aad023e1f2442d4e56c9cc990a425d1283a5e542661fd6fdc40e3fa84a60",
+      "section": "146.4.2.4",
+      "requirement": "g5-math-content-equal-figures-by-fitting",
+      "physical_pdf_pages": [
+        4559,
+        4559
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4559",
+      "review_notes": "Отражение (c,r)→(4−c,r) даёт точное совпадение всех пяти позиций, а не только площади. Ученик восстанавливает обе фигуры и проверяет наложение на клетках разрешённым способом.",
+      "editorial_model_sha256": "8501657e29ee49e3cefbf4a5f115f0705f650819c8682ab2ad4b5946c70ef002",
+      "worked_solution": [
+        "Обе фигуры вписаны в квадрат 3×3. Переворот слева направо отправляет клетку (с; р) в (4−с; р). Три клетки нижней строки остаются нижней строкой, (1;2) переходит в (3;2), (1;3) в (3;3). Таким образом, накладываются все пять клеток, а не только равны площади."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-construct-clockwise-forty-six",
+      "artifact_sha256": "da11e8b24ef5bcd2dc865b0c9e6678e33be0dc16de5e55055ea96d2bad50ef2f",
+      "section": "146.4.2.4",
+      "requirement": "g5-math-content-construct-angle-protractor",
+      "physical_pdf_pages": [
+        4559,
+        4559
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4559",
+      "review_notes": "Требуется подлинное построение и контроль транспортиром на бумаге. Ноль на правом OA, шкала ниже луча; контроль 46°, а не добавочный 134°; допускается ручная погрешность.",
+      "editorial_model_sha256": "af364c7b024b16cf70f9d12f89ce9eff348d2f1adf241b6bf0784c087fc1bc4f",
+      "worked_solution": [
+        "Центр транспортира совмещаем с O, нулевой отсчёт лежит справа на OA, транспортир развёрнут шкалой под лучом. Отмечаем 46°, из O через отметку проводим OB. При повторном прикладывании с тем же направлением отсчёта должно получиться около 46°, а не 134° с противоположного нуля."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-semicircle-on-grid-flag",
+      "artifact_sha256": "9ffb757c6866f67baad61fb20b19762886bea5e7cd1b0d81cf69af9f7a14bd57",
+      "section": "146.4.2.4",
+      "requirement": "g5-math-content-compound-line-circle-construction",
+      "physical_pdf_pages": [
+        4559,
+        4559
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4559",
+      "review_notes": "Нужен собственный сборный чертёж. A и B в трёх клетках от O, D ниже, дуга верхняя с (0;3), цепочка A–дуга–B–D–A замкнута, вспомогательный диаметр AB не часть контура.",
+      "editorial_model_sha256": "0e0f1c8daa28c8b6ec8533cc7fe54d5c885c11c46c127f05ad7013f50a352343",
+      "worked_solution": [
+        "От A через верхнюю полуокружность приходим в B, затем по BD в D и по DA возвращаемся в A; разрывов нет. Радиус OA=OB=3 клетки. При O=(0;0) вершины A=(−3;0), B=(3;0), D=(0;−2), верхняя точка дуги (0;3). AB — диаметр полной окружности и не часть требуемого контура."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-plain-rectangle-circumscribed",
+      "artifact_sha256": "dfe3744be1663dbb2fdb7a17c223b587fb4093f547fc481f65bc985fc6fd70d3",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-draw-learned-shapes-plain",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "Ученик строит окружность циркулем и два различных диаметра линейкой с чередующимся порядком вершин. Обе диагонали — диаметры по 50 мм; фото или готовый чертёж не нужны.",
+      "editorial_model_sha256": "abb66ba346cfc9e6e2c56a106b6b39bcc22a1f1b1811f8e84ad9f8c5981028cc",
+      "worked_solution": [
+        "AC и BD — диаметры, так как их концы лежат на окружности, а середина O. Каждая диагональ равна 2·25=50 мм. Возможный чертёж: A справа, C слева на горизонтальной прямой; B выше справа, D ниже слева на наклонной прямой; соединяем A–B–C–D–A."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-quarter-metre-and-millimetres",
+      "artifact_sha256": "8c67bd74bad22f9c9216216ca72259b3be43dc8d957354bfce476dc6e71bd26e",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-geometry-length-units",
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "review_notes": "250 мм против 180 мм, разность 70 мм=7 см. Рубрика запрашивает процедуру, не выдаёт чисел.",
+      "editorial_model_sha256": "1c4937aab34a3431689f9f1705e494ccfd896aef0570425992773dcf4c025200",
+      "worked_solution": [
+        "2 дм=200 мм, 5 см=50 мм, сумма 250 мм; это больше 180 мм. Разность 250−180=70 мм=7 см."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-sorting-tray-volume-decimetres",
+      "artifact_sha256": "58e13ada1cce3d73adbba93ad67d811e98ea26c08f6e642bb8e7cc5ef555673d",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-geometry-volume-units",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "4×3×2=24 дм³, коэффициент перевода 10³, итог 24 000 см³. Объяснены все три направления единичного кубического дециметра.",
+      "editorial_model_sha256": "187dfe50e2c8e543ab91d15fcf334ca53393bcf0e15d5f3633b2bb1df69dd56e",
+      "worked_solution": [
+        "Объём 4·3·2=24 дм³. В кубе с ребром 1 дм=10 см помещается 10·10·10=1000 кубиков 1 см³, а не 10. Значит, 24 дм³=24 000 см³."
+      ]
+    },
+    {
+      "artifact": "g5-mathematics-practice-3508-trim-for-three-panel-sides",
+      "artifact_sha256": "bdd14640e988df51d43ca2e377e2d1145e817b45a2bf80c2352314483bb2c6fe",
+      "section": "146.4.4.1.3",
+      "requirement": "g5-math-result-applied-geometric-measurement",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "Ученик сам делает схему с тремя из четырёх равных краёв и использует свойство квадрата. 3×70=210 см, ленты 220 см, остаток 10 см; нижний край не берётся.",
+      "editorial_model_sha256": "56c8a57e90e80a5c96d8778a3da9bfc82092014c46b52ce8bb24c1619deca479",
+      "worked_solution": [
+        "У квадрата все стороны одинаковы. Верхняя и обе боковые стороны по 70 см, всего 3·70=210 см. Ленты 2 м 20 см=220 см. Хватит, останется 220−210=10 см."
+      ]
+    }
+  ]
+}

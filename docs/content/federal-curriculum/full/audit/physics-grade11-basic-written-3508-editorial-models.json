@@ -1,0 +1,260 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g11-physics-practice-3508-two-energy-oscillators",
+      "artifact_sha256": "de4190b2d75c8e3482a2c27acb83d8f01e0a17ca219ff3972eda706258032d0c",
+      "section": "115.7.2.1",
+      "requirement": "g11-phy-basic-c-115-7-2-1-pendulum-energy-models",
+      "physical_pdf_pages": [
+        2595,
+        2595
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2595",
+      "review_notes": "Образец использует допустимую общую U=mgΔh и ясно покрывает обе половины движения. Критерии не называют готовые формулы, только запрашивают их различие.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/16-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2595",
+        "https://openstax.org/books/college-physics-2e/pages/16-section-summary"
+      ],
+      "editorial_model_sha256": "cf410cde0aa5d9020a6b4b8e218820ad8416704f04e72ee0585b124d47dd4faa",
+      "worked_solution": [
+        "Для пружинного U=kx²/2 с ненапряжённой пружиной при x=0, для математического U=mgΔh, где высота отсчитана от нижней точки. В обоих крайних положениях v=0, K=0, U максимально. На первом участке U превращается в K; в равновесии U=0, K и модуль скорости максимальны. Затем K убывает, U растёт. Сумма K+U постоянна в обеих моделях без потерь."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-three-synthetic-sound-records",
+      "artifact_sha256": "d5007b5a6a5f17324b4748688ca634b18bd4fc1595b402b3304e3d878358fc6b",
+      "section": "115.7.2.2",
+      "requirement": "g11-phy-basic-c-115-7-2-2-sound-qualities",
+      "physical_pdf_pages": [
+        2596,
+        2596
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2596",
+      "review_notes": "Записи даны синтетически, не требуется прослушивание. Две пары и ограничение про психоакустику закрыты. Критерии не сообщают сравнение заранее.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+        "https://openstax.org/books/college-physics-2e/pages/17-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2596",
+        "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+        "https://openstax.org/books/college-physics-2e/pages/17-section-summary"
+      ],
+      "editorial_model_sha256": "5beaa07a8888b0fc07281b75bf7ac4f519575fc0ec90444a2318ebbb5920bb9a",
+      "worked_solution": [
+        "У А и Б высота одинакова (300 Гц), А имеет вдвое большую амплитуду давления, при прочих равных интенсивность чистого тона больше вчетверо, ожидаемо громче. Это не означает, что воспринимаемая громкость увеличилась вдвое или вчетверо. Б и В имеют ту же основную 300 Гц; в В появилась вторая гармоника, меняющая спектральный состав и тембр. Субъективная громкость зависит также от частоты, длительности и слуха."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-kepler-description-newton-explanation",
+      "artifact_sha256": "3c7fbe9949921092afbbaa6869778b7088186e628813eb8f04cf2ef44d7d0ca6",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-role-of-physics-science",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Описательная и объяснительная функции явно отделены, один и тот же механический закон связал прежде раздельные области. Опора на NASA не вводит неподтверждённой биографической истории.",
+      "verified_fact_sources": [
+        "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://science.nasa.gov/earth/earth-observatory/planetary-motion/"
+      ],
+      "editorial_model_sha256": "b568e2391bcaef6b59ce8094a250f95ff86df874ac90fc551fe584a52656ccbc",
+      "worked_solution": [
+        "Описание Кеплера обобщает измерения, но само утверждение об эллипсе не указывает причину движения. В ньютоновской картине притяжение отклоняет планету от инерционного прямолинейного движения; та же общая закономерность объясняет земное падение. В модели двух тел при связанных движениях возможна эллиптическая орбита. Притяжение других планет способно возмущать орбиту, поэтому модель пары не описывает все наблюдаемые отклонения."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-library-magnifier-use",
+      "artifact_sha256": "ed441a6e4c7401735469a03b48fb54dfdab3409de5ebca738a10e367aa059d03",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-role-of-physics-technology",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Идеальная модель и объяснение пользы полны. Критерий говорит «польза увеличения», но бытовая цель уже дана; он не раскрывает главный лучевой результат. Из источников §25.6 точнее, чем §26.4 о составном микроскопе.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/26-4-microscopes"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"
+      ],
+      "editorial_model_sha256": "439aa0af9d9b850f1a7b8a429b19b21739db7685451197ef9549942a0d5d1c45",
+      "worked_solution": [
+        "От предмета внутри фокуса после собирающей линзы лучи расходятся, но их продолжения назад пересекаются со стороны предмета. Глаз видит прямое увеличенное мнимое изображение, поэтому мелкие цифры различимее. Продолжения не являются реальными лучами за лупой: там нет их схождения, необходимого для резкого изображения на экране."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-reeds-air-mechanics-and-wave",
+      "artifact_sha256": "4324d1f815808a1359aac1618bcd41f06c90978fe2431a6920b5f4ddccd0b4ec",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-unity-of-physical-picture",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Граница механической и волновой модели корректна; нет инструкций по созданию источника или физических действий учащегося.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/17-1-sound"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/17-1-sound"
+      ],
+      "editorial_model_sha256": "6fd8eeec4c1474e0e504b7532abb3746cec707138ec7c89f4e62683b2817fd44",
+      "worked_solution": [
+        "Механическая модель описывает колебание самой пластинки и взаимодействие с ближайшим воздухом. Волновая — распространение изменений давления и плотности. Пластинка передаёт среде энергию; до дальней точки возмущение доходит спустя время. В линейной модели частицы воздуха колеблются около равновесия и не обязаны перемещаться вместе с волной от источника."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-flat-charge-far-and-near",
+      "artifact_sha256": "cf2ff39dd32e89c05c4e0a52d42bd7c634051363c99d56e21778f1ef4f573432",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-model-point-charge",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Условие прямо задаёт ненулевой суммарный заряд и просит относительный сравнительный вывод, а не гарантированную точность при произвольной компенсации вкладов. Это электростатика на бумаге без устройства/практического вмешательства.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law"
+      ],
+      "editorial_model_sha256": "79ec2900c2a81bac4670f1943386d78bb94b19f5acad93362a362638cf47a672",
+      "worked_solution": [
+        "3 м=300 см, это 50 длин пластинки; 4 см — около 0,67 длины. При ненулевом суммарном заряде в дальней точке приближение одним суммарным зарядом разумнее. Вблизи влияют форма, расположение и распределение заряда; сводить весь заряд к центру без дополнительной симметрии нельзя."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-three-ray-path-segments",
+      "artifact_sha256": "03a832dc94430d95433457bc8643df01f12cdf106d86ea667dfe13af646dd682",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-explain-ray-propagation",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Все три явления прямо идентифицируются и объясняются на исходных данных; рубрика требует признаки, не перечисляя готовые явления для соответствующих позиций.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/25-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/25-section-summary"
+      ],
+      "editorial_model_sha256": "60af5eb8418d0f1b3fbf987d77c6723c167146251a260a20e25ab1acd6a8e876",
+      "worked_solution": [
+        "I — прямолинейное распространение в однородной среде. II — отражение: луч остаётся с исходной стороны границы, углы падения и отражения равны. III — преломление: луч переходит в другую среду и приближается к нормали, значит её показатель преломления больше, чем у воздуха."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-diffraction-beyond-geometric-shadow",
+      "artifact_sha256": "7bec8e567b26837afdbdffffdaf01b3f6d70e5945827eae24d2a4af17988bf8b",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-explain-diffraction",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Точная идея и термин есть в модели и требуются по смыслу сопоставления и рубрикой; данные самодостаточны без рисунка и аппаратуры. Для широкого окна «почти без заметного» не утверждает полного отсутствия дифракции.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/27-5-single-slit-diffraction"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/27-5-single-slit-diffraction"
+      ],
+      "editorial_model_sha256": "505d20b2d6d37861dee6ae4ae52301d252afcc9b3526ec198d85f15e3ba39dbd",
+      "worked_solution": [
+        "А соответствует более широкому проёму: заметны главным образом направления исходного пучка. Б соответствует более узкому: волновое распространение и наложение вкладов от разных частей проёма дают дифракцию с расширенным центральным максимумом и боковыми максимумами. Прямые лучи без волнового описания не дают такого распределения за границами геометрического пучка."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-photons-of-paper-colours",
+      "artifact_sha256": "a4bae875189e13888de2d2321afe2211b00cf3e2ba47f629ab92ea505edf7065",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-quantities-photon-energy-momentum",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Авторское округление до трёх значащих цифр допустимо; меньшая длина даёт большие E и p. Обычная бумажная фотонная модель, без инструкций по источникам.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/29-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/29-section-summary"
+      ],
+      "editorial_model_sha256": "0dc749d242f0dcbe522d74d49fc122176ba52138e81e4acce043854b89deb093",
+      "worked_solution": [
+        "Используем E=hc/λ и p=h/λ. При 400 нм=4,00·10⁻⁷ м получаю E=4,97·10⁻¹⁹ Дж, p=1,66·10⁻²⁷ кг·м/с. При 600 нм=6,00·10⁻⁷ м E=3,32·10⁻¹⁹ Дж, p=1,11·10⁻²⁷ кг·м/с. Без промежуточного округления E₄₀₀/E₆₀₀=p₄₀₀/p₆₀₀=600/400=1,5."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-two-carts-external-impulse-screen",
+      "artifact_sha256": "68bb8ae00ebcdf82b172f4a917a2a32f5e70f26b6a8e89ff4ece83c9d7d67384",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-law-momentum-conservation",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Нулевая суммарная внешняя передача по оси относится к объединённой системе, взаимодействие между тележками внутреннее. Рубрика не даёт готовой скорости или энергетического вывода.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/8-3-conservation-of-momentum"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/8-3-conservation-of-momentum"
+      ],
+      "editorial_model_sha256": "cfe7e1a24d8e3b5a8d977a12d58bed5fc5c8ce1a3fc033257ec01ac7a949a0cf",
+      "worked_solution": [
+        "Система включает обе тележки, поэтому силы соединения внутренние; суммарный внешний импульс вдоль оси нулевой. Начальный импульс 0,60·0,50+0,40·(−0,25)=+0,20 кг·м/с. После соединения масса 1,00 кг, v=+0,20 м/с. Отсутствие внешнего импульса не гарантирует сохранение кинетической энергии при неупругом процессе; здесь K до 0,0875 Дж, K после 0,020 Дж."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-bicycle-wheel-radius-scale-check",
+      "artifact_sha256": "fec573350fcdd1de9fc9a579cd06cbaa57de0a30fbbf8d07f7cf07f5a91559cf",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-calculation-check-value",
+      "physical_pdf_pages": [
+        2609,
+        2609
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2609",
+      "review_notes": "Оценка отделена от подстановки десятичной π, размерность соблюдена; реальное катание не требуется.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/6-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2609",
+        "https://openstax.org/books/college-physics-2e/pages/6-section-summary"
+      ],
+      "editorial_model_sha256": "16bf047521133f7f036158d035437619207e9bdd08c520f64e9589bd248280e1",
+      "worked_solution": [
+        "r=0,35 м, f=2 с⁻¹, при качении без проскальзывания за оборот центр проходит 2πr. v=2πrf=1,4π≈4,40 м/с. При 3<π<4 длина оборота между 2,1 и 2,8 м; два оборота в секунду дают между 4,2 и 5,6 м/с. 44 м/с вне этого диапазона: черновой ответ примерно в 10 раз завышен."
+      ]
+    }
+  ]
+}

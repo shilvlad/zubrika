@@ -531,5 +531,14 @@
     "section": "152.4.1.1",
     "prompt_sha256": "e9e79930da23f97e748570ff58aa5b1623ac9841b59796e692dbd0d3d8a97bed",
     "editorial_asset_review_required": true
+  },
+  "g8-river-drainage-maps.jpg": {
+    "id": "g8-geography-practice-map3505-five-rivers-drainage",
+    "subject": "geography",
+    "grade": 8,
+    "level": "basic",
+    "section": "152.6.2.4",
+    "prompt_sha256": "09148864fa4a8ac4cb755e8a35a79fc21e67672ce9f2dbb8b279ca25157bd8ed",
+    "editorial_asset_review_required": true
   }
 }

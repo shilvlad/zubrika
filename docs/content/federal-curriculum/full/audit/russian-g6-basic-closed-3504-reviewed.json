@@ -505,6 +505,52 @@
           60
         ]
       }
+    },
+    {
+      "requirement": "g6-russian-result-8-018",
+      "artifact": "g6-russian-result-closed-3504-cancelled-boat-conditional",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "значение глаголов в изъявительном, условном и повелительном наклонении",
+      "objective": "Объяснить смысл изъявительного, условного или повелительного наклонения в контексте.",
+      "artifact_sha256": "612ca5c03f2de7668faff906f794a79edf384a0149d7ac18966e28b15e412664",
+      "candidate_hash": "612ca5c03f2de7668faff906f794a79edf384a0149d7ac18966e28b15e412664",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 0,
+      "correct_index": 0,
+      "correct_option": "Названо возможное действие при условии, которое не выполнилось. О переправе позже ничего не сказано.",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/naklonenie"
+      ],
+      "batch_file_sha256": "89c5b6c3ded217b20f0e7761dd9a879bb457da1f2c2dad20a53baa6ea48187af",
+      "prompt_sha256": "5da16870930c9c34db95722b40e5b0799f122d79ad77210aed6f50692c7501c4",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "evidence_kind": "card-question",
+      "checked_correct_index": 0,
+      "checked_correct_text": "Названо возможное действие при условии, которое не выполнилось. О переправе позже ничего не сказано.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/naklonenie-kak-morfologicheskiy-priznak-glagola"
+      ],
+      "locator": {
+        "reference": "19.11.5.8",
+        "pdf_pages": [
+          60,
+          60
+        ]
+      },
+      "review_notes": "Условная форма «бы переправились» описывает возможную более раннюю переправу при приходе катера утром. Отмена рейса указывает на несостоявшееся условие, но не устанавливает, была ли переправа позже. Исправленные ключ и разъяснение соблюдают это различие. Стимул, карточка, три иных варианта и индекс 0 прежние. Другие 11 пар подтверждены по исходным каноническим хешам."
     }
   ]
 }
