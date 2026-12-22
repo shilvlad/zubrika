@@ -1,0 +1,67 @@
+{
+  "scope": "Точный образец ответа, источник оригинальной схемы и тест локальной выдачи. Не означает публикацию, реальный зачёт или выпуск.",
+  "sources": {
+    "artifact": "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model",
+    "filename": "math-g5-stacked-cube-model.svg",
+    "asset_sha256": "fa33c88420b5217918bad9a6b2a66afaf5d58f437da3b4793196499b9caca714",
+    "prompt_sha256": "272922cc24f6990e0da6743bf52dc5f358f2f17b095543120b1f99ec0be65091",
+    "artifact_sha256": "a51834adcfa411baab7a94683739008ff50a24ed6b04b88605c488a8f3423243",
+    "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+    "alt": "Схема прямоугольного блока из одинаковых кубиков. Число кубиков можно сосчитать по промежуткам между метками. Передняя нижняя кромка слева направо: метка — метка — метка — метка — метка — метка. Нижняя правая кромка спереди назад: метка — метка — метка — метка. Вертикальная передняя кромка снизу вверх: метка — метка — метка.",
+    "provenance": "Original authored vector; no external image.",
+    "runtime_MEDIA_TYPES_entry": {
+      "math-g5-stacked-cube-model.svg": "image/svg+xml"
+    },
+    "accessibility": "Exact title and desc embedded; frontend attachment accessibility/browser validation still required before approval."
+  },
+  "items": [
+    {
+      "artifact": "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model",
+      "requirement": "g5-math-result-measure-box-dimensions",
+      "worked_solution": [
+        "На передней нижней кромке видны пять промежутков между узлами сетки; в глубину можно считать три промежутка по нижней наклонной кромке правой грани; по вертикали — два промежутка. Считать нужно промежутки, а не узлы.",
+        "Длина 5·2=10 см, ширина 3·2=6 см, высота 2·2=4 см. Изображённые косые отрезки не надо измерять линейкой: схематическая проекция сохраняет на них число кубиков, а не масштаб на бумаге."
+      ]
+    }
+  ],
+  "independent_review": [
+    {
+      "artifact": "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model",
+      "requirement": "g5-math-result-measure-box-dimensions",
+      "subject": "mathematics",
+      "grade": 5,
+      "level": "basic",
+      "section": "146.4.4.1.3",
+      "area": "results",
+      "kind": "written",
+      "verification": "rubric",
+      "objective": "Определить длину, ширину и высоту параллелепипеда или длину ребра куба по подходящему изображению либо модели.",
+      "physical_pdf_page": 4562,
+      "physical_pdf_pages": [
+        4562,
+        4562
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4562",
+      "clause_search_phrase": "находить измерения параллелепипеда, куба",
+      "artifact_sha256": "a51834adcfa411baab7a94683739008ff50a24ed6b04b88605c488a8f3423243",
+      "prompt_sha256": "272922cc24f6990e0da6743bf52dc5f358f2f17b095543120b1f99ec0be65091",
+      "editorial_model_sha256": "fab937aefad0c1bf5922683f5f5a4ba7762878e2f16cdf79b8aa2f4f5acb09e5",
+      "editorial_file_sha256": "cf19afb12c565845e1f69c9776bae694cb1b14191eea69b853cda5652d885a60",
+      "editorial_models_file_sha256": "3e3190bafa0f97c4b79c5f62e1c6ffc6442d077b1230bbdc40aaf208fb97ccbc",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "verdict": "PASS",
+      "review_status": "content-pass-staging-only",
+      "review_notes": "Для ответа теперь нужно прочитать саму модель. Проверены реальные линии на передней, правой и верхней гранях: 5×3×2 промежутков по направлениям, с ребром 2 см это 10×6×4 см. Доступное описание передаёт ряды меток, а не готовые размеры; оно точно соответствует SVG, aria-labelledby связывает подписи. Точная связка файла с условием подтверждена статически; пользовательская выдача, DOM и HTTP пока не тестировались. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точную схему SVG после проверки доступа, класса, закреплённого условия и отзыва.",
+      "asset_sha256": {
+        "math-g5-stacked-cube-model.svg": "fa33c88420b5217918bad9a6b2a66afaf5d58f437da3b4793196499b9caca714"
+      },
+      "attachment_state": "Exact reviewed inert SVG served by actual local authenticated catalog and downloaded on desktop/mobile Vue fixture; no real release approval."
+    }
+  ],
+  "runtime_smoke": [
+    "anonymous 401; no approved or withdraw 404",
+    "wrong grade, section, prompt or another task never unlocks the image",
+    "approved fixture object returns exact SHA, MIME and safe attachment headers",
+    "production Vue build served locally; desktop and mobile downloaded inert SVG, no horizontal overflow"
+  ]
+}

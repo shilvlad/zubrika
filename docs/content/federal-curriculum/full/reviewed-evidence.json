@@ -49928,5 +49928,106 @@
     "asset_sha256": {
       "g8-river-drainage-maps.jpg": "dfd6f1dd75772efbda60339ed967245d9dfbd7abb82d5127cb3e7261f0ef4761"
     }
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "basic",
+    "section": "115.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-practice-3508-interference-three-screen-points",
+    "requirement": "g11-physics-results-explain-interference",
+    "artifact_sha256": "967a966c3bf6ab15433c482e2c8471723c99d757e41311c45809f0b1dd980aba",
+    "review_notes": "Вопрос нейтрально запрашивает явление, критерий не раскрывает термин, модель теперь явно называет интерференцию и объясняет максимумы/минимум через фазовое сложение.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "basic",
+    "section": "115.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-practice-3508-inert-prism-three-colours",
+    "requirement": "g11-physics-results-explain-dispersion",
+    "artifact_sha256": "dfa89a1f39329543a38fa141cc904267200bf10bcd0de7583d764c9b4b3096d4",
+    "review_notes": "Распознавание дисперсии теперь прямо запрошено и проверяется без подсказки термина. Сохраняется ограничение окрестностью минимального отклонения и исключительно бумажный режим.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "basic",
+    "section": "115.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-practice-3508-law-refraction-boundary-conditions",
+    "requirement": "g11-physics-results-law-verbal-math-limits",
+    "artifact_sha256": "a6750d110641891ae7b70ed4c436930a85096c8026dfe1b23d542ce9b02cd480",
+    "review_notes": "Полное словесное равенство и математическая запись согласованы. Указана плоскость и отдельно область лучевой модели при наличии распространяющегося преломлённого луча. Неизменные ученические задание и критерии не содержат готового закона.",
+    "revision": 1
+  },
+  {
+    "subject": "physics",
+    "grade": 11,
+    "level": "basic",
+    "section": "115.8.5",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g11-physics-practice-3508-separate-open-evidence-on-orbits",
+    "requirement": "g11-physics-results-digital-source-critique",
+    "artifact_sha256": "d468d52b9fbd926b41630ed9ff53d5328ca9971971869acb86f1e9e8b8d25c25",
+    "review_notes": "Исправленные источник и атрибуция проверяемы; отдельно дана цитируемая исправленная подпись, источники не представляют собой перепечатки. Проверка публикаций и закон на бумаге, без эксперимента.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.2.4",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g5-mathematics-practice-3508-cube-hidden-back-corner",
+    "requirement": "g5-math-content-represent-simple-polyhedra",
+    "artifact_sha256": "83a723a339842b85a53bbeff5b2d04ca9eadc5e279f6512ca6a062a1d1a8b7ac",
+    "review_notes": "На закрытом образце восемь читаемых вершин, девять видимых и три пунктирных ребра. Геометрически пунктир соответствует AA′, A′B′ и A′D′, примыкающим к единственной скрытой A′. Публичный чертёж по-прежнему должен строить ученик; условие и текст модели прежние.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.4.1.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-mathematics-practice-3508-grid-quadrilateral-widths",
+    "requirement": "g5-math-result-draw-learned-shapes-grid",
+    "artifact_sha256": "6612127a1567146691510b282ed66638eafa20c2868697ed6ff3bdaa3c9aa9ba",
+    "review_notes": "Условие больше не требует одинаково направленных ориентированных отрезков: спрашиваются две горизонтальные стороны. Собственный чертёж полностью восстанавливается по смещениям; KL и MN имеют длины соответственно 5 и 2 клетки. Верная письменная модель и нейтральная рубрика сохранены.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.4.1.3",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model",
+    "requirement": "g5-math-result-measure-box-dimensions",
+    "artifact_sha256": "a51834adcfa411baab7a94683739008ff50a24ed6b04b88605c488a8f3423243",
+    "review_notes": "Для ответа теперь нужно прочитать саму модель. Проверены реальные линии на передней, правой и верхней гранях: 5×3×2 промежутков по направлениям, с ребром 2 см это 10×6×4 см. Доступное описание передаёт ряды меток, а не готовые размеры; оно точно соответствует SVG, aria-labelledby связывает подписи. Точная связка файла с условием подтверждена статически; пользовательская выдача, DOM и HTTP пока не тестировались. Дополнительно в изолированной локальной фикстуре фактический HTTP-каталог и интерфейс вернули точную схему SVG после проверки доступа, класса, закреплённого условия и отзыва.",
+    "revision": 1,
+    "asset_sha256": {
+      "math-g5-stacked-cube-model.svg": "fa33c88420b5217918bad9a6b2a66afaf5d58f437da3b4793196499b9caca714"
+    }
   }
 ]

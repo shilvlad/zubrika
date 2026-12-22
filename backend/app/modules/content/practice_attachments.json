@@ -540,5 +540,14 @@
     "section": "152.6.2.4",
     "prompt_sha256": "09148864fa4a8ac4cb755e8a35a79fc21e67672ce9f2dbb8b279ca25157bd8ed",
     "editorial_asset_review_required": true
+  },
+  "math-g5-stacked-cube-model.svg": {
+    "id": "g5-mathematics-practice-3508-dimensions-of-a-stacked-cube-model",
+    "editorial_asset_review_required": true,
+    "subject": "mathematics",
+    "grade": 5,
+    "level": "basic",
+    "section": "146.4.4.1.3",
+    "prompt_sha256": "272922cc24f6990e0da6743bf52dc5f358f2f17b095543120b1f99ec0be65091"
   }
 }

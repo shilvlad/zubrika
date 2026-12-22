@@ -255,6 +255,102 @@
       "worked_solution": [
         "r=0,35 м, f=2 с⁻¹, при качении без проскальзывания за оборот центр проходит 2πr. v=2πrf=1,4π≈4,40 м/с. При 3<π<4 длина оборота между 2,1 и 2,8 м; два оборота в секунду дают между 4,2 и 5,6 м/с. 44 м/с вне этого диапазона: черновой ответ примерно в 10 раз завышен."
       ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-interference-three-screen-points",
+      "artifact_sha256": "967a966c3bf6ab15433c482e2c8471723c99d757e41311c45809f0b1dd980aba",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-explain-interference",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Вопрос нейтрально запрашивает явление, критерий не раскрывает термин, модель теперь явно называет интерференцию и объясняет максимумы/минимум через фазовое сложение.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/27-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/27-section-summary"
+      ],
+      "editorial_model_sha256": "5016d01b106ff0d7f404c08c47384068bffcd10e83569556442d3775eec36b49",
+      "worked_solution": [
+        "Это интерференция: в пространстве возникают максимумы и минимумы при наложении когерентных волн. В P и R волны приходят в одинаковой фазе (0 и 2π), модельные максимумы одинаковы; амплитуда суммы 2A. В Q фазы противоположны (π), и равные амплитуды компенсируются, давая идеальный минимум. Складываются амплитуды с учётом фаз; интенсивность пропорциональна квадрату результирующей амплитуды."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-inert-prism-three-colours",
+      "artifact_sha256": "dfa89a1f39329543a38fa141cc904267200bf10bcd0de7583d764c9b4b3096d4",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-explain-dispersion",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Распознавание дисперсии теперь прямо запрошено и проверяется без подсказки термина. Сохраняется ограничение окрестностью минимального отклонения и исключительно бумажный режим.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms"
+      ],
+      "editorial_model_sha256": "a3f3ca9c4381ace5ad9f8070de5cc86f5827043eb6f2676cf439240972123f47",
+      "worked_solution": [
+        "Разделение белого света в этой модели связано с дисперсией света. От меньшего к большему отклонению: красный, зелёный, фиолетовый. Показатель преломления призмы зависит от частоты, поэтому условия преломления различны и составляющие расходятся. Один исходный цвет тоже отклонится, но не распадётся на эти три составляющие."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-law-refraction-boundary-conditions",
+      "artifact_sha256": "a6750d110641891ae7b70ed4c436930a85096c8026dfe1b23d542ce9b02cd480",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-law-verbal-math-limits",
+      "physical_pdf_pages": [
+        2608,
+        2608
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+      "review_notes": "Полное словесное равенство и математическая запись согласованы. Указана плоскость и отдельно область лучевой модели при наличии распространяющегося преломлённого луча. Неизменные ученические задание и критерии не содержат готового закона.",
+      "verified_fact_sources": [
+        "https://openstax.org/books/college-physics-2e/pages/25-section-summary"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2608",
+        "https://openstax.org/books/college-physics-2e/pages/25-section-summary"
+      ],
+      "editorial_model_sha256": "8007ace094d293fc2fee539689c1c70a6fd9f20cbc3ad6cf7105333bb4de9dd7",
+      "worked_solution": [
+        "Словесно: произведение показателя первой среды на синус угла падения равно произведению показателя второй среды на синус угла преломления; падающий луч, преломлённый луч и нормаль лежат в одной плоскости. Если синусы ненулевые, отношение sin i к sin r равно обратному по порядку отношению показателей: n₂ к n₁. Запись закона: n₁ sin i=n₂ sin r; углы измеряют от нормали, показатели относятся к данной частоте света. Здесь рассматриваем границу однородных сред в лучевой модели при наличии распространяющегося преломлённого луча. Контрпример к «всегда уменьшается»: при нормальном падении i=r=0; при переходе из среды с большим n в среду с меньшим n до предельного угла получаем r>i."
+      ]
+    },
+    {
+      "artifact": "g11-physics-practice-3508-separate-open-evidence-on-orbits",
+      "artifact_sha256": "d468d52b9fbd926b41630ed9ff53d5328ca9971971869acb86f1e9e8b8d25c25",
+      "section": "115.8.5",
+      "requirement": "g11-physics-results-digital-source-critique",
+      "physical_pdf_pages": [
+        2609,
+        2609
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2609",
+      "review_notes": "Исправленные источник и атрибуция проверяемы; отдельно дана цитируемая исправленная подпись, источники не представляют собой перепечатки. Проверка публикаций и закон на бумаге, без эксперимента.",
+      "verified_fact_sources": [
+        "https://science.nasa.gov/earth/earth-observatory/planetary-motion/",
+        "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity"
+      ],
+      "independent_source_urls": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2609",
+        "https://science.nasa.gov/earth/earth-observatory/planetary-motion/",
+        "https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity"
+      ],
+      "editorial_model_sha256": "23a68104edacbdaf97a4187bcccc2b2fb0d43b5c67c5177e1a8faee5c0cc2957",
+      "worked_solution": [
+        "NASA Earth Observatory, Planetary Motion: The History of an Idea That Launched the Scientific Revolution (https://science.nasa.gov/earth/earth-observatory/planetary-motion/), в разделе о Ньютоне явно сопоставляет земное падение и движение Луны вокруг Земли как случаи одних и тех же принципов. OpenStax College Physics 2e, §6.6 (https://openstax.org/books/college-physics-2e/pages/6-6-satellites-and-keplers-laws-an-argument-for-simplicity), строит орбитальную модель на тяготении и приводит период и среднее расстояние Луны, используя её как пример земного спутника.",
+        "NASA объясняет общность причин, а OpenStax показывает, как из гравитационной модели получаются проверяемые связи орбитальных величин. Вывод ученика: в ньютоновском приближении земное притяжение с расстоянием убывает, но на конечном расстоянии Луны не исчезает. Оно направляет ускорение Луны к Земле и изменяет направление её скорости. Две перепечатки не дают независимой опоры: исходный текст у них один.",
+        "Исправленная подпись: «Луна остаётся на орбите не потому, что земное тяготение исчезло: притяжение Земли направляет ускорение Луны к Земле и непрерывно меняет направление её движения»."
+      ]
     }
   ]
 }
