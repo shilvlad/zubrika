@@ -7,11 +7,12 @@ from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.import_csv import load_bundle, apply
+from app.modules.content.grade7_practice import install_practice
 from app.modules.content.models import Curriculum, Subject
 from app.modules.content.knowledge import items
 from app.modules.content.service import catalog_items, catalog_topics
 
-EXPECTED = {"geography": (293, 30), "physics": (272, 26)}
+EXPECTED = {"geography": (293, 30), "physics": (272, 26), "mathematics": (550, 31), "russian": (350, 21)}
 
 def require(condition, message):
     if not condition:
@@ -55,6 +56,7 @@ def main():
             before = {r["external_id"]: (r["id"], r["revision"], r["status"]) for r in db.execute(select(items)).mappings()}
             visible_before = {r["external_id"] for r in catalog_items(db, subject, 7, None, None, 0)}
             counts = apply(db, manifest, data, True)
+            install_practice(db, Path(sys.argv[1]), subject, rows)
             after = {r["external_id"]: (r["id"], r["revision"], r["status"]) for r in db.execute(select(items)).mappings()}
             require(all(after.get(k) == v for k, v in before.items() if k not in ids or v[2] == "published"), "Existing published or unrelated material changed")
             visible = {r["external_id"] for r in catalog_items(db, subject, 7, None, None, 0)}
