@@ -161,6 +161,66 @@
         "sha256": "cb049f5bc4e0661187e1fa0d7a469597ca586b71d5c548d7591e63f83da6f5b8",
         "source_model_path_alias": "private-model-figures/obtuse-triangle-exterior-circumcenter.svg"
       }
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-right-triangle-incircle-construction",
+      "artifact_sha256": "9d326c1f00bb07bde5cfdb40a5366da8a6cc707c8ecdcd0d9f2c2e41aff259bf",
+      "section": "146.6.2",
+      "requirement": "g7-math-content-geometry-incircle-from-bisectors",
+      "physical_pdf_pages": [
+        4575,
+        4575
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4575",
+      "review_notes": "У обеих вершин видны дуга со своим центром и две отметки равноудалённых точек, затем пара дуг одного радиуса и их пересечение на построенной биссектрисе. У A расстояния 35 и 46,0977 пикс.; у B 46 и 34,5700 пикс. (допуск округления). Исходная геометрия I, IH и касание неизменны; закрытый чертёж лишь эталон, ученику не выдаётся.",
+      "editorial_model_sha256": "6dea147ec18932536ea4333c6a9148952fcea1df609ca63968b2482c6ba07400",
+      "worked_solution": [
+        "На каждой паре лучей угла отмечаем циркулем равноудалённые от вершины точки, из них одним раствором проводим пересекающиеся дуги внутрь угла и соединяем пересечение с вершиной. Так проводим биссектрисы A и B; их пересечение I внутри треугольника. Из I опускаем перпендикуляр IH к AB, его длина — радиус. Строим окружность с центром I и радиусом IH.",
+        "По биссектрисе A расстояния от I до AB и AC равны, по биссектрисе B — до AB и BC. В этой конфигурации основания перпендикуляров находятся на сторонах. Проверочный эталон в координатах рисунка: A=(0;0), B=(8;0), C=(0;6), I=(2;2), H=(2;0); остальные касания (0;2), (3,2;3,6). Каждый соответствующий радиус перпендикулярен стороне, что даёт касание."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g7-basic-3450-right-triangle-incircle-construction.svg",
+        "sha256": "02f43e7b0307f422786b7ee705865d021780967a9227fe19ba35c046cdc39719",
+        "source_model_path_alias": "private-model-figures/right-triangle-incircle-construction.svg"
+      }
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-convex-pentagon-missing-interior-angle",
+      "artifact_sha256": "5cb7c9a0f3478a7dd4b9a9a5d20a45f741dc5dd2a6c789bfb445e1ffc77e69fd",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-polygon-angle-sum",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Рубрика теперь принимает любое обоснованное разбиение, в котором корректно учтены углы. Дополнение к закрытой модели верно: внутренний веер даёт 5×180°−360°=540°, затем 540°−445°=95°. Условие без изменений.",
+      "editorial_model_sha256": "bbb65d3e9549f596e18342a3a0bfcf5c4b32ed62817320fa2b98736446591085",
+      "worked_solution": [
+        "Из вершины A проводим диагонали AC и AD, получаем три неперекрывающихся треугольника ABC, ACD, ADE; их углы составляют все внутренние углы пятиугольника. Сумма 3·180°=540°. Четыре данные дают 92+110+126+117=445°. Следовательно, ∠E=95°.",
+        "Равноправный способ: соединить произвольную внутреннюю точку с пятью вершинами. У пяти неперекрывающихся треугольников сумма углов равна 5·180°; углы при внутренней точке дают полный оборот 360° и не входят в сумму углов пятиугольника. Остаётся 540°, затем ∠E=95°."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-signboard-two-corridor-directions",
+      "artifact_sha256": "6ccdd871e04e34f60a22d1ac030842085b8347ddd490d5f2f57d1ea24de21bfa",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-practical-angle",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Текст 143° поднят; в независимом рендере между текстом и дугой есть зазор. Лучи и две дуги неизменны, 180°−37°=143°; чертёж остаётся приватным и не подменяет самостоятельное построение.",
+      "editorial_model_sha256": "14bb03b1e66896432d518fb04bc6d7b0823c0c6028cc8c7482589fc5d89859f5",
+      "worked_solution": [
+        "Из общей точки O строим два противоположных луча: например, OA на выход вправо, OB в противоположную сторону влево. Третий OC внутри одной полуплоскости с углом AOC=37°. Тогда AOC и COB смежные: вместе занимают развёрнутый угол AOB. Искомый меньший угол COB=180°−37°=143°; другой поворот между теми же направлениями больше 180°."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g7-basic-3450-signboard-two-corridor-directions.svg",
+        "sha256": "9338e92f3ac455afbfd4167a700eaf7f454820cdc89e2dbbd880774d391f89fc",
+        "source_model_path_alias": "private-model-figures/signboard-two-corridor-directions.svg"
+      }
     }
   ]
 }

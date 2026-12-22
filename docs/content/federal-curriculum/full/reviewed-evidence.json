@@ -49419,5 +49419,47 @@
     "asset_sha256": {
       "g6-north-atlantic-water-maps.jpg": "e662ad4187b725dd5c62019b91bbd2f46eb29e278a6f5b6a4c1ae3bf0aa18a28"
     }
+  },
+  {
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.6.2",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "content",
+    "artifact": "g7-mathematics-practice-3450-right-triangle-incircle-construction",
+    "requirement": "g7-math-content-geometry-incircle-from-bisectors",
+    "artifact_sha256": "9d326c1f00bb07bde5cfdb40a5366da8a6cc707c8ecdcd0d9f2c2e41aff259bf",
+    "review_notes": "У обеих вершин видны дуга со своим центром и две отметки равноудалённых точек, затем пара дуг одного радиуса и их пересечение на построенной биссектрисе. У A расстояния 35 и 46,0977 пикс.; у B 46 и 34,5700 пикс. (допуск округления). Исходная геометрия I, IH и касание неизменны; закрытый чертёж лишь эталон, ученику не выдаётся.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.6.5.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-mathematics-practice-3450-convex-pentagon-missing-interior-angle",
+    "requirement": "g7-math-geometry-result-polygon-angle-sum",
+    "artifact_sha256": "5cb7c9a0f3478a7dd4b9a9a5d20a45f741dc5dd2a6c789bfb445e1ffc77e69fd",
+    "review_notes": "Рубрика теперь принимает любое обоснованное разбиение, в котором корректно учтены углы. Дополнение к закрытой модели верно: внутренний веер даёт 5×180°−360°=540°, затем 540°−445°=95°. Условие без изменений.",
+    "revision": 1
+  },
+  {
+    "subject": "mathematics",
+    "grade": 7,
+    "level": "basic",
+    "section": "146.6.5.1",
+    "kind": "written",
+    "verification": "rubric",
+    "area": "results",
+    "artifact": "g7-mathematics-practice-3450-signboard-two-corridor-directions",
+    "requirement": "g7-math-geometry-result-practical-angle",
+    "artifact_sha256": "6ccdd871e04e34f60a22d1ac030842085b8347ddd490d5f2f57d1ea24de21bfa",
+    "review_notes": "Текст 143° поднят; в независимом рендере между текстом и дугой есть зазор. Лучи и две дуги неизменны, 180°−37°=143°; чертёж остаётся приватным и не подменяет самостоятельное построение.",
+    "revision": 1
   }
 ]
