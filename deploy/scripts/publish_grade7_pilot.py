@@ -5,10 +5,11 @@ from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 from app.db import make_engine
 from app.modules.content.import_csv import load_bundle, apply
+from app.modules.content.grade7_practice import install_practice
 from app.modules.content.models import Curriculum, Subject
 from app.modules.content.service import catalog_items, catalog_topics
 
-EXPECTED = {"history": (684,"История"), "russian": (21,"Русский язык"), "mathematics": (29,"Математика"), "physics": (272,"Физика"), "geography": (293,"География")}
+EXPECTED = {"history": (684,"История"), "russian": (350,"Русский язык"), "mathematics": (550,"Математика"), "physics": (272,"Физика"), "geography": (293,"География")}
 if os.environ.get("APP_ENV") not in {"prod","local"}:
     raise SystemExit("Require PROD or isolated local test")
 root = Path(sys.argv[1])
@@ -43,6 +44,7 @@ with Session(engine) as db:
             subject.status="published"
         db.flush()
         counts=apply(db,manifest,data,True)
+        install_practice(db, root / code, code, data["terms.csv"])
         visible={r["external_id"] for r in catalog_items(db,code,7,None,None,0)}
         assert active_ids<=visible, (code,len(active_ids-visible))
         assert archived.isdisjoint(visible), (code,"archived items are visible")

@@ -5,7 +5,7 @@ on:
       subject:
         description: Reviewed grade 7 subject to publish
         type: choice
-        options: [geography, physics]
+        options: [geography, physics, russian, mathematics]
         default: geography
         required: true
       target:
@@ -18,7 +18,7 @@ on:
         required: true
         type: string
       confirmation:
-        description: IMPORT-GEOGRAPHY-DEV / IMPORT-GEOGRAPHY-PROD / IMPORT-PHYSICS-DEV / IMPORT-PHYSICS-PROD
+        description: IMPORT-GEOGRAPHY-DEV / IMPORT-GEOGRAPHY-PROD / IMPORT-PHYSICS-DEV / IMPORT-PHYSICS-PROD / IMPORT-RUSSIAN-DEV / IMPORT-RUSSIAN-PROD / IMPORT-MATHEMATICS-DEV / IMPORT-MATHEMATICS-PROD
         required: true
         type: string
 permissions:
@@ -32,7 +32,9 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' &&
       ((inputs.subject == 'geography' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-GEOGRAPHY-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-GEOGRAPHY-PROD'))) ||
-       (inputs.subject == 'physics' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-PHYSICS-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-PHYSICS-PROD'))))
+       (inputs.subject == 'physics' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-PHYSICS-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-PHYSICS-PROD'))) ||
+       (inputs.subject == 'russian' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-RUSSIAN-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-RUSSIAN-PROD'))) ||
+       (inputs.subject == 'mathematics' && ((inputs.target == 'dev' && inputs.confirmation == 'IMPORT-MATHEMATICS-DEV') || (inputs.target == 'prod' && inputs.confirmation == 'IMPORT-MATHEMATICS-PROD'))))
     environment: ${{ inputs.target == 'prod' && 'production' || 'development' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -89,7 +91,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
-          [[ "$SUBJECT" == geography || "$SUBJECT" == physics ]]
+          [[ "$SUBJECT" == geography || "$SUBJECT" == physics || "$SUBJECT" == russian || "$SUBJECT" == mathematics ]]
           mkdir -p "$RUNNER_TEMP/publish/history"
           cp -r "data/$SUBJECT/grade7/." "$RUNNER_TEMP/publish/history/"
           python3 -c 'import json,os,sys; assert json.load(open(sys.argv[1]))["subject"]==os.environ["SUBJECT"]' "$RUNNER_TEMP/publish/history/manifest.json"
