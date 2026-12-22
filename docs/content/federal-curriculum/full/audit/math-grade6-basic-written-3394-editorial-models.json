@@ -1,0 +1,229 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g6-mathematics-practice-3394-regroup-supply-packets-with-variable",
+      "artifact_sha256": "9864e095162a81cb6e82e2b22a6aed5cb0285be5d49edc46687bc130829925eb",
+      "section": "146.4.3.4",
+      "requirement": "g6-math-content-letter-arithmetic-property",
+      "physical_pdf_pages": [
+        4560,
+        4560
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4560",
+      "review_notes": "Распределительность обоснована двойным способом подсчёта всего запаса; n=7 даёт 42+28=70. Подстановка не подменяет общее объяснение.",
+      "editorial_model_sha256": "08ae65e1ea2b151d0d250902a1af2c4307377a3c99f6ff7d4daba0a7688e246f",
+      "worked_solution": [
+        "Использовано распределительное свойство: (a+b)c=ac+bc. При a=6,b=4,c=n первая запись считает цвета отдельно, вторая — листы в каждом наборе; в обоих случаях посчитаны ровно все листы. При n=7 получаем 42+28=70 и 10·7=70."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-mental-then-written-for-borrowing",
+      "artifact_sha256": "7f11398b0c0a6c0bd71fc086a1ceff2dfc32ca2453d6781a6d6ab618e416b8b0",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-choose-mental-written",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "25×48=1200 устно через 100/4; 1200+687−958=929. Обратная проверка двумя операциями верна, способ допускает варианты.",
+      "editorial_model_sha256": "b121908707bc85d8dd90bf7f8e0357a721290cd4e759aa3f0e36560385e30f25",
+      "worked_solution": [
+        "Для первого действия можно написать 25·48=(100·48)÷4=4800÷4=1200. Далее удобен письменный расчёт: 1200+687=1887, 1887−958=929. Вычитание столбиком помогает не пропустить переход через разряды; другой верный объяснённый способ допустим. Проверка: 929+958=1887, затем 1887−687=1200."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-crossed-quadrants-three-pins",
+      "artifact_sha256": "b25a2774f808a77f6e0e0cac99674ab7c0837e3cbb0b44a8295a3dbdcbb59138",
+      "section": "146.4.4.2.1",
+      "requirement": "g6-math-result-plot-plane-coordinate",
+      "physical_pdf_pages": [
+        4563,
+        4563
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4563",
+      "review_notes": "Ученик чертит оси и три отметки. A и B меняются при перестановке координат; C=(0;−2) на оси y.",
+      "editorial_model_sha256": "f1a3ff72d02140d121e42b0e1497a433ea0aaf916415e2f0a746b38e55238f3a",
+      "worked_solution": [
+        "A: на 3 клетки влево и на 2 вверх, B: на 2 вправо и на 3 вниз. Их координаты переставлены, меняются величины и направления горизонтального и вертикального смещений; это две разные точки. C лежит на оси y, так как x=0, на 2 клетки ниже начала."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-part-of-reading-stack-and-contrast",
+      "artifact_sha256": "9c52edfc380c96e20b5ebc7938df08a938d2a39340a2c77ef5fd11dcdfc28ae4",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-fraction-ratio",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "12 из 30 даёт 2/5; отношение двух групп 12/18=2/3 действительно иной вопрос.",
+      "editorial_model_sha256": "d114aa47cc3aaf4b64d9d2dd681b1ed9940bb8c9fd42d9fd6e5a95991aa12d18",
+      "worked_solution": [
+        "Сборников 30−18=12. Доля от всей стопки 12/30=2/5. Отношение 12/18=2/3 сравнивает сборники только с рассказами, а не со всеми книгами."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-library-forecast-percent-of-total",
+      "artifact_sha256": "13c6cfd6a2df32f599b9d38309654f0201106e0d188f555073b5450d894ccd7b",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-percent-part",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "35% от 160 =56, обратная проверка 56/160=35% точна.",
+      "editorial_model_sha256": "1c625175442b74216d671afbb2430187edcde91013c561e13793f9d44d9fd031",
+      "worked_solution": [
+        "35%=35/100=7/20. Из 160 книг одна двадцатая — 8 книг, семь двадцатых — 56. Проверка: 56/160=7/20=35/100=35%. Поскольку процент меньше половины, число также меньше 80."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-two-legs-and-one-unmeasured-stop",
+      "artifact_sha256": "7692be0d222b8ce4af81f07061acc4b2b7786c50a343a98afaf8558c60f153a5",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-speed-time-distance",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "45 мин=3/4 ч; 3+2=5 км; 45+20+30=95 мин=1 ч 35 мин. Пауза влияет только на длительность.",
+      "editorial_model_sha256": "4588faa37c82176837337577da6acaa0aa325d9a88057b504d1561ecd72bc9fd",
+      "worked_solution": [
+        "45 мин=3/4 часа, первый путь 4·3/4=3 км. Второй путь 2 км уже дан, поэтому всего 5 км. Длительность от старта 45+20+30=95 мин=1 ч 35 мин. Остановка входит во всё прошедшее время, но не даёт пройденного расстояния."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-reject-printed-sum-with-upper-bound",
+      "artifact_sha256": "8958246c43fc27331ea8d0aa69967a8bc31c9377dd8fa914619bda48d986bbbc",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-check-contextual-estimate",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Строгая верхняя оценка 40·50+4·100=2400<2500 опровергает заявленную нижнюю границу, точное вычисление не требуется.",
+      "editorial_model_sha256": "f349563fb25a4474048f5a7c5970b4bd8c05e6c8d147be7dee0e5abe5a33ab3d",
+      "worked_solution": [
+        "Число тетрадей меньше 40 и цена меньше 50, поэтому тетради стоят меньше 40·50=2000 руб. Цена папки меньше 100, поэтому папки стоят меньше 4·100=400 руб. Общая стоимость меньше 2400 руб., значит, утверждение «не меньше 2500» невозможно. Верхняя оценка подходит, потому что она уже ниже заявленной нижней границы."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-sets-extra-labels-reuse-formula",
+      "artifact_sha256": "b9730de23d0b1b0e0e3ec6703c43d7eeba845970c32cff5ba40a79fcee2c4ab0",
+      "section": "146.4.4.2.3",
+      "requirement": "g6-math-result-problem-algebra-expression",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Два цвета внутри каждого набора и отдельные 12 дают 7n+12; при 5 значение 47.",
+      "editorial_model_sha256": "779c8a2dc6e1edad054abafb325600cbf88beec9c17cb25847e61a737dfdc4ae",
+      "worked_solution": [
+        "Переменная n обозначает количество наборов. Общее число 4n+3n+12=(4+3)n+12=7n+12. Слагаемые 4n и 3n — синие и жёлтые в наборах, 12 — отдельные жёлтые. При n=5 получаем 20+15+12=47 наклеек."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-two-perpendiculars-through-marked-points",
+      "artifact_sha256": "5b5cde720347588c920dadc722b40ae1b762fd8a17a5103bc5e0c688789d5d77",
+      "section": "146.4.3.6",
+      "requirement": "g6-math-content-set-square-plain-construction",
+      "physical_pdf_pages": [
+        4561,
+        4561
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4561",
+      "review_notes": "Требуется реальный собственный чертёж с инструментом: две различные прямые проходят через разные точки l, обе перпендикулярны l и потому параллельны. Допустимы угольник, транспортир или корректная циркульная конструкция.",
+      "editorial_model_sha256": "fca4adab244f5dd6a43821af78776a777312a68a85c2c860eba1bbf2452d52c5",
+      "worked_solution": [
+        "Линейкой начерчена l, отмечены A и B с достаточным зазором. Ставим одну сторону прямого угла угольника на l, вершину поочерёдно на A и B, проводим по другой стороне прямого угла. Например, получаем m и n. Обе прямые перпендикулярны l и различны, значит, в плоскости они параллельны. Транспортир для каждого прямого угла либо верная циркульная конструкция допустимы."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-solid-model-with-use-and-limit",
+      "artifact_sha256": "1bdc52fb119f17d84f81b7c87553590470a881ce2c995b73cc2dbfe6fac93bc1",
+      "section": "146.4.4.2.4",
+      "requirement": "g6-math-result-solid-shapes-in-world",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Ученик сам предлагает знакомое объёмное тело, указывает его признаки и предел идеализации; пример с банкой корректен.",
+      "editorial_model_sha256": "e844c3764fd5cc92594862221d70a45938e0bdccc048dbf9cfaa6a3b4d3ab8e5",
+      "worked_solution": [
+        "Например, закрытая банка без заметного сужения похожа на цилиндр: у неё два параллельных примерно одинаковых круглых торца, а боковая поверхность примерно одинаковой ширины по высоте. Реальные кромки крышки и шов модель не учитывает. Можно сравнить, какая из двух банок при равной высоте имеет больший диаметр основания."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-reflect-flag-in-vertical-grid-line",
+      "artifact_sha256": "19553caa72801c1b0c30bd08d94c7cb89fac4727c9b5785ad8b615f179671ad7",
+      "section": "146.4.4.2.4",
+      "requirement": "g6-math-result-draw-symmetric-image",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Фактическое построение оригинала и образа; при x=1 отражение x′=2−x, точки (0;1), (−2;1), (−1;4). Проверка перпендикулярности и равного удаления подходит.",
+      "editorial_model_sha256": "59d6b2f3c069ae32737eef02db69cc11beca6158bf6523f94fe737c5e05bd67f",
+      "worked_solution": [
+        "Отражаем по горизонтали: от оси x=1 точки A, B, C находятся на 1, 3 и 2 клетки вправо. Отражения на тех же горизонталях на 1, 3 и 2 клетки влево: A′(0;1), B′(−2;1), C′(−1;4). Соединяем A′B′C′. Например, B и B′ лежат с разных сторон оси на одной горизонтали, каждый на три клетки от неё; их отрезок перпендикулярен оси."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-draw-125-from-horizontal-ray",
+      "artifact_sha256": "165e2c53117d2e3c85a33277fdda38745d152aaca42a57d06b3f0f0e1912f900",
+      "section": "146.4.4.2.4",
+      "requirement": "g6-math-result-construct-angle",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Нужен предъявленный чертёж транспортиром в правильной полуплоскости; 125° — тупой угол, отсчёт от OA по правильной шкале.",
+      "editorial_model_sha256": "21d2d354b7feae6f62e595fd0734be104d3d1c5905545b27db388a534a12aa36",
+      "worked_solution": [
+        "Центр транспортира совмещаем с O, нулевой штрих той шкалы, которая начинается вдоль OA направо, — с лучом OA. В верхней полуплоскости ставим отметку напротив 125 и проводим OB от O через неё. Угол AOB тупой: 90°<125°<180°. В обычном чертеже допустим небольшой инструментальный допуск, например ±2°."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-irregular-label-edging-units",
+      "artifact_sha256": "5e2ef0855e993e73422057bb5f70c15344844e54ffb8a406ebbe2c57f2e6d356",
+      "section": "146.4.4.2.4",
+      "requirement": "g6-math-result-polygon-perimeter",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "Сумма всех пяти сторон 42+50+35+47+26=200 мм=20 см (20 см 0 мм также верно). Фигура восстановима для вычисления периметра.",
+      "editorial_model_sha256": "7670758505254469059185131b6b4ffb2fb79db4f23021bb89a0a77a29439c2f",
+      "worked_solution": [
+        "Периметр складывается из пяти длин: 42+50+35+47+26=200 мм. Это 20 см, то есть 20 см 0 мм. Запас на стык не нужен по условию, поэтому больше ничего не прибавляем."
+      ]
+    },
+    {
+      "artifact": "g6-mathematics-practice-3394-cup-model-volume-cubic-units",
+      "artifact_sha256": "ec5c03d5c13d5ef6873c8219a82405dd300bc326baff6c8ffc869b4c02f0db17",
+      "section": "146.4.4.2.4",
+      "requirement": "g6-math-result-geometry-volume-units",
+      "physical_pdf_pages": [
+        4564,
+        4564
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4564",
+      "review_notes": "1 дм³=10³ см³=1000 см³; 1250 см³ и обратная запись 1 дм³ 250 см³ верны.",
+      "editorial_model_sha256": "802330940f3d0c336e165b2551d0773112de5bb558edf031ea927cbc9ee32882",
+      "worked_solution": [
+        "Ребро 1 дм равно 10 см. В одном слое куба 10·10=100 кубиков объёмом по 1 см³, слоёв 10, всего 1000 см³. Значит, 1 дм³ 250 см³=1000+250=1250 см³. Обратно, 1250 см³=1000 см³+250 см³=1 дм³ 250 см³."
+      ]
+    }
+  ]
+}
