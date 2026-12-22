@@ -1,0 +1,510 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "requirement": "g6-russian-result-3-006",
+      "artifact": "g6-russian-result-closed-3504-finding-a-glove-verb-link",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "видо-временную соотнесенность глагольных форм",
+      "objective": "Установить связь предложений по соотношению вида и времени глагольных форм.",
+      "artifact_sha256": "c2042e4e968302f289c70c333250f4d28cd59d801353e8b26ff8c1f78d6bca83",
+      "candidate_hash": "c2042e4e968302f289c70c333250f4d28cd59d801353e8b26ff8c1f78d6bca83",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 0,
+      "correct_index": 2,
+      "correct_option": "«Заметила», «подняла» и «отнесла» — формы прошедшего времени совершенного вида: они показывают последовательные завершённые действия.",
+      "fact_sources": [],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "955a6acc45385598bf91f092cafb519b4098c63ae8192fc7d835f81859032698",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Формы заметила, подняла, отнесла (заметить, поднять, отнести) имеют прошедшее время и совершенный вид; последовательность опознаётся в связном оригинальном эпизоде. Местоименные повторы не единственное средство, что объяснение прямо отмечает.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "«Заметила», «подняла» и «отнесла» — формы прошедшего времени совершенного вида: они показывают последовательные завершённые действия.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/glagol"
+      ],
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-3-008",
+      "artifact": "g6-russian-result-closed-3504-four-sentences-three-paragraphs",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "количество микротем и абзацев",
+      "objective": "Определить число абзацев.",
+      "artifact_sha256": "287955e344826b8a77b847db11b1e20ab98c03403760e2d862f5fe1169d9e07a",
+      "candidate_hash": "287955e344826b8a77b847db11b1e20ab98c03403760e2d862f5fe1169d9e07a",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 1,
+      "correct_index": 1,
+      "correct_option": "Три.",
+      "fact_sources": [],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "16b5c5b38fd4d1e41e894b90685613abec63ec116b053e5e93c7893451b8bab5",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Действительно три тела абзаца, показанные реальными пустыми строками; первый из двух, два следующих из одного предложения. Инструкция и вопрос отделены от фрагмента смыслом, не считаются его абзацами. Проверка не зависит от автоматического переноса строк.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Три.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%B1%D0%B7%D0%B0%D1%86"
+      ],
+      "locator": {
+        "reference": "19.11.5.3",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-001",
+      "artifact": "g6-russian-result-closed-3504-ballet-versus-snow",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "исконно русские и заимствованные",
+      "objective": "Отличить исконное слово от заимствованного на изученных примерах.",
+      "artifact_sha256": "a4c2cef399d2543c4c49829a90fd8dc1f1a222d29dfdf4949a10cc5cccf2a1f0",
+      "candidate_hash": "a4c2cef399d2543c4c49829a90fd8dc1f1a222d29dfdf4949a10cc5cccf2a1f0",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 2,
+      "correct_index": 3,
+      "correct_option": "«Снег» — исконное слово, «балет» — заимствованное.",
+      "fact_sources": [
+        "https://gramota.ru/meta/balet",
+        "https://gramota.ru/meta/sneg"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "9d75a883bc9ea8b8e527a7c65fc62567e71473d532bb53aa4ca70260899508f7",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Восходящая к праславянской форма снега подтверждается древнерусскими и славянскими соответствиями у Фасмера. Прямое французское происхождение ballet описано Шанским; у Фасмера немецкое посредство спорно возможно, но оба анализа сходятся на заимствовании. Ученик выбирает исконное/заимствованное, а не путь заимствования.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "«Снег» — исконное слово, «балет» — заимствованное.",
+      "independent_supplemental_sources": [
+        "https://lexicography.online/etymology/vasmer/с/снег",
+        "https://djvu.online/file/1ur4v3Qe5Kkpa",
+        "https://lexicography.online/etymology/vasmer/б/балет"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-007",
+      "artifact": "g6-russian-result-closed-3504-school-mates-jargon",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "профессионализмы, жаргонизмы",
+      "objective": "Отличить жаргонизм от общеупотребительного слова.",
+      "artifact_sha256": "dcec5feadcfc8ba99e4cc6e66f89c544c4e9788fb1806c7f45ac5b53c92d8814",
+      "candidate_hash": "dcec5feadcfc8ba99e4cc6e66f89c544c4e9788fb1806c7f45ac5b53c92d8814",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 3,
+      "correct_index": 0,
+      "correct_option": "«Препод» — жаргонизм в неофициальной школьной речи; «тетрадь» — общеупотребительное слово.",
+      "fact_sources": [
+        "https://gramota.ru/meta/prepod",
+        "https://gramota.ru/meta/tetrad"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "543ed677ab8f3727cc523c06ee95683701ebf74e24e942110d98631822833ad0",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Кузнецов уточняет разговорное «в речи школьников, студентов», Лопатин использует помету «жарг.»; контекст не превращает нейтральное «тетрадь» в жаргонизм. Возможность употребить жаргонизм за пределами исходной среды не отменяет группового характера.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "«Препод» — жаргонизм в неофициальной школьной речи; «тетрадь» — общеупотребительное слово.",
+      "independent_supplemental_sources": [
+        "https://gufo.me/dict/kuznetsov/препод",
+        "https://gufo.me/dict/orthography_lopatin/препод"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-008",
+      "artifact": "g6-russian-result-closed-3504-kids-register-on-yard",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        58,
+        58
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=58",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "определять стилистическую окраску",
+      "objective": "Установить стилистическую окраску слова.",
+      "artifact_sha256": "5376d5fb78092d1b60a9ad57763183b464ddf965350d9b65cdcbabcaab299bd7",
+      "candidate_hash": "5376d5fb78092d1b60a9ad57763183b464ddf965350d9b65cdcbabcaab299bd7",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 4,
+      "correct_index": 2,
+      "correct_option": "Разговорную: это неофициальное название детей как группы.",
+      "fact_sources": [
+        "https://gramota.ru/meta/detvora"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "1c46b9a45688537f6aa66b1d78168e8d052f4d61256d324e9a510d9a2ebcaf87",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "У Кузнецова и Евгеньевой «детвора» прямо помечено «разг.», собирательное название детей, в отличие от нейтрального дети. Разговорность здесь не означает нелитературное просторечие.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Разговорную: это неофициальное название детей как группы.",
+      "independent_supplemental_sources": [
+        "https://lexicography.online/д/детвора"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-009",
+      "artifact": "g6-russian-result-closed-3504-cold-light-and-evaluative-epithet",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Распознавать эпитеты, метафоры, олицетворения",
+      "objective": "Распознать эпитет и объяснить его функцию в художественном контексте.",
+      "artifact_sha256": "049c3e2b2199870fddbc2fd9fa21118b016bb7a8b2309e189a3aba9b311d596b",
+      "candidate_hash": "049c3e2b2199870fddbc2fd9fa21118b016bb7a8b2309e189a3aba9b311d596b",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 5,
+      "correct_index": 1,
+      "correct_option": "«Одинокий» придаёт фонарю образ одиночества и поддерживает ощущение пустоты.",
+      "fact_sources": [],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "1a8a4b815b2757cb0215236b38b88ef59f6af5c80ec313e192807f4166498864",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "«Одинокий» в связном художественном фрагменте является выразительным определением и передаёт переживание пустого пространства; антропоморфная окраска не лишает определение функции эпитета. «Круглым» здесь буквально сообщает форму, «скорее» относится к открыванию двери.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "«Одинокий» придаёт фонарю образ одиночества и поддерживает ощущение пустоты.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/spravka/vopros/274917"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-010",
+      "artifact": "g6-russian-result-closed-3504-golden-trace-on-water-metaphor",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Распознавать эпитеты, метафоры, олицетворения",
+      "objective": "Распознать метафору и объяснить её функцию в художественном контексте.",
+      "artifact_sha256": "f7d896b1402bcb245c70db14f8882171535fd16099dd8e423b5865d8479b5e7d",
+      "candidate_hash": "f7d896b1402bcb245c70db14f8882171535fd16099dd8e423b5865d8479b5e7d",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 6,
+      "correct_index": 3,
+      "correct_option": "«Золотая дорожка» — образ светлой полосы на воде; он помогает представить её цвет, блеск и вытянутую форму.",
+      "fact_sources": [],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "609b776e65c3e8e991bea08c0cf44ed51934a1ad6123594b6d7504c7f866221d",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "«Золотая дорожка» — название полосы отражения по сходству формы/цвета, не буквальная дорожка; в короткой целостной сцене эта метафора даёт наглядный зрительный образ. Ключ распознаёт и оборот, и его функцию.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "«Золотая дорожка» — образ светлой полосы на воде; он помогает представить её цвет, блеск и вытянутую форму.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/nauka/nochevala-tuchka-zolotaya"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-6-012",
+      "artifact": "g6-russian-result-closed-3504-idle-chat-phraseology",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.6",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Распознавать в тексте фразеологизмы",
+      "objective": "Распознать фразеологизм по устойчивому составу и смыслу.",
+      "artifact_sha256": "d0c8cb91ab694ce5b730b9867d55ddbbb15d33e45044eaf4a58e12218d143d8d",
+      "candidate_hash": "d0c8cb91ab694ce5b730b9867d55ddbbb15d33e45044eaf4a58e12218d143d8d",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 7,
+      "correct_index": 0,
+      "correct_option": "«Поточить лясы» — непринуждённо поболтать.",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/frazeologizmy",
+        "https://gramota.ru/meta/lyasy"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "6d239e990b51c786570f0450d6a0a6207ded155229ac875b127359b572cf0de5",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Исходный оборот «точить лясы» словарно значит «болтать», приставочное «поточить» в эпизоде передаёт ограниченное время разговора. Другие выражения именуют действия или момент буквально, так что устойчивый идиоматический оборот определяется однозначно.",
+      "checked_correct_index": 0,
+      "checked_correct_text": "«Поточить лясы» — непринуждённо поболтать.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/frazeologizmy"
+      ],
+      "locator": {
+        "reference": "19.11.5.6",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-7-004",
+      "artifact": "g6-russian-result-closed-3504-drum-suffix",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "способы словообразования",
+      "objective": "Определить суффиксальный способ образования слова.",
+      "artifact_sha256": "ef0d3ae412cce5632e1a148eb024c7f6910c19a6b1b1b0c2d705dd7f83aa2698",
+      "candidate_hash": "ef0d3ae412cce5632e1a148eb024c7f6910c19a6b1b1b0c2d705dd7f83aa2698",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 8,
+      "correct_index": 2,
+      "correct_option": "Суффиксальным: к основе «барабан-» добавлен суффикс -щик-.",
+      "fact_sources": [
+        "https://gramota.ru/meta/barabanshchik"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "30f214540c73001ea537091f25e33f79c8de8803f62abb6b5537b7cd1b5c9906",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Гнездо Тихонова подтверждает непосредственную пару барабан → барабанщик. Основа барабан- и словообразовательный суффикс -щик-, а не окончание или второй корень; вопрос и карточка проверяют способ образования, не требуют вместо этого составить слово.",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Суффиксальным: к основе «барабан-» добавлен суффикс -щик-.",
+      "independent_supplemental_sources": [
+        "https://djvu.online/file/BIzmpgrHj2OsC",
+        "https://in.lit.msu.ru/media/Ulysses/tatyana.legotina/2018/%D0%9E%D0%B1%D1%89%D0%B8%D0%B9_%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA.pdf#page=13"
+      ],
+      "locator": {
+        "reference": "19.11.5.7",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-7-008",
+      "artifact": "g6-russian-result-closed-3504-canteen-adjective-to-noun",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.7",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        59,
+        59
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=59",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "переход из одной части речи",
+      "objective": "Распознать переход слова из одной части речи в другую.",
+      "artifact_sha256": "ae45afb0ebeb8051543db5ed746077adb001a850fdcdd2687d9459313ee545dc",
+      "candidate_hash": "ae45afb0ebeb8051543db5ed746077adb001a850fdcdd2687d9459313ee545dc",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 9,
+      "correct_index": 1,
+      "correct_option": "Переходом прилагательного в существительное: во второй фразе слово самостоятельно называет помещение.",
+      "fact_sources": [
+        "https://gramota.ru/meta/stolovaya"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "343fe5e14808e2f257e2d2014cd736926c7f5692daca832f5ad69d723b9815f6",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Первая форма характеризует ложку, вторая сама называет помещение и отвечает на «открыли что?». Это школьный случай субстантивации с сохранением типа склонения; официальный справочный ответ использует тот же переход прилагательное → существительное.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "Переходом прилагательного в существительное: во второй фразе слово самостоятельно называет помещение.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/poisk?mode=all&query=%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F"
+      ],
+      "locator": {
+        "reference": "19.11.5.7",
+        "pdf_pages": [
+          59,
+          59
+        ]
+      }
+    },
+    {
+      "requirement": "g6-russian-result-8-014",
+      "artifact": "g6-russian-result-closed-3504-pronoun-retains-object",
+      "subject": "russian",
+      "grade": 6,
+      "level": "basic",
+      "section": "19.11.5.8",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        60,
+        60
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=60",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "словообразования, синтаксических функций, роли в речи",
+      "objective": "Объяснить роль местоимения в связном тексте.",
+      "artifact_sha256": "a5d010ba0a7e39d2901b39d3c91619b932f9137948abf6ebfa0bb6c5b6abbaa3",
+      "candidate_hash": "a5d010ba0a7e39d2901b39d3c91619b932f9137948abf6ebfa0bb6c5b6abbaa3",
+      "verification": "independent-check",
+      "file": "batches/russian-grade6-basic-knowledge-3504.json",
+      "item_index": 10,
+      "correct_index": 3,
+      "correct_option": "Отсылает к уже названным книгам, связывает первые два предложения и помогает избежать повтора.",
+      "fact_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/mestoimenie"
+      ],
+      "batch_file_sha256": "41c1f8188d47a248a4ecf7f27eb62f096a365094befe53cca8e118778bfb484b",
+      "prompt_sha256": "ba0208e716679e05d12b2297fd2ac9aad11dc49b352dae98ce2851c43d2c4608",
+      "evidence_kind": "card-question",
+      "review_status": "content-pass",
+      "verdict": "PASS",
+      "review_notes": "Предмет возврата — названные до этого книги; альбомы вводятся позднее как другой предмет. «Их» здесь личное местоимение в винительном при «вернуть», не несогласованное определение; связующая функция и устранение повтора установлены.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Отсылает к уже названным книгам, связывает первые два предложения и помогает избежать повтора.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/mestoimenie-kak-chast-rechi"
+      ],
+      "locator": {
+        "reference": "19.11.5.8",
+        "pdf_pages": [
+          60,
+          60
+        ]
+      }
+    }
+  ]
+}
