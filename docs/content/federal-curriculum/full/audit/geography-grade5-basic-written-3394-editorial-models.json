@@ -99,6 +99,25 @@
       ],
       "editorial_model_sha256": "2365f90206ade3fdde1a9bf69b8cc88d2aea1431b2e071093790a3f7266627c9",
       "model_answer": "Для подписи подходит А: Семёнов обследовал несколько хребтов и помог составить схему их расположения. Это результат изучения самих гор. Руководство географическим обществом говорит о его дальнейшей работе, но без других сведений не доказывает вклад в описание конкретных хребтов."
+    },
+    {
+      "artifact": "g5-geography-practice-written3394-darwin-shells-evidence-limit",
+      "artifact_sha256": "ae8e78e88edb643ade4587a705128c653eb0b7f6cd281436d512eee27f743e23",
+      "section": "152.8.3",
+      "requirement": "g5-geo-result-research-interpretation",
+      "physical_pdf_pages": [
+        4881,
+        4881
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4881",
+      "review_notes": "Поправка точна: Фицрой, собственный отчёт 1839, т. II, печатная с. 414, сообщает о моллюсках на скале выше отметки высокой воды. Дарвин, т. III, с. 379 отдельно обсуждает собранные Фицроем доказательства и локальное поднятие. Текст образца верно объясняет вывод и ограничение по одному месту.",
+      "verified_fact_sources": [
+        "https://darwin-online.org.uk/converted/published/1839_Voyage_F10.3/1839_Voyage_F10.3.html",
+        "https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=4&itemID=F1925&viewtype=side",
+        "https://darwin-online.org.uk/converted/published/1839_Voyage_F10.2/1839_Voyage_F10.2.html"
+      ],
+      "editorial_model_sha256": "3819af38b54e1b4e6ab9305034bd9123a0cdc51855fdf85d626ba665eb82613a",
+      "model_answer": "Прикреплённые раковины выше обычного прилива говорят в пользу того, что эта полоса берега поднялась: раньше морская вода достигала камней, на которых жили моллюски. Это наблюдение сделано на одном острове. Чтобы судить о всём берегу Чили, нужно проверить другие места, а не переносить наблюдение автоматически."
     }
   ]
 }
