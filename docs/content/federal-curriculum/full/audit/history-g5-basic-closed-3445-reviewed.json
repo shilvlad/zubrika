@@ -1,0 +1,219 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g5-history-fop-3445-city-rule-and-akkadian-state",
+      "requirement": "g5-hist-content-mesopotamia-state",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.3",
+      "locator": {
+        "reference": "150.3.3.3",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          4701,
+          4701
+        ]
+      },
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "clause_search_phrase": "Древнейшие города-государства. Создание единого государства.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "fact_sources": [
+        {
+          "title": "Met, Mesopotamia 8000–2000 BCE",
+          "url": "https://artistproject.metmuseum.org/toah/ht/02/wam.html",
+          "locator": "Earlier city-states; Sargon unifies many under royal authority; local rulers after collapse"
+        }
+      ],
+      "candidate_hash": "aeaa434de430d28c380f533e273bc9cf3d7e172d9e669788a15bedab6d3bd243",
+      "artifact_sha256": "aeaa434de430d28c380f533e273bc9cf3d7e172d9e669788a15bedab6d3bd243",
+      "file": "drafts/history-grade5-basic-knowledge-3445.json",
+      "objective": "Различать устройство отдельных городов-государств и объединённого государства.",
+      "verdict": "PASS",
+      "review_notes": "Met Heilbrunn подтверждает отдельный центр Лагаша (в том числе правителя Гудеа) и объединение многих территорий Саргоном. В ключе сопоставлена самостоятельная местная власть с общей верховной властью при сохранении городов; нет всеобщего или одинакового подчинения по всей Месопотамии.",
+      "verification": "independent-check",
+      "reviewed_sources": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+        "https://artistproject.metmuseum.org/toah/ht/02/wam.html",
+        "https://82nd-and-fifth.metmuseum.org/toah/ht/02/wam.html"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "batch_file_sha256": "c0645d6faca04899ea917b941bb1b14bbf1bc27a93021c7089a35f0c81269550",
+      "source_index_sha256": "c82daf67c70aee262501428d731ef29ff668d0b5204753d1d18034e142237cca",
+      "correct_index": 2,
+      "correct_option": "Город-государство управляет своими землями самостоятельно, тогда как в державе несколько городов подчиняются общей верховной власти."
+    },
+    {
+      "artifact": "g5-history-fop-3445-hammurabi-nebuchadnezzar-garden-tradition",
+      "requirement": "g5-hist-content-neo-babylon",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.3",
+      "locator": {
+        "reference": "150.3.3.3",
+        "paragraph_index": 6,
+        "pdf_pages": [
+          4701,
+          4701
+        ]
+      },
+      "physical_pdf_pages": [
+        4701,
+        4701
+      ],
+      "clause_search_phrase": "Усиление Нововавилонского царства",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+      "fact_sources": [
+        {
+          "title": "Louvre, Code of Hammurabi original object",
+          "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010174436",
+          "locator": "Babylon I dynasty and early second millennium BCE chronology"
+        },
+        {
+          "title": "British Museum, Babylon Myth and Reality",
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf#page=4",
+          "locator": "Nebuchadnezzar II rebuilt Babylon; attribution of Hanging Gardens presented as legend"
+        }
+      ],
+      "candidate_hash": "95dc47f0c7a0862794c3c0fb446a83912800e2b9cba9e18e2657a54a91826e72",
+      "artifact_sha256": "95dc47f0c7a0862794c3c0fb446a83912800e2b9cba9e18e2657a54a91826e72",
+      "file": "drafts/history-grade5-basic-knowledge-3445.json",
+      "objective": "Различать Древний Вавилон и Нововавилонское царство и отделять легенды о памятниках от установленных сведений.",
+      "verdict": "PASS",
+      "review_notes": "Карточка Лувра датирует реальную стелу первой династией Вавилона и Хаммурапи; музей поясняет, что это собрание судебных решений. В физ. p4 ресурса British Museum отдельно документирован более поздний Навуходоносор II, 605–562 до н. э., и реконструкция столицы, а атрибуция садов прямо названа легендой. Кандидат не утверждает установленное место, строителя или материальное подтверждение садов, не отрицает возможность существования.",
+      "verification": "independent-check",
+      "reviewed_sources": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4701",
+        "https://collections.louvre.fr/en/ark%3A/53355/cl010174436",
+        "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf#page=4",
+        "https://www.louvre.fr/le-code-de-hammurabi"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "batch_file_sha256": "c0645d6faca04899ea917b941bb1b14bbf1bc27a93021c7089a35f0c81269550",
+      "source_index_sha256": "c82daf67c70aee262501428d731ef29ff668d0b5204753d1d18034e142237cca",
+      "correct_index": 0,
+      "correct_option": "Стела относится ко времени Хаммурапи; позже Навуходоносор II перестраивал Вавилон, но связь царя с Висячими садами известна по преданию и не установлена столь же надёжно."
+    },
+    {
+      "artifact": "g5-history-fop-3445-palace-age-and-later-knossos",
+      "requirement": "g5-hist-content-minoan",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.7.1",
+      "locator": {
+        "reference": "150.3.3.7.1",
+        "paragraph_index": 1,
+        "pdf_pages": [
+          4702,
+          4702
+        ]
+      },
+      "physical_pdf_pages": [
+        4702,
+        4702
+      ],
+      "clause_search_phrase": "Расцвет и гибель Минойской цивилизации",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+      "fact_sources": [
+        {
+          "title": "Met, Terracotta pyxis accession 1999.423",
+          "url": "https://www.metmuseum.org/art/collection/search/257428",
+          "locator": "Widespread destruction of Cretan palatial centers circa 1450 BCE"
+        },
+        {
+          "title": "Met, Minoan Crete",
+          "url": "https://www.metmuseum.org/de/essays/minoan-crete",
+          "locator": "Earlier rise of palace centers and later growing Mycenaean influence"
+        },
+        {
+          "title": "Heraklion Archaeological Museum, Cup-Bearer Fresco T5",
+          "url": "https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/398",
+          "locator": "Later Knossos palatial phase, supports distinction from instant disappearance"
+        }
+      ],
+      "candidate_hash": "e3831dcaa1b398699d833b5164b90d31fa4da657f05a4250fb9e2224507c54fa",
+      "artifact_sha256": "e3831dcaa1b398699d833b5164b90d31fa4da657f05a4250fb9e2224507c54fa",
+      "file": "drafts/history-grade5-basic-knowledge-3445.json",
+      "objective": "Определять место расцвета и гибели минойской цивилизации в хронологии древнейшей Греции.",
+      "verdict": "PASS",
+      "review_notes": "Met 1999.423 подтверждает разрушение большинства дворцовых центров около 1450 до н. э. и материальные признаки последующего микенского влияния; каталог Ираклиона T5 датирует реальную фреску Кносса 1450–1400 до н. э. по их хронологии. Карточка различает расцвет, разрушения и позднюю фазу Кносса, не превращая датировку в точный конец всего населения или культуру классического полиса.",
+      "verification": "independent-check",
+      "reviewed_sources": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4702",
+        "https://www.metmuseum.org/art/collection/search/257428",
+        "https://www.metmuseum.org/de/essays/minoan-crete",
+        "https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/398"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "batch_file_sha256": "c0645d6faca04899ea917b941bb1b14bbf1bc27a93021c7089a35f0c81269550",
+      "source_index_sha256": "c82daf67c70aee262501428d731ef29ff668d0b5204753d1d18034e142237cca",
+      "correct_index": 3,
+      "correct_option": "Расцвет дворцового Крита → гибель многих дворцовых центров около 1450 года до н. э. → дальнейшая жизнь Кносса при усилившемся влиянии Микен."
+    },
+    {
+      "artifact": "g5-history-fop-3445-pantheon-temple-versus-bust",
+      "requirement": "g5-hist-content-rome-arts",
+      "subject": "history",
+      "grade": 5,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "150.3.3.8.4",
+      "locator": {
+        "reference": "150.3.3.8.4",
+        "paragraph_index": 5,
+        "pdf_pages": [
+          4703,
+          4704
+        ]
+      },
+      "physical_pdf_pages": [
+        4703,
+        4703
+      ],
+      "clause_search_phrase": "Искусство Древнего Рима: архитектура, скульптура. Пантеон.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+      "fact_sources": [
+        {
+          "title": "Italian Ministry of Culture, Pantheon historical background",
+          "url": "https://direzionemuseiroma.cultura.gov.it/en/pantheon/historical-background/",
+          "locator": "Ancient temple tradition, dome and oculus"
+        },
+        {
+          "title": "Met, Roman marble portrait bust accession 13.231.1",
+          "url": "https://www.metmuseum.org/art/collection/search/248803",
+          "locator": "Roman marble portrait classified as stone sculpture"
+        }
+      ],
+      "candidate_hash": "c7d3ca761a4ef3877068a560a23a85eae092b0132678a77e0d61901629ed0154",
+      "artifact_sha256": "c7d3ca761a4ef3877068a560a23a85eae092b0132678a77e0d61901629ed0154",
+      "file": "drafts/history-grade5-basic-knowledge-3445.json",
+      "objective": "Распознавать архитектуру и скульптуру Рима и объяснять назначение Пантеона.",
+      "verdict": "PASS",
+      "review_notes": "Итальянское Минкультуры подтверждает храмовую традицию и купол с окулюсом, а реальный бюст инв. Met 13.231.1 — римский мраморный портрет, тип Stone Sculpture, ок. 110–138 н. э. Вопрос реально отличает архитектуру/скульптуру и античное храмовое назначение. Карточка осторожно формулирует традицию почитания без ненадёжного утверждения о конкретном культе или позднейшем назначении.",
+      "verification": "independent-check",
+      "reviewed_sources": [
+        "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4703",
+        "https://direzionemuseiroma.cultura.gov.it/en/pantheon/historical-background/",
+        "https://www.metmuseum.org/art/collection/search/248803"
+      ],
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "batch_file_sha256": "c0645d6faca04899ea917b941bb1b14bbf1bc27a93021c7089a35f0c81269550",
+      "source_index_sha256": "c82daf67c70aee262501428d731ef29ff668d0b5204753d1d18034e142237cca",
+      "correct_index": 1,
+      "correct_option": "Пантеон — архитектурный памятник и древнеримский храм; мраморный портретный бюст — произведение скульптуры."
+    }
+  ]
+}

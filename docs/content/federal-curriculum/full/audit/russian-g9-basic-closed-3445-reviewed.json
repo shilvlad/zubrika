@@ -566,6 +566,117 @@
           73
         ]
       }
+    },
+    {
+      "requirement": "g9-russian-result-3-004",
+      "artifact": "g9-russian-result-closed-3445-workshop-description-fragment",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.3",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        70,
+        70
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=70",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "Находить в тексте типовые фрагменты",
+      "objective": "Найти фрагмент описания в разнородном тексте.",
+      "artifact_sha256": "c2816229f23b5ffdb9efdef3483052582a48272132f5c0852ef75601781cb2ae",
+      "candidate_hash": "c2816229f23b5ffdb9efdef3483052582a48272132f5c0852ef75601781cb2ae",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 0,
+      "correct_index": 3,
+      "correct_option": "Предложение 2.",
+      "fact_sources": [],
+      "batch_file_sha256": "72845fe96f3facaf4e52e462b34661ca4a940389c063da81e510d7d91139f24f",
+      "prompt_sha256": "71f371a886fde55c8f1d034ad8723938f282ce23e2f078486f6394a6de9f2d34",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "evidence_kind": "card-question",
+      "review_notes": "Номера стоят внутри одного непрерывного текста без отдельных цитат: приход → место и его признаки → действие с верстаком → причина выбора. Нейтральные метки не указывают тип фрагмента. Только (2) описывает обстановку; другие маркируют ход действий или причинную связь.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Предложение 2.",
+      "independent_supplemental_sources": []
+    },
+    {
+      "requirement": "g9-russian-result-4-003",
+      "artifact": "g9-russian-result-closed-3445-science-practical-encounter",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "сферу употребления, функции, типичные ситуации речевого общения",
+      "objective": "Распознать типичную ситуацию научного речевого общения.",
+      "artifact_sha256": "2a1625b074378985589485aa4865f6f8a9117c5a14685baa50142a4712875c66",
+      "candidate_hash": "2a1625b074378985589485aa4865f6f8a9117c5a14685baa50142a4712875c66",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 1,
+      "correct_index": 3,
+      "correct_option": "На школьной конференции докладчику задают вопрос о способе отбора наблюдений, чтобы проверить, насколько общий его вывод.",
+      "fact_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ],
+      "batch_file_sha256": "72845fe96f3facaf4e52e462b34661ca4a940389c063da81e510d7d91139f24f",
+      "prompt_sha256": "4c57cd812fc91523d7e04844068f5b8f9a4f06539b42c50ec69967415dbbc9fe",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "evidence_kind": "card-question",
+      "review_notes": "«Какие выводы» и «В остальных примерах общение бытовое или организационно-деловое» исправлены. Стимул и опции прежние: только вопрос о способе отбора данных ради проверки вывода реализует научное общение; простой разговор о фильме и организационные вопросы не равны ему.",
+      "checked_correct_index": 3,
+      "checked_correct_text": "На школьной конференции докладчику задают вопрос о способе отбора наблюдений, чтобы проверить, насколько общий его вывод.",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/pravila-i-normy/nauchnyy-stil-rechi-tochnost-ne-v-ushcherb-ponyatnosti"
+      ]
+    },
+    {
+      "requirement": "g9-russian-result-4-016",
+      "artifact": "g9-russian-result-closed-3445-simile-frost-lace",
+      "subject": "russian",
+      "grade": 9,
+      "level": "basic",
+      "section": "19.11.8.4",
+      "kind": "knowledge",
+      "area": "results",
+      "physical_pdf_pages": [
+        71,
+        71
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=71",
+      "official_pdf_sha256": "fcd9a3aa1d43d5d3379197583902f19d89b63c3d92b9ffdf688931fab5c44c93",
+      "clause_search_phrase": "эпитет, гиперболу, сравнение",
+      "objective": "Распознать сравнение в художественном тексте.",
+      "artifact_sha256": "904eafd3591b697fb59317ce4c73153148cf84c58d622041be140038008abb40",
+      "candidate_hash": "904eafd3591b697fb59317ce4c73153148cf84c58d622041be140038008abb40",
+      "verification": "independent-check",
+      "file": "batches/russian-grade9-basic-knowledge-3445.json",
+      "item_index": 2,
+      "correct_index": 1,
+      "correct_option": "«Иней на ветках белел, будто кружево на тёмной ткани».",
+      "fact_sources": [],
+      "batch_file_sha256": "72845fe96f3facaf4e52e462b34661ca4a940389c063da81e510d7d91139f24f",
+      "prompt_sha256": "f3b78e60f2aef6a35fba315cd61cd0c6e0bb081afe15a3c332f76dfa2e5a12bf",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "evidence_kind": "card-question",
+      "review_notes": "Есть целостная самостоятельная художественная миниатюра, от вечернего наблюдения до возвращения домой. Все варианты извлечены из неё. Только оборот «будто кружево» открыто сопоставляет два зрительных образа; «серебрил» метафорично, но не открытое сравнение.",
+      "checked_correct_index": 1,
+      "checked_correct_text": "«Иней на ветках белел, будто кружево на тёмной ткани».",
+      "independent_supplemental_sources": [
+        "https://gramota.ru/journal/stati/nauka/nochevala-tuchka-zolotaya"
+      ]
     }
   ]
 }

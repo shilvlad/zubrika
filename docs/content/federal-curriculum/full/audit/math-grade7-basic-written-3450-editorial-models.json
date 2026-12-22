@@ -1,0 +1,166 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g7-mathematics-practice-3450-diagonal-mirror-and-fixed-vertex",
+      "artifact_sha256": "0f2329e8e916895b01602909032a6b781535d13f883b7d93c12a72eedb81fbce",
+      "section": "146.6.2",
+      "requirement": "g7-math-content-geometry-axis-reflection-invariants",
+      "physical_pdf_pages": [
+        4574,
+        4574
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4574",
+      "review_notes": "Ученик действительно чертит две фигуры и ось. A неподвижна, B′=(1;4), C′=(2;3), взаимная перпендикулярность по равным шагам сетки и равенство мер верны. Приватный SVG показывает все вершины со взаимно переставленными координатами.",
+      "editorial_model_sha256": "f8648fe86feed2eaf7ad61508ad01daf9eeac9c81d46574950b219993b58c247",
+      "worked_solution": [
+        "Отражение относительно y=x меняет координаты местами: A′=(1;1)=A, B′=(1;4), C′=(2;3). Только A лежит на оси среди вершин. Например, BB′ имеет середину (2,5;2,5) на оси и идёт по диагонали сетки, перпендикулярной y=x. На рисунке необходимо соединить A′B′C′.",
+        "Осевая симметрия сохраняет длины и углы, поэтому AB=A′B′ и ∠BAC=∠B′A′C′. Можно указать другие соответствующие стороны и углы в правильном порядке."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g7-basic-3450-diagonal-mirror-and-fixed-vertex.svg",
+        "sha256": "2d34e8d2f6329c0adfbab3957f9d25257b43469df7c12053cb40fa12d4dfb9dc",
+        "source_model_path_alias": "private-model-figures/diagonal-mirror-and-fixed-vertex.svg"
+      }
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-overlapping-segments-on-one-line",
+      "artifact_sha256": "e39c19e2f8cac0a969ed1227d6593f53100800ca950e6c9769fd2eb4eb8307ca",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-calculate-segment",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Дважды учтён BC: 13+16−22=7. Отсюда AB=6 см и CD=9 см; все исходные суммы выполняются.",
+      "editorial_model_sha256": "d42f9c72322bb9bb7c55b06b846e743f28a2a74700ff83e442eb5de5016fec73",
+      "worked_solution": [
+        "AC=AB+BC, BD=BC+CD, а AD=AB+BC+CD. Поэтому AC+BD=AD+BC, то есть дважды посчитан BC. BC=13+16−22=7 см. AB=13−7=6 см, CD=16−7=9 см. Проверки: 6+7=13, 7+9=16, 6+7+9=22."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-intersecting-lines-with-angle-offset",
+      "artifact_sha256": "1a5a0d14833e01fe685224c22a8bfbf976aae88bb7755ff7ece3f3c05622de78",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-calculate-angle",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Смежные углы отличаются на 34° и дают 180°; AOC=107°, BOD также 107° как вертикальный.",
+      "editorial_model_sha256": "2ecc9fd9ac7d5af6cde43df49c68810730fb777ba6d64f16de036ef5195a3b8a",
+      "worked_solution": [
+        "Обозначим ∠COB через x. Тогда ∠AOC=x+34°, а их сумма 180°, поскольку OA и OB противоположны. 2x+34=180, x=73°. Тогда ∠AOC=107°. Вертикальный к нему ∠BOD равен ему, то есть 107°."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-foldmedians-for-isosceles-mark",
+      "artifact_sha256": "b57f92da7bdb8a4126426eaf915cef29bdf30195f0e651cf9ef5a23f449e964d",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-isosceles-properties",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Высота из вершины между равными сторонами одновременно медиана и биссектриса; BH=HC=9 см, половина 82° равна 41°. Доступно равносильное доказательство по гипотенузе и катету.",
+      "editorial_model_sha256": "dc8068741279468f928d4448b76d87fdfa0648859b1808a347873a7a11190e4d",
+      "worked_solution": [
+        "В равнобедренном треугольнике высота из вершины между равными сторонами одновременно медиана и биссектриса. Поэтому BH=HC=18/2=9 см и ∠BAH=82°/2=41°. Можно также доказать равенство прямоугольных △ABH и △ACH по общей высоте и равным гипотенузам."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-school-plan-midpoints-scale",
+      "artifact_sha256": "9b2bc0d20698a6f6cb917e064b2a47d8c5ab0d7b49d3d05c3aac5d1a412b052a",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-grid-geometry",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Обе середины имеют x=4, все три части по четыре клетки, то есть 24 м. Собственный чертёж обязателен и полностью воспроизводим; приватный SVG соответствует маршруту.",
+      "editorial_model_sha256": "3dcbb07f24c558c8ab62e72828218d6351209c3f049761e411fbb0dab66ec08f",
+      "worked_solution": [
+        "M=(4;0), N=(4;4). AM и NC идут горизонтально по 4 клетки, MN вертикально тоже 4 клетки. На схеме обозначаем путь A→M→N→C. Всего 12 клеток по 2 м, или 24 м. Непосредственный отрезок AC не является описанным маршрутом."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g7-basic-3450-school-plan-midpoints-scale.svg",
+        "sha256": "8e46f22f88e72b6244acc7e8cad6dd352b18892c22354c5f64f215919082eef1",
+        "source_model_path_alias": "private-model-figures/school-plan-midpoints-scale.svg"
+      }
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-triangle-angles-one-multiple-one-offset",
+      "artifact_sha256": "30fa3be902a41d5667ecb023896bce28f4e2168f1e9ed00dce0d6d09c21d1d22",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-triangle-angle-sum",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Уравнение 4x+15=180 даёт 41,25°, 82,5°, 56,25°; сумма и обе связи точны.",
+      "editorial_model_sha256": "d1aba283bd5a3655d7d33d234af04a2bf8711fbed274a516581c8d21ce13859d",
+      "worked_solution": [
+        "Пусть ∠A=x°. Тогда ∠B=2x°, ∠C=(x+15)°. Сумма 180°, так что 4x+15=180 и x=41,25. Углы A=41,25°, B=82,5°, C=56,25°. Все положительны, сумма 180°."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-parallel-rails-same-side-angle",
+      "artifact_sha256": "a63f8710fa5d5aef276128a9b01134c6da04169ff98f3679a27ca0fecee36261",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-parallel-angle-calculations",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Накрест лежащий внутренний угол 68°, односторонний внутренний 112°. Взаимное положение относительно секущей однозначно задано без рисунка.",
+      "editorial_model_sha256": "5f9c41dc1cb4429bddd6491e7d7543c50be5b0415a979984e1f6008319594ce6",
+      "worked_solution": [
+        "Накрест лежащий внутренний при Q расположен по другую сторону t и равен 68°. Внутренний при Q на той же стороне t — односторонний, его сумма с данным равна 180°, поэтому он равен 112°. Два угла при Q также смежны."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-widest-chord-through-center",
+      "artifact_sha256": "d2d3349dafc4c0ac79f6cdcf796e6f742f577e2b51eae491af9a0d927019d5c8",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-apply-circle-properties",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "Диаметр 14 см; 15 см исключено неравенством треугольника, существование 13 см обосновано пересечением двух окружностей или непрерывностью. Это бумажная аргументация, не обязательная конструкция.",
+      "editorial_model_sha256": "33873e241a20937ad782ec547e15b1e49da22944f28605221fd75844fc533a32",
+      "worked_solution": [
+        "Хорда через центр — диаметр длиной 2·7=14 см. Для любых концов P,Q хорды и центра O имеем PQ≤PO+OQ=14 см; равенство возможно для диаметра. Хорда 15 см невозможна. Хорда 13 см возможна: отложим циркулем расстояние 13 см от точки P на окружности. Окружность такого радиуса с центром P пересечёт исходную (центры на расстоянии 7 см, разность радиусов 6 см<7 см<20 см), получив второй конец Q. Допустимо объяснить существование непрерывным изменением длины от 0 до 14 при перемещении Q."
+      ]
+    },
+    {
+      "artifact": "g7-mathematics-practice-3450-obtuse-triangle-exterior-circumcenter",
+      "artifact_sha256": "5de9f970a8d5c193b91d92d195fe4198171c8aacc16ad77bcc7f2905539f58a5",
+      "section": "146.6.5.1",
+      "requirement": "g7-math-geometry-result-find-circumcenter",
+      "physical_pdf_pages": [
+        4576,
+        4576
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/33#page=4576",
+      "review_notes": "O=(4;0) лежит вне треугольника, серединные перпендикуляры пересекаются там; все расстояния √10. Приватный рисунок правильно показывает геометрию, а ученик строит собственный.",
+      "editorial_model_sha256": "35ad3eb85f5d08a242038fc076bfdb983f6ac13b1ee8ebb5231dd46f9157e9d0",
+      "worked_solution": [
+        "Середина AB — (4;1), серединный перпендикуляр вертикален: x=4. Середина AC — (2;2), AC идёт по диагонали клетки вверх-вправо; перпендикуляр идёт по диагонали вниз-вправо через (2;2) и (4;0). Поэтому O=(4;0), ниже основания, вне треугольника.",
+        "По свойству каждого серединного перпендикуляра OA=OB и OA=OC. Следовательно, через A,B,C проходит окружность с центром O, каково бы ни было его положение относительно треугольника. Например, радиус √10 по клеткам; вычислять его ученик не обязан."
+      ],
+      "editorial_only_asset": {
+        "path": "math-g7-basic-3450-obtuse-triangle-exterior-circumcenter.svg",
+        "sha256": "cb049f5bc4e0661187e1fa0d7a469597ca586b71d5c548d7591e63f83da6f5b8",
+        "source_model_path_alias": "private-model-figures/obtuse-triangle-exterior-circumcenter.svg"
+      }
+    }
+  ]
+}
