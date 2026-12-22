@@ -1,0 +1,177 @@
+{
+  "scope": "Независимо проверенные точные задания и редакторские решения. Не означает публикацию.",
+  "items": [
+    {
+      "artifact": "g10-russian-practice-written-3363-two-keys",
+      "artifact_sha256": "27082e660e15a8634707e7c23e8fa9ae39fdef8eae398f5b6f8adf829e153528",
+      "section": "19.6.2.7",
+      "requirement": "g10-russian-content-homonym-dictionary",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "review_notes": "Цифровая транскрипция реального издания Ахмановой 1974, печ. с.118 непосредственно перед маркером 119: ключ I = предмет для замка, II = родник. Ошибка в заголовке сайта («Рахманова») не затрагивает титул и статью; находят по заголовку. Вторая подсказка «из-под камней» действительно есть в тексте и попадает в допустимый объём.",
+      "supporting_norm_sources": [
+        "https://djvu.online/file/j6i5dub95ERrR"
+      ],
+      "editorial_model_sha256": "2c5bc1010315cd3b6f743329fddbfd7b1da1ebb7c7ee71cbe3dab15b6e3f9d54",
+      "model_answer": "Ахманова, «Ключ I—II». В заметке о витрине — ключ I: предмет для отпирания замка («от стеклянной витрины»). В заметке о мельнице — ключ II: естественный выход воды, родник («пробивается из-под камней»; также достаточно отдельно «из-под камней»)."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-colourful-scarf",
+      "artifact_sha256": "c2bbcbaaec1386060acab2939109f3967c6e960332511d5dcc69ed646a098c90",
+      "section": "19.6.2.7",
+      "requirement": "g10-russian-content-dialect-dictionary",
+      "physical_pdf_pages": [
+        24,
+        24
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=24",
+      "review_notes": "Реальный PDF СРНГ, вып. 2, физ.133–134, печ.131–132. Значение 1 подтверждено в строках статьи, а значение 2 про быстроту отделено; «нарядно» и «красиво» уместны. Прямой PDF-переход и печатная идентификация совпадают, ключ в рубрике отсутствует.",
+      "supporting_norm_sources": [
+        "https://imwerden.de/pdf/slovar_russkikh_narodnykh_govorov_vyp_02_b_1966__ocr.pdf#page=133"
+      ],
+      "editorial_model_sha256": "e34f7fd5f230c4be109085e15c7406752eaee6a1e8f186f11457d66f34b2b6c8",
+      "model_answer": "«К празднику Нина нарядно повязала платок». Подходит значение 1 («красиво, нарядно; хорошо»): платок уложен аккуратно и украшен брошью; быстрота не описана. Возможна замена «красиво». СРНГ, вып. 2, «Баско и баской», печ. с. 131–132."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-careful-transfer",
+      "artifact_sha256": "f91105412a63e632cfb31a87bc0135a286fbbce35281cac69a6af2f402487733",
+      "section": "19.8.5.4",
+      "requirement": "g10-russian-result-4-010",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=36",
+      "review_notes": "Фактическая статья Александровой «БЕРЕЖНО», значение 1 даёт «осторожно»; значение относится к обращению с хрупкой вещью. Публичный критерий не раскрывает замену.",
+      "supporting_norm_sources": [
+        "https://djvu.online/file/6AU4YkMdHZLhe"
+      ],
+      "editorial_model_sha256": "6dd0025b2b3d3699e5e3bacad113a581bb824eda56f1bcf3d6ad078e8ff2a141",
+      "model_answer": "«Старший хранитель бережно завернул тонкую пластину. Дежурный осторожно перенёс коробку с ней на нижнюю полку». З. Е. Александрова, «Бережно», значение 1. Важно аккуратно переместить коробку с хрупкой вещью, а не проявить душевную заботу."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-brave-glance",
+      "artifact_sha256": "e2f68ed0ee3c8bfa8ada05e28fe2a85acf149303a88aefa89480cbedf087e0c3",
+      "section": "19.8.5.4",
+      "requirement": "g10-russian-result-4-011",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=36",
+      "review_notes": "Цифровая словарная статья Львова включает реальную пару «смелый взгляд — робкий взгляд», не просто общий список антонимов. Творительный «смелым» нормативен после «стал» и сохраняет контекст.",
+      "supporting_norm_sources": [
+        "https://gufo.me/dict/opposite/робкий"
+      ],
+      "editorial_model_sha256": "18da46579f55d2b367fb6298a3020cc141fd808009086a1b8727f1d4db7ef4d1",
+      "model_answer": "М. Р. Львов, статья по слову «робкий», пара «смелый — робкий»: в статье есть «смелый взгляд — робкий взгляд». «Когда она нашла нужный чертёж, её взгляд стал смелым»."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-programme-preview",
+      "artifact_sha256": "9082103c5513c4fe0d0223e751ddc2ca51a212835727e07579ccd64791b5e215",
+      "section": "19.8.5.4",
+      "requirement": "g10-russian-result-4-013",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=36",
+      "review_notes": "Доступная статья «Большого словаря иностранных слов»: предварительное объявление о будущем зрелище. Модель передаёт этот смысл, а не утверждает, что отзыв обязательно равнозначен рецензии; критерии допускают естественные варианты.",
+      "supporting_norm_sources": [
+        "https://gufo.me/dict/foreign_words/анонс"
+      ],
+      "editorial_model_sha256": "4fda424e9eb2a31b0d77717997fa573c3a24dc6d3f48a84fd8caa629293d98b1",
+      "model_answer": "«На странице школьной студии заранее объявили о пятничном показе». В «Большом словаре иностранных слов», «анонс», подходит значение публичного объявления: заметка сообщает о будущем показе, а отзыв появляется после него и содержит впечатления или оценку."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-sloppy-labels",
+      "artifact_sha256": "41df53da46b45fe750ed48542eba2a5e08cb599bbfe410c708e407486ea41dcd",
+      "section": "19.8.5.4",
+      "requirement": "g10-russian-result-4-014",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=36",
+      "review_notes": "Подлинная статья Телии описывает небрежную, недобросовестную работу; именно качество сверки сохраняется в нейтральной переформулировке. Публичный критерий не сообщает искомое значение.",
+      "supporting_norm_sources": [
+        "https://phrase_dictionary.academic.ru/2470/СПУСТЯ_РУКАВА"
+      ],
+      "editorial_model_sha256": "491cbe9b024d0261b13b9edef012af6ede960c3b5b4eb809e38040ac54d9f89e",
+      "model_answer": "В словаре Телии «спустя рукава» характеризует небрежное, недобросовестное выполнение чего-либо. Для отчёта: «Первоначальную сверку подписей мы выполнили небрежно». Оценено качество сверки, не одежда и не условия работы."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-forest-keeper-chain",
+      "artifact_sha256": "5d70d8474634d7c90a4b73c94a6e35c3fbc177c42845335c2d639d7a5fec95a5",
+      "section": "19.8.5.5",
+      "requirement": "g10-russian-result-5-004",
+      "physical_pdf_pages": [
+        36,
+        36
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=36",
+      "review_notes": "Цифровая копия школьного словаря Тихонова, печ. с.262, реальное гнездо «лес» с ветвью лес-ник и производными дальше; диакритика местами искажена OCR, но доступная словарная схема и основа лес- достаточны. Нужен один непосредственный шаг; модель и критерии верны.",
+      "supporting_norm_sources": [
+        "https://djvu.online/file/BIzmpgrHj2OsC"
+      ],
+      "editorial_model_sha256": "8bbb7947a1494f1c2847911456ca91baecc405414cf6f85fd41e6635174a7456",
+      "model_answer": "А. Н. Тихонов, гнездо «лес»: лес → лесник. Способ суффиксальный, суффикс -ник-. Слово «лесник» обозначает человека, чья работа связана с лесом; исходная основа здесь «лес-»."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-gallery-address-correction",
+      "artifact_sha256": "7945b44119ecb0fffa120ecce9e3da895d6e89859f8dbda34c19b720ebb7ab0a",
+      "section": "19.8.5.8",
+      "requirement": "g10-russian-result-8-020",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=37",
+      "review_notes": "На официальных страницах строительный адрес и станция действительно совпадают с моделью: Инженерный корпус Лаврушинский, 12 и Третьяковская; Новая Третьяковка Крымский Вал, 10 и Октябрьская. В рамках названных двух кандидатов ответ однозначен, раздел «Здания и филиалы» даёт обе ссылки. Данные не подсказываются рубрикой.",
+      "supporting_norm_sources": [
+        "https://www.tretyakovgallery.ru/",
+        "https://www.tretyakovgallery.ru/for-visitors/museums/inzhenernyy-korpus/",
+        "https://www.tretyakovgallery.ru/for-visitors/museums/novaya-tretyakovka/"
+      ],
+      "editorial_model_sha256": "ef30519ca5a763afc40990f18b32df944443fa2cd446847c8705473564a4f832",
+      "model_answer": "«Нам нужен Инженерный корпус: он находится в Лаврушинском переулке, 12, подойдёт метро „Третьяковская“. Новая Третьяковка — другое здание, на Крымском Валу, 10; ориентир — метро „Октябрьская“. Не перепутайте адреса». Страницы официального сайта: «Инженерный корпус» и «Новая Третьяковка». Также принимаются другие станции, указанные на соответствующих страницах."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-listened-repair-club-message",
+      "artifact_sha256": "18a593d032cf866ad34758ea5e5a877c298f8b8a09e47d1b7ea480b48d0d48f2",
+      "section": "19.8.5.8",
+      "requirement": "g10-russian-result-8-022",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=37",
+      "review_notes": "Ровно 258 слов исходника, закрытый Markdown идентифицирован по заголовку и SHA. Два реальных чтения учителем, затем собственное письменное сообщение; видимый текст не заменяет аудирование. В модели верны новый порядок, причина и альтернативы; копия допустима при невозможности отправить снимок, как и указано; факт аудирования не заявлен.",
+      "supporting_norm_sources": [],
+      "editorial_model_sha256": "a45dda454506d9f22a3a4f6fb99eff139d2d5799693eefe0debfb6829131bcee",
+      "model_answer": "«К следующей встрече принесите старую схему в папке и отдайте её дежурному у входа до начала занятия. Мы больше не оставляем листы на общем столе: их случайно смешивали с новыми черновиками. Если оригинал принести нельзя, заранее перешлите дежурному один читаемый снимок». Допустима также указанная в сообщении возможность принести копию, если снимок нельзя отправить."
+    },
+    {
+      "artifact": "g10-russian-practice-written-3363-museum-two-location-note",
+      "artifact_sha256": "cde83f24ba5f10cd6fabd882fcf50c3e7f5603403e544fc065960a3d8258608c",
+      "section": "19.8.5.9",
+      "requirement": "g10-russian-result-9-019",
+      "physical_pdf_pages": [
+        37,
+        37
+      ],
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=37",
+      "review_notes": "Публичная навигация реально ведёт к обоим дочерним источникам ГИМ: Красная площадь, 1 и площадь Революции, 2/3. «Охотный Ряд» и две другие станции перечислены для обеих, вывод модели о недостаточности одной станции точен. Критерии не раскрывают адреса или станции.",
+      "supporting_norm_sources": [
+        "https://shm.ru/museum/",
+        "https://shm.ru/museum/gim/",
+        "https://shm.ru/museum/mov/"
+      ],
+      "editorial_model_sha256": "e9b90ede58768d130e8a8d25bcc97426116425f6f5f4f789af553a4d6f548bf5",
+      "model_answer": "1. Исторический музей — Красная площадь, 1; метро «Охотный Ряд».\n2. Музей Отечественной войны 1812 года — площадь Революции, 2/3; метро «Охотный Ряд».\nОдна и та же станция указана для обеих площадок, поэтому для встречи необходимо назвать конкретное здание и адрес. Подойдут и другие станции из соответствующих страниц. Источники: страницы «Исторический музей» и «Музей Отечественной войны 1812 года»."
+    }
+  ]
+}
