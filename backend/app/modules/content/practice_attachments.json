@@ -522,5 +522,14 @@
     "section": "150.8.3.5.3",
     "prompt_sha256": "3e880f3dc4c112e54c89a36589d9167279ebc9c66b7905aa80c52ead2e36044f",
     "editorial_asset_review_required": true
+  },
+  "g6-north-atlantic-water-maps.jpg": {
+    "id": "g6-geography-practice-map3445-north-atlantic-three-water-layers",
+    "subject": "geography",
+    "grade": 6,
+    "level": "basic",
+    "section": "152.4.1.1",
+    "prompt_sha256": "e9e79930da23f97e748570ff58aa5b1623ac9841b59796e692dbd0d3d8a97bed",
+    "editorial_asset_review_required": true
   }
 }

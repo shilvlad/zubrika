@@ -58,6 +58,7 @@ const files=[
   ["g7-canada-climate-worksheet.jpg", "g7-geography-practice-map3047-climate-map-climatogram-two-canadian-airports", "Скачать карту и климатический профиль юга Канады (JPEG)"],
   ["g7-pacific-seismic-volcano-worksheet.jpg", "g7-geography-practice-map3047-read-cascadia-and-japan-seismic-pairs", "Скачать карты сейсмичности и вулканов Каскадии и Японии (JPEG)"],
   ["history-g8-erie-canal-williams-1826-loc.jpg", "g8-history-practice-map3337-erie-transport-change", "Скачать карту канала Эри 1826 года (Библиотека Конгресса, JPEG)"],
+  ["g6-north-atlantic-water-maps.jpg", "g6-geography-practice-map3445-north-atlantic-three-water-layers", "Скачать карты вод Северной Атлантики (NOAA, JPEG)"],
 ] as const;
 
 export const worksheetAttribution=ROOT+"worksheet-1914-1923-attribution.txt";
