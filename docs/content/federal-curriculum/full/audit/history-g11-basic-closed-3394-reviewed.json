@@ -1,0 +1,168 @@
+{
+  "scope": "Независимо проверенные пары карточек и вопросов. Не означает публикацию.",
+  "independent_review": [
+    {
+      "artifact": "g11-history-fop-3394-communes-households-and-open-zones",
+      "requirement": "g11-hist-content-china-reform-path",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.1.4.1",
+      "locator": {
+        "reference": "121.4.1.4.1",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "physical_pdf_pages": [
+        2841,
+        2841
+      ],
+      "clause_search_phrase": "Мао Цзэдун",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "fact_sources": [
+        {
+          "title": "World Bank, annex China’s Production Responsibility System",
+          "url": "https://documents1.worldbank.org/curated/en/868391468740679709/pdf/multi0page.pdf#page=90",
+          "locator": "Rural communes, household production, market and local autonomy as reform departures"
+        },
+        {
+          "title": "World Bank, forty years of China’s reforms, institutional chronology",
+          "url": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+          "locator": "Annex 1: reform steps after 1978; household system and special economic zones"
+        }
+      ],
+      "candidate_hash": "671ee3225cb9df6375a319e2b58468f73b18f4cbd881efd3fd68941ae0abab2b",
+      "artifact_sha256": "671ee3225cb9df6375a319e2b58468f73b18f4cbd881efd3fd68941ae0abab2b",
+      "file": "drafts/history-grade11-basic-knowledge-3394.json",
+      "objective": "Сопоставлять курс Мао и последующие рыночные реформы КНР.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 2,
+      "checked_correct_text": "Коллективную организацию сельского производства начали заменять семейным подрядом, а специальные зоны использовали для привлечения инвестиций и развития внешней торговли.",
+      "review_notes": "ФОП п.121.4.1.4.1 с.2841. World Bank Annex contemporaneous rural responsibility system and basis for more household autonomy; World Bank reform timeline independently differentiates early household contracts and first SEZs for investment. Statement about land rights is explicitly use rather than privatization; key uniquely combines both institutional changes.",
+      "independent_source_urls": [
+        "https://documents1.worldbank.org/curated/en/868391468740679709/pdf/multi0page.pdf#page=90",
+        "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms"
+      ],
+      "prompt_sha256": "6661ae7e5f9e20b9c3b6f784d2c4919b7326f3685e7dd76464d5f702a92789d7",
+      "reviewed_complete_batch_sha256": "e3863c2d06caec69adf82a350e87cf0d418297a0f08d96540addcaab0008390b"
+    },
+    {
+      "artifact": "g11-history-fop-3394-two-dominions-distinct-constitutions",
+      "requirement": "g11-hist-content-south-asia-independence",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.1.4.1",
+      "locator": {
+        "reference": "121.4.1.4.1",
+        "paragraph_index": 3,
+        "pdf_pages": [
+          2841,
+          2841
+        ]
+      },
+      "physical_pdf_pages": [
+        2841,
+        2841
+      ],
+      "clause_search_phrase": "Индия и Пакистан",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2841",
+      "fact_sources": [
+        {
+          "title": "UK Parliamentary Archives, Indian Independence Act 1947",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/1947-indian-independence-act/",
+          "locator": "Primary act, two independent dominions"
+        },
+        {
+          "title": "Legislative Department of India, Constitution",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=510",
+          "locator": "Art. 394: general commencement January 26 1950, with some specific articles earlier"
+        },
+        {
+          "title": "National Assembly of Pakistan, constitutional history",
+          "url": "https://www.na.gov.pk/en/content.php?id=75",
+          "locator": "First Constitution 1956, formation of Islamic Republic under it"
+        }
+      ],
+      "candidate_hash": "d198452f5ccbf534e76628577b9f04da0dd2663ab8dc0a8491db1131d70baa3b",
+      "artifact_sha256": "d198452f5ccbf534e76628577b9f04da0dd2663ab8dc0a8491db1131d70baa3b",
+      "file": "drafts/history-grade11-basic-knowledge-3394.json",
+      "objective": "Объяснять, как получение независимости и раздел Британской Индии повлияли на развитие Индии и Пакистана.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 0,
+      "checked_correct_text": "В 1947 году появились два независимых доминиона; основная часть Конституции Индии вступила в силу в 1950 году, а первая конституция Пакистана относится к 1956 году.",
+      "review_notes": "ФОП п.121.4.1.4.1 с.2841. UK Parliamentary Archive independently confirms two dominions; India Constitution art.394 specifically distinguishes immediate clauses and 1950 commencement of the remaining provisions, and Pakistani Parliamentary Secretariat confirms separate 1956 constitution/Islamic Republic. Key avoids merging these dates or delaying independence.",
+      "independent_source_urls": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/1947-indian-independence-act/",
+        "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=510",
+        "https://www.na.gov.pk/uploads/documents/1438665390_555.pdf#page=3",
+        "https://www.na.gov.pk/uploads/documents/1308927507_291.pdf#page=15"
+      ],
+      "prompt_sha256": "1f36b6b6aa90c3e17d4ac69c55b87c2bd2e30c44e96927f03c3ebe9820929bbd",
+      "reviewed_complete_batch_sha256": "e3863c2d06caec69adf82a350e87cf0d418297a0f08d96540addcaab0008390b"
+    },
+    {
+      "artifact": "g11-history-fop-3394-landsat-and-civil-grid",
+      "requirement": "g11-hist-content-science-space-and-energy",
+      "subject": "history",
+      "grade": 11,
+      "level": "basic",
+      "kind": "knowledge",
+      "area": "content",
+      "section": "121.4.1.6",
+      "locator": {
+        "reference": "121.4.1.6",
+        "paragraph_index": 2,
+        "pdf_pages": [
+          2842,
+          2842
+        ]
+      },
+      "physical_pdf_pages": [
+        2842,
+        2842
+      ],
+      "clause_search_phrase": "Ядерная энергетика. Освоение космоса.",
+      "source": "https://fgosreestr.edsoo.ru/api/files/foop/34#page=2842",
+      "fact_sources": [
+        {
+          "title": "NASA, Landsat 1 mission archive",
+          "url": "https://science.nasa.gov/mission/landsat-1/",
+          "locator": "1972 Earth observation mission; agricultural, forestry and environmental data"
+        },
+        {
+          "title": "International Atomic Energy Agency, 50 Years of Nuclear Energy",
+          "url": "https://www-pub.iaea.org/Mtcd/Meetings/PDFplus/2004/cn114ann.pdf#page=1",
+          "locator": "Obninsk supplied nuclear-generated electricity to the national grid in June 1954; no technical details assigned"
+        }
+      ],
+      "candidate_hash": "938d96fa2c6ecda6f5fccb9785d0ee7b38888a96eb46d212fc5b15f33e13364c",
+      "artifact_sha256": "938d96fa2c6ecda6f5fccb9785d0ee7b38888a96eb46d212fc5b15f33e13364c",
+      "file": "drafts/history-grade11-basic-knowledge-3394.json",
+      "objective": "Объяснять связь развития науки с освоением космоса, гражданской энергетикой и общественными изменениями.",
+      "verification": "independent-check",
+      "verdict": "PASS",
+      "review_status": "content-pass",
+      "checked_correct_index": 3,
+      "checked_correct_text": "Landsat дал данные для наблюдения за землепользованием, а Обнинская станция показала применение ядерной энергетики для снабжения электросети.",
+      "review_notes": "ФОП п.121.4.1.6 с.2842. NASA Landsat 1 archive confirms 1972 mission and agricultural use of Earth data; IAEA archive confirms Obninsk civil grid connection in 1954. Examples offer two documented civil outcomes; no operation/system detail.",
+      "independent_source_urls": [
+        "https://science.nasa.gov/mission/landsat-1/",
+        "https://archives-catalogue.iaea.org/Search6/Details/archivehierarchy/110136540"
+      ],
+      "prompt_sha256": "0c6e156ff6768a6f43e748b39f4132707d1d0efb33ef98813bfd1d9620c4ecd3",
+      "reviewed_complete_batch_sha256": "e3863c2d06caec69adf82a350e87cf0d418297a0f08d96540addcaab0008390b"
+    }
+  ]
+}

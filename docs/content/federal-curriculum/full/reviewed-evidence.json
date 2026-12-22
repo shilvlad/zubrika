@@ -47853,5 +47853,47 @@
     "artifact_sha256": "a0a1fb5aa75231ca58d4fb3fcb0367944498b3c0bcf837a54afdd5447193c25e",
     "review_notes": "ФОП PDF34, физ. 2838. FRUS 104 и 666 различают участие советской делегации, переговоры о долгах и отдельный вопрос признания. Hansard содержит заявление Макдональда о de jure признании 1 февраля 1924; LOC подтверждает международные партийные связи Коминтерна. Не отождествлены РСФСР в Генуе и более позднее признание советского правительства, не заявлено всеобщее автоматическое признание.",
     "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "section": "121.4.1.4.1",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g11-history-fop-3394-communes-households-and-open-zones",
+    "requirement": "g11-hist-content-china-reform-path",
+    "artifact_sha256": "671ee3225cb9df6375a319e2b58468f73b18f4cbd881efd3fd68941ae0abab2b",
+    "review_notes": "ФОП п.121.4.1.4.1 с.2841. World Bank Annex contemporaneous rural responsibility system and basis for more household autonomy; World Bank reform timeline independently differentiates early household contracts and first SEZs for investment. Statement about land rights is explicitly use rather than privatization; key uniquely combines both institutional changes.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "section": "121.4.1.4.1",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g11-history-fop-3394-two-dominions-distinct-constitutions",
+    "requirement": "g11-hist-content-south-asia-independence",
+    "artifact_sha256": "d198452f5ccbf534e76628577b9f04da0dd2663ab8dc0a8491db1131d70baa3b",
+    "review_notes": "ФОП п.121.4.1.4.1 с.2841. UK Parliamentary Archive independently confirms two dominions; India Constitution art.394 specifically distinguishes immediate clauses and 1950 commencement of the remaining provisions, and Pakistani Parliamentary Secretariat confirms separate 1956 constitution/Islamic Republic. Key avoids merging these dates or delaying independence.",
+    "revision": 1
+  },
+  {
+    "subject": "history",
+    "grade": 11,
+    "level": "basic",
+    "section": "121.4.1.6",
+    "kind": "knowledge",
+    "verification": "independent-check",
+    "area": "content",
+    "artifact": "g11-history-fop-3394-landsat-and-civil-grid",
+    "requirement": "g11-hist-content-science-space-and-energy",
+    "artifact_sha256": "938d96fa2c6ecda6f5fccb9785d0ee7b38888a96eb46d212fc5b15f33e13364c",
+    "review_notes": "ФОП п.121.4.1.6 с.2842. NASA Landsat 1 archive confirms 1972 mission and agricultural use of Earth data; IAEA archive confirms Obninsk civil grid connection in 1954. Examples offer two documented civil outcomes; no operation/system detail.",
+    "revision": 1
   }
 ]
